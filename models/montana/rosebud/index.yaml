@@ -3,11 +3,11 @@ state: montana
 county: Rosebud
 countySlug: rosebud
 counts:
-  entries: 14
-  finished: 14
+  entries: 16
+  finished: 16
   held: 0
   queued: 0
-  publishableRefs: 14
+  publishableRefs: 16
 models:
   00c2083f-d51f-412c-bda6-d8fb7ee00bfa:
     gersId: 00c2083f-d51f-412c-bda6-d8fb7ee00bfa
@@ -4617,6 +4617,580 @@ models:
         - pipeline/manual-review/94001068-render1.png
         - pipeline/manual-review/94001068-render2.png
         - pipeline/manual-review/94001068-render3.png
+  3ba79cb5-60d3-4407-80ba-536b6f6bae3f:
+    gersId: 3ba79cb5-60d3-4407-80ba-536b6f6bae3f
+    nrhpRefs:
+    - '89002347'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Rosebud
+    countySlug: rosebud
+    alsoInCounties: []
+    modelFile: models-by-gers/3ba79cb5-60d3-4407-80ba-536b6f6bae3f.gltf
+    modelPath: models/montana/rosebud/models-by-gers/3ba79cb5-60d3-4407-80ba-536b6f6bae3f.gltf
+    bytes: 100421
+    sha256: 8d0efc8632e47a18c8db1a1a12625c65c1a560efa7a112add2ea8759fd6d6785
+    web:
+    - ref: '89002347'
+      name: Cold Springs Ranch House
+      city: Forsyth
+      county: Rosebud
+      address: US 12 W.
+      lon: -106.718757
+      lat: 46.27952
+      gers: 3ba79cb5-60d3-4407-80ba-536b6f6bae3f
+      manual: true
+      assumptive: true
+      eave: 3.25
+      total: 6.05
+      bytes: 100421
+      path: models/montana/rosebud/models-by-gers/3ba79cb5-60d3-4407-80ba-536b6f6bae3f.gltf
+      iterations: 3
+      gaps: &id004
+      - Merged oversize polygon 550m2; main rectangle deeper than text floorplate
+      - Garage wing oversize for 2-car, roof simplified
+      - Colours from B/W photos + log text
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002347.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002347.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002347
+    metadata:
+      nrhp:
+        ref: '89002347'
+        name: Cold Springs Ranch House
+        category: building
+        address: US 12 W.
+        city: Forsyth
+        county: Rosebud
+        state: Montana
+        lon: -106.71975167699998
+        lat: 46.27939700100006
+        listed: 1990-01-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002347.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002347.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89002347
+      match:
+        status: matched
+        gers: 3ba79cb5-60d3-4407-80ba-536b6f6bae3f
+        tier: C
+        queueScore: 0.0
+        distanceM: 61.6
+        areaM2: 550.5
+        assumptive: true
+        evidence:
+        - 'Nearest 3ba79cb5 (62m E, L-polygon 550m2: main SW rectangle 24.4x17.3m + NE wing 12.2x12m) accepted assumptive
+          as house+NE garage merged; 234 US Highway 12 address in north outbuilding of same cluster, outbuildings N/W per
+          text'
+        - 70f3bb27 (84m W, 358m2 square) and d9510fc9 (138m W long) rejected west outbuildings/equipment shed; 7696f682 north
+          116m2 rejected outbuilding despite containing address point
+        - Footprint oversize vs ~3000sqft main+garage; house modeled on main rectangle, garage on NE wing, footprint-fit 2.5/5
+          borderline pass
+        candidates:
+        - gers: 3ba79cb5-60d3-4407-80ba-536b6f6bae3f
+          distM: 61.6
+          area: 550.5
+          w: 31.2
+          d: 25.9
+          h: 4.356439590454102
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.718757
+          - 46.27952
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.7189533
+                - 46.2794176
+              - - -106.7186356
+                - 46.2794169
+              - - -106.718635
+                - 46.2795406
+              - - -106.7185564
+                - 46.2795404
+              - - -106.7185559
+                - 46.2796488
+              - - -106.7187142
+                - 46.2796491
+              - - -106.7187146
+                - 46.2795736
+              - - -106.7189526
+                - 46.2795742
+              - - -106.7189533
+                - 46.2794176
+        - gers: 70f3bb27-a431-4791-b8cb-71cf2b4ff627
+          distM: 84.0
+          area: 358.4
+          w: 19.3
+          d: 19.3
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.720963
+          - 46.279277
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.7210858
+                - 46.2793623
+              - - -106.7210851
+                - 46.2791918
+              - - -106.7208397
+                - 46.2791922
+              - - -106.7208404
+                - 46.2793628
+              - - -106.7210858
+                - 46.2793623
+        - gers: 7696f682-323b-4217-a773-f636df9c1ab4
+          distM: 86.4
+          area: 115.9
+          w: 10.6
+          d: 11.5
+          h: 6.423111915588379
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.718639
+          - 46.27973
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.7187061
+                - 46.2797807
+              - - -106.7187066
+                - 46.2796798
+              - - -106.7185725
+                - 46.2796795
+              - - -106.718572
+                - 46.2797804
+              - - -106.7187061
+                - 46.2797807
+        - gers: 98523065-9491-4391-a4be-830cf265d34d
+          distM: 88.8
+          area: 21.5
+          w: 4.9
+          d: 4.7
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -106.718574
+          - 46.279479
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.7186026
+                - 46.2794575
+              - - -106.7185411
+                - 46.2794599
+              - - -106.7185445
+                - 46.2795006
+              - - -106.718606
+                - 46.2794981
+              - - -106.7186026
+                - 46.2794575
+        - gers: a44bdfad-1ed5-4510-b352-96b396a83085
+          distM: 91.0
+          area: 59.8
+          w: 8.8
+          d: 11.1
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -106.719054
+          - 46.280119
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.7190747
+                - 46.2801684
+              - - -106.7191093
+                - 46.2800844
+              - - -106.7190324
+                - 46.2800693
+              - - -106.7189978
+                - 46.2801533
+              - - -106.7190747
+                - 46.2801684
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -106.73300946351988
+        - 46.27020527355669
+        - -106.70649813318177
+        - 46.2885873632169
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: peeled hewn cottonwood log saddle-notched, stone foundation, white trim
+        roof: hip asphalt shingles, hip dormers each end pair 9-light
+        style: log ranch house
+        features: south inset veranda full length 73ft 9 log pillars, NW enclosed rear porch window band, NE clapboard garage+breezeway
+          non-historic, 2 brick chimneys, 9/9 windows, ~3000sqft main
+        quotes:
+        - 1 1/2 story residence constructed of peeled, hewn cottonwood logs
+        - primary facade faces south, and features a large inset front porch running the length of the building
+        - Nine large evenly-spaced cottonwood logs support the roof over the porch
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002347.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002347.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/89002347
+        cache:
+        - conflation/tierc-t5/cache/89002347-Text.pdf
+        - conflation/tierc-t5/cache/89002347-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/rosebud/models-by-gers/3ba79cb5-60d3-4407-80ba-536b6f6bae3f.gltf
+        bytes: 100421
+        sha256: 8d0efc8632e47a18c8db1a1a12625c65c1a560efa7a112add2ea8759fd6d6785
+        iterations: 3
+        eaveHeightM: 3.25
+        totalHeightM: 6.05
+        script: pipeline/manual/89002347.py
+        review: pipeline/manual-review/89002347-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 4
+          materials: 4
+          footprintFit: 2.5
+        gaps: *id004
+      provenance:
+        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t5/phase1.json
+        phase1b: conflation/tierc-t5/phase1b.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/89002347-render1.png
+        - pipeline/manual-review/89002347-render2.png
+        - pipeline/manual-review/89002347-render3.png
+  b12993ba-f23a-4816-a2cb-69ea10e88da4:
+    gersId: b12993ba-f23a-4816-a2cb-69ea10e88da4
+    nrhpRefs:
+    - '94001067'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Rosebud
+    countySlug: rosebud
+    alsoInCounties: []
+    modelFile: models-by-gers/b12993ba-f23a-4816-a2cb-69ea10e88da4.gltf
+    modelPath: models/montana/rosebud/models-by-gers/b12993ba-f23a-4816-a2cb-69ea10e88da4.gltf
+    bytes: 51348
+    sha256: 47b10dab66a1805d64bb932f6d7cec8a04a47a5f72bd903a09eaa4cd925f9563
+    web:
+    - ref: '94001067'
+      name: Bookman, J. A., General Store
+      city: Ingomar
+      county: Rosebud
+      address: Main St.
+      lon: -107.375419
+      lat: 46.577512
+      gers: b12993ba-f23a-4816-a2cb-69ea10e88da4
+      manual: true
+      assumptive: true
+      eave: 5.55
+      total: 5.9
+      bytes: 51348
+      path: models/montana/rosebud/models-by-gers/b12993ba-f23a-4816-a2cb-69ea10e88da4.gltf
+      iterations: 3
+      gaps: &id005
+      - Shared polygon with bank south block; split/redraw needed for clean GERS
+      - Bank 94001069 model sits on 56b80823 USPS polygon east -- rematch flagged, untouched here
+      - Diamond accents simplified blocks, no signage lettering
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001067.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001067.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001067
+    metadata:
+      nrhp:
+        ref: '94001067'
+        name: Bookman, J. A., General Store
+        category: building
+        address: Main St.
+        city: Ingomar
+        county: Rosebud
+        state: Montana
+        lon: -107.37404973099996
+        lat: 46.57763867400007
+        listed: 1994-09-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001067.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001067.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94001067
+      match:
+        status: matched
+        gers: b12993ba-f23a-4816-a2cb-69ea10e88da4
+        tier: X
+        queueScore: 32.2
+        distanceM: 95.1
+        areaM2: 475.9
+        assumptive: true
+        evidence:
+        - 'Nearest 56b80823 (8m, contains 305 First Avenue + USPS place, claimed by Wiley Clark & Greening Bank 94001069)
+          rejected: east post-office polygon, not Main St row; bank entry/model on that GERS appears mis-sited -- FLAG for
+          bank rematch, not edited in this tranche'
+        - 'Reassigned b12993ba named ''Jersey Lilly'' (95m W, 476m2) containing Jersey Lilly/Beans places at 105 Main St:
+          polygon articulates Bookman north block 23.5m deep x 14.9m wide (49ft frontage) + bank south block 8.5x14.6m; Bookman
+          modeled on north block only, assumptive shared polygon'
+        candidates:
+        - gers: 56b80823-d467-43b8-b581-78cde6bc14eb
+          distM: 8.1
+          area: 159.3
+          w: 23.2
+          d: 7.8
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -107.373999
+          - 46.577536
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3738553
+                - 46.5775051
+              - - -107.3738603
+                - 46.5775723
+              - - -107.3741606
+                - 46.5775618
+              - - -107.3741572
+                - 46.577516
+              - - -107.3740854
+                - 46.5775185
+              - - -107.3740838
+                - 46.5774971
+              - - -107.3738553
+                - 46.5775051
+        - gers: 806d1d4a-8a88-4f06-b30f-749563b9a81e
+          distM: 29.5
+          area: 38.1
+          w: 7.5
+          d: 7.2
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -107.374042
+          - 46.577936
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3740108
+                - 46.5779694
+              - - -107.3740913
+                - 46.5779556
+              - - -107.3740724
+                - 46.5779033
+              - - -107.3739918
+                - 46.5779171
+              - - -107.3740108
+                - 46.5779694
+        - gers: a934015b-ff10-4bb3-9392-309993ddd16d
+          distM: 29.8
+          area: 19.5
+          w: 4.7
+          d: 5.9
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -107.374176
+          - 46.577918
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3741611
+                - 46.5779448
+              - - -107.3742078
+                - 46.5779368
+              - - -107.374191
+                - 46.5778907
+              - - -107.3741444
+                - 46.5778987
+              - - -107.3741611
+                - 46.5779448
+        - gers: b2aea879-7b9d-40a2-bb15-4fe29bebb3ef
+          distM: 44.1
+          area: 100.9
+          w: 20.8
+          d: 5.5
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -107.37337
+          - 46.57749
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.373505
+                - 46.577468
+              - - -107.373236
+                - 46.577468
+              - - -107.373236
+                - 46.577512
+              - - -107.373505
+                - 46.577512
+              - - -107.373505
+                - 46.577468
+        - gers: 85ce6873-0cff-4ea5-bf69-c9e1f7a89ebf
+          distM: 52.1
+          area: 49.5
+          w: 12.1
+          d: 4.4
+          h: null
+          floors: null
+          name: Ingomar Post Office
+          src:
+          - OpenStreetMap
+          centroid:
+          - -107.373361
+          - 46.577415
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3732824
+                - 46.5774334
+              - - -107.3734396
+                - 46.5774327
+              - - -107.3734392
+                - 46.5773957
+              - - -107.3733378
+                - 46.5773962
+              - - -107.3732964
+                - 46.5773964
+              - - -107.373282
+                - 46.5773964
+              - - -107.3732824
+                - 46.5774334
+        - gers: b12993ba-f23a-4816-a2cb-69ea10e88da4
+          distM: 95.1
+          area: 475.9
+          w: 24.1
+          d: 30.5
+          h: 3.738558530807495
+          floors: null
+          name: Jersey Lilly
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -107.375419
+          - 46.577512
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3752928
+                - 46.577347
+              - - -107.3752896
+                - 46.5776131
+              - - -107.3755969
+                - 46.5776148
+              - - -107.3755985
+                - 46.577481
+              - - -107.3754025
+                - 46.5774799
+              - - -107.3754041
+                - 46.5773476
+              - - -107.3752928
+                - 46.577347
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -107.38748429525505
+        - 46.56837555635834
+        - -107.36061947023256
+        - 46.58690045885798
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: polychromatic brick dark red/brown light-red accents, red common sidewalls, concrete basement
+        roof: nearly flat, low brick parapet stepped sides rowlock cap
+        style: Western Commercial 1921
+        features: two 25ft lots 50ft east frontage, two storefront bays recessed doors display windows transoms aprons, string
+          course + diamond brick accents
+        quotes:
+        - tall-ceilinged one-story commercial brick building, constructed on two 25-foot interior lots
+        - primary (east) facade is articulated into two single-bay commercial storefronts
+        - bank abuts the general store to the south
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001067.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001067.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/94001067
+        cache:
+        - conflation/tierc-t5/cache/94001067-Text.pdf
+        - conflation/tierc-t5/cache/94001067-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/rosebud/models-by-gers/b12993ba-f23a-4816-a2cb-69ea10e88da4.gltf
+        bytes: 51348
+        sha256: 47b10dab66a1805d64bb932f6d7cec8a04a47a5f72bd903a09eaa4cd925f9563
+        iterations: 3
+        eaveHeightM: 5.55
+        totalHeightM: 5.9
+        script: pipeline/manual/94001067.py
+        review: pipeline/manual-review/94001067-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 4.5
+          features: 4
+          materials: 4
+          footprintFit: 3
+        gaps: *id005
+      provenance:
+        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t5/phase1.json
+        phase1b: conflation/tierc-t5/phase1b.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/94001067-render1.png
+        - pipeline/manual-review/94001067-render2.png
+        - pipeline/manual-review/94001067-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurnRosebudChouteau:
   date: '2026-12-28'
@@ -4624,3 +5198,12 @@ pipelineChurnRosebudChouteau:
   expansionM: 1000
   crs: WGS84; metric EPSG:32612
   phase1: conflation/rosebud-chouteau-churn/phase1.json
+pipelineChurnTierCT5:
+  date: '2026-12-28'
+  refs:
+  - '89002347'
+  - '94001067'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612/32613 by lon
+  phase1: conflation/tierc-t5/phase1.json
+  phase1b: conflation/tierc-t5/phase1b.json

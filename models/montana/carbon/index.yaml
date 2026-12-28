@@ -3,11 +3,11 @@ state: montana
 county: Carbon
 countySlug: carbon
 counts:
-  entries: 44
-  finished: 42
-  held: 2
+  entries: 48
+  finished: 43
+  held: 5
   queued: 0
-  publishableRefs: 42
+  publishableRefs: 43
 models:
   00cb6ed1-e36c-4667-b881-fb92db0e125e:
     gersId: 00cb6ed1-e36c-4667-b881-fb92db0e125e
@@ -12469,7 +12469,7 @@ models:
             inside: false
           alreadyInIndex: null
         overtureRelease: 2026-12-16.0
-        bounds: &id003
+        bounds: &id004
         - -108.92267584909914
         - 45.28642321920926
         - -108.89652426019829
@@ -12745,7 +12745,7 @@ models:
           nearPlaces: []
           alreadyInIndex: null
         overtureRelease: 2026-12-16.0
-        bounds: &id004
+        bounds: &id005
         - -108.25372120122269
         - 45.12874861029605
         - -108.22744580106269
@@ -13116,7 +13116,7 @@ models:
           nearPlaces: []
           alreadyInIndex: null
         overtureRelease: 2026-12-16.0
-        bounds: &id005
+        bounds: &id006
         - -108.92264998412458
         - 45.38309824122196
         - -108.89645272671136
@@ -13180,6 +13180,1339 @@ models:
         - pipeline/manual-review/92001780-render2.png
         - pipeline/manual-review/92001780-render3.png
         - pipeline/manual-review/92001780-render4.png
+  unmatched-86000886:
+    gersId: null
+    nrhpRefs:
+    - '86000886'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint: 526 vs 528 East Front Avenue candidates tied at 81m, no convergence. Held census,
+      no model file.'
+    heldRefs:
+    - '86000886'
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '86000886'
+        name: Smith, T. W., House
+        category: building
+        address: Front St.
+        city: Joliet
+        county: Carbon
+        state: Montana
+        lon: -108.96345023999999
+        lat: 45.48871610800006
+        listed: 1986-05-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000886.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000886.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000886
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - Nearest cfc18b96 (81.0m,129m2,526 E Front) and 476e9d4d (81.5m,105m2,528 E Front) essentially tied adjacent houses
+          S of point; no address/name convergence for Front St Smith house, forcing either fabricates identity. Held census,
+          no model.
+        candidates:
+        - gers: cfc18b96-c884-40a8-a654-8628ed3fc848
+          distanceM: 81.02
+          areaM2: 129.2
+          widthM: 17.3
+          depthM: 14.58
+          height: 5.579911231994629
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w887025539@1
+            update_time: '2020-12-21T14:55:31.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9632
+                - 45.487907
+              - - -108.963028
+                - 45.487967
+              - - -108.963077
+                - 45.488036
+              - - -108.963249
+                - 45.487977
+              - - -108.9632
+                - 45.487907
+          nearAddresses:
+          - number: '526'
+            street: East Front Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.96305922499994
+            - 45.48798904300003
+          - number: '528'
+            street: East Front Avenue
+            distToFootprintM: 27.3
+            inside: false
+            lonlat:
+            - -108.96274862999996
+            - 45.488123546000054
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 476e9d4d-ebf2-4233-b876-8020a5b7fb6b
+          distanceM: 81.45
+          areaM2: 104.8
+          widthM: 14.68
+          depthM: 13.18
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w887025540@1
+            update_time: '2020-12-21T14:55:31.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9628
+                - 45.488047
+              - - -108.962661
+                - 45.488093
+              - - -108.96271
+                - 45.488164
+              - - -108.962848
+                - 45.488118
+              - - -108.9628
+                - 45.488047
+          nearAddresses:
+          - number: '528'
+            street: East Front Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.96274862999996
+            - 45.488123546000054
+          - number: '526'
+            street: East Front Avenue
+            distToFootprintM: 21.1
+            inside: false
+            lonlat:
+            - -108.96305922499994
+            - 45.48798904300003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 525d3728-6fc9-4cd2-9e1d-15b3a95b48b8
+          distanceM: 92.19
+          areaM2: 218.7
+          widthM: 14.76
+          depthM: 23.86
+          height: 4.301340579986572
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w887025541@1
+            update_time: '2020-12-21T14:55:31.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.962301
+                - 45.48828
+              - - -108.962305
+                - 45.488165
+              - - -108.962191
+                - 45.488163
+              - - -108.962187
+                - 45.488294
+              - - -108.962266
+                - 45.488296
+              - - -108.962263
+                - 45.488379
+              - - -108.962372
+                - 45.48838
+              - - -108.962375
+                - 45.488281
+              - - -108.962301
+                - 45.48828
+          nearAddresses:
+          - number: '530'
+            street: East Front Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.96224470899995
+            - 45.488284590000035
+          nearPlaces:
+          - name: Ovitt's Fireworks
+            categories: null
+            addresses:
+            - freeform: 530 E Front Ave
+              locality: Joliet
+              postcode: 59041-9515
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          alreadyInIndexCounty: null
+        - gers: 791fe0f4-342d-4b5d-9b0f-df98bf0cdf1a
+          distanceM: 108.91
+          areaM2: 145.7
+          widthM: 16.38
+          depthM: 17.89
+          height: 3.9255878925323486
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w887025538@1
+            update_time: '2020-12-21T14:55:31.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.963908
+                - 45.487724
+              - - -108.963806
+                - 45.487607
+              - - -108.963701
+                - 45.487652
+              - - -108.963803
+                - 45.487768
+              - - -108.963908
+                - 45.487724
+          nearAddresses:
+          - number: '505'
+            street: East Front Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.96378764299999
+            - 45.48770097900007
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: d50fa0ca-0489-42e8-ad40-8abe6419c10d
+          distanceM: 117.85
+          areaM2: 231.7
+          widthM: 19.93
+          depthM: 21.24
+          height: 4.301478385925293
+          name: Joliet EMS
+          names:
+            primary: Joliet EMS
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w887025547@2
+            update_time: '2026-11-03T13:34:13.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.961965
+                - 45.488534
+              - - -108.961871
+                - 45.488397
+              - - -108.961713
+                - 45.48845
+              - - -108.961806
+                - 45.488587
+              - - -108.961965
+                - 45.488534
+          nearAddresses:
+          - number: '532'
+            street: East Front Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.96181375899994
+            - 45.48850444800007
+          nearPlaces:
+          - name: Joliet Ems
+            categories: null
+            addresses:
+            - freeform: 532 E Front Ave
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 9.1
+            inside: false
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -108.97656156412664
+        - 45.47949189062398
+        - -108.95033484962873
+        - 45.49793902067971
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: lapped siding sandstone foundation
+        roof: hipped center flat asbestos shingles
+        style: vernacular hipped cottage/four-square
+        features: asym facade ornate door transom paired 1/1, rear shed addition, isolated E entrance
+        quotes:
+        - vernacular hipped cottage, a classic box with almost square floor plan
+        - stands alone and serves as a focal point at the east entrance into Joliet
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000886.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000886.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/86000886
+        cache:
+        - conflation/tierc-t4/cache/86000886-Text.pdf
+        - conflation/tierc-t4/cache/86000886-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/86000886-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1.5
+        gaps:
+        - Held unmatched; needs parcel/address verification which Front Ave house is Smith
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held census, no sculpt (footprint/complex not defensible)'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders: []
+  unmatched-11000114:
+    gersId: null
+    nrhpRefs:
+    - '11000114'
+    status: held
+    publishable: false
+    held: true
+    heldReason: No defensible footprint for 45x85ft cruciform mausoleum in latest Overture; nearest are shed/storage. Held
+      census, no model file.
+    heldRefs:
+    - '11000114'
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '11000114'
+        name: Red Lodge Communal Mausoleum
+        category: building
+        address: Montana HWY 78
+        city: Red Lodge
+        county: Carbon
+        state: Montana
+        lon: -109.26238881399996
+        lat: 45.19652632000003
+        listed: 2011-03-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000114.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000114.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/11000114
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'No 45x85ft/355m2 cruciform footprint near point: nearest 155907a8 19m2 shed 87m, 49ce94e1 117m2 96m SW, 21ebe6e4/0e1eb1f3
+          Pepsi Dr storage 130-146m rejected. Held census text-only, no model.'
+        candidates:
+        - gers: 155907a8-4ad1-4327-8fdd-b2dfd742e687
+          distanceM: 87.37
+          areaM2: 19.1
+          widthM: 6.43
+          depthM: 3.14
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.262102
+                - 45.197286
+              - - -109.262021
+                - 45.197286
+              - - -109.262021
+                - 45.197313
+              - - -109.262102
+                - 45.197313
+              - - -109.262102
+                - 45.197286
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 49ce94e1-73f6-48ff-b5d4-5fb91727f7f9
+          distanceM: 95.67
+          areaM2: 117.2
+          widthM: 9.77
+          depthM: 12.54
+          height: 3.2686069011688232
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w760657123@1
+            update_time: '2020-01-04T00:14:27.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.263593
+                - 45.196022
+              - - -109.263472
+                - 45.196022
+              - - -109.263472
+                - 45.196133
+              - - -109.263593
+                - 45.196133
+              - - -109.263593
+                - 45.196022
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 21ebe6e4-c76c-470f-95ad-9dfcb5da867d
+          distanceM: 130.14
+          areaM2: 393.3
+          widthM: 40.3
+          depthM: 27.4
+          height: 3.3422107696533203
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.2643092
+                - 45.1961634
+              - - -109.2643696
+                - 45.1960868
+              - - -109.2639199
+                - 45.1959108
+              - - -109.2638595
+                - 45.1959873
+              - - -109.2643092
+                - 45.1961634
+          nearAddresses:
+          - number: '3'
+            street: Pepsi Drive
+            distToFootprintM: 20.6
+            inside: false
+            lonlat:
+            - -109.26430186199997
+            - 45.19584884400007
+          nearPlaces:
+          - name: Palisades Secure Storage
+            categories: null
+            addresses:
+            - freeform: 3 Pepsi Dr
+              locality: Red Lodge
+              postcode: '59068'
+              region: US-MT
+              country: US
+            distToFootprintM: 16.7
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: 0e1eb1f3-724c-43b8-8813-a1812f3e6470
+          distanceM: 146.12
+          areaM2: 848.1
+          widthM: 61.5
+          depthM: 40.77
+          height: 2.785019874572754
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.264731
+                - 45.195976
+              - - -109.2640366
+                - 45.1957072
+              - - -109.2639529
+                - 45.1958147
+              - - -109.2646472
+                - 45.1960835
+              - - -109.264731
+                - 45.195976
+          nearAddresses:
+          - number: '3'
+            street: Pepsi Drive
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.26430186199997
+            - 45.19584884400007
+          nearPlaces:
+          - name: Palisades Secure Storage
+            categories: null
+            addresses:
+            - freeform: 3 Pepsi Dr
+              locality: Red Lodge
+              postcode: '59068'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          alreadyInIndexCounty: null
+        - gers: 56b212d6-baaf-4d73-ac8a-f9e95b652c61
+          distanceM: 183.18
+          areaM2: 1155.8
+          widthM: 28.8
+          depthM: 50.03
+          height: 5.529294967651367
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w760657120@1
+            update_time: '2020-01-04T00:14:27.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.264311
+                - 45.194862
+              - - -109.263953
+                - 45.194864
+              - - -109.263958
+                - 45.195307
+              - - -109.264199
+                - 45.195305
+              - - -109.264197
+                - 45.195082
+              - - -109.264313
+                - 45.195082
+              - - -109.264311
+                - 45.194862
+          nearAddresses:
+          - number: '7'
+            street: Pepsi Drive
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.26409233699997
+            - 45.19508031100003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -109.27538635006461
+        - 45.187334528127536
+        - -109.24938727078113
+        - 45.20571679990605
+        expansionM: 1000
+      evidence:
+        stories: tall chapel+lower wings
+        materials: reinforced concrete stucco
+        roof: low gable chapel, shed crypt wings, concrete/copper orig
+        style: Prairie School communal mausoleum 232 crypt
+        features: modified cruciform E facing, temple front PAX, bronze doors, 3 stained clerestory, parapets; photos not
+          digitized text-only
+        quotes:
+        - modified cruciform plan, facing due east
+        - measures 45 feet north-south by 85 feet
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000114.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000114.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/11000114
+        cache:
+        - conflation/tierc-t4/cache/11000114-Text.pdf
+        - conflation/tierc-t4/cache/11000114-Photos.pdf
+        label: text-only, photos not digitized
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/11000114-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; mausoleum footprint absent/merged in latest Overture
+        - Photos not digitized
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held census, no sculpt (footprint/complex not defensible)'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders: []
+  unmatched-87001234:
+    gersId: null
+    nrhpRefs:
+    - '87001234'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Only footprint 53m2 at 188m contradicts largest-residence nomination. Held census, no model file.
+    heldRefs:
+    - '87001234'
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '87001234'
+        name: Gebo, Henry, House
+        category: building
+        address: E of Bridger
+        city: Bridger
+        county: Carbon
+        state: Montana
+        lon: -109.15482008099997
+        lat: 45.30274095300007
+        listed: 1987-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001234.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001234.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001234
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - Only candidate within 300m b92a840c 188m 53m2 8x7.5m, far too small for largest 2st long residence; house footprint
+          absent (possibly demolished). Held census, no model.
+        candidates:
+        - gers: b92a840c-7c5c-479c-834b-2517adc37b0b
+          distanceM: 187.94
+          areaM2: 53.1
+          widthM: 8.01
+          depthM: 7.5
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.1565261
+                - 45.3014926
+              - - -109.1565299
+                - 45.3015558
+              - - -109.1566263
+                - 45.3015529
+              - - -109.1566225
+                - 45.3014898
+              - - -109.1565261
+                - 45.3014926
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -109.16785862651528
+        - 45.29353750002459
+        - -109.14177750691448
+        - 45.31194309656307
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: unpainted clapboard wood frame
+        roof: wood shingle gabled projections S, 3 brick chimneys
+        style: largest residence Bridger 1909
+        features: long rectangular, 2 S gable projections, square bay, E side entry, porch/balcony removed
+        quotes:
+        - largest residence in Bridger
+        - two story wood frame dwelling
+        - long and rectangular in shape
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001234.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001234.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87001234
+        cache:
+        - conflation/tierc-t4/cache/87001234-Text.pdf
+        - conflation/tierc-t4/cache/87001234-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/87001234-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; verify extant/footprint redraw
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held census, no sculpt (footprint/complex not defensible)'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders: []
+  7866c7ba-23a3-4950-8ed5-3b61450d99da:
+    gersId: 7866c7ba-23a3-4950-8ed5-3b61450d99da
+    nrhpRefs:
+    - '86000891'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: models-by-gers/7866c7ba-23a3-4950-8ed5-3b61450d99da.gltf
+    modelPath: models/montana/carbon/models-by-gers/7866c7ba-23a3-4950-8ed5-3b61450d99da.gltf
+    bytes: 115970
+    sha256: bef6568c33870bba6f9e4e2de74ec7c49fe21aa4c0ec37b83df13988958123ad
+    web:
+    - ref: '86000891'
+      name: Southern Hotel
+      city: Joliet
+      county: Carbon
+      address: Main St.
+      lon: -108.96999675999996
+      lat: 45.48460202800004
+      gers: 7866c7ba-23a3-4950-8ed5-3b61450d99da
+      manual: true
+      assumptive: true
+      eave: 7.0
+      total: 7.35
+      bytes: 115970
+      path: models/montana/carbon/models-by-gers/7866c7ba-23a3-4950-8ed5-3b61450d99da.gltf
+      iterations: 3
+      gaps: &id003
+      - Footprint merges hotel+garage/additions
+      - Sign panel blank no lettering
+      - Colours B/W
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000891.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000891.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000891
+    metadata:
+      nrhp:
+        ref: '86000891'
+        name: Southern Hotel
+        category: building
+        address: Main St.
+        city: Joliet
+        county: Carbon
+        state: Montana
+        lon: -108.96999675999996
+        lat: 45.48460202800004
+        listed: 1986-05-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000891.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000891.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000891
+      match:
+        status: matched
+        gers: 7866c7ba-23a3-4950-8ed5-3b61450d99da
+        tier: X
+        queueScore: 33.3
+        distanceM: 18.19
+        areaM2: 343.2
+        assumptive: true
+        evidence:
+        - 7866c7ba (18m,343m2,202 S Main) accepted assumptive SE Main/Central long block hotel+garage merged
+        - fbcc165d rejected claimed Fire Hall 86000884/Town Hall
+        - 3eede15b/dfc6c75a N-side Central rejected
+        candidates:
+        - gers: 3eede15b-a1ce-4298-9d06-b278560208f4
+          distanceM: 4.8
+          areaM2: 97.0
+          widthM: 12.56
+          depthM: 14.7
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w886748829@1
+            update_time: '2020-12-20T18:20:53.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.969962
+                - 45.484776
+              - - -108.970051
+                - 45.484747
+              - - -108.969982
+                - 45.484644
+              - - -108.969893
+                - 45.484673
+              - - -108.969962
+                - 45.484776
+          nearAddresses:
+          - number: '116'
+            street: South Main Street
+            distToFootprintM: 10.6
+            inside: false
+            lonlat:
+            - -108.97014384599998
+            - 45.48466153800007
+          - number: '108'
+            street: East Central Avenue
+            distToFootprintM: 12.9
+            inside: false
+            lonlat:
+            - -108.96978966499995
+            - 45.48479089800003
+          - number: 110 1/2
+            street: South Main Street
+            distToFootprintM: 18.8
+            inside: false
+            lonlat:
+            - -108.97019805699995
+            - 45.48488134100006
+          - number: '202'
+            street: South Main Street
+            distToFootprintM: 29.1
+            inside: false
+            lonlat:
+            - -108.97001357199997
+            - 45.48438268600006
+          nearPlaces:
+          - name: Town of Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 10.4
+            inside: false
+          - name: Joliet Town Hall
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 13.6
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: fbcc165d-3bbc-4282-98fd-2e8cdffdaf75
+          distanceM: 5.58
+          areaM2: 144.3
+          widthM: 18.96
+          depthM: 15.79
+          height: 6.386891841888428
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w886748828@2
+            update_time: '2020-12-20T18:38:24.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9702079
+                - 45.4845797
+              - - -108.9700156
+                - 45.4846519
+              - - -108.9700661
+                - 45.4847193
+              - - -108.9702584
+                - 45.4846471
+              - - -108.9702079
+                - 45.4845797
+          nearAddresses:
+          - number: '116'
+            street: South Main Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.97014384599998
+            - 45.48466153800007
+          - number: '112'
+            street: South Main Street
+            distToFootprintM: 14.6
+            inside: false
+            lonlat:
+            - -108.97043634199997
+            - 45.484688058000074
+          - number: 110 1/2
+            street: South Main Street
+            distToFootprintM: 20.7
+            inside: false
+            lonlat:
+            - -108.97019805699995
+            - 45.48488134100006
+          - number: '108'
+            street: East Central Avenue
+            distToFootprintM: 22.8
+            inside: false
+            lonlat:
+            - -108.96978966499995
+            - 45.48479089800003
+          - number: '202'
+            street: South Main Street
+            distToFootprintM: 26.5
+            inside: false
+            lonlat:
+            - -108.97001357199997
+            - 45.48438268600006
+          nearPlaces:
+          - name: Town of Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Joliet Town Hall
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Joliet Police Department - Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 24.2
+            inside: false
+          - name: Rocky Mountain Flooring and Installs
+            categories: null
+            addresses:
+            - freeform: ''
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 24.4
+            inside: false
+          alreadyInIndexCounty: carbon
+        - gers: da883282-67be-4df9-99d5-7d426e9807c5
+          distanceM: 15.92
+          areaM2: 67.7
+          widthM: 16.57
+          depthM: 12.15
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9700789
+                - 45.484734
+              - - -108.9701042
+                - 45.4847652
+              - - -108.9702925
+                - 45.48469
+              - - -108.9702671
+                - 45.4846587
+              - - -108.9700789
+                - 45.484734
+          nearAddresses:
+          - number: '116'
+            street: South Main Street
+            distToFootprintM: 4.5
+            inside: false
+            lonlat:
+            - -108.97014384599998
+            - 45.48466153800007
+          - number: '112'
+            street: South Main Street
+            distToFootprintM: 11.2
+            inside: false
+            lonlat:
+            - -108.97043634199997
+            - 45.484688058000074
+          - number: 110 1/2
+            street: South Main Street
+            distToFootprintM: 14.8
+            inside: false
+            lonlat:
+            - -108.97019805699995
+            - 45.48488134100006
+          - number: '108'
+            street: East Central Avenue
+            distToFootprintM: 23.5
+            inside: false
+            lonlat:
+            - -108.96978966499995
+            - 45.48479089800003
+          - number: '110'
+            street: South Main Street
+            distToFootprintM: 27.7
+            inside: false
+            lonlat:
+            - -108.97050788999996
+            - 45.48488801000008
+          nearPlaces:
+          - name: Town of Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 4.8
+            inside: false
+          - name: Joliet Town Hall
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 5.0
+            inside: false
+          - name: Rocky Mountain Flooring and Installs
+            categories: null
+            addresses:
+            - freeform: ''
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 19.9
+            inside: false
+          - name: Joliet Police Department - Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 24.4
+            inside: false
+          - name: Treasures Out West
+            categories: null
+            addresses:
+            - freeform: 201 S 1st St
+              locality: Joliet
+              postcode: 59041-9601
+              region: US-MT
+              country: US
+            distToFootprintM: 26.6
+            inside: false
+          - name: Roaming Arrow Boutique
+            categories: null
+            addresses:
+            - freeform: 110 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 26.6
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: 7866c7ba-23a3-4950-8ed5-3b61450d99da
+          distanceM: 18.19
+          areaM2: 343.2
+          widthM: 33.12
+          depthM: 25.79
+          height: 5.670019626617432
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w886748837@1
+            update_time: '2020-12-20T18:20:53.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.969789
+                - 45.484497
+              - - -108.970147
+                - 45.484353
+              - - -108.970079
+                - 45.48427
+              - - -108.969721
+                - 45.484414
+              - - -108.969789
+                - 45.484497
+          nearAddresses:
+          - number: '202'
+            street: South Main Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.97001357199997
+            - 45.48438268600006
+          - number: '116'
+            street: South Main Street
+            distToFootprintM: 29.6
+            inside: false
+            lonlat:
+            - -108.97014384599998
+            - 45.48466153800007
+          nearPlaces:
+          - name: Joliet Town Hall
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 29.1
+            inside: false
+          - name: Town of Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 29.3
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: dfc6c75a-38ff-4f0a-be07-13bc44281d7f
+          distanceM: 20.71
+          areaM2: 125.3
+          widthM: 15.75
+          depthM: 17.16
+          height: 3.2107925415039062
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w886748830@1
+            update_time: '2020-12-20T18:20:53.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.969823
+                - 45.484877
+              - - -108.969908
+                - 45.484834
+              - - -108.969794
+                - 45.484722
+              - - -108.969709
+                - 45.484765
+              - - -108.969823
+                - 45.484877
+          nearAddresses:
+          - number: '108'
+            street: East Central Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.96978966499995
+            - 45.48479089800003
+          - number: 110 1/2
+            street: South Main Street
+            distToFootprintM: 23.3
+            inside: false
+            lonlat:
+            - -108.97019805699995
+            - 45.48488134100006
+          - number: '116'
+            street: South Main Street
+            distToFootprintM: 26.1
+            inside: false
+            lonlat:
+            - -108.97014384599998
+            - 45.48466153800007
+          - number: '106'
+            street: East Central Avenue
+            distToFootprintM: 26.7
+            inside: false
+            lonlat:
+            - -108.96947205899994
+            - 45.48494492300006
+          nearPlaces:
+          - name: Town of Joliet Montana
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: 59041-9411
+              region: US-MT
+              country: US
+            distToFootprintM: 26.0
+            inside: false
+          - name: Joliet Town Hall
+            categories: null
+            addresses:
+            - freeform: 116 S Main St
+              locality: Joliet
+              postcode: '59041'
+              region: US-MT
+              country: US
+            distToFootprintM: 29.2
+            inside: false
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -108.98310611716899
+        - 45.47537851626844
+        - -108.95688333739923
+        - 45.493824234767054
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: common-bond brick sandstone ashlar foundation
+        roof: flat decorated brick cornice
+        style: vernacular commercial brick hotel 1906
+        features: sym facade centered door porch, 2nd door porch roof, side row 10 segmental 1/1, 19SMITH06 panel, garage
+          addition
+        quotes:
+        - two story common bond brick building
+        - long axis parallels Central Avenue
+        - row of 10 windows
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000891.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000891.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/86000891
+        cache:
+        - conflation/tierc-t4/cache/86000891-Text.pdf
+        - conflation/tierc-t4/cache/86000891-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: finished
+        file: models/montana/carbon/models-by-gers/7866c7ba-23a3-4950-8ed5-3b61450d99da.gltf
+        bytes: 115970
+        sha256: bef6568c33870bba6f9e4e2de74ec7c49fe21aa4c0ec37b83df13988958123ad
+        iterations: 3
+        eaveHeightM: 7.0
+        totalHeightM: 7.35
+        script: pipeline/manual/86000891.py
+        review: pipeline/manual-review/86000891-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id003
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment incl supplemental corrected-center +1km envelopes
+          (phase1b/c) where queue point demonstrably erroneous; MANUAL bespoke from nomination text read + photos viewed,
+          rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/86000891-render1.png
+        - pipeline/manual-review/86000891-render2.png
+        - pipeline/manual-review/86000891-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurn:
   date: '2026-12-28'
@@ -13188,9 +14521,9 @@ pipelineChurn:
   crs: WGS84; metric EPSG:32612
   phase1: conflation/carbon-churn/phase1.json
   envelopes:
-    '87001246': *id003
-    '89000155': *id004
-    '92001780': *id005
+    '87001246': *id004
+    '89000155': *id005
+    '92001780': *id006
   fetched:
     '87001246':
       buildingsFetched: 619
@@ -13204,3 +14537,13 @@ pipelineChurn:
       buildingsFetched: 495
       addressesFetched: 292
       placesFetched: 26
+pipelineChurnTierCT4:
+  date: '2026-12-28'
+  refs:
+  - '86000886'
+  - '11000114'
+  - '87001234'
+  - '86000891'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t4/phase1.json

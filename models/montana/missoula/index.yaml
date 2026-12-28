@@ -3,11 +3,11 @@ state: montana
 county: Missoula
 countySlug: missoula
 counts:
-  entries: 63
-  finished: 63
-  held: 0
+  entries: 67
+  finished: 64
+  held: 3
   queued: 0
-  publishableRefs: 66
+  publishableRefs: 67
 models:
   056c9146-550e-42ba-804f-229c57b1443d:
     gersId: 056c9146-550e-42ba-804f-229c57b1443d
@@ -21611,7 +21611,7 @@ models:
           nearPlaces: []
           hits: null
         overtureRelease: 2026-12-16.0
-        bounds: &id004
+        bounds: &id005
         - -114.09327085314963
         - 46.671262888366854
         - -114.06613498586479
@@ -21880,7 +21880,7 @@ models:
           nearPlaces: []
           hits: null
         overtureRelease: 2026-12-16.0
-        bounds: &id005
+        bounds: &id006
         - -113.53221362102477
         - 47.177909634470495
         - -113.50498886721272
@@ -21935,6 +21935,1530 @@ models:
         - pipeline/manual-review/86000584-render1.png
         - pipeline/manual-review/86000584-render2.png
         - pipeline/manual-review/86000584-render3.png
+  c4943112-6d19-4b68-818e-1fd9e6558505:
+    gersId: c4943112-6d19-4b68-818e-1fd9e6558505
+    nrhpRefs:
+    - '80002425'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Missoula
+    countySlug: missoula
+    alsoInCounties: []
+    modelFile: models-by-gers/c4943112-6d19-4b68-818e-1fd9e6558505.gltf
+    modelPath: models/montana/missoula/models-by-gers/c4943112-6d19-4b68-818e-1fd9e6558505.gltf
+    bytes: 55826
+    sha256: 3dc9384712ea140d273a792f3efd9965d37ec7fb27e8f5436758c2fa8b255af8
+    web:
+    - ref: '80002425'
+      name: U.S. Forest Service Remount Depot
+      city: Huson
+      county: Missoula
+      address: 2.4 mi. SW of Huson
+      lon: -114.39838993599994
+      lat: 47.065840620000074
+      gers: c4943112-6d19-4b68-818e-1fd9e6558505
+      manual: true
+      assumptive: true
+      eave: 4.3
+      total: 10.3
+      bytes: 55826
+      path: models/montana/missoula/models-by-gers/c4943112-6d19-4b68-818e-1fd9e6558505.gltf
+      iterations: 3
+      gaps: &id004
+      - 'Complex: only barn modeled, other 12 contributing buildings not modeled'
+      - Footprint length merged (39m vs 27.4m barn), gambrel approximated steep gable+break band
+      - Colours white/green from text, B/W photos
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002425.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002425.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002425
+    metadata:
+      nrhp:
+        ref: '80002425'
+        name: U.S. Forest Service Remount Depot
+        category: building
+        address: 2.4 mi. SW of Huson
+        city: Huson
+        county: Missoula
+        state: Montana
+        lon: -114.39838993599994
+        lat: 47.065840620000074
+        listed: 1980-04-
+        description: null
+        contributingBuildings: 12
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002425.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002425.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002425
+      match:
+        status: matched
+        gers: c4943112-6d19-4b68-818e-1fd9e6558505
+        tier: C
+        queueScore: 0.0
+        distanceM: 79.12
+        areaM2: 462.3
+        assumptive: true
+        evidence:
+        - 'c4943112 (79m,462m2,39.1x11.7m) accepted assumptive as Feature 3 barn: width 11.7m=39ft barn width, long rectangle
+          SW of complex at entrance; length 39m vs 90ft/27.4m barn = ML merge with sheltered scales/lean-to in front (feature
+          2), footprint-fit 3/5 labelled'
+        - '6cd9e2b5 nearest (65m,204m2, contains 20240 Ninemile Road) and 784f99fb named Ninemile Ranger Station (131m,212m2,20270
+          Ninemile) rejected for barn entry: house/office-scale addressed buildings NE/N, not gambrel barn'
+        - '23ee3a3f (118m,217m2,27.9x7.7m,h10m) rejected: length fits but width 7.7m vs 11.9m barn, in NE building cluster
+          (garage/classroom zone)'
+        candidates:
+        - gers: 6cd9e2b5-b07f-497b-874e-f71aaef17778
+          distanceM: 65.1
+          areaM2: 204.2
+          widthM: 17.36
+          depthM: 23.52
+          height: 3.8619816303253174
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.3974543
+                - 47.0663008
+              - - -114.3975631
+                - 47.0663335
+              - - -114.3976742
+                - 47.0661623
+              - - -114.3975418
+                - 47.0661225
+              - - -114.3974982
+                - 47.0661897
+              - - -114.3975217
+                - 47.0661968
+              - - -114.3974543
+                - 47.0663008
+          nearAddresses:
+          - number: '20240'
+            street: Ninemile Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.39753807999995
+            - 47.06623032600004
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: c554b9b7-6d99-4b83-b949-692edbeb0c7f
+          distanceM: 66.9
+          areaM2: 54.1
+          widthM: 9.26
+          depthM: 9.83
+          height: 6.1912922859191895
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.3989208
+                - 47.0663695
+              - - -114.3990063
+                - 47.0663892
+              - - -114.3990397
+                - 47.066322
+              - - -114.3989542
+                - 47.0663023
+              - - -114.3989208
+                - 47.0663695
+          nearAddresses:
+          - number: '20265'
+            street: Ninemile Road
+            distToFootprintM: 3.1
+            inside: false
+            lonlat:
+            - -114.39891177099997
+            - 47.06630144400003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: c4943112-6d19-4b68-818e-1fd9e6558505
+          distanceM: 79.12
+          areaM2: 462.3
+          widthM: 32.72
+          depthM: 38.61
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.3994055
+                - 47.0659975
+              - - -114.3997286
+                - 47.0662731
+              - - -114.3998498
+                - 47.0662072
+              - - -114.3995267
+                - 47.0659316
+              - - -114.3994055
+                - 47.0659975
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 3350e30f-8776-4709-8ee0-dfffdacc8aa0
+          distanceM: 79.25
+          areaM2: 53.1
+          widthM: 10.43
+          depthM: 9.46
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.3992273
+                - 47.0662818
+              - - -114.3993285
+                - 47.0663141
+              - - -114.3993635
+                - 47.0662632
+              - - -114.3992624
+                - 47.0662309
+              - - -114.3992273
+                - 47.0662818
+          nearAddresses:
+          - number: '20265'
+            street: Ninemile Road
+            distToFootprintM: 24.1
+            inside: false
+            lonlat:
+            - -114.39891177099997
+            - 47.06630144400003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: c3d295ce-3f0e-4988-b8b5-5d1162569646
+          distanceM: 101.53
+          areaM2: 80.6
+          widthM: 10.98
+          depthM: 11.36
+          height: 5.274686813354492
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.3970618
+                - 47.0659397
+              - - -114.3969508
+                - 47.0659207
+              - - -114.3969211
+                - 47.0660015
+              - - -114.3970321
+                - 47.0660205
+              - - -114.3970618
+                - 47.0659397
+          nearAddresses:
+          - number: '20230'
+            street: Ninemile Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.39700185099997
+            - 47.065957765000064
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -114.41211016223379
+        - 47.0564666248183
+        - -114.38467411111269
+        - 47.07521333305379
+        expansionM: 1000
+      evidence:
+        stories: 1.5 barn (complex of 13)
+        materials: white frame drop siding, green asphalt shingles, Cape Cod shutters/dormers
+        roof: gambrel, 2 cupolas/weathervanes
+        style: CCC Cape Cod 1934
+        features: Feature 3 barn 39x90ft, sliding doors each end, stall windows, scales in front; other 12 complex buildings
+          not modeled
+        quotes:
+        - thirteen white frame buildings constructed by the Civilian Conservation Corps in 1934
+        - The 39x90 barn has a gambrel type roof, allowing for hay storage, with two ventilation cupolas
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002425.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002425.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/80002425
+        cache:
+        - conflation/tierc-t3/cache/80002425-Text.pdf
+        - conflation/tierc-t3/cache/80002425-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/missoula/models-by-gers/c4943112-6d19-4b68-818e-1fd9e6558505.gltf
+        bytes: 55826
+        sha256: 3dc9384712ea140d273a792f3efd9965d37ec7fb27e8f5436758c2fa8b255af8
+        iterations: 3
+        eaveHeightM: 4.3
+        totalHeightM: 10.3
+        script: pipeline/manual/80002425.py
+        review: pipeline/manual-review/80002425-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3
+          features: 3.5
+          materials: 4
+          footprintFit: 3
+        gaps: *id004
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/80002425-render1.png
+        - pipeline/manual-review/80002425-render2.png
+        - pipeline/manual-review/80002425-render3.png
+  unmatched-96000546:
+    gersId: null
+    nrhpRefs:
+    - '96000546'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: nearest are 600m2+ Prairieview/Waterside subdivision
+      polygons, no 5185 Old Marshall Grade address point in 1km envelope. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '96000546'
+    staleHeldReason: null
+    county: Missoula
+    countySlug: missoula
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '96000546'
+        name: Cook Farm
+        category: building
+        address: 5185 Old Marshall Grade Rd.
+        city: Missoula
+        county: Missoula
+        state: Montana
+        lon: -113.93114690499999
+        lat: 46.87740795000008
+        listed: 1996-05-
+        description: null
+        contributingBuildings: 3
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000546.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000546.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96000546
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest c758dd7c/0141884f/45055c6c (105-110m,600-642m2) rejected: OSM subdivision townhouse polygons containing
+          4616-4642 Prairieview Way / Waterside Dr addresses, not farmhouse'
+        - No 5185 Old Marshall Grade Road address point in 1km envelope (phase1b keyword search); no unaddressed brick-house-scale
+          footprint N of subdivision within 450m converges; forcing subdivision polygon would fabricate siting. Held unmatched,
+          no model
+        candidates:
+        - gers: c758dd7c-2631-4715-a4aa-9a6f7381a716
+          distanceM: 105.44
+          areaM2: 617.5
+          widthM: 31.11
+          depthM: 31.64
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897751237@2
+            update_time: '2024-12-08T23:02:03.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.9326755
+                - 46.8773365
+              - - -113.9328893
+                - 46.8772887
+              - - -113.9328514
+                - 46.8772095
+              - - -113.9327939
+                - 46.8772224
+              - - -113.9327875
+                - 46.877209
+              - - -113.9327793
+                - 46.8771918
+              - - -113.932833
+                - 46.8771798
+              - - -113.9327937
+                - 46.8770976
+              - - -113.9327384
+                - 46.87711
+              - - -113.9327283
+                - 46.8770888
+              - - -113.932716
+                - 46.8770632
+              - - -113.9325665
+                - 46.8770967
+              - - -113.9325707
+                - 46.8771053
+              - - -113.9324782
+                - 46.8771261
+              - - -113.932483
+                - 46.8771361
+              - - -113.9324728
+                - 46.8771384
+              - - -113.9324979
+                - 46.8771903
+              - - -113.9325046
+                - 46.8771888
+              - - -113.9325106
+                - 46.8772012
+              - - -113.932535
+                - 46.8771957
+              - - -113.9325678
+                - 46.8772631
+              - - -113.9325425
+                - 46.8772689
+              - - -113.9325471
+                - 46.8772785
+              - - -113.9325373
+                - 46.8772807
+              - - -113.9325689
+                - 46.8773458
+              - - -113.9325798
+                - 46.8773433
+              - - -113.9325837
+                - 46.8773513
+              - - -113.932673
+                - 46.8773312
+              - - -113.9326755
+                - 46.8773365
+          nearAddresses:
+          - number: '4626'
+            street: Prairieview Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93267137199996
+            - 46.87712545200003
+          - number: '4632'
+            street: Prairieview Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93273569299998
+            - 46.87725411300005
+          - number: '4638'
+            street: Prairieview Way
+            distToFootprintM: 7.0
+            inside: false
+            lonlat:
+            - -113.93279275899994
+            - 46.87737615200007
+          - number: '4620'
+            street: Prairieview Way
+            distToFootprintM: 9.3
+            inside: false
+            lonlat:
+            - -113.93263696499997
+            - 46.87699332900007
+          - number: '4642'
+            street: Prairieview Way
+            distToFootprintM: 15.6
+            inside: false
+            lonlat:
+            - -113.93281341099998
+            - 46.877453038000056
+          - number: '4616'
+            street: Prairieview Way
+            distToFootprintM: 24.8
+            inside: false
+            lonlat:
+            - -113.93254922999995
+            - 46.876865577000046
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 0141884f-e73a-4ee4-9fcf-46b63afb0267
+          distanceM: 105.98
+          areaM2: 599.2
+          widthM: 31.77
+          depthM: 31.77
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1341101538@1
+            update_time: '2024-12-08T23:02:03.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.9325622
+                - 46.8770704
+              - - -113.9327621
+                - 46.8770147
+              - - -113.9327208
+                - 46.8769454
+              - - -113.9326778
+                - 46.8769574
+              - - -113.9326695
+                - 46.8769434
+              - - -113.9326574
+                - 46.8769232
+              - - -113.9327064
+                - 46.8769096
+              - - -113.9326633
+                - 46.8768373
+              - - -113.9326147
+                - 46.8768509
+              - - -113.9326031
+                - 46.8768315
+              - - -113.9325848
+                - 46.8768009
+              - - -113.9323425
+                - 46.8768684
+              - - -113.9323486
+                - 46.8768787
+              - - -113.9323379
+                - 46.8768816
+              - - -113.9323724
+                - 46.8769394
+              - - -113.9323821
+                - 46.8769367
+              - - -113.9323883
+                - 46.8769472
+              - - -113.9324116
+                - 46.8769407
+              - - -113.9324521
+                - 46.8770088
+              - - -113.9324285
+                - 46.8770153
+              - - -113.932434
+                - 46.8770245
+              - - -113.9324219
+                - 46.8770278
+              - - -113.9324546
+                - 46.8770828
+              - - -113.9324653
+                - 46.8770798
+              - - -113.9324712
+                - 46.8770897
+              - - -113.9325591
+                - 46.8770652
+              - - -113.9325622
+                - 46.8770704
+          nearAddresses:
+          - number: '4620'
+            street: Prairieview Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93263696499997
+            - 46.87699332900007
+          - number: '4616'
+            street: Prairieview Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93254922999995
+            - 46.876865577000046
+          - number: '4626'
+            street: Prairieview Way
+            distToFootprintM: 8.8
+            inside: false
+            lonlat:
+            - -113.93267137199996
+            - 46.87712545200003
+          - number: '4632'
+            street: Prairieview Way
+            distToFootprintM: 23.9
+            inside: false
+            lonlat:
+            - -113.93273569299998
+            - 46.87725411300005
+          - number: '993'
+            street: Speedway Avenue
+            distToFootprintM: 29.1
+            inside: false
+            lonlat:
+            - -113.93313164499995
+            - 46.87708044200008
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 45055c6c-c20a-405e-b5bf-fb5835ccfc8d
+          distanceM: 109.97
+          areaM2: 642.2
+          widthM: 31.74
+          depthM: 31.91
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897751236@2
+            update_time: '2024-12-09T15:12:53.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.932772
+                - 46.8775951
+              - - -113.9330127
+                - 46.8775357
+              - - -113.9329642
+                - 46.8774438
+              - - -113.9329488
+                - 46.8774476
+              - - -113.932931
+                - 46.877452
+              - - -113.9329097
+                - 46.8774117
+              - - -113.9329427
+                - 46.8774035
+              - - -113.9328994
+                - 46.8773217
+              - - -113.932893
+                - 46.8773095
+              - - -113.9326603
+                - 46.877367
+              - - -113.9326666
+                - 46.877379
+              - - -113.9325953
+                - 46.8773966
+              - - -113.9326001
+                - 46.8774057
+              - - -113.9325892
+                - 46.8774084
+              - - -113.9326203
+                - 46.8774672
+              - - -113.9326274
+                - 46.8774655
+              - - -113.9326346
+                - 46.8774792
+              - - -113.9326565
+                - 46.8774737
+              - - -113.9326774
+                - 46.8775131
+              - - -113.9326525
+                - 46.8775193
+              - - -113.9326582
+                - 46.8775301
+              - - -113.9326493
+                - 46.8775323
+              - - -113.9326818
+                - 46.8775935
+              - - -113.9326918
+                - 46.8775911
+              - - -113.9326975
+                - 46.8776017
+              - - -113.9327665
+                - 46.8775847
+              - - -113.932772
+                - 46.8775951
+          nearAddresses:
+          - number: '4642'
+            street: Prairieview Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93281341099998
+            - 46.877453038000056
+          - number: '4638'
+            street: Prairieview Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93279275899994
+            - 46.87737615200007
+          - number: '1066'
+            street: Waterside Drive
+            distToFootprintM: 7.9
+            inside: false
+            lonlat:
+            - -113.93294901699994
+            - 46.877626672000076
+          - number: '4632'
+            street: Prairieview Way
+            distToFootprintM: 9.9
+            inside: false
+            lonlat:
+            - -113.93273569299998
+            - 46.87725411300005
+          - number: '1074'
+            street: Waterside Drive
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -113.93298006899994
+            - 46.87774732100007
+          - number: '4626'
+            street: Prairieview Way
+            distToFootprintM: 25.0
+            inside: false
+            lonlat:
+            - -113.93267137199996
+            - 46.87712545200003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 634f25a0-65b9-420b-86e0-5cfbd5655780
+          distanceM: 123.67
+          areaM2: 394.6
+          widthM: 31.37
+          depthM: 19.37
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897753228@5
+            update_time: '2024-09-06T17:16:31.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.9295212
+                - 46.8779582
+              - - -113.9296541
+                - 46.8779292
+              - - -113.9296145
+                - 46.8778444
+              - - -113.9296457
+                - 46.8778376
+              - - -113.9296226
+                - 46.8777881
+              - - -113.9292392
+                - 46.8778717
+              - - -113.9292728
+                - 46.8779436
+              - - -113.9292894
+                - 46.87794
+              - - -113.9293037
+                - 46.8779706
+              - - -113.9294947
+                - 46.8779341
+              - - -113.9295073
+                - 46.8779612
+              - - -113.9295212
+                - 46.8779582
+          nearAddresses:
+          - number: '1003'
+            street: Anglers Bend Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.92938366499999
+            - 46.87790661500003
+          - number: '997'
+            street: Anglers Bend Way
+            distToFootprintM: 15.3
+            inside: false
+            lonlat:
+            - -113.92921015399997
+            - 46.87773317800003
+          - number: '1009'
+            street: Anglers Bend Way
+            distToFootprintM: 16.0
+            inside: false
+            lonlat:
+            - -113.92943598599999
+            - 46.878096525000046
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: b9dc758c-380e-4759-8a39-ca0b52e176b9
+          distanceM: 124.12
+          areaM2: 612.4
+          widthM: 31.47
+          depthM: 31.61
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897751235@2
+            update_time: '2024-12-09T15:12:53.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.9329428
+                - 46.877846
+              - - -113.933156
+                - 46.8777942
+              - - -113.9331147
+                - 46.8777147
+              - - -113.9330568
+                - 46.8777287
+              - - -113.9330525
+                - 46.8777205
+              - - -113.9330413
+                - 46.8776991
+              - - -113.9330958
+                - 46.8776858
+              - - -113.9330543
+                - 46.8776061
+              - - -113.9329992
+                - 46.8776195
+              - - -113.9329938
+                - 46.8776091
+              - - -113.9329754
+                - 46.8775737
+              - - -113.9328245
+                - 46.8776104
+              - - -113.932829
+                - 46.877619
+              - - -113.9327412
+                - 46.8776404
+              - - -113.9327461
+                - 46.8776499
+              - - -113.9327352
+                - 46.8776526
+              - - -113.932763
+                - 46.8777058
+              - - -113.9327711
+                - 46.8777038
+              - - -113.9327763
+                - 46.8777137
+              - - -113.9327971
+                - 46.8777086
+              - - -113.932833
+                - 46.877777
+              - - -113.9328078
+                - 46.8777832
+              - - -113.9328137
+                - 46.8777944
+              - - -113.9328063
+                - 46.8777962
+              - - -113.9328368
+                - 46.8778544
+              - - -113.9328479
+                - 46.8778517
+              - - -113.9328529
+                - 46.8778613
+              - - -113.9329398
+                - 46.8778402
+              - - -113.9329428
+                - 46.877846
+          nearAddresses:
+          - number: '1066'
+            street: Waterside Drive
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93294901699994
+            - 46.877626672000076
+          - number: '1074'
+            street: Waterside Drive
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.93298006899994
+            - 46.87774732100007
+          - number: 1078 U
+            street: Waterside Drive
+            distToFootprintM: 3.4
+            inside: false
+            lonlat:
+            - -113.93316961899995
+            - 46.87782375300003
+          - number: '1094'
+            street: Waterside Drive
+            distToFootprintM: 13.1
+            inside: false
+            lonlat:
+            - -113.93317142599994
+            - 46.87791509500005
+          - number: '4642'
+            street: Prairieview Way
+            distToFootprintM: 16.8
+            inside: false
+            lonlat:
+            - -113.93281341099998
+            - 46.877453038000056
+          - number: '4638'
+            street: Prairieview Way
+            distToFootprintM: 25.4
+            inside: false
+            lonlat:
+            - -113.93279275899994
+            - 46.87737615200007
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -113.94474519202285
+        - 46.86808425481183
+        - -113.91755298300819
+        - 46.88673033816306
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: brick residence, stone foundation, cedar shingle
+        roof: front gable + hipped wing/porch
+        style: Folk Victorian gable-and-wing
+        features: 5185 Old Marshall Grade Rd, brick house + tool shed 40x16 + garage 18x12 + granary 32x16, subdivision S
+          in 1996
+        quotes:
+        - irregular-shaped, one and one-half story, folk Victorian, gable-and-wing, brick residence
+        - used to be farm acreage is subdivided into residential lots
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000546.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000546.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/96000546
+        cache:
+        - conflation/tierc-t3/cache/96000546-Text.pdf
+        - conflation/tierc-t3/cache/96000546-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/96000546-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; verify extant/demolished and parcel address in field/OSM before GERS assignment
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
+  unmatched-80002426:
+    gersId: null
+    nrhpRefs:
+    - '80002426'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: candidates are 247-417m2 Tipperary Way subdivision
+      houses vs ~110m2 T-plan brick farmhouse. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '80002426'
+    staleHeldReason: null
+    county: Missoula
+    countySlug: missoula
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '80002426'
+        name: Flynn Farm
+        category: building
+        address: W of Missoula on Mullan Rd.
+        city: Missoula
+        county: Missoula
+        state: Montana
+        lon: -114.06595053099994
+        lat: 46.89177339500003
+        listed: 1980-03-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002426.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002426.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002426
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 19.1
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest 41782962 (46m,279m2, contains 2215 Tipperary Way) and 748bfbb1 (66m,417m2,2201 Tipperary) rejected: subdivision
+          houses 2.5-4x T-plan farmhouse area, addressed Tipperary Way'
+        - 0936995a (81m,267m2 unaddressed) and small 135464ae/96237e3e sheds rejected scale/shape; Mullan Road addresses 385m+
+          S in envelope, none converges with farmhouse. Held unmatched, no model
+        candidates:
+        - gers: 41782962-7f04-4a92-bbc6-e043cb76ece8
+          distanceM: 45.5
+          areaM2: 278.6
+          widthM: 20.53
+          depthM: 26.94
+          height: 5.395625591278076
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w844417427@1
+            update_time: '2020-09-04T23:05:33.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.065237
+                - 46.892032
+              - - -114.065359
+                - 46.891828
+              - - -114.06522
+                - 46.89179
+              - - -114.065099
+                - 46.891994
+              - - -114.065237
+                - 46.892032
+          nearAddresses:
+          - number: '2215'
+            street: Tipperary Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.06525720399998
+            - 46.89187803600004
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 748bfbb1-c39f-4e1f-b2b7-74b0673e3c32
+          distanceM: 65.81
+          areaM2: 417.4
+          widthM: 16.75
+          depthM: 31.03
+          height: 5.139573097229004
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w844417422@1
+            update_time: '2020-09-04T23:05:33.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.065167
+                - 46.891525
+              - - -114.065173
+                - 46.891314
+              - - -114.065076
+                - 46.891313
+              - - -114.065078
+                - 46.891253
+              - - -114.064971
+                - 46.891251
+              - - -114.064965
+                - 46.891523
+              - - -114.065167
+                - 46.891525
+          nearAddresses:
+          - number: '2201'
+            street: Tipperary Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.06504858999995
+            - 46.89138141500007
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 0936995a-32ee-4a1a-9eaa-b753eec4de23
+          distanceM: 80.73
+          areaM2: 267.1
+          widthM: 19.87
+          depthM: 19.99
+          height: 5.154047012329102
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w844417425@1
+            update_time: '2020-09-04T23:05:33.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0655277
+                - 46.8910697
+              - - -114.0656969
+                - 46.8910685
+              - - -114.0656963
+                - 46.891026
+              - - -114.0656345
+                - 46.8910264
+              - - -114.0656329
+                - 46.8909188
+              - - -114.0654885
+                - 46.8909198
+              - - -114.0654894
+                - 46.8909802
+              - - -114.0654378
+                - 46.8909806
+              - - -114.0654396
+                - 46.8910993
+              - - -114.0655282
+                - 46.8910986
+              - - -114.0655277
+                - 46.8910697
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 8c6c0d31-d577-4a36-9a63-bd807c48de87
+          distanceM: 105.55
+          areaM2: 299.0
+          widthM: 16.28
+          depthM: 23.75
+          height: 4.502486228942871
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w844417423@1
+            update_time: '2020-09-04T23:05:33.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.065069
+                - 46.890832
+              - - -114.064913
+                - 46.890831
+              - - -114.064909
+                - 46.891041
+              - - -114.065016
+                - 46.891042
+              - - -114.065017
+                - 46.891015
+              - - -114.065116
+                - 46.891016
+              - - -114.065117
+                - 46.890941
+              - - -114.065067
+                - 46.89094
+              - - -114.065069
+                - 46.890832
+          nearAddresses:
+          - number: '2193'
+            street: Tipperary Way
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.06497681999997
+            - 46.890936597000064
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 135464ae-9d93-47f4-b42f-9644152f7cd2
+          distanceM: 116.13
+          areaM2: 68.5
+          widthM: 8.87
+          depthM: 8.08
+          height: 2.579571008682251
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1486175334@1
+            update_time: '2026-03-06T22:25:12.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0655256
+                - 46.8907522
+              - - -114.0656397
+                - 46.890751
+              - - -114.065638
+                - 46.8906802
+              - - -114.0655239
+                - 46.8906814
+              - - -114.0655256
+                - 46.8907522
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -114.07957346270094
+        - 46.88243532202112
+        - -114.05233196552757
+        - 46.90111017004722
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: red brick 14in cavity walls, native stone foundation
+        roof: steep gable wood shingle, 3 brick chimneys
+        style: 1883 farmhouse T-plan
+        features: head 18x33ft + leg 31x18.5ft (~110m2), bay window, wood porch 7x32ft, pediment window heads
+        quotes:
+        - sturdy red brick house that he built in 1883
+        - basic plan of the building is a T-shape
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002426.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002426.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/80002426
+        cache:
+        - conflation/tierc-t3/cache/80002426-Text.pdf
+        - conflation/tierc-t3/cache/80002426-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/80002426-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; verify extant/demolished (subdivision over farm) in field/OSM
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
+  unmatched-100002041:
+    gersId: null
+    nrhpRefs:
+    - '100002041'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: nearest 4c7ce58e 155m addressed 3073 Double Arrow
+      Lookout Road, lookout cab/tower absent. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '100002041'
+    staleHeldReason: null
+    county: Missoula
+    countySlug: missoula
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '100002041'
+        name: Double Arrow Lookout
+        category: building
+        address: Approx. 3 mi. SW of Seeley Lake, Lolo National Forest
+        city: Seeley Lake
+        county: Missoula
+        state: Montana
+        lon: -113.53116999999997
+        lat: 47.164806000000056
+        listed: 2018-01-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002041.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002041.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100002041
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest 4c7ce58e (155m,39m2,7.8x4.9m, 3073/3071 Double Arrow Lookout Road at edge) rejected: addressed roadside
+          building NW, 2x cab area, not 14x14ft cab/tower at NRHP point'
+        - 72b1869b (294m,40m2) and Moss Rock houses 415m+ rejected; lookout tower has no footprint in latest Overture. Held
+          unmatched, no model. Photos PDF is placeholder PNG; photos embedded in Text PDF viewed
+        candidates:
+        - gers: 4c7ce58e-581f-4112-958f-8baffb4452a2
+          distanceM: 155.26
+          areaM2: 38.9
+          widthM: 5.18
+          depthM: 8.05
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.53265
+                - 47.165771
+              - - -113.53265
+                - 47.165842
+              - - -113.532715
+                - 47.165842
+              - - -113.532715
+                - 47.165771
+              - - -113.53265
+                - 47.165771
+          nearAddresses:
+          - number: '3073'
+            street: Double Arrow Lookout Road
+            distToFootprintM: 0.1
+            inside: false
+            lonlat:
+            - -113.53268278999997
+            - 47.16577017900005
+          - number: '3071'
+            street: Double Arrow Lookout Road
+            distToFootprintM: 12.9
+            inside: false
+            lonlat:
+            - -113.53250725099997
+            - 47.16590576800007
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 72b1869b-9f83-4525-813e-af0b0672e6e7
+          distanceM: 293.73
+          areaM2: 40.4
+          widthM: 8.69
+          depthM: 6.66
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.534595
+                - 47.166207
+              - - -113.534607
+                - 47.166161
+              - - -113.534506
+                - 47.166149
+              - - -113.534494
+                - 47.166195
+              - - -113.534595
+                - 47.166207
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: cae15a9b-012e-4fa2-abab-7d0bbd713eba
+          distanceM: 414.76
+          areaM2: 198.9
+          widthM: 13.26
+          depthM: 24.31
+          height: 5.26944637298584
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.5259185
+                - 47.1658497
+              - - -113.525881
+                - 47.1658542
+              - - -113.5258526
+                - 47.1657445
+              - - -113.52576
+                - 47.1657555
+              - - -113.525787
+                - 47.1658599
+              - - -113.5257885
+                - 47.1658597
+              - - -113.5258155
+                - 47.1659641
+              - - -113.5259441
+                - 47.1659487
+              - - -113.5259185
+                - 47.1658497
+          nearAddresses:
+          - number: '505'
+            street: Moss Rock
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.52580926699994
+            - 47.165814296000065
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 900e349b-50af-450a-83c4-fdbccf8fd142
+          distanceM: 423.86
+          areaM2: 207.9
+          widthM: 20.33
+          depthM: 17.46
+          height: 3.188230514526367
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.5284011
+                - 47.1681178
+              - - -113.5281881
+                - 47.1680676
+              - - -113.5281353
+                - 47.1681709
+              - - -113.5283483
+                - 47.1682212
+              - - -113.5284011
+                - 47.1681178
+          nearAddresses:
+          - number: '275'
+            street: Moss Rock
+            distToFootprintM: 28.1
+            inside: false
+            lonlat:
+            - -113.52864853499995
+            - 47.168370012000025
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: aeabaa13-cb18-469e-b71d-669539d02532
+          distanceM: 426.64
+          areaM2: 392.3
+          widthM: 29.83
+          depthM: 25.03
+          height: 5.538138389587402
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.528784
+                - 47.1682813
+              - - -113.528676
+                - 47.1682479
+              - - -113.5286416
+                - 47.1682993
+              - - -113.5284851
+                - 47.1682509
+              - - -113.5284513
+                - 47.1683016
+              - - -113.5284957
+                - 47.1683153
+              - - -113.5284654
+                - 47.1683607
+              - - -113.5286699
+                - 47.1684239
+              - - -113.5286654
+                - 47.1684306
+              - - -113.5287907
+                - 47.1684694
+              - - -113.5288488
+                - 47.1683826
+              - - -113.528739
+                - 47.1683486
+              - - -113.528784
+                - 47.1682813
+          nearAddresses:
+          - number: '275'
+            street: Moss Rock
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.52864853499995
+            - 47.168370012000025
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -113.54478071620453
+        - 47.15552419479105
+        - -113.5175637225197
+        - 47.174086455032366
+        expansionM: 1000
+      evidence:
+        stories: cab on 20ft tower
+        materials: wood frame drop siding, glass ribbon, log tower concrete footings
+        roof: pyramidal cedar shingle
+        style: 1931 L-4 lookout 14x14ft
+        features: 5 nine-light windows/wall (4+door E), catwalk, log stair SW, pit toilet 110ft SE noncontributing
+        quotes:
+        - 14 ft. by 14 ft. wood frame building with a pyramidal roof built atop a 20 foot-high, log tower
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002041.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002041.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/100002041
+        cache:
+        - conflation/tierc-t3/cache/100002041-Text.pdf
+        - conflation/tierc-t3/cache/100002041-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/100002041-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs OSM tower footprint added before GERS assignment
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurn:
   missoulaSingles2026-12-28:
@@ -21943,5 +23467,16 @@ pipelineChurn:
     crs: WGS84; metric EPSG:32612
     phase1: conflation/missoula-singles-churn/phase1.json
     envelopes:
-      '11000701': *id004
-      '86000584': *id005
+      '11000701': *id005
+      '86000584': *id006
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '80002425'
+  - '96000546'
+  - '80002426'
+  - '100002041'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json

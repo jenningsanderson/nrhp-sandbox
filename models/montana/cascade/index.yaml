@@ -3,9 +3,9 @@ state: montana
 county: Cascade
 countySlug: cascade
 counts:
-  entries: 21
+  entries: 22
   finished: 21
-  held: 0
+  held: 1
   queued: 0
   publishableRefs: 21
 models:
@@ -7501,6 +7501,276 @@ models:
         - pipeline/manual-review/80002400-render1.png
         - pipeline/manual-review/80002400-render2.png
         - pipeline/manual-review/80002400-render3.png
+  unmatched-84002452:
+    gersId: null
+    nrhpRefs:
+    - '84002452'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: place point 39m from NRHP point with no footprint,
+      nearest buildings 211m+ NE ranch cluster. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '84002452'
+    staleHeldReason: null
+    county: Cascade
+    countySlug: cascade
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '84002452'
+        name: St. Peter's Mission Church and Cemetery
+        category: building
+        address: W of Cascade
+        city: Cascade
+        county: Cascade
+        state: Montana
+        lon: -111.92145846199998
+        lat: 47.30044116000005
+        listed: 1984-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002452.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002452.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/84002452
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'St Peter''s Mission place point 39m from NRHP point but no church footprint there; nearest 98a8f48f (211m,203m2)
+          / 41b9afed (223m,74m2,10.8x6.9m) NE ranch cluster rejected: 180m+ from place point, opera house/ranch buildings
+          zone, forcing would fabricate siting'
+        - d3bd57a6/39a03691 N ruins/ranch and Mission Road addressed buildings rejected. Held unmatched, no model
+        candidates:
+        - gers: 98a8f48f-dcf6-4a6b-b88d-001f6e2710c7
+          distanceM: 211.39
+          areaM2: 202.9
+          widthM: 22.45
+          depthM: 19.05
+          height: 4.0
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w558312630@2
+            update_time: '2022-07-20T18:01:32.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.9190739
+                - 47.3016859
+              - - -111.9192731
+                - 47.3017918
+              - - -111.9193713
+                - 47.3017068
+              - - -111.9192682
+                - 47.301652
+              - - -111.9192445
+                - 47.3016725
+              - - -111.9191483
+                - 47.3016214
+              - - -111.9190739
+                - 47.3016859
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 41b9afed-bbdd-4e2d-8cea-f5d69ba8eb14
+          distanceM: 222.57
+          areaM2: 74.4
+          widthM: 12.77
+          depthM: 11.96
+          height: 4.0
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w558312631@2
+            update_time: '2022-07-20T18:01:32.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.9188124
+                - 47.3015168
+              - - -111.9189276
+                - 47.3015737
+              - - -111.9189815
+                - 47.3015235
+              - - -111.9188662
+                - 47.3014666
+              - - -111.9188124
+                - 47.3015168
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: d3bd57a6-951f-484d-9bfb-39f2a91e5c6e
+          distanceM: 273.3
+          areaM2: 287.5
+          widthM: 30.83
+          depthM: 27.05
+          height: 4.0
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1080093524@1
+            update_time: '2022-07-20T18:01:32.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.9219428
+                - 47.3030954
+              - - -111.9222498
+                - 47.3028955
+              - - -111.9221854
+                - 47.30285
+              - - -111.9219924
+                - 47.3029757
+              - - -111.9219182
+                - 47.3029233
+              - - -111.9218433
+                - 47.3029722
+              - - -111.9219205
+                - 47.3030267
+              - - -111.9218815
+                - 47.3030521
+              - - -111.9219428
+                - 47.3030954
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 39a03691-1fc6-49ec-9b4e-ebbf35e93ac0
+          distanceM: 314.72
+          areaM2: 194.2
+          widthM: 23.52
+          depthM: 21.48
+          height: 4.0
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1080093525@1
+            update_time: '2022-07-20T18:01:32.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.9209967
+                - 47.3034075
+              - - -111.9210893
+                - 47.3034641
+              - - -111.921306
+                - 47.303301
+              - - -111.9212544
+                - 47.3032695
+              - - -111.9211783
+                - 47.3033268
+              - - -111.9211372
+                - 47.3033017
+              - - -111.9209967
+                - 47.3034075
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 62243a75-691a-428c-b197-73621b558548
+          distanceM: 348.87
+          areaM2: 116.6
+          widthM: 15.67
+          depthM: 16.14
+          height: 4.0
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w558312626@2
+            update_time: '2022-07-20T18:01:32.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.9168414
+                - 47.30126
+              - - -111.9169672
+                - 47.3011618
+              - - -111.9168866
+                - 47.3011144
+              - - -111.9167608
+                - 47.3012125
+              - - -111.9168414
+                - 47.30126
+          nearAddresses:
+          - number: '792'
+            street: Mission Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -111.91683898599996
+            - 47.301225602000045
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.9348431304634
+        - 47.29133694946124
+        - -111.90807827993582
+        - 47.30954389635542
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: hand-hewn log half-dovetail, clapboard front/steeple, painted white
+        roof: gable log purlins exposed rafter ends, bell tower pyramidal+cross
+        style: 1875 mission log church
+        features: addition nearly doubled size, 2 6/6 windows N+S, east bell tower/vestibule, cemetery 0.25mi W discontiguous
+        quotes:
+        - one story, rectangular, hand-hewn log structure
+        - free-standing bell tower was attached to the front (east) of the church
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002452.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002452.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/84002452
+        cache:
+        - conflation/tierc-t3/cache/84002452-Text.pdf
+        - conflation/tierc-t3/cache/84002452-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/84002452-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs OSM church footprint at place point
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCBatchC:
   date: '2026-12-28'
@@ -7509,3 +7779,11 @@ pipelineChurnTierCBatchC:
   expansionM: 1000
   crs: WGS84; metric EPSG:32612
   phase1: conflation/montana-tierc-batchc/phase1.json
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '84002452'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json
