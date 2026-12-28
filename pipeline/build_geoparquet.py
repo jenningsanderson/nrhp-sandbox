@@ -5,6 +5,11 @@ Protocol: pipeline/PUBLISHING.md. Source of truth stays county index.yaml +
 models-by-gers/<GERS>.gltf files; parquet is a generated distribution artifact.
 Geometry = 3D envelope: footprint Polygon Z (every vertex z = total height,
 min_z=0) + bbox covering struct + height_m/min_z/max_z columns.
+lon/lat = MODEL ANCHOR (county index web lon/lat: the footprint centroid the
+bespoke sculpt was rooted at), never the centroid of a fallback NRHP
+circumscribed polygon -- that shifted e.g. Montana Capitol 177 m and
+Pittock Mansion ~1 km (2026-12-28). Without a cached footprint, geometry
+falls back to a Point at the anchor, not the NRHP polygon.
 Model blob = raw glTF bytes, sha256-verified against index.
 PUBLISHED parquet contains ONLY hand-built models: status=finished,
 publishable=true, manual=true. Held/queued/unmatched are excluded
@@ -80,7 +85,10 @@ def main():
                     height = meta[_k].get("totalHeightM")
             lon = web.get("lon") or (nrhp.get("point") or [None, None])[0]
             lat = web.get("lat") or (nrhp.get("point") or [None, None])[1]
-            # geometry: footprint Polygon Z envelope, else NRHP polygon, else point
+            # geometry: footprint Polygon Z envelope, else Point at model
+            # anchor. NEVER the NRHP circumscribed polygon: its centroid is
+            # the grounds/district centre, not the building, and using it
+            # as lon/lat misplaced models by up to ~1 km.
             geom = None; geom_source = None
             b = footprints.get(gers)
             if b:
@@ -88,13 +96,8 @@ def main():
                 geom_source = "overture-footprint"
                 if height is None:
                     height = b.get("height")
-            elif nrhp.get("polygon"):
-                try:
-                    geom = shape(nrhp["polygon"]); geom_source = "nrhp-polygon"
-                except Exception:
-                    geom = None
             if geom is None and lon is not None:
-                geom = Point(lon, lat); geom_source = "nrhp-point"; stats["point_geom"] += 1
+                geom = Point(lon, lat); geom_source = "anchor-point"; stats["point_geom"] += 1
             if geom is None:
                 stats["no_footprint"] += 1
                 continue
@@ -126,7 +129,12 @@ def main():
             prov = meta.get("provenance") or {}
             materials = web.get("materials") or prov.get("materials") or meta.get("materials") or {}
             match = meta.get("match") or {}
-            cx, cy = geom.centroid.x, geom.centroid.y
+            # Model anchor: index web lon/lat (sculpt origin). Only fall
+            # back to footprint centroid when the index has no anchor.
+            if lon is not None and lat is not None:
+                cx, cy = float(lon), float(lat)
+            else:
+                cx, cy = geom.centroid.x, geom.centroid.y
             hx = int((cx + 180) / 360 * 65535); hy = int((cy + 90) / 180 * 65535)
             rows.append({
                 "_hilbert": hilbert(hx, hy),
