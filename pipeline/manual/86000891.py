@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+# 86000891 Southern Hotel Joliet MANUAL TierC t4. Text+photos read/viewed: 2st common-bond brick, sandstone ashlar foundation, flat roof decorated cornice, facade symmetrical centered door+porch redwood posts flat hip porch roof, 2nd door to porch flanked tall 1/1, sidewalls row of 10 segmental-arch 1/1, concrete stucco garage addition end. Match 7866c7ba S of Central/202 S Main assumptive; fbcc Fire Hall claimed rejected, 3eede/dfc6 N-side rejected.
+import sys,math; sys.path.insert(0,'pipeline/manual')
+from _tierc_t4_builder import B,finish,ROOT
+from _big_horn_helpers import band,panels
+REF='86000891';GERS='7866c7ba-23a3-4950-8ed5-3b61450d99da'
+b=B(REF,wall=(0.62,0.36,0.28),roof=(0.35,0.33,0.32),trim=(0.82,0.76,0.66),accent=(0.5,0.3,0.24))
+b.colors['brick']=(0.62,0.36,0.28);b.colors['stone']=(0.66,0.60,0.50)
+b.walls(7.0);band(b,0,0.7,'stone',0.1);band(b,6.55,7.15,'accent',0.16);b.flat_roof(7.0)
+b.porch(1,width_frac=0.8,h=3.1,depth=1.9)
+panels(b,1,3,0.9,2.7,w=1.0,door_at=1);panels(b,1,3,3.9,5.9,w=1.0,door_at=1)
+for e in (0,2):
+ panels(b,e,8,1.0,2.8,w=0.95);panels(b,e,8,4.0,5.9,w=0.95)
+panels(b,3,3,1.0,2.8,w=0.95);panels(b,3,3,4.0,5.9,w=0.95)
+b.box('trim',-16.5,-10.5,5.9,6.5,3.2,0.3,yaw=0.9) # 19SMITH06 panel slab, no lettering
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)

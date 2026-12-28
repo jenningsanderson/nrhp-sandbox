@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+# 81000364 Trident School -- MANUAL Tier C t2, HELD sculpt.
+# Text+photo S: 1-story frame stucco gable, 6 windows S wall, central door E,
+# 1914 addition E end 3 large bays+small window S, centered door E + small enclosed
+# cupola above; double-length rectangular form.
+# Match 9efa0320 nearest (52m, 65.8m2) is only E fragment; d6d00dec 39.8m2 W is
+# second fragment -- ML split of double-length school, neither roots whole form.
+# Judge footprint-fit 2/5 HELD pending footprint merge/redraw. Cement-plant
+# candidates S (380d/d122 >1100m2) rejected oversize/industrial.
+import sys; sys.path.insert(0,'pipeline/manual')
+from _tierc_t2_builder import B,finish,ROOT
+from _big_horn_helpers import band,panels
+REF='81000364'; GERS='9efa0320-f513-4814-a681-ca7fe9061d3c'
+b=B(REF,wall=(0.86,0.82,0.72),roof=(0.40,0.37,0.34),trim=(0.62,0.50,0.38),accent=(0.70,0.62,0.50))
+EAVE=3.7; b.walls(EAVE); band(b,0,0.4,'stone',0.07)
+b.gable_roof(EAVE,5.9)
+panels(b,0,5,1.05,3.0,w=1.15)  # JUDGE r1: denser south bays  # south-east long wall bays (fragment share of 6+3)
+panels(b,1,2,1.0,2.6,w=0.95,door_at=0)  # east door end
+panels(b,2,2,1.15,2.9,w=1.0)
+# small enclosed cupola over east door
+b.box('wall',b.cx+4.4,b.cy+2.6,5.2,6.5,1.15,1.15); b.box('glass',b.cx+4.4,b.cy+2.6,5.75,6.3,1.22,1.22); b.box('roof',b.cx+4.4,b.cy+2.6,6.5,6.85,1.45,1.45)  # JUDGE r1: cupola read as chimney, add glazed band
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=125)

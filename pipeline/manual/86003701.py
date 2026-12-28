@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+# 86003701 Lower Park Creek Patrol Cabin (1925) MANUAL TierC t1. Text+photos: 1-story
+# 24x15ft lap-notched log sapling chinking, 7 purlins, gable extends to front porch,
+# corrugated metal bent around purlin ends, stone foundation, shuttered window.
+# JUDGE r1 (same-agent): see REVIEW; fixes applied below.
+# Match d214497b named Patrol Cabin, only building in 1km, 84.3m.
+import sys; sys.path.insert(0,'pipeline/manual')
+from _tierc_t1_builder import B,finish,ROOT
+from _big_horn_helpers import band,panels
+REF='86003701'; GERS='d214497b-5d24-4035-a8df-ffa94e8c89bb'
+b=B(REF,wall=(0.40,0.31,0.21),roof=(0.58,0.58,0.56),trim=(0.33,0.25,0.17),accent=(0.50,0.40,0.28))
+b.colors['glass']=(0.20,0.26,0.30); b.colors['door']=(0.30,0.21,0.14)
+EAVE=2.6; b.walls(EAVE)
+for h in (0.5,1.0,1.5,2.0): band(b,h,h+0.09,'accent',0.05)
+band(b,0,0.3,'stone',0.08); b.gable_roof(EAVE,4.4)
+b.porch(0,width_frac=0.92,h=2.45,depth=2.4)  # E gable porch, tie beam/posts
+panels(b,0,3,1.0,2.1,w=0.8,door_at=1); panels(b,3,2,1.0,2.1,w=0.85); panels(b,1,1,1.0,2.1,w=0.8)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=130)

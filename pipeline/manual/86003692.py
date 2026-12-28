@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+# 86003692 Lower Logging Lake Snowshoe Cabin (1933, plan G-931) MANUAL TierC t1.
+# Text+photos: 26x12ft saddle-notched log sapling chinking, wood-shingle gable extended
+# full porch 11 purlins/7 supports tie beam, 3 six-light windows, concrete pad.
+# Boathouse (aa3798fd, contributing) adjacent, not modeled. Queue lon -108 = UTM zone
+# mislabel (nomination UTM 12/711080/5402370 is zone-11 easting); corrected point
+# -114.130,48.741: d2339c96 named Patrol Cabin 6.3m, boathouse 18.2m confirms pair.
+import sys; sys.path.insert(0,'pipeline/manual')
+from _tierc_t1_builder import B,finish,ROOT
+from _big_horn_helpers import band,panels
+REF='86003692'; GERS='d2339c96-6ef7-466b-9940-232065a899a0'
+b=B(REF,wall=(0.37,0.28,0.19),roof=(0.44,0.37,0.29),trim=(0.32,0.24,0.16),accent=(0.48,0.38,0.26))
+b.colors['glass']=(0.20,0.26,0.30); b.colors['door']=(0.29,0.20,0.13)
+EAVE=2.6; b.walls(EAVE)
+for h in (0.5,1.0,1.5,2.0): band(b,h,h+0.09,'accent',0.05)
+band(b,0,0.28,'stone',0.08); b.gable_roof(EAVE,4.35)
+b.porch(0,width_frac=0.95,h=2.45,depth=2.6)  # full front porch
+panels(b,0,3,1.0,2.1,w=0.8,door_at=1); panels(b,3,2,1.0,2.1,w=0.8); panels(b,2,1,1.0,2.1,w=0.8)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=130)

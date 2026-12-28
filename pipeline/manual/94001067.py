@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+# 94001067 J.A. Bookman General Store, Main St Ingomar -- MANUAL bespoke, Tier C tranche5 (tier X).
+# Evidence 2026-12-28: nomination text + east-elevation photos viewed. Tall-ceilinged
+# 1-story commercial brick, two 25ft lots (50ft frontage), nearly flat roof low brick
+# parapet stepped sides, east facade two single-bay storefronts symmetrical, recessed
+# center doors, large display windows low sills, transom lites, splayed glazed recess
+# sides, wooden aprons, wide upper brick wall string course + diamond brick accents,
+# polychromatic dark red/brown field light-red accents, red common brick sidewalls,
+# concrete substructure/full basement. Bank (Jersey Lilly) abuts south.
+# Match REASSIGNED b12993ba named 'Jersey Lilly' 95m W of NRHP point: polygon
+# articulates Bookman north block 23.5m deep x14.9m wide (=49ft frontage) + bank
+# south block 8.5m deep x14.6m; model Bookman north block only. Nearest 56b80823
+# (305 First Ave/USPS, claimed by bank 94001069) rejected: east post-office polygon,
+# NOT Main St row -- bank rematch flagged in index/review, not edited here.
+import sys, math
+sys.path.insert(0,'pipeline/manual')
+from _tierc_t5_builder import B, finish, ROOT
+from _big_horn_helpers import band, panels, win
+REF='94001067'; GERS='b12993ba-f23a-4816-a2cb-69ea10e88da4'
+b=B(REF, wall=(0.48,0.26,0.20), roof=(0.35,0.32,0.30), trim=(0.72,0.42,0.32), accent=(0.62,0.36,0.28))
+b.colors['glass']=(0.22,0.30,0.34); b.colors['door']=(0.28,0.20,0.14); b.colors['stone']=(0.60,0.57,0.52)
+# Bookman north block only
+b.pts=[[9.3,2.0],[9.3,16.8],[-14.2,16.9],[-14.3,2.2]]
+b.cx=sum(p[0] for p in b.pts)/4; b.cy=sum(p[1] for p in b.pts)/4
+EAVE=5.55
+b.walls(EAVE,mat='wall')
+band(b,0,0.5,'stone',0.06)
+band(b,4.55,4.8,'trim',0.10)        # string course upper wall
+band(b,5.3,EAVE,'trim',0.14)        # parapet rowlock cap
+b.flat_roof(EAVE)
+# east storefronts (edge0): two bays, recessed doors, display windows, transoms, aprons
+for cy in (5.7,13.1):
+    b.box('door',9.42,cy,0.05,2.9,0.22,1.15)
+    for dy in (-2.15,2.15):
+        win(b,9.42,cy+dy,0.65,3.25,w=2.5,yaw=math.pi/2)
+        b.box('accent',9.40,cy+dy,0.08,0.62,0.16,2.5)   # wooden apron panel
+    b.box('glass',9.42,cy,3.35,4.05,0.18,6.4)           # transom band
+    b.box('trim',9.40,cy,4.05,4.3,0.16,6.6)             # storefront header
+for y in (3.2,6.2,9.4,12.4,15.4):                        # diamond accents row
+    b.box('trim',9.44,y,4.95,5.35,0.14,0.55)
+panels(b,1,3,1.6,3.6,w=1.0)        # north sidewall windows
+panels(b,2,2,1.8,3.6,w=0.9)        # west rear small windows
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=60)  # JUDGE r1: east storefront viewpoint
