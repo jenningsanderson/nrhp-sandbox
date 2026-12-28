@@ -71,23 +71,25 @@ Parquet lives on S3, not git (34 MB rewritten per publish; national ~1 GB).
 Git keeps county indexes, model files, builder, connector, schema, and
 `models/parquet-release.json` (url/version/sha256 of current release).
 
-One-time bucket setup (your credentials, never in chat/files):
-  aws s3api create-bucket --bucket $NRHP_S3_BUCKET --region us-west-2 \
-    --create-bucket-configuration LocationConstraint=us-west-2
-  aws s3api put-bucket-cors --bucket $NRHP_S3_BUCKET --cors-configuration file://pipeline/s3-cors.json
-  # edit REPLACE_BUCKET in pipeline/s3-bucket-policy.json first; also disable Block Public Access for policy
-  aws s3api put-bucket-policy --bucket $NRHP_S3_BUCKET --policy file://pipeline/s3-bucket-policy.json
-  aws s3api put-bucket-versioning --bucket $NRHP_S3_BUCKET --versioning-configuration Status=Enabled
+Bucket: s3://yetigeolabs-usw2/nrhp/ (us-west-2, Jennings, exists 2026-12-28).
+Defaults in publish_s3.py/connector: bucket yetigeolabs-usw2, prefix nrhp,
+public URL https://yetigeolabs-usw2.s3.us-west-2.amazonaws.com/nrhp/latest.parquet
+NOTE 2026-12-28: public HEAD on nrhp/latest.parquet and nrhp/nrhp_buildings.parquet
+returned 403 — file present per Jennings but not public-readable yet. Enable:
+  aws s3api put-bucket-cors --bucket yetigeolabs-usw2 --cors-configuration file://pipeline/s3-cors.json
+  # disable Block Public Access for policy, then:
+  aws s3api put-bucket-policy --bucket yetigeolabs-usw2 --policy file://pipeline/s3-bucket-policy.json
+  aws s3api put-bucket-versioning --bucket yetigeolabs-usw2 --versioning-configuration Status=Enabled
 
 Publish (dry-run default):
-  export NRHP_S3_BUCKET=... AWS_PROFILE=... AWS_REGION=us-west-2
+  export AWS_PROFILE=... AWS_REGION=us-west-2  # bucket/prefix defaulted
   python3 pipeline/build_geoparquet.py
   python3 pipeline/publish_s3.py            # dry-run: keys, version, sha256
   python3 pipeline/publish_s3.py --execute  # upload + verify 206/PAR1, writes models/parquet-release.json
   git add models/parquet-release.json && git commit && git push
 
-Keys: nrhp_buildings/v<date>-<sha8>.parquet (immutable, 1y cache),
-nrhp_buildings/latest.parquet + latest.json (5m cache). Map connector
+Keys: nrhp/v<date>-<sha8>.parquet (immutable, 1y cache),
+nrhp/latest.parquet + latest.json (5m cache). Map connector
 reads latest.json or pins versioned URL from parquet-release.json.
 
 CloudFront (optional, recommended at scale): origin = bucket (OAC or public),

@@ -2,8 +2,8 @@
 """Publish nrhp_buildings.parquet to S3. Dry-run by default; --execute to upload.
 
 Config via environment (no credentials in files/chat):
-  NRHP_S3_BUCKET   required, e.g. nrhp-buildings
-  NRHP_S3_PREFIX   default nrhp_buildings
+  NRHP_S3_BUCKET   default yetigeolabs-usw2 (Jennings bucket, us-west-2)
+  NRHP_S3_PREFIX   default nrhp
   NRHP_PUBLIC_BASE optional CDN/base URL, e.g. https://d123.cloudfront.net
                    default https://<bucket>.s3.<region>.amazonaws.com
   AWS_PROFILE      your profile; AWS_REGION / AWS_DEFAULT_REGION default us-west-2
@@ -32,10 +32,8 @@ def main():
     ap.add_argument("--execute", action="store_true", help="actually upload (default dry-run)")
     ap.add_argument("--parquet", default=str(PARQUET))
     args = ap.parse_args()
-    bucket = os.environ.get("NRHP_S3_BUCKET")
-    if not bucket:
-        sys.exit("Set NRHP_S3_BUCKET (and AWS_PROFILE). Dry-run still needs bucket name for keys/URLs.")
-    prefix = os.environ.get("NRHP_S3_PREFIX", "nrhp_buildings").strip("/")
+    bucket = os.environ.get("NRHP_S3_BUCKET", "yetigeolabs-usw2")
+    prefix = os.environ.get("NRHP_S3_PREFIX", "nrhp").strip("/")
     region = os.environ.get("AWS_REGION") or os.environ.get("AWS_DEFAULT_REGION") or "us-west-2"
     base = (os.environ.get("NRHP_PUBLIC_BASE") or f"https://{bucket}.s3.{region}.amazonaws.com").rstrip("/")
     p = pathlib.Path(args.parquet)
