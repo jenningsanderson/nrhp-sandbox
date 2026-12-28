@@ -1,0 +1,39 @@
+# Jennings lands this: copy to .github/workflows/publish-parquet-s3.yaml
+# (Muse GitHub App has no Workflows permission.)
+# Builds manual-only GeoParquet and publishes to S3 whenever models/ changes.
+name: publish-parquet-s3
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'models/**'
+      - 'pipeline/build_geoparquet.py'
+      - 'pipeline/publish_s3.py'
+      - '.github/workflows/publish-parquet-s3.yaml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write   # AWS OIDC, no long-lived keys
+concurrency:
+  group: publish-parquet-s3
+  cancel-in-progress: false
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pyyaml shapely pyarrow boto3
+      - name: Build manual-only GeoParquet
+        run: python3 pipeline/build_geoparquet.py
+      - name: Configure AWS (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: us-west-2
+      - name: Publish to S3
+        env:
+          NRHP_S3_BUCKET: yetigeolabs-nrhp-usw2
+          NRHP_S3_PREFIX: ''
+        run: python3 pipeline/publish_s3.py --execute
