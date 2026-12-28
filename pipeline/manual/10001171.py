@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+# 10001171 Jacobberger, Joseph, Country House, Portland -- MANUAL bespoke, tranche 15.
+# Evidence read/viewed: 3st English Arts&Crafts L-plan wood shingle, south main facade 3 intersecting gables, stone foundation/pillars, cantilevered gable casements; EMBEDDED nomination photos in Text PDF viewed (Photos PDF not digitized).
+# Footprint-rooted on Overture GERS 1f0ff02f-68a0-4917-a03e-ec5ca70c16d9 (queue area 167 m2, height 8.8, floors 3, score 78.5).
+import sys,math; sys.path.insert(0,'pipeline/manual')
+from _oregon_builder import B
+from _t10_helpers import *
+from _oregon_tranche1_helpers import band
+from _oregon_finish import finish
+REF='10001171'; AZ=180; EAVE=8.0; TOTAL=11.0; FLOORS=3
+b=B(REF,wall=(0.74, 0.72, 0.66),roof=(0.42, 0.42, 0.4),trim=(0.6, 0.55, 0.48),accent=(0.35, 0.32, 0.28))
+FRONT=front_edge(b,AZ)
+# longest edge facing within 60deg of AZ (segmented facade fix)
+cands=[]
+for i,(a,c) in enumerate(b.edges()):
+ L=math.hypot(c[0]-a[0],c[1]-a[1]); n,_=b.outward(a,c); eaz=math.degrees(math.atan2(n[0],n[1]))%360
+ d=min(abs(eaz-AZ),360-abs(eaz-AZ))
+ if d<60 and L>2.5: cands.append((L,i))
+if cands: FRONT=max(cands)[1]
+a,c=b.edges()[FRONT]; NORM,_=b.outward(a,c); _L=math.hypot(c[0]-a[0],c[1]-a[1]); EDGE_DIR=[(c[0]-a[0])/_L,(c[1]-a[1])/_L]
+b.walls(EAVE)
+band(b,0,0.45,'stone',0.1)
+b.gable_roof(EAVE,TOTAL,axis=EDGE_DIR)
+openings(b,FRONT,FLOORS,EAVE,spacing=3.0,w=1.2,arch=False,storefront=False,win_h=1.6)
+band(b,0,1.6,'stone',0.14)
+bay_front(b,FRONT,2,EAVE,0.5,3.4)
+dormers_front(b,FRONT,3,EAVE,TOTAL)
+chimneys(b,2,TOTAL)
+# independent review fix: south intersecting-gable pediment added per embedded nomination photos/Sec7
+pediment_front(b,FRONT,EAVE,TOTAL-0.3,0.6,0.9)
+# render1 fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer
+finish(b,EAVE,TOTAL,evidence='3st English Arts&Crafts L-plan wood shingle, south main facade 3 intersecting gables, stone foundation/pillars, cantilevered gable casements; EMBEDDED nomination photos in Text PDF viewed (Photos PDF not digitized)',gaps='unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable',held=False,held_reason=None,mismatch='embedded-photos',materials=[{'kind': 'nominationTextWithEmbeddedPhotos', 'label': 'Nomination photos EMBEDDED in Text PDF pp.36-44 viewed; separate Photos PDF not digitized', 'cache': 'conflation/oregon/cache/10001171-Text.pdf'}],az=(215-AZ)%360,height_note='eave/total from nomination stories/form + photo, checked vs queue height 8.8')

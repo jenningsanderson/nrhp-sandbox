@@ -1,0 +1,445 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Grant
+countySlug: grant
+counts:
+  entries: 2
+  finished: 2
+  held: 0
+  queued: 0
+  publishableRefs: 2
+models:
+  42d9da67-6203-48fc-9d53-6fb9cf17d131:
+    gersId: 42d9da67-6203-48fc-9d53-6fb9cf17d131
+    nrhpRefs:
+    - '81000483'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    modelFile: models-by-gers/42d9da67-6203-48fc-9d53-6fb9cf17d131.gltf
+    modelPath: models/oregon/grant/models-by-gers/42d9da67-6203-48fc-9d53-6fb9cf17d131.gltf
+    bytes: 109983
+    sha256: edc5bb2650aef8ed1e7db5201678a9e9a8f63898e1d529c2ca2de5463421e03d
+    web:
+    - ref: '81000483'
+      name: Sumpter Valley Railway Passenger Station
+      city: Prairie City
+      county: Grant
+      address: Main and Bridge Sts.
+      lon: -118.7061853
+      lat: 44.4579679
+      gers: 42d9da67-6203-48fc-9d53-6fb9cf17d131
+      confidence: medium
+      provisional: false
+      bytes: 109983
+      path: models/oregon/grant/models-by-gers/42d9da67-6203-48fc-9d53-6fb9cf17d131.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+        rhythm inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000483.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000483.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000483
+      matchEvidence:
+      - NRHP point inside footprint
+      independentReview: true
+    metadata:
+      gersId: 42d9da67-6203-48fc-9d53-6fb9cf17d131
+      nrhp:
+        ref: '81000483'
+        point:
+        - -118.70611999699997
+        - 44.45796007000007
+        polygon: null
+        name: Sumpter Valley Railway Passenger Station
+        resourceType: building
+        address: Main and Bridge Sts.
+        city: Prairie City
+        county: Grant
+        state: OREGON
+        certDate: 1981-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '81000483'
+        name: Sumpter Valley Railway Passenger Station
+        nrhpRef: '81000483'
+        buildingId: 42d9da67-6203-48fc-9d53-6fb9cf17d131
+        eaveHeightM: 6.2
+        totalHeightM: 9.4
+        heightNote: Eave/total from nomination stories/form checked vs Overture height; see evidence
+        city: Prairie City
+        county: Grant
+        address: Main and Bridge Sts.
+        confidence: medium
+        provisional: false
+        lon: -118.7061853
+        lat: 44.4579679
+        heightSource: overture-height
+        path: models/oregon/by-gers/42d9da67-6203-48fc-9d53-6fb9cf17d131/model.gltf
+        bytes: 109983
+        triangles: 720
+        nrhpRefs:
+        - '81000483'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/81000483.py
+          review: pipeline/manual-review/81000483-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 42d9da67-6203-48fc-9d53-6fb9cf17d131
+        nrhpRef: '81000483'
+        matchScore: 55.0
+        runnerUpScore: 24.6
+        evidence:
+        - 2st balloon frame cruciform 60x32ft drop siding brownish-red/black trim,jerkin-head cross gables,bracketed wrap
+          canopies E/W wings,3 corbelled chimneys,photo S/E
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 180
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1269259933@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000483
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000483.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000483.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000483.pdf
+          cache: conflation/oregon/cache/81000483-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000483.pdf
+          cache: conflation/oregon/cache/81000483-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000483
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/81000483-render1.png
+        - pipeline/manual-review/81000483-render2.png
+        - pipeline/manual-review/81000483-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          fix: wrap canopy deepened/widened and eave trim band added (render was plain long block, bracketed canopies unreadable)
+          demoted: false
+          promoted: false
+          render3: pipeline/manual-review/81000483-render3.png
+          reviewer: separate agent (did not sculpt)
+          section7ReRead: true
+          photoViewed: true
+          substituteViewed: false
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/81000483.py
+        review: pipeline/manual-review/81000483-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/81000483-render1.png
+        - pipeline/manual-review/81000483-render2.png
+        - pipeline/manual-review/81000483-render3.png
+        eaveHeightM: 6.2
+        totalHeightM: 9.4
+        bytes: 109983
+        triangles: 720
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000483.pdf
+          cache: conflation/oregon/cache/81000483-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000483.pdf
+          cache: conflation/oregon/cache/81000483-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000483
+        evidence:
+        - 2st balloon frame cruciform 60x32ft drop siding brownish-red/black trim,jerkin-head cross gables,bracketed wrap
+          canopies E/W wings,3 corbelled chimneys,photo S/E
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 180
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        independentReview:
+          fix: wrap canopy deepened/widened and eave trim band added (render was plain long block, bracketed canopies unreadable)
+          demoted: false
+          promoted: false
+          render3: pipeline/manual-review/81000483-render3.png
+          reviewer: separate agent (did not sculpt)
+          section7ReRead: true
+          photoViewed: true
+          substituteViewed: false
+      nrhpRefs:
+      - '81000483'
+      held: false
+      heldReason: null
+      independentReview:
+        fix: wrap canopy deepened/widened and eave trim band added (render was plain long block, bracketed canopies unreadable)
+        demoted: false
+        promoted: false
+        render3: pipeline/manual-review/81000483-render3.png
+        reviewer: separate agent (did not sculpt)
+        section7ReRead: true
+        photoViewed: true
+        substituteViewed: false
+      iterations: 3
+  bf60c903-db79-4a04-a8a0-8b5a0a79e810:
+    gersId: bf60c903-db79-4a04-a8a0-8b5a0a79e810
+    nrhpRefs:
+    - '73001575'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    modelFile: models-by-gers/bf60c903-db79-4a04-a8a0-8b5a0a79e810.gltf
+    modelPath: models/oregon/grant/models-by-gers/bf60c903-db79-4a04-a8a0-8b5a0a79e810.gltf
+    bytes: 61875
+    sha256: 564831d6921ae35be555c8c3c11828f35735f923fe25f03e1db9fc47d14c207d
+    web:
+    - ref: '73001575'
+      name: Kam Wah Chung Company Building
+      city: John Day
+      county: Grant
+      address: Canton St., John Day City Park
+      lon: -118.9568984
+      lat: 44.4186591
+      gers: bf60c903-db79-4a04-a8a0-8b5a0a79e810
+      confidence: high
+      provisional: false
+      bytes: 61875
+      path: models/oregon/grant/models-by-gers/bf60c903-db79-4a04-a8a0-8b5a0a79e810.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Upper-story offset approximated; balcony/stair simplified
+      - 'Render1: wood upper storey overpowered stone base vs photo - upper volume shrunk, roof lowered'
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001575.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001575.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001575
+      matchEvidence:
+      - NRHP point 0.3 m from footprint
+      - NRHP polygon overlap 1.00
+      - name similarity 1.00
+      independentReview: true
+    metadata:
+      gersId: bf60c903-db79-4a04-a8a0-8b5a0a79e810
+      nrhp:
+        ref: '73001575'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -118.95657350199997
+              - 44.41841274300003
+            - - -118.95657818199999
+              - 44.418828477000034
+            - - -118.95716395199997
+              - 44.41882052100004
+            - - -118.95699391499994
+              - 44.41842678300003
+            - - -118.95657350199997
+              - 44.41841274300003
+        name: Kam Wah Chung Company Building
+        resourceType: building
+        address: Canton St., John Day City Park
+        city: John Day
+        county: Grant
+        state: OREGON
+        certDate: 1973-03-
+        status: Listed
+        extant: 'True'
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 1
+        isNationalHistoricLandmark: true
+      model:
+        slug: '73001575'
+        name: Kam Wah Chung Company Building
+        nrhpRef: '73001575'
+        buildingId: bf60c903-db79-4a04-a8a0-8b5a0a79e810
+        eaveHeightM: 4.95
+        totalHeightM: 7.0
+        heightNote: Overture heightM 3.57 is ground-floor/lean-to scale only; total 7.3m from two-story text/photos
+        city: John Day
+        county: Grant
+        address: Canton St., John Day City Park
+        confidence: high
+        provisional: false
+        lon: -118.9568984
+        lat: 44.4186591
+        heightSource: overture-height
+        path: models/oregon/by-gers/bf60c903-db79-4a04-a8a0-8b5a0a79e810/model.gltf
+        bytes: 61875
+        triangles: 392
+        nrhpRefs:
+        - '73001575'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/73001575.py
+          review: pipeline/manual-review/73001575-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: bf60c903-db79-4a04-a8a0-8b5a0a79e810
+        nrhpRef: '73001575'
+        matchScore: 119.9
+        runnerUpScore: 21.8
+        evidence:
+        - 'Text: 47x26.7ft; tuffa stone first floor, pine-plank smaller upper story not square on lower; front gable + shed
+          lean-tos; small shuttered inset windows; metal roof; c.1917 north masonry wing'
+        - 'Photos viewed: stone base, weathered wood upper, SE exterior stair to balcony, lean-to roofs, low north wing'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w721243720@10
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/73001575
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001575.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001575.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001575.pdf
+          cache: conflation/oregon/cache/73001575-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001575.pdf
+          cache: conflation/oregon/cache/73001575-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/73001575
+        gaps:
+        - Upper-story offset approximated; balcony/stair simplified
+        - 'Render1: wood upper storey overpowered stone base vs photo - upper volume shrunk, roof lowered'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/73001575-render1.png
+        - pipeline/manual-review/73001575-render2.png
+        - pipeline/manual-review/73001575-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 0.3 m from footprint
+        - NRHP polygon overlap 1.00
+        - name similarity 1.00
+        queueScore: 119.9
+        confidence: high
+        independentReview:
+          reviewer: independent review (did not sculpt original)
+          date: '2026-12-27'
+          sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
+            photos in Text PDF)
+          comparedRender: render2 vs photos
+          largestDefect: Signature east stair/balcony tiny/hidden in rear view; wood upper overpowered stone base
+          fix: Enlarged balcony platform/tall board rails/wider stair, shrunk upper story/roof, view changed AZ130->85 east
+            front
+          render3:
+          - pipeline/manual-review/73001575-render3.png
+          verdict: publishable
+          held: false
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/73001575.py
+        review: pipeline/manual-review/73001575-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/73001575-render1.png
+        - pipeline/manual-review/73001575-render2.png
+        - pipeline/manual-review/73001575-render3.png
+        eaveHeightM: 4.95
+        totalHeightM: 7.0
+        bytes: 61875
+        triangles: 392
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001575.pdf
+          cache: conflation/oregon/cache/73001575-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001575.pdf
+          cache: conflation/oregon/cache/73001575-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/73001575
+        evidence:
+        - 'Text: 47x26.7ft; tuffa stone first floor, pine-plank smaller upper story not square on lower; front gable + shed
+          lean-tos; small shuttered inset windows; metal roof; c.1917 north masonry wing'
+        - 'Photos viewed: stone base, weathered wood upper, SE exterior stair to balcony, lean-to roofs, low north wing'
+        gaps:
+        - Upper-story offset approximated; balcony/stair simplified
+        - 'Render1: wood upper storey overpowered stone base vs photo - upper volume shrunk, roof lowered'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        independentReview:
+          reviewer: independent review (did not sculpt original)
+          date: '2026-12-27'
+          sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
+            photos in Text PDF)
+          comparedRender: render2 vs photos
+          largestDefect: Signature east stair/balcony tiny/hidden in rear view; wood upper overpowered stone base
+          fix: Enlarged balcony platform/tall board rails/wider stair, shrunk upper story/roof, view changed AZ130->85 east
+            front
+          render3:
+          - pipeline/manual-review/73001575-render3.png
+          verdict: publishable
+          held: false
+      nrhpRefs:
+      - '73001575'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: independent review (did not sculpt original)
+        date: '2026-12-27'
+        sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
+          photos in Text PDF)
+        comparedRender: render2 vs photos
+        largestDefect: Signature east stair/balcony tiny/hidden in rear view; wood upper overpowered stone base
+        fix: Enlarged balcony platform/tall board rails/wider stair, shrunk upper story/roof, view changed AZ130->85 east
+          front
+        render3:
+        - pipeline/manual-review/73001575-render3.png
+        verdict: publishable
+        held: false

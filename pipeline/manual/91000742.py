@@ -1,0 +1,38 @@
+"""Fulton House, Stevensville. Evidence (Text S7 + Photos pp1,3 viewed):
+single-story cross-gabled, clapboard, concrete foundation, porches at NW corner
+and wrapping NE corner w/ turned posts+spindle frieze+stick balustrade, each
+porch two doors; boxed cornice return gables; interlocking asphalt shingles;
+three chimneys near ridge; 1/1 double-hung, cottage windows w/ stained-glass
+transoms in north+west gable ends; small SE additions; garage/root cellar are
+separate contributing resources, excluded. Photo p1: long low north front,
+cross-gable at west, paired windows; p3: west gable + shaded porch."""
+from _batch2_builder import B
+from _finish_st import *
+b=B("91000742",wall=(0.88,0.85,0.78),roof=(0.42,0.40,0.38),trim=(0.95,0.93,0.88),accent=(0.35,0.30,0.25))
+b.colors["brick"]=(0.62,0.48,0.40)  # indep: photo chimneys pale, not saturated red
+EAVE,RIDGE=3.35,5.55
+b.walls(EAVE)                                   # accepted footprint incl. SE additions
+b.box("stone",b.cx,b.cy,0,0.35,0.1,0.1)         # foundation hint (footprint walls carry form)
+gable_prism(b,-1.3,7.15,15.0,8.0,EAVE,RIDGE,axis="x")  # main E-W roof, north block only (iter2: whole-footprint gable twisted over SE additions)
+gable_prism(b,1.6,-1.8,6.2,9.6,2.85,4.0,axis="y")  # indep: was overhanging SE walls by >1m     # low roof over SE additions
+gable_prism(b,-6.2,7.1,5.2,7.8,EAVE+0.02,RIDGE+0.05,axis="y")  # west cross-gable (photo p1/p3)
+gable_prism(b,4.9,7.1,3.4,7.6,EAVE,RIDGE-0.35,axis="y")        # NE cross-gable arm
+# porches: NW corner (west end of north edge e1) + NE wrap (east end of e1 + north of e0)
+porch_seg(b,1,0.02,0.30,h=2.75,depth=1.9)
+porch_seg(b,1,0.72,0.99,h=2.75,depth=1.9)
+porch_seg(b,0,0.78,0.99,h=2.75,depth=1.7)
+porch_posts(b,1,0.04,0.28,1.85,2.45,n=3); porch_posts(b,1,0.74,0.97,1.85,2.45,n=3); porch_posts(b,0,0.80,0.97,1.65,2.45,n=3)
+# fenestration: north front paired 1/1 + cottage window in north gable; west cottage window
+b.face_openings(1,5,0.95,2.55,w=0.95)
+for t in (0.10,0.24,0.80,0.93): edge_box(b,1,t,0.10,0.05,2.35,0.92,mat="door")  # two doors per porch (text)
+b.face_openings(2,2,0.95,2.55,w=1.15,arch=True)   # west gable cottage windows
+b.face_openings(0,4,0.95,2.55,w=0.9)              # east side
+b.face_openings(9,2,0.95,2.4,w=0.85)              # SE additions south
+b.face_openings(6,2,0.95,2.4,w=0.85)
+for x in (-4.5,0.5,4.0): b.chimney(x-b.cx,7.0-b.cy,h=RIDGE+0.75)  # three chimneys near ridge
+finish(b,["single-story, cross-gabled house","porches: one at the northwest corner and the other wrapping around the northeast corner",
+ "porches have wooden decks and roofs supported by turned posts","three chimneys piercing the roof near the ridge line",
+ "cottage windows with stained glass transoms set in the north and west gable ends","At the southeast corner, a number of small additions"],
+ ["Garage + root cellar (contributing) excluded - house only","Spindle frieze/stick balustrade simplified to rails+posts; turned posts as square posts","South/rear fenestration inferred; additions' individual roofs merged into main roof mass"],
+ "Footprint 15.0x17.5m/178m2 includes porches+SE additions and is larger than the historic cross-gable core; walls follow polygon exactly, roof massing concentrated on north block. Overture h5.10 vs ridge 5.55.",
+ EAVE,RIDGE+0.75,[1,3],az=205)

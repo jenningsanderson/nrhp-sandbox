@@ -1,0 +1,25 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B,record
+from _t10_helpers import *
+from _oregon_finish import finish
+REF='89000517'; AZ=180
+# Render1 fix: render azimuth derived from principal facade (AZ-55) so porch/portico/tower face camera; specific fixes below.
+# Bespoke manual sculpt tranche13 — evidence read/viewed below; form/features chosen for this building only.
+# 2.5st shingle Arts&Crafts English cottage,S pergola porch stone piers diamond panes,2st apsidal W turret conical roof massive stone chimney,gable dormer,photo frontal
+b=B(REF,wall=(0.48, 0.42, 0.36),roof=(0.3, 0.28, 0.26),trim=(0.92, 0.9, 0.84),accent=(0.78, 0.72, 0.6))
+EAVE=7.0; TOTAL=10.8; FRONT=front_edge(b,AZ)
+_cands=[]
+for _i,(_a,_c) in enumerate(b.edges()):
+ _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
+ if _d<60: _cands.append((_L,_i))
+if _cands: FRONT=max(_cands)[1]
+b.walls(EAVE,mat='wall')
+band(b,0,0.55,'stone',0.10)
+b.gable_roof(EAVE,TOTAL,mat='roof')
+openings(b,FRONT,2,EAVE,spacing=3.4,w=1.05,arch=False,storefront=False,win_h=1.5)
+porch_front(b,FRONT,0.82,2.4,3.6,6);tower_corner(b,FRONT,-1,3.7,8.3,3.5,octagon=True);dormers_front(b,FRONT,1,EAVE,TOTAL);chimneys(b,1,TOTAL+1.5)
+# Independent review (tranche13, separate agent, did not sculpt): apsidal turret enlarged/taller with conical cap, pergola porch widened, stone chimney raised (turret was hidden token)
+band(b,3.4,3.65,'trim',0.1)
+finish(b,EAVE,TOTAL,['2.5st shingle Arts&Crafts English cottage,S pergola porch stone piers diamond panes,2st apsidal W turret conical roof massive stone chimney,gable dormer,photo frontal','Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 180'],['Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred','Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=False,held_reason=None,mismatch=None,az=(AZ-55)%360,height_note='Eave/total from nomination stories/form checked vs Overture height; see evidence')

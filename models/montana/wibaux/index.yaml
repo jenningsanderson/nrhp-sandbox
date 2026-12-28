@@ -1,0 +1,336 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Wibaux
+countySlug: wibaux
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  431ce6d7-159c-4257-9632-197c50771b6e:
+    gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+    nrhpRefs:
+    - '90000356'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Wibaux
+    countySlug: wibaux
+    alsoInCounties: []
+    modelFile: models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
+    modelPath: models/montana/wibaux/models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
+    bytes: 136310
+    sha256: 1af43f5b7416ff0ddea3c46ee65ec735d91428748c0916a03d43dea76500d54d
+    web:
+    - ref: '90000356'
+      name: St. Peter's Catholic Church
+      city: Wibaux
+      county: Wibaux
+      address: W. Orgain Ave.
+      lon: -104.1916446
+      lat: 46.9874488
+      gers: 431ce6d7-159c-4257-9632-197c50771b6e
+      confidence: medium
+      provisional: false
+      eave: 3.47
+      total: 14.0
+      heightSource: overture-height
+      bytes: 136310
+      triangles: 891
+      path: models/montana/wibaux/models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+      - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+      - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+      footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
+        entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+        evidence:
+        - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board siding
+        - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+        - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+        - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+        - Side windows are arched, wood frame double-hung
+        - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three circular
+          lights
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+        ''feature:tower'': True, ''feature:tower-spire'': True}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+      nrhp:
+        ref: '90000356'
+        point:
+        - -104.19163586199994
+        - 46.987342709000075
+        polygon: null
+        name: St. Peter's Catholic Church
+        resourceType: building
+        address: W. Orgain Ave.
+        city: Wibaux
+        county: Wibaux
+        state: MONTANA
+        certDate: 1990-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000356'
+        name: St. Peter's Catholic Church
+        nrhpRef: '90000356'
+        buildingId: 431ce6d7-159c-4257-9632-197c50771b6e
+        eaveHeightM: 3.47
+        totalHeightM: 14.0
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+          ''feature:tower'': True, ''feature:tower-spire'': True}. Footprint/height Overture; unseen elevations inferred.'
+        city: Wibaux
+        county: Wibaux
+        address: W. Orgain Ave.
+        confidence: medium
+        provisional: false
+        lon: -104.1916446
+        lat: 46.9874488
+        heightSource: overture-height
+        path: models/montana/90000356.gltf
+        bytes: 136310
+        triangles: 891
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: St. Peter's Catholic Church
+          photo:
+            additions: shed-roof side addition visible along nave; dense vegetation obscures side windows
+            bays: null
+            disagree: null
+            notes: Front/side view; Gothic Revival wood-frame church, steeple dominant, side bays not countable
+            porch: small shed-roof entry porch at base of steeple
+            roof: steep gable roof over nave
+            tower: front projecting octagonal steeple with pyramidal spire and cross
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/90000356.py
+          review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+          nrhpRef: '90000356'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+          materials:
+            ref: '90000356'
+            name: St. Peter's Catholic Church
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/90000356.py
+            model: public/models/montana/90000356.gltf
+            bytes: 136310
+            triangles: 891
+            eaveHeightM: 4.6
+            totalHeightM: 14.0
+            iterations: 2
+            gaps:
+            - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+            - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+            - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+            review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/90000356-render1.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+            footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for
+              projecting entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation
+              interpreted.'
+            materials:
+              nrhpRef: '90000356'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+              textCache: .cache-nrhp-text/90000356.txt
+              photosCache: .cache-nrhp-photos/90000356.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              captionPagesViewed: []
+              evidenceQuotes:
+              - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board
+                siding
+              - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+              - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+              - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+              - Side windows are arched, wood frame double-hung
+              - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three
+                circular lights
+              overtureRelease: 2026-11-18.0
+              gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/90000356.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/90000356-render1.png
+              - public/data/nrhp-enrich/manual-review/90000356-render2.png
+              - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+        nrhpRef: '90000356'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+        materials:
+          ref: '90000356'
+          name: St. Peter's Catholic Church
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/90000356.py
+          model: public/models/montana/90000356.gltf
+          bytes: 136310
+          triangles: 891
+          eaveHeightM: 4.6
+          totalHeightM: 14.0
+          iterations: 2
+          gaps:
+          - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+          - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+          - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+          review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/90000356-render1.png
+          - public/data/nrhp-enrich/manual-review/90000356-render2.png
+          - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+          footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
+            entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
+          materials:
+            nrhpRef: '90000356'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+            textCache: .cache-nrhp-text/90000356.txt
+            photosCache: .cache-nrhp-photos/90000356.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            captionPagesViewed: []
+            evidenceQuotes:
+            - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board
+              siding
+            - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+            - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+            - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+            - Side windows are arched, wood frame double-hung
+            - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three
+              circular lights
+            overtureRelease: 2026-11-18.0
+            gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/90000356.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/90000356-render1.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: St. Peter's Catholic Church
+        stories: null
+        primaryMaterial:
+          value: scoria over wood frame
+          evidence: wood frame church, scoria over beveled board siding
+        roofForm:
+          value: gable
+          evidence: front projecting centered steeple, gable roof
+        style:
+          value: Gothic Revival
+          evidence: Architectural Classification Gothic Revival
+        features:
+        - value: octagonal steeple
+          evidence: octagonal steeple with octagonal pyramidal roof
+        - value: shed-roof side additions
+          evidence: Shed roof side additions constructed in 1938
+        - value: arched side windows
+          evidence: Side windows are arched, wood frame double-hung
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/90000356.py
+        review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: St. Peter's Catholic Church
+        photo:
+          additions: shed-roof side addition visible along nave; dense vegetation obscures side windows
+          bays: null
+          disagree: null
+          notes: Front/side view; Gothic Revival wood-frame church, steeple dominant, side bays not countable
+          porch: small shed-roof entry porch at base of steeple
+          roof: steep gable roof over nave
+          tower: front projecting octagonal steeple with pyramidal spire and cross
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 136310
+        triangles: 891
+        iterations: 2
+        gaps:
+        - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+        - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+        - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+        footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
+          entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+          evidence:
+          - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board siding
+          - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+          - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+          - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+          - Side windows are arched, wood frame double-hung
+          - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three
+            circular lights
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/90000356.py

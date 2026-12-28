@@ -1,0 +1,1082 @@
+schema: nrhp-county-index/v1
+state: florida
+county: Marion
+countySlug: marion
+counts:
+  entries: 13
+  finished: 0
+  held: 0
+  queued: 13
+  publishableRefs: 0
+models:
+  27f72591-fd38-416c-8bdc-2343ac426b03:
+    gersId: 27f72591-fd38-416c-8bdc-2343ac426b03
+    nrhpRefs:
+    - '100008120'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 27f72591-fd38-416c-8bdc-2343ac426b03
+      nrhp:
+        ref: '100008120'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -82.13940699999995
+              - 29.188664000000074
+            - - -82.13870399999996
+              - 29.18865900000003
+            - - -82.13869999999997
+              - 29.189261000000045
+            - - -82.13940399999996
+              - 29.189266000000032
+            - - -82.13940699999995
+              - 29.188664000000074
+        name: Federal Building, United States Post Office, and Court House
+        resourceType: building
+        address: 207 NW 2nd St.
+        city: Ocala
+        county: Marion
+        state: FLORIDA
+        certDate: 2022-09-
+        status: Listed
+        extant: 'True'
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100008120'
+        name: Federal Building, United States Post Office, and Court House
+        nrhpRef: '100008120'
+        buildingId: 27f72591-fd38-416c-8bdc-2343ac426b03
+        eaveHeightM: 13.71
+        totalHeightM: 13.71
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Ocala
+        county: Marion
+        address: 207 NW 2nd St.
+        confidence: high
+        provisional: false
+        lon: -82.1389861
+        lat: 29.1888511
+        heightSource: overture-height
+        path: models/florida/100008120.gltf
+        bytes: 22544
+        triangles: 26
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 27f72591-fd38-416c-8bdc-2343ac426b03
+        nrhpRef: '100008120'
+        matchScore: 125.9
+        runnerUpScore: 34.6
+        evidence:
+        - NRHP point inside footprint
+        - NRHP polygon overlap 1.00
+        - exact address 11.5 m from footprint
+        - name similarity 0.33
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1020708823@1
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100008120
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  33f00151-fb12-47dd-81cb-4901bdd4868a:
+    gersId: 33f00151-fb12-47dd-81cb-4901bdd4868a
+    nrhpRefs:
+    - '99000372'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 33f00151-fb12-47dd-81cb-4901bdd4868a
+      nrhp:
+        ref: '99000372'
+        point:
+        - -82.05951018199994
+        - 29.060435050000024
+        polygon: null
+        name: Belleview School
+        resourceType: building
+        address: 5343 SE Abshier Blvd.
+        city: Belleview
+        county: Marion
+        state: FLORIDA
+        certDate: 1999-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '99000372'
+        name: Belleview School
+        nrhpRef: '99000372'
+        buildingId: 33f00151-fb12-47dd-81cb-4901bdd4868a
+        eaveHeightM: 6.44
+        totalHeightM: 6.44
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Belleview
+        county: Marion
+        address: 5343 SE Abshier Blvd.
+        confidence: low
+        provisional: true
+        lon: -82.059362
+        lat: 29.060573
+        heightSource: overture-height
+        path: models/florida/99000372.gltf
+        bytes: 23407
+        triangles: 26
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 33f00151-fb12-47dd-81cb-4901bdd4868a
+        nrhpRef: '99000372'
+        matchScore: 37.8
+        runnerUpScore: 33.0
+        evidence:
+        - NRHP point 6.4 m from footprint
+        - name similarity 0.25
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w896855147@1
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/99000372
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  394703ca-2329-4119-8be6-a1af165cb50f:
+    gersId: 394703ca-2329-4119-8be6-a1af165cb50f
+    nrhpRefs:
+    - '90000806'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 394703ca-2329-4119-8be6-a1af165cb50f
+      nrhp:
+        ref: '90000806'
+        point:
+        - -82.12967278999997
+        - 29.192349340000078
+        polygon: null
+        name: Smith, E. C., House
+        resourceType: building
+        address: 507 NE. 8th Ave.
+        city: Ocala
+        county: Marion
+        state: FLORIDA
+        certDate: 1990-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000806'
+        name: Smith, E. C., House
+        nrhpRef: '90000806'
+        buildingId: 394703ca-2329-4119-8be6-a1af165cb50f
+        eaveHeightM: 3.55
+        totalHeightM: 5.9
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Ocala
+        county: Marion
+        address: 507 NE. 8th Ave.
+        confidence: medium
+        provisional: false
+        lon: -82.1296067
+        lat: 29.1922651
+        heightSource: overture-height
+        path: models/florida/90000806.gltf
+        bytes: 25150
+        triangles: 42
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 394703ca-2329-4119-8be6-a1af165cb50f
+        nrhpRef: '90000806'
+        matchScore: 51.6
+        runnerUpScore: 28.3
+        evidence:
+        - NRHP point 2.8 m from footprint
+        - exact address 14.9 m from footprint
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w960781372@1
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000806
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  4a70bf6c-db3e-432c-bc54-3132c09d3a2c:
+    gersId: 4a70bf6c-db3e-432c-bc54-3132c09d3a2c
+    nrhpRefs:
+    - '98000177'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 4a70bf6c-db3e-432c-bc54-3132c09d3a2c
+      nrhp:
+        ref: '98000177'
+        point:
+        - -82.11384632399995
+        - 29.411424367000052
+        polygon: null
+        name: Citra Methodist Episcopal Church--South
+        resourceType: building
+        address: 2010 NE 180th St.
+        city: Citra
+        county: Marion
+        state: FLORIDA
+        certDate: 1998-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '98000177'
+        name: Citra Methodist Episcopal Church--South
+        nrhpRef: '98000177'
+        buildingId: 4a70bf6c-db3e-432c-bc54-3132c09d3a2c
+        eaveHeightM: 3.32
+        totalHeightM: 3.32
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Citra
+        county: Marion
+        address: 2010 NE 180th St.
+        confidence: medium
+        provisional: false
+        lon: -82.1138753
+        lat: 29.4114849
+        heightSource: overture-height
+        path: models/florida/98000177.gltf
+        bytes: 29092
+        triangles: 68
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 4a70bf6c-db3e-432c-bc54-3132c09d3a2c
+        nrhpRef: '98000177'
+        matchScore: 55.0
+        runnerUpScore: 38.7
+        evidence:
+        - NRHP point inside footprint
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000177
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  57417e81-e810-4759-8a95-b39b90c7b5b6:
+    gersId: 57417e81-e810-4759-8a95-b39b90c7b5b6
+    nrhpRefs:
+    - '93000590'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 57417e81-e810-4759-8a95-b39b90c7b5b6
+      nrhp:
+        ref: '93000590'
+        point:
+        - -81.94991850599996
+        - 29.039414992000047
+        polygon: null
+        name: Ayer, Alfred, House
+        resourceType: building
+        address: US Alt. 27/441 W of Oklawaha
+        city: Oklawaha
+        county: Marion
+        state: FLORIDA
+        certDate: 1993-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '93000590'
+        name: Ayer, Alfred, House
+        nrhpRef: '93000590'
+        buildingId: 57417e81-e810-4759-8a95-b39b90c7b5b6
+        eaveHeightM: 4.34
+        totalHeightM: 7.44
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Oklawaha
+        county: Marion
+        address: US Alt. 27/441 W of Oklawaha
+        confidence: medium
+        provisional: false
+        lon: -81.9500076
+        lat: 29.0393219
+        heightSource: overture-height
+        path: models/florida/93000590.gltf
+        bytes: 27174
+        triangles: 56
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 57417e81-e810-4759-8a95-b39b90c7b5b6
+        nrhpRef: '93000590'
+        matchScore: 73.3
+        runnerUpScore: 0.0
+        evidence:
+        - NRHP point 4.9 m from footprint
+        - name similarity 1.00
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93000590
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  6cf343c7-2b0d-43e0-80ef-a89bc13d894f:
+    gersId: 6cf343c7-2b0d-43e0-80ef-a89bc13d894f
+    nrhpRefs:
+    - '95000288'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 6cf343c7-2b0d-43e0-80ef-a89bc13d894f
+      nrhp:
+        ref: '95000288'
+        point:
+        - -82.28673518699998
+        - 29.283612969000046
+        polygon: null
+        name: Ferguson, Robert W., House
+        resourceType: building
+        address: Off Co. Rd. 326, E of jct. with US 27
+        city: Emathla
+        county: Marion
+        state: FLORIDA
+        certDate: 1995-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 3
+        isNationalHistoricLandmark: false
+      model:
+        slug: '95000288'
+        name: Ferguson, Robert W., House
+        nrhpRef: '95000288'
+        buildingId: 6cf343c7-2b0d-43e0-80ef-a89bc13d894f
+        eaveHeightM: 3.91
+        totalHeightM: 7.02
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Emathla
+        county: Marion
+        address: Off Co. Rd. 326, E of jct. with US 27
+        confidence: low
+        provisional: true
+        lon: -82.2866637
+        lat: 29.2836936
+        heightSource: overture-height
+        path: models/florida/95000288.gltf
+        bytes: 24896
+        triangles: 42
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 6cf343c7-2b0d-43e0-80ef-a89bc13d894f
+        nrhpRef: '95000288'
+        matchScore: 34.4
+        runnerUpScore: 0.0
+        evidence:
+        - NRHP point 1.8 m from footprint
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000288
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  790046a4-8b30-4ebe-b212-6430e86f825f:
+    gersId: 790046a4-8b30-4ebe-b212-6430e86f825f
+    nrhpRefs:
+    - '79000683'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 790046a4-8b30-4ebe-b212-6430e86f825f
+      nrhp:
+        ref: '79000683'
+        point:
+        - -82.13664833899998
+        - 29.18137008100007
+        polygon: null
+        name: Mount Zion A.M.E. Church
+        resourceType: building
+        address: 623 S. Magnolia Ave.
+        city: Ocala
+        county: Marion
+        state: FLORIDA
+        certDate: 1979-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '79000683'
+        name: Mount Zion A.M.E. Church
+        nrhpRef: '79000683'
+        buildingId: 790046a4-8b30-4ebe-b212-6430e86f825f
+        eaveHeightM: 5.8
+        totalHeightM: 5.8
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Ocala
+        county: Marion
+        address: 623 S. Magnolia Ave.
+        confidence: medium
+        provisional: false
+        lon: -82.136693
+        lat: 29.181354
+        heightSource: overture-height
+        path: models/florida/79000683.gltf
+        bytes: 33518
+        triangles: 96
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 790046a4-8b30-4ebe-b212-6430e86f825f
+        nrhpRef: '79000683'
+        matchScore: 63.6
+        runnerUpScore: 44.0
+        evidence:
+        - NRHP point inside footprint
+        - name similarity 0.43
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w943137361@2
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79000683
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  96266e92-ead4-42d6-b7da-855e20be7eb9:
+    gersId: 96266e92-ead4-42d6-b7da-855e20be7eb9
+    nrhpRefs:
+    - '79000682'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 96266e92-ead4-42d6-b7da-855e20be7eb9
+      nrhp:
+        ref: '79000682'
+        point:
+        - -82.13630346599996
+        - 29.19671536800007
+        polygon: null
+        name: Coca-Cola Bottling Plant
+        resourceType: building
+        address: 939 N. Magnolia Ave.
+        city: Ocala
+        county: Marion
+        state: FLORIDA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 3
+        isNationalHistoricLandmark: false
+      model:
+        slug: '79000682'
+        name: Coca-Cola Bottling Plant
+        nrhpRef: '79000682'
+        buildingId: 96266e92-ead4-42d6-b7da-855e20be7eb9
+        eaveHeightM: 6.41
+        totalHeightM: 6.41
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Ocala
+        county: Marion
+        address: 939 N. Magnolia Ave.
+        confidence: medium
+        provisional: false
+        lon: -82.136274
+        lat: 29.1967855
+        heightSource: overture-height
+        path: models/florida/79000682.gltf
+        bytes: 22592
+        triangles: 26
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 96266e92-ead4-42d6-b7da-855e20be7eb9
+        nrhpRef: '79000682'
+        matchScore: 55.0
+        runnerUpScore: 51.3
+        evidence:
+        - NRHP point inside footprint
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w943140222@1
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79000682
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  979ff27d-87f4-46a1-a4e0-48ed0cf4ff9d:
+    gersId: 979ff27d-87f4-46a1-a4e0-48ed0cf4ff9d
+    nrhpRefs:
+    - '93000319'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 979ff27d-87f4-46a1-a4e0-48ed0cf4ff9d
+      nrhp:
+        ref: '93000319'
+        point:
+        - -81.91360565299993
+        - 29.021074940000062
+        polygon: null
+        name: Lake Weir Yacht Club
+        resourceType: building
+        address: New York Ave.
+        city: Eastlake Weir
+        county: Marion
+        state: FLORIDA
+        certDate: 1993-04-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '93000319'
+        name: Lake Weir Yacht Club
+        nrhpRef: '93000319'
+        buildingId: 979ff27d-87f4-46a1-a4e0-48ed0cf4ff9d
+        eaveHeightM: 5.46
+        totalHeightM: 5.46
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Eastlake Weir
+        county: Marion
+        address: New York Ave.
+        confidence: low
+        provisional: true
+        lon: -81.9128242
+        lat: 29.0211384
+        heightSource: overture-height
+        path: models/florida/93000319.gltf
+        bytes: 22986
+        triangles: 26
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 979ff27d-87f4-46a1-a4e0-48ed0cf4ff9d
+        nrhpRef: '93000319'
+        matchScore: 40.0
+        runnerUpScore: 0.0
+        evidence:
+        - name similarity 1.00
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93000319
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  ba782a74-e92f-43e5-9f73-ec19b3c85d76:
+    gersId: ba782a74-e92f-43e5-9f73-ec19b3c85d76
+    nrhpRefs:
+    - '93000588'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: ba782a74-e92f-43e5-9f73-ec19b3c85d76
+      nrhp:
+        ref: '93000588'
+        point:
+        - -81.95594670799994
+        - 29.036032784000042
+        polygon: null
+        name: Ayer, Thomas R., House
+        resourceType: building
+        address: 11885 SE. 128th Pl.
+        city: Oklawaha
+        county: Marion
+        state: FLORIDA
+        certDate: 1993-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '93000588'
+        name: Ayer, Thomas R., House
+        nrhpRef: '93000588'
+        buildingId: ba782a74-e92f-43e5-9f73-ec19b3c85d76
+        eaveHeightM: 5.01
+        totalHeightM: 8.05
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Oklawaha
+        county: Marion
+        address: 11885 SE. 128th Pl.
+        confidence: medium
+        provisional: false
+        lon: -81.9560684
+        lat: 29.0359198
+        heightSource: overture-height
+        path: models/florida/93000588.gltf
+        bytes: 26792
+        triangles: 56
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: ba782a74-e92f-43e5-9f73-ec19b3c85d76
+        nrhpRef: '93000588'
+        matchScore: 72.1
+        runnerUpScore: 17.7
+        evidence:
+        - NRHP point 8.4 m from footprint
+        - name similarity 1.00
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93000588
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  c36770a0-bc9f-4196-acd6-9611eec094f3:
+    gersId: c36770a0-bc9f-4196-acd6-9611eec094f3
+    nrhpRefs:
+    - '80000955'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: c36770a0-bc9f-4196-acd6-9611eec094f3
+      nrhp:
+        ref: '80000955'
+        point:
+        - -82.13703055499997
+        - 29.188045274000046
+        polygon: null
+        name: Marion Hotel
+        resourceType: building
+        address: 108 N. Magnolia Ave.
+        city: Ocala
+        county: Marion
+        state: FLORIDA
+        certDate: 1980-10-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '80000955'
+        name: Marion Hotel
+        nrhpRef: '80000955'
+        buildingId: c36770a0-bc9f-4196-acd6-9611eec094f3
+        eaveHeightM: 4.8
+        totalHeightM: 4.8
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Ocala
+        county: Marion
+        address: 108 N. Magnolia Ave.
+        confidence: high
+        provisional: false
+        lon: -82.1372492
+        lat: 29.1880485
+        heightSource: overture-height
+        path: models/florida/80000955.gltf
+        bytes: 29039
+        triangles: 68
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: c36770a0-bc9f-4196-acd6-9611eec094f3
+        nrhpRef: '80000955'
+        matchScore: 93.3
+        runnerUpScore: 41.2
+        evidence:
+        - NRHP point 2.6 m from footprint
+        - exact address 11.6 m from footprint
+        - name similarity 1.00
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1039248984@1
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80000955
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  f360675c-059a-4cb9-b1d2-587d0da67087:
+    gersId: f360675c-059a-4cb9-b1d2-587d0da67087
+    nrhpRefs:
+    - '13000794'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: f360675c-059a-4cb9-b1d2-587d0da67087
+      nrhp:
+        ref: '13000794'
+        point:
+        - -81.73409495099997
+        - 29.349984676000076
+        polygon: null
+        name: Morgan--Townsend House
+        resourceType: building
+        address: 13535 N. FL 19
+        city: Salt Springs
+        county: Marion
+        state: FLORIDA
+        certDate: 2013-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '13000794'
+        name: Morgan--Townsend House
+        nrhpRef: '13000794'
+        buildingId: f360675c-059a-4cb9-b1d2-587d0da67087
+        eaveHeightM: 5.65
+        totalHeightM: 5.65
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Salt Springs
+        county: Marion
+        address: 13535 N. FL 19
+        confidence: medium
+        provisional: false
+        lon: -81.7342034
+        lat: 29.349945
+        heightSource: overture-height
+        path: models/florida/13000794.gltf
+        bytes: 28522
+        triangles: 68
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f360675c-059a-4cb9-b1d2-587d0da67087
+        nrhpRef: '13000794'
+        matchScore: 55.0
+        runnerUpScore: 18.4
+        evidence:
+        - NRHP point inside footprint
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1150666476@1
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/13000794
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.
+  f985b0a3-120c-4801-a7fa-1abc138e1241:
+    gersId: f985b0a3-120c-4801-a7fa-1abc138e1241
+    nrhpRefs:
+    - '95000289'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: f985b0a3-120c-4801-a7fa-1abc138e1241
+      nrhp:
+        ref: '95000289'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -81.96148819199999
+              - 29.234186910000062
+            - - -81.96146202399996
+              - 29.23138932200004
+            - - -81.95991789999994
+              - 29.231310161000067
+            - - -81.96025353399995
+              - 29.23419578000005
+            - - -81.96148819199999
+              - 29.234186910000062
+        name: Randall, T. W., House
+        resourceType: building
+        address: 11685 NE. Co. Hwy. C-314
+        city: Silver Springs
+        county: Marion
+        state: FLORIDA
+        certDate: 1995-04-
+        status: Listed
+        extant: Unknown
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '95000289'
+        name: Randall, T. W., House
+        nrhpRef: '95000289'
+        buildingId: f985b0a3-120c-4801-a7fa-1abc138e1241
+        eaveHeightM: 3.57
+        totalHeightM: 5.65
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Silver Springs
+        county: Marion
+        address: 11685 NE. Co. Hwy. C-314
+        confidence: low
+        provisional: true
+        lon: -81.9611017
+        lat: 29.2314219
+        heightSource: overture-height
+        path: models/florida/95000289.gltf
+        bytes: 25155
+        triangles: 42
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f985b0a3-120c-4801-a7fa-1abc138e1241
+        nrhpRef: '95000289'
+        matchScore: 45.0
+        runnerUpScore: 45.0
+        evidence:
+        - NRHP polygon overlap 1.00
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000289
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.

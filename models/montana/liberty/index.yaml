@@ -1,0 +1,405 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Liberty
+countySlug: liberty
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  71094751-0a3b-471a-909a-260090936421:
+    gersId: 71094751-0a3b-471a-909a-260090936421
+    nrhpRefs:
+    - '97000975'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Liberty
+    countySlug: liberty
+    alsoInCounties: []
+    modelFile: models-by-gers/71094751-0a3b-471a-909a-260090936421.gltf
+    modelPath: models/montana/liberty/models-by-gers/71094751-0a3b-471a-909a-260090936421.gltf
+    bytes: 201655
+    sha256: 9d11046b50ed3c453815dd0240af6e4db1d08bf8e3286d7f558ce507ecb473bb
+    web:
+    - ref: '97000975'
+      name: First State Bank of Chester
+      city: Chester
+      county: Liberty
+      address: Jct. of Washington Ave. and First St. E
+      lon: -110.9648935
+      lat: 48.5130432
+      gers: 71094751-0a3b-471a-909a-260090936421
+      confidence: medium
+      provisional: false
+      eave: 5.0
+      total: 7.7
+      heightSource: area-default
+      bytes: 201655
+      triangles: 1343
+      path: models/montana/liberty/models-by-gers/71094751-0a3b-471a-909a-260090936421.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - 'FOOTPRINT CONFLICT: Overture polygon 28.4x6.9m contradicts NRHP 60x30ft (18.3x9.1m) and 5-bay photo; massing uses
+        NRHP dimensions oriented along footprint axis, centered on footprint centroid. Coordinator to review match/footprint.'
+      - Text compass labels (north/west facades) contradict photo captions (north long, east short, NE entry); captions followed.
+      - Height photo-ratio estimate; south upper windows inferred (south photo shows plain wall).
+      - Fire stair simplified to landing + treads; swan's-neck brackets simplified to entablature slab; turret removed 1950s
+        correctly absent.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000975.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000975.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000975
+        evidence:
+        - two-story, rectangular brick building measures 30 feet by 60 feet
+        - red brick walls are juxtaposed against two sandstone belt courses
+        - dentiled concrete cornice is topped by a brick parapet
+        - second floor is divided into bays by brick pilasters
+        - entrance to the bank is diagonally set at the northeast corner. Ionic columns of sandstone support extended swan's
+          neck brackets
+        - prominent second story turret originally projected over the entry... It was removed in the 1950s
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''stories'':
+        2.0, ''photoBays'': 4, ''photoTowerRemoved'': True, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 71094751-0a3b-471a-909a-260090936421
+      nrhp:
+        ref: '97000975'
+        point:
+        - -110.96519441399994
+        - 48.51296848000004
+        polygon: null
+        name: First State Bank of Chester
+        resourceType: building
+        address: Jct. of Washington Ave. and First St. E
+        city: Chester
+        county: Liberty
+        state: MONTANA
+        certDate: 1997-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '97000975'
+        name: First State Bank of Chester
+        nrhpRef: '97000975'
+        buildingId: 71094751-0a3b-471a-909a-260090936421
+        eaveHeightM: 5.0
+        totalHeightM: 7.7
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''stories'':
+          2.0, ''photoBays'': 4, ''photoTowerRemoved'': True, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen
+          elevations inferred.'
+        city: Chester
+        county: Liberty
+        address: Jct. of Washington Ave. and First St. E
+        confidence: medium
+        provisional: false
+        lon: -110.9648935
+        lat: 48.5130432
+        heightSource: area-default
+        path: models/montana/97000975.gltf
+        bytes: 201655
+        triangles: 1343
+        photoSynthesis:
+          name: First State Bank of Chester
+          photo:
+            bays: 4
+            porch: diagonal corner entry left
+            tower: turret removed - absent in photo
+            roof: flat parapet
+            disagree: historic turret gone, correctly not modeled
+          evidence: Photos PDF p.1
+          textSynthesis:
+            name: First State Bank of Chester
+            stories:
+              value: 2
+              evidence: two-story, rectangular brick building
+            primaryMaterial:
+              value: red brick, sandstone belt courses
+              evidence: red brick walls are juxtaposed against two sandstone belt courses
+            roofForm: null
+            style: null
+            features:
+            - value: dentiled concrete cornice, brick parapet
+              evidence: dentiled concrete cornice is topped by a brick parapet
+            - value: brick pilasters dividing bays
+              evidence: second floor is divided into bays by brick pilasters
+            - value: diagonal corner entry, Ionic sandstone columns
+              evidence: entrance ... diagonally set ... Ionic columns of sandstone
+            - value: swan's-neck brackets
+              evidence: Ionic columns of sandstone support extended swan's neck brackets
+            - value: removed turret, conical roof (historic)
+              evidence: prominent second story turret originally projected over the entry
+            color:
+              value: red brick
+              evidence: red brick walls
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/97000975.py
+          review: public/data/nrhp-enrich/manual-review/97000975-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 71094751-0a3b-471a-909a-260090936421
+          nrhpRef: '97000975'
+          heightSource: area-default
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000975
+          materials:
+            nrhpRef: '97000975'
+            name: First State Bank of Chester
+            status: manual-bespoke-complete
+            bytes: 201655
+            triangles: 1343
+            eaveHeightM: 7.15
+            totalHeightM: 7.7
+            heights:
+              parapetM: 7.7
+              corniceM: 7.15
+              beltCoursesM:
+              - 3.9
+              - 6.85
+              note: No Overture height (area-default 5.0 rejected); parapet by photo p.1 height/length ratio on NRHP 60ft
+                length.
+            iterations: 3
+            gaps:
+            - 'FOOTPRINT CONFLICT: Overture polygon 28.4x6.9m contradicts NRHP 60x30ft (18.3x9.1m) and 5-bay photo; massing
+              uses NRHP dimensions oriented along footprint axis, centered on footprint centroid. Coordinator to review match/footprint.'
+            - Text compass labels (north/west facades) contradict photo captions (north long, east short, NE entry); captions
+              followed.
+            - Height photo-ratio estimate; south upper windows inferred (south photo shows plain wall).
+            - Fire stair simplified to landing + treads; swan's-neck brackets simplified to entablature slab; turret removed
+              1950s correctly absent.
+            failures: []
+            materials:
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000975.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000975.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000975
+              cachedText: .cache-nrhp-text/97000975.txt
+              cachedPhotosPdf: .cache-nrhp-photos/97000975.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              evidenceQuotes:
+              - two-story, rectangular brick building measures 30 feet by 60 feet
+              - red brick walls are juxtaposed against two sandstone belt courses
+              - dentiled concrete cornice is topped by a brick parapet
+              - second floor is divided into bays by brick pilasters
+              - entrance to the bank is diagonally set at the northeast corner. Ionic columns of sandstone support extended
+                swan's neck brackets
+              - prominent second story turret originally projected over the entry... It was removed in the 1950s
+              overtureRelease: 2026-11-18.0
+              gersIdManifest: 71094751-0a3b-471a-909a-260090936421
+              gersIdUsedForFootprint: 71094751-0a3b-471a-909a-260090936421
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/97000975-render1.png
+              - public/data/nrhp-enrich/manual-review/97000975-render2.png
+              - public/data/nrhp-enrich/manual-review/97000975-render3-north.png
+              scriptPath: pipeline/manual/97000975.py
+              sharedPrimitives: pipeline/manual/manual_common.py
+              reviewPath: public/data/nrhp-enrich/manual-review/97000975-REVIEW.md
+              modelPath: public/models/montana/97000975.gltf
+              fetchNote: Cache-first; no NPS fetch in this batch (all sources already cached).
+              publishingNote: 'GitHub later: model+metadata/text only, NO images.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 71094751-0a3b-471a-909a-260090936421
+        nrhpRef: '97000975'
+        heightSource: area-default
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000975
+        materials:
+          nrhpRef: '97000975'
+          name: First State Bank of Chester
+          status: manual-bespoke-complete
+          bytes: 201655
+          triangles: 1343
+          eaveHeightM: 7.15
+          totalHeightM: 7.7
+          heights:
+            parapetM: 7.7
+            corniceM: 7.15
+            beltCoursesM:
+            - 3.9
+            - 6.85
+            note: No Overture height (area-default 5.0 rejected); parapet by photo p.1 height/length ratio on NRHP 60ft length.
+          iterations: 3
+          gaps:
+          - 'FOOTPRINT CONFLICT: Overture polygon 28.4x6.9m contradicts NRHP 60x30ft (18.3x9.1m) and 5-bay photo; massing
+            uses NRHP dimensions oriented along footprint axis, centered on footprint centroid. Coordinator to review match/footprint.'
+          - Text compass labels (north/west facades) contradict photo captions (north long, east short, NE entry); captions
+            followed.
+          - Height photo-ratio estimate; south upper windows inferred (south photo shows plain wall).
+          - Fire stair simplified to landing + treads; swan's-neck brackets simplified to entablature slab; turret removed
+            1950s correctly absent.
+          failures: []
+          materials:
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000975.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000975.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000975
+            cachedText: .cache-nrhp-text/97000975.txt
+            cachedPhotosPdf: .cache-nrhp-photos/97000975.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            - 9
+            evidenceQuotes:
+            - two-story, rectangular brick building measures 30 feet by 60 feet
+            - red brick walls are juxtaposed against two sandstone belt courses
+            - dentiled concrete cornice is topped by a brick parapet
+            - second floor is divided into bays by brick pilasters
+            - entrance to the bank is diagonally set at the northeast corner. Ionic columns of sandstone support extended
+              swan's neck brackets
+            - prominent second story turret originally projected over the entry... It was removed in the 1950s
+            overtureRelease: 2026-11-18.0
+            gersIdManifest: 71094751-0a3b-471a-909a-260090936421
+            gersIdUsedForFootprint: 71094751-0a3b-471a-909a-260090936421
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/97000975-render1.png
+            - public/data/nrhp-enrich/manual-review/97000975-render2.png
+            - public/data/nrhp-enrich/manual-review/97000975-render3-north.png
+            scriptPath: pipeline/manual/97000975.py
+            sharedPrimitives: pipeline/manual/manual_common.py
+            reviewPath: public/data/nrhp-enrich/manual-review/97000975-REVIEW.md
+            modelPath: public/models/montana/97000975.gltf
+            fetchNote: Cache-first; no NPS fetch in this batch (all sources already cached).
+            publishingNote: 'GitHub later: model+metadata/text only, NO images.'
+      state: montana
+      synthesis:
+        name: First State Bank of Chester
+        stories:
+          value: 2
+          evidence: two-story, rectangular brick building
+        primaryMaterial:
+          value: red brick, sandstone belt courses
+          evidence: red brick walls are juxtaposed against two sandstone belt courses
+        roofForm: null
+        style: null
+        features:
+        - value: dentiled concrete cornice, brick parapet
+          evidence: dentiled concrete cornice is topped by a brick parapet
+        - value: brick pilasters dividing bays
+          evidence: second floor is divided into bays by brick pilasters
+        - value: diagonal corner entry, Ionic sandstone columns
+          evidence: entrance ... diagonally set ... Ionic columns of sandstone
+        - value: swan's-neck brackets
+          evidence: Ionic columns of sandstone support extended swan's neck brackets
+        - value: removed turret, conical roof (historic)
+          evidence: prominent second story turret originally projected over the entry
+        color:
+          value: red brick
+          evidence: red brick walls
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/97000975.py
+        review: public/data/nrhp-enrich/manual-review/97000975-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        name: First State Bank of Chester
+        photo:
+          bays: 4
+          porch: diagonal corner entry left
+          tower: turret removed - absent in photo
+          roof: flat parapet
+          disagree: historic turret gone, correctly not modeled
+        evidence: Photos PDF p.1
+        textSynthesis:
+          name: First State Bank of Chester
+          stories:
+            value: 2
+            evidence: two-story, rectangular brick building
+          primaryMaterial:
+            value: red brick, sandstone belt courses
+            evidence: red brick walls are juxtaposed against two sandstone belt courses
+          roofForm: null
+          style: null
+          features:
+          - value: dentiled concrete cornice, brick parapet
+            evidence: dentiled concrete cornice is topped by a brick parapet
+          - value: brick pilasters dividing bays
+            evidence: second floor is divided into bays by brick pilasters
+          - value: diagonal corner entry, Ionic sandstone columns
+            evidence: entrance ... diagonally set ... Ionic columns of sandstone
+          - value: swan's-neck brackets
+            evidence: Ionic columns of sandstone support extended swan's neck brackets
+          - value: removed turret, conical roof (historic)
+            evidence: prominent second story turret originally projected over the entry
+          color:
+            value: red brick
+            evidence: red brick walls
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 201655
+        triangles: 1343
+        iterations: 3
+        gaps:
+        - 'FOOTPRINT CONFLICT: Overture polygon 28.4x6.9m contradicts NRHP 60x30ft (18.3x9.1m) and 5-bay photo; massing uses
+          NRHP dimensions oriented along footprint axis, centered on footprint centroid. Coordinator to review match/footprint.'
+        - Text compass labels (north/west facades) contradict photo captions (north long, east short, NE entry); captions
+          followed.
+        - Height photo-ratio estimate; south upper windows inferred (south photo shows plain wall).
+        - Fire stair simplified to landing + treads; swan's-neck brackets simplified to entablature slab; turret removed 1950s
+          correctly absent.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000975.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000975.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000975
+          evidence:
+          - two-story, rectangular brick building measures 30 feet by 60 feet
+          - red brick walls are juxtaposed against two sandstone belt courses
+          - dentiled concrete cornice is topped by a brick parapet
+          - second floor is divided into bays by brick pilasters
+          - entrance to the bank is diagonally set at the northeast corner. Ionic columns of sandstone support extended swan's
+            neck brackets
+          - prominent second story turret originally projected over the entry... It was removed in the 1950s
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/97000975.py

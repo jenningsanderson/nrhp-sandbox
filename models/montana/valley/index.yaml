@@ -1,0 +1,3560 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Valley
+countySlug: valley
+counts:
+  entries: 11
+  finished: 11
+  held: 0
+  queued: 0
+  publishableRefs: 11
+models:
+  0198280f-f2a3-4efb-a95b-89309f06980f:
+    gersId: 0198280f-f2a3-4efb-a95b-89309f06980f
+    nrhpRefs:
+    - '86002063'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/0198280f-f2a3-4efb-a95b-89309f06980f.gltf
+    modelPath: models/montana/valley/models-by-gers/0198280f-f2a3-4efb-a95b-89309f06980f.gltf
+    bytes: 106235
+    sha256: 39059aa5e11d7c3e6a177d2018e1b049dada988b831d1f69e11253a9814a249a
+    web:
+    - ref: '86002063'
+      name: Garage and Fire Station
+      city: Fort Peck
+      county: Valley
+      address: Gasconade St.
+      lon: -106.4481671
+      lat: 48.0082555
+      gers: 0198280f-f2a3-4efb-a95b-89309f06980f
+      confidence: medium
+      provisional: false
+      eave: 4.76
+      total: 7.77
+      heightSource: overture-height
+      bytes: 106235
+      triangles: 682
+      path: models/montana/valley/models-by-gers/0198280f-f2a3-4efb-a95b-89309f06980f.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Footprint merged/yard-scale (42x50m); wing dimensions estimated from vehicle-door scale in photos, not surveyed
+      - Orientation/position within footprint inferred from photo captions (looking NW/NE); principal facades SE
+      - Rear/NW fenestration inferred; trim colour not determinable from B/W photos
+      - Sign board modelled blank (no lettering)
+      footprintMismatch: 'MAJOR: Overture polygon bbox 42.2x50.1m, 8 points, is not the L-shaped building outline (merged/yard-scale).
+        Sculpted evidence L form (30x9m long wing + 17x9m cross wing) centred on footprint centroid, long axis NE-SW per photo
+        captions; do not treat polygon as building footprint.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002063.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002063.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002063
+        evidence:
+        - constructed in the Swiss Chalet style and is a one-story building
+        - L shaped plan with a gable roof
+        - wood frame structure with wood horizontal siding, and a composition roof
+        - Originally, all the Swiss Chalet buildings at Fort Peck were stained either brown or gray
+        - There is some minor timber bracketing on the structure
+        photoPages:
+        - 1
+        - 3
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''gray'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 0198280f-f2a3-4efb-a95b-89309f06980f
+      nrhp:
+        ref: '86002063'
+        point:
+        - -106.448195237
+        - 48.00806850400005
+        polygon: null
+        name: Garage and Fire Station
+        resourceType: building
+        address: Gasconade St.
+        city: Fort Peck
+        county: Valley
+        state: MONTANA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86002063'
+        name: Garage and Fire Station
+        nrhpRef: '86002063'
+        buildingId: 0198280f-f2a3-4efb-a95b-89309f06980f
+        eaveHeightM: 4.76
+        totalHeightM: 7.77
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''gray'',
+          ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        city: Fort Peck
+        county: Valley
+        address: Gasconade St.
+        confidence: medium
+        provisional: false
+        lon: -106.4481671
+        lat: 48.0082555
+        heightSource: overture-height
+        path: models/montana/86002063.gltf
+        bytes: 106235
+        triangles: 682
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Garage and Fire Station
+          photo:
+            additions: none visible; central metal chimney stack
+            bays: 3
+            disagree: null
+            notes: Three large vehicle doors visible (2 on long right wing, 1 on left gable wing) plus pedestrian doors/windows;
+              horizontal siding; vehicles foreground
+            porch: null
+            roof: low gable roofs, bracketed eaves; L-shaped wings
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002063.py
+          review: public/data/nrhp-enrich/manual-review/86002063-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 0198280f-f2a3-4efb-a95b-89309f06980f
+          nrhpRef: '86002063'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002063
+          materials:
+            ref: '86002063'
+            name: Garage and Fire Station
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86002063.py
+            model: public/models/montana/86002063.gltf
+            bytes: 106235
+            triangles: 682
+            eaveHeightM: 3.7
+            totalHeightM: 7.77
+            iterations: 3
+            review: public/data/nrhp-enrich/manual-review/86002063-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86002063-render1.png
+            - public/data/nrhp-enrich/manual-review/86002063-render2.png
+            - public/data/nrhp-enrich/manual-review/86002063-render3.png
+            - public/data/nrhp-enrich/manual-review/86002063-render3-oblique.png
+            - public/data/nrhp-enrich/manual-review/86002063-photo-vs-render.png
+            gaps:
+            - Footprint merged/yard-scale (42x50m); wing dimensions estimated from vehicle-door scale in photos, not surveyed
+            - Orientation/position within footprint inferred from photo captions (looking NW/NE); principal facades SE
+            - Rear/NW fenestration inferred; trim colour not determinable from B/W photos
+            - Sign board modelled blank (no lettering)
+            materials:
+              nrhpRef: '86002063'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002063.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002063.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002063
+              textCache: .cache-nrhp-text/86002063.txt
+              photosCache: .cache-nrhp-photos/86002063.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              captionPagesViewed:
+              - 2
+              - 4
+              evidenceQuotes:
+              - constructed in the Swiss Chalet style and is a one-story building
+              - L shaped plan with a gable roof
+              - wood frame structure with wood horizontal siding, and a composition roof
+              - Originally, all the Swiss Chalet buildings at Fort Peck were stained either brown or gray
+              - There is some minor timber bracketing on the structure
+              overtureRelease: 2026-11-18.0
+              gersId: 0198280f-f2a3-4efb-a95b-89309f06980f
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86002063.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86002063-render1.png
+              - public/data/nrhp-enrich/manual-review/86002063-render2.png
+              - public/data/nrhp-enrich/manual-review/86002063-render3.png
+              - public/data/nrhp-enrich/manual-review/86002063-render3-oblique.png
+              - public/data/nrhp-enrich/manual-review/86002063-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86002063-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'MAJOR: Overture polygon bbox 42.2x50.1m, 8 points, is not the L-shaped building outline (merged/yard-scale).
+              Sculpted evidence L form (30x9m long wing + 17x9m cross wing) centred on footprint centroid, long axis NE-SW
+              per photo captions; do not treat polygon as building footprint.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0198280f-f2a3-4efb-a95b-89309f06980f
+        nrhpRef: '86002063'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002063
+        materials:
+          ref: '86002063'
+          name: Garage and Fire Station
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86002063.py
+          model: public/models/montana/86002063.gltf
+          bytes: 106235
+          triangles: 682
+          eaveHeightM: 3.7
+          totalHeightM: 7.77
+          iterations: 3
+          review: public/data/nrhp-enrich/manual-review/86002063-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86002063-render1.png
+          - public/data/nrhp-enrich/manual-review/86002063-render2.png
+          - public/data/nrhp-enrich/manual-review/86002063-render3.png
+          - public/data/nrhp-enrich/manual-review/86002063-render3-oblique.png
+          - public/data/nrhp-enrich/manual-review/86002063-photo-vs-render.png
+          gaps:
+          - Footprint merged/yard-scale (42x50m); wing dimensions estimated from vehicle-door scale in photos, not surveyed
+          - Orientation/position within footprint inferred from photo captions (looking NW/NE); principal facades SE
+          - Rear/NW fenestration inferred; trim colour not determinable from B/W photos
+          - Sign board modelled blank (no lettering)
+          materials:
+            nrhpRef: '86002063'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002063.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002063.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002063
+            textCache: .cache-nrhp-text/86002063.txt
+            photosCache: .cache-nrhp-photos/86002063.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            captionPagesViewed:
+            - 2
+            - 4
+            evidenceQuotes:
+            - constructed in the Swiss Chalet style and is a one-story building
+            - L shaped plan with a gable roof
+            - wood frame structure with wood horizontal siding, and a composition roof
+            - Originally, all the Swiss Chalet buildings at Fort Peck were stained either brown or gray
+            - There is some minor timber bracketing on the structure
+            overtureRelease: 2026-11-18.0
+            gersId: 0198280f-f2a3-4efb-a95b-89309f06980f
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86002063.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86002063-render1.png
+            - public/data/nrhp-enrich/manual-review/86002063-render2.png
+            - public/data/nrhp-enrich/manual-review/86002063-render3.png
+            - public/data/nrhp-enrich/manual-review/86002063-render3-oblique.png
+            - public/data/nrhp-enrich/manual-review/86002063-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86002063-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'MAJOR: Overture polygon bbox 42.2x50.1m, 8 points, is not the L-shaped building outline (merged/yard-scale).
+            Sculpted evidence L form (30x9m long wing + 17x9m cross wing) centred on footprint centroid, long axis NE-SW per
+            photo captions; do not treat polygon as building footprint.'
+      state: montana
+      synthesis:
+        name: Garage and Fire Station
+        stories:
+          value: 1
+          evidence: Swiss Chalet style and one-story building
+        primaryMaterial:
+          value: wood frame, horizontal wood siding
+          evidence: wood frame structure with wood horizontal siding
+        roofForm:
+          value: gable
+          evidence: L shaped plan with gable roof
+        style:
+          value: Swiss Chalet
+          evidence: constructed in Swiss Chalet style
+        features:
+        - value: L-shaped plan
+          evidence: It is an L shaped plan
+        - value: composition roof
+          evidence: wood horizontal siding, and composition roof
+        color:
+          value: brown or gray stain originally
+          evidence: originally stained either brown or gray
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86002063.py
+        review: public/data/nrhp-enrich/manual-review/86002063-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Garage and Fire Station
+        photo:
+          additions: none visible; central metal chimney stack
+          bays: 3
+          disagree: null
+          notes: Three large vehicle doors visible (2 on long right wing, 1 on left gable wing) plus pedestrian doors/windows;
+            horizontal siding; vehicles foreground
+          porch: null
+          roof: low gable roofs, bracketed eaves; L-shaped wings
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 106235
+        triangles: 682
+        iterations: 3
+        gaps:
+        - Footprint merged/yard-scale (42x50m); wing dimensions estimated from vehicle-door scale in photos, not surveyed
+        - Orientation/position within footprint inferred from photo captions (looking NW/NE); principal facades SE
+        - Rear/NW fenestration inferred; trim colour not determinable from B/W photos
+        - Sign board modelled blank (no lettering)
+        footprintMismatch: 'MAJOR: Overture polygon bbox 42.2x50.1m, 8 points, is not the L-shaped building outline (merged/yard-scale).
+          Sculpted evidence L form (30x9m long wing + 17x9m cross wing) centred on footprint centroid, long axis NE-SW per
+          photo captions; do not treat polygon as building footprint.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002063.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002063.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002063
+          evidence:
+          - constructed in the Swiss Chalet style and is a one-story building
+          - L shaped plan with a gable roof
+          - wood frame structure with wood horizontal siding, and a composition roof
+          - Originally, all the Swiss Chalet buildings at Fort Peck were stained either brown or gray
+          - There is some minor timber bracketing on the structure
+          photoPages:
+          - 1
+          - 3
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86002063.py
+  13753afb-59fe-40a0-aa4f-79f8a882bdc7:
+    gersId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+    nrhpRefs:
+    - 06001092
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/13753afb-59fe-40a0-aa4f-79f8a882bdc7.gltf
+    modelPath: models/montana/valley/models-by-gers/13753afb-59fe-40a0-aa4f-79f8a882bdc7.gltf
+    bytes: 369301
+    sha256: 8a5d40286177a630e0bfa5752a1ae965475ef24020e46a8d5a1277dec0d3d6b8
+    web:
+    - ref: 06001092
+      name: Rundle Building
+      city: Glasgow
+      county: Valley
+      address: 208 Fifth St. S
+      lon: -106.6373001
+      lat: 48.1938445
+      gers: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+      confidence: high
+      provisional: false
+      eave: 10.11
+      total: 11.15
+      heightSource: overture-height
+      bytes: 369301
+      triangles: 2504
+      path: models/montana/valley/models-by-gers/13753afb-59fe-40a0-aa4f-79f8a882bdc7.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - South upper windows modeled 7 on alley edge + west/notch windows vs text 9 across south elevation (photo p.3 shows
+        fewer)
+      - Painted Glasgow Courier sign represented as blank sign field, no lettering
+      - Terra cotta tile color (teal accent) inferred; B&W photos
+      - Interior pressed-tin ceiling (photo p.5) not modeled
+      footprintMismatch: 'Minor: footprint polygon (36.9m east edge, 24.1m north edge, chamfered NE corner, SW cul-de-sac
+        notch) used as-is; slightly under announced 90x130ft (27.4x39.6m).'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001092.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001092.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001092
+        evidence:
+        - rectangular, brick, three-story Western Commercial building
+        - colorful detailed terra cotta tile work, raised brick arches, and coped, shaped parapet walls
+        - northeast corner features an angled entry
+        - forty-five degree bay at the entry, like the end bays of the facades, extend slightly beyond the plane of the wall,
+          and each terminate in a high, shaped parapet
+        - ten window openings on each floor of the second and third story levels of the north elevation
+        - 15 window openings on each of the second and third floor levels on the east elevation
+        - south elevation faces an alley and is unpainted concrete, with a metal fire escape
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''flat'',
+        ''stories'': 3.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+      nrhp:
+        ref: 06001092
+        point:
+        - -106.63745679599998
+        - 48.193836058000045
+        polygon: null
+        name: Rundle Building
+        resourceType: building
+        address: 208 Fifth St. S
+        city: Glasgow
+        county: Valley
+        state: MONTANA
+        certDate: 2006-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 06001092
+        name: Rundle Building
+        nrhpRef: 06001092
+        buildingId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+        eaveHeightM: 10.11
+        totalHeightM: 11.15
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''flat'',
+          ''stories'': 3.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        city: Glasgow
+        county: Valley
+        address: 208 Fifth St. S
+        confidence: high
+        provisional: false
+        lon: -106.6373001
+        lat: 48.1938445
+        heightSource: overture-height
+        path: models/montana/06001092.gltf
+        bytes: 369301
+        triangles: 2504
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Rundle Building
+          photo:
+            additions: ground-floor storefronts with flat canopy/awning at corner entrance; smooth stone/concrete-clad ground
+              floor below brick upper floors
+            bays: null
+            disagree: null
+            notes: B&W corner view; 3-story brick Western Commercial block, chamfered corner bay with arched terra-cotta panels
+              over top-floor windows, decorative tile panels and pilasters on both facades, belt courses; bay count not asserted
+              - long facade ~13-14 upper window bays and short facade ~8-9 plus corner bay, foreshortening makes exact count
+              uncertain; confirms flat roof/shaped parapet/terra cotta text
+            porch: null
+            roof: flat roof behind shaped/coped parapet, raised shaped parapet crest at chamfered corner
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/06001092.py
+          review: public/data/nrhp-enrich/manual-review/06001092-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+          nrhpRef: 06001092
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001092
+          materials:
+            ref: 06001092
+            name: Rundle Building
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/06001092.py
+            model: public/models/montana/06001092.gltf
+            bytes: 369301
+            triangles: 2504
+            eaveHeightM: 9.85
+            totalHeightM: 11.15
+            iterations: 2
+            gaps:
+            - South upper windows modeled 7 on alley edge + west/notch windows vs text 9 across south elevation (photo p.3
+              shows fewer)
+            - Painted Glasgow Courier sign represented as blank sign field, no lettering
+            - Terra cotta tile color (teal accent) inferred; B&W photos
+            - Interior pressed-tin ceiling (photo p.5) not modeled
+            review: public/data/nrhp-enrich/manual-review/06001092-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/06001092-render1.png
+            - public/data/nrhp-enrich/manual-review/06001092-render2.png
+            - public/data/nrhp-enrich/manual-review/06001092-render2-south.png
+            - public/data/nrhp-enrich/manual-review/06001092-photo-vs-render.png
+            footprintMismatch: 'Minor: footprint polygon (36.9m east edge, 24.1m north edge, chamfered NE corner, SW cul-de-sac
+              notch) used as-is; slightly under announced 90x130ft (27.4x39.6m).'
+            materials:
+              nrhpRef: 06001092
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001092.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001092.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001092
+              textCache: .cache-nrhp-text/06001092.txt
+              photosCache: .cache-nrhp-photos/06001092.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed: []
+              evidenceQuotes:
+              - rectangular, brick, three-story Western Commercial building
+              - colorful detailed terra cotta tile work, raised brick arches, and coped, shaped parapet walls
+              - northeast corner features an angled entry
+              - forty-five degree bay at the entry, like the end bays of the facades, extend slightly beyond the plane of
+                the wall, and each terminate in a high, shaped parapet
+              - ten window openings on each floor of the second and third story levels of the north elevation
+              - 15 window openings on each of the second and third floor levels on the east elevation
+              - south elevation faces an alley and is unpainted concrete, with a metal fire escape
+              overtureRelease: 2026-11-18.0
+              gersId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/06001092.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/06001092-render1.png
+              - public/data/nrhp-enrich/manual-review/06001092-render2.png
+              - public/data/nrhp-enrich/manual-review/06001092-render2-south.png
+              - public/data/nrhp-enrich/manual-review/06001092-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/06001092-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+        nrhpRef: 06001092
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001092
+        materials:
+          ref: 06001092
+          name: Rundle Building
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/06001092.py
+          model: public/models/montana/06001092.gltf
+          bytes: 369301
+          triangles: 2504
+          eaveHeightM: 9.85
+          totalHeightM: 11.15
+          iterations: 2
+          gaps:
+          - South upper windows modeled 7 on alley edge + west/notch windows vs text 9 across south elevation (photo p.3 shows
+            fewer)
+          - Painted Glasgow Courier sign represented as blank sign field, no lettering
+          - Terra cotta tile color (teal accent) inferred; B&W photos
+          - Interior pressed-tin ceiling (photo p.5) not modeled
+          review: public/data/nrhp-enrich/manual-review/06001092-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/06001092-render1.png
+          - public/data/nrhp-enrich/manual-review/06001092-render2.png
+          - public/data/nrhp-enrich/manual-review/06001092-render2-south.png
+          - public/data/nrhp-enrich/manual-review/06001092-photo-vs-render.png
+          footprintMismatch: 'Minor: footprint polygon (36.9m east edge, 24.1m north edge, chamfered NE corner, SW cul-de-sac
+            notch) used as-is; slightly under announced 90x130ft (27.4x39.6m).'
+          materials:
+            nrhpRef: 06001092
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001092.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001092.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001092
+            textCache: .cache-nrhp-text/06001092.txt
+            photosCache: .cache-nrhp-photos/06001092.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed: []
+            evidenceQuotes:
+            - rectangular, brick, three-story Western Commercial building
+            - colorful detailed terra cotta tile work, raised brick arches, and coped, shaped parapet walls
+            - northeast corner features an angled entry
+            - forty-five degree bay at the entry, like the end bays of the facades, extend slightly beyond the plane of the
+              wall, and each terminate in a high, shaped parapet
+            - ten window openings on each floor of the second and third story levels of the north elevation
+            - 15 window openings on each of the second and third floor levels on the east elevation
+            - south elevation faces an alley and is unpainted concrete, with a metal fire escape
+            overtureRelease: 2026-11-18.0
+            gersId: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/06001092.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/06001092-render1.png
+            - public/data/nrhp-enrich/manual-review/06001092-render2.png
+            - public/data/nrhp-enrich/manual-review/06001092-render2-south.png
+            - public/data/nrhp-enrich/manual-review/06001092-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/06001092-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Rundle Building
+        stories:
+          value: 3
+          evidence: rectangular, brick, three-story Western Commercial building
+        primaryMaterial:
+          value: brick
+          evidence: brick, three-story Western Commercial building
+        roofForm:
+          value: flat
+          evidence: The roof is flat
+        style:
+          value: Western Commercial with Spanish Mission Revival elements
+          evidence: Western Commercial style highlighted with Spanish Mission Revival elements
+        features:
+        - value: terra cotta tile work
+          evidence: colorful detailed terra cotta tile work
+        - value: shaped parapet walls
+          evidence: coped, shaped parapet walls
+        - value: raised brick arches
+          evidence: raised brick arches
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/06001092.py
+        review: public/data/nrhp-enrich/manual-review/06001092-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Rundle Building
+        photo:
+          additions: ground-floor storefronts with flat canopy/awning at corner entrance; smooth stone/concrete-clad ground
+            floor below brick upper floors
+          bays: null
+          disagree: null
+          notes: B&W corner view; 3-story brick Western Commercial block, chamfered corner bay with arched terra-cotta panels
+            over top-floor windows, decorative tile panels and pilasters on both facades, belt courses; bay count not asserted
+            - long facade ~13-14 upper window bays and short facade ~8-9 plus corner bay, foreshortening makes exact count
+            uncertain; confirms flat roof/shaped parapet/terra cotta text
+          porch: null
+          roof: flat roof behind shaped/coped parapet, raised shaped parapet crest at chamfered corner
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 369301
+        triangles: 2504
+        iterations: 2
+        gaps:
+        - South upper windows modeled 7 on alley edge + west/notch windows vs text 9 across south elevation (photo p.3 shows
+          fewer)
+        - Painted Glasgow Courier sign represented as blank sign field, no lettering
+        - Terra cotta tile color (teal accent) inferred; B&W photos
+        - Interior pressed-tin ceiling (photo p.5) not modeled
+        footprintMismatch: 'Minor: footprint polygon (36.9m east edge, 24.1m north edge, chamfered NE corner, SW cul-de-sac
+          notch) used as-is; slightly under announced 90x130ft (27.4x39.6m).'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001092.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001092.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001092
+          evidence:
+          - rectangular, brick, three-story Western Commercial building
+          - colorful detailed terra cotta tile work, raised brick arches, and coped, shaped parapet walls
+          - northeast corner features an angled entry
+          - forty-five degree bay at the entry, like the end bays of the facades, extend slightly beyond the plane of the
+            wall, and each terminate in a high, shaped parapet
+          - ten window openings on each floor of the second and third story levels of the north elevation
+          - 15 window openings on each of the second and third floor levels on the east elevation
+          - south elevation faces an alley and is unpainted concrete, with a metal fire escape
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/06001092.py
+  18ff148e-f350-46ea-ae3d-f4213d99135f:
+    gersId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+    nrhpRefs:
+    - '86000679'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/18ff148e-f350-46ea-ae3d-f4213d99135f.gltf
+    modelPath: models/montana/valley/models-by-gers/18ff148e-f350-46ea-ae3d-f4213d99135f.gltf
+    bytes: 386281
+    sha256: 70a52349aa3406950ae0f1542e66148113170f36d0382a89f0b87b541b01fc99
+    web:
+    - ref: '86000679'
+      name: US Post Office and Courthouse--Glasgow Main
+      city: Glasgow
+      county: Valley
+      address: 605 Second Ave. S
+      lon: -106.6387296
+      lat: 48.1943955
+      gers: 18ff148e-f350-46ea-ae3d-f4213d99135f
+      confidence: medium
+      provisional: false
+      eave: 9.6
+      total: 17.1
+      heightSource: overture-floors
+      bytes: 386281
+      triangles: 2616
+      path: models/montana/valley/models-by-gers/18ff148e-f350-46ea-ae3d-f4213d99135f.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Cornice height 14.9m by photo proportion; manifest 9.6m overture-floors rejected as too low
+      - Rear elevation not photographed; built from text only; fire escape simplified
+      - Inscription band blank, no lettering; fluting suggested by groove strips
+      footprintMismatch: 'Minor: footprint rectangle 28.33x19.06m (extra collinear point on front edge) fits main block, used
+        as-is, front NE edge; rear mail platform and fire escape extend beyond polygon per text.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000679.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000679.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000679
+        evidence:
+        - three stories in height with a full basement
+        - faced with buff-colored brick
+        - exemplified the Starved Classicism design style
+        - The roof is flat, built-up tar composition
+        - central section of the facade is defined by recessing it slightly from the end wings
+        - Four flat, fluted piers
+        - wide, flat travertine course, suggesting a Classical entablature
+        - frieze is plain except for four incised circles
+        - square brick chimney
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-floors. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''buff'',
+        ''roofForm'': ''flat'', ''stories'': 3.0, ''photoBays'': 7, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen
+        elevations inferred.'
+    metadata:
+      gersId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+      nrhp:
+        ref: '86000679'
+        point:
+        - -106.63900768999997
+        - 48.19436277800003
+        polygon: null
+        name: US Post Office and Courthouse--Glasgow Main
+        resourceType: building
+        address: 605 Second Ave. S
+        city: Glasgow
+        county: Valley
+        state: MONTANA
+        certDate: 1986-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86000679'
+        name: US Post Office and Courthouse--Glasgow Main
+        nrhpRef: '86000679'
+        buildingId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+        eaveHeightM: 9.6
+        totalHeightM: 17.1
+        heightNote: 'Height source: overture-floors. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''buff'',
+          ''roofForm'': ''flat'', ''stories'': 3.0, ''photoBays'': 7, ''photoRoof'': ''flat''}. Footprint/height Overture;
+          unseen elevations inferred.'
+        city: Glasgow
+        county: Valley
+        address: 605 Second Ave. S
+        confidence: medium
+        provisional: false
+        lon: -106.6387296
+        lat: 48.1943955
+        heightSource: overture-floors
+        path: models/montana/86000679.gltf
+        bytes: 386281
+        triangles: 2616
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: US Post Office and Courthouse--Glasgow Main
+          photo:
+            additions: two-bayed end wings slightly projecting from recessed central section; integral to design per text
+            bays: 7
+            disagree: null
+            notes: Straight-on front view; 2+3+2 bay arrangement with fluted pilasters and round medallions over central section;
+              3 entries at ground floor; parked car in foreground
+            porch: null
+            roof: flat roof behind plain parapet/entablature course; no dormers
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86000679.py
+          review: public/data/nrhp-enrich/manual-review/86000679-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+          nrhpRef: '86000679'
+          heightSource: overture-floors
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000679
+          materials:
+            ref: '86000679'
+            name: US Post Office and Courthouse--Glasgow Main
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86000679.py
+            model: public/models/montana/86000679.gltf
+            bytes: 386281
+            triangles: 2616
+            eaveHeightM: 14.9
+            totalHeightM: 17.1
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/86000679-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86000679-render1.png
+            - public/data/nrhp-enrich/manual-review/86000679-render1-rear.png
+            - public/data/nrhp-enrich/manual-review/86000679-render2.png
+            - public/data/nrhp-enrich/manual-review/86000679-render2-east.png
+            - public/data/nrhp-enrich/manual-review/86000679-photo-vs-render.png
+            gaps:
+            - Cornice height 14.9m by photo proportion; manifest 9.6m overture-floors rejected as too low
+            - Rear elevation not photographed; built from text only; fire escape simplified
+            - Inscription band blank, no lettering; fluting suggested by groove strips
+            materials:
+              nrhpRef: '86000679'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000679.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000679.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000679
+              textCache: .cache-nrhp-text/86000679.txt
+              photosCache: .cache-nrhp-photos/86000679.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - three stories in height with a full basement
+              - faced with buff-colored brick
+              - exemplified the Starved Classicism design style
+              - The roof is flat, built-up tar composition
+              - central section of the facade is defined by recessing it slightly from the end wings
+              - Four flat, fluted piers
+              - wide, flat travertine course, suggesting a Classical entablature
+              - frieze is plain except for four incised circles
+              - square brick chimney
+              overtureRelease: 2026-11-18.0
+              gersId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86000679.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86000679-render1.png
+              - public/data/nrhp-enrich/manual-review/86000679-render1-rear.png
+              - public/data/nrhp-enrich/manual-review/86000679-render2.png
+              - public/data/nrhp-enrich/manual-review/86000679-render2-east.png
+              - public/data/nrhp-enrich/manual-review/86000679-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86000679-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Minor: footprint rectangle 28.33x19.06m (extra collinear point on front edge) fits main block,
+              used as-is, front NE edge; rear mail platform and fire escape extend beyond polygon per text.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+        nrhpRef: '86000679'
+        heightSource: overture-floors
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000679
+        materials:
+          ref: '86000679'
+          name: US Post Office and Courthouse--Glasgow Main
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86000679.py
+          model: public/models/montana/86000679.gltf
+          bytes: 386281
+          triangles: 2616
+          eaveHeightM: 14.9
+          totalHeightM: 17.1
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/86000679-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86000679-render1.png
+          - public/data/nrhp-enrich/manual-review/86000679-render1-rear.png
+          - public/data/nrhp-enrich/manual-review/86000679-render2.png
+          - public/data/nrhp-enrich/manual-review/86000679-render2-east.png
+          - public/data/nrhp-enrich/manual-review/86000679-photo-vs-render.png
+          gaps:
+          - Cornice height 14.9m by photo proportion; manifest 9.6m overture-floors rejected as too low
+          - Rear elevation not photographed; built from text only; fire escape simplified
+          - Inscription band blank, no lettering; fluting suggested by groove strips
+          materials:
+            nrhpRef: '86000679'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000679.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000679.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000679
+            textCache: .cache-nrhp-text/86000679.txt
+            photosCache: .cache-nrhp-photos/86000679.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - three stories in height with a full basement
+            - faced with buff-colored brick
+            - exemplified the Starved Classicism design style
+            - The roof is flat, built-up tar composition
+            - central section of the facade is defined by recessing it slightly from the end wings
+            - Four flat, fluted piers
+            - wide, flat travertine course, suggesting a Classical entablature
+            - frieze is plain except for four incised circles
+            - square brick chimney
+            overtureRelease: 2026-11-18.0
+            gersId: 18ff148e-f350-46ea-ae3d-f4213d99135f
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86000679.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86000679-render1.png
+            - public/data/nrhp-enrich/manual-review/86000679-render1-rear.png
+            - public/data/nrhp-enrich/manual-review/86000679-render2.png
+            - public/data/nrhp-enrich/manual-review/86000679-render2-east.png
+            - public/data/nrhp-enrich/manual-review/86000679-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86000679-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Minor: footprint rectangle 28.33x19.06m (extra collinear point on front edge) fits main block,
+            used as-is, front NE edge; rear mail platform and fire escape extend beyond polygon per text.'
+      state: montana
+      synthesis:
+        name: US Post Office and Courthouse--Glasgow Main
+        stories:
+          value: 3
+          evidence: three stories in height with full basement
+        primaryMaterial:
+          value: buff brick with travertine detailing
+          evidence: faced with buff-colored brick, travertine detailing
+        roofForm:
+          value: flat
+          evidence: The roof is flat
+        style:
+          value: Starved Classicism
+          evidence: exemplified the Starved Classicism design style
+        features:
+        - value: travertine entablature course
+          evidence: wide, flat travertine course suggesting entablature
+        - value: two-bayed end wings
+          evidence: ties the two-bayed end wings
+        - value: recessed central section
+          evidence: central section defined by recessing it slightly
+        color:
+          value: buff
+          evidence: exterior faced with buff-colored brick
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86000679.py
+        review: public/data/nrhp-enrich/manual-review/86000679-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: US Post Office and Courthouse--Glasgow Main
+        photo:
+          additions: two-bayed end wings slightly projecting from recessed central section; integral to design per text
+          bays: 7
+          disagree: null
+          notes: Straight-on front view; 2+3+2 bay arrangement with fluted pilasters and round medallions over central section;
+            3 entries at ground floor; parked car in foreground
+          porch: null
+          roof: flat roof behind plain parapet/entablature course; no dormers
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 386281
+        triangles: 2616
+        iterations: 2
+        gaps:
+        - Cornice height 14.9m by photo proportion; manifest 9.6m overture-floors rejected as too low
+        - Rear elevation not photographed; built from text only; fire escape simplified
+        - Inscription band blank, no lettering; fluting suggested by groove strips
+        footprintMismatch: 'Minor: footprint rectangle 28.33x19.06m (extra collinear point on front edge) fits main block,
+          used as-is, front NE edge; rear mail platform and fire escape extend beyond polygon per text.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000679.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000679.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000679
+          evidence:
+          - three stories in height with a full basement
+          - faced with buff-colored brick
+          - exemplified the Starved Classicism design style
+          - The roof is flat, built-up tar composition
+          - central section of the facade is defined by recessing it slightly from the end wings
+          - Four flat, fluted piers
+          - wide, flat travertine course, suggesting a Classical entablature
+          - frieze is plain except for four incised circles
+          - square brick chimney
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86000679.py
+  25efdd6a-6df2-439f-9434-6ca0d8c03c38:
+    gersId: 25efdd6a-6df2-439f-9434-6ca0d8c03c38
+    nrhpRefs:
+    - '86002065'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/25efdd6a-6df2-439f-9434-6ca0d8c03c38.gltf
+    modelPath: models/montana/valley/models-by-gers/25efdd6a-6df2-439f-9434-6ca0d8c03c38.gltf
+    bytes: 84579
+    sha256: 3301c0ac1e8c7967ce1e6534a8082aaf0b56602b8c6e7fb2dfb22acd1fa92a10
+    web:
+    - ref: '86002065'
+      name: School
+      city: Fort Peck
+      county: Valley
+      address: N. Missouri Ave.
+      lon: -106.44919394099998
+      lat: 48.01021535700005
+      gers: 25efdd6a-6df2-439f-9434-6ca0d8c03c38
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 3.9
+      total: 9.31
+      bytes: 84579
+      triangles: 550
+      path: models/montana/valley/models-by-gers/25efdd6a-6df2-439f-9434-6ca0d8c03c38.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Footprint irregular merged main+additions; roof blocks composed within envelope, exact addition seams undocumented
+      - Entry projection extends south of composed main block
+      - Paint color from B/W photos inferred dark
+      footprintMismatch: Footprint 31.6x19.8m irregular area343 consistent with school+two additions merged
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002065.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002065.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002065
+      matchEvidence:
+      - 23.3m
+      - road match missouri avenue
+      independentReview: true
+    metadata:
+      gersId: 25efdd6a-6df2-439f-9434-6ca0d8c03c38
+      held: false
+      heldReason: null
+      nrhp:
+        ref: '86002065'
+        name: School
+        city: Fort Peck
+        county: Valley
+        address: N. Missouri Ave.
+        contributingBuildings: 1
+      model:
+        slug: '86002065'
+        name: School
+        nrhpRef: '86002065'
+        buildingId: 25efdd6a-6df2-439f-9434-6ca0d8c03c38
+        eaveHeightM: 3.9
+        totalHeightM: 9.31
+        bytes: 84579
+        triangles: 550
+        path: models/montana/by-gers/25efdd6a-6df2-439f-9434-6ca0d8c03c38/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002065.py
+          review: pipeline/manual-review/86002065-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002065.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002065.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002065
+        materials:
+        - horizontal wood siding
+        - composition roofing
+        - timbered entry
+        match:
+          tier: B
+          distanceM: 23.3
+          areaM2: 343
+          heightM: 4.6429572105407715
+          evidence:
+          - 23.3m
+          - road match missouri avenue
+        evidence:
+        - 'Text: Swiss Chalet 1-story gable+cupola rectangular projecting entry, horizontal wood siding, composition roof,
+          timbered entry, 1935/37 additions, sealed double-hung five-in-row either side front door w/ slit tops'
+        - 'Photos viewed: long dark siding block broad gable, small louvered cupola, sealed window band, lower end addition'
+        gaps:
+        - Footprint irregular merged main+additions; roof blocks composed within envelope, exact addition seams undocumented
+        - Entry projection extends south of composed main block
+        - Paint color from B/W photos inferred dark
+        footprintMismatch: Footprint 31.6x19.8m irregular area343 consistent with school+two additions merged
+        iterations: 3
+        independentReview:
+          reviewer: independent tranche 2, did not sculpt
+          iteration: 3
+          gaps:
+          - Footprint irregular merged main+additions; roof blocks composed within envelope, exact addition seams undocumented
+          - Entry projection extends south of composed main block
+          - Paint color from B/W photos inferred dark
+        renders:
+        - pipeline/manual-review/86002065-render1.png
+        - pipeline/manual-review/86002065-render2.png
+        - pipeline/manual-review/86002065-render3.png
+  47a586be-b34e-4f6a-ae5e-6382b05cd627:
+    gersId: 47a586be-b34e-4f6a-ae5e-6382b05cd627
+    nrhpRefs:
+    - '82003180'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/47a586be-b34e-4f6a-ae5e-6382b05cd627.gltf
+    modelPath: models/montana/valley/models-by-gers/47a586be-b34e-4f6a-ae5e-6382b05cd627.gltf
+    bytes: 121144
+    sha256: 2c583156186eafca20e7b1c1a5a796e7b1db53f54566335b4855f25940b8273f
+    web:
+    - ref: '82003180'
+      name: Sargent, Charles C., House
+      city: Nashua
+      county: Valley
+      address: 615 Front St.
+      lon: -106.35531234899997
+      lat: 48.132287682000026
+      gers: 47a586be-b34e-4f6a-ae5e-6382b05cd627
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 4.55
+      total: 8.15
+      bytes: 121144
+      triangles: 798
+      path: models/montana/valley/models-by-gers/47a586be-b34e-4f6a-ae5e-6382b05cd627.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003180.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003180.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003180
+      matchEvidence:
+      - 5.3m
+      - road match front street
+      - address number 613~615
+      independentReview: true
+    metadata:
+      gersId: 47a586be-b34e-4f6a-ae5e-6382b05cd627
+      nrhp:
+        ref: '82003180'
+        name: Sargent, Charles C., House
+        address: 615 Front St.
+        city: Nashua
+        county: Valley
+        state: MONTANA
+        contributingBuildings: 1
+      match:
+        gers: 47a586be-b34e-4f6a-ae5e-6382b05cd627
+        distanceM: 5.3
+        evidence:
+        - 5.3m
+        - road match front street
+        - address number 613~615
+        sources:
+        - Microsoft ML Buildings
+        - OpenStreetMap
+        osmRecordIds:
+        - w1300150323@1
+        overtureHeightM: 4.34399938583374
+        overtureAreaM2: 206
+        tier: B
+        score: 32.5
+        rule: Jennings 2026-12-24 threshold reduction (accepted-next-batch.json)
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/82003180.py
+        iterations: 3
+        gaps:
+        - Exposed rafter ends / 4-over-1 lights simplified to panels
+        - Footprint ML-inflated vs documented main-block dims; composed within envelope
+        footprintMismatch: Footprint 206m2 stepped vs 31x42ft (121m2) excl porches; shape incl porches/bay plausible, not
+          clearly wrong
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003180.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003180.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003180
+          evidence:
+          - 'Text: 1.5st Arts&Crafts shingle bungalow 31x42ft excl porches, gable projecting eaves, shed dormers N4/S3 casements,
+            integral enclosed front porch band windows center door, east shed bay 6 narrow sash, paired 4/1 gable ends, 2
+            rear porches, 2 brick chimneys'
+          - 'Photos NW/S/W viewed: light shingle, dark steep gable, full-width enclosed porch, shed dormer, east bay'
+          photoPages: Photos PDF pp.1,3,5 (NW, S, W elevations); caption sheets interleaved
+          textCache: conflation/batch2/cache/82003180-Text.pdf
+          photosCache: conflation/batch2/cache/82003180-Photos.pdf
+        bytes: 121144
+        triangles: 798
+        eaveHeightM: 4.55
+        totalHeightM: 8.15
+        heightSource: 1.5 stories + steep gable from text/photos; Overture height 4.34m approx eave; ridge/chimney estimated
+          from photo proportions
+        review: pipeline/manual-review/82003180-REVIEW.md
+        renders:
+        - pipeline/manual-review/82003180-render1.png
+        - pipeline/manual-review/82003180-render2.png
+        - pipeline/manual-review/82003180-render3.png
+        method: 'Manually sculpted bespoke script from nomination text read + photos viewed; Overture footprint-rooted via
+          _batch2_builder; render-vs-photo iterated. '
+        independentReview:
+          date: '2026-12-27'
+          reviewer: independent (did not sculpt)
+          verdict: fixed
+          render: pipeline/manual-review/82003180-render3.png
+          footprintCheck: '206m2 vs documented 121m2 excl porches (~150 incl porches/bay): inflated but shape/address fit,
+            not clearly wrong'
+          changes:
+          - Porch band windows narrowed with posts/mullions (was merged dark band)
+          - Dormer casements separated; west windows narrowed
+          - Eave bracket/rafter ends added; chimneys slimmed/muted
+          gaps:
+          - Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held
+      model:
+        slug: '82003180'
+        name: Sargent, Charles C., House
+        nrhpRef: '82003180'
+        buildingId: 47a586be-b34e-4f6a-ae5e-6382b05cd627
+        eaveHeightM: 4.55
+        totalHeightM: 8.15
+        heightSource: 1.5 stories + steep gable from text/photos; Overture height 4.34m approx eave; ridge/chimney estimated
+          from photo proportions
+        city: Nashua
+        county: Valley
+        address: 615 Front St.
+        lon: -106.35531234899997
+        lat: 48.132287682000026
+        bytes: 121144
+        triangles: 798
+      provenance:
+        gersId: 47a586be-b34e-4f6a-ae5e-6382b05cd627
+        nrhpRef: '82003180'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003180.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003180.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003180
+          evidence:
+          - 'Text: 1.5st Arts&Crafts shingle bungalow 31x42ft excl porches, gable projecting eaves, shed dormers N4/S3 casements,
+            integral enclosed front porch band windows center door, east shed bay 6 narrow sash, paired 4/1 gable ends, 2
+            rear porches, 2 brick chimneys'
+          - 'Photos NW/S/W viewed: light shingle, dark steep gable, full-width enclosed porch, shed dormer, east bay'
+          photoPages: Photos PDF pp.1,3,5 (NW, S, W elevations); caption sheets interleaved
+          textCache: conflation/batch2/cache/82003180-Text.pdf
+          photosCache: conflation/batch2/cache/82003180-Photos.pdf
+        heightSource: 1.5 stories + steep gable from text/photos; Overture height 4.34m approx eave; ridge/chimney estimated
+          from photo proportions
+      evidence:
+      - 'Text: 1.5st Arts&Crafts shingle bungalow 31x42ft excl porches, gable projecting eaves, shed dormers N4/S3 casements,
+        integral enclosed front porch band windows center door, east shed bay 6 narrow sash, paired 4/1 gable ends, 2 rear
+        porches, 2 brick chimneys'
+      - 'Photos NW/S/W viewed: light shingle, dark steep gable, full-width enclosed porch, shed dormer, east bay'
+      gaps:
+      - Exposed rafter ends / 4-over-1 lights simplified to panels
+      - Footprint ML-inflated vs documented main-block dims; composed within envelope
+      - Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held
+      footprintMismatch: Footprint 206m2 stepped vs 31x42ft (121m2) excl porches; shape incl porches/bay plausible, not clearly
+        wrong
+      iterations: 3
+      independentReview:
+        date: '2026-12-27'
+        reviewer: independent (did not sculpt)
+        verdict: fixed
+        render: pipeline/manual-review/82003180-render3.png
+        footprintCheck: '206m2 vs documented 121m2 excl porches (~150 incl porches/bay): inflated but shape/address fit, not
+          clearly wrong'
+        changes:
+        - Porch band windows narrowed with posts/mullions (was merged dark band)
+        - Dormer casements separated; west windows narrowed
+        - Eave bracket/rafter ends added; chimneys slimmed/muted
+        gaps:
+        - Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held
+  4aa6289f-1448-4772-918c-23bc7c769203:
+    gersId: 4aa6289f-1448-4772-918c-23bc7c769203
+    nrhpRefs:
+    - '86002060'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/4aa6289f-1448-4772-918c-23bc7c769203.gltf
+    modelPath: models/montana/valley/models-by-gers/4aa6289f-1448-4772-918c-23bc7c769203.gltf
+    bytes: 282122
+    sha256: f8ac7b1e46ab02385cfff81cde0d852b3bca4786a1c38b5d33295b9fda98d18b
+    web:
+    - ref: '86002060'
+      name: Employee's Hotel and Garage
+      city: Fort Peck
+      county: Valley
+      address: S. Missouri Ave.
+      lon: -106.4466916
+      lat: 48.0084552
+      gers: 4aa6289f-1448-4772-918c-23bc7c769203
+      confidence: low
+      provisional: true
+      eave: 3.4
+      total: 9.6
+      heightSource: overture-height
+      bytes: 282122
+      triangles: 1902
+      path: models/montana/valley/models-by-gers/4aa6289f-1448-4772-918c-23bc7c769203.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT FLAG: provisional/low match, Microsoft ML only; single 45.8x12.0m rectangle modeled as the hotel. The 34-bay
+        flat-roof garage (separate, behind/east, photo p.7) is not in this footprint and is not modeled -- coordinator to
+        confirm footprint is hotel not garage.'
+      - Screened porch and drive-through entry gable project SSE beyond footprint as photographed; front-side assignment (SSE
+        long side) inferred from mall/drive photos, cardinal orientation of mall not in text.
+      - ML height 3.40m rejected; heights/dormer count inferred from photos. Dark brown siding from text stain + B/W tone;
+        shutters light per photos.
+      - Exterior stair/balcony (p.1, WSW end) simplified; screen mesh shown as dark panels with rails.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002060.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002060.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002060
+        evidence:
+        - The hotel is basically rectangular in shape
+        - The hotel is a two-story structure, built in the Swiss Chalet style
+        - The building has a hip roof with dormers and a gable entry on center with exposed timber construction
+        - construction materials included wood framing, horizontal siding, and exposed timbers. The roofing is composite
+        - A screened-in porch is located across the front of the hotel, facing the grass mall
+        - The gable entry extends over a circular drive-through, so that guests are protected from the weather
+        - The garage is located behind and to the east of the hotel
+        - It has 17 bays on either side of the structure, totalling 34
+        - buildings ... were stained brown or gray with darker trim
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''gray'', ''roofForm'':
+        ''pitched'', ''stories'': 2.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 4aa6289f-1448-4772-918c-23bc7c769203
+      nrhp:
+        ref: '86002060'
+        point:
+        - -106.44686240199997
+        - 48.008355220000055
+        polygon: null
+        name: Employee's Hotel and Garage
+        resourceType: building
+        address: S. Missouri Ave.
+        city: Fort Peck
+        county: Valley
+        state: MONTANA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86002060'
+        name: Employee's Hotel and Garage
+        nrhpRef: '86002060'
+        buildingId: 4aa6289f-1448-4772-918c-23bc7c769203
+        eaveHeightM: 3.4
+        totalHeightM: 9.6
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''gray'',
+          ''roofForm'': ''pitched'', ''stories'': 2.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Fort Peck
+        county: Valley
+        address: S. Missouri Ave.
+        confidence: low
+        provisional: true
+        lon: -106.4466916
+        lat: 48.0084552
+        heightSource: overture-height
+        path: models/montana/86002060.gltf
+        bytes: 282122
+        triangles: 1902
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Employee's Hotel and Garage
+          photo:
+            additions: long two-story wing extending to rear/right behind hipped front block
+            bays: null
+            disagree: 'photo is a rear/side elevation: screened front porch and drive-through gable entry from text are not
+              visible here'
+            notes: Dark horizontal siding, exposed-timber character not legible; windows regular on side wing; usable for
+              massing/roof, not principal facade
+            porch: no front porch visible; exterior stair to second-floor balcony/deck on this elevation
+            roof: broad hipped roof on front block; gabled/dormered roof on long wing behind
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002060.py
+          review: public/data/nrhp-enrich/manual-review/86002060-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 2.0
+          impliedHeightM: 6.4
+          eaveHeightM: 3.4
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 4aa6289f-1448-4772-918c-23bc7c769203
+          nrhpRef: '86002060'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002060
+          materials:
+            ref: '86002060'
+            name: Employee's Hotel and Garage
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86002060.py
+            model: public/models/montana/86002060.gltf
+            bytes: 282122
+            triangles: 1902
+            eaveHeightM: 6.3
+            ridgeHeightM: 9.1
+            totalHeightM: 9.6
+            heightNote: Manual model from nomination Description + photos pp.1,3,5; ML footprint 45.8x12.0m rotated ENE (provisional/low),
+              ML height 3.40m rejected for 2-story Swiss Chalet hip roof, eave 6.3m/ridge 9.1m/chimney 9.6m inferred from
+              photo proportions. Screened porch + drive-through entry project SSE beyond footprint; separate 34-bay garage
+              not modeled.
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/86002060-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86002060-render1.png
+            - public/data/nrhp-enrich/manual-review/86002060-render2.png
+            - public/data/nrhp-enrich/manual-review/86002060-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/86002060-photo-vs-render.png
+            gaps:
+            - 'FOOTPRINT FLAG: provisional/low match, Microsoft ML only; single 45.8x12.0m rectangle modeled as the hotel.
+              The 34-bay flat-roof garage (separate, behind/east, photo p.7) is not in this footprint and is not modeled --
+              coordinator to confirm footprint is hotel not garage.'
+            - Screened porch and drive-through entry gable project SSE beyond footprint as photographed; front-side assignment
+              (SSE long side) inferred from mall/drive photos, cardinal orientation of mall not in text.
+            - ML height 3.40m rejected; heights/dormer count inferred from photos. Dark brown siding from text stain + B/W
+              tone; shutters light per photos.
+            - Exterior stair/balcony (p.1, WSW end) simplified; screen mesh shown as dark panels with rails.
+            materials:
+              nrhpRef: '86002060'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002060.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002060.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002060
+              textCache: .cache-nrhp-text/86002060.txt
+              photosCache: .cache-nrhp-photos/86002060.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              evidenceQuotes:
+              - The hotel is basically rectangular in shape
+              - The hotel is a two-story structure, built in the Swiss Chalet style
+              - The building has a hip roof with dormers and a gable entry on center with exposed timber construction
+              - construction materials included wood framing, horizontal siding, and exposed timbers. The roofing is composite
+              - A screened-in porch is located across the front of the hotel, facing the grass mall
+              - The gable entry extends over a circular drive-through, so that guests are protected from the weather
+              - The garage is located behind and to the east of the hotel
+              - It has 17 bays on either side of the structure, totalling 34
+              - buildings ... were stained brown or gray with darker trim
+              overtureRelease: 2026-11-18.0
+              gersId: 4aa6289f-1448-4772-918c-23bc7c769203
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86002060.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86002060-render1.png
+              - public/data/nrhp-enrich/manual-review/86002060-render2.png
+              - public/data/nrhp-enrich/manual-review/86002060-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/86002060-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86002060-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              fetchNote: Cache-first; no NPS fetch in this batch (text + photos already cached).
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 4aa6289f-1448-4772-918c-23bc7c769203
+        nrhpRef: '86002060'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002060
+        materials:
+          ref: '86002060'
+          name: Employee's Hotel and Garage
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86002060.py
+          model: public/models/montana/86002060.gltf
+          bytes: 282122
+          triangles: 1902
+          eaveHeightM: 6.3
+          ridgeHeightM: 9.1
+          totalHeightM: 9.6
+          heightNote: Manual model from nomination Description + photos pp.1,3,5; ML footprint 45.8x12.0m rotated ENE (provisional/low),
+            ML height 3.40m rejected for 2-story Swiss Chalet hip roof, eave 6.3m/ridge 9.1m/chimney 9.6m inferred from photo
+            proportions. Screened porch + drive-through entry project SSE beyond footprint; separate 34-bay garage not modeled.
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/86002060-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86002060-render1.png
+          - public/data/nrhp-enrich/manual-review/86002060-render2.png
+          - public/data/nrhp-enrich/manual-review/86002060-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/86002060-photo-vs-render.png
+          gaps:
+          - 'FOOTPRINT FLAG: provisional/low match, Microsoft ML only; single 45.8x12.0m rectangle modeled as the hotel. The
+            34-bay flat-roof garage (separate, behind/east, photo p.7) is not in this footprint and is not modeled -- coordinator
+            to confirm footprint is hotel not garage.'
+          - Screened porch and drive-through entry gable project SSE beyond footprint as photographed; front-side assignment
+            (SSE long side) inferred from mall/drive photos, cardinal orientation of mall not in text.
+          - ML height 3.40m rejected; heights/dormer count inferred from photos. Dark brown siding from text stain + B/W tone;
+            shutters light per photos.
+          - Exterior stair/balcony (p.1, WSW end) simplified; screen mesh shown as dark panels with rails.
+          materials:
+            nrhpRef: '86002060'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002060.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002060.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002060
+            textCache: .cache-nrhp-text/86002060.txt
+            photosCache: .cache-nrhp-photos/86002060.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            evidenceQuotes:
+            - The hotel is basically rectangular in shape
+            - The hotel is a two-story structure, built in the Swiss Chalet style
+            - The building has a hip roof with dormers and a gable entry on center with exposed timber construction
+            - construction materials included wood framing, horizontal siding, and exposed timbers. The roofing is composite
+            - A screened-in porch is located across the front of the hotel, facing the grass mall
+            - The gable entry extends over a circular drive-through, so that guests are protected from the weather
+            - The garage is located behind and to the east of the hotel
+            - It has 17 bays on either side of the structure, totalling 34
+            - buildings ... were stained brown or gray with darker trim
+            overtureRelease: 2026-11-18.0
+            gersId: 4aa6289f-1448-4772-918c-23bc7c769203
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86002060.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86002060-render1.png
+            - public/data/nrhp-enrich/manual-review/86002060-render2.png
+            - public/data/nrhp-enrich/manual-review/86002060-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/86002060-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86002060-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            fetchNote: Cache-first; no NPS fetch in this batch (text + photos already cached).
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Employee's Hotel and Garage
+        stories:
+          value: 2
+          evidence: hotel is a two-story structure
+        primaryMaterial:
+          value: wood framing, horizontal siding, exposed timbers
+          evidence: materials included wood framing, horizontal siding, and exposed timbers
+        roofForm:
+          value: hip with dormers; gable entry
+          evidence: building has a hip roof with dormers and a gable entry
+        style:
+          value: Swiss Chalet
+          evidence: two-story structure, built in the Swiss Chalet style
+        features:
+        - value: exposed timber construction
+          evidence: gable entry on center with exposed timber construction
+        - value: screened-in front porch
+          evidence: screened-in porch is located across the front
+        - value: drive-through gable entry
+          evidence: gable entry extends over a circular drive-through
+        - value: dormers
+          evidence: hip roof with dormers
+        color:
+          value: stained brown or gray, darker trim
+          evidence: buildings ... were stained brown or gray with darker trim
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86002060.py
+        review: public/data/nrhp-enrich/manual-review/86002060-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 2.0
+        impliedHeightM: 6.4
+        eaveHeightM: 3.4
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Employee's Hotel and Garage
+        photo:
+          additions: long two-story wing extending to rear/right behind hipped front block
+          bays: null
+          disagree: 'photo is a rear/side elevation: screened front porch and drive-through gable entry from text are not
+            visible here'
+          notes: Dark horizontal siding, exposed-timber character not legible; windows regular on side wing; usable for massing/roof,
+            not principal facade
+          porch: no front porch visible; exterior stair to second-floor balcony/deck on this elevation
+          roof: broad hipped roof on front block; gabled/dormered roof on long wing behind
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 282122
+        triangles: 1902
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT FLAG: provisional/low match, Microsoft ML only; single 45.8x12.0m rectangle modeled as the hotel. The
+          34-bay flat-roof garage (separate, behind/east, photo p.7) is not in this footprint and is not modeled -- coordinator
+          to confirm footprint is hotel not garage.'
+        - Screened porch and drive-through entry gable project SSE beyond footprint as photographed; front-side assignment
+          (SSE long side) inferred from mall/drive photos, cardinal orientation of mall not in text.
+        - ML height 3.40m rejected; heights/dormer count inferred from photos. Dark brown siding from text stain + B/W tone;
+          shutters light per photos.
+        - Exterior stair/balcony (p.1, WSW end) simplified; screen mesh shown as dark panels with rails.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002060.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002060.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002060
+          evidence:
+          - The hotel is basically rectangular in shape
+          - The hotel is a two-story structure, built in the Swiss Chalet style
+          - The building has a hip roof with dormers and a gable entry on center with exposed timber construction
+          - construction materials included wood framing, horizontal siding, and exposed timbers. The roofing is composite
+          - A screened-in porch is located across the front of the hotel, facing the grass mall
+          - The gable entry extends over a circular drive-through, so that guests are protected from the weather
+          - The garage is located behind and to the east of the hotel
+          - It has 17 bays on either side of the structure, totalling 34
+          - buildings ... were stained brown or gray with darker trim
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86002060.py
+  62c541be-a4a4-43be-8e98-df7d186cc84a:
+    gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+    nrhpRefs:
+    - '86002058'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/62c541be-a4a4-43be-8e98-df7d186cc84a.gltf
+    modelPath: models/montana/valley/models-by-gers/62c541be-a4a4-43be-8e98-df7d186cc84a.gltf
+    bytes: 304605
+    sha256: ba3676046df58cbb0fd3ffced17dba860f127dadaca0044ab12feaa3f8c6690e
+    web:
+    - ref: '86002058'
+      name: Administration Building
+      city: Fort Peck
+      county: Valley
+      address: E. Kansas Ave.
+      lon: -106.4452968
+      lat: 48.0100793
+      gers: 62c541be-a4a4-43be-8e98-df7d186cc84a
+      confidence: medium
+      provisional: false
+      eave: 5.02
+      total: 13.6
+      heightSource: overture-height
+      bytes: 304605
+      triangles: 2066
+      path: models/montana/valley/models-by-gers/62c541be-a4a4-43be-8e98-df7d186cc84a.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT SCOPE: 70.9m complex polygon vs text flanking dependencies/temporary wings removed; may include later wings.
+        Dependencies modeled lower, fenestration inferred.'
+      - Photo pitched gable roof overrides text parapeted wording; cupola confirmed both.
+      - Eave 7.0/ridge 10.3/finial 13.6m photo proportion; ML 5.02m rejected.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002058.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002058.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002058
+        evidence: []
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''concrete'', ''roofForm'': ''other-note'',
+        ''stories'': 2.0, ''feature:tower'': True, ''photoBays'': 7}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+      nrhp:
+        ref: '86002058'
+        point:
+        - -106.44529914699996
+        - 48.00999446700007
+        polygon: null
+        name: Administration Building
+        resourceType: building
+        address: E. Kansas Ave.
+        city: Fort Peck
+        county: Valley
+        state: MONTANA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86002058'
+        name: Administration Building
+        nrhpRef: '86002058'
+        buildingId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+        eaveHeightM: 5.02
+        totalHeightM: 13.6
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''concrete'', ''roofForm'': ''other-note'',
+          ''stories'': 2.0, ''feature:tower'': True, ''photoBays'': 7}. Footprint/height Overture; unseen elevations inferred.'
+        city: Fort Peck
+        county: Valley
+        address: E. Kansas Ave.
+        confidence: medium
+        provisional: false
+        lon: -106.4452968
+        lat: 48.0100793
+        heightSource: overture-height
+        path: models/montana/86002058.gltf
+        bytes: 304605
+        triangles: 2066
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Administration Building
+          photo:
+            additions: lower flanking dependencies/wings both sides
+            bays: 7
+            disagree: text says parapeted roof with cupola; photo clearly shows pitched gable roof (cupola confirmed), no
+              parapet on main block
+            notes: Two-story concrete; 7 shuttered upper windows; ground floor largely behind porch roof
+            porch: full-width one-story front porch/lean-to across main block, on piers
+            roof: pitched gable roof, shingled, gable end with chimney at right
+            tower: central cupola with spire on ridge
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002058.py
+          review: public/data/nrhp-enrich/manual-review/86002058-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+          nrhpRef: '86002058'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002058
+          materials:
+            ref: '86002058'
+            name: Administration Building
+            manual: true
+            method: manual-bespoke
+            gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+            modelPath: public/models/montana/86002058.gltf
+            scriptPath: pipeline/manual/86002058.py
+            reviewPath: public/data/nrhp-enrich/manual-review/86002058-REVIEW.md
+            bytes: 304605
+            triangles: 2066
+            eaveHeightM: 7.0
+            totalHeightM: 13.6
+            iterations: 2
+            gaps:
+            - 'FOOTPRINT SCOPE: 70.9m complex polygon vs text flanking dependencies/temporary wings removed; may include later
+              wings. Dependencies modeled lower, fenestration inferred.'
+            - Photo pitched gable roof overrides text parapeted wording; cupola confirmed both.
+            - Eave 7.0/ridge 10.3/finial 13.6m photo proportion; ML 5.02m rejected.
+            buildingMaterials: cast-in-place concrete walls (ashlar-scored, unfinished), clay tile roof, painted trim, brick
+              gable chimneys, louvered cupola, dark shutters
+            materialsRecord:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002058
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002058.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002058.pdf
+              cachedText: .cache-nrhp-text/86002058.txt (Section 7 read)
+              cachedPhotos: .cache-nrhp-photos/86002058.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              captionPagesViewed:
+              - 2
+              evidenceQuotes:
+              - basically rectangular, with the length of the rectangle facing the mall area
+              - Colonial Revival, built on a rectangular plan with flanking dependencies, and has a parapeted roof with a
+                cupola
+              - two-story structure was constructed of cast-in-place concrete walls with a clay roof
+              - The concrete is unfinished and the trim is painted
+              - temporary administration wings were demolished circa 1950
+              - built in 1934 by the Madsen Construction Company
+              overtureRelease: 2026-11-18.0
+              gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+              footprintSource: .cache-nrhp-match/overture-montana.json + public/models/montana/manifest.json
+              scriptPath: pipeline/manual/86002058.py
+              sharedPrimitives: pipeline/manual/manual_lib.py (+ manual_common.py renderer)
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86002058-render1.png
+              - public/data/nrhp-enrich/manual-review/86002058-render1-main.png
+              - public/data/nrhp-enrich/manual-review/86002058-render2.png
+              - public/data/nrhp-enrich/manual-review/86002058-render2-main.png
+              - public/data/nrhp-enrich/manual-review/86002058-photo-vs-render.png
+              method: MANUAL bespoke modeling from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop
+                >=2 iterations; Overture footprint/GERS roots it. No generic generator, no photo textures. Cache-first, no
+                NPS fetch (all sources cached). Manifest/progress/by-GERS not edited, no push.
+              githubNote: Publish model+metadata/text only, NO images (renders/photo side-by-sides stay local).
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+        nrhpRef: '86002058'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002058
+        materials:
+          ref: '86002058'
+          name: Administration Building
+          manual: true
+          method: manual-bespoke
+          gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+          modelPath: public/models/montana/86002058.gltf
+          scriptPath: pipeline/manual/86002058.py
+          reviewPath: public/data/nrhp-enrich/manual-review/86002058-REVIEW.md
+          bytes: 304605
+          triangles: 2066
+          eaveHeightM: 7.0
+          totalHeightM: 13.6
+          iterations: 2
+          gaps:
+          - 'FOOTPRINT SCOPE: 70.9m complex polygon vs text flanking dependencies/temporary wings removed; may include later
+            wings. Dependencies modeled lower, fenestration inferred.'
+          - Photo pitched gable roof overrides text parapeted wording; cupola confirmed both.
+          - Eave 7.0/ridge 10.3/finial 13.6m photo proportion; ML 5.02m rejected.
+          buildingMaterials: cast-in-place concrete walls (ashlar-scored, unfinished), clay tile roof, painted trim, brick
+            gable chimneys, louvered cupola, dark shutters
+          materialsRecord:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002058
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002058.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002058.pdf
+            cachedText: .cache-nrhp-text/86002058.txt (Section 7 read)
+            cachedPhotos: .cache-nrhp-photos/86002058.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            captionPagesViewed:
+            - 2
+            evidenceQuotes:
+            - basically rectangular, with the length of the rectangle facing the mall area
+            - Colonial Revival, built on a rectangular plan with flanking dependencies, and has a parapeted roof with a cupola
+            - two-story structure was constructed of cast-in-place concrete walls with a clay roof
+            - The concrete is unfinished and the trim is painted
+            - temporary administration wings were demolished circa 1950
+            - built in 1934 by the Madsen Construction Company
+            overtureRelease: 2026-11-18.0
+            gersId: 62c541be-a4a4-43be-8e98-df7d186cc84a
+            footprintSource: .cache-nrhp-match/overture-montana.json + public/models/montana/manifest.json
+            scriptPath: pipeline/manual/86002058.py
+            sharedPrimitives: pipeline/manual/manual_lib.py (+ manual_common.py renderer)
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86002058-render1.png
+            - public/data/nrhp-enrich/manual-review/86002058-render1-main.png
+            - public/data/nrhp-enrich/manual-review/86002058-render2.png
+            - public/data/nrhp-enrich/manual-review/86002058-render2-main.png
+            - public/data/nrhp-enrich/manual-review/86002058-photo-vs-render.png
+            method: MANUAL bespoke modeling from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop
+              >=2 iterations; Overture footprint/GERS roots it. No generic generator, no photo textures. Cache-first, no NPS
+              fetch (all sources cached). Manifest/progress/by-GERS not edited, no push.
+            githubNote: Publish model+metadata/text only, NO images (renders/photo side-by-sides stay local).
+      state: montana
+      synthesis:
+        name: Administration Building
+        stories:
+          value: 2
+          evidence: This two-story structure
+        primaryMaterial:
+          value: cast-in-place concrete
+          evidence: constructed of cast-in-place concrete walls
+        roofForm:
+          value: parapeted
+          evidence: parapeted roof with a cupola
+        style:
+          value: Colonial Revival
+          evidence: building is Colonial Revival
+        features:
+        - value: cupola
+          evidence: parapeted roof with a cupola
+        - value: flanking dependencies
+          evidence: rectangular plan with flanking dependencies
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86002058.py
+        review: public/data/nrhp-enrich/manual-review/86002058-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Administration Building
+        photo:
+          additions: lower flanking dependencies/wings both sides
+          bays: 7
+          disagree: text says parapeted roof with cupola; photo clearly shows pitched gable roof (cupola confirmed), no parapet
+            on main block
+          notes: Two-story concrete; 7 shuttered upper windows; ground floor largely behind porch roof
+          porch: full-width one-story front porch/lean-to across main block, on piers
+          roof: pitched gable roof, shingled, gable end with chimney at right
+          tower: central cupola with spire on ridge
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 304605
+        triangles: 2066
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT SCOPE: 70.9m complex polygon vs text flanking dependencies/temporary wings removed; may include later
+          wings. Dependencies modeled lower, fenestration inferred.'
+        - Photo pitched gable roof overrides text parapeted wording; cupola confirmed both.
+        - Eave 7.0/ridge 10.3/finial 13.6m photo proportion; ML 5.02m rejected.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002058.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002058.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002058
+          evidence: []
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86002058.py
+  7a1f27eb-fa42-4bd4-89e4-167d197076c7:
+    gersId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+    nrhpRefs:
+    - '86002066'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/7a1f27eb-fa42-4bd4-89e4-167d197076c7.gltf
+    modelPath: models/montana/valley/models-by-gers/7a1f27eb-fa42-4bd4-89e4-167d197076c7.gltf
+    bytes: 192168
+    sha256: 307dd56c94bf4b56f3cb3e87021242de47f39002aa5fce9a267b0b44b352eaec
+    web:
+    - ref: '86002066'
+      name: Recreation Hall
+      city: Fort Peck
+      county: Valley
+      address: Missouri Ave.
+      lon: -106.4508127
+      lat: 48.0055693
+      gers: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+      confidence: medium
+      provisional: false
+      eave: 6.4
+      total: 9.95
+      heightSource: overture-height
+      bytes: 192168
+      triangles: 1278
+      path: models/montana/valley/models-by-gers/7a1f27eb-fa42-4bd4-89e4-167d197076c7.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - ML footprint NW lobe excluded as merge (see footprintMismatch); porch depth from photos
+      - Ridge monitor from photo p.1 second peak only; text silent, size/position approximate
+      - Side/rear fenestration sparse in photos (trees/boarded); regularised small boarded windows inferred
+      - Stain colour dark brown-gray chosen within text's brown-or-gray range; B/W photos
+      footprintMismatch: 'Major (ML only): footprint main rectangle 39.5x21.5m (uv u-14.8..24.7, v-10.9..10.6) fits rectangular
+        gym hall/lot, but NW lobe extends ~9m beyond front gable and wider than building (u-23.7..-13.6) — ML merge, excluded;
+        model is main rectangle with 3.4m front porch at WNW gable.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002066.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002066.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002066
+        evidence:
+        - built in the Swiss Chalet style during the construction camp era
+        - It is a one-story building, constructed in a rectangular plan
+        - houses a gymnasium and stage and has a gabled roof
+        - wood frame, wood horizontal siding, and composition roofing
+        - Swiss Chalet buildings at Fort Peck were stained either brown or gray. The trim, in each case, was slightly darker
+        - large signs which say "Recreation Hall"
+        - Many of the windows and doors at the Recreation Hall are boarded up
+        photoPages:
+        - 1
+        - 3
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''gray'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0, ''photoBays'': 4}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+      nrhp:
+        ref: '86002066'
+        point:
+        - -106.45080413899996
+        - 48.005471267000075
+        polygon: null
+        name: Recreation Hall
+        resourceType: building
+        address: Missouri Ave.
+        city: Fort Peck
+        county: Valley
+        state: MONTANA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86002066'
+        name: Recreation Hall
+        nrhpRef: '86002066'
+        buildingId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+        eaveHeightM: 6.4
+        totalHeightM: 9.95
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''gray'',
+          ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 4}. Footprint/height Overture; unseen elevations inferred.'
+        city: Fort Peck
+        county: Valley
+        address: Missouri Ave.
+        confidence: medium
+        provisional: false
+        lon: -106.4508127
+        lat: 48.0055693
+        heightSource: overture-height
+        path: models/montana/86002066.gltf
+        bytes: 192168
+        triangles: 1278
+        photoSynthesis:
+          name: Recreation Hall
+          evidence: Photos PDF p.1
+          photo:
+            bays: 4
+            porch: full-width front porch/veranda under wide shed (metal) roof on heavy posts, with sign board above porch
+              roof
+            tower: null
+            roof: steep front gable with wide Swiss-Chalet eaves, ridge running back; small raised monitor/clerestory gable
+              on ridge behind front gable; shed porch roof
+            additions: long side elevation extending to right/rear with small windows; low extension at far right partly obscured
+              by trees
+            disagree: text says 1-story; photo reads taller - tall gabled gymnasium volume with upper window band (central
+              arched window flanked by tall windows) above porch, likely one tall interior volume rather than a second floor
+            usable: true
+            notes: 'Oblique front/side view partly obscured by trees: dark horizontal siding, 4 door bays under porch (incl.
+              double doors center and glazed door right), upper gable window band; snow patches foreground'
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002066.py
+          review: public/data/nrhp-enrich/manual-review/86002066-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 1.0
+          impliedHeightM: 3.2
+          eaveHeightM: 6.4
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+          nrhpRef: '86002066'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002066
+          materials:
+            ref: '86002066'
+            name: Recreation Hall
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86002066.py
+            model: public/models/montana/86002066.gltf
+            bytes: 192168
+            triangles: 1278
+            eaveHeightM: 5.6
+            totalHeightM: 9.95
+            iterations: 3
+            review: public/data/nrhp-enrich/manual-review/86002066-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86002066-render1.png
+            - public/data/nrhp-enrich/manual-review/86002066-render2.png
+            - public/data/nrhp-enrich/manual-review/86002066-render2-front.png
+            - public/data/nrhp-enrich/manual-review/86002066-photo-vs-render.png
+            gaps:
+            - ML footprint NW lobe excluded as merge (see footprintMismatch); porch depth from photos
+            - Ridge monitor from photo p.1 second peak only; text silent, size/position approximate
+            - Side/rear fenestration sparse in photos (trees/boarded); regularised small boarded windows inferred
+            - Stain colour dark brown-gray chosen within text's brown-or-gray range; B/W photos
+            materials:
+              nrhpRef: '86002066'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002066.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002066.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002066
+              textCache: .cache-nrhp-text/86002066.txt
+              photosCache: .cache-nrhp-photos/86002066.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              captionPagesViewed:
+              - 2
+              - 4
+              evidenceQuotes:
+              - built in the Swiss Chalet style during the construction camp era
+              - It is a one-story building, constructed in a rectangular plan
+              - houses a gymnasium and stage and has a gabled roof
+              - wood frame, wood horizontal siding, and composition roofing
+              - Swiss Chalet buildings at Fort Peck were stained either brown or gray. The trim, in each case, was slightly
+                darker
+              - large signs which say "Recreation Hall"
+              - Many of the windows and doors at the Recreation Hall are boarded up
+              overtureRelease: 2026-11-18.0
+              gersId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86002066.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86002066-render1.png
+              - public/data/nrhp-enrich/manual-review/86002066-render2.png
+              - public/data/nrhp-enrich/manual-review/86002066-render2-front.png
+              - public/data/nrhp-enrich/manual-review/86002066-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86002066-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Major (ML only): footprint main rectangle 39.5x21.5m (uv u-14.8..24.7, v-10.9..10.6) fits
+              rectangular gym hall/lot, but NW lobe extends ~9m beyond front gable and wider than building (u-23.7..-13.6)
+              — ML merge, excluded; model is main rectangle with 3.4m front porch at WNW gable.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+        nrhpRef: '86002066'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002066
+        materials:
+          ref: '86002066'
+          name: Recreation Hall
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86002066.py
+          model: public/models/montana/86002066.gltf
+          bytes: 192168
+          triangles: 1278
+          eaveHeightM: 5.6
+          totalHeightM: 9.95
+          iterations: 3
+          review: public/data/nrhp-enrich/manual-review/86002066-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86002066-render1.png
+          - public/data/nrhp-enrich/manual-review/86002066-render2.png
+          - public/data/nrhp-enrich/manual-review/86002066-render2-front.png
+          - public/data/nrhp-enrich/manual-review/86002066-photo-vs-render.png
+          gaps:
+          - ML footprint NW lobe excluded as merge (see footprintMismatch); porch depth from photos
+          - Ridge monitor from photo p.1 second peak only; text silent, size/position approximate
+          - Side/rear fenestration sparse in photos (trees/boarded); regularised small boarded windows inferred
+          - Stain colour dark brown-gray chosen within text's brown-or-gray range; B/W photos
+          materials:
+            nrhpRef: '86002066'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002066.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002066.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002066
+            textCache: .cache-nrhp-text/86002066.txt
+            photosCache: .cache-nrhp-photos/86002066.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            captionPagesViewed:
+            - 2
+            - 4
+            evidenceQuotes:
+            - built in the Swiss Chalet style during the construction camp era
+            - It is a one-story building, constructed in a rectangular plan
+            - houses a gymnasium and stage and has a gabled roof
+            - wood frame, wood horizontal siding, and composition roofing
+            - Swiss Chalet buildings at Fort Peck were stained either brown or gray. The trim, in each case, was slightly
+              darker
+            - large signs which say "Recreation Hall"
+            - Many of the windows and doors at the Recreation Hall are boarded up
+            overtureRelease: 2026-11-18.0
+            gersId: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86002066.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86002066-render1.png
+            - public/data/nrhp-enrich/manual-review/86002066-render2.png
+            - public/data/nrhp-enrich/manual-review/86002066-render2-front.png
+            - public/data/nrhp-enrich/manual-review/86002066-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86002066-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Major (ML only): footprint main rectangle 39.5x21.5m (uv u-14.8..24.7, v-10.9..10.6) fits rectangular
+            gym hall/lot, but NW lobe extends ~9m beyond front gable and wider than building (u-23.7..-13.6) — ML merge, excluded;
+            model is main rectangle with 3.4m front porch at WNW gable.'
+      state: montana
+      synthesis:
+        name: Recreation Hall
+        stories:
+          value: 1
+          evidence: It is a one-story building
+        primaryMaterial:
+          value: wood frame
+          evidence: structure has a wood frame, wood horizontal siding
+        roofForm:
+          value: gabled
+          evidence: houses a gymnasium and stage and has a gabled roof
+        style:
+          value: Swiss Chalet
+          evidence: built in the Swiss Chalet style
+        features:
+        - value: gymnasium and stage
+          evidence: houses a gymnasium and stage
+        color:
+          value: brown or gray stain
+          evidence: Swiss Chalet buildings at Fort Peck were stained either brown or gray
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86002066.py
+        review: public/data/nrhp-enrich/manual-review/86002066-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 1.0
+        impliedHeightM: 3.2
+        eaveHeightM: 6.4
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis:
+        name: Recreation Hall
+        evidence: Photos PDF p.1
+        photo:
+          bays: 4
+          porch: full-width front porch/veranda under wide shed (metal) roof on heavy posts, with sign board above porch roof
+          tower: null
+          roof: steep front gable with wide Swiss-Chalet eaves, ridge running back; small raised monitor/clerestory gable
+            on ridge behind front gable; shed porch roof
+          additions: long side elevation extending to right/rear with small windows; low extension at far right partly obscured
+            by trees
+          disagree: text says 1-story; photo reads taller - tall gabled gymnasium volume with upper window band (central arched
+            window flanked by tall windows) above porch, likely one tall interior volume rather than a second floor
+          usable: true
+          notes: 'Oblique front/side view partly obscured by trees: dark horizontal siding, 4 door bays under porch (incl.
+            double doors center and glazed door right), upper gable window band; snow patches foreground'
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 192168
+        triangles: 1278
+        iterations: 3
+        gaps:
+        - ML footprint NW lobe excluded as merge (see footprintMismatch); porch depth from photos
+        - Ridge monitor from photo p.1 second peak only; text silent, size/position approximate
+        - Side/rear fenestration sparse in photos (trees/boarded); regularised small boarded windows inferred
+        - Stain colour dark brown-gray chosen within text's brown-or-gray range; B/W photos
+        footprintMismatch: 'Major (ML only): footprint main rectangle 39.5x21.5m (uv u-14.8..24.7, v-10.9..10.6) fits rectangular
+          gym hall/lot, but NW lobe extends ~9m beyond front gable and wider than building (u-23.7..-13.6) — ML merge, excluded;
+          model is main rectangle with 3.4m front porch at WNW gable.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002066.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002066.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002066
+          evidence:
+          - built in the Swiss Chalet style during the construction camp era
+          - It is a one-story building, constructed in a rectangular plan
+          - houses a gymnasium and stage and has a gabled roof
+          - wood frame, wood horizontal siding, and composition roofing
+          - Swiss Chalet buildings at Fort Peck were stained either brown or gray. The trim, in each case, was slightly darker
+          - large signs which say "Recreation Hall"
+          - Many of the windows and doors at the Recreation Hall are boarded up
+          photoPages:
+          - 1
+          - 3
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86002066.py
+  cbb15199-a367-4aff-9e88-cdca7b77aed7:
+    gersId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+    nrhpRefs:
+    - '83001077'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/cbb15199-a367-4aff-9e88-cdca7b77aed7.gltf
+    modelPath: models/montana/valley/models-by-gers/cbb15199-a367-4aff-9e88-cdca7b77aed7.gltf
+    bytes: 142164
+    sha256: 6ce9770710b1bea4eafb5b97a13ded48b33cb20c53c4f3c839aa13d5fe167b73
+    web:
+    - ref: '83001077'
+      name: Fort Peck Theatre
+      city: Fort Peck
+      county: Valley
+      address: Missouri Ave.
+      lon: -106.4506225
+      lat: 48.0076086
+      gers: cbb15199-a367-4aff-9e88-cdca7b77aed7
+      confidence: medium
+      provisional: false
+      eave: 8.03
+      total: 14.55
+      heightSource: overture-height
+      bytes: 142164
+      triangles: 930
+      path: models/montana/valley/models-by-gers/cbb15199-a367-4aff-9e88-cdca7b77aed7.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - 'Footprint 45.7x25.4m vs text 145x74ft (44.2x22.6m): main box built to text dims inside footprint, stairs/balcony
+        account for extra width -- flagged mismatch, coordinator to note.'
+      - Chevron siding is texture-scale; clapboard texture used, diagonal battens tried in render2 and removed as cross-hatch.
+        Sign band unlettered (no text geometry).
+      - Side/rear fenestration sparse in photos; rear door/windows inference, shed door SW from p.1.
+      - Eave 7.9m (Overture ML 8.03m), peak/spire/weathervane photo ratio.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001077.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001077.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001077
+        evidence:
+        - single story wood frame Swiss Chalet style building, with arts and crafts ornamentation
+        - doors, sash, storm sash, screens and shutters were painted in blue, green, red, or maroon with the main exterior
+          stained brown
+        - building measures 145 feet in length and 74 feet in width
+        - Centered on the principle facade is a steep-roofed, false dormer with a miniature balcony that overlooks an extended
+          lower balcony
+        - Flanking stairways leading from the second level balcony to the ground
+        - Chevron-patterned painted wood siding, bracketed eaves, and jig-sawed verge boards and balusters complete the exterior
+          decorative treatment
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''red'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+      nrhp:
+        ref: '83001077'
+        point:
+        - -106.45059404999995
+        - 48.00754338300004
+        polygon: null
+        name: Fort Peck Theatre
+        resourceType: building
+        address: Missouri Ave.
+        city: Fort Peck
+        county: Valley
+        state: MONTANA
+        certDate: 1983-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '83001077'
+        name: Fort Peck Theatre
+        nrhpRef: '83001077'
+        buildingId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+        eaveHeightM: 8.03
+        totalHeightM: 14.55
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''red'',
+          ''roofForm'': ''pitched'', ''stories'': 1.0}. Footprint/height Overture; unseen elevations inferred.'
+        city: Fort Peck
+        county: Valley
+        address: Missouri Ave.
+        confidence: medium
+        provisional: false
+        lon: -106.4506225
+        lat: 48.0076086
+        heightSource: overture-height
+        path: models/montana/83001077.gltf
+        bytes: 142164
+        triangles: 930
+        photoSynthesis:
+          name: Fort Peck Theatre
+          photo:
+            bays: null
+            porch: extended lower balcony across front gable end with flanking exterior stairways; miniature balcony above
+            tower: no true tower; steep false dormer/cupola-like feature at front gable apex
+            roof: long side-gable auditorium roof meeting steep front gable; false dormer at front
+            additions: long auditorium volume extends to left/rear; small shed-roofed side entry
+            disagree: text says single story, but front elevation reads as two balcony levels (theatre volume behind)
+            usable: true
+            notes: Severely overexposed sky/snow and side wall in deep shadow; front is right gable end, long left wall is
+              side elevation
+          evidence: Photos PDF p.1
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/83001077.py
+          review: public/data/nrhp-enrich/manual-review/83001077-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 1.0
+          impliedHeightM: 3.2
+          eaveHeightM: 8.03
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+          nrhpRef: '83001077'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83001077
+          materials:
+            ref: '83001077'
+            name: Fort Peck Theatre
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/83001077.py
+            model: public/models/montana/83001077.gltf
+            bytes: 142164
+            triangles: 930
+            eaveHeightM: 7.9
+            totalHeightM: 14.55
+            heightNote: 'Manual bespoke from S7+Photos pp.1,3,5,23: brown chevron Swiss Chalet theatre 44.2x22.6m text dims
+              inside 45.7x25.4m footprint (flagged), shallow gable eave 7.9m peak 10.05m, false dormer/miniature balcony/spire/weathervane
+              14.55m, extended balcony sign band (unlettered), flanking side stairways, ticket booth, bracketed eaves. No
+              generator, no photo textures.'
+            iterations: 3
+            gaps:
+            - 'Footprint 45.7x25.4m vs text 145x74ft (44.2x22.6m): main box built to text dims inside footprint, stairs/balcony
+              account for extra width -- flagged mismatch, coordinator to note.'
+            - Chevron siding is texture-scale; clapboard texture used, diagonal battens tried in render2 and removed as cross-hatch.
+              Sign band unlettered (no text geometry).
+            - Side/rear fenestration sparse in photos; rear door/windows inference, shed door SW from p.1.
+            - Eave 7.9m (Overture ML 8.03m), peak/spire/weathervane photo ratio.
+            materials:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83001077
+              textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001077.pdf
+              photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001077.pdf
+              textCache: .cache-nrhp-text/83001077.txt (Section 7 read; cache-first, no NPS fetch this session)
+              photosCache: .cache-nrhp-photos/83001077.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              - 10
+              - 11
+              - 12
+              - 13
+              - 14
+              - 15
+              - 16
+              - 17
+              - 18
+              - 19
+              - 20
+              - 21
+              - 22
+              - 23
+              - 24
+              - 25
+              - 26
+              photoPagesZoomed:
+              - 1
+              - 3
+              - 5
+              - 23
+              - 25
+              evidenceQuotes:
+              - single story wood frame Swiss Chalet style building, with arts and crafts ornamentation
+              - doors, sash, storm sash, screens and shutters were painted in blue, green, red, or maroon with the main exterior
+                stained brown
+              - building measures 145 feet in length and 74 feet in width
+              - Centered on the principle facade is a steep-roofed, false dormer with a miniature balcony that overlooks an
+                extended lower balcony
+              - Flanking stairways leading from the second level balcony to the ground
+              - Chevron-patterned painted wood siding, bracketed eaves, and jig-sawed verge boards and balusters complete
+                the exterior decorative treatment
+              overtureRelease: 2026-11-18.0
+              gersId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+              review: public/data/nrhp-enrich/manual-review/83001077-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/83001077-render1.png
+              - public/data/nrhp-enrich/manual-review/83001077-render1-ne.png
+              - public/data/nrhp-enrich/manual-review/83001077-render2.png
+              - public/data/nrhp-enrich/manual-review/83001077-render2-ne.png
+              - public/data/nrhp-enrich/manual-review/83001077-render3.png
+              script: pipeline/manual/83001077.py
+            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
+              loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
+              GitHub later model+metadata/text only, no images.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+        nrhpRef: '83001077'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83001077
+        materials:
+          ref: '83001077'
+          name: Fort Peck Theatre
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/83001077.py
+          model: public/models/montana/83001077.gltf
+          bytes: 142164
+          triangles: 930
+          eaveHeightM: 7.9
+          totalHeightM: 14.55
+          heightNote: 'Manual bespoke from S7+Photos pp.1,3,5,23: brown chevron Swiss Chalet theatre 44.2x22.6m text dims
+            inside 45.7x25.4m footprint (flagged), shallow gable eave 7.9m peak 10.05m, false dormer/miniature balcony/spire/weathervane
+            14.55m, extended balcony sign band (unlettered), flanking side stairways, ticket booth, bracketed eaves. No generator,
+            no photo textures.'
+          iterations: 3
+          gaps:
+          - 'Footprint 45.7x25.4m vs text 145x74ft (44.2x22.6m): main box built to text dims inside footprint, stairs/balcony
+            account for extra width -- flagged mismatch, coordinator to note.'
+          - Chevron siding is texture-scale; clapboard texture used, diagonal battens tried in render2 and removed as cross-hatch.
+            Sign band unlettered (no text geometry).
+          - Side/rear fenestration sparse in photos; rear door/windows inference, shed door SW from p.1.
+          - Eave 7.9m (Overture ML 8.03m), peak/spire/weathervane photo ratio.
+          materials:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83001077
+            textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001077.pdf
+            photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001077.pdf
+            textCache: .cache-nrhp-text/83001077.txt (Section 7 read; cache-first, no NPS fetch this session)
+            photosCache: .cache-nrhp-photos/83001077.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            - 9
+            - 10
+            - 11
+            - 12
+            - 13
+            - 14
+            - 15
+            - 16
+            - 17
+            - 18
+            - 19
+            - 20
+            - 21
+            - 22
+            - 23
+            - 24
+            - 25
+            - 26
+            photoPagesZoomed:
+            - 1
+            - 3
+            - 5
+            - 23
+            - 25
+            evidenceQuotes:
+            - single story wood frame Swiss Chalet style building, with arts and crafts ornamentation
+            - doors, sash, storm sash, screens and shutters were painted in blue, green, red, or maroon with the main exterior
+              stained brown
+            - building measures 145 feet in length and 74 feet in width
+            - Centered on the principle facade is a steep-roofed, false dormer with a miniature balcony that overlooks an
+              extended lower balcony
+            - Flanking stairways leading from the second level balcony to the ground
+            - Chevron-patterned painted wood siding, bracketed eaves, and jig-sawed verge boards and balusters complete the
+              exterior decorative treatment
+            overtureRelease: 2026-11-18.0
+            gersId: cbb15199-a367-4aff-9e88-cdca7b77aed7
+            review: public/data/nrhp-enrich/manual-review/83001077-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/83001077-render1.png
+            - public/data/nrhp-enrich/manual-review/83001077-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/83001077-render2.png
+            - public/data/nrhp-enrich/manual-review/83001077-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/83001077-render3.png
+            script: pipeline/manual/83001077.py
+          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
+            loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
+            GitHub later model+metadata/text only, no images.
+      state: montana
+      synthesis:
+        name: Fort Peck Theatre
+        stories:
+          value: 1
+          evidence: single story wood frame Swiss Chalet style building
+        primaryMaterial:
+          value: wood frame, chevron-patterned painted wood siding
+          evidence: single story wood frame ... Chevron-patterned painted wood siding
+        roofForm:
+          value: steep-pitched false dormer/balcony roofs
+          evidence: steep-roofed, false dormer with a miniature balcony
+        style:
+          value: Swiss Chalet with Arts and Crafts ornamentation
+          evidence: Swiss Chalet style building, with arts and crafts ornamentation
+        features:
+        - value: false dormer, miniature + extended balconies
+          evidence: false dormer with a miniature balcony that overlooks an extended lower balcony
+        - value: chevron-patterned siding
+          evidence: Chevron-patterned painted wood siding
+        - value: bracketed eaves
+          evidence: bracketed eaves, and jig-sawed verge boards
+        - value: jig-sawed vergeboards/balusters
+          evidence: jig-sawed verge boards and balusters
+        - value: flanking balcony stairways
+          evidence: Flanking stairways leading from the second level balcony
+        color:
+          value: brown-stained exterior; blue/green/red/maroon trim
+          evidence: main exterior stained brown
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/83001077.py
+        review: public/data/nrhp-enrich/manual-review/83001077-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 1.0
+        impliedHeightM: 3.2
+        eaveHeightM: 8.03
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis:
+        name: Fort Peck Theatre
+        photo:
+          bays: null
+          porch: extended lower balcony across front gable end with flanking exterior stairways; miniature balcony above
+          tower: no true tower; steep false dormer/cupola-like feature at front gable apex
+          roof: long side-gable auditorium roof meeting steep front gable; false dormer at front
+          additions: long auditorium volume extends to left/rear; small shed-roofed side entry
+          disagree: text says single story, but front elevation reads as two balcony levels (theatre volume behind)
+          usable: true
+          notes: Severely overexposed sky/snow and side wall in deep shadow; front is right gable end, long left wall is side
+            elevation
+        evidence: Photos PDF p.1
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 142164
+        triangles: 930
+        iterations: 3
+        gaps:
+        - 'Footprint 45.7x25.4m vs text 145x74ft (44.2x22.6m): main box built to text dims inside footprint, stairs/balcony
+          account for extra width -- flagged mismatch, coordinator to note.'
+        - Chevron siding is texture-scale; clapboard texture used, diagonal battens tried in render2 and removed as cross-hatch.
+          Sign band unlettered (no text geometry).
+        - Side/rear fenestration sparse in photos; rear door/windows inference, shed door SW from p.1.
+        - Eave 7.9m (Overture ML 8.03m), peak/spire/weathervane photo ratio.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001077.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001077.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001077
+          evidence:
+          - single story wood frame Swiss Chalet style building, with arts and crafts ornamentation
+          - doors, sash, storm sash, screens and shutters were painted in blue, green, red, or maroon with the main exterior
+            stained brown
+          - building measures 145 feet in length and 74 feet in width
+          - Centered on the principle facade is a steep-roofed, false dormer with a miniature balcony that overlooks an extended
+            lower balcony
+          - Flanking stairways leading from the second level balcony to the ground
+          - Chevron-patterned painted wood siding, bracketed eaves, and jig-sawed verge boards and balusters complete the
+            exterior decorative treatment
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/83001077.py
+  cd615143-2b6b-4cc7-9cea-7480693b348d:
+    gersId: cd615143-2b6b-4cc7-9cea-7480693b348d
+    nrhpRefs:
+    - '86002054'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/cd615143-2b6b-4cc7-9cea-7480693b348d.gltf
+    modelPath: models/montana/valley/models-by-gers/cd615143-2b6b-4cc7-9cea-7480693b348d.gltf
+    bytes: 214435
+    sha256: 4c0f0b19f60d9a7f8639ecd7e750252b68385b4cf6c53f0d10f1402692cefbd7
+    web:
+    - ref: '86002054'
+      name: Hospital
+      city: Fort Peck
+      county: Valley
+      address: S. Platte St.
+      lon: -106.4449724
+      lat: 48.0080585
+      gers: cd615143-2b6b-4cc7-9cea-7480693b348d
+      confidence: medium
+      provisional: false
+      eave: 5.08
+      total: 11.0
+      heightSource: overture-height
+      bytes: 214435
+      triangles: 1430
+      path: models/montana/valley/models-by-gers/cd615143-2b6b-4cc7-9cea-7480693b348d.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'TEXT/PHOTO MISMATCH: text ''hip roof'' vs gable roofs in all photos; photos followed.'
+      - Bay/end-projection functions and boiler-stack position inferred from footprint zones + photo p.5.
+      - Heights photo-ratio; paint color unknown from B/W photos.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002054.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002054.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002054
+        evidence:
+        - built in the Swiss Chalet style
+        - one-story building with a hip roof
+        - ell to the rear and a projecting entry porch
+        - composition roofing, a wood frame with horizontal wood siding, and a timbered porch
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''feature:porch'': True, ''photoBays'': 6}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: cd615143-2b6b-4cc7-9cea-7480693b348d
+      nrhp:
+        ref: '86002054'
+        point:
+        - -106.44490628699998
+        - 48.00792994300008
+        polygon: null
+        name: Hospital
+        resourceType: building
+        address: S. Platte St.
+        city: Fort Peck
+        county: Valley
+        state: MONTANA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86002054'
+        name: Hospital
+        nrhpRef: '86002054'
+        buildingId: cd615143-2b6b-4cc7-9cea-7480693b348d
+        eaveHeightM: 5.08
+        totalHeightM: 11.0
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''feature:porch'': True, ''photoBays'': 6}. Footprint/height Overture; unseen elevations inferred.'
+        city: Fort Peck
+        county: Valley
+        address: S. Platte St.
+        confidence: medium
+        provisional: false
+        lon: -106.4449724
+        lat: 48.0080585
+        heightSource: overture-height
+        path: models/montana/86002054.gltf
+        bytes: 214435
+        triangles: 1430
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Hospital
+          photo:
+            additions: left/rear ell wing; brick chimney; small awnings over windows
+            bays: 6
+            disagree: photo roof reads gable, not 'hip roof' as text synthesis states - verify roof form
+            notes: Oblique view of long one-story wood-sided building; ~6 bays along main block right of porch plus ell at
+              left; porch and ell confirm text, roof form conflicts
+            porch: projecting gabled timbered entry porch left of center
+            roof: long gabled roof visible in photo (broad side slope, gable end at left wing)
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002054.py
+          review: public/data/nrhp-enrich/manual-review/86002054-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: cd615143-2b6b-4cc7-9cea-7480693b348d
+          nrhpRef: '86002054'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002054
+          materials:
+            ref: '86002054'
+            name: Hospital
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86002054.py
+            model: public/models/montana/86002054.gltf
+            bytes: 214435
+            triangles: 1430
+            eaveHeightM: 3.55
+            ridgeHeightM: 7.15
+            totalHeightM: 11.0
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/86002054-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86002054-render1.png
+            - public/data/nrhp-enrich/manual-review/86002054-render1-nw.png
+            - public/data/nrhp-enrich/manual-review/86002054-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/86002054-render2.png
+            - public/data/nrhp-enrich/manual-review/86002054-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/86002054-photo-vs-render.png
+            gaps:
+            - 'TEXT/PHOTO MISMATCH: text ''hip roof'' vs gable roofs in all photos; photos followed.'
+            - Bay/end-projection functions and boiler-stack position inferred from footprint zones + photo p.5.
+            - Heights photo-ratio; paint color unknown from B/W photos.
+            materials:
+              nrhpRef: '86002054'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002054.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002054.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002054
+              textCache: .cache-nrhp-text/86002054.txt
+              photosCache: .cache-nrhp-photos/86002054.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - built in the Swiss Chalet style
+              - one-story building with a hip roof
+              - ell to the rear and a projecting entry porch
+              - composition roofing, a wood frame with horizontal wood siding, and a timbered porch
+              overtureRelease: 2026-11-18.0
+              gersId: cd615143-2b6b-4cc7-9cea-7480693b348d
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86002054.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86002054-render1.png
+              - public/data/nrhp-enrich/manual-review/86002054-render1-nw.png
+              - public/data/nrhp-enrich/manual-review/86002054-render1-ne.png
+              - public/data/nrhp-enrich/manual-review/86002054-render2.png
+              - public/data/nrhp-enrich/manual-review/86002054-render2-ne.png
+              - public/data/nrhp-enrich/manual-review/86002054-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86002054-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              fetchNote: Cache-first; no NPS fetch in this batch (text + photos already cached).
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: cd615143-2b6b-4cc7-9cea-7480693b348d
+        nrhpRef: '86002054'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002054
+        materials:
+          ref: '86002054'
+          name: Hospital
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86002054.py
+          model: public/models/montana/86002054.gltf
+          bytes: 214435
+          triangles: 1430
+          eaveHeightM: 3.55
+          ridgeHeightM: 7.15
+          totalHeightM: 11.0
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/86002054-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86002054-render1.png
+          - public/data/nrhp-enrich/manual-review/86002054-render1-nw.png
+          - public/data/nrhp-enrich/manual-review/86002054-render1-ne.png
+          - public/data/nrhp-enrich/manual-review/86002054-render2.png
+          - public/data/nrhp-enrich/manual-review/86002054-render2-ne.png
+          - public/data/nrhp-enrich/manual-review/86002054-photo-vs-render.png
+          gaps:
+          - 'TEXT/PHOTO MISMATCH: text ''hip roof'' vs gable roofs in all photos; photos followed.'
+          - Bay/end-projection functions and boiler-stack position inferred from footprint zones + photo p.5.
+          - Heights photo-ratio; paint color unknown from B/W photos.
+          materials:
+            nrhpRef: '86002054'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002054.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002054.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002054
+            textCache: .cache-nrhp-text/86002054.txt
+            photosCache: .cache-nrhp-photos/86002054.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - built in the Swiss Chalet style
+            - one-story building with a hip roof
+            - ell to the rear and a projecting entry porch
+            - composition roofing, a wood frame with horizontal wood siding, and a timbered porch
+            overtureRelease: 2026-11-18.0
+            gersId: cd615143-2b6b-4cc7-9cea-7480693b348d
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86002054.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86002054-render1.png
+            - public/data/nrhp-enrich/manual-review/86002054-render1-nw.png
+            - public/data/nrhp-enrich/manual-review/86002054-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/86002054-render2.png
+            - public/data/nrhp-enrich/manual-review/86002054-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/86002054-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86002054-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            fetchNote: Cache-first; no NPS fetch in this batch (text + photos already cached).
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Hospital
+        stories:
+          value: 1
+          evidence: one-story building with hip roof
+        primaryMaterial:
+          value: wood frame, horizontal wood siding
+          evidence: wood frame with horizontal wood siding
+        roofForm:
+          value: hip
+          evidence: one-story building with a hip roof
+        style:
+          value: Swiss Chalet
+          evidence: built in Swiss Chalet style
+        features:
+        - value: projecting entry porch
+          evidence: ell to rear and projecting entry porch
+        - value: timbered porch
+          evidence: timbered porch
+        - value: rear ell
+          evidence: ell to the rear
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86002054.py
+        review: public/data/nrhp-enrich/manual-review/86002054-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Hospital
+        photo:
+          additions: left/rear ell wing; brick chimney; small awnings over windows
+          bays: 6
+          disagree: photo roof reads gable, not 'hip roof' as text synthesis states - verify roof form
+          notes: Oblique view of long one-story wood-sided building; ~6 bays along main block right of porch plus ell at left;
+            porch and ell confirm text, roof form conflicts
+          porch: projecting gabled timbered entry porch left of center
+          roof: long gabled roof visible in photo (broad side slope, gable end at left wing)
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 214435
+        triangles: 1430
+        iterations: 2
+        gaps:
+        - 'TEXT/PHOTO MISMATCH: text ''hip roof'' vs gable roofs in all photos; photos followed.'
+        - Bay/end-projection functions and boiler-stack position inferred from footprint zones + photo p.5.
+        - Heights photo-ratio; paint color unknown from B/W photos.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002054.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002054.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002054
+          evidence:
+          - built in the Swiss Chalet style
+          - one-story building with a hip roof
+          - ell to the rear and a projecting entry porch
+          - composition roofing, a wood frame with horizontal wood siding, and a timbered porch
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86002054.py
+  f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1:
+    gersId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+    nrhpRefs:
+    - 02000698
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Valley
+    countySlug: valley
+    alsoInCounties: []
+    modelFile: models-by-gers/f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1.gltf
+    modelPath: models/montana/valley/models-by-gers/f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1.gltf
+    bytes: 425321
+    sha256: 6da433b347d36d63d02931d3c51f0c0441adb386422465cf5802ee4df14ae1aa
+    web:
+    - ref: 02000698
+      name: First National Bank of Glasgow
+      city: Glasgow
+      county: Valley
+      address: 110 Fifth St. S
+      lon: -106.6366004
+      lat: 48.1946894
+      gers: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+      confidence: high
+      provisional: false
+      eave: 7.17
+      total: 10.4
+      heightSource: overture-height
+      bytes: 425321
+      triangles: 2898
+      path: models/montana/valley/models-by-gers/f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT MISMATCH: original 1-story extension west/south (text, photos pp.13/15) is absent from OSM L footprint;
+        sculpted in the L notch (u-19.5..-8.5, v2.4..8.6) per evidence, flagged.'
+      - Text window counts (east 5+10, north 3+2+8) vs photo p.11 bay counts do not cleanly agree (openings vs pairs); modeled
+        to photo p.11 rhythm with text counts noted, flagged.
+      - ML height 7.17 m rejected; parapet/chimney heights inferred. Dark brick + light terra cotta from B/W photos; exact
+        brick hue unknown.
+      - Corinthian capitals, dentils, balcony railing simplified; AC units/signage omitted as non-historic clutter.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000698.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000698.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000698
+        evidence:
+        - an "L" shaped, two-story, flat-roofed masonry building with a full basement
+        - exterior walls are brick, with sandstone water table and terra cotta sills, lintels, and cornice
+        - windows are all large, wood-frame, and fixed with one large light below divided two-light transoms
+        - second story level are also wood-frame, set in pairs of one-overone light double-hungs. Terra-cotta trim surrounds
+          the window space, as well as brick panels below
+        - elaborate, terra cotta cornice with decorative dentils and uncarved frieze that extends to the top of the windows
+        - large square ventilation chimney protrudes from the center of the roof at the west half of the north wing
+        - façade (east elevation) contains an arched, wood-frame doorway off-center to the south
+        - Graceful terra cotta Corinthian columns set on sandstone kneewalls support an extended terra cotta cornice with
+          elaborate entablature. The cornice supports a second story balcony above
+        - small, circular terra cotta tile is located on either side of the arch
+        - Fenestration across the facade is divided by brick pilasters
+        - north elevation contains a main entrance like that on the façade
+        - east half of the south elevation is immediately adjacent to a narrow alley. Its whitewashed brick wall contains
+          no fenestration
+        - west half of the south elevation has a one-story flat-roofed extension that is original to the building
+        - brick wall of the west (rear) elevation is stuccoed across the north wing of the "L" and the one-story extension.
+          The stuccoed areas contain no fenestration
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''flat'',
+        ''stories'': 2.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+      nrhp:
+        ref: 02000698
+        point:
+        - -106.63591651499996
+        - 48.19448782900008
+        polygon: null
+        name: First National Bank of Glasgow
+        resourceType: building
+        address: 110 Fifth St. S
+        city: Glasgow
+        county: Valley
+        state: MONTANA
+        certDate: 2002-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 02000698
+        name: First National Bank of Glasgow
+        nrhpRef: 02000698
+        buildingId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+        eaveHeightM: 7.17
+        totalHeightM: 10.4
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''flat'',
+          ''stories'': 2.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        city: Glasgow
+        county: Valley
+        address: 110 Fifth St. S
+        confidence: high
+        provisional: false
+        lon: -106.6366004
+        lat: 48.1946894
+        heightSource: overture-height
+        path: models/montana/02000698.gltf
+        bytes: 425321
+        triangles: 2898
+        photoSynthesis:
+          name: First National Bank of Glasgow
+          photo:
+            bays: null
+            porch: null
+            tower: null
+            roof: flat roof behind broad dentilated terra cotta cornice
+            additions: construction sheds/materials in foreground are not part of building
+            disagree: Corinthian columns, entablature and balcony in text are not visible; photo shows pilaster-divided facades
+              with arched ground openings during/just after construction - verify epoch/finish
+            usable: true
+            notes: Historic corner construction photo; two-story, many upper bays on both street facades (count not reliable),
+              arched entries, dark pilasters
+          evidence: Photos PDF p.1
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/02000698.py
+          review: public/data/nrhp-enrich/manual-review/02000698-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+          nrhpRef: 02000698
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000698
+          materials:
+            ref: 02000698
+            name: First National Bank of Glasgow
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/02000698.py
+            model: public/models/montana/02000698.gltf
+            bytes: 425321
+            triangles: 2898
+            eaveHeightM: 8.9
+            totalHeightM: 10.4
+            heightNote: Manual model from nomination Section 7 + photos pp.1,7,11,13,15,17; L footprint roots it, 1-story
+              extension sculpted in L notch per text/photos (absent from footprint, flagged); ML height 7.17m rejected as
+              low, parapet 8.9m/vent chimney 10.4m inferred from photo proportions.
+            iterations: 2
+            gaps:
+            - 'FOOTPRINT MISMATCH: original 1-story extension west/south (text, photos pp.13/15) is absent from OSM L footprint;
+              sculpted in the L notch (u-19.5..-8.5, v2.4..8.6) per evidence, flagged.'
+            - Text window counts (east 5+10, north 3+2+8) vs photo p.11 bay counts do not cleanly agree (openings vs pairs);
+              modeled to photo p.11 rhythm with text counts noted, flagged.
+            - ML height 7.17 m rejected; parapet/chimney heights inferred. Dark brick + light terra cotta from B/W photos;
+              exact brick hue unknown.
+            - Corinthian capitals, dentils, balcony railing simplified; AC units/signage omitted as non-historic clutter.
+            materials:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000698
+              textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000698.pdf
+              photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000698.pdf
+              textCache: .cache-nrhp-text/02000698.txt (Section 7 read; cache-first, no NPS fetch)
+              photosCache: .cache-nrhp-photos/02000698.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              - 10
+              - 11
+              - 12
+              - 13
+              - 14
+              - 15
+              - 16
+              - 17
+              - 18
+              photoPagesZoomed:
+              - 11
+              - 13
+              - 15
+              - 17
+              evidenceQuotes:
+              - an "L" shaped, two-story, flat-roofed masonry building with a full basement
+              - exterior walls are brick, with sandstone water table and terra cotta sills, lintels, and cornice
+              - windows are all large, wood-frame, and fixed with one large light below divided two-light transoms
+              - second story level are also wood-frame, set in pairs of one-overone light double-hungs. Terra-cotta trim surrounds
+                the window space, as well as brick panels below
+              - elaborate, terra cotta cornice with decorative dentils and uncarved frieze that extends to the top of the
+                windows
+              - large square ventilation chimney protrudes from the center of the roof at the west half of the north wing
+              - façade (east elevation) contains an arched, wood-frame doorway off-center to the south
+              - Graceful terra cotta Corinthian columns set on sandstone kneewalls support an extended terra cotta cornice
+                with elaborate entablature. The cornice supports a second story balcony above
+              - small, circular terra cotta tile is located on either side of the arch
+              - Fenestration across the facade is divided by brick pilasters
+              - north elevation contains a main entrance like that on the façade
+              - east half of the south elevation is immediately adjacent to a narrow alley. Its whitewashed brick wall contains
+                no fenestration
+              - west half of the south elevation has a one-story flat-roofed extension that is original to the building
+              - brick wall of the west (rear) elevation is stuccoed across the north wing of the "L" and the one-story extension.
+                The stuccoed areas contain no fenestration
+              gersId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+              review: public/data/nrhp-enrich/manual-review/02000698-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/02000698-render1.png
+              - public/data/nrhp-enrich/manual-review/02000698-render2.png
+              - public/data/nrhp-enrich/manual-review/02000698-render2-rear.png
+              script: pipeline/manual/02000698.py
+            provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS
+              roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+        nrhpRef: 02000698
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000698
+        materials:
+          ref: 02000698
+          name: First National Bank of Glasgow
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/02000698.py
+          model: public/models/montana/02000698.gltf
+          bytes: 425321
+          triangles: 2898
+          eaveHeightM: 8.9
+          totalHeightM: 10.4
+          heightNote: Manual model from nomination Section 7 + photos pp.1,7,11,13,15,17; L footprint roots it, 1-story extension
+            sculpted in L notch per text/photos (absent from footprint, flagged); ML height 7.17m rejected as low, parapet
+            8.9m/vent chimney 10.4m inferred from photo proportions.
+          iterations: 2
+          gaps:
+          - 'FOOTPRINT MISMATCH: original 1-story extension west/south (text, photos pp.13/15) is absent from OSM L footprint;
+            sculpted in the L notch (u-19.5..-8.5, v2.4..8.6) per evidence, flagged.'
+          - Text window counts (east 5+10, north 3+2+8) vs photo p.11 bay counts do not cleanly agree (openings vs pairs);
+            modeled to photo p.11 rhythm with text counts noted, flagged.
+          - ML height 7.17 m rejected; parapet/chimney heights inferred. Dark brick + light terra cotta from B/W photos; exact
+            brick hue unknown.
+          - Corinthian capitals, dentils, balcony railing simplified; AC units/signage omitted as non-historic clutter.
+          materials:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000698
+            textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000698.pdf
+            photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000698.pdf
+            textCache: .cache-nrhp-text/02000698.txt (Section 7 read; cache-first, no NPS fetch)
+            photosCache: .cache-nrhp-photos/02000698.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            - 9
+            - 10
+            - 11
+            - 12
+            - 13
+            - 14
+            - 15
+            - 16
+            - 17
+            - 18
+            photoPagesZoomed:
+            - 11
+            - 13
+            - 15
+            - 17
+            evidenceQuotes:
+            - an "L" shaped, two-story, flat-roofed masonry building with a full basement
+            - exterior walls are brick, with sandstone water table and terra cotta sills, lintels, and cornice
+            - windows are all large, wood-frame, and fixed with one large light below divided two-light transoms
+            - second story level are also wood-frame, set in pairs of one-overone light double-hungs. Terra-cotta trim surrounds
+              the window space, as well as brick panels below
+            - elaborate, terra cotta cornice with decorative dentils and uncarved frieze that extends to the top of the windows
+            - large square ventilation chimney protrudes from the center of the roof at the west half of the north wing
+            - façade (east elevation) contains an arched, wood-frame doorway off-center to the south
+            - Graceful terra cotta Corinthian columns set on sandstone kneewalls support an extended terra cotta cornice with
+              elaborate entablature. The cornice supports a second story balcony above
+            - small, circular terra cotta tile is located on either side of the arch
+            - Fenestration across the facade is divided by brick pilasters
+            - north elevation contains a main entrance like that on the façade
+            - east half of the south elevation is immediately adjacent to a narrow alley. Its whitewashed brick wall contains
+              no fenestration
+            - west half of the south elevation has a one-story flat-roofed extension that is original to the building
+            - brick wall of the west (rear) elevation is stuccoed across the north wing of the "L" and the one-story extension.
+              The stuccoed areas contain no fenestration
+            gersId: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
+            review: public/data/nrhp-enrich/manual-review/02000698-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/02000698-render1.png
+            - public/data/nrhp-enrich/manual-review/02000698-render2.png
+            - public/data/nrhp-enrich/manual-review/02000698-render2-rear.png
+            script: pipeline/manual/02000698.py
+          provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS
+            roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push.
+      state: montana
+      synthesis:
+        name: First National Bank of Glasgow
+        stories:
+          value: 2
+          evidence: two-story, flat-roofed masonry building
+        primaryMaterial:
+          value: brick masonry, sandstone/terra cotta trim
+          evidence: exterior walls are brick, with sandstone water table
+        roofForm:
+          value: flat
+          evidence: two-story, flat-roofed masonry building
+        style:
+          value: Beaux Arts
+          evidence: excellent example of the Beaux Arts style
+        features:
+        - value: terra cotta cornice, dentils/frieze
+          evidence: elaborate, terra cotta cornice with decorative dentils
+        - value: Corinthian columns, entablature, balcony
+          evidence: terra cotta Corinthian columns ... support an extended terra cotta cornice
+        - value: arched entry, fanlight/sidelights, keystone
+          evidence: arched, wood-frame doorway ... two-light fanlight above
+        - value: brick pilasters, terra cotta capitals
+          evidence: Fenestration ... divided by brick pilasters
+        color:
+          value: whitewashed brick (south wall)
+          evidence: Its whitewashed brick wall contains no fenestration
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/02000698.py
+        review: public/data/nrhp-enrich/manual-review/02000698-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        name: First National Bank of Glasgow
+        photo:
+          bays: null
+          porch: null
+          tower: null
+          roof: flat roof behind broad dentilated terra cotta cornice
+          additions: construction sheds/materials in foreground are not part of building
+          disagree: Corinthian columns, entablature and balcony in text are not visible; photo shows pilaster-divided facades
+            with arched ground openings during/just after construction - verify epoch/finish
+          usable: true
+          notes: Historic corner construction photo; two-story, many upper bays on both street facades (count not reliable),
+            arched entries, dark pilasters
+        evidence: Photos PDF p.1
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 425321
+        triangles: 2898
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT MISMATCH: original 1-story extension west/south (text, photos pp.13/15) is absent from OSM L footprint;
+          sculpted in the L notch (u-19.5..-8.5, v2.4..8.6) per evidence, flagged.'
+        - Text window counts (east 5+10, north 3+2+8) vs photo p.11 bay counts do not cleanly agree (openings vs pairs); modeled
+          to photo p.11 rhythm with text counts noted, flagged.
+        - ML height 7.17 m rejected; parapet/chimney heights inferred. Dark brick + light terra cotta from B/W photos; exact
+          brick hue unknown.
+        - Corinthian capitals, dentils, balcony railing simplified; AC units/signage omitted as non-historic clutter.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000698.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000698.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000698
+          evidence:
+          - an "L" shaped, two-story, flat-roofed masonry building with a full basement
+          - exterior walls are brick, with sandstone water table and terra cotta sills, lintels, and cornice
+          - windows are all large, wood-frame, and fixed with one large light below divided two-light transoms
+          - second story level are also wood-frame, set in pairs of one-overone light double-hungs. Terra-cotta trim surrounds
+            the window space, as well as brick panels below
+          - elaborate, terra cotta cornice with decorative dentils and uncarved frieze that extends to the top of the windows
+          - large square ventilation chimney protrudes from the center of the roof at the west half of the north wing
+          - façade (east elevation) contains an arched, wood-frame doorway off-center to the south
+          - Graceful terra cotta Corinthian columns set on sandstone kneewalls support an extended terra cotta cornice with
+            elaborate entablature. The cornice supports a second story balcony above
+          - small, circular terra cotta tile is located on either side of the arch
+          - Fenestration across the facade is divided by brick pilasters
+          - north elevation contains a main entrance like that on the façade
+          - east half of the south elevation is immediately adjacent to a narrow alley. Its whitewashed brick wall contains
+            no fenestration
+          - west half of the south elevation has a one-story flat-roofed extension that is original to the building
+          - brick wall of the west (rear) elevation is stuccoed across the north wing of the "L" and the one-story extension.
+            The stuccoed areas contain no fenestration
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/02000698.py

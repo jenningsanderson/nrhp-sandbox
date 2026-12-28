@@ -1,0 +1,788 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Treasure
+countySlug: treasure
+counts:
+  entries: 2
+  finished: 2
+  held: 0
+  queued: 0
+  publishableRefs: 2
+models:
+  0f74e25e-ce06-47cc-a149-9c89cb0ae45e:
+    gersId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+    nrhpRefs:
+    - '93001447'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Treasure
+    countySlug: treasure
+    alsoInCounties: []
+    modelFile: models-by-gers/0f74e25e-ce06-47cc-a149-9c89cb0ae45e.gltf
+    modelPath: models/montana/treasure/models-by-gers/0f74e25e-ce06-47cc-a149-9c89cb0ae45e.gltf
+    bytes: 235693
+    sha256: 81d4bc6dfa7ad5323ddfe741363e932cb03cd6c64d8eda42a0d5e15dee6c2cbe
+    web:
+    - ref: '93001447'
+      name: Yucca Theatre
+      city: Hysham
+      county: Treasure
+      address: 520 Division St.
+      lon: -107.2326299
+      lat: 46.2933839
+      gers: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+      confidence: low
+      provisional: true
+      eave: 5.37
+      total: 10.85
+      heightSource: overture-height
+      bytes: 235693
+      triangles: 1597
+      path: models/montana/treasure/models-by-gers/0f74e25e-ce06-47cc-a149-9c89cb0ae45e.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Footprint fits (front tower strip, hall, west 1950 widening); no footprint mismatch
+      - Tower/pediment heights by photo proportion vs 14.3m front; Overture ML 5.37m is hall-wall only
+      - North patio shed awnings (1974) omitted; guest house at rear of lot outside footprint not modeled
+      - Tower slit panels shaded dark for legibility (recessed stucco in photo)
+      - Vega ends on tower caps removed 1987 and not replaced in model (per text); side/balcony vegas modeled
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001447.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001447.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001447
+        evidence:
+        - two story building of brick construction with a stuccoed exterior
+        - large battered towers which frame the front entrance
+        - entrance is centered and recessed between the towers
+        - ticket window is located centrally in the space below the balcony. It is an octagonal bay
+        - towers terminate in four square units, each crowned with a gently peaked polygonal dome
+        - curvilinear pedimented cornice spans the space between the towers
+        - false parapet walls step gently down
+        - 1950, two single story additions were made, wrapping the northeast and northwest corners
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+        - 17
+        - 19
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''stories'': 2.0, ''feature:tower'':
+        True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+      nrhp:
+        ref: '93001447'
+        point:
+        - -107.23406603299998
+        - 46.29272793200005
+        polygon: null
+        name: Yucca Theatre
+        resourceType: building
+        address: 520 Division St.
+        city: Hysham
+        county: Treasure
+        state: MONTANA
+        certDate: 1994-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '93001447'
+        name: Yucca Theatre
+        nrhpRef: '93001447'
+        buildingId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+        eaveHeightM: 5.37
+        totalHeightM: 10.85
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''stories'': 2.0, ''feature:tower'':
+          True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        city: Hysham
+        county: Treasure
+        address: 520 Division St.
+        confidence: low
+        provisional: true
+        lon: -107.2326299
+        lat: 46.2933839
+        heightSource: overture-height
+        path: models/montana/93001447.gltf
+        bytes: 235693
+        triangles: 1597
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Yucca Theatre
+          photo:
+            additions: null
+            bays: 3
+            disagree: null
+            notes: 'Straight-on front view: recessed central bay between two towers, ticket booth at center ground floor with
+              paired doors either side; small building at far right is background'
+            porch: recessed loggia/balcony with balustrade above entrance, between the towers
+            roof: curvilinear pedimented parapet/cornice between towers; main roof behind parapet not visible
+            tower: two massive battered stucco towers flanking entrance, rounded caps, narrow vertical slit windows
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/93001447.py
+          review: public/data/nrhp-enrich/manual-review/93001447-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+          nrhpRef: '93001447'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93001447
+          materials:
+            ref: '93001447'
+            name: Yucca Theatre
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/93001447.py
+            model: public/models/montana/93001447.gltf
+            bytes: 235693
+            triangles: 1597
+            eaveHeightM: 7.2
+            totalHeightM: 10.85
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/93001447-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/93001447-render1.png
+            - public/data/nrhp-enrich/manual-review/93001447-render1-east.png
+            - public/data/nrhp-enrich/manual-review/93001447-render2.png
+            - public/data/nrhp-enrich/manual-review/93001447-render2-east.png
+            - public/data/nrhp-enrich/manual-review/93001447-render2-north.png
+            - public/data/nrhp-enrich/manual-review/93001447-photo-vs-render.png
+            gaps:
+            - Footprint fits (front tower strip, hall, west 1950 widening); no footprint mismatch
+            - Tower/pediment heights by photo proportion vs 14.3m front; Overture ML 5.37m is hall-wall only
+            - North patio shed awnings (1974) omitted; guest house at rear of lot outside footprint not modeled
+            - Tower slit panels shaded dark for legibility (recessed stucco in photo)
+            - Vega ends on tower caps removed 1987 and not replaced in model (per text); side/balcony vegas modeled
+            materials:
+              nrhpRef: '93001447'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001447.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001447.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93001447
+              textCache: .cache-nrhp-text/93001447.txt
+              photosCache: .cache-nrhp-photos/93001447.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              - 11
+              - 13
+              - 15
+              - 17
+              - 19
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              - 12
+              - 14
+              - 16
+              - 18
+              - 20
+              evidenceQuotes:
+              - two story building of brick construction with a stuccoed exterior
+              - large battered towers which frame the front entrance
+              - entrance is centered and recessed between the towers
+              - ticket window is located centrally in the space below the balcony. It is an octagonal bay
+              - towers terminate in four square units, each crowned with a gently peaked polygonal dome
+              - curvilinear pedimented cornice spans the space between the towers
+              - false parapet walls step gently down
+              - 1950, two single story additions were made, wrapping the northeast and northwest corners
+              overtureRelease: 2026-11-18.0
+              gersId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/93001447.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/93001447-render1.png
+              - public/data/nrhp-enrich/manual-review/93001447-render1-east.png
+              - public/data/nrhp-enrich/manual-review/93001447-render2.png
+              - public/data/nrhp-enrich/manual-review/93001447-render2-east.png
+              - public/data/nrhp-enrich/manual-review/93001447-render2-north.png
+              - public/data/nrhp-enrich/manual-review/93001447-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/93001447-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: null
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+        nrhpRef: '93001447'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93001447
+        materials:
+          ref: '93001447'
+          name: Yucca Theatre
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/93001447.py
+          model: public/models/montana/93001447.gltf
+          bytes: 235693
+          triangles: 1597
+          eaveHeightM: 7.2
+          totalHeightM: 10.85
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/93001447-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/93001447-render1.png
+          - public/data/nrhp-enrich/manual-review/93001447-render1-east.png
+          - public/data/nrhp-enrich/manual-review/93001447-render2.png
+          - public/data/nrhp-enrich/manual-review/93001447-render2-east.png
+          - public/data/nrhp-enrich/manual-review/93001447-render2-north.png
+          - public/data/nrhp-enrich/manual-review/93001447-photo-vs-render.png
+          gaps:
+          - Footprint fits (front tower strip, hall, west 1950 widening); no footprint mismatch
+          - Tower/pediment heights by photo proportion vs 14.3m front; Overture ML 5.37m is hall-wall only
+          - North patio shed awnings (1974) omitted; guest house at rear of lot outside footprint not modeled
+          - Tower slit panels shaded dark for legibility (recessed stucco in photo)
+          - Vega ends on tower caps removed 1987 and not replaced in model (per text); side/balcony vegas modeled
+          materials:
+            nrhpRef: '93001447'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001447.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001447.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93001447
+            textCache: .cache-nrhp-text/93001447.txt
+            photosCache: .cache-nrhp-photos/93001447.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            - 11
+            - 13
+            - 15
+            - 17
+            - 19
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            - 12
+            - 14
+            - 16
+            - 18
+            - 20
+            evidenceQuotes:
+            - two story building of brick construction with a stuccoed exterior
+            - large battered towers which frame the front entrance
+            - entrance is centered and recessed between the towers
+            - ticket window is located centrally in the space below the balcony. It is an octagonal bay
+            - towers terminate in four square units, each crowned with a gently peaked polygonal dome
+            - curvilinear pedimented cornice spans the space between the towers
+            - false parapet walls step gently down
+            - 1950, two single story additions were made, wrapping the northeast and northwest corners
+            overtureRelease: 2026-11-18.0
+            gersId: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/93001447.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/93001447-render1.png
+            - public/data/nrhp-enrich/manual-review/93001447-render1-east.png
+            - public/data/nrhp-enrich/manual-review/93001447-render2.png
+            - public/data/nrhp-enrich/manual-review/93001447-render2-east.png
+            - public/data/nrhp-enrich/manual-review/93001447-render2-north.png
+            - public/data/nrhp-enrich/manual-review/93001447-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/93001447-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: null
+      state: montana
+      synthesis:
+        name: Yucca Theatre
+        stories:
+          value: 2
+          evidence: two story brick, stuccoed exterior
+        primaryMaterial:
+          value: brick, stucco exterior
+          evidence: brick construction with stuccoed exterior
+        roofForm: null
+        style:
+          value: Mission
+          evidence: built 1931 in Mission style
+        features:
+        - value: battered towers
+          evidence: large battered towers frame front entrance
+        - value: balcony
+          evidence: entrance beneath balcony, wooden rail
+        - value: vega ends
+          evidence: buttressed walls, vega ends, stucco finish
+        - value: curvilinear pedimented cornice
+          evidence: curvilinear pedimented cornice between towers
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/93001447.py
+        review: public/data/nrhp-enrich/manual-review/93001447-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Yucca Theatre
+        photo:
+          additions: null
+          bays: 3
+          disagree: null
+          notes: 'Straight-on front view: recessed central bay between two towers, ticket booth at center ground floor with
+            paired doors either side; small building at far right is background'
+          porch: recessed loggia/balcony with balustrade above entrance, between the towers
+          roof: curvilinear pedimented parapet/cornice between towers; main roof behind parapet not visible
+          tower: two massive battered stucco towers flanking entrance, rounded caps, narrow vertical slit windows
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 235693
+        triangles: 1597
+        iterations: 2
+        gaps:
+        - Footprint fits (front tower strip, hall, west 1950 widening); no footprint mismatch
+        - Tower/pediment heights by photo proportion vs 14.3m front; Overture ML 5.37m is hall-wall only
+        - North patio shed awnings (1974) omitted; guest house at rear of lot outside footprint not modeled
+        - Tower slit panels shaded dark for legibility (recessed stucco in photo)
+        - Vega ends on tower caps removed 1987 and not replaced in model (per text); side/balcony vegas modeled
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001447.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001447.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001447
+          evidence:
+          - two story building of brick construction with a stuccoed exterior
+          - large battered towers which frame the front entrance
+          - entrance is centered and recessed between the towers
+          - ticket window is located centrally in the space below the balcony. It is an octagonal bay
+          - towers terminate in four square units, each crowned with a gently peaked polygonal dome
+          - curvilinear pedimented cornice spans the space between the towers
+          - false parapet walls step gently down
+          - 1950, two single story additions were made, wrapping the northeast and northwest corners
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 15
+          - 17
+          - 19
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/93001447.py
+  50e1dbc5-a05e-4822-94be-7db210b16659:
+    gersId: 50e1dbc5-a05e-4822-94be-7db210b16659
+    nrhpRefs:
+    - '97000976'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Treasure
+    countySlug: treasure
+    alsoInCounties: []
+    modelFile: models-by-gers/50e1dbc5-a05e-4822-94be-7db210b16659.gltf
+    modelPath: models/montana/treasure/models-by-gers/50e1dbc5-a05e-4822-94be-7db210b16659.gltf
+    bytes: 143828
+    sha256: 979dd9c50b25cac533a19e217973eb13e79229ac9503b6f6fb486353971c55bc
+    web:
+    - ref: '97000976'
+      name: Sanders Gynmasium and Community Hall
+      city: Sanders
+      county: Treasure
+      address: Old Hwy 10, 6 mi. E of Hysham
+      lon: -107.102163
+      lat: 46.2906709
+      gers: 50e1dbc5-a05e-4822-94be-7db210b16659
+      confidence: medium
+      provisional: false
+      eave: 5.0
+      total: 7.35
+      heightSource: area-default
+      bytes: 143828
+      triangles: 943
+      path: models/montana/treasure/models-by-gers/50e1dbc5-a05e-4822-94be-7db210b16659.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Text 50x70ft vs footprint 11.3x20.8m width conflict unresolved; model follows footprint+photo door scale
+      - Eave/ridge estimated from gable slope + 22ft interior clearance
+      - Contributing privy and coal shed not modeled (separate resources)
+      - Sign band plain, no lettering; east/west roof shingle difference not color-separated
+      - Manifest name typo 'Gynmasium' corrected to Gymnasium in model/result
+      footprintMismatch: Text quotes planned 50x70ft (15.2x21.3m); Overture polygon 11.3x20.8m - length agrees, width 3.9m
+        narrower. Photo door scale supports narrower width, so model follows footprint and flags conflict rather than overriding
+        on a planned-size newspaper quote.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000976.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000976.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000976
+        evidence:
+        - log, one-story building
+        - new gymnasium will be 50 feet by 70 feet in size
+        - eight-inch logs, sawed on three sides and left rustic on the outside
+        - eight rectangular windows, four placed high on each side
+        - transom window above the double door entry
+        - round window is centered in the front gable
+        - arched ceiling with 22 feet of clearance
+        - Asphalt shingles were placed on the east side of the roof. The west side of the roof has the original wood shingles
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+        - 17
+        - 19
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 50e1dbc5-a05e-4822-94be-7db210b16659
+      nrhp:
+        ref: '97000976'
+        point:
+        - -107.10218978099999
+        - 46.29037004300005
+        polygon: null
+        name: Sanders Gynmasium and Community Hall
+        resourceType: building
+        address: Old Hwy 10, 6 mi. E of Hysham
+        city: Sanders
+        county: Treasure
+        state: MONTANA
+        certDate: 1997-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '97000976'
+        name: Sanders Gynmasium and Community Hall
+        nrhpRef: '97000976'
+        buildingId: 50e1dbc5-a05e-4822-94be-7db210b16659
+        eaveHeightM: 5.0
+        totalHeightM: 7.35
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+        city: Sanders
+        county: Treasure
+        address: Old Hwy 10, 6 mi. E of Hysham
+        confidence: medium
+        provisional: false
+        lon: -107.102163
+        lat: 46.2906709
+        heightSource: area-default
+        path: models/montana/97000976.gltf
+        bytes: 143828
+        triangles: 943
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Sanders Gynmasium and Community Hall
+          photo:
+            bays: 2
+            porch: small gabled hood only over double-door entry at left; no full porch
+            tower: null
+            roof: front-gable roof confirmed; shingled gable with round window centered above entry; log walls below
+            additions: null
+            disagree: null
+            usable: true
+            notes: Straight-on front view in snow; double door with transom at left and one horizontal window at right; faded
+              sign band on gable wall; small building/trailer at far left not part of subject
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/97000976.py
+          review: public/data/nrhp-enrich/manual-review/97000976-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 50e1dbc5-a05e-4822-94be-7db210b16659
+          nrhpRef: '97000976'
+          heightSource: area-default
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000976
+          materials:
+            ref: '97000976'
+            name: Sanders Gymnasium and Community Hall
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/97000976.py
+            model: public/models/montana/97000976.gltf
+            bytes: 143828
+            triangles: 943
+            eaveHeightM: 4.0
+            totalHeightM: 7.35
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/97000976-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/97000976-render1.png
+            - public/data/nrhp-enrich/manual-review/97000976-render1-west.png
+            - public/data/nrhp-enrich/manual-review/97000976-render2.png
+            - public/data/nrhp-enrich/manual-review/97000976-render2-south.png
+            - public/data/nrhp-enrich/manual-review/97000976-photo-vs-render.png
+            gaps:
+            - Text 50x70ft vs footprint 11.3x20.8m width conflict unresolved; model follows footprint+photo door scale
+            - Eave/ridge estimated from gable slope + 22ft interior clearance
+            - Contributing privy and coal shed not modeled (separate resources)
+            - Sign band plain, no lettering; east/west roof shingle difference not color-separated
+            - Manifest name typo 'Gynmasium' corrected to Gymnasium in model/result
+            materials:
+              nrhpRef: '97000976'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000976.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000976.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000976
+              textCache: .cache-nrhp-text/97000976.txt
+              photosCache: .cache-nrhp-photos/97000976.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              - 11
+              - 13
+              - 15
+              - 17
+              - 19
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              - 12
+              - 14
+              - 16
+              - 18
+              - 20
+              evidenceQuotes:
+              - log, one-story building
+              - new gymnasium will be 50 feet by 70 feet in size
+              - eight-inch logs, sawed on three sides and left rustic on the outside
+              - eight rectangular windows, four placed high on each side
+              - transom window above the double door entry
+              - round window is centered in the front gable
+              - arched ceiling with 22 feet of clearance
+              - Asphalt shingles were placed on the east side of the roof. The west side of the roof has the original wood
+                shingles
+              overtureRelease: 2026-11-18.0
+              gersId: 50e1dbc5-a05e-4822-94be-7db210b16659
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/97000976.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/97000976-render1.png
+              - public/data/nrhp-enrich/manual-review/97000976-render1-west.png
+              - public/data/nrhp-enrich/manual-review/97000976-render2.png
+              - public/data/nrhp-enrich/manual-review/97000976-render2-south.png
+              - public/data/nrhp-enrich/manual-review/97000976-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/97000976-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: Text quotes planned 50x70ft (15.2x21.3m); Overture polygon 11.3x20.8m - length agrees, width
+              3.9m narrower. Photo door scale supports narrower width, so model follows footprint and flags conflict rather
+              than overriding on a planned-size newspaper quote.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 50e1dbc5-a05e-4822-94be-7db210b16659
+        nrhpRef: '97000976'
+        heightSource: area-default
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000976
+        materials:
+          ref: '97000976'
+          name: Sanders Gymnasium and Community Hall
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/97000976.py
+          model: public/models/montana/97000976.gltf
+          bytes: 143828
+          triangles: 943
+          eaveHeightM: 4.0
+          totalHeightM: 7.35
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/97000976-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/97000976-render1.png
+          - public/data/nrhp-enrich/manual-review/97000976-render1-west.png
+          - public/data/nrhp-enrich/manual-review/97000976-render2.png
+          - public/data/nrhp-enrich/manual-review/97000976-render2-south.png
+          - public/data/nrhp-enrich/manual-review/97000976-photo-vs-render.png
+          gaps:
+          - Text 50x70ft vs footprint 11.3x20.8m width conflict unresolved; model follows footprint+photo door scale
+          - Eave/ridge estimated from gable slope + 22ft interior clearance
+          - Contributing privy and coal shed not modeled (separate resources)
+          - Sign band plain, no lettering; east/west roof shingle difference not color-separated
+          - Manifest name typo 'Gynmasium' corrected to Gymnasium in model/result
+          materials:
+            nrhpRef: '97000976'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000976.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000976.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000976
+            textCache: .cache-nrhp-text/97000976.txt
+            photosCache: .cache-nrhp-photos/97000976.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            - 11
+            - 13
+            - 15
+            - 17
+            - 19
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            - 12
+            - 14
+            - 16
+            - 18
+            - 20
+            evidenceQuotes:
+            - log, one-story building
+            - new gymnasium will be 50 feet by 70 feet in size
+            - eight-inch logs, sawed on three sides and left rustic on the outside
+            - eight rectangular windows, four placed high on each side
+            - transom window above the double door entry
+            - round window is centered in the front gable
+            - arched ceiling with 22 feet of clearance
+            - Asphalt shingles were placed on the east side of the roof. The west side of the roof has the original wood shingles
+            overtureRelease: 2026-11-18.0
+            gersId: 50e1dbc5-a05e-4822-94be-7db210b16659
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/97000976.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/97000976-render1.png
+            - public/data/nrhp-enrich/manual-review/97000976-render1-west.png
+            - public/data/nrhp-enrich/manual-review/97000976-render2.png
+            - public/data/nrhp-enrich/manual-review/97000976-render2-south.png
+            - public/data/nrhp-enrich/manual-review/97000976-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/97000976-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: Text quotes planned 50x70ft (15.2x21.3m); Overture polygon 11.3x20.8m - length agrees, width
+            3.9m narrower. Photo door scale supports narrower width, so model follows footprint and flags conflict rather
+            than overriding on a planned-size newspaper quote.
+      state: montana
+      synthesis:
+        name: Sanders Gynmasium and Community Hall
+        stories:
+          value: 1
+          evidence: log, one-story building
+        primaryMaterial:
+          value: log (cottonwood)
+          evidence: log building, cottonwood logs from river bottom
+        roofForm:
+          value: gable
+          evidence: round window centered in front gable; roof arched supports
+        style:
+          value: Rustic log
+          evidence: interesting application of rustic log architecture
+        features:
+        - value: round gable window
+          evidence: round window centered in front gable
+        - value: high side windows
+          evidence: eight rectangular windows, four high on each side
+        - value: double-door entry with transom
+          evidence: transom window above double door entry
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/97000976.py
+        review: public/data/nrhp-enrich/manual-review/97000976-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Sanders Gynmasium and Community Hall
+        photo:
+          bays: 2
+          porch: small gabled hood only over double-door entry at left; no full porch
+          tower: null
+          roof: front-gable roof confirmed; shingled gable with round window centered above entry; log walls below
+          additions: null
+          disagree: null
+          usable: true
+          notes: Straight-on front view in snow; double door with transom at left and one horizontal window at right; faded
+            sign band on gable wall; small building/trailer at far left not part of subject
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 143828
+        triangles: 943
+        iterations: 2
+        gaps:
+        - Text 50x70ft vs footprint 11.3x20.8m width conflict unresolved; model follows footprint+photo door scale
+        - Eave/ridge estimated from gable slope + 22ft interior clearance
+        - Contributing privy and coal shed not modeled (separate resources)
+        - Sign band plain, no lettering; east/west roof shingle difference not color-separated
+        - Manifest name typo 'Gynmasium' corrected to Gymnasium in model/result
+        footprintMismatch: Text quotes planned 50x70ft (15.2x21.3m); Overture polygon 11.3x20.8m - length agrees, width 3.9m
+          narrower. Photo door scale supports narrower width, so model follows footprint and flags conflict rather than overriding
+          on a planned-size newspaper quote.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000976.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000976.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000976
+          evidence:
+          - log, one-story building
+          - new gymnasium will be 50 feet by 70 feet in size
+          - eight-inch logs, sawed on three sides and left rustic on the outside
+          - eight rectangular windows, four placed high on each side
+          - transom window above the double door entry
+          - round window is centered in the front gable
+          - arched ceiling with 22 feet of clearance
+          - Asphalt shingles were placed on the east side of the roof. The west side of the roof has the original wood shingles
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 15
+          - 17
+          - 19
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/97000976.py

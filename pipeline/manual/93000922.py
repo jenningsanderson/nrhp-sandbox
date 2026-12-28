@@ -1,0 +1,36 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B,record,ROOT
+from _oregon_tranche1_helpers import *
+from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
+from _oregon_finish import finish
+REF='93000922'; AZ=55
+# Pelton, John and Charlotte, House, Ashland — bespoke manual sculpt, tranche20
+# Evidence read/viewed: Nomination: Stick/Eastlake 2st weatherboard ~50x40ft irregular projecting front wing, steeply pitched intercepting gables clipped ends, 1st projecting bay front wing three windows, shed-roof entry porch NW corner, stickwork paneling cutouts sunbursts lattice, sandstone foundation, separate rental house south; photos north facade bay porch lattice gable fire-damaged
+b=B(REF,wall=(0.7, 0.64, 0.55),roof=(0.34, 0.32, 0.3),trim=(0.94, 0.92, 0.86),accent=(0.5, 0.42, 0.34))
+EAVE=6.4; TOTAL=9.4; FRONT=7  # front edge outward azimuth ~0deg per nomination/photo
+b.walls(EAVE,mat='wall')
+band(b,0,0.55,'stone',0.10)  # foundation/basement plinth
+b.gable_roof(EAVE,TOTAL,hip=False,axis=[0.277,0.961])  # footprint-following gable, ridge perpendicular front (front gable)
+openings(b,FRONT,2,EAVE,spacing=3.2,w=0.95,arch=False,storefront=False,win_h=1.55)
+porch_front(b,FRONT,width_frac=0.42,depth=1.9,h=2.75,cols=4)
+bay_front(b,FRONT,2,EAVE,side=0.74,size=2.7)
+band(b,3.33,3.65,'trim',0.13)  # belt course between stories
+# Independent review fix (separate reviewer, did not sculpt): two interior brick chimneys were missing and stickwork/lattice gable paneling absent (Sec7/photo); chimneys and stickwork band added
+from _oregon_review_helpers import gablet as _gablet, arch_front as _arch, bay as _bay2
+def _edge_az(_target):
+ _best=None
+ for _i,(_a,_c) in enumerate(b.edges()):
+  _nn,_L=b.outward(_a,_c); _eaz=math.degrees(math.atan2(_nn[0],_nn[1]))%360
+  _d=min(abs(_eaz-_target),360-abs(_eaz-_target))
+  if _best is None or _d<_best[0]: _best=(_d,_i)
+ return _best[1]
+_a,_c=b.edges()[FRONT]; _n,_L=b.outward(_a,_c); _yaw=math.atan2(_c[1]-_a[1],_c[0]-_a[0])
+def _front_pt(_t,_off=0):
+ return (_a[0]+(_c[0]-_a[0])*_t+_n[0]*_off,_a[1]+(_c[1]-_a[1])*_t+_n[1]*_off)
+chimneys(b,2,TOTAL+0.55)
+band(b,EAVE-0.8,EAVE-0.3,'accent',0.15)
+AZ=129  # render3 azimuth: principal front elevation (render2 azimuth showed rear/side)
+
+finish(b,EAVE,TOTAL,['Nomination: Stick/Eastlake 2st weatherboard ~50x40ft irregular projecting front wing, steeply pitched intercepting gables clipped ends, 1st projecting bay front wing three windows, shed-roof entry porch NW corner, stickwork paneling cutouts sunbursts lattice, sandstone foundation, separate rental house south; photos north facade bay porch lattice gable fire-damaged', 'Queue footprint 113m2 height 7.063480854034424 score 71.8 front edge 7 (az 0)'],['Rental house not in footprint/model', 'Render iteration in REVIEW'],materials=None,held=False,held_reason=None,mismatch=None,az=AZ,height_note='Eave/total from nomination stories/form + Overture height check; see evidence')

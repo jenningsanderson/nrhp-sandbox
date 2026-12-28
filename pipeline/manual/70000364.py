@@ -1,0 +1,51 @@
+"""St. Mary's Church and Pharmacy, Stevensville. Evidence (Text + Photos
+pp1,3 viewed; p1 view towards southwest, p3 tower front + dark pharmacy
+behind): logs from first mission in present church; center section first,
+extension behind altar = Ravalli living quarters, front portion + steeple
+added later; pharmacy (1866) adjacent north, low two-story
+pharmacy-office-hospital, hand-carved trim. Photos: white clapboard church,
+tall square bell tower w/ arched open entry, paired narrow tower windows,
+open belfry w/ X-railing, domed cupola + cross; steep side-gable shingle
+roof, tall narrow nave windows, lower rear extension; pharmacy dark log
+2-story block. 1954 new church adjacent (east block of merged footprint)
+excluded - contributing pair only, modeled in west strip of polygon."""
+from _batch2_builder import B
+from _finish_st import *
+b=B("70000364",wall=(0.90,0.88,0.83),roof=(0.38,0.35,0.32),trim=(0.95,0.94,0.90),accent=(0.30,0.24,0.18))
+b.colors["log"]=(0.36,0.28,0.20)
+# nave (south part of west strip), long axis N-S, front/tower at north end
+sub_walls(b,-6.6,-13.8,2.1,0.6,4.3,0,"log")  # indep: photo p1 nave is dark log; only front/tower white clapboard
+gable_prism(b,-2.25,-6.6,9.3,15.0,4.3,7.1,axis="y",wall_mat="log")
+gable_prism(b,-2.25,-12.4,8.6,3.4,3.2,4.6,axis="y",wall_mat="log")  # lower rear extension; indep: narrower, less awning-like
+# tall narrow nave windows east + west
+for yy in (-10.5,-7.5,-4.5,-1.8):
+ b.box("glass",2.16,yy,1.15,3.55,0.08,0.72); b.box("trim",2.13,yy,3.55,3.72,0.07,0.9)
+ b.box("glass",-6.66,yy,1.15,3.55,0.08,0.72)
+# bell tower at north front
+sub_walls(b,-3.7,0.2,-0.3,3.6,8.6,0,"wall")  # indep: narrower tower per photo
+b.box("accent",-2.0,3.62,0,2.9,1.5,0.16); b.box("glass",-2.0,3.66,2.9,3.7,1.1,0.12)  # arched entry recess + arch light (north)
+b.box("glass",-2.45,3.44,5.2,7.3,0.42,0.08); b.box("glass",-1.55,3.44,5.2,7.3,0.42,0.08)  # paired tower windows
+b.box("glass",-0.34,1.9,5.2,7.3,0.08,0.5)
+b.box("trim",-2.0,1.9,8.6,8.85,3.6,3.6)              # belfry sill/cornice
+for sx in (-1,1):
+ for sy in (-1,1): b.box("trim",-2.0+sx*1.35,1.9+sy*1.25,8.85,10.35,0.26,0.26)  # open belfry posts (indep: thicker)
+rail_along(b,[-3.35,3.15],[-0.65,3.15],0,9.7); rail_along(b,[-0.65,3.15],[-0.65,0.65],0,9.7); rail_along(b,[-3.35,0.65],[-3.35,3.15],0,9.7); rail_along(b,[-0.65,0.65],[-3.35,0.65],0,9.7)
+pyramid(b,-2.0,1.9,3.1,3.1,10.35,11.55,mat="roof"); pyramid(b,-2.0,1.9,1.7,1.7,11.35,12.15,mat="trim")  # indep: smaller domed cupola, two-stage (was wide flat pyramid)
+b.box("trim",-2.0,1.9,11.9,13.0,0.11,0.11); b.box("trim",-2.0,1.9,12.45,12.58,0.75,0.11)  # cross
+# indep: unsourced nave chimney removed (none in photos)
+# pharmacy: low two-story dark log block north of church (north end of west strip)
+sub_walls(b,-6.2,5.1,2.9,10.95,5.4,0,"log")
+gable_prism(b,-1.65,8.0,9.7,6.4,5.4,7.3,axis="x",wall_mat="log")
+for xx in (-4.6,-1.7,1.2):
+ b.box("glass",xx,11.0,0.95,2.35,0.85,0.08); b.box("glass",xx,11.0,3.35,4.65,0.85,0.08)
+ b.box("glass",xx,5.04,0.95,2.35,0.85,0.08)
+b.box("door",-0.2,11.0,0,2.2,0.95,0.1)
+# indep: invented white connector removed; church and pharmacy are separate buildings (gap in footprint strip)
+finish(b,["Logs from the first mission were utilized to build the present church",
+ "front portion of the church and the steeple were added at a later date",
+ "Adjacent to and north of the church, Father Ravalli erected the first pharmacy built in Montana",
+ "low two-story pharmacy-office-hospital building just to the north of the church",
+ "In 1954, a new church was built adjacent to old St. Mary's"],
+ ["East block of merged footprint (1954 new church, non-contributing) NOT modeled - contributing church+pharmacy only, in west strip; orientation of nave/tower within strip inferred from photo view towards southwest + pharmacy-north text","Cupola dome approximated as pyramid; belfry X-railing simplified to rails","Hand-carved altar/trim interior not modeled"],
+ "MAJOR merged footprint 26.4x25.0m/407m2 contains old church+pharmacy+1954 church; model occupies west strip only. Overture h3.68 rejected (tower ~12.5m w/ cross per photo proportions).",
+ 4.3,13.0,[1,3],az=35)

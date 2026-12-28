@@ -1,0 +1,1300 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Granite
+countySlug: granite
+counts:
+  entries: 6
+  finished: 6
+  held: 0
+  queued: 0
+  publishableRefs: 6
+models:
+  0ecef72d-9a61-425a-abd4-2dd10ca564ea:
+    gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+    nrhpRefs:
+    - '86002789'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/0ecef72d-9a61-425a-abd4-2dd10ca564ea.gltf
+    modelPath: models/montana/granite/models-by-gers/0ecef72d-9a61-425a-abd4-2dd10ca564ea.gltf
+    bytes: 323119
+    sha256: f36f461c54bd94edc4eb5784d27741d2622719ec8d88cc4d8e9dd371a742e6a5
+    web:
+    - ref: '86002789'
+      name: Philipsburg Grade School
+      city: Philipsburg
+      county: Granite
+      address: W of Schnepel St.
+      lon: -113.2965172
+      lat: 46.3286995
+      gers: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+      confidence: medium
+      provisional: false
+      eave: 5.43
+      total: 21.9
+      heightSource: overture-height
+      bytes: 323119
+      triangles: 2185
+      path: models/montana/granite/models-by-gers/0ecef72d-9a61-425a-abd4-2dd10ca564ea.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Footprint is whole merged school complex (~99x99m); 1896 block placement in north of polygon and south-facing front
+        are interpretation, exact siting unverified
+      - Block dimensions (34x13m) and heights estimated from story count/photo proportion; no dimensions in nomination
+      - 1927 rear addition simplified to hip-roof block; later side addition/fire-escape slide in photo not modeled
+      - Belfry openings are dark inset arches, not true voids
+      footprintMismatch: 'MAJOR: Overture footprint is the whole merged school complex (~99x99m incl. later additions), not
+        the 1896 building. Modeled 1896 block + 1927 rear block in north part of polygon; remainder left empty. Overture ML
+        height 5.43m rejected.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002789.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002789.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002789
+        evidence:
+        - A 3 1/2 story five bay brick and granite school with a four story tower in the center
+        - intersecting gable roof with a hip roof on the back addition and the tower
+        - closed gable ends form a triangular pediment with modillions
+        - Circular windows are located in each of these pediments
+        - large, arched granite entrance is located in the center at the base of the tower
+        - Granite is also used for the lintels, floor coursing and foundation
+        photoPages:
+        - 1
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
+        ''feature:tower'': True, ''photoBays'': 5}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+      nrhp:
+        ref: '86002789'
+        point:
+        - -113.29622653599995
+        - 46.328790457000025
+        polygon: null
+        name: Philipsburg Grade School
+        resourceType: building
+        address: W of Schnepel St.
+        city: Philipsburg
+        county: Granite
+        state: MONTANA
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86002789'
+        name: Philipsburg Grade School
+        nrhpRef: '86002789'
+        buildingId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+        eaveHeightM: 5.43
+        totalHeightM: 21.9
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
+          ''feature:tower'': True, ''photoBays'': 5}. Footprint/height Overture; unseen elevations inferred.'
+        city: Philipsburg
+        county: Granite
+        address: W of Schnepel St.
+        confidence: medium
+        provisional: false
+        lon: -113.2965172
+        lat: 46.3286995
+        heightSource: overture-height
+        path: models/montana/86002789.gltf
+        bytes: 323119
+        triangles: 2185
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Philipsburg Grade School
+          photo:
+            additions: lower rear/side addition at right with slide/fire escape; arched granite entry at tower base
+            bays: 5
+            disagree: null
+            notes: Distant oblique view; brick school, central tower dominant, wings each side (5-bay main block per text,
+              tower centered); confirms text
+            porch: null
+            roof: intersecting gable roofs on wings, pedimented gable ends
+            tower: four-story central clock/belfry tower, open arched belfry, low pyramidal/hip cap with finial
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002789.py
+          review: public/data/nrhp-enrich/manual-review/86002789-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+          nrhpRef: '86002789'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002789
+          materials:
+            ref: '86002789'
+            name: Philipsburg Grade School
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86002789.py
+            model: public/models/montana/86002789.gltf
+            bytes: 323119
+            triangles: 2185
+            eaveHeightM: 10.2
+            totalHeightM: 21.9
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/86002789-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86002789-render1.png
+            - public/data/nrhp-enrich/manual-review/86002789-render2.png
+            - public/data/nrhp-enrich/manual-review/86002789-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/86002789-photo-vs-render.png
+            gaps:
+            - Footprint is whole merged school complex (~99x99m); 1896 block placement in north of polygon and south-facing
+              front are interpretation, exact siting unverified
+            - Block dimensions (34x13m) and heights estimated from story count/photo proportion; no dimensions in nomination
+            - 1927 rear addition simplified to hip-roof block; later side addition/fire-escape slide in photo not modeled
+            - Belfry openings are dark inset arches, not true voids
+            materials:
+              nrhpRef: '86002789'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002789.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002789.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002789
+              textCache: .cache-nrhp-text/86002789.txt
+              photosCache: .cache-nrhp-photos/86002789.pdf
+              photoPagesViewed:
+              - 1
+              captionPagesViewed:
+              - 2
+              evidenceQuotes:
+              - A 3 1/2 story five bay brick and granite school with a four story tower in the center
+              - intersecting gable roof with a hip roof on the back addition and the tower
+              - closed gable ends form a triangular pediment with modillions
+              - Circular windows are located in each of these pediments
+              - large, arched granite entrance is located in the center at the base of the tower
+              - Granite is also used for the lintels, floor coursing and foundation
+              overtureRelease: 2026-11-18.0
+              gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86002789.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86002789-render1.png
+              - public/data/nrhp-enrich/manual-review/86002789-render2.png
+              - public/data/nrhp-enrich/manual-review/86002789-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/86002789-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86002789-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'MAJOR: Overture footprint is the whole merged school complex (~99x99m incl. later additions),
+              not the 1896 building. Modeled 1896 block + 1927 rear block in north part of polygon; remainder left empty.
+              Overture ML height 5.43m rejected.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+        nrhpRef: '86002789'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002789
+        materials:
+          ref: '86002789'
+          name: Philipsburg Grade School
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86002789.py
+          model: public/models/montana/86002789.gltf
+          bytes: 323119
+          triangles: 2185
+          eaveHeightM: 10.2
+          totalHeightM: 21.9
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/86002789-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86002789-render1.png
+          - public/data/nrhp-enrich/manual-review/86002789-render2.png
+          - public/data/nrhp-enrich/manual-review/86002789-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/86002789-photo-vs-render.png
+          gaps:
+          - Footprint is whole merged school complex (~99x99m); 1896 block placement in north of polygon and south-facing
+            front are interpretation, exact siting unverified
+          - Block dimensions (34x13m) and heights estimated from story count/photo proportion; no dimensions in nomination
+          - 1927 rear addition simplified to hip-roof block; later side addition/fire-escape slide in photo not modeled
+          - Belfry openings are dark inset arches, not true voids
+          materials:
+            nrhpRef: '86002789'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002789.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002789.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002789
+            textCache: .cache-nrhp-text/86002789.txt
+            photosCache: .cache-nrhp-photos/86002789.pdf
+            photoPagesViewed:
+            - 1
+            captionPagesViewed:
+            - 2
+            evidenceQuotes:
+            - A 3 1/2 story five bay brick and granite school with a four story tower in the center
+            - intersecting gable roof with a hip roof on the back addition and the tower
+            - closed gable ends form a triangular pediment with modillions
+            - Circular windows are located in each of these pediments
+            - large, arched granite entrance is located in the center at the base of the tower
+            - Granite is also used for the lintels, floor coursing and foundation
+            overtureRelease: 2026-11-18.0
+            gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86002789.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86002789-render1.png
+            - public/data/nrhp-enrich/manual-review/86002789-render2.png
+            - public/data/nrhp-enrich/manual-review/86002789-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/86002789-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86002789-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'MAJOR: Overture footprint is the whole merged school complex (~99x99m incl. later additions),
+            not the 1896 building. Modeled 1896 block + 1927 rear block in north part of polygon; remainder left empty. Overture
+            ML height 5.43m rejected.'
+      state: montana
+      synthesis:
+        name: Philipsburg Grade School
+        stories: null
+        primaryMaterial:
+          value: brick
+          evidence: five bay brick and granite school
+        roofForm:
+          value: intersecting gable with hip
+          evidence: intersecting gable roof with a hip roof on the back addition and the tower
+        style:
+          value: Classical Revival
+          evidence: outstanding example of Classical Revival design
+        features:
+        - value: four-story central tower
+          evidence: four story tower in the center
+        - value: arched granite entrance
+          evidence: large, arched granite entrance
+        - value: pedimented gable ends
+          evidence: closed gable ends form a triangular pediment with modillions
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86002789.py
+        review: public/data/nrhp-enrich/manual-review/86002789-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Philipsburg Grade School
+        photo:
+          additions: lower rear/side addition at right with slide/fire escape; arched granite entry at tower base
+          bays: 5
+          disagree: null
+          notes: Distant oblique view; brick school, central tower dominant, wings each side (5-bay main block per text, tower
+            centered); confirms text
+          porch: null
+          roof: intersecting gable roofs on wings, pedimented gable ends
+          tower: four-story central clock/belfry tower, open arched belfry, low pyramidal/hip cap with finial
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 323119
+        triangles: 2185
+        iterations: 2
+        gaps:
+        - Footprint is whole merged school complex (~99x99m); 1896 block placement in north of polygon and south-facing front
+          are interpretation, exact siting unverified
+        - Block dimensions (34x13m) and heights estimated from story count/photo proportion; no dimensions in nomination
+        - 1927 rear addition simplified to hip-roof block; later side addition/fire-escape slide in photo not modeled
+        - Belfry openings are dark inset arches, not true voids
+        footprintMismatch: 'MAJOR: Overture footprint is the whole merged school complex (~99x99m incl. later additions),
+          not the 1896 building. Modeled 1896 block + 1927 rear block in north part of polygon; remainder left empty. Overture
+          ML height 5.43m rejected.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002789.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002789.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002789
+          evidence:
+          - A 3 1/2 story five bay brick and granite school with a four story tower in the center
+          - intersecting gable roof with a hip roof on the back addition and the tower
+          - closed gable ends form a triangular pediment with modillions
+          - Circular windows are located in each of these pediments
+          - large, arched granite entrance is located in the center at the base of the tower
+          - Granite is also used for the lintels, floor coursing and foundation
+          photoPages:
+          - 1
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86002789.py
+  35037030-74ca-4a59-81e2-208dd7d9080b:
+    gersId: 35037030-74ca-4a59-81e2-208dd7d9080b
+    nrhpRefs:
+    - '74001097'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/35037030-74ca-4a59-81e2-208dd7d9080b.gltf
+    modelPath: models/montana/granite/models-by-gers/35037030-74ca-4a59-81e2-208dd7d9080b.gltf
+    bytes: 71567
+    sha256: aa1412fd2aa81b74a75a99fbe3ad4e46a9b8c2e5ce818f881bbcc64e24d97ea2
+    web:
+    - ref: '74001097'
+      name: Superintendent's House
+      city: Philipsburg
+      county: Granite
+      address: E of Philipsburg in Deerlodge National Forest
+      lon: -113.24662426099997
+      lat: 46.31681589200008
+      gers: 35037030-74ca-4a59-81e2-208dd7d9080b
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 71567
+      triangles: null
+      path: models/montana/granite/models-by-gers/35037030-74ca-4a59-81e2-208dd7d9080b.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001097.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001097.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001097
+      matchEvidence:
+      - 5.0m from footprint
+      independentReview: true
+    metadata:
+      gersId: 35037030-74ca-4a59-81e2-208dd7d9080b
+      nrhp:
+        ref: '74001097'
+        name: Superintendent's House
+        city: Philipsburg
+        county: Granite
+        address: E of Philipsburg in Deerlodge National Forest
+        contributingBuildings: 1
+      model:
+        slug: '74001097'
+        name: Superintendent's House
+        nrhpRef: '74001097'
+        buildingId: 35037030-74ca-4a59-81e2-208dd7d9080b
+        eaveHeightM: 5.6
+        totalHeightM: 9.7
+        bytes: 71567
+        triangles: 454
+        path: models/montana/by-gers/35037030-74ca-4a59-81e2-208dd7d9080b/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/74001097.py
+          review: pipeline/manual-review/74001097-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001097.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001097.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/74001097
+        match:
+          tier: A
+          distanceM: 5.0
+          areaM2: 85
+          heightM: null
+          evidence:
+          - 5.0m from footprint
+        evidence:
+        - 'Text: 32x42ft granite, 37deg wood-shingle gable, brick eyebrow trim, 2 west dormers, half-circle N gable, narrow
+          S gable, brick chimney'
+        - 'Photo NW: stone, tall arched gable-end windows, steep roof'
+        gaps:
+        - Dormer exact form simplified
+        - Window count side elevations inferred from plan rooms
+        footprintMismatch: Footprint 13x6.5m vs text 12.8x9.8m; width scaled toward text (9.0m), orientation/centroid rooted
+        iterations: 3
+        renders:
+        - pipeline/manual-review/74001097-render1.png
+        - pipeline/manual-review/74001097-render2.png
+        - pipeline/manual-review/74001097-render3.png
+  386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5:
+    gersId: 386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5
+    nrhpRefs:
+    - '86002788'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5.gltf
+    modelPath: models/montana/granite/models-by-gers/386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5.gltf
+    bytes: 113362
+    sha256: 2a51f55d6ba8cfe6ead741fb937584c75d74f1610665708cb5737fa97b3627b9
+    web:
+    - ref: '86002788'
+      name: Doe, M. E., House
+      city: Philipsburg
+      county: Granite
+      address: Dearborn and Montgomery Sts.
+      lon: -113.29362645399999
+      lat: 46.32875266500008
+      gers: 386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 113362
+      triangles: null
+      path: models/montana/granite/models-by-gers/386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002788.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002788.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002788
+      matchEvidence:
+      - 11.6m
+      independentReview: true
+    metadata:
+      gersId: 386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5
+      nrhp:
+        ref: '86002788'
+        name: Doe, M. E., House
+        city: Philipsburg
+        county: Granite
+        address: Dearborn and Montgomery Sts.
+        contributingBuildings: 1
+      model:
+        slug: '86002788'
+        name: Doe, M. E., House
+        nrhpRef: '86002788'
+        buildingId: 386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5
+        eaveHeightM: 6.0
+        totalHeightM: 9.6
+        bytes: 113362
+        triangles: 746
+        path: models/montana/by-gers/386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002788.py
+          review: pipeline/manual-review/86002788-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002788.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002788.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002788
+        match:
+          tier: A
+          distanceM: 11.6
+          areaM2: 275
+          heightM: 4.00443172454834
+          evidence:
+          - 11.6m
+        evidence:
+        - 'Text: square 2st block, 1st conical turret NE, porch wraps 3 sides, multi-gabled, large 1/1 windows, 2 chimneys'
+        - 'Photo SW: turret+ tall conical cap/finial foreground, wraparound porch, cross-gabled steep roofs; sketch plan shows
+          porch E side/turret curve S - conflicts text NE, text kept, labeled'
+        gaps:
+        - Footprint oversize - see mismatch
+        - Exact bay rhythm unseen elevations inferred
+        - Porch ornament simplified to posts/railing
+        footprintMismatch: Footprint 275m2 14.3x20.9 L vs square house; main block 10.5m sq rooted centroid, porch/turret
+          per text
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86002788-render1.png
+        - pipeline/manual-review/86002788-render2.png
+        - pipeline/manual-review/86002788-render3.png
+  3c849a20-a849-4127-857e-4952de923809:
+    gersId: 3c849a20-a849-4127-857e-4952de923809
+    nrhpRefs:
+    - '86002790'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/3c849a20-a849-4127-857e-4952de923809.gltf
+    modelPath: models/montana/granite/models-by-gers/3c849a20-a849-4127-857e-4952de923809.gltf
+    bytes: 69546
+    sha256: 548f212ba7a9ab0b9c119eea5e2d663fa5304320a22ebb9f453c7634db9ca773
+    web:
+    - ref: '86002790'
+      name: Anderson Lumber Company
+      city: Philipsburg
+      county: Granite
+      address: Roughly bounded by Brown, First, and Holland Sts.
+      lon: -113.30111504899997
+      lat: 46.33382228200003
+      gers: 3c849a20-a849-4127-857e-4952de923809
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 69546
+      triangles: null
+      path: models/montana/granite/models-by-gers/3c849a20-a849-4127-857e-4952de923809.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002790.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002790.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002790
+      matchEvidence:
+      - 9.1m
+      - complex 5 bldgs
+      independentReview: true
+    metadata:
+      gersId: 3c849a20-a849-4127-857e-4952de923809
+      nrhp:
+        ref: '86002790'
+        name: Anderson Lumber Company
+        city: Philipsburg
+        county: Granite
+        address: Roughly bounded by Brown, First, and Holland Sts.
+        contributingBuildings: 5
+      model:
+        slug: '86002790'
+        name: Anderson Lumber Company
+        nrhpRef: '86002790'
+        buildingId: 3c849a20-a849-4127-857e-4952de923809
+        eaveHeightM: 3.6
+        totalHeightM: 7.0
+        bytes: 69546
+        triangles: 436
+        path: models/montana/by-gers/3c849a20-a849-4127-857e-4952de923809/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86002790.py
+          review: pipeline/manual-review/86002790-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002790.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002790.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002790
+        match:
+          tier: A
+          distanceM: 9.1
+          areaM2: 100
+          heightM: null
+          evidence:
+          - 9.1m
+          - complex 5 bldgs
+        evidence:
+        - 'Text #3 house 1.5st porch/dormer/central chimney + #4 connected 2st board-batten barn'
+        - 'Photo looking NE + sketch: house ridge N-S, porch across south gable end, side wall 2 windows, west dormer, long
+          barn west'
+        gaps:
+        - 'Complex: #1,#2,#5 outside matched footprint not modeled'
+        - Colors from B&W photo/text materials only, palette inferred
+        - Porch ornament simplified
+        footprintMismatch: Footprint is combined house+barn 21.7x6.1m; modeled as connected massing, flagged complex
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86002790-render1.png
+        - pipeline/manual-review/86002790-render2.png
+        - pipeline/manual-review/86002790-render3.png
+  5cba2702-7e89-428c-9fae-23d7e7248968:
+    gersId: 5cba2702-7e89-428c-9fae-23d7e7248968
+    nrhpRefs:
+    - '82003172'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/5cba2702-7e89-428c-9fae-23d7e7248968.gltf
+    modelPath: models/montana/granite/models-by-gers/5cba2702-7e89-428c-9fae-23d7e7248968.gltf
+    bytes: 107494
+    sha256: d22a766622316109ce0ccd7eeba3d6ce5a5107b90063d51e22081700dda23642
+    web:
+    - ref: '82003172'
+      name: Rock Creek Guard Station (24GN165)
+      city: Philipsburg
+      county: Granite
+      address: W of Philipsburg on Hwy. 348 and the Rock Creek Rd.
+      lon: -113.7167526
+      lat: 46.42229
+      gers: 5cba2702-7e89-428c-9fae-23d7e7248968
+      confidence: medium
+      provisional: false
+      eave: 7.63
+      total: 6.63
+      heightSource: overture-height
+      bytes: 107494
+      triangles: 688
+      path: models/montana/granite/models-by-gers/5cba2702-7e89-428c-9fae-23d7e7248968.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Springhouse (82ft NE, photo p.5), corral and rail fence not modeled - separate resources.
+      - Rear door/windows and gable loft windows inferred; only front/gable-end photographed clearly.
+      - Chimney position inferred near ridge; not visible in p.1. Eave 3.1m/ridge 5.9m/chimney 6.63m by photo proportion +
+        27x26ft plan; ML/manifest heights rejected.
+      footprintMismatch: 'Moderate: Overture/OSM rectangle 11.18x10.33m. Depth matches 26ft cabin + 8ft porch = 10.36m, but
+        width exceeds the 27ft (8.23m) cabin by ~2.95m. Model is the evidence form (8.23m wide) centred in the footprint with
+        porch at the SSW front edge; excess width flagged, not fabricated to fit.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003172.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003172.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003172
+        evidence:
+        - one and one-half-story Rock Creek cabin is constructed of logs that were squared by broad axe
+        - logs are dovetail notched (compound angle) and daubed with cement
+        - gables have clapboard siding
+        - cabin measures 27 x 26', with an attached front porch extending 8' beyond the building's southwest wall
+        - brick chimney vents the original cast iron Majestic
+        - springhouse built directly over Tindall Creek
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+        ''stories'': 1.5, ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'': 3}. Footprint/height Overture;
+        unseen elevations inferred.'
+    metadata:
+      gersId: 5cba2702-7e89-428c-9fae-23d7e7248968
+      nrhp:
+        ref: '82003172'
+        point:
+        - -113.71655916699996
+        - 46.42226544500005
+        polygon: null
+        name: Rock Creek Guard Station (24GN165)
+        resourceType: building
+        address: W of Philipsburg on Hwy. 348 and the Rock Creek Rd.
+        city: Philipsburg
+        county: Granite
+        state: MONTANA
+        certDate: 1982-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '82003172'
+        name: Rock Creek Guard Station (24GN165)
+        nrhpRef: '82003172'
+        buildingId: 5cba2702-7e89-428c-9fae-23d7e7248968
+        eaveHeightM: 7.63
+        totalHeightM: 6.63
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+          ''stories'': 1.5, ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'': 3}. Footprint/height Overture;
+          unseen elevations inferred.'
+        city: Philipsburg
+        county: Granite
+        address: W of Philipsburg on Hwy. 348 and the Rock Creek Rd.
+        confidence: medium
+        provisional: false
+        lon: -113.7167526
+        lat: 46.42229
+        heightSource: overture-height
+        path: models/montana/82003172.gltf
+        bytes: 107494
+        triangles: 688
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Rock Creek Guard Station (24GN165)
+          photo:
+            additions: none visible
+            bays: 3
+            disagree: null
+            notes: Log walls; porch shadow obscures door/window count, bays approximate; split-rail fence foreground
+            porch: full-width front porch under extended main roof, on posts, raised deck
+            roof: steep gable, wood-shingle, wide overhang over porch
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/82003172.py
+          review: public/data/nrhp-enrich/manual-review/82003172-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 5cba2702-7e89-428c-9fae-23d7e7248968
+          nrhpRef: '82003172'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003172
+          materials:
+            ref: '82003172'
+            name: Rock Creek Guard Station (24GN165)
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/82003172.py
+            model: public/models/montana/82003172.gltf
+            bytes: 107494
+            triangles: 688
+            eaveHeightM: 3.1
+            totalHeightM: 6.63
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/82003172-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/82003172-render2.png
+            - public/data/nrhp-enrich/manual-review/82003172-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/82003172-photo-vs-render.png
+            gaps:
+            - Springhouse (82ft NE, photo p.5), corral and rail fence not modeled - separate resources.
+            - Rear door/windows and gable loft windows inferred; only front/gable-end photographed clearly.
+            - Chimney position inferred near ridge; not visible in p.1. Eave 3.1m/ridge 5.9m/chimney 6.63m by photo proportion
+              + 27x26ft plan; ML/manifest heights rejected.
+            materials:
+              nrhpRef: '82003172'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003172.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003172.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003172
+              textCache: .cache-nrhp-text/82003172.txt
+              photosCache: .cache-nrhp-photos/82003172.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              captionPagesViewed:
+              - 2
+              - 6
+              evidenceQuotes:
+              - one and one-half-story Rock Creek cabin is constructed of logs that were squared by broad axe
+              - logs are dovetail notched (compound angle) and daubed with cement
+              - gables have clapboard siding
+              - cabin measures 27 x 26', with an attached front porch extending 8' beyond the building's southwest wall
+              - brick chimney vents the original cast iron Majestic
+              - springhouse built directly over Tindall Creek
+              overtureRelease: 2026-11-18.0
+              gersId: 5cba2702-7e89-428c-9fae-23d7e7248968
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/82003172.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/82003172-render2.png
+              - public/data/nrhp-enrich/manual-review/82003172-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/82003172-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/82003172-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Moderate: Overture/OSM rectangle 11.18x10.33m. Depth matches 26ft cabin + 8ft porch = 10.36m,
+              but width exceeds the 27ft (8.23m) cabin by ~2.95m. Model is the evidence form (8.23m wide) centred in the footprint
+              with porch at the SSW front edge; excess width flagged, not fabricated to fit.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 5cba2702-7e89-428c-9fae-23d7e7248968
+        nrhpRef: '82003172'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003172
+        materials:
+          ref: '82003172'
+          name: Rock Creek Guard Station (24GN165)
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/82003172.py
+          model: public/models/montana/82003172.gltf
+          bytes: 107494
+          triangles: 688
+          eaveHeightM: 3.1
+          totalHeightM: 6.63
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/82003172-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/82003172-render2.png
+          - public/data/nrhp-enrich/manual-review/82003172-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/82003172-photo-vs-render.png
+          gaps:
+          - Springhouse (82ft NE, photo p.5), corral and rail fence not modeled - separate resources.
+          - Rear door/windows and gable loft windows inferred; only front/gable-end photographed clearly.
+          - Chimney position inferred near ridge; not visible in p.1. Eave 3.1m/ridge 5.9m/chimney 6.63m by photo proportion
+            + 27x26ft plan; ML/manifest heights rejected.
+          materials:
+            nrhpRef: '82003172'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003172.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003172.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003172
+            textCache: .cache-nrhp-text/82003172.txt
+            photosCache: .cache-nrhp-photos/82003172.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            captionPagesViewed:
+            - 2
+            - 6
+            evidenceQuotes:
+            - one and one-half-story Rock Creek cabin is constructed of logs that were squared by broad axe
+            - logs are dovetail notched (compound angle) and daubed with cement
+            - gables have clapboard siding
+            - cabin measures 27 x 26', with an attached front porch extending 8' beyond the building's southwest wall
+            - brick chimney vents the original cast iron Majestic
+            - springhouse built directly over Tindall Creek
+            overtureRelease: 2026-11-18.0
+            gersId: 5cba2702-7e89-428c-9fae-23d7e7248968
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/82003172.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/82003172-render2.png
+            - public/data/nrhp-enrich/manual-review/82003172-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/82003172-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/82003172-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Moderate: Overture/OSM rectangle 11.18x10.33m. Depth matches 26ft cabin + 8ft porch = 10.36m,
+            but width exceeds the 27ft (8.23m) cabin by ~2.95m. Model is the evidence form (8.23m wide) centred in the footprint
+            with porch at the SSW front edge; excess width flagged, not fabricated to fit.'
+      state: montana
+      synthesis:
+        name: Rock Creek Guard Station (24GN165)
+        stories:
+          value: 1.5
+          evidence: one and one-half-story Rock Creek cabin
+        primaryMaterial:
+          value: log
+          evidence: constructed of logs that were squared by broad axe
+        roofForm:
+          value: gable
+          evidence: The gables have clapboard siding
+        style: null
+        features:
+        - value: attached front porch
+          evidence: attached front porch extending 8' beyond
+        - value: brick chimney
+          evidence: A brick chimney vents the original cast iron Majestic
+        color:
+          value: green roof
+          evidence: building has a flagstone floor and a green shingle roof
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/82003172.py
+        review: public/data/nrhp-enrich/manual-review/82003172-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Rock Creek Guard Station (24GN165)
+        photo:
+          additions: none visible
+          bays: 3
+          disagree: null
+          notes: Log walls; porch shadow obscures door/window count, bays approximate; split-rail fence foreground
+          porch: full-width front porch under extended main roof, on posts, raised deck
+          roof: steep gable, wood-shingle, wide overhang over porch
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 107494
+        triangles: 688
+        iterations: 2
+        gaps:
+        - Springhouse (82ft NE, photo p.5), corral and rail fence not modeled - separate resources.
+        - Rear door/windows and gable loft windows inferred; only front/gable-end photographed clearly.
+        - Chimney position inferred near ridge; not visible in p.1. Eave 3.1m/ridge 5.9m/chimney 6.63m by photo proportion
+          + 27x26ft plan; ML/manifest heights rejected.
+        footprintMismatch: 'Moderate: Overture/OSM rectangle 11.18x10.33m. Depth matches 26ft cabin + 8ft porch = 10.36m,
+          but width exceeds the 27ft (8.23m) cabin by ~2.95m. Model is the evidence form (8.23m wide) centred in the footprint
+          with porch at the SSW front edge; excess width flagged, not fabricated to fit.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003172.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003172.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003172
+          evidence:
+          - one and one-half-story Rock Creek cabin is constructed of logs that were squared by broad axe
+          - logs are dovetail notched (compound angle) and daubed with cement
+          - gables have clapboard siding
+          - cabin measures 27 x 26', with an attached front porch extending 8' beyond the building's southwest wall
+          - brick chimney vents the original cast iron Majestic
+          - springhouse built directly over Tindall Creek
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/82003172.py
+  99cd4f11-ad61-42a2-b936-38fc0054de86:
+    gersId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+    nrhpRefs:
+    - '80002420'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/99cd4f11-ad61-42a2-b936-38fc0054de86.gltf
+    modelPath: models/montana/granite/models-by-gers/99cd4f11-ad61-42a2-b936-38fc0054de86.gltf
+    bytes: 165942
+    sha256: e2ed8a37e6f657a92658ff0efd57cf4bd0bf0ab64bc4a88f11afce7378745959
+    web:
+    - ref: '80002420'
+      name: Granite County Jail
+      city: Philipsburg
+      county: Granite
+      address: Kearney St.
+      lon: -113.2934247
+      lat: 46.3334587
+      gers: 99cd4f11-ad61-42a2-b936-38fc0054de86
+      confidence: low
+      provisional: true
+      eave: 9.98
+      total: 13.7
+      heightSource: overture-height
+      bytes: 165942
+      triangles: 1093
+      path: models/montana/granite/models-by-gers/99cd4f11-ad61-42a2-b936-38fc0054de86.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Footprint/join wrong building (courthouse) - see footprintMismatch
+      - Plan dimensions estimated from photo proportion (no dimensions in text)
+      - Hillside/retaining wall not modeled
+      - JAIL 1896 lettering blank stone panel
+      - Rear porch (p.3) omitted/simplified
+      footprintMismatch: 'MAJOR: GERS building 99cd4f11-ad61-42a2-b936-38fc0054de86 is named ''Granite County Courthouse''
+        in Overture (manifest confidence low/provisional) - the courthouse across the street, not the jail; its 28x30m notched
+        polygon and 9.98/17.67m heights are not the jail. Evidence-form model (~22x11m, tower 13.7m=45ft text) sculpted at
+        footprint centroid aligned to footprint grid; NRHP-Overture join must be redone before map placement.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002420.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002420.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002420
+        evidence:
+        - The east portion of the building has two stories while the west section is one-storied
+        - The building has a hip-roof with wood shingles and a small decorative gable on the higher portion
+        - medieval-appearing square tower about 45 feet high above the entry portico
+        - small projecting square turrets with pyramidal roofs at its four corners
+        - large brick semi-circular arch over the entrance
+        - horizontal stone panel with the carved word "Jail"
+        - one-story porch with a similar arched opening and arches on either side
+        - The building rests upon a granite foundation and is built back into the hillside
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
+        ''pitched'', ''stories'': 2.0, ''feature:tower'': True, ''feature:tower-square'': True, ''feature:porch'': True, ''photoBays'':
+        3}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+      nrhp:
+        ref: '80002420'
+        point:
+        - -113.29279478199999
+        - 46.333719493000046
+        polygon: null
+        name: Granite County Jail
+        resourceType: building
+        address: Kearney St.
+        city: Philipsburg
+        county: Granite
+        state: MONTANA
+        certDate: 1980-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '80002420'
+        name: Granite County Jail
+        nrhpRef: '80002420'
+        buildingId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+        eaveHeightM: 9.98
+        totalHeightM: 13.7
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'',
+          ''roofForm'': ''pitched'', ''stories'': 2.0, ''feature:tower'': True, ''feature:tower-square'': True, ''feature:porch'':
+          True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        city: Philipsburg
+        county: Granite
+        address: Kearney St.
+        confidence: low
+        provisional: true
+        lon: -113.2934247
+        lat: 46.3334587
+        heightSource: overture-height
+        path: models/montana/80002420.gltf
+        bytes: 165942
+        triangles: 1093
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Granite County Jail
+          photo:
+            additions: null
+            bays: 3
+            disagree: null
+            notes: Oblique front view confirms medieval tower, turrets, semicircular arches; side elevation 2 bays
+            porch: one-story arched entry porch with triangular pediment at center, plus arched opening at tower base left
+            roof: hip roof on two-story main block with large front decorative gable; lower hip/gable over one-story west
+              section
+            tower: square entry tower at left with pyramidal roof and four corner turrets with pyramidal caps; 'JAIL' sign
+              panel
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/80002420.py
+          review: public/data/nrhp-enrich/manual-review/80002420-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+          nrhpRef: '80002420'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002420
+          materials:
+            ref: '80002420'
+            name: Granite County Jail
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/80002420.py
+            model: public/models/montana/80002420.gltf
+            bytes: 165942
+            triangles: 1093
+            eaveHeightM: 7.3
+            totalHeightM: 13.7
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/80002420-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/80002420-render1.png
+            - public/data/nrhp-enrich/manual-review/80002420-render2.png
+            - public/data/nrhp-enrich/manual-review/80002420-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/80002420-photo-vs-render.png
+            gaps:
+            - Footprint/join wrong building (courthouse) - see footprintMismatch
+            - Plan dimensions estimated from photo proportion (no dimensions in text)
+            - Hillside/retaining wall not modeled
+            - JAIL 1896 lettering blank stone panel
+            - Rear porch (p.3) omitted/simplified
+            materials:
+              nrhpRef: '80002420'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002420.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002420.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002420
+              textCache: .cache-nrhp-text/80002420.txt
+              photosCache: .cache-nrhp-photos/80002420.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - The east portion of the building has two stories while the west section is one-storied
+              - The building has a hip-roof with wood shingles and a small decorative gable on the higher portion
+              - medieval-appearing square tower about 45 feet high above the entry portico
+              - small projecting square turrets with pyramidal roofs at its four corners
+              - large brick semi-circular arch over the entrance
+              - horizontal stone panel with the carved word "Jail"
+              - one-story porch with a similar arched opening and arches on either side
+              - The building rests upon a granite foundation and is built back into the hillside
+              overtureRelease: 2026-11-18.0
+              gersId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/80002420.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/80002420-render1.png
+              - public/data/nrhp-enrich/manual-review/80002420-render2.png
+              - public/data/nrhp-enrich/manual-review/80002420-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/80002420-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/80002420-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'MAJOR: GERS building 99cd4f11-ad61-42a2-b936-38fc0054de86 is named ''Granite County Courthouse''
+              in Overture (manifest confidence low/provisional) - the courthouse across the street, not the jail; its 28x30m
+              notched polygon and 9.98/17.67m heights are not the jail. Evidence-form model (~22x11m, tower 13.7m=45ft text)
+              sculpted at footprint centroid aligned to footprint grid; NRHP-Overture join must be redone before map placement.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+        nrhpRef: '80002420'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002420
+        materials:
+          ref: '80002420'
+          name: Granite County Jail
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/80002420.py
+          model: public/models/montana/80002420.gltf
+          bytes: 165942
+          triangles: 1093
+          eaveHeightM: 7.3
+          totalHeightM: 13.7
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/80002420-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/80002420-render1.png
+          - public/data/nrhp-enrich/manual-review/80002420-render2.png
+          - public/data/nrhp-enrich/manual-review/80002420-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/80002420-photo-vs-render.png
+          gaps:
+          - Footprint/join wrong building (courthouse) - see footprintMismatch
+          - Plan dimensions estimated from photo proportion (no dimensions in text)
+          - Hillside/retaining wall not modeled
+          - JAIL 1896 lettering blank stone panel
+          - Rear porch (p.3) omitted/simplified
+          materials:
+            nrhpRef: '80002420'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002420.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002420.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002420
+            textCache: .cache-nrhp-text/80002420.txt
+            photosCache: .cache-nrhp-photos/80002420.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - The east portion of the building has two stories while the west section is one-storied
+            - The building has a hip-roof with wood shingles and a small decorative gable on the higher portion
+            - medieval-appearing square tower about 45 feet high above the entry portico
+            - small projecting square turrets with pyramidal roofs at its four corners
+            - large brick semi-circular arch over the entrance
+            - horizontal stone panel with the carved word "Jail"
+            - one-story porch with a similar arched opening and arches on either side
+            - The building rests upon a granite foundation and is built back into the hillside
+            overtureRelease: 2026-11-18.0
+            gersId: 99cd4f11-ad61-42a2-b936-38fc0054de86
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/80002420.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/80002420-render1.png
+            - public/data/nrhp-enrich/manual-review/80002420-render2.png
+            - public/data/nrhp-enrich/manual-review/80002420-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/80002420-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/80002420-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'MAJOR: GERS building 99cd4f11-ad61-42a2-b936-38fc0054de86 is named ''Granite County Courthouse''
+            in Overture (manifest confidence low/provisional) - the courthouse across the street, not the jail; its 28x30m
+            notched polygon and 9.98/17.67m heights are not the jail. Evidence-form model (~22x11m, tower 13.7m=45ft text)
+            sculpted at footprint centroid aligned to footprint grid; NRHP-Overture join must be redone before map placement.'
+      state: montana
+      synthesis:
+        name: Granite County Jail
+        stories:
+          value: 2 east / 1 west
+          evidence: east two stories, west one-storied
+        primaryMaterial:
+          value: brick
+          evidence: red brick Granite County Jail
+        roofForm:
+          value: hip
+          evidence: hip-roof wood shingles, decorative gable
+        style: null
+        features:
+        - value: square entry tower, turrets
+          evidence: medieval square tower, projecting square turrets pyramidal
+        - value: pyramidal tower roof
+          evidence: tower roof pyramidal flattened peak
+        - value: large semicircular arch
+          evidence: large brick semi-circular arch entrance
+        - value: arched porch/pediment
+          evidence: one-story porch arched opening, triangular pediment
+        color:
+          value: red (brick)
+          evidence: red brick Granite County Jail
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/80002420.py
+        review: public/data/nrhp-enrich/manual-review/80002420-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Granite County Jail
+        photo:
+          additions: null
+          bays: 3
+          disagree: null
+          notes: Oblique front view confirms medieval tower, turrets, semicircular arches; side elevation 2 bays
+          porch: one-story arched entry porch with triangular pediment at center, plus arched opening at tower base left
+          roof: hip roof on two-story main block with large front decorative gable; lower hip/gable over one-story west section
+          tower: square entry tower at left with pyramidal roof and four corner turrets with pyramidal caps; 'JAIL' sign panel
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 165942
+        triangles: 1093
+        iterations: 2
+        gaps:
+        - Footprint/join wrong building (courthouse) - see footprintMismatch
+        - Plan dimensions estimated from photo proportion (no dimensions in text)
+        - Hillside/retaining wall not modeled
+        - JAIL 1896 lettering blank stone panel
+        - Rear porch (p.3) omitted/simplified
+        footprintMismatch: 'MAJOR: GERS building 99cd4f11-ad61-42a2-b936-38fc0054de86 is named ''Granite County Courthouse''
+          in Overture (manifest confidence low/provisional) - the courthouse across the street, not the jail; its 28x30m notched
+          polygon and 9.98/17.67m heights are not the jail. Evidence-form model (~22x11m, tower 13.7m=45ft text) sculpted
+          at footprint centroid aligned to footprint grid; NRHP-Overture join must be redone before map placement.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002420.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002420.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002420
+          evidence:
+          - The east portion of the building has two stories while the west section is one-storied
+          - The building has a hip-roof with wood shingles and a small decorative gable on the higher portion
+          - medieval-appearing square tower about 45 feet high above the entry portico
+          - small projecting square turrets with pyramidal roofs at its four corners
+          - large brick semi-circular arch over the entrance
+          - horizontal stone panel with the carved word "Jail"
+          - one-story porch with a similar arched opening and arches on either side
+          - The building rests upon a granite foundation and is built back into the hillside
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/80002420.py

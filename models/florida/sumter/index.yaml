@@ -1,0 +1,90 @@
+schema: nrhp-county-index/v1
+state: florida
+county: Sumter
+countySlug: sumter
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 1
+  publishableRefs: 0
+models:
+  4b06990f-3219-420e-a90c-5b06572a7a3b:
+    gersId: 4b06990f-3219-420e-a90c-5b06572a7a3b
+    nrhpRefs:
+    - '96000022'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Sumter
+    countySlug: sumter
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 4b06990f-3219-420e-a90c-5b06572a7a3b
+      nrhp:
+        ref: '96000022'
+        point:
+        - -82.11322087199994
+        - 28.66532421200003
+        polygon: null
+        name: Pierce, Thomas R., House
+        resourceType: building
+        address: 202 W. Noble Ave.
+        city: Bushnell
+        county: Sumter
+        state: FLORIDA
+        certDate: 1996-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96000022'
+        name: Pierce, Thomas R., House
+        nrhpRef: '96000022'
+        buildingId: 4b06990f-3219-420e-a90c-5b06572a7a3b
+        eaveHeightM: 5.19
+        totalHeightM: 8.39
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Bushnell
+        county: Sumter
+        address: 202 W. Noble Ave.
+        confidence: low
+        provisional: true
+        lon: -82.1151174
+        lat: 28.665169
+        heightSource: overture-height
+        path: models/florida/96000022.gltf
+        bytes: 25722
+        triangles: 42
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 4b06990f-3219-420e-a90c-5b06572a7a3b
+        nrhpRef: '96000022'
+        matchScore: 40.0
+        runnerUpScore: 31.7
+        evidence:
+        - name similarity 1.00
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96000022
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.

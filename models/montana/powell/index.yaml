@@ -1,0 +1,1635 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Powell
+countySlug: powell
+counts:
+  entries: 7
+  finished: 4
+  held: 3
+  queued: 0
+  publishableRefs: 4
+models:
+  19f9440c-6dcd-473b-a9cf-eb05076f33ff:
+    gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+    nrhpRefs:
+    - '100009074'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/19f9440c-6dcd-473b-a9cf-eb05076f33ff.gltf
+    modelPath: models/montana/powell/models-by-gers/19f9440c-6dcd-473b-a9cf-eb05076f33ff.gltf
+    bytes: 475764
+    sha256: a8f90a209c7466af59a9bbb298d2c9adc826f9f5a0a05b6618dbdac0adaaa10d
+    web:
+    - ref: '100009074'
+      name: Robworth Apartments
+      city: Deer Lodge
+      county: Powell
+      address: 625 Main St.
+      lon: -112.7351091
+      lat: 46.3960206
+      gers: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+      confidence: high
+      provisional: false
+      eave: 6.06
+      total: 9.5
+      heightSource: overture-height
+      bytes: 475764
+      triangles: 3240
+      path: models/montana/powell/models-by-gers/19f9440c-6dcd-473b-a9cf-eb05076f33ff.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses); no nomination
+        text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and was not retried -
+        needs user approval to fetch the final nomination for verification.
+      - Evidence is Historic Montana item 3660 sign text + 3 nomination photos; side elevations inferred
+      - Original full-height columns + curved entablature (sign text) are gone; modern black metal canopy modeled as photographed
+      - Rear wall is red brick in porch photo vs buff facade; single wall material used, not distinguished
+      - 'Heights by photo proportion: parapet 8.5m; Overture ML height 6.06m rejected as below 2 floors + daylight basement
+        + parapet'
+      - Entrance centred slightly south of facade midpoint per photo window rhythm; exact bay spacing approximate
+      footprintMismatch: 'Good overall fit: OSM rectangle ~23.4x25.1m followed; two-story east back porch inset inside footprint
+        east edge, rear wall set in 3.2m from polygon edge. Entrance stair/canopy project west of facade.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009074.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009074.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009074
+        evidence:
+        - restrained Neoclassical style building (Historic Montana item 3660)
+        - original building featured full-height round columns with capitals on each side of the recessed nine-light foyer
+          door with matching sidelights
+        - An open two-story back porch connected the building's wings and foyers
+        - fifteen units; first-and second-floor apartments; daylight basement units
+        - 'Nomination photos: facade 10 upper/8 lower windows, segmental-arch recessed entry, east first-floor porch looking
+          north'
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+      nrhp:
+        ref: '100009074'
+        point:
+        - -112.73502999999994
+        - 46.39603000000005
+        polygon: null
+        name: Robworth Apartments
+        resourceType: building
+        address: 625 Main St.
+        city: Deer Lodge
+        county: Powell
+        state: MONTANA
+        certDate: 2023-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100009074'
+        name: Robworth Apartments
+        nrhpRef: '100009074'
+        buildingId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+        eaveHeightM: 6.06
+        totalHeightM: 9.5
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Deer Lodge
+        county: Powell
+        address: 625 Main St.
+        confidence: high
+        provisional: false
+        lon: -112.7351091
+        lat: 46.3960206
+        heightSource: overture-height
+        path: models/montana/100009074.gltf
+        bytes: 475764
+        triangles: 3240
+        photoSynthesis: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100009074.py
+          review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+          nrhpRef: '100009074'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100009074
+          materials:
+            ref: '100009074'
+            name: Robworth Apartments
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/100009074.py
+            model: public/models/montana/100009074.gltf
+            bytes: 475764
+            triangles: 3240
+            eaveHeightM: 8.5
+            totalHeightM: 9.5
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100009074-render1.png
+            - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
+            - public/data/nrhp-enrich/manual-review/100009074-render2.png
+            - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
+            - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
+            gaps:
+            - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
+              no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
+              was not retried - needs user approval to fetch the final nomination for verification.
+            - Evidence is Historic Montana item 3660 sign text + 3 nomination photos; side elevations inferred
+            - Original full-height columns + curved entablature (sign text) are gone; modern black metal canopy modeled as
+              photographed
+            - Rear wall is red brick in porch photo vs buff facade; single wall material used, not distinguished
+            - 'Heights by photo proportion: parapet 8.5m; Overture ML height 6.06m rejected as below 2 floors + daylight basement
+              + parapet'
+            - Entrance centred slightly south of facade midpoint per photo window rhythm; exact bay spacing approximate
+            footprintMismatch: 'Good overall fit: OSM rectangle ~23.4x25.1m followed; two-story east back porch inset inside
+              footprint east edge, rear wall set in 3.2m from polygon edge. Entrance stair/canopy project west of facade.'
+            materials:
+              nrhpRef: '100009074'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009074.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009074.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100009074
+              textCache: .cache-nrhp-text/100009074.pdf (Unknown Asset PNG placeholder)
+              photosCache: .cache-nrhp-photos/100009074.pdf (Unknown Asset PNG placeholder)
+              photoPagesViewed: []
+              photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted from substitute evidence
+                below, no nomination text/photos viewed.
+              evidenceSource: Historic Montana item 3660 (Montana Historical Society sign text + 3 NR nomination photos ca.2023)
+                viewed
+              evidenceQuotes:
+              - restrained Neoclassical style building (Historic Montana item 3660)
+              - original building featured full-height round columns with capitals on each side of the recessed nine-light
+                foyer door with matching sidelights
+              - An open two-story back porch connected the building's wings and foyers
+              - fifteen units; first-and second-floor apartments; daylight basement units
+              - 'Nomination photos: facade 10 upper/8 lower windows, segmental-arch recessed entry, east first-floor porch
+                looking north'
+              overtureRelease: 2026-11-18.0
+              gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/100009074.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100009074-render1.png
+              - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
+              - public/data/nrhp-enrich/manual-review/100009074-render2.png
+              - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
+              - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+        nrhpRef: '100009074'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100009074
+        materials:
+          ref: '100009074'
+          name: Robworth Apartments
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/100009074.py
+          model: public/models/montana/100009074.gltf
+          bytes: 475764
+          triangles: 3240
+          eaveHeightM: 8.5
+          totalHeightM: 9.5
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100009074-render1.png
+          - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
+          - public/data/nrhp-enrich/manual-review/100009074-render2.png
+          - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
+          - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
+          gaps:
+          - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
+            no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
+            was not retried - needs user approval to fetch the final nomination for verification.
+          - Evidence is Historic Montana item 3660 sign text + 3 nomination photos; side elevations inferred
+          - Original full-height columns + curved entablature (sign text) are gone; modern black metal canopy modeled as photographed
+          - Rear wall is red brick in porch photo vs buff facade; single wall material used, not distinguished
+          - 'Heights by photo proportion: parapet 8.5m; Overture ML height 6.06m rejected as below 2 floors + daylight basement
+            + parapet'
+          - Entrance centred slightly south of facade midpoint per photo window rhythm; exact bay spacing approximate
+          footprintMismatch: 'Good overall fit: OSM rectangle ~23.4x25.1m followed; two-story east back porch inset inside
+            footprint east edge, rear wall set in 3.2m from polygon edge. Entrance stair/canopy project west of facade.'
+          materials:
+            nrhpRef: '100009074'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009074.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009074.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100009074
+            textCache: .cache-nrhp-text/100009074.pdf (Unknown Asset PNG placeholder)
+            photosCache: .cache-nrhp-photos/100009074.pdf (Unknown Asset PNG placeholder)
+            photoPagesViewed: []
+            photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted from substitute evidence
+              below, no nomination text/photos viewed.
+            evidenceSource: Historic Montana item 3660 (Montana Historical Society sign text + 3 NR nomination photos ca.2023)
+              viewed
+            evidenceQuotes:
+            - restrained Neoclassical style building (Historic Montana item 3660)
+            - original building featured full-height round columns with capitals on each side of the recessed nine-light foyer
+              door with matching sidelights
+            - An open two-story back porch connected the building's wings and foyers
+            - fifteen units; first-and second-floor apartments; daylight basement units
+            - 'Nomination photos: facade 10 upper/8 lower windows, segmental-arch recessed entry, east first-floor porch looking
+              north'
+            overtureRelease: 2026-11-18.0
+            gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/100009074.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100009074-render1.png
+            - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
+            - public/data/nrhp-enrich/manual-review/100009074-render2.png
+            - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
+            - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Robworth Apartments
+        stories: null
+        primaryMaterial: null
+        roofForm: null
+        style: null
+        features: []
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/100009074.py
+        review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
+      conflicts: []
+      photoSynthesis: null
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 475764
+        triangles: 3240
+        iterations: 2
+        gaps:
+        - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses); no
+          nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and was not
+          retried - needs user approval to fetch the final nomination for verification.
+        - Evidence is Historic Montana item 3660 sign text + 3 nomination photos; side elevations inferred
+        - Original full-height columns + curved entablature (sign text) are gone; modern black metal canopy modeled as photographed
+        - Rear wall is red brick in porch photo vs buff facade; single wall material used, not distinguished
+        - 'Heights by photo proportion: parapet 8.5m; Overture ML height 6.06m rejected as below 2 floors + daylight basement
+          + parapet'
+        - Entrance centred slightly south of facade midpoint per photo window rhythm; exact bay spacing approximate
+        footprintMismatch: 'Good overall fit: OSM rectangle ~23.4x25.1m followed; two-story east back porch inset inside footprint
+          east edge, rear wall set in 3.2m from polygon edge. Entrance stair/canopy project west of facade.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009074.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009074.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009074
+          evidence:
+          - restrained Neoclassical style building (Historic Montana item 3660)
+          - original building featured full-height round columns with capitals on each side of the recessed nine-light foyer
+            door with matching sidelights
+          - An open two-story back porch connected the building's wings and foyers
+          - fifteen units; first-and second-floor apartments; daylight basement units
+          - 'Nomination photos: facade 10 upper/8 lower windows, segmental-arch recessed entry, east first-floor porch looking
+            north'
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/100009074.py
+  2e9e17f5-f66b-4aaf-b74d-938fd1d3161f:
+    gersId: 2e9e17f5-f66b-4aaf-b74d-938fd1d3161f
+    nrhpRefs:
+    - '79001423'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 6.5x8.6m (56m2) vs nomination 45x65ft Greek-cross library 34ft high; clearly wrong/partial footprint,
+      sculpted scaled but held pending rematch.
+    heldRefs:
+    - '79001423'
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/2e9e17f5-f66b-4aaf-b74d-938fd1d3161f.gltf
+    modelPath: models/montana/powell/models-by-gers/2e9e17f5-f66b-4aaf-b74d-938fd1d3161f.gltf
+    bytes: 84569
+    sha256: 60445022dae91e247b07b77dd9f0f3c842a7f6cdd7704367f4637899cd4d2540
+    web: []
+    metadata:
+      gersId: 2e9e17f5-f66b-4aaf-b74d-938fd1d3161f
+      held: true
+      heldReason: Footprint 6.5x8.6m (56m2) vs nomination 45x65ft Greek-cross library 34ft high; clearly wrong/partial footprint,
+        sculpted scaled but held pending rematch.
+      nrhp:
+        ref: '79001423'
+        name: Kohrs, William K., Free Memorial Library
+        city: Deer Lodge
+        county: Powell
+        address: 5th St. and Missouri Ave.
+        contributingBuildings: 1
+      model:
+        slug: '79001423'
+        name: Kohrs, William K., Free Memorial Library
+        nrhpRef: '79001423'
+        buildingId: 2e9e17f5-f66b-4aaf-b74d-938fd1d3161f
+        eaveHeightM: 4.95
+        totalHeightM: 6.58
+        bytes: 84569
+        triangles: 544
+        path: models/montana/by-gers/2e9e17f5-f66b-4aaf-b74d-938fd1d3161f/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/79001423.py
+          review: pipeline/manual-review/79001423-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001423.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001423.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001423
+        materials:
+        - Columbus sandstone
+        - rock-faced granite basement
+        - terracotta tile hip roof
+        match:
+          tier: B
+          distanceM: 9.3
+          areaM2: 56
+          heightM: null
+          evidence:
+          - 9.3m
+          - road match missouri avenue
+        evidence:
+        - 'Text: 1902 Classical Revival Greek-cross 45x65ft+12x16 vestibule 34ft high, granite basement, sandstone main, quoin
+          pilasters, 3 end windows keystones, dentil cornice, elongated hip terracotta tile roof ridge vents, south pedimented
+          portico paired Ionic columns 8 steps'
+        - 'Photo viewed: stone massing, hip tile roof, south portico paired columns, raised basement'
+        gaps:
+        - 'HELD: footprint 6.5x8.6m/56m2 vs text 45x65ft/~272m2 Greek cross; model scaled to footprint, proportions/height
+          compressed'
+        - Inscription/antefixae/skylight simplified
+        footprintMismatch: Footprint clearly too small/partial vs nomination dimensions and Greek-cross plan; held pending
+          rematch
+        iterations: 3
+        independentReview:
+          reviewer: independent tranche 2, did not sculpt
+          iteration: 3
+          gaps:
+          - 'HELD: footprint 6.5x8.6m/56m2 vs text 45x65ft/~272m2 Greek cross; model scaled to footprint, proportions/height
+            compressed'
+          - Inscription/antefixae/skylight simplified
+        renders:
+        - pipeline/manual-review/79001423-render1.png
+        - pipeline/manual-review/79001423-render2.png
+        - pipeline/manual-review/79001423-render3.png
+  753b003c-270a-4346-ba19-e27700b25d42:
+    gersId: 753b003c-270a-4346-ba19-e27700b25d42
+    nrhpRefs:
+    - '82003177'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/753b003c-270a-4346-ba19-e27700b25d42.gltf
+    modelPath: models/montana/powell/models-by-gers/753b003c-270a-4346-ba19-e27700b25d42.gltf
+    bytes: 109263
+    sha256: 2d813a43cb7ea39ccacb11cc141f7a00cd08bce7294138d5390463ff5b332b0d
+    web:
+    - ref: '82003177'
+      name: Deer Lodge American Women's League Chapter House
+      city: Deer Lodge
+      county: Powell
+      address: 802 Missouri Ave.
+      lon: -112.7279324
+      lat: 46.398429
+      gers: 753b003c-270a-4346-ba19-e27700b25d42
+      confidence: medium
+      provisional: false
+      eave: 3.98
+      total: 6.25
+      heightSource: overture-height
+      bytes: 109263
+      triangles: 712
+      path: models/montana/powell/models-by-gers/753b003c-270a-4346-ba19-e27700b25d42.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m) cruciform; model follows
+        text+photos, centered in footprint bbox. Coordinator verify join/extent.'
+      - Arm widths (7.2m), eave/ridge, porch depth inferred from photos; no dimensions beyond 52ft square in text.
+      - WOMAN'S CLUB lettering, 8-light muntin grids, brackets/pendants simplified; stucco gray from text (B/W photos).
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003177.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003177.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003177
+        evidence:
+        - building is laid out in a basic cruciform plan with the gable roofs intersecting at the center
+        - overall measurements of the building are 52'x52'
+        - walls are finished in gray stucco; set on a concrete footing
+        - applied mock-half timbering on the gable ends, paired wooden support brackets for the gable overhangs, and decorative
+          vergeboards with a spherical pendants placed at the apex
+        - heavy piers to support the porch roof, a wide chimney rising slightly above the roof at the center
+        - low planters set at the ends of the east and west wings, an emphasized water table which encircles the building
+        - Paired casement windows, each with 8 lights, flank the entrance doorway
+        - Additional pairs are placed to the east and west of the porch on the north side and on either side of the kitchen
+          on the rear
+        - Bands of four 8-light casement windows are placed at the ends of the east and west wings
+        - Two 6/6 double hung windows light the kitchen and the bathroom on the south side; a rear entrance is provided from
+          the kitchen
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''color'': ''gray'',
+        ''roofForm'': ''pitched'', ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'': 3}. Footprint/height
+        Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 753b003c-270a-4346-ba19-e27700b25d42
+      nrhp:
+        ref: '82003177'
+        point:
+        - -112.72799407699995
+        - 46.39837097600008
+        polygon: null
+        name: Deer Lodge American Women's League Chapter House
+        resourceType: building
+        address: 802 Missouri Ave.
+        city: Deer Lodge
+        county: Powell
+        state: MONTANA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '82003177'
+        name: Deer Lodge American Women's League Chapter House
+        nrhpRef: '82003177'
+        buildingId: 753b003c-270a-4346-ba19-e27700b25d42
+        eaveHeightM: 3.98
+        totalHeightM: 6.25
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''color'': ''gray'',
+          ''roofForm'': ''pitched'', ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'': 3}. Footprint/height
+          Overture; unseen elevations inferred.'
+        city: Deer Lodge
+        county: Powell
+        address: 802 Missouri Ave.
+        confidence: medium
+        provisional: false
+        lon: -112.7279324
+        lat: 46.398429
+        heightSource: overture-height
+        path: models/montana/82003177.gltf
+        bytes: 109263
+        triangles: 712
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Deer Lodge American Women's League Chapter House
+          photo:
+            additions: null
+            bays: 3
+            disagree: null
+            notes: Oblique front/side view, low resolution; one-story Prairie bungalow, side elevation about 3 window groups
+            porch: inset entry porch under front gable at left, on tapered piers
+            roof: intersecting gently pitched gables with wide overhangs confirmed; mock half-timbering in front gable
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/82003177.py
+          review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 753b003c-270a-4346-ba19-e27700b25d42
+          nrhpRef: '82003177'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003177
+          materials:
+            ref: '82003177'
+            name: Deer Lodge American Women's League Chapter House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/82003177.py
+            model: public/models/montana/82003177.gltf
+            bytes: 109263
+            triangles: 712
+            eaveHeightM: 3.4
+            totalHeightM: 6.25
+            heightNote: Manual model from nomination Section 7 + photos; 52x52ft cruciform Prairie bungalow, gray stucco,
+              intersecting gables; matched footprint is larger L-shape, flagged; eave 3.4m/ridge 5.7m inferred from photo
+              proportions.
+            iterations: 2
+            gaps:
+            - 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m) cruciform; model
+              follows text+photos, centered in footprint bbox. Coordinator verify join/extent.'
+            - Arm widths (7.2m), eave/ridge, porch depth inferred from photos; no dimensions beyond 52ft square in text.
+            - WOMAN'S CLUB lettering, 8-light muntin grids, brackets/pendants simplified; stucco gray from text (B/W photos).
+            materials:
+              nrhpRef: '82003177'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003177.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003177.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003177
+              textCache: .cache-nrhp-text/82003177.txt (Section 7 read)
+              photosCache: .cache-nrhp-photos/82003177.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              evidenceQuotes:
+              - building is laid out in a basic cruciform plan with the gable roofs intersecting at the center
+              - overall measurements of the building are 52'x52'
+              - walls are finished in gray stucco; set on a concrete footing
+              - applied mock-half timbering on the gable ends, paired wooden support brackets for the gable overhangs, and
+                decorative vergeboards with a spherical pendants placed at the apex
+              - heavy piers to support the porch roof, a wide chimney rising slightly above the roof at the center
+              - low planters set at the ends of the east and west wings, an emphasized water table which encircles the building
+              - Paired casement windows, each with 8 lights, flank the entrance doorway
+              - Additional pairs are placed to the east and west of the porch on the north side and on either side of the
+                kitchen on the rear
+              - Bands of four 8-light casement windows are placed at the ends of the east and west wings
+              - Two 6/6 double hung windows light the kitchen and the bathroom on the south side; a rear entrance is provided
+                from the kitchen
+              overtureRelease: 2026-11-18.0
+              gersId: 753b003c-270a-4346-ba19-e27700b25d42
+              footprintMismatch: 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m)
+                cruciform; model follows text+photos, centered in footprint bbox. Coordinator verify join/extent.'
+              review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/82003177-render1.png
+              - public/data/nrhp-enrich/manual-review/82003177-render2.png
+              - public/data/nrhp-enrich/manual-review/82003177-render2-south.png
+              script: pipeline/manual/82003177.py
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 753b003c-270a-4346-ba19-e27700b25d42
+        nrhpRef: '82003177'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003177
+        materials:
+          ref: '82003177'
+          name: Deer Lodge American Women's League Chapter House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/82003177.py
+          model: public/models/montana/82003177.gltf
+          bytes: 109263
+          triangles: 712
+          eaveHeightM: 3.4
+          totalHeightM: 6.25
+          heightNote: Manual model from nomination Section 7 + photos; 52x52ft cruciform Prairie bungalow, gray stucco, intersecting
+            gables; matched footprint is larger L-shape, flagged; eave 3.4m/ridge 5.7m inferred from photo proportions.
+          iterations: 2
+          gaps:
+          - 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m) cruciform; model
+            follows text+photos, centered in footprint bbox. Coordinator verify join/extent.'
+          - Arm widths (7.2m), eave/ridge, porch depth inferred from photos; no dimensions beyond 52ft square in text.
+          - WOMAN'S CLUB lettering, 8-light muntin grids, brackets/pendants simplified; stucco gray from text (B/W photos).
+          materials:
+            nrhpRef: '82003177'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003177.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003177.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003177
+            textCache: .cache-nrhp-text/82003177.txt (Section 7 read)
+            photosCache: .cache-nrhp-photos/82003177.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            evidenceQuotes:
+            - building is laid out in a basic cruciform plan with the gable roofs intersecting at the center
+            - overall measurements of the building are 52'x52'
+            - walls are finished in gray stucco; set on a concrete footing
+            - applied mock-half timbering on the gable ends, paired wooden support brackets for the gable overhangs, and decorative
+              vergeboards with a spherical pendants placed at the apex
+            - heavy piers to support the porch roof, a wide chimney rising slightly above the roof at the center
+            - low planters set at the ends of the east and west wings, an emphasized water table which encircles the building
+            - Paired casement windows, each with 8 lights, flank the entrance doorway
+            - Additional pairs are placed to the east and west of the porch on the north side and on either side of the kitchen
+              on the rear
+            - Bands of four 8-light casement windows are placed at the ends of the east and west wings
+            - Two 6/6 double hung windows light the kitchen and the bathroom on the south side; a rear entrance is provided
+              from the kitchen
+            overtureRelease: 2026-11-18.0
+            gersId: 753b003c-270a-4346-ba19-e27700b25d42
+            footprintMismatch: 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m)
+              cruciform; model follows text+photos, centered in footprint bbox. Coordinator verify join/extent.'
+            review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/82003177-render1.png
+            - public/data/nrhp-enrich/manual-review/82003177-render2.png
+            - public/data/nrhp-enrich/manual-review/82003177-render2-south.png
+            script: pipeline/manual/82003177.py
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images.'
+      state: montana
+      synthesis:
+        name: Deer Lodge American Women's League Chapter House
+        stories: null
+        primaryMaterial:
+          value: gray stucco walls; concrete footing
+          evidence: building is set on a concrete footing and the walls are finished in gray stucco
+        roofForm:
+          value: intersecting gables (cruciform plan), gently pitched overhanging
+          evidence: cruciform plan with the gable roofs intersecting at the center... gently pitched overhanging roof
+        style:
+          value: Prairie style bungalow
+          evidence: exterior of this Prairie style bungalow retains complete integrity
+        features:
+        - value: mock half-timbering on gable ends
+          evidence: applied mock-half timbering on the gable ends
+        - value: paired brackets, vergeboards with spherical pendants
+          evidence: paired wooden support brackets for the gable overhangs, and decorative vergeboards with spherical pendants
+        - value: heavy piers supporting porch roof
+          evidence: heavy piers to support the porch roof
+        - value: wide central chimney
+          evidence: wide chimney rising slightly above the roof at the center of the building
+        color:
+          value: gray stucco
+          evidence: walls are finished in gray stucco
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/82003177.py
+        review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Deer Lodge American Women's League Chapter House
+        photo:
+          additions: null
+          bays: 3
+          disagree: null
+          notes: Oblique front/side view, low resolution; one-story Prairie bungalow, side elevation about 3 window groups
+          porch: inset entry porch under front gable at left, on tapered piers
+          roof: intersecting gently pitched gables with wide overhangs confirmed; mock half-timbering in front gable
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 109263
+        triangles: 712
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m) cruciform; model follows
+          text+photos, centered in footprint bbox. Coordinator verify join/extent.'
+        - Arm widths (7.2m), eave/ridge, porch depth inferred from photos; no dimensions beyond 52ft square in text.
+        - WOMAN'S CLUB lettering, 8-light muntin grids, brackets/pendants simplified; stucco gray from text (B/W photos).
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003177.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003177.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003177
+          evidence:
+          - building is laid out in a basic cruciform plan with the gable roofs intersecting at the center
+          - overall measurements of the building are 52'x52'
+          - walls are finished in gray stucco; set on a concrete footing
+          - applied mock-half timbering on the gable ends, paired wooden support brackets for the gable overhangs, and decorative
+            vergeboards with a spherical pendants placed at the apex
+          - heavy piers to support the porch roof, a wide chimney rising slightly above the roof at the center
+          - low planters set at the ends of the east and west wings, an emphasized water table which encircles the building
+          - Paired casement windows, each with 8 lights, flank the entrance doorway
+          - Additional pairs are placed to the east and west of the porch on the north side and on either side of the kitchen
+            on the rear
+          - Bands of four 8-light casement windows are placed at the ends of the east and west wings
+          - Two 6/6 double hung windows light the kitchen and the bathroom on the south side; a rear entrance is provided
+            from the kitchen
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/82003177.py
+  7db25337-4554-4155-98b7-fa4f0b231126:
+    gersId: 7db25337-4554-4155-98b7-fa4f0b231126
+    nrhpRefs:
+    - '79003719'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but held from manifest/map
+      pending rematch (see gaps/independentReview).'
+    heldRefs:
+    - '79003719'
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/7db25337-4554-4155-98b7-fa4f0b231126.gltf
+    modelPath: models/montana/powell/models-by-gers/7db25337-4554-4155-98b7-fa4f0b231126.gltf
+    bytes: 38040
+    sha256: e2619ee5280a08624c165b781d937d04688b93e17dedf2ba71ba066178cbe517
+    web: []
+    metadata:
+      gersId: 7db25337-4554-4155-98b7-fa4f0b231126
+      nrhp:
+        ref: '79003719'
+        name: Bielenberg, Nick J., House
+        address: 801 Milwaukee Ave.
+        city: Deer Lodge
+        county: Powell
+        url: https://npgallery.nps.gov/AssetDetail/NRIS/79003719
+      match:
+        distanceM: 2.5
+        evidence:
+        - 2.5m from footprint
+        road: clagett street
+        sources:
+        - Microsoft ML Buildings
+      bestModel:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/79003719.py
+        iterations: 3
+        gaps:
+        - 'FOOTPRINT MISMATCH: 16.9x5.5m polygon too shallow for 10-room house + wraparound porch + octagonal bay; bay not
+          modeled'
+        - half-timbering represented by stucco trim color only
+        - brick garage (contributing) not matched footprint, not modeled
+        - dormer/front gable approximated with planar slopes; footprint held (see independentReview)
+        footprintMismatch: true
+        independentRender: pipeline/manual-review/79003719-render3.png
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003719.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003719.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003719
+        evidence:
+        - two stories and a basement, surmounted by a cross gable roof
+        - bungalow style with an incompassing porch on two sides
+        - front dormer is lighted by three double hung four-over-one sash windows forming a horizontal window band
+        - rectangular brick columns
+        - two rectangular chimneys
+      form:
+        stories: 2
+        roof: cross-gable, shingle, front dormer
+        material: brick, granite foundation, stucco half-timbered gables
+      heights:
+        eaveM: 4.55
+        totalM: 8.7
+        overtureHeightM: null
+        heightSource: nomination stories/photo (Overture height null)
+      bytes: 38040
+      triangles: 221
+      independentReview:
+        verdict: held
+        held: true
+        footprintMismatch: true
+        footprintAssessment: 'HELD - footprint cannot be whole house: axis-aligned 16.9x5.5m/93m2 strip vs 10-room 2-story
+          bungalow + wraparound porch + octagonal/semi-octagonal bays; depth roughly half a plausible house, address evidence
+          215 Clagett St vs nomination 801 Milwaukee Ave, Microsoft ML only. Partial/wrong polygon; do not publish until rematched.'
+        fixes:
+        - eave lowered 5.4->4.55m so upper story reads in roof/dormer, not blank brick 2nd story
+        - front dormer enlarged with gabled half-timber cap + 3-window band
+        - porch roof/piers reduced
+        - octagonal bay attempted then removed (read as slab); bay remains unmodeled
+        remaining:
+        - true depth/porch wrap/bays/garage unrecoverable from strip polygon
+      held: true
+      heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but held from manifest/map
+        pending rematch (see gaps/independentReview).'
+  945bd021-f6f6-4340-82a7-98951cbbb04c:
+    gersId: 945bd021-f6f6-4340-82a7-98951cbbb04c
+    nrhpRefs:
+    - '82003178'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but held from manifest/map
+      pending rematch (see gaps/independentReview).'
+    heldRefs:
+    - '82003178'
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/945bd021-f6f6-4340-82a7-98951cbbb04c.gltf
+    modelPath: models/montana/powell/models-by-gers/945bd021-f6f6-4340-82a7-98951cbbb04c.gltf
+    bytes: 68385
+    sha256: 29e7f630c7bfbeb88aa4b2064e2f0ec56088bc2d3422526b8c3baa87095101de
+    web: []
+    metadata:
+      gersId: 945bd021-f6f6-4340-82a7-98951cbbb04c
+      nrhp:
+        ref: '82003178'
+        name: Trask Hall
+        address: 703 5th Ave.
+        city: Deer Lodge
+        county: Powell
+        url: https://npgallery.nps.gov/AssetDetail/NRIS/82003178
+      match:
+        distanceM: 12.1
+        evidence:
+        - 12.1m
+        road: fifth street
+        sources:
+        - Microsoft ML Buildings
+        - OpenStreetMap
+      bestModel:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/82003178.py
+        iterations: 3
+        gaps:
+        - 'FOOTPRINT MISMATCH: polygon 524m2 / 28.3x21.6m vs nomination central block 55''6"x24''8" + south wing 35''6"x28''8"
+          (~220m2)'
+        - bay counts scaled to oversized footprint, not nomination 6x3 / 3x3
+        - corbelling simplified to trim band
+        footprintMismatch: true
+        independentRender: pipeline/manual-review/82003178-render3.png
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003178.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003178.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003178
+        evidence:
+        - two story, brick classroom building erected in 1878
+        - 62' high ... to the top of the louvered cupola which is set on the west end of the main ridgeline
+        - hipped roof is covered in wood shingles
+        - basement is of coursed rough cut granite
+        - first and second story ceilings are twelve feet in height
+      form:
+        stories: 2
+        roof: hipped wood shingle with louvered cupola
+        material: red brick, granite basement
+      heights:
+        eaveM: 9.6
+        totalM: 18.9
+        overtureHeightM: 6.8856706619262695
+        heightSource: nomination 62ft to cupola top (18.9m) + finial; Overture 6.89m is main-block underestimate
+      bytes: 68385
+      triangles: 426
+      independentReview:
+        verdict: held
+        held: true
+        footprintMismatch: true
+        footprintAssessment: 'HELD - footprint clearly oversized/merged: 524m2, 28.3x21.6m L-polygon vs nomination central
+          block 55''6x24''8 + south wing 35''6x28''8 (~220m2); address evidence 803 Fifth St vs nomination 703 5th Ave, 12.1m
+          from NRHP point. Likely merged adjacent/addition mass in OSM/ML. Single-hip model on it misrepresents two-block
+          hall; do not publish until rematched/split.'
+        fixes:
+        - cupola rebuilt above roof only, smaller louvered shaft+cap+finial to 62ft (was 2.6m ground-to-16.2m tower)
+        - eave 10.4->9.6m (basement+2x12ft ceilings), hip steepened ridge 13.9m
+        - 'west facade corrected to 3 bays (photo #1)'
+        remaining:
+        - two-block massing/bay counts (6x3 + 3x3) unrecoverable on merged polygon
+      held: true
+      heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but held from manifest/map
+        pending rematch (see gaps/independentReview).'
+  9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc:
+    gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+    nrhpRefs:
+    - '98000124'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc.gltf
+    modelPath: models/montana/powell/models-by-gers/9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc.gltf
+    bytes: 415372
+    sha256: 51b42cc679a3f7fee6a7aa8dd12a8e2ca3f2feb254b2dbadf337f2bed611ae01
+    web:
+    - ref: '98000124'
+      name: Rialto Theater
+      city: Dear Lodge
+      county: Powell
+      address: 418 Main St.
+      lon: -112.7356876
+      lat: 46.3982398
+      gers: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+      confidence: high
+      provisional: true
+      eave: 6.5
+      total: 12.55
+      heightSource: area-default
+      bytes: 415372
+      triangles: 2819
+      path: models/montana/powell/models-by-gers/9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Heights by photo proportion vs 24.5m facade (parapet 9.8/mansard 11.15/fly loft 12.0/vent 12.55); area-default 6.5m
+        rejected
+      - SE front block wider than auditorium south wall may be lobby or merged neighbour; modeled as facade block
+      - Interior photos (rest of 30pp Photos PDF) not used; exterior pp.1-4 viewed
+      - Marquee lettering/blade sign graphics not modeled (no photo textures); chains approximated
+      footprintMismatch: 'Minor-moderate: OSM footprint (named Rialto Cinema) 38.2m deep x 24.5m facade fits theater; SE step
+        (south wall y-10, front block to y-14.1 for east 7m) modeled as wider lobby/front block — may include adjacent building
+        fabric. West 1-story projection inset within footprint west edge.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000124.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000124.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000124
+        evidence:
+        - The Rialto is a two-story masonry building
+        - flat roof of the main portion of the building has a built-up surface; a mansard style roof along the front (east)
+          elevation is covered with red clay tiles
+        - north third of the asymmetrical facade contains a projecting entrance pavilion
+        - flanked by pairs of fluted columns with Corinthian capitals
+        - pavilion terminates in a shaped roof parapet with a decorative terra cotta shield in the center
+        - remaining two-thirds of the facade contains five bays
+        - oval stained glass window with a terra cotta frame is located above the display panel
+        - Six terra cotta urns affixed to the top of the parapet stand out against the red tile of the roof
+        - rear and exposed side elevations are constructed of red brick laid in running bond
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
+        ''mansard'', ''stories'': 2.0, ''photoBays'': 6, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+      nrhp:
+        ref: '98000124'
+        point:
+        - -112.73642321599999
+        - 46.40040325100006
+        polygon: null
+        name: Rialto Theater
+        resourceType: building
+        address: 418 Main St.
+        city: Dear Lodge
+        county: Powell
+        state: MONTANA
+        certDate: 1998-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '98000124'
+        name: Rialto Theater
+        nrhpRef: '98000124'
+        buildingId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+        eaveHeightM: 6.5
+        totalHeightM: 12.55
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
+          ''mansard'', ''stories'': 2.0, ''photoBays'': 6, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Dear Lodge
+        county: Powell
+        address: 418 Main St.
+        confidence: high
+        provisional: true
+        lon: -112.7356876
+        lat: 46.3982398
+        heightSource: area-default
+        path: models/montana/98000124.gltf
+        bytes: 415372
+        triangles: 2819
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Rialto Theater
+          photo:
+            additions: null
+            bays: 6
+            disagree: null
+            notes: 'Straight-on facade: 5 poster/display bays at left with oval windows above, entrance bay at right flanked
+              by paired columns; adjacent buildings and cars not part of subject'
+            porch: marquee canopy over recessed entrance at right bay; no porch
+            roof: flat roof behind front mansard of red/dark tile confirmed; parapet with urns/finials
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/98000124.py
+          review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+          nrhpRef: '98000124'
+          heightSource: area-default
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000124
+          materials:
+            ref: '98000124'
+            name: Rialto Theater
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/98000124.py
+            model: public/models/montana/98000124.gltf
+            bytes: 415372
+            triangles: 2819
+            eaveHeightM: 9.8
+            totalHeightM: 12.55
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/98000124-render1.png
+            - public/data/nrhp-enrich/manual-review/98000124-render2.png
+            - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
+            gaps:
+            - Heights by photo proportion vs 24.5m facade (parapet 9.8/mansard 11.15/fly loft 12.0/vent 12.55); area-default
+              6.5m rejected
+            - SE front block wider than auditorium south wall may be lobby or merged neighbour; modeled as facade block
+            - Interior photos (rest of 30pp Photos PDF) not used; exterior pp.1-4 viewed
+            - Marquee lettering/blade sign graphics not modeled (no photo textures); chains approximated
+            materials:
+              nrhpRef: '98000124'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000124.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000124.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000124
+              textCache: .cache-nrhp-text/98000124.txt
+              photosCache: .cache-nrhp-photos/98000124.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              captionPagesViewed: []
+              evidenceQuotes:
+              - The Rialto is a two-story masonry building
+              - flat roof of the main portion of the building has a built-up surface; a mansard style roof along the front
+                (east) elevation is covered with red clay tiles
+              - north third of the asymmetrical facade contains a projecting entrance pavilion
+              - flanked by pairs of fluted columns with Corinthian capitals
+              - pavilion terminates in a shaped roof parapet with a decorative terra cotta shield in the center
+              - remaining two-thirds of the facade contains five bays
+              - oval stained glass window with a terra cotta frame is located above the display panel
+              - Six terra cotta urns affixed to the top of the parapet stand out against the red tile of the roof
+              - rear and exposed side elevations are constructed of red brick laid in running bond
+              overtureRelease: 2026-11-18.0
+              gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/98000124.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/98000124-render1.png
+              - public/data/nrhp-enrich/manual-review/98000124-render2.png
+              - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Minor-moderate: OSM footprint (named Rialto Cinema) 38.2m deep x 24.5m facade fits theater;
+              SE step (south wall y-10, front block to y-14.1 for east 7m) modeled as wider lobby/front block — may include
+              adjacent building fabric. West 1-story projection inset within footprint west edge.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+        nrhpRef: '98000124'
+        heightSource: area-default
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000124
+        materials:
+          ref: '98000124'
+          name: Rialto Theater
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/98000124.py
+          model: public/models/montana/98000124.gltf
+          bytes: 415372
+          triangles: 2819
+          eaveHeightM: 9.8
+          totalHeightM: 12.55
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/98000124-render1.png
+          - public/data/nrhp-enrich/manual-review/98000124-render2.png
+          - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
+          gaps:
+          - Heights by photo proportion vs 24.5m facade (parapet 9.8/mansard 11.15/fly loft 12.0/vent 12.55); area-default
+            6.5m rejected
+          - SE front block wider than auditorium south wall may be lobby or merged neighbour; modeled as facade block
+          - Interior photos (rest of 30pp Photos PDF) not used; exterior pp.1-4 viewed
+          - Marquee lettering/blade sign graphics not modeled (no photo textures); chains approximated
+          materials:
+            nrhpRef: '98000124'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000124.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000124.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000124
+            textCache: .cache-nrhp-text/98000124.txt
+            photosCache: .cache-nrhp-photos/98000124.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            captionPagesViewed: []
+            evidenceQuotes:
+            - The Rialto is a two-story masonry building
+            - flat roof of the main portion of the building has a built-up surface; a mansard style roof along the front (east)
+              elevation is covered with red clay tiles
+            - north third of the asymmetrical facade contains a projecting entrance pavilion
+            - flanked by pairs of fluted columns with Corinthian capitals
+            - pavilion terminates in a shaped roof parapet with a decorative terra cotta shield in the center
+            - remaining two-thirds of the facade contains five bays
+            - oval stained glass window with a terra cotta frame is located above the display panel
+            - Six terra cotta urns affixed to the top of the parapet stand out against the red tile of the roof
+            - rear and exposed side elevations are constructed of red brick laid in running bond
+            overtureRelease: 2026-11-18.0
+            gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/98000124.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/98000124-render1.png
+            - public/data/nrhp-enrich/manual-review/98000124-render2.png
+            - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Minor-moderate: OSM footprint (named Rialto Cinema) 38.2m deep x 24.5m facade fits theater;
+            SE step (south wall y-10, front block to y-14.1 for east 7m) modeled as wider lobby/front block — may include
+            adjacent building fabric. West 1-story projection inset within footprint west edge.'
+      state: montana
+      synthesis:
+        name: Rialto Theater
+        stories:
+          value: 2
+          evidence: The Rialto is a two-story masonry building
+        primaryMaterial:
+          value: masonry / glazed brick
+          evidence: two-story masonry building; glazed brick facade
+        roofForm:
+          value: flat with front mansard
+          evidence: flat roof ... mansard style roof along the front
+        style:
+          value: Beaux-Arts movie palace
+          evidence: elements of the Beaux-Arts style of American movie palace architecture
+        features:
+        - value: fluted Corinthian columns
+          evidence: flanked by pairs of fluted columns with Corinthian capitals
+        - value: marquee
+          evidence: covered by a marquee
+        - value: terra cotta urns
+          evidence: Six terra cotta urns affixed to the top of the parapet
+        - value: oval stained-glass windows
+          evidence: oval stained glass window with a terra cotta frame
+        color:
+          value: red tile and red brick
+          evidence: mansard ... covered with red clay tiles; side elevations ... red brick
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/98000124.py
+        review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Rialto Theater
+        photo:
+          additions: null
+          bays: 6
+          disagree: null
+          notes: 'Straight-on facade: 5 poster/display bays at left with oval windows above, entrance bay at right flanked
+            by paired columns; adjacent buildings and cars not part of subject'
+          porch: marquee canopy over recessed entrance at right bay; no porch
+          roof: flat roof behind front mansard of red/dark tile confirmed; parapet with urns/finials
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 415372
+        triangles: 2819
+        iterations: 2
+        gaps:
+        - Heights by photo proportion vs 24.5m facade (parapet 9.8/mansard 11.15/fly loft 12.0/vent 12.55); area-default 6.5m
+          rejected
+        - SE front block wider than auditorium south wall may be lobby or merged neighbour; modeled as facade block
+        - Interior photos (rest of 30pp Photos PDF) not used; exterior pp.1-4 viewed
+        - Marquee lettering/blade sign graphics not modeled (no photo textures); chains approximated
+        footprintMismatch: 'Minor-moderate: OSM footprint (named Rialto Cinema) 38.2m deep x 24.5m facade fits theater; SE
+          step (south wall y-10, front block to y-14.1 for east 7m) modeled as wider lobby/front block — may include adjacent
+          building fabric. West 1-story projection inset within footprint west edge.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000124.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000124.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000124
+          evidence:
+          - The Rialto is a two-story masonry building
+          - flat roof of the main portion of the building has a built-up surface; a mansard style roof along the front (east)
+            elevation is covered with red clay tiles
+          - north third of the asymmetrical facade contains a projecting entrance pavilion
+          - flanked by pairs of fluted columns with Corinthian capitals
+          - pavilion terminates in a shaped roof parapet with a decorative terra cotta shield in the center
+          - remaining two-thirds of the facade contains five bays
+          - oval stained glass window with a terra cotta frame is located above the display panel
+          - Six terra cotta urns affixed to the top of the parapet stand out against the red tile of the roof
+          - rear and exposed side elevations are constructed of red brick laid in running bond
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/98000124.py
+  a6dc6bee-5620-4136-8f74-dbd2f8e6d530:
+    gersId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+    nrhpRefs:
+    - '79001422'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Powell
+    countySlug: powell
+    alsoInCounties: []
+    modelFile: models-by-gers/a6dc6bee-5620-4136-8f74-dbd2f8e6d530.gltf
+    modelPath: models/montana/powell/models-by-gers/a6dc6bee-5620-4136-8f74-dbd2f8e6d530.gltf
+    bytes: 222647
+    sha256: 378a09a78babd4a2af868d5de69404e18989ce32f8b898b67494dc5e03fe5541
+    web:
+    - ref: '79001422'
+      name: Coleman, William E., House
+      city: Deer Lodge
+      county: Powell
+      address: 500 Missouri Ave.
+      lon: -112.7316916
+      lat: 46.398563
+      gers: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+      confidence: medium
+      provisional: false
+      eave: 6.78
+      total: 13.8
+      heightSource: overture-height
+      bytes: 222647
+      triangles: 1486
+      path: models/montana/powell/models-by-gers/a6dc6bee-5620-4136-8f74-dbd2f8e6d530.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.
+      - East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.
+      - Heights inferred from stories/photo proportions.
+      footprintMismatch: ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon with
+        no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the polygon, verandah
+        along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall line.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001422.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001422.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001422
+        evidence:
+        - detached 2-1/2 story Queen Anne structure with a steeply pitched gable roof [OCR]
+        - single story projecting verandah that wraps around the north and side of the house [OCR]
+        - two story bay capped by a predominant pedimented gable [OCR]
+        - two large brick pilastered chimneys placed diagonally across from each other on either side of the roof ridge [OCR]
+        - colors predominantly the tan of the Roman brick and reddish-brown of the shingles and wood trim [OCR]
+        - superstructure rests on a 55 x 28 foot foundation [OCR]
+        - turned columns and fan-brackets; wooden spindle screen remain on the upper section of the porch [OCR]
+        - main entrance to the north of the house, off-center at the top of the front porch steps [OCR]
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
+        ''stories'': 2.5, ''feature:porch'': True, ''feature:chimney'': True}. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+      nrhp:
+        ref: '79001422'
+        point:
+        - -112.73157690299996
+        - 46.39854175800008
+        polygon: null
+        name: Coleman, William E., House
+        resourceType: building
+        address: 500 Missouri Ave.
+        city: Deer Lodge
+        county: Powell
+        state: MONTANA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '79001422'
+        name: Coleman, William E., House
+        nrhpRef: '79001422'
+        buildingId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+        eaveHeightM: 6.78
+        totalHeightM: 13.8
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
+          ''stories'': 2.5, ''feature:porch'': True, ''feature:chimney'': True}. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Deer Lodge
+        county: Powell
+        address: 500 Missouri Ave.
+        confidence: medium
+        provisional: false
+        lon: -112.7316916
+        lat: 46.398563
+        heightSource: overture-height
+        path: models/montana/79001422.gltf
+        bytes: 222647
+        triangles: 1486
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Coleman, William E., House
+          photo:
+            additions: two-story front bay under pedimented cross-gable
+            bays: null
+            disagree: null
+            notes: Corner view, 2.5-story brick Queen Anne; raised basement with lattice, bare trees/utility pole in foreground
+            porch: single-story wraparound verandah across front and left side with turned columns/spindle screen and hipped
+              roof; small awning porch over side entry at right
+            roof: steeply pitched main gable roof with large front cross-gable/dormer, shingled; two large brick chimneys
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/79001422.py
+          review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+          nrhpRef: '79001422'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001422
+          materials:
+            ref: '79001422'
+            name: Coleman, William E., House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/79001422.py
+            model: public/models/montana/79001422.gltf
+            bytes: 222647
+            triangles: 1486
+            eaveHeightM: 7.6
+            totalHeightM: 13.8
+            iterations: 2
+            gaps:
+            - Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.
+            - East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.
+            - Heights inferred from stories/photo proportions.
+            review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/79001422-render1.png
+            - public/data/nrhp-enrich/manual-review/79001422-render2.png
+            - public/data/nrhp-enrich/manual-review/79001422-render2-north.png
+            - public/data/nrhp-enrich/manual-review/79001422-photo-vs-render.png
+            footprintMismatch: ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon
+              with no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the
+              polygon, verandah along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall
+              line.
+            materials:
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001422.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001422.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001422
+              textCache: .cache-nrhp-text/79001422.txt
+              photosCache: .cache-nrhp-photos/79001422.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              - 10
+              - 11
+              - 12
+              evidenceQuotes:
+              - detached 2-1/2 story Queen Anne structure with a steeply pitched gable roof [OCR]
+              - single story projecting verandah that wraps around the north and side of the house [OCR]
+              - two story bay capped by a predominant pedimented gable [OCR]
+              - two large brick pilastered chimneys placed diagonally across from each other on either side of the roof ridge
+                [OCR]
+              - colors predominantly the tan of the Roman brick and reddish-brown of the shingles and wood trim [OCR]
+              - superstructure rests on a 55 x 28 foot foundation [OCR]
+              - turned columns and fan-brackets; wooden spindle screen remain on the upper section of the porch [OCR]
+              - main entrance to the north of the house, off-center at the top of the front porch steps [OCR]
+              gersId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+              overtureRelease: 2026-11-18.0
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+        nrhpRef: '79001422'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001422
+        materials:
+          ref: '79001422'
+          name: Coleman, William E., House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/79001422.py
+          model: public/models/montana/79001422.gltf
+          bytes: 222647
+          triangles: 1486
+          eaveHeightM: 7.6
+          totalHeightM: 13.8
+          iterations: 2
+          gaps:
+          - Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.
+          - East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.
+          - Heights inferred from stories/photo proportions.
+          review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/79001422-render1.png
+          - public/data/nrhp-enrich/manual-review/79001422-render2.png
+          - public/data/nrhp-enrich/manual-review/79001422-render2-north.png
+          - public/data/nrhp-enrich/manual-review/79001422-photo-vs-render.png
+          footprintMismatch: ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon
+            with no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the polygon,
+            verandah along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall line.
+          materials:
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001422.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001422.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001422
+            textCache: .cache-nrhp-text/79001422.txt
+            photosCache: .cache-nrhp-photos/79001422.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            - 9
+            - 10
+            - 11
+            - 12
+            evidenceQuotes:
+            - detached 2-1/2 story Queen Anne structure with a steeply pitched gable roof [OCR]
+            - single story projecting verandah that wraps around the north and side of the house [OCR]
+            - two story bay capped by a predominant pedimented gable [OCR]
+            - two large brick pilastered chimneys placed diagonally across from each other on either side of the roof ridge
+              [OCR]
+            - colors predominantly the tan of the Roman brick and reddish-brown of the shingles and wood trim [OCR]
+            - superstructure rests on a 55 x 28 foot foundation [OCR]
+            - turned columns and fan-brackets; wooden spindle screen remain on the upper section of the porch [OCR]
+            - main entrance to the north of the house, off-center at the top of the front porch steps [OCR]
+            gersId: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
+            overtureRelease: 2026-11-18.0
+      state: montana
+      synthesis:
+        name: Coleman, William E., House
+        stories:
+          value: '2.5'
+          evidence: detached 2½ story Queen Anne structure with a steeply pitched gable roof [OCR]
+        primaryMaterial:
+          value: balloon frame faced with Roman brick
+          evidence: balloon frame is sheathed... then faced with tan stretcher courses of Roman brick [OCR]
+        roofForm:
+          value: steeply pitched gable
+          evidence: Queen Anne structure with a steeply pitched gable roof [OCR]
+        style:
+          value: Queen Anne
+          evidence: detached 2½ story Queen Anne structure [OCR]
+        features:
+        - value: single-story wraparound verandah
+          evidence: single story projecting verandah that wraps around the north and side of the house [OCR]
+        - value: two-story bay with pedimented gable
+          evidence: two story bay... capped by a predominant pedimented gable [OCR]
+        - value: two large brick pilastered chimneys
+          evidence: two large brick pilastered chimneys placed diagonally across from each other [OCR]
+        - value: turned porch columns, fan brackets, spindle screen
+          evidence: wooden spindle screen remain on the upper section of the porch... turned columns and fan-brackets [OCR]
+        color:
+          value: tan Roman brick; reddish-brown shingles/wood trim
+          evidence: colors... predominantly the tan of the Roman brick and reddish-brown of the shingles and wood trim [OCR]
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/79001422.py
+        review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Coleman, William E., House
+        photo:
+          additions: two-story front bay under pedimented cross-gable
+          bays: null
+          disagree: null
+          notes: Corner view, 2.5-story brick Queen Anne; raised basement with lattice, bare trees/utility pole in foreground
+          porch: single-story wraparound verandah across front and left side with turned columns/spindle screen and hipped
+            roof; small awning porch over side entry at right
+          roof: steeply pitched main gable roof with large front cross-gable/dormer, shingled; two large brick chimneys
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 222647
+        triangles: 1486
+        iterations: 2
+        gaps:
+        - Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.
+        - East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.
+        - Heights inferred from stories/photo proportions.
+        footprintMismatch: ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon
+          with no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the polygon,
+          verandah along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall line.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001422.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001422.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001422
+          evidence:
+          - detached 2-1/2 story Queen Anne structure with a steeply pitched gable roof [OCR]
+          - single story projecting verandah that wraps around the north and side of the house [OCR]
+          - two story bay capped by a predominant pedimented gable [OCR]
+          - two large brick pilastered chimneys placed diagonally across from each other on either side of the roof ridge
+            [OCR]
+          - colors predominantly the tan of the Roman brick and reddish-brown of the shingles and wood trim [OCR]
+          - superstructure rests on a 55 x 28 foot foundation [OCR]
+          - turned columns and fan-brackets; wooden spindle screen remain on the upper section of the porch [OCR]
+          - main entrance to the north of the house, off-center at the top of the front porch steps [OCR]
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/79001422.py

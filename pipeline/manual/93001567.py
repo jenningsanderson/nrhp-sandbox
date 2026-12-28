@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+# 93001567 Buyers Building, Portland -- MANUAL bespoke, tranche 15.
+# Evidence read/viewed: 12st Buyers/Loyalty Building tripartite 2st cast-stone base 8st shaft 2st capital, belt courses cartouches, slender columns; photo east/south.
+# Footprint-rooted on Overture GERS f5d109ed-7714-4de7-98a3-69b8c559b723 (queue area 477 m2, height 45.0, floors 12, score 78.4).
+import sys,math; sys.path.insert(0,'pipeline/manual')
+from _oregon_builder import B
+from _t10_helpers import *
+from _oregon_tranche1_helpers import band
+from _oregon_finish import finish
+REF='93001567'; AZ=180; EAVE=42.0; TOTAL=45.0; FLOORS=12
+b=B(REF,wall=(0.78, 0.72, 0.64),roof=(0.4, 0.38, 0.36),trim=(0.9, 0.86, 0.78),accent=(0.35, 0.33, 0.3))
+FRONT=front_edge(b,AZ)
+# longest edge facing within 60deg of AZ (segmented facade fix)
+cands=[]
+for i,(a,c) in enumerate(b.edges()):
+ L=math.hypot(c[0]-a[0],c[1]-a[1]); n,_=b.outward(a,c); eaz=math.degrees(math.atan2(n[0],n[1]))%360
+ d=min(abs(eaz-AZ),360-abs(eaz-AZ))
+ if d<60 and L>2.5: cands.append((L,i))
+if cands: FRONT=max(cands)[1]
+a,c=b.edges()[FRONT]; NORM,_=b.outward(a,c); _L=math.hypot(c[0]-a[0],c[1]-a[1]); EDGE_DIR=[(c[0]-a[0])/_L,(c[1]-a[1])/_L]
+b.walls(EAVE)
+band(b,0,0.45,'stone',0.1)
+flat_roof2(b,EAVE)
+openings(b,FRONT,FLOORS,EAVE,spacing=2.5,w=1.1,arch=False,storefront=True,win_h=1.7)
+band(b,7.0,7.6,'trim',0.16)
+band(b,35.0,35.6,'trim',0.16)
+crests(b,FRONT,EAVE,7)
+awning_front(b,FRONT,4.2,0.92,1.6)
+# independent review fix: tripartite shaft belt courses added per Sec7/photo
+band(b,14.0,14.6,'trim',0.16)
+band(b,28.0,28.6,'trim',0.16)
+# render1 fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer
+finish(b,EAVE,TOTAL,evidence='12st Buyers/Loyalty Building tripartite 2st cast-stone base 8st shaft 2st capital, belt courses cartouches, slender columns; photo east/south',gaps='unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable',held=False,held_reason=None,mismatch=None,materials=None,az=(215-AZ)%360,height_note='eave/total from nomination stories/form + photo, checked vs queue height 45.0')

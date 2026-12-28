@@ -1,0 +1,203 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Gilliam
+countySlug: gilliam
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  f532c626-b2fe-4d39-a9fb-ac9f59748727:
+    gersId: f532c626-b2fe-4d39-a9fb-ac9f59748727
+    nrhpRefs:
+    - '89000053'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gilliam
+    countySlug: gilliam
+    alsoInCounties: []
+    modelFile: models-by-gers/f532c626-b2fe-4d39-a9fb-ac9f59748727.gltf
+    modelPath: models/oregon/gilliam/models-by-gers/f532c626-b2fe-4d39-a9fb-ac9f59748727.gltf
+    bytes: 406714
+    sha256: 4dee339288d4b91c33d78f1b51990379077dae8b6e734d3ecfc25851224a9de1
+    web:
+    - ref: '89000053'
+      name: Barker, S. B., Building
+      city: Condon
+      county: Gilliam
+      address: 333 S. Main St.
+      lon: -120.1851575
+      lat: 45.2343271
+      gers: f532c626-b2fe-4d39-a9fb-ac9f59748727
+      confidence: medium
+      provisional: false
+      bytes: 406714
+      path: models/oregon/gilliam/models-by-gers/f532c626-b2fe-4d39-a9fb-ac9f59748727.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+        rhythm inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: footprint includes wings/additions/garage as noted in evidence; uniform eave is massing approximation
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000053.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000053.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000053
+      matchEvidence:
+      - NRHP point 2.0 m from footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: f532c626-b2fe-4d39-a9fb-ac9f59748727
+      nrhp:
+        ref: '89000053'
+        point:
+        - -120.18492972499996
+        - 45.23424126800006
+        polygon: null
+        name: Barker, S. B., Building
+        resourceType: building
+        address: 333 S. Main St.
+        city: Condon
+        county: Gilliam
+        state: OREGON
+        certDate: 1989-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '89000053'
+        name: Barker, S. B., Building
+        nrhpRef: '89000053'
+        buildingId: f532c626-b2fe-4d39-a9fb-ac9f59748727
+        eaveHeightM: 8.2
+        totalHeightM: 8.9
+        heightNote: Eave/total from nomination stories/form/photo checked vs Overture height; see evidence
+        city: Condon
+        county: Gilliam
+        address: 333 S. Main St.
+        confidence: medium
+        provisional: false
+        lon: -120.1851575
+        lat: 45.2343271
+        heightSource: overture-height
+        path: models/oregon/by-gers/f532c626-b2fe-4d39-a9fb-ac9f59748727/model.gltf
+        bytes: 406714
+        triangles: 2781
+        nrhpRefs:
+        - '89000053'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/89000053.py
+          review: pipeline/manual-review/89000053-REVIEW.md
+        heldReason: null
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f532c626-b2fe-4d39-a9fb-ac9f59748727
+        nrhpRef: '89000053'
+        matchScore: 79.3
+        runnerUpScore: 29.2
+        evidence:
+        - 2st Italianate painted brick E Main front 50x90ft +1st warehouse additions W (overall 50x133), 4 storefront bays
+          central recessed entry, segmental-arch upper windows corbeled band/cornice parapet, awning, photo S elevation additions
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 90
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w422688594@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89000053
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000053.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000053.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000053.pdf
+          cache: conflation/oregon/cache/89000053-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000053.pdf
+          cache: conflation/oregon/cache/89000053-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/89000053
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000053-render1.png
+        - pipeline/manual-review/89000053-render2.png
+        - pipeline/manual-review/89000053-render3.png
+        footprintMismatch: footprint includes wings/additions/garage as noted in evidence; uniform eave is massing approximation
+        matchEvidence:
+        - NRHP point 2.0 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 79.3
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/89000053.py
+        review: pipeline/manual-review/89000053-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000053-render1.png
+        - pipeline/manual-review/89000053-render2.png
+        - pipeline/manual-review/89000053-render3.png
+        eaveHeightM: 8.2
+        totalHeightM: 8.9
+        bytes: 406714
+        triangles: 2781
+        held: false
+        heldReason: null
+        footprintMismatch: footprint includes wings/additions/garage as noted in evidence; uniform eave is massing approximation
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000053.pdf
+          cache: conflation/oregon/cache/89000053-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000053.pdf
+          cache: conflation/oregon/cache/89000053-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/89000053
+        evidence:
+        - 2st Italianate painted brick E Main front 50x90ft +1st warehouse additions W (overall 50x133), 4 storefront bays
+          central recessed entry, segmental-arch upper windows corbeled band/cornice parapet, awning, photo S elevation additions
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 90
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 14
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF
+          substituteViewed: false
+          render2Compared: true
+          render3: pipeline/manual-review/89000053-render3.png
+          fix: paired segmental-arch upper windows enlarged, corbelled cornice band per Sec7 (building photos later in PDF)
+          verdict: publishable
+          demotedFromPublishable: false
+          heldReason: null
+      nrhpRefs:
+      - '89000053'
+      held: false
+      heldReason: null

@@ -1,0 +1,53 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B
+from _oregon_helpers import T,panels,band
+from _oregon_finish import finish
+
+"""MANUAL Sweeney: Belluschi International stucco/concrete, east 7 bays large steel sash, north 200ft 10 windows, flat parapet panels, 1958 SW addition."""
+b=B('04000615',wall=(0.86,0.84,0.8),roof=(0.4,0.4,0.4),trim=(0.3,0.3,0.3),accent=(0.55,0.42,0.34))
+b.walls(8.0);band(b,7.15,8.15,'trim',off=0.14);band(b,3.55,4.25,'wall',off=0.1)
+panels(b,4,7,4.45,7.0,2.7);panels(b,4,7,0.55,3.35,2.5,doors=(3,))
+panels(b,0,10,4.45,7.0,4.6);panels(b,0,4,0.55,3.35,3.6,ts=[0.72,0.82,0.92,0.98])
+panels(b,1,4,4.45,7.0,4.2);panels(b,1,3,0.55,3.35,3.2)
+panels(b,2,4,4.45,7.0,4.2);panels(b,3,4,4.45,7.0,4.2)
+b.flat_roof(7.95);band(b,8.0,8.3,'trim',off=0.2)
+
+# --- Independent review (separate reviewer agent, tranche 8): largest-discrepancy fix ---
+def _ir_roof(h,mat='roof',pts=None):
+ pts=[list(p) for p in (pts or b.pts)]
+ def _cr(o,a,c): return (a[0]-o[0])*(c[1]-o[1])-(a[1]-o[1])*(c[0]-o[0])
+ if sum(pts[i][0]*pts[(i+1)%len(pts)][1]-pts[(i+1)%len(pts)][0]*pts[i][1] for i in range(len(pts)))<0: pts=pts[::-1]
+ idx=list(range(len(pts))); guard=0
+ def _in(p,a,c,d):
+  return _cr(a,c,p)>=-1e-9 and _cr(c,d,p)>=-1e-9 and _cr(d,a,p)>=-1e-9
+ while len(idx)>3 and guard<5000:
+  guard+=1; done=False
+  for k in range(len(idx)):
+   i0,i1,i2=idx[k-1],idx[k],idx[(k+1)%len(idx)]; a,c,d=pts[i0],pts[i1],pts[i2]
+   if _cr(a,c,d)<=1e-9: continue
+   if any(_in(pts[j],a,c,d) for j in idx if j not in (i0,i1,i2)): continue
+   b.tri(mat,b.P(a,h),b.P(c,h),b.P(d,h)); idx.pop(k); done=True; break
+  if not done: break
+ if len(idx)==3:
+  a,c,d=[pts[j] for j in idx]; b.tri(mat,b.P(a,h),b.P(c,h),b.P(d,h))
+def _ir_posts(e,count,h,off=1.8,h0=0.0,mat='trim',size=0.2,frac=0.92):
+ a,c=b.edges()[e]; n,L=b.outward(a,c)
+ for k in range(count):
+  t=(0.5 if count==1 else (1-frac)/2+frac*k/(count-1))
+  b.box(mat,a[0]+(c[0]-a[0])*t+n[0]*off,a[1]+(c[1]-a[1])*t+n[1]*off,h0,h,size,size)
+def _ir_rail(e,h,off=1.8,frac=0.92,mat='trim'):
+ a,c=b.edges()[e]; n,L=b.outward(a,c); t0,t1=(1-frac)/2,(1+frac)/2
+ p=lambda t,hh:[a[0]+(c[0]-a[0])*t+n[0]*off,hh,-(a[1]+(c[1]-a[1])*t+n[1]*off)]
+ b.quad(mat,p(t0,h-0.08),p(t1,h-0.08),p(t1,h),p(t0,h))
+ b.quad(mat,p(t0,h-0.55),p(t1,h-0.55),p(t1,h-0.47),p(t0,h-0.47))
+ _ir_posts(e,9,h,off=off,h0=h-0.85,mat=mat,size=0.09,frac=frac)
+def _ir_dormer(e,along,h0,h1,w=1.9,depth=1.7):
+ a,c=b.edges()[e]; n,L=b.outward(a,c)
+ cx=a[0]+(c[0]-a[0])*along-n[0]*depth*0.35; cy=a[1]+(c[1]-a[1])*along-n[1]*depth*0.35
+ yaw=math.degrees(math.atan2(c[1]-a[1],c[0]-a[0])); t=T(b,cx,cy,yaw)
+ t.walls(0,0,w,depth,h1,h0,'wall'); t.gable(0,0,w,depth,h1,h1+0.85,axis='v')
+ face='+v' if n[0]*t.V[0]+n[1]*t.V[1]>0 else '-v'; t.row(face,0,0,w,depth,1,h0+0.25,h1-0.2,0.85)
+_ir_roof(8.12);band(b,7.95,8.35,'trim',off=0.24)
+finish(b,8.0,8.3,evidence='Sec7+photos: International style painted stucco over concrete, east facade 7 symmetrical bays A:A:B:B:B:A:A large multi-light steel sash upper mirrored shorter lower, flat spandrel panel + parapet, centered recessed entry, north 200ft facade band of 10 steel sash windows, 1958 2-story SW addition sympathetic non-contributing in footprint.',gaps='Footprint incl 1958 addition/attached south zone; steel sash lights simplified to glazed panels.',az=55)

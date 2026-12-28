@@ -1,0 +1,91 @@
+schema: nrhp-county-index/v1
+state: florida
+county: Holmes
+countySlug: holmes
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 1
+  publishableRefs: 0
+models:
+  9bf73181-befb-4d4e-b2e3-e67ee5e1cf0c:
+    gersId: 9bf73181-befb-4d4e-b2e3-e67ee5e1cf0c
+    nrhpRefs:
+    - 00001281
+    status: queued
+    publishable: false
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      gersId: 9bf73181-befb-4d4e-b2e3-e67ee5e1cf0c
+      nrhp:
+        ref: 00001281
+        point:
+        - -85.82380888499995
+        - 30.93705431400008
+        polygon: null
+        name: Keith Cabin
+        resourceType: building
+        address: 1320 FL 179
+        city: Pittman
+        county: Holmes
+        state: FLORIDA
+        certDate: 2000-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 00001281
+        name: Keith Cabin
+        nrhpRef: 00001281
+        buildingId: 9bf73181-befb-4d4e-b2e3-e67ee5e1cf0c
+        eaveHeightM: 5.0
+        totalHeightM: 6.98
+        heightNote: 'Height source: area-default. Generic procedural model; roof/windows/material inferred.'
+        city: Pittman
+        county: Holmes
+        address: 1320 FL 179
+        confidence: medium
+        provisional: false
+        lon: -85.824101
+        lat: 30.937267
+        heightSource: area-default
+        path: models/florida/00001281.gltf
+        bytes: 22683
+        triangles: 28
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9bf73181-befb-4d4e-b2e3-e67ee5e1cf0c
+        nrhpRef: 00001281
+        matchScore: 64.9
+        runnerUpScore: 0.0
+        evidence:
+        - NRHP point 28.8 m from footprint
+        - name similarity 1.00
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: area-default
+        method: 'Footprint-constrained procedural glTF: Overture footprint walls, generated masonry/window texture, plinth/cornice
+          trim, pitched fan roof if roof_shape gabled/hipped/mansard or area<350m2 else flat cap. Palette deterministic from
+          NRHP ref unless Overture facade_color. No photo textures. Roof/windows/material inferred unless heightSource says
+          measured.'
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00001281
+      state: florida
+      bestModel:
+        kind: none
+        note: No manual model yet. Procedural/generic model intentionally not kept per restructure; metadata only until manually
+          sculpted.

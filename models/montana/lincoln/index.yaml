@@ -1,0 +1,2344 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Lincoln
+countySlug: lincoln
+counts:
+  entries: 8
+  finished: 8
+  held: 0
+  queued: 0
+  publishableRefs: 8
+models:
+  00e6a772-ab44-488e-bdc1-eaca2910f9bc:
+    gersId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+    nrhpRefs:
+    - '100011583'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/00e6a772-ab44-488e-bdc1-eaca2910f9bc.gltf
+    modelPath: models/montana/lincoln/models-by-gers/00e6a772-ab44-488e-bdc1-eaca2910f9bc.gltf
+    bytes: 89468
+    sha256: 9634dd2b087392ac198bcbb0fc608b102dcd1718dcfe03067a85d3bc75b4d0c3
+    web:
+    - ref: '100011583'
+      name: Fortin Ranch House
+      city: Trego
+      county: Lincoln
+      address: 191 Ant Flat Road
+      lon: -114.862861
+      lat: 48.7091777
+      gers: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+      confidence: high
+      provisional: false
+      eave: 2.79
+      total: 8.4
+      heightSource: overture-height
+      bytes: 89468
+      triangles: 557
+      path: models/montana/lincoln/models-by-gers/00e6a772-ab44-488e-bdc1-eaca2910f9bc.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - NPS Text and Photos PDFs both return a 150x90 not-digitized placeholder PNG (1965 bytes) - no nomination text/photos
+        via pdfhost; sculpted from Historic Montana text + front photograph viewed, labelled as such
+      - Only the front elevation was seen; side/rear fenestration is regular inferred farmhouse pattern
+      - Front orientation (SW) inferred from footprint width, not confirmed against Ant Flat Road frontage
+      - Heights by photo proportion; Overture ML height 2.79m rejected as impossible for two storeys
+      - Left porch bay was tarped/screened in photo; modeled open with posts
+      - Construction date sources differ (by 1911 Historic Montana; 1915 reel-scout) - not resolved
+      footprintMismatch: Footprint parallelogram 10.1x12.81m fits house+porch well; front taken as the SW short edge (width
+        matches photo proportion) - orientation inferred, could be mirrored NE if road frontage proves otherwise. Porch/main
+        split (2.6m/10.2m) is interpretation.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011583.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011583.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011583
+        evidence:
+        - build this front-gabled National style farmhouse
+        - the Fortins' white house has become a local landmark
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+      nrhp:
+        ref: '100011583'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -114.86253599999998
+              - 48.70948000000004
+            - - -114.86326999999994
+              - 48.70916900000003
+            - - -114.86310499999996
+              - 48.708791000000076
+            - - -114.86253299999998
+              - 48.70879400000007
+            - - -114.86231899999996
+              - 48.70928300000003
+            - - -114.86253599999998
+              - 48.70948000000004
+        name: Fortin Ranch House
+        resourceType: building
+        address: 191 Ant Flat Road
+        city: Trego
+        county: Lincoln
+        state: MONTANA
+        certDate: 2025-03-
+        status: Listed
+        extant: 'True'
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100011583'
+        name: Fortin Ranch House
+        nrhpRef: '100011583'
+        buildingId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+        eaveHeightM: 2.79
+        totalHeightM: 8.4
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Trego
+        county: Lincoln
+        address: 191 Ant Flat Road
+        confidence: high
+        provisional: false
+        lon: -114.862861
+        lat: 48.7091777
+        heightSource: overture-height
+        path: models/montana/100011583.gltf
+        bytes: 89468
+        triangles: 557
+        photoSynthesis: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100011583.py
+          review: public/data/nrhp-enrich/manual-review/100011583-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+          nrhpRef: '100011583'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100011583
+          materials:
+            ref: '100011583'
+            name: Fortin Ranch House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/100011583.py
+            model: public/models/montana/100011583.gltf
+            bytes: 89468
+            triangles: 557
+            eaveHeightM: 5.7
+            totalHeightM: 8.4
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/100011583-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100011583-render1.png
+            - public/data/nrhp-enrich/manual-review/100011583-render2.png
+            - public/data/nrhp-enrich/manual-review/100011583-render2-side.png
+            - public/data/nrhp-enrich/manual-review/100011583-photo-vs-render.png
+            gaps:
+            - NPS Text and Photos PDFs both return a 150x90 not-digitized placeholder PNG (1965 bytes) - no nomination text/photos
+              via pdfhost; sculpted from Historic Montana text + front photograph viewed, labelled as such
+            - Only the front elevation was seen; side/rear fenestration is regular inferred farmhouse pattern
+            - Front orientation (SW) inferred from footprint width, not confirmed against Ant Flat Road frontage
+            - Heights by photo proportion; Overture ML height 2.79m rejected as impossible for two storeys
+            - Left porch bay was tarped/screened in photo; modeled open with posts
+            - Construction date sources differ (by 1911 Historic Montana; 1915 reel-scout) - not resolved
+            materials:
+              nrhpRef: '100011583'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011583.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011583.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100011583
+              textCache: .cache-nrhp-text/100011583.txt (absent - NPS returns not-digitized placeholder PNG)
+              photosCache: .cache-nrhp-photos/100011583.pdf (absent - NPS returns not-digitized placeholder PNG)
+              photoPagesViewed: []
+              captionPagesViewed: []
+              evidenceQuotes:
+              - build this front-gabled National style farmhouse
+              - the Fortins' white house has become a local landmark
+              overtureRelease: 2026-11-18.0
+              gersId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/100011583.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100011583-render1.png
+              - public/data/nrhp-enrich/manual-review/100011583-render2.png
+              - public/data/nrhp-enrich/manual-review/100011583-render2-side.png
+              - public/data/nrhp-enrich/manual-review/100011583-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100011583-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              alternateSources:
+              - https://historicmt.org/items/show/3663
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: Footprint parallelogram 10.1x12.81m fits house+porch well; front taken as the SW short edge
+              (width matches photo proportion) - orientation inferred, could be mirrored NE if road frontage proves otherwise.
+              Porch/main split (2.6m/10.2m) is interpretation.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+        nrhpRef: '100011583'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100011583
+        materials:
+          ref: '100011583'
+          name: Fortin Ranch House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/100011583.py
+          model: public/models/montana/100011583.gltf
+          bytes: 89468
+          triangles: 557
+          eaveHeightM: 5.7
+          totalHeightM: 8.4
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/100011583-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100011583-render1.png
+          - public/data/nrhp-enrich/manual-review/100011583-render2.png
+          - public/data/nrhp-enrich/manual-review/100011583-render2-side.png
+          - public/data/nrhp-enrich/manual-review/100011583-photo-vs-render.png
+          gaps:
+          - NPS Text and Photos PDFs both return a 150x90 not-digitized placeholder PNG (1965 bytes) - no nomination text/photos
+            via pdfhost; sculpted from Historic Montana text + front photograph viewed, labelled as such
+          - Only the front elevation was seen; side/rear fenestration is regular inferred farmhouse pattern
+          - Front orientation (SW) inferred from footprint width, not confirmed against Ant Flat Road frontage
+          - Heights by photo proportion; Overture ML height 2.79m rejected as impossible for two storeys
+          - Left porch bay was tarped/screened in photo; modeled open with posts
+          - Construction date sources differ (by 1911 Historic Montana; 1915 reel-scout) - not resolved
+          materials:
+            nrhpRef: '100011583'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011583.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011583.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100011583
+            textCache: .cache-nrhp-text/100011583.txt (absent - NPS returns not-digitized placeholder PNG)
+            photosCache: .cache-nrhp-photos/100011583.pdf (absent - NPS returns not-digitized placeholder PNG)
+            photoPagesViewed: []
+            captionPagesViewed: []
+            evidenceQuotes:
+            - build this front-gabled National style farmhouse
+            - the Fortins' white house has become a local landmark
+            overtureRelease: 2026-11-18.0
+            gersId: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/100011583.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100011583-render1.png
+            - public/data/nrhp-enrich/manual-review/100011583-render2.png
+            - public/data/nrhp-enrich/manual-review/100011583-render2-side.png
+            - public/data/nrhp-enrich/manual-review/100011583-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100011583-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            alternateSources:
+            - https://historicmt.org/items/show/3663
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: Footprint parallelogram 10.1x12.81m fits house+porch well; front taken as the SW short edge (width
+            matches photo proportion) - orientation inferred, could be mirrored NE if road frontage proves otherwise. Porch/main
+            split (2.6m/10.2m) is interpretation.
+      state: montana
+      synthesis:
+        name: Fortin Ranch House
+        stories: null
+        primaryMaterial: null
+        roofForm: null
+        style: null
+        features: []
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/100011583.py
+        review: public/data/nrhp-enrich/manual-review/100011583-REVIEW.md
+      conflicts: []
+      photoSynthesis: null
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 89468
+        triangles: 557
+        iterations: 2
+        gaps:
+        - NPS Text and Photos PDFs both return a 150x90 not-digitized placeholder PNG (1965 bytes) - no nomination text/photos
+          via pdfhost; sculpted from Historic Montana text + front photograph viewed, labelled as such
+        - Only the front elevation was seen; side/rear fenestration is regular inferred farmhouse pattern
+        - Front orientation (SW) inferred from footprint width, not confirmed against Ant Flat Road frontage
+        - Heights by photo proportion; Overture ML height 2.79m rejected as impossible for two storeys
+        - Left porch bay was tarped/screened in photo; modeled open with posts
+        - Construction date sources differ (by 1911 Historic Montana; 1915 reel-scout) - not resolved
+        footprintMismatch: Footprint parallelogram 10.1x12.81m fits house+porch well; front taken as the SW short edge (width
+          matches photo proportion) - orientation inferred, could be mirrored NE if road frontage proves otherwise. Porch/main
+          split (2.6m/10.2m) is interpretation.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011583.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011583.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011583
+          evidence:
+          - build this front-gabled National style farmhouse
+          - the Fortins' white house has become a local landmark
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/100011583.py
+  20a9e9f8-7442-4a37-b516-b6a676326556:
+    gersId: 20a9e9f8-7442-4a37-b516-b6a676326556
+    nrhpRefs:
+    - 08000823
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/20a9e9f8-7442-4a37-b516-b6a676326556.gltf
+    modelPath: models/montana/lincoln/models-by-gers/20a9e9f8-7442-4a37-b516-b6a676326556.gltf
+    bytes: 111016
+    sha256: bd495614a740f41bc8a2bff065f01b377e12c67cd3cdc1494d9ef4daca360074
+    web:
+    - ref: 08000823
+      name: Libby High School
+      city: Libby
+      county: Lincoln
+      address: SW. corner of Mineral Ave. and E. Lincoln Blvd.
+      lon: -115.55388871199995
+      lat: 48.39084091600006
+      gers: 20a9e9f8-7442-4a37-b516-b6a676326556
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 8.4
+      total: 10.4
+      bytes: 111016
+      triangles: 728
+      path: models/montana/lincoln/models-by-gers/20a9e9f8-7442-4a37-b516-b6a676326556.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - 'TEXT-ONLY/SUBSTITUTE: Photos PDF not digitized; used Text-PDF historic photos'
+      - T stem + gym/auditorium wing absent from footprint, not modeled; pavilion inset
+      footprintMismatch: Footprint 36x14m rect = main block only vs T-shaped school+wing; rooted, flagged, not held (correct
+        building, partial polygon)
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000823.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000823.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000823
+      matchEvidence:
+      - 4.1m from footprint
+      - road match mineral avenue
+      independentReview: true
+    metadata:
+      gersId: 20a9e9f8-7442-4a37-b516-b6a676326556
+      held: false
+      heldReason: null
+      nrhp:
+        ref: 08000823
+        name: Libby High School
+        city: Libby
+        county: Lincoln
+        address: SW. corner of Mineral Ave. and E. Lincoln Blvd.
+        contributingBuildings: 1
+      match:
+        gers: 20a9e9f8-7442-4a37-b516-b6a676326556
+        distanceM: 4.1
+        name: null
+        sources:
+        - Microsoft ML Buildings
+        - OpenStreetMap
+        osmRecordIds:
+        - w961366235@2
+        heightM: 5.028012752532959
+        areaM2: 505
+        newScore: 60
+        evidence:
+        - 4.1m from footprint
+        - road match mineral avenue
+        addr:
+        - 1.6538745249283109
+        - 520
+        - mineral avenue
+        - 34.6
+        - true
+        geometry:
+          type: Polygon
+          coordinates:
+          - - - -115.5533901
+              - 48.3907777
+            - - -115.5533091
+              - 48.3908924
+            - - -115.5537511
+              - 48.3910298
+            - - -115.5538321
+              - 48.3909151
+            - - -115.5533901
+              - 48.3907777
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000823.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000823.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000823
+        cache:
+        - conflation/batch2/cache/08000823-Text.pdf
+        - conflation/batch2/cache/08000823-Photos.pdf
+        label: 'substitute: Photos PDF undigitized, historic photos in Text PDF viewed'
+      bestModel:
+        kind: manual
+        manualNeeded: false
+      model:
+        slug: 08000823
+        name: Libby High School
+        nrhpRef: 08000823
+        buildingId: 20a9e9f8-7442-4a37-b516-b6a676326556
+        eaveHeightM: 8.4
+        totalHeightM: 10.4
+        bytes: 111016
+        triangles: 728
+        path: models/montana/by-gers/20a9e9f8-7442-4a37-b516-b6a676326556/model.gltf
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/08000823.py
+          review: pipeline/manual-review/08000823-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text read + photo pages viewed (pdftoppm), render-vs-photo iteration x3
+          incl. independent review; Overture footprint/GERS roots/orients it; no generic generator, no photo textures
+        label: 'substitute: Photos PDF undigitized, historic photos in Text PDF viewed'
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000823.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000823.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/08000823
+        match:
+          tier: B
+          distanceM: 4.1
+          areaM2: 505
+          heightM: 5.028012752532959
+          evidence:
+          - 4.1m from footprint
+          - road match mineral avenue
+        evidence:
+        - 'Text: 2-story T-shaped Collegiate Gothic light-red brick, concrete base, sandstone belt/cornice/parapet, central
+          Gothic N entrance pavilion, tall double-hung+transoms, gym/auditorium wing'
+        - 'Substitute photos viewed in Text PDF (Photos PDF undigitized): long 2-story brick block, parapet, regular tall
+          windows, chimney'
+        gaps:
+        - 'TEXT-ONLY/SUBSTITUTE: Photos PDF not digitized; used Text-PDF historic photos'
+        - T stem + gym/auditorium wing absent from footprint, not modeled; pavilion inset
+        footprintMismatch: Footprint 36x14m rect = main block only vs T-shaped school+wing; rooted, flagged, not held (correct
+          building, partial polygon)
+        held: false
+        heldReason: null
+        iterations: 3
+        independentReview: Entrance pavilion was inset/flush and windows 9 singles; pavilion now out-stepped with stepped
+          sandstone parapet/portal/steps, N/S windows grouped in wider pairs per embedded Text-PDF photos (substitute label
+          retained).
+        renders:
+        - pipeline/manual-review/08000823-render1.png
+        - pipeline/manual-review/08000823-render2.png
+        - pipeline/manual-review/08000823-render3.png
+  33ae7394-73a8-4ac0-9236-d039abc0b784:
+    gersId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+    nrhpRefs:
+    - 06001179
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/33ae7394-73a8-4ac0-9236-d039abc0b784.gltf
+    modelPath: models/montana/lincoln/models-by-gers/33ae7394-73a8-4ac0-9236-d039abc0b784.gltf
+    bytes: 76356
+    sha256: 069423a584d37486a4a8f0c72b9d8e860b6590c579238352df37acd7a745a2ab
+    web:
+    - ref: 06001179
+      name: Troy Jail
+      city: Troy
+      county: Lincoln
+      address: 316 E. Yaak Ave.
+      lon: -115.8901486
+      lat: 48.4630296
+      gers: 33ae7394-73a8-4ac0-9236-d039abc0b784
+      confidence: medium
+      provisional: false
+      eave: 5.05
+      total: 4.43
+      heightSource: overture-height
+      bytes: 76356
+      triangles: 489
+      path: models/montana/lincoln/models-by-gers/33ae7394-73a8-4ac0-9236-d039abc0b784.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Height 4.35m by photo proportion; text gives plan dimensions only
+      - South windows boarded in photos; modeled as barred glazing per text
+      - Exact position on lot unknown; centered on matched polygon centroid
+      - Name panel modeled blank, no lettering
+      footprintMismatch: 'MAJOR: matched Overture polygon is the Troy Fire Department building (21x42m, named ''Troy Fire
+        Department'' in Overture, ML height 5.05m), not the 6.1x12.2m jail. Evidence-form jail centered on polygon centroid,
+        facade ESE along street grid implied by polygon axes; polygon not filled. Join needs coordinator review.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001179.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001179.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001179
+        evidence:
+        - 20' by 40', solidly-constructed compact building of poured concrete
+        - roof slopes gently to the rear of the building
+        - door and windows have concrete pediment shaped lintels
+        - words TROY JAIL have been stamped into an recessed rectangular panel
+        - beneath a bracketed concrete cornice
+        - north (side) elevation features a three-stepped parapet wall
+        - two ceiling-high barred 21 "-wide windows
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''concrete'', ''roofForm'': ''other-note'',
+        ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+      nrhp:
+        ref: 06001179
+        point:
+        - -115.89007751399998
+        - 48.462953080000034
+        polygon: null
+        name: Troy Jail
+        resourceType: building
+        address: 316 E. Yaak Ave.
+        city: Troy
+        county: Lincoln
+        state: MONTANA
+        certDate: 2006-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 06001179
+        name: Troy Jail
+        nrhpRef: 06001179
+        buildingId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+        eaveHeightM: 5.05
+        totalHeightM: 4.43
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''concrete'', ''roofForm'': ''other-note'',
+          ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        city: Troy
+        county: Lincoln
+        address: 316 E. Yaak Ave.
+        confidence: medium
+        provisional: false
+        lon: -115.8901486
+        lat: 48.4630296
+        heightSource: overture-height
+        path: models/montana/06001179.gltf
+        bytes: 76356
+        triangles: 489
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Troy Jail
+          photo:
+            additions: null
+            bays: 3
+            disagree: null
+            notes: Front/side view; 1-story white-painted poured-concrete block, recessed 'TROY JAIL' name panel over central
+              door flanked by two dark shuttered/barred windows with pediment-shaped lintels; plain side wall; confirms text
+              synthesis
+            porch: null
+            roof: near-flat roof sloping to rear, hidden behind front parapet/bracketed cornice
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/06001179.py
+          review: public/data/nrhp-enrich/manual-review/06001179-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+          nrhpRef: 06001179
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001179
+          materials:
+            ref: 06001179
+            name: Troy Jail
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/06001179.py
+            model: public/models/montana/06001179.gltf
+            bytes: 76356
+            triangles: 489
+            eaveHeightM: 4.35
+            totalHeightM: 4.43
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/06001179-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/06001179-render1.png
+            - public/data/nrhp-enrich/manual-review/06001179-render2.png
+            - public/data/nrhp-enrich/manual-review/06001179-render2-front.png
+            - public/data/nrhp-enrich/manual-review/06001179-photo-vs-render.png
+            gaps:
+            - Height 4.35m by photo proportion; text gives plan dimensions only
+            - South windows boarded in photos; modeled as barred glazing per text
+            - Exact position on lot unknown; centered on matched polygon centroid
+            - Name panel modeled blank, no lettering
+            materials:
+              nrhpRef: 06001179
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001179.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001179.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001179
+              textCache: .cache-nrhp-text/06001179.txt
+              photosCache: .cache-nrhp-photos/06001179.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              evidenceQuotes:
+              - 20' by 40', solidly-constructed compact building of poured concrete
+              - roof slopes gently to the rear of the building
+              - door and windows have concrete pediment shaped lintels
+              - words TROY JAIL have been stamped into an recessed rectangular panel
+              - beneath a bracketed concrete cornice
+              - north (side) elevation features a three-stepped parapet wall
+              - two ceiling-high barred 21 "-wide windows
+              overtureRelease: 2026-11-18.0
+              gersId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/06001179.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/06001179-render1.png
+              - public/data/nrhp-enrich/manual-review/06001179-render2.png
+              - public/data/nrhp-enrich/manual-review/06001179-render2-front.png
+              - public/data/nrhp-enrich/manual-review/06001179-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/06001179-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'MAJOR: matched Overture polygon is the Troy Fire Department building (21x42m, named ''Troy
+              Fire Department'' in Overture, ML height 5.05m), not the 6.1x12.2m jail. Evidence-form jail centered on polygon
+              centroid, facade ESE along street grid implied by polygon axes; polygon not filled. Join needs coordinator review.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+        nrhpRef: 06001179
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001179
+        materials:
+          ref: 06001179
+          name: Troy Jail
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/06001179.py
+          model: public/models/montana/06001179.gltf
+          bytes: 76356
+          triangles: 489
+          eaveHeightM: 4.35
+          totalHeightM: 4.43
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/06001179-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/06001179-render1.png
+          - public/data/nrhp-enrich/manual-review/06001179-render2.png
+          - public/data/nrhp-enrich/manual-review/06001179-render2-front.png
+          - public/data/nrhp-enrich/manual-review/06001179-photo-vs-render.png
+          gaps:
+          - Height 4.35m by photo proportion; text gives plan dimensions only
+          - South windows boarded in photos; modeled as barred glazing per text
+          - Exact position on lot unknown; centered on matched polygon centroid
+          - Name panel modeled blank, no lettering
+          materials:
+            nrhpRef: 06001179
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001179.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001179.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001179
+            textCache: .cache-nrhp-text/06001179.txt
+            photosCache: .cache-nrhp-photos/06001179.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            evidenceQuotes:
+            - 20' by 40', solidly-constructed compact building of poured concrete
+            - roof slopes gently to the rear of the building
+            - door and windows have concrete pediment shaped lintels
+            - words TROY JAIL have been stamped into an recessed rectangular panel
+            - beneath a bracketed concrete cornice
+            - north (side) elevation features a three-stepped parapet wall
+            - two ceiling-high barred 21 "-wide windows
+            overtureRelease: 2026-11-18.0
+            gersId: 33ae7394-73a8-4ac0-9236-d039abc0b784
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/06001179.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/06001179-render1.png
+            - public/data/nrhp-enrich/manual-review/06001179-render2.png
+            - public/data/nrhp-enrich/manual-review/06001179-render2-front.png
+            - public/data/nrhp-enrich/manual-review/06001179-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/06001179-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'MAJOR: matched Overture polygon is the Troy Fire Department building (21x42m, named ''Troy Fire
+            Department'' in Overture, ML height 5.05m), not the 6.1x12.2m jail. Evidence-form jail centered on polygon centroid,
+            facade ESE along street grid implied by polygon axes; polygon not filled. Join needs coordinator review.'
+      state: montana
+      synthesis:
+        name: Troy Jail
+        stories: null
+        primaryMaterial:
+          value: poured concrete
+          evidence: compact building of poured concrete
+        roofForm:
+          value: sloping to rear
+          evidence: roof slopes gently to the rear
+        style: null
+        features:
+        - value: bracketed concrete cornice
+          evidence: beneath a bracketed concrete cornice
+        - value: pediment-shaped lintels
+          evidence: door and windows have concrete pediment lintels
+        - value: stamped name panel
+          evidence: words TROY JAIL stamped into recessed panel
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/06001179.py
+        review: public/data/nrhp-enrich/manual-review/06001179-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Troy Jail
+        photo:
+          additions: null
+          bays: 3
+          disagree: null
+          notes: Front/side view; 1-story white-painted poured-concrete block, recessed 'TROY JAIL' name panel over central
+            door flanked by two dark shuttered/barred windows with pediment-shaped lintels; plain side wall; confirms text
+            synthesis
+          porch: null
+          roof: near-flat roof sloping to rear, hidden behind front parapet/bracketed cornice
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 76356
+        triangles: 489
+        iterations: 2
+        gaps:
+        - Height 4.35m by photo proportion; text gives plan dimensions only
+        - South windows boarded in photos; modeled as barred glazing per text
+        - Exact position on lot unknown; centered on matched polygon centroid
+        - Name panel modeled blank, no lettering
+        footprintMismatch: 'MAJOR: matched Overture polygon is the Troy Fire Department building (21x42m, named ''Troy Fire
+          Department'' in Overture, ML height 5.05m), not the 6.1x12.2m jail. Evidence-form jail centered on polygon centroid,
+          facade ESE along street grid implied by polygon axes; polygon not filled. Join needs coordinator review.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001179.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001179.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001179
+          evidence:
+          - 20' by 40', solidly-constructed compact building of poured concrete
+          - roof slopes gently to the rear of the building
+          - door and windows have concrete pediment shaped lintels
+          - words TROY JAIL have been stamped into an recessed rectangular panel
+          - beneath a bracketed concrete cornice
+          - north (side) elevation features a three-stepped parapet wall
+          - two ceiling-high barred 21 "-wide windows
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/06001179.py
+  8a4f6778-d6f0-4d69-948b-69e9fba62f4c:
+    gersId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+    nrhpRefs:
+    - '95001062'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/8a4f6778-d6f0-4d69-948b-69e9fba62f4c.gltf
+    modelPath: models/montana/lincoln/models-by-gers/8a4f6778-d6f0-4d69-948b-69e9fba62f4c.gltf
+    bytes: 203895
+    sha256: cf687bb5547c26cbde55bde9006a7155591ca8b3360061442c24dadf5507f5a9
+    web:
+    - ref: '95001062'
+      name: Farmers and Merchants State Bank
+      city: Eureka
+      county: Lincoln
+      address: 223 Dewey Ave.
+      lon: -115.0535738
+      lat: 48.8805875
+      gers: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+      confidence: medium
+      provisional: false
+      eave: 5.69
+      total: 8.5
+      heightSource: overture-height
+      bytes: 203895
+      triangles: 1356
+      path: models/montana/lincoln/models-by-gers/8a4f6778-d6f0-4d69-948b-69e9fba62f4c.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - 'FOOTPRINT MISMATCH: Overture/OSM L-polygon merges the bank (north strip 15.6m deep x 7.35m front) with the abutting
+        single-story commercial building to the south (18x11.3m); only the bank is sculpted, southern footprint area left
+        empty.'
+      - 'Heights by photo proportion against 7.35m front: dentil course 3.7m, parapet 8.5m front stepping to 7.7m rear; Overture
+        ML height 5.69m rejected (below two stories + parapet).'
+      - Inset cornice panels modeled blank (no '19 BANK 07' letter geometry); stained-glass diamonds are trim material, colors
+        not modeled.
+      - West porch stair/vestibule placement from text + p.7 is approximate; south casement position approximate.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001062.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001062.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001062
+        evidence:
+        - two-story brick structure with step-parapet roof
+        - constructed of common bond red brick in Western Commercial style
+        - large, round-arched brick openings across the first floor
+        - a course of brick dentils which visually separates upper and lower stories
+        - brick pilasters enframing the upper and side facades
+        - symmetrically organized around a central storefront spanned by a wide central arch, with two narrow flanking arches
+          which frame doorways
+        - multiple, square, stained-glass pieces set on point fill the transom
+        - Granite blocks form the bases to pilasters between these openings, and granite steps lead to the doorways
+        - large, open, projecting wooden porch across the upper story
+        - shed roof of corrugated metal
+        - small, square window opening near the center, housing a casement window
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
+        ''flat'', ''stories'': 2.0, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+      nrhp:
+        ref: '95001062'
+        point:
+        - -115.05330846099997
+        - 48.88063142200008
+        polygon: null
+        name: Farmers and Merchants State Bank
+        resourceType: building
+        address: 223 Dewey Ave.
+        city: Eureka
+        county: Lincoln
+        state: MONTANA
+        certDate: 1995-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '95001062'
+        name: Farmers and Merchants State Bank
+        nrhpRef: '95001062'
+        buildingId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+        eaveHeightM: 5.69
+        totalHeightM: 8.5
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'',
+          ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture;
+          unseen elevations inferred.'
+        city: Eureka
+        county: Lincoln
+        address: 223 Dewey Ave.
+        confidence: medium
+        provisional: false
+        lon: -115.0535738
+        lat: 48.8805875
+        heightSource: overture-height
+        path: models/montana/95001062.gltf
+        bytes: 203895
+        triangles: 1356
+        photoSynthesis:
+          name: Farmers and Merchants State Bank
+          photo:
+            bays: 2
+            porch: null
+            tower: null
+            roof: flat step parapet confirm
+          evidence: Photos PDF p.1
+          textSynthesis:
+            name: Farmers and Merchants State Bank
+            stories:
+              value: 2
+              evidence: two-story brick structure with step-parapet roof
+            primaryMaterial:
+              value: common-bond red brick
+              evidence: constructed of common bond red brick
+            roofForm:
+              value: step-parapet (flat behind parapet)
+              evidence: two-story brick structure with step-parapet roof
+            style:
+              value: Western Commercial
+              evidence: common bond red brick in Western Commercial style
+            features:
+            - value: round-arched first-floor openings
+              evidence: large, round-arched brick openings across the first floor
+            - value: brick dentil course between stories
+              evidence: course of brick dentils which visually separates upper and lower stories
+            - value: brick pilasters
+              evidence: brick pilasters enframing the upper and side facades
+            - value: stained-glass transom
+              evidence: stained-glass pieces set on point fill the transom
+            - value: granite pilaster bases/steps
+              evidence: Granite blocks form the bases to pilasters
+            color:
+              value: red brick
+              evidence: common bond red brick
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/95001062.py
+          review: public/data/nrhp-enrich/manual-review/95001062-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+          nrhpRef: '95001062'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001062
+          materials:
+            ref: '95001062'
+            name: Farmers and Merchants State Bank
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/95001062.py
+            model: public/models/montana/95001062.gltf
+            bytes: 203895
+            triangles: 1356
+            eaveHeightM: 7.55
+            totalHeightM: 8.5
+            iterations: 3
+            gaps:
+            - 'FOOTPRINT MISMATCH: Overture/OSM L-polygon merges the bank (north strip 15.6m deep x 7.35m front) with the
+              abutting single-story commercial building to the south (18x11.3m); only the bank is sculpted, southern footprint
+              area left empty.'
+            - 'Heights by photo proportion against 7.35m front: dentil course 3.7m, parapet 8.5m front stepping to 7.7m rear;
+              Overture ML height 5.69m rejected (below two stories + parapet).'
+            - Inset cornice panels modeled blank (no '19 BANK 07' letter geometry); stained-glass diamonds are trim material,
+              colors not modeled.
+            - West porch stair/vestibule placement from text + p.7 is approximate; south casement position approximate.
+            review: public/data/nrhp-enrich/manual-review/95001062-REVIEW.md
+            materials:
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001062.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001062.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001062
+              cachedText: .cache-nrhp-text/95001062.txt
+              cachedPhotosPdf: .cache-nrhp-photos/95001062.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              evidenceQuotes:
+              - two-story brick structure with step-parapet roof
+              - constructed of common bond red brick in Western Commercial style
+              - large, round-arched brick openings across the first floor
+              - a course of brick dentils which visually separates upper and lower stories
+              - brick pilasters enframing the upper and side facades
+              - symmetrically organized around a central storefront spanned by a wide central arch, with two narrow flanking
+                arches which frame doorways
+              - multiple, square, stained-glass pieces set on point fill the transom
+              - Granite blocks form the bases to pilasters between these openings, and granite steps lead to the doorways
+              - large, open, projecting wooden porch across the upper story
+              - shed roof of corrugated metal
+              - small, square window opening near the center, housing a casement window
+              overtureRelease: 2026-11-18.0
+              gersId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/95001062-render1.png
+              - public/data/nrhp-enrich/manual-review/95001062-render2.png
+              - public/data/nrhp-enrich/manual-review/95001062-render2-north.png
+              - public/data/nrhp-enrich/manual-review/95001062-render3.png
+              scriptPath: pipeline/manual/95001062.py
+              githubNote: model+metadata/text only; NO images (renders local review evidence)
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+        nrhpRef: '95001062'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001062
+        materials:
+          ref: '95001062'
+          name: Farmers and Merchants State Bank
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/95001062.py
+          model: public/models/montana/95001062.gltf
+          bytes: 203895
+          triangles: 1356
+          eaveHeightM: 7.55
+          totalHeightM: 8.5
+          iterations: 3
+          gaps:
+          - 'FOOTPRINT MISMATCH: Overture/OSM L-polygon merges the bank (north strip 15.6m deep x 7.35m front) with the abutting
+            single-story commercial building to the south (18x11.3m); only the bank is sculpted, southern footprint area left
+            empty.'
+          - 'Heights by photo proportion against 7.35m front: dentil course 3.7m, parapet 8.5m front stepping to 7.7m rear;
+            Overture ML height 5.69m rejected (below two stories + parapet).'
+          - Inset cornice panels modeled blank (no '19 BANK 07' letter geometry); stained-glass diamonds are trim material,
+            colors not modeled.
+          - West porch stair/vestibule placement from text + p.7 is approximate; south casement position approximate.
+          review: public/data/nrhp-enrich/manual-review/95001062-REVIEW.md
+          materials:
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001062.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001062.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001062
+            cachedText: .cache-nrhp-text/95001062.txt
+            cachedPhotosPdf: .cache-nrhp-photos/95001062.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            evidenceQuotes:
+            - two-story brick structure with step-parapet roof
+            - constructed of common bond red brick in Western Commercial style
+            - large, round-arched brick openings across the first floor
+            - a course of brick dentils which visually separates upper and lower stories
+            - brick pilasters enframing the upper and side facades
+            - symmetrically organized around a central storefront spanned by a wide central arch, with two narrow flanking
+              arches which frame doorways
+            - multiple, square, stained-glass pieces set on point fill the transom
+            - Granite blocks form the bases to pilasters between these openings, and granite steps lead to the doorways
+            - large, open, projecting wooden porch across the upper story
+            - shed roof of corrugated metal
+            - small, square window opening near the center, housing a casement window
+            overtureRelease: 2026-11-18.0
+            gersId: 8a4f6778-d6f0-4d69-948b-69e9fba62f4c
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/95001062-render1.png
+            - public/data/nrhp-enrich/manual-review/95001062-render2.png
+            - public/data/nrhp-enrich/manual-review/95001062-render2-north.png
+            - public/data/nrhp-enrich/manual-review/95001062-render3.png
+            scriptPath: pipeline/manual/95001062.py
+            githubNote: model+metadata/text only; NO images (renders local review evidence)
+      state: montana
+      synthesis:
+        name: Farmers and Merchants State Bank
+        stories:
+          value: 2
+          evidence: two-story brick structure with step-parapet roof
+        primaryMaterial:
+          value: common-bond red brick
+          evidence: constructed of common bond red brick
+        roofForm:
+          value: step-parapet (flat behind parapet)
+          evidence: two-story brick structure with step-parapet roof
+        style:
+          value: Western Commercial
+          evidence: common bond red brick in Western Commercial style
+        features:
+        - value: round-arched first-floor openings
+          evidence: large, round-arched brick openings across the first floor
+        - value: brick dentil course between stories
+          evidence: course of brick dentils which visually separates upper and lower stories
+        - value: brick pilasters
+          evidence: brick pilasters enframing the upper and side facades
+        - value: stained-glass transom
+          evidence: stained-glass pieces set on point fill the transom
+        - value: granite pilaster bases/steps
+          evidence: Granite blocks form the bases to pilasters
+        color:
+          value: red brick
+          evidence: common bond red brick
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/95001062.py
+        review: public/data/nrhp-enrich/manual-review/95001062-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        name: Farmers and Merchants State Bank
+        photo:
+          bays: 2
+          porch: null
+          tower: null
+          roof: flat step parapet confirm
+        evidence: Photos PDF p.1
+        textSynthesis:
+          name: Farmers and Merchants State Bank
+          stories:
+            value: 2
+            evidence: two-story brick structure with step-parapet roof
+          primaryMaterial:
+            value: common-bond red brick
+            evidence: constructed of common bond red brick
+          roofForm:
+            value: step-parapet (flat behind parapet)
+            evidence: two-story brick structure with step-parapet roof
+          style:
+            value: Western Commercial
+            evidence: common bond red brick in Western Commercial style
+          features:
+          - value: round-arched first-floor openings
+            evidence: large, round-arched brick openings across the first floor
+          - value: brick dentil course between stories
+            evidence: course of brick dentils which visually separates upper and lower stories
+          - value: brick pilasters
+            evidence: brick pilasters enframing the upper and side facades
+          - value: stained-glass transom
+            evidence: stained-glass pieces set on point fill the transom
+          - value: granite pilaster bases/steps
+            evidence: Granite blocks form the bases to pilasters
+          color:
+            value: red brick
+            evidence: common bond red brick
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 203895
+        triangles: 1356
+        iterations: 3
+        gaps:
+        - 'FOOTPRINT MISMATCH: Overture/OSM L-polygon merges the bank (north strip 15.6m deep x 7.35m front) with the abutting
+          single-story commercial building to the south (18x11.3m); only the bank is sculpted, southern footprint area left
+          empty.'
+        - 'Heights by photo proportion against 7.35m front: dentil course 3.7m, parapet 8.5m front stepping to 7.7m rear;
+          Overture ML height 5.69m rejected (below two stories + parapet).'
+        - Inset cornice panels modeled blank (no '19 BANK 07' letter geometry); stained-glass diamonds are trim material,
+          colors not modeled.
+        - West porch stair/vestibule placement from text + p.7 is approximate; south casement position approximate.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001062.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001062.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001062
+          evidence:
+          - two-story brick structure with step-parapet roof
+          - constructed of common bond red brick in Western Commercial style
+          - large, round-arched brick openings across the first floor
+          - a course of brick dentils which visually separates upper and lower stories
+          - brick pilasters enframing the upper and side facades
+          - symmetrically organized around a central storefront spanned by a wide central arch, with two narrow flanking arches
+            which frame doorways
+          - multiple, square, stained-glass pieces set on point fill the transom
+          - Granite blocks form the bases to pilasters between these openings, and granite steps lead to the doorways
+          - large, open, projecting wooden porch across the upper story
+          - shed roof of corrugated metal
+          - small, square window opening near the center, housing a casement window
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/95001062.py
+  a1fef2a0-1e05-4b2c-8176-256531cfb43f:
+    gersId: a1fef2a0-1e05-4b2c-8176-256531cfb43f
+    nrhpRefs:
+    - '85003236'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/a1fef2a0-1e05-4b2c-8176-256531cfb43f.gltf
+    modelPath: models/montana/lincoln/models-by-gers/a1fef2a0-1e05-4b2c-8176-256531cfb43f.gltf
+    bytes: 135030
+    sha256: 41a3d81c843a459dd5c1afbc0954eb99be98f3c9b5f59822baefdf800dbba8a2
+    web:
+    - ref: '85003236'
+      name: Eureka Community Hall
+      city: Eureka
+      county: Lincoln
+      address: Cliff St.
+      lon: -115.05089498599995
+      lat: 48.87955603100005
+      gers: a1fef2a0-1e05-4b2c-8176-256531cfb43f
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 135030
+      triangles: 900
+      path: models/montana/lincoln/models-by-gers/a1fef2a0-1e05-4b2c-8176-256531cfb43f.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Meeting-room side wing merged in footprint; modelled as one mass with clipped-gable roof
+      - Vertical-log centre wall sections suggested by posts/banding, not individual logs
+      - Boarded windows shown as dark glass; entrance compass from longest edges, photo captions east/north/south not fully
+        reconciled with rotated footprint
+      footprintMismatch: Rotated notched footprint 26.2x30.6m followed; auditorium+stage+meeting room dims (86ft x 62ft) roughly
+        consistent.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003236.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003236.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003236
+      matchEvidence:
+      - 10.0m
+      independentReview: true
+    metadata:
+      gersId: a1fef2a0-1e05-4b2c-8176-256531cfb43f
+      nrhp:
+        ref: '85003236'
+        name: Eureka Community Hall
+        address: Cliff St.
+        city: Eureka
+        county: Lincoln
+      match:
+        evidence:
+        - 10.0m
+        distanceM: 10.0
+        road:
+        - 0.0
+        - 101
+        - julian drive
+        - 0.0
+        - false
+        sources:
+        - Microsoft ML Buildings
+        - OpenStreetMap
+        osmRecordIds:
+        - w906013900@1
+        heightM: 7.120544910430908
+        areaM2: 518
+      bestModel:
+        manual: true
+        method: manual-bespoke-sculpted from nomination text+photos viewed
+        script: pipeline/manual/85003236.py
+        iterations: 3
+        independentReview: 'render3 (independent): clipped-gable roof rebuilt with long ridge (was flat pyramid), windows
+          boarded, chimney to side wing; openings quad fix via shared builder'
+        gaps:
+        - Meeting-room side wing merged in footprint; modelled as one mass with clipped-gable roof
+        - Vertical-log centre wall sections suggested by posts/banding, not individual logs
+        - Boarded windows shown as dark glass; entrance compass from longest edges, photo captions east/north/south not fully
+          reconciled with rotated footprint
+        footprintMismatch: Rotated notched footprint 26.2x30.6m followed; auditorium+stage+meeting room dims (86ft x 62ft)
+          roughly consistent.
+      materials:
+        textUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003236.pdf
+        photosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003236.pdf
+        assetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85003236
+        evidenceQuotes:
+        - expansive, gently pitched, clipped gable roof is covered with cedar shingles
+        - center portion of the sides of the building feature rows of vertically placed logs
+        - window openings have been boarded over
+      heights:
+        eaveM: 4.3
+        totalM: 9.0
+        heightSource: Overture heightM as ridge; eave photo proportion
+      bytes: 135030
+      triangles: 900
+  a6834987-98e1-4b86-a312-c828b4a483ce:
+    gersId: a6834987-98e1-4b86-a312-c828b4a483ce
+    nrhpRefs:
+    - '100005148'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/a6834987-98e1-4b86-a312-c828b4a483ce.gltf
+    modelPath: models/montana/lincoln/models-by-gers/a6834987-98e1-4b86-a312-c828b4a483ce.gltf
+    bytes: 119615
+    sha256: ec9484e90923f22af0574cc92f3cae1b0ebc279bde8c5c8c64a3082a7d1a923f
+    web:
+    - ref: '100005148'
+      name: Heritage Museum, The
+      city: Libby
+      county: Lincoln
+      address: 34067 US 2
+      lon: -115.5432601
+      lat: 48.3721598
+      gers: a6834987-98e1-4b86-a312-c828b4a483ce
+      confidence: high
+      provisional: false
+      eave: 5.43
+      total: 13.2
+      heightSource: overture-height
+      bytes: 119615
+      triangles: 772
+      path: models/montana/lincoln/models-by-gers/a6834987-98e1-4b86-a312-c828b4a483ce.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text + nomination/front
+        photos, labeled
+      - Heights by photo proportion/person scale; Overture ML 5.43m rejected as roof-surface average for a 3-story cupola
+        building
+      - Exact entrance face within west vertex inferred from 'looking east at facade' caption; sparse window placement inferred
+        (walls mostly blank in photos)
+      - Other site buildings (cookhouse, pavilion, Swamp Creek hall) not modeled - matched building only
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005148.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005148.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005148
+        evidence:
+        - twelve-sided building features a 130-foot-diameter first floor and a 30-foot-diameter cupola
+        - hand-peeled and notched the logs
+        - View looking east at the Heritage Museum facade (nomination photo caption)
+        - unique 12-sided log building and a 3-story matching cupola
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: a6834987-98e1-4b86-a312-c828b4a483ce
+      nrhp:
+        ref: '100005148'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -115.54424999999998
+              - 48.372610000000066
+            - - -115.54386999999997
+              - 48.37199000000004
+            - - -115.54355999999996
+              - 48.37206000000003
+            - - -115.54343999999998
+              - 48.37190000000004
+            - - -115.54289999999997
+              - 48.37199000000004
+            - - -115.54296999999997
+              - 48.37227000000007
+            - - -115.54350999999997
+              - 48.37249000000003
+            - - -115.54356999999999
+              - 48.37274000000008
+            - - -115.54424999999998
+              - 48.372610000000066
+        name: Heritage Museum, The
+        resourceType: building
+        address: 34067 US 2
+        city: Libby
+        county: Lincoln
+        state: MONTANA
+        certDate: 2020-03-
+        status: Listed
+        extant: 'True'
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100005148'
+        name: Heritage Museum, The
+        nrhpRef: '100005148'
+        buildingId: a6834987-98e1-4b86-a312-c828b4a483ce
+        eaveHeightM: 5.43
+        totalHeightM: 13.2
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Libby
+        county: Lincoln
+        address: 34067 US 2
+        confidence: high
+        provisional: false
+        lon: -115.5432601
+        lat: 48.3721598
+        heightSource: overture-height
+        path: models/montana/100005148.gltf
+        bytes: 119615
+        triangles: 772
+        photoSynthesis: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100005148.py
+          review: public/data/nrhp-enrich/manual-review/100005148-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: a6834987-98e1-4b86-a312-c828b4a483ce
+          nrhpRef: '100005148'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005148
+          materials:
+            ref: '100005148'
+            name: Heritage Museum, The
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/100005148.py
+            model: public/models/montana/100005148.gltf
+            bytes: 119615
+            triangles: 772
+            eaveHeightM: 4.0
+            totalHeightM: 13.2
+            iterations: 3
+            review: public/data/nrhp-enrich/manual-review/100005148-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100005148-render1.png
+            - public/data/nrhp-enrich/manual-review/100005148-render1-sw.png
+            - public/data/nrhp-enrich/manual-review/100005148-render2.png
+            - public/data/nrhp-enrich/manual-review/100005148-render2-sw.png
+            - public/data/nrhp-enrich/manual-review/100005148-render3.png
+            - public/data/nrhp-enrich/manual-review/100005148-render3-sw.png
+            - public/data/nrhp-enrich/manual-review/100005148-photo-vs-render.png
+            gaps:
+            - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text
+              + nomination/front photos, labeled
+            - Heights by photo proportion/person scale; Overture ML 5.43m rejected as roof-surface average for a 3-story cupola
+              building
+            - Exact entrance face within west vertex inferred from 'looking east at facade' caption; sparse window placement
+              inferred (walls mostly blank in photos)
+            - Other site buildings (cookhouse, pavilion, Swamp Creek hall) not modeled - matched building only
+            materials:
+              nrhpRef: '100005148'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005148.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005148.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005148
+              textCache: .cache-nrhp-text/100005148.txt
+              photosCache: .cache-nrhp-photos/100005148.pdf
+              npsPdfStatus: not digitized - both URLs returned 1965-byte PNG placeholder on 2026-12-17; no cache files written
+              photoPagesViewed: []
+              substituteEvidence:
+                historicMontanaUrl: https://historicmt.org/items/show/3038
+                note: sign text + nomination photos hosted on Historic Montana viewed; see REVIEW.md
+              evidenceQuotes:
+              - twelve-sided building features a 130-foot-diameter first floor and a 30-foot-diameter cupola
+              - hand-peeled and notched the logs
+              - View looking east at the Heritage Museum facade (nomination photo caption)
+              - unique 12-sided log building and a 3-story matching cupola
+              overtureRelease: 2026-11-18.0
+              gersId: a6834987-98e1-4b86-a312-c828b4a483ce
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/100005148.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100005148-render1.png
+              - public/data/nrhp-enrich/manual-review/100005148-render1-sw.png
+              - public/data/nrhp-enrich/manual-review/100005148-render2.png
+              - public/data/nrhp-enrich/manual-review/100005148-render2-sw.png
+              - public/data/nrhp-enrich/manual-review/100005148-render3.png
+              - public/data/nrhp-enrich/manual-review/100005148-render3-sw.png
+              - public/data/nrhp-enrich/manual-review/100005148-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100005148-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: null
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: a6834987-98e1-4b86-a312-c828b4a483ce
+        nrhpRef: '100005148'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005148
+        materials:
+          ref: '100005148'
+          name: Heritage Museum, The
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/100005148.py
+          model: public/models/montana/100005148.gltf
+          bytes: 119615
+          triangles: 772
+          eaveHeightM: 4.0
+          totalHeightM: 13.2
+          iterations: 3
+          review: public/data/nrhp-enrich/manual-review/100005148-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100005148-render1.png
+          - public/data/nrhp-enrich/manual-review/100005148-render1-sw.png
+          - public/data/nrhp-enrich/manual-review/100005148-render2.png
+          - public/data/nrhp-enrich/manual-review/100005148-render2-sw.png
+          - public/data/nrhp-enrich/manual-review/100005148-render3.png
+          - public/data/nrhp-enrich/manual-review/100005148-render3-sw.png
+          - public/data/nrhp-enrich/manual-review/100005148-photo-vs-render.png
+          gaps:
+          - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text +
+            nomination/front photos, labeled
+          - Heights by photo proportion/person scale; Overture ML 5.43m rejected as roof-surface average for a 3-story cupola
+            building
+          - Exact entrance face within west vertex inferred from 'looking east at facade' caption; sparse window placement
+            inferred (walls mostly blank in photos)
+          - Other site buildings (cookhouse, pavilion, Swamp Creek hall) not modeled - matched building only
+          materials:
+            nrhpRef: '100005148'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005148.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005148.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005148
+            textCache: .cache-nrhp-text/100005148.txt
+            photosCache: .cache-nrhp-photos/100005148.pdf
+            npsPdfStatus: not digitized - both URLs returned 1965-byte PNG placeholder on 2026-12-17; no cache files written
+            photoPagesViewed: []
+            substituteEvidence:
+              historicMontanaUrl: https://historicmt.org/items/show/3038
+              note: sign text + nomination photos hosted on Historic Montana viewed; see REVIEW.md
+            evidenceQuotes:
+            - twelve-sided building features a 130-foot-diameter first floor and a 30-foot-diameter cupola
+            - hand-peeled and notched the logs
+            - View looking east at the Heritage Museum facade (nomination photo caption)
+            - unique 12-sided log building and a 3-story matching cupola
+            overtureRelease: 2026-11-18.0
+            gersId: a6834987-98e1-4b86-a312-c828b4a483ce
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/100005148.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100005148-render1.png
+            - public/data/nrhp-enrich/manual-review/100005148-render1-sw.png
+            - public/data/nrhp-enrich/manual-review/100005148-render2.png
+            - public/data/nrhp-enrich/manual-review/100005148-render2-sw.png
+            - public/data/nrhp-enrich/manual-review/100005148-render3.png
+            - public/data/nrhp-enrich/manual-review/100005148-render3-sw.png
+            - public/data/nrhp-enrich/manual-review/100005148-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100005148-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: null
+      state: montana
+      synthesis:
+        name: Heritage Museum, The
+        stories: null
+        primaryMaterial: null
+        roofForm: null
+        style: null
+        features: []
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/100005148.py
+        review: public/data/nrhp-enrich/manual-review/100005148-REVIEW.md
+      conflicts: []
+      photoSynthesis: null
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 119615
+        triangles: 772
+        iterations: 3
+        gaps:
+        - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text + nomination/front
+          photos, labeled
+        - Heights by photo proportion/person scale; Overture ML 5.43m rejected as roof-surface average for a 3-story cupola
+          building
+        - Exact entrance face within west vertex inferred from 'looking east at facade' caption; sparse window placement inferred
+          (walls mostly blank in photos)
+        - Other site buildings (cookhouse, pavilion, Swamp Creek hall) not modeled - matched building only
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005148.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005148.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005148
+          evidence:
+          - twelve-sided building features a 130-foot-diameter first floor and a 30-foot-diameter cupola
+          - hand-peeled and notched the logs
+          - View looking east at the Heritage Museum facade (nomination photo caption)
+          - unique 12-sided log building and a 3-story matching cupola
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/100005148.py
+  b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba:
+    gersId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+    nrhpRefs:
+    - '12000593'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba.gltf
+    modelPath: models/montana/lincoln/models-by-gers/b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba.gltf
+    bytes: 280892
+    sha256: 5fdf55344d3357496bc3b1ef12ec14461d457e1f6b60debe7ed1b1fde679286e
+    web:
+    - ref: '12000593'
+      name: Coram Hotel, The
+      city: Libby
+      county: Lincoln
+      address: 302 California Ave.
+      lon: -115.5526068
+      lat: 48.3932985
+      gers: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+      confidence: high
+      provisional: false
+      eave: 8.41
+      total: 13.2
+      heightSource: overture-height
+      bytes: 280892
+      triangles: 1888
+      path: models/montana/lincoln/models-by-gers/b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'TEXT ONLY: Photos PDF is an NPS ''Not Authorized'' placeholder (fetched 2026-12-17); no nomination photos exist in
+        cache, so colors, sign lettering and exact proportions are unverified'
+      - West 2-story + 1-story additions not modeled (outside/merged in footprint); noncontributing garage excluded
+      - Neon Libby Hotel signs modeled as plain panels without lettering
+      - Ground-floor east bay divisions approximate the enclosed original 6 bays described in text
+      footprintMismatch: 'Footprint L (east leg 14.3x24.3m, north leg 37.4x13.7m) matches the text bay counts (6 east / 9
+        north) and was used as the original building; the two west additions described in Section 7 are outside or merged
+        into this footprint and are not separately modeled, and the noncontributing 2000 garage SW is excluded. Heights: Overture
+        ML 8.41m treated as low for 3 hotel floors; eave 10.0m/ridge 13.2m estimated from story count (no photos).'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000593.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000593.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000593
+        evidence:
+        - The three story L-shaped building with two small northern additions
+        - main facade fronts California Avenue to the east, the facade facing Third Street to the north
+        - topped by a cross-hipped roof protected with wood and asphalt shingles
+        - three centered dormers; a barrel-vaulted dormer flanked by hipped dormers
+        - The east elevation contains six rectangular one-over-one double-hung windows displaying wood framing in both the
+          third and second floors
+        - nine rectangular one-over-one double-hung windows in the third story and nine rectangular window openings covered
+          with plywood
+        - far east window of each floor is an arched 9-light window
+        - metal fire escape ladder positioned immediately east of the third and second story windows
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+        ''stories'': 3.0}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+      nrhp:
+        ref: '12000593'
+        point:
+        - -115.55268330099995
+        - 48.39333588900007
+        polygon: null
+        name: Coram Hotel, The
+        resourceType: building
+        address: 302 California Ave.
+        city: Libby
+        county: Lincoln
+        state: MONTANA
+        certDate: 2012-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '12000593'
+        name: Coram Hotel, The
+        nrhpRef: '12000593'
+        buildingId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+        eaveHeightM: 8.41
+        totalHeightM: 13.2
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+          ''stories'': 3.0}. Footprint/height Overture; unseen elevations inferred.'
+        city: Libby
+        county: Lincoln
+        address: 302 California Ave.
+        confidence: high
+        provisional: false
+        lon: -115.5526068
+        lat: 48.3932985
+        heightSource: overture-height
+        path: models/montana/12000593.gltf
+        bytes: 280892
+        triangles: 1888
+        photoSynthesis:
+          evidence: render missing
+          name: Coram Hotel, The
+          photo:
+            additions: null
+            bays: null
+            disagree: null
+            notes: 'FAILURE: no render file at .cache-nrhp-photos/renders/12000593.jpg - no photo to read'
+            porch: null
+            roof: null
+            tower: null
+            usable: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/12000593.py
+          review: public/data/nrhp-enrich/manual-review/12000593-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+          nrhpRef: '12000593'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/12000593
+          materials:
+            ref: '12000593'
+            name: Coram Hotel, The
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/12000593.py
+            model: public/models/montana/12000593.gltf
+            bytes: 280892
+            triangles: 1888
+            eaveHeightM: 10.0
+            totalHeightM: 13.2
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/12000593-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/12000593-render1.png
+            - public/data/nrhp-enrich/manual-review/12000593-render2.png
+            - public/data/nrhp-enrich/manual-review/12000593-render2-east.png
+            - public/data/nrhp-enrich/manual-review/12000593-render2-sw.png
+            gaps:
+            - 'TEXT ONLY: Photos PDF is an NPS ''Not Authorized'' placeholder (fetched 2026-12-17); no nomination photos exist
+              in cache, so colors, sign lettering and exact proportions are unverified'
+            - West 2-story + 1-story additions not modeled (outside/merged in footprint); noncontributing garage excluded
+            - Neon Libby Hotel signs modeled as plain panels without lettering
+            - Ground-floor east bay divisions approximate the enclosed original 6 bays described in text
+            footprintMismatch: 'Footprint L (east leg 14.3x24.3m, north leg 37.4x13.7m) matches the text bay counts (6 east
+              / 9 north) and was used as the original building; the two west additions described in Section 7 are outside
+              or merged into this footprint and are not separately modeled, and the noncontributing 2000 garage SW is excluded.
+              Heights: Overture ML 8.41m treated as low for 3 hotel floors; eave 10.0m/ridge 13.2m estimated from story count
+              (no photos).'
+            materials:
+              nrhpRef: '12000593'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000593.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000593.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/12000593
+              textCache: .cache-nrhp-text/12000593.txt
+              photosCache: .cache-nrhp-photos/12000593.pdf
+              photoPagesViewed: []
+              captionPagesViewed: []
+              evidenceQuotes:
+              - The three story L-shaped building with two small northern additions
+              - main facade fronts California Avenue to the east, the facade facing Third Street to the north
+              - topped by a cross-hipped roof protected with wood and asphalt shingles
+              - three centered dormers; a barrel-vaulted dormer flanked by hipped dormers
+              - The east elevation contains six rectangular one-over-one double-hung windows displaying wood framing in both
+                the third and second floors
+              - nine rectangular one-over-one double-hung windows in the third story and nine rectangular window openings
+                covered with plywood
+              - far east window of each floor is an arched 9-light window
+              - metal fire escape ladder positioned immediately east of the third and second story windows
+              overtureRelease: 2026-11-18.0
+              gersId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/12000593.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/12000593-render1.png
+              - public/data/nrhp-enrich/manual-review/12000593-render2.png
+              - public/data/nrhp-enrich/manual-review/12000593-render2-east.png
+              - public/data/nrhp-enrich/manual-review/12000593-render2-sw.png
+              reviewPath: public/data/nrhp-enrich/manual-review/12000593-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+              photosNote: Photos PDF fetched 2026-12-17 is an NPS 'Not Authorized' placeholder PNG (1924 bytes); text-only
+                model.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+        nrhpRef: '12000593'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/12000593
+        materials:
+          ref: '12000593'
+          name: Coram Hotel, The
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/12000593.py
+          model: public/models/montana/12000593.gltf
+          bytes: 280892
+          triangles: 1888
+          eaveHeightM: 10.0
+          totalHeightM: 13.2
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/12000593-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/12000593-render1.png
+          - public/data/nrhp-enrich/manual-review/12000593-render2.png
+          - public/data/nrhp-enrich/manual-review/12000593-render2-east.png
+          - public/data/nrhp-enrich/manual-review/12000593-render2-sw.png
+          gaps:
+          - 'TEXT ONLY: Photos PDF is an NPS ''Not Authorized'' placeholder (fetched 2026-12-17); no nomination photos exist
+            in cache, so colors, sign lettering and exact proportions are unverified'
+          - West 2-story + 1-story additions not modeled (outside/merged in footprint); noncontributing garage excluded
+          - Neon Libby Hotel signs modeled as plain panels without lettering
+          - Ground-floor east bay divisions approximate the enclosed original 6 bays described in text
+          footprintMismatch: 'Footprint L (east leg 14.3x24.3m, north leg 37.4x13.7m) matches the text bay counts (6 east
+            / 9 north) and was used as the original building; the two west additions described in Section 7 are outside or
+            merged into this footprint and are not separately modeled, and the noncontributing 2000 garage SW is excluded.
+            Heights: Overture ML 8.41m treated as low for 3 hotel floors; eave 10.0m/ridge 13.2m estimated from story count
+            (no photos).'
+          materials:
+            nrhpRef: '12000593'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000593.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000593.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/12000593
+            textCache: .cache-nrhp-text/12000593.txt
+            photosCache: .cache-nrhp-photos/12000593.pdf
+            photoPagesViewed: []
+            captionPagesViewed: []
+            evidenceQuotes:
+            - The three story L-shaped building with two small northern additions
+            - main facade fronts California Avenue to the east, the facade facing Third Street to the north
+            - topped by a cross-hipped roof protected with wood and asphalt shingles
+            - three centered dormers; a barrel-vaulted dormer flanked by hipped dormers
+            - The east elevation contains six rectangular one-over-one double-hung windows displaying wood framing in both
+              the third and second floors
+            - nine rectangular one-over-one double-hung windows in the third story and nine rectangular window openings covered
+              with plywood
+            - far east window of each floor is an arched 9-light window
+            - metal fire escape ladder positioned immediately east of the third and second story windows
+            overtureRelease: 2026-11-18.0
+            gersId: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/12000593.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/12000593-render1.png
+            - public/data/nrhp-enrich/manual-review/12000593-render2.png
+            - public/data/nrhp-enrich/manual-review/12000593-render2-east.png
+            - public/data/nrhp-enrich/manual-review/12000593-render2-sw.png
+            reviewPath: public/data/nrhp-enrich/manual-review/12000593-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            photosNote: Photos PDF fetched 2026-12-17 is an NPS 'Not Authorized' placeholder PNG (1924 bytes); text-only model.
+      state: montana
+      synthesis:
+        name: Coram Hotel, The
+        stories:
+          value: '3'
+          evidence: The three story L-shaped building with two small northern additions
+        primaryMaterial:
+          value: asbestos-cement cladding; tongue-and-groove wood ground floor
+          evidence: entire building displays asbestos-cement cladding... first floor... clad with vertical tongue-and-groove
+            siding
+        roofForm:
+          value: cross-hipped
+          evidence: original portion... is topped by a cross-hipped roof protected with wood and asphalt shingles
+        style: null
+        features:
+        - value: barrel-vaulted dormer flanked by hipped dormers
+          evidence: three centered dormers; a barrel-vaulted dormer flanked by hipped dormers
+        - value: arched 9-light stair windows
+          evidence: far east window of each floor is an arched 9-light window
+        - value: metal fire escape ladder
+          evidence: metal fire escape ladder positioned immediately east of the third and second story windows
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/12000593.py
+        review: public/data/nrhp-enrich/manual-review/12000593-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: render missing
+        name: Coram Hotel, The
+        photo:
+          additions: null
+          bays: null
+          disagree: null
+          notes: 'FAILURE: no render file at .cache-nrhp-photos/renders/12000593.jpg - no photo to read'
+          porch: null
+          roof: null
+          tower: null
+          usable: false
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 280892
+        triangles: 1888
+        iterations: 2
+        gaps:
+        - 'TEXT ONLY: Photos PDF is an NPS ''Not Authorized'' placeholder (fetched 2026-12-17); no nomination photos exist
+          in cache, so colors, sign lettering and exact proportions are unverified'
+        - West 2-story + 1-story additions not modeled (outside/merged in footprint); noncontributing garage excluded
+        - Neon Libby Hotel signs modeled as plain panels without lettering
+        - Ground-floor east bay divisions approximate the enclosed original 6 bays described in text
+        footprintMismatch: 'Footprint L (east leg 14.3x24.3m, north leg 37.4x13.7m) matches the text bay counts (6 east /
+          9 north) and was used as the original building; the two west additions described in Section 7 are outside or merged
+          into this footprint and are not separately modeled, and the noncontributing 2000 garage SW is excluded. Heights:
+          Overture ML 8.41m treated as low for 3 hotel floors; eave 10.0m/ridge 13.2m estimated from story count (no photos).'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000593.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000593.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000593
+          evidence:
+          - The three story L-shaped building with two small northern additions
+          - main facade fronts California Avenue to the east, the facade facing Third Street to the north
+          - topped by a cross-hipped roof protected with wood and asphalt shingles
+          - three centered dormers; a barrel-vaulted dormer flanked by hipped dormers
+          - The east elevation contains six rectangular one-over-one double-hung windows displaying wood framing in both the
+            third and second floors
+          - nine rectangular one-over-one double-hung windows in the third story and nine rectangular window openings covered
+            with plywood
+          - far east window of each floor is an arched 9-light window
+          - metal fire escape ladder positioned immediately east of the third and second story windows
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/12000593.py
+  b5b558b2-3265-40ae-80fd-a2d329a1dc88:
+    gersId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+    nrhpRefs:
+    - '94001021'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    modelFile: models-by-gers/b5b558b2-3265-40ae-80fd-a2d329a1dc88.gltf
+    modelPath: models/montana/lincoln/models-by-gers/b5b558b2-3265-40ae-80fd-a2d329a1dc88.gltf
+    bytes: 128121
+    sha256: e43cbf38d5e474cb9617a905b3427922ceb6f06ef44012e1df928ca549c82cbf
+    web:
+    - ref: '94001021'
+      name: Ant Flat Ranger Station
+      city: Fortine
+      county: Lincoln
+      address: Forest Service Rd. 36, 2 mi S of Fortine, Kootenai NF
+      lon: -114.8774163
+      lat: 48.7237149
+      gers: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+      confidence: medium
+      provisional: true
+      eave: 5.0
+      total: 5.7
+      heightSource: area-default
+      bytes: 128121
+      triangles: 850
+      path: models/montana/lincoln/models-by-gers/b5b558b2-3265-40ae-80fd-a2d329a1dc88.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - 'FOOTPRINT MISMATCH: 4-building complex, matched ML footprint (8.4x16.1m, N-S ridge, provisional) is warehouse #2300
+        only; office #2216, log barn #2400 and flammable storage #2517 (all E-W ridge/small) are not in this footprint and
+        not modeled.'
+      - Heights inferred from photo proportions, no Overture height.
+      - Wall hue inferred from B/W (weathered brown-grey); west/north window placement inferred from p.19.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001021.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001021.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001021
+        evidence:
+        - office is a two story, wood frame building
+        - gambrel roof covered with wood shakes
+        - warehouse built in 1934 as a garage and shop, one and one-half story, boards and battens, gable roof covered with
+          metal
+        - Two, sliding, board and batten garage doors are located on the east elevation
+        - barn is a one and one-half story, log bearing building
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''gambrel'',
+        ''stories'': 2.0, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+      nrhp:
+        ref: '94001021'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -114.87713160799996
+              - 48.724395177000076
+            - - -114.87823376699998
+              - 48.724055606000036
+            - - -114.87744877399996
+              - 48.723321389000034
+            - - -114.87634284099994
+              - 48.72375085300007
+            - - -114.87713160799996
+              - 48.724395177000076
+        name: Ant Flat Ranger Station
+        resourceType: building
+        address: Forest Service Rd. 36, 2 mi S of Fortine, Kootenai NF
+        city: Fortine
+        county: Lincoln
+        state: MONTANA
+        certDate: 1996-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 4
+        isNationalHistoricLandmark: false
+      model:
+        slug: '94001021'
+        name: Ant Flat Ranger Station
+        nrhpRef: '94001021'
+        buildingId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+        eaveHeightM: 5.0
+        totalHeightM: 5.7
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''gambrel'',
+          ''stories'': 2.0, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        city: Fortine
+        county: Lincoln
+        address: Forest Service Rd. 36, 2 mi S of Fortine, Kootenai NF
+        confidence: medium
+        provisional: true
+        lon: -114.8774163
+        lat: 48.7237149
+        heightSource: area-default
+        path: models/montana/94001021.gltf
+        bytes: 128121
+        triangles: 850
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Ant Flat Ranger Station
+          photo:
+            additions: two large X-braced barn doors and a pedestrian door on long side; small multi-pane window in gable
+              end
+            bays: 3
+            disagree: photo shows a 1-story board-sided barn/garage outbuilding, not the 2-story gambrel-roofed office described
+              in text synthesis - do not model the office from this image
+            notes: Corner view in clearing with conifers behind; vertical board siding, weathered wood; usable for the outbuilding
+              only
+            porch: null
+            roof: side-gable roof, light-colored metal/shake covering
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/94001021.py
+          review: public/data/nrhp-enrich/manual-review/94001021-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+          nrhpRef: '94001021'
+          heightSource: area-default
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94001021
+          materials:
+            ref: '94001021'
+            name: 'Ant Flat Ranger Station (warehouse #2300)'
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/94001021.py
+            model: public/models/montana/94001021.gltf
+            bytes: 128121
+            triangles: 850
+            eaveHeightM: 3.5
+            totalHeightM: 5.7
+            heightNote: 'Manual model from nomination Section 7 + photos; footprint is warehouse #2300 only (complex mismatch
+              flagged), eave 3.5m/ridge 5.7m inferred, no Overture height.'
+            iterations: 3
+            gaps:
+            - 'FOOTPRINT MISMATCH: 4-building complex, matched ML footprint (8.4x16.1m, N-S ridge, provisional) is warehouse
+              #2300 only; office #2216, log barn #2400 and flammable storage #2517 (all E-W ridge/small) are not in this footprint
+              and not modeled.'
+            - Heights inferred from photo proportions, no Overture height.
+            - Wall hue inferred from B/W (weathered brown-grey); west/north window placement inferred from p.19.
+            materials:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94001021
+              textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001021.pdf
+              photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001021.pdf
+              textCache: .cache-nrhp-text/94001021.txt (Section 7 read; cache-first, no NPS fetch this session)
+              photosCache: .cache-nrhp-photos/94001021.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              - 10
+              - 11
+              - 12
+              - 13
+              - 14
+              - 15
+              - 16
+              - 17
+              - 18
+              - 19
+              - 20
+              photoPagesZoomed:
+              - 1
+              - 3
+              - 7
+              - 11
+              - 17
+              - 19
+              evidenceQuotes:
+              - office is a two story, wood frame building
+              - gambrel roof covered with wood shakes
+              - warehouse built in 1934 as a garage and shop, one and one-half story, boards and battens, gable roof covered
+                with metal
+              - Two, sliding, board and batten garage doors are located on the east elevation
+              - barn is a one and one-half story, log bearing building
+              overtureRelease: 2026-11-18.0
+              gersId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+              review: public/data/nrhp-enrich/manual-review/94001021-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/94001021-render1.png
+              - public/data/nrhp-enrich/manual-review/94001021-render1-nw.png
+              - public/data/nrhp-enrich/manual-review/94001021-render2.png
+              script: pipeline/manual/94001021.py
+            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
+              loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
+              GitHub later model+metadata/text only, no images.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+        nrhpRef: '94001021'
+        heightSource: area-default
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94001021
+        materials:
+          ref: '94001021'
+          name: 'Ant Flat Ranger Station (warehouse #2300)'
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/94001021.py
+          model: public/models/montana/94001021.gltf
+          bytes: 128121
+          triangles: 850
+          eaveHeightM: 3.5
+          totalHeightM: 5.7
+          heightNote: 'Manual model from nomination Section 7 + photos; footprint is warehouse #2300 only (complex mismatch
+            flagged), eave 3.5m/ridge 5.7m inferred, no Overture height.'
+          iterations: 3
+          gaps:
+          - 'FOOTPRINT MISMATCH: 4-building complex, matched ML footprint (8.4x16.1m, N-S ridge, provisional) is warehouse
+            #2300 only; office #2216, log barn #2400 and flammable storage #2517 (all E-W ridge/small) are not in this footprint
+            and not modeled.'
+          - Heights inferred from photo proportions, no Overture height.
+          - Wall hue inferred from B/W (weathered brown-grey); west/north window placement inferred from p.19.
+          materials:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94001021
+            textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001021.pdf
+            photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001021.pdf
+            textCache: .cache-nrhp-text/94001021.txt (Section 7 read; cache-first, no NPS fetch this session)
+            photosCache: .cache-nrhp-photos/94001021.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            - 9
+            - 10
+            - 11
+            - 12
+            - 13
+            - 14
+            - 15
+            - 16
+            - 17
+            - 18
+            - 19
+            - 20
+            photoPagesZoomed:
+            - 1
+            - 3
+            - 7
+            - 11
+            - 17
+            - 19
+            evidenceQuotes:
+            - office is a two story, wood frame building
+            - gambrel roof covered with wood shakes
+            - warehouse built in 1934 as a garage and shop, one and one-half story, boards and battens, gable roof covered
+              with metal
+            - Two, sliding, board and batten garage doors are located on the east elevation
+            - barn is a one and one-half story, log bearing building
+            overtureRelease: 2026-11-18.0
+            gersId: b5b558b2-3265-40ae-80fd-a2d329a1dc88
+            review: public/data/nrhp-enrich/manual-review/94001021-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/94001021-render1.png
+            - public/data/nrhp-enrich/manual-review/94001021-render1-nw.png
+            - public/data/nrhp-enrich/manual-review/94001021-render2.png
+            script: pipeline/manual/94001021.py
+          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
+            loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
+            GitHub later model+metadata/text only, no images.
+      state: montana
+      synthesis:
+        name: Ant Flat Ranger Station
+        stories:
+          value: 2
+          evidence: office is a two story, wood frame building
+        primaryMaterial:
+          value: wood frame droplap siding
+          evidence: wood frame; exterior walls covered with droplap siding
+        roofForm:
+          value: gambrel
+          evidence: gambrel roof covered with wood shakes
+        style: null
+        features:
+        - value: gable entry porch
+          evidence: open, gable roof entry porch
+        - value: rear shed porch
+          evidence: open porch with shed roof on rear
+        - value: exposed rafter ends
+          evidence: gambrel roof features exposed rafter ends
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/94001021.py
+        review: public/data/nrhp-enrich/manual-review/94001021-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Ant Flat Ranger Station
+        photo:
+          additions: two large X-braced barn doors and a pedestrian door on long side; small multi-pane window in gable end
+          bays: 3
+          disagree: photo shows a 1-story board-sided barn/garage outbuilding, not the 2-story gambrel-roofed office described
+            in text synthesis - do not model the office from this image
+          notes: Corner view in clearing with conifers behind; vertical board siding, weathered wood; usable for the outbuilding
+            only
+          porch: null
+          roof: side-gable roof, light-colored metal/shake covering
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 128121
+        triangles: 850
+        iterations: 3
+        gaps:
+        - 'FOOTPRINT MISMATCH: 4-building complex, matched ML footprint (8.4x16.1m, N-S ridge, provisional) is warehouse #2300
+          only; office #2216, log barn #2400 and flammable storage #2517 (all E-W ridge/small) are not in this footprint and
+          not modeled.'
+        - Heights inferred from photo proportions, no Overture height.
+        - Wall hue inferred from B/W (weathered brown-grey); west/north window placement inferred from p.19.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001021.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001021.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001021
+          evidence:
+          - office is a two story, wood frame building
+          - gambrel roof covered with wood shakes
+          - warehouse built in 1934 as a garage and shop, one and one-half story, boards and battens, gable roof covered with
+            metal
+          - Two, sliding, board and batten garage doors are located on the east elevation
+          - barn is a one and one-half story, log bearing building
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/94001021.py

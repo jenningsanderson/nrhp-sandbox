@@ -1,0 +1,779 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Daniels
+countySlug: daniels
+counts:
+  entries: 2
+  finished: 2
+  held: 0
+  queued: 0
+  publishableRefs: 2
+models:
+  06fbd80c-76b6-4e78-a6da-a09af08095a3:
+    gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+    nrhpRefs:
+    - '95000535'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Daniels
+    countySlug: daniels
+    alsoInCounties: []
+    modelFile: models-by-gers/06fbd80c-76b6-4e78-a6da-a09af08095a3.gltf
+    modelPath: models/montana/daniels/models-by-gers/06fbd80c-76b6-4e78-a6da-a09af08095a3.gltf
+    bytes: 158250
+    sha256: 2efd3e9c34e8579946df51cf7fc7c06b9dd2c35bc9c7191bd232db3ae1001d5c
+    web:
+    - ref: '95000535'
+      name: Daniels County Courthouse
+      city: Scobey
+      county: Daniels
+      address: 213 Main St.
+      lon: -105.4206116
+      lat: 48.7908475
+      gers: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+      confidence: medium
+      provisional: false
+      eave: 5.88
+      total: 9.4
+      heightSource: overture-height
+      bytes: 158250
+      triangles: 1034
+      path: models/montana/daniels/models-by-gers/06fbd80c-76b6-4e78-a6da-a09af08095a3.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Porch sign-panel lettering omitted (blank panels)
+      - North-half stucco vs south clapboard not differentiated by material (single wall material)
+      - Interior/floor-plan detail not modelled
+      - Heights by photo proportion; Overture ML 5.88m rejected
+      footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
+        in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
+        of polygon left empty.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000535.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000535.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
+        evidence:
+        - two and a half story, wooden frame building
+        - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed and two
+          stories
+        - building presents a clapboard false front to the street
+        - full width, open, two-story porch with square wooden columns
+        - original pair of windows, once centered in the false front, and now offset in the south portion
+        - primary entrance set off-center to the north
+        - large, square window openings divided vertically into two panes, with transoms across the top
+        - north addition is finished with stucco. The roofline steps down toward the rear
+        - rear door with wooden fire stairs opens on the second story
+        - gabled vault appendage was tacked on at the rear, southwest corner
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''flat'',
+        ''stories'': 2.5, ''feature:porch'': True, ''photoBays'': 5}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+      nrhp:
+        ref: '95000535'
+        point:
+        - -105.42055856999997
+        - 48.79076579400004
+        polygon: null
+        name: Daniels County Courthouse
+        resourceType: building
+        address: 213 Main St.
+        city: Scobey
+        county: Daniels
+        state: MONTANA
+        certDate: 1995-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '95000535'
+        name: Daniels County Courthouse
+        nrhpRef: '95000535'
+        buildingId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+        eaveHeightM: 5.88
+        totalHeightM: 9.4
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''flat'',
+          ''stories'': 2.5, ''feature:porch'': True, ''photoBays'': 5}. Footprint/height Overture; unseen elevations inferred.'
+        city: Scobey
+        county: Daniels
+        address: 213 Main St.
+        confidence: medium
+        provisional: false
+        lon: -105.4206116
+        lat: 48.7908475
+        heightSource: overture-height
+        path: models/montana/95000535.gltf
+        bytes: 158250
+        triangles: 1034
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Daniels County Courthouse
+          photo:
+            additions: clapboard false front rising above porch roof with paired attic windows; side elevation shows gabled
+              main mass
+            bays: 5
+            disagree: null
+            notes: Corner view dated 4 5 '94 in image; DANIELS COUNTY COURT HOUSE lettering on porch frieze, Western false-front
+              form confirms text; flat-roofed north half not distinguishable in this view
+            porch: full-width two-story porch on square posts, hipped/shed porch roof
+            roof: gable roof on main mass behind false front, visible on side elevation
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/95000535.py
+          review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+          nrhpRef: '95000535'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
+          materials:
+            ref: '95000535'
+            name: Daniels County Courthouse
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/95000535.py
+            model: public/models/montana/95000535.gltf
+            bytes: 158250
+            triangles: 1034
+            eaveHeightM: 6.4
+            totalHeightM: 9.4
+            iterations: 3
+            review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/95000535-render1.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
+            gaps:
+            - Porch sign-panel lettering omitted (blank panels)
+            - North-half stucco vs south clapboard not differentiated by material (single wall material)
+            - Interior/floor-plan detail not modelled
+            - Heights by photo proportion; Overture ML 5.88m rejected
+            materials:
+              nrhpRef: '95000535'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000535.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000535.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
+              textCache: .cache-nrhp-text/95000535.txt
+              photosCache: .cache-nrhp-photos/95000535.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - two and a half story, wooden frame building
+              - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed
+                and two stories
+              - building presents a clapboard false front to the street
+              - full width, open, two-story porch with square wooden columns
+              - original pair of windows, once centered in the false front, and now offset in the south portion
+              - primary entrance set off-center to the north
+              - large, square window openings divided vertically into two panes, with transoms across the top
+              - north addition is finished with stucco. The roofline steps down toward the rear
+              - rear door with wooden fire stairs opens on the second story
+              - gabled vault appendage was tacked on at the rear, southwest corner
+              overtureRelease: 2026-11-18.0
+              gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/95000535.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/95000535-render1.png
+              - public/data/nrhp-enrich/manual-review/95000535-render2.png
+              - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
+              in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
+              of polygon left empty.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+        nrhpRef: '95000535'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
+        materials:
+          ref: '95000535'
+          name: Daniels County Courthouse
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/95000535.py
+          model: public/models/montana/95000535.gltf
+          bytes: 158250
+          triangles: 1034
+          eaveHeightM: 6.4
+          totalHeightM: 9.4
+          iterations: 3
+          review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/95000535-render1.png
+          - public/data/nrhp-enrich/manual-review/95000535-render2.png
+          - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
+          gaps:
+          - Porch sign-panel lettering omitted (blank panels)
+          - North-half stucco vs south clapboard not differentiated by material (single wall material)
+          - Interior/floor-plan detail not modelled
+          - Heights by photo proportion; Overture ML 5.88m rejected
+          materials:
+            nrhpRef: '95000535'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000535.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000535.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
+            textCache: .cache-nrhp-text/95000535.txt
+            photosCache: .cache-nrhp-photos/95000535.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - two and a half story, wooden frame building
+            - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed and
+              two stories
+            - building presents a clapboard false front to the street
+            - full width, open, two-story porch with square wooden columns
+            - original pair of windows, once centered in the false front, and now offset in the south portion
+            - primary entrance set off-center to the north
+            - large, square window openings divided vertically into two panes, with transoms across the top
+            - north addition is finished with stucco. The roofline steps down toward the rear
+            - rear door with wooden fire stairs opens on the second story
+            - gabled vault appendage was tacked on at the rear, southwest corner
+            overtureRelease: 2026-11-18.0
+            gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/95000535.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/95000535-render1.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
+            in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
+            of polygon left empty.'
+      state: montana
+      synthesis:
+        name: Daniels County Courthouse
+        stories:
+          value: 2.5 south half; 2 north half
+          evidence: two and a half story, wooden frame building... north half is flat roofed and two stories
+        primaryMaterial:
+          value: wood frame, clapboard; stucco north addition
+          evidence: wooden frame building... Clapboard sided... north addition is finished with stucco
+        roofForm:
+          value: gable south half, flat north half
+          evidence: long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed
+        style:
+          value: Western False Front frame
+          evidence: surviving example of the Western False Front frame architecture
+        features:
+        - value: clapboard false front / false parapet
+          evidence: building presents a clapboard false front to the street... false wooden parapet finished the facade
+        - value: full-width two-story porch, square columns
+          evidence: full width, open, two-story porch with square wooden columns
+        - value: wooden fire stairs at rear
+          evidence: rear door with wooden fire stairs opens on the second story
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/95000535.py
+        review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Daniels County Courthouse
+        photo:
+          additions: clapboard false front rising above porch roof with paired attic windows; side elevation shows gabled
+            main mass
+          bays: 5
+          disagree: null
+          notes: Corner view dated 4 5 '94 in image; DANIELS COUNTY COURT HOUSE lettering on porch frieze, Western false-front
+            form confirms text; flat-roofed north half not distinguishable in this view
+          porch: full-width two-story porch on square posts, hipped/shed porch roof
+          roof: gable roof on main mass behind false front, visible on side elevation
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 158250
+        triangles: 1034
+        iterations: 3
+        gaps:
+        - Porch sign-panel lettering omitted (blank panels)
+        - North-half stucco vs south clapboard not differentiated by material (single wall material)
+        - Interior/floor-plan detail not modelled
+        - Heights by photo proportion; Overture ML 5.88m rejected
+        footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
+          in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
+          of polygon left empty.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000535.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000535.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
+          evidence:
+          - two and a half story, wooden frame building
+          - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed and
+            two stories
+          - building presents a clapboard false front to the street
+          - full width, open, two-story porch with square wooden columns
+          - original pair of windows, once centered in the false front, and now offset in the south portion
+          - primary entrance set off-center to the north
+          - large, square window openings divided vertically into two panes, with transoms across the top
+          - north addition is finished with stucco. The roofline steps down toward the rear
+          - rear door with wooden fire stairs opens on the second story
+          - gabled vault appendage was tacked on at the rear, southwest corner
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/95000535.py
+  9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5:
+    gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+    nrhpRefs:
+    - '97000503'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Daniels
+    countySlug: daniels
+    alsoInCounties: []
+    modelFile: models-by-gers/9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5.gltf
+    modelPath: models/montana/daniels/models-by-gers/9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5.gltf
+    bytes: 154772
+    sha256: cc740f97713c46e07711252a2ccdc604c80c872ef85d345ee646fe69539dd343
+    web:
+    - ref: '97000503'
+      name: Daniels, Mansfield A., House
+      city: Scobey
+      county: Daniels
+      address: Approximately 2 mi. W of MT 13 and 2 mi. SW of Scobey
+      lon: -105.4650081
+      lat: 48.7730938
+      gers: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+      confidence: medium
+      provisional: false
+      eave: 4.31
+      total: 10.6
+      heightSource: overture-height
+      bytes: 154772
+      triangles: 1012
+      path: models/montana/daniels/models-by-gers/9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
+        within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
+      - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown, B/W photos);
+        dark shingled gables from photos.
+      - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
+        pattern, labeled.'
+      - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed shed
+        porch.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000503.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
+        evidence:
+        - Daniels Residence is a 2.5 story Craftsman style home of frame construction
+        - square main block with a cross gabled roof, and a projecting rear wing
+        - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
+        - stands on a coursed stone foundation
+        - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
+          and the main gable
+        - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto a balcony
+        - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+        - shingled upper gable rounded in to frame a recessed, small, multi-light window
+        - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front by
+          a turned spindle railing
+        - first floor doorway was framed by sidelights
+        - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced on
+          the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
+        - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+        - small pedimented gabled dormer projects above the porch and houses a pair of windows
+        - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in the upper
+          gable end remains
+        photoPages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''roofForm'': ''pitched'',
+        ''stories'': 2.5, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+      nrhp:
+        ref: '97000503'
+        point:
+        - -105.46464529899998
+        - 48.77314427700003
+        polygon: null
+        name: Daniels, Mansfield A., House
+        resourceType: building
+        address: Approximately 2 mi. W of MT 13 and 2 mi. SW of Scobey
+        city: Scobey
+        county: Daniels
+        state: MONTANA
+        certDate: 1997-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '97000503'
+        name: Daniels, Mansfield A., House
+        nrhpRef: '97000503'
+        buildingId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+        eaveHeightM: 4.31
+        totalHeightM: 10.6
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''roofForm'': ''pitched'',
+          ''stories'': 2.5, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
+        city: Scobey
+        county: Daniels
+        address: Approximately 2 mi. W of MT 13 and 2 mi. SW of Scobey
+        confidence: medium
+        provisional: false
+        lon: -105.4650081
+        lat: 48.7730938
+        heightSource: overture-height
+        path: models/montana/97000503.gltf
+        bytes: 154772
+        triangles: 1012
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Daniels, Mansfield A., House
+          photo:
+            additions: projecting rear/side wing at right with lower gable
+            bays: null
+            disagree: photo appears to show rear/side elevations, not principal front described in text; battered columns/balcony
+              not verifiable
+            notes: Heavily obscured by two large shrubs; dark-shingled upper gable walls over light lap siding; usable for
+              massing/roof only
+            porch: porch visible only at far left edge, partially obscured; front balcony not visible
+            roof: steep cross-gabled roof confirmed, dark shingles, brick chimney at ridge
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/97000503.py
+          review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 2.5
+          impliedHeightM: 8.0
+          eaveHeightM: 4.31
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+          nrhpRef: '97000503'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
+          materials:
+            ref: '97000503'
+            name: Mansfield A. Daniels House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/97000503.py
+            model: public/models/montana/97000503.gltf
+            bytes: 154772
+            triangles: 1012
+            eaveHeightM: 6.1
+            totalHeightM: 10.6
+            heightNote: Manual model from nomination Section 7 + photos pp.1,3,5,7; ML footprint rotated NE-SW ~23.5x10m (front
+              NE end), ML height 4.31m rejected for 2.5 stories, eave 6.1m/ridge 9.7m/chimney 10.6m inferred from photo proportions.
+            iterations: 2
+            gaps:
+            - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
+              within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
+            - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown,
+              B/W photos); dark shingled gables from photos.
+            - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
+              pattern, labeled.'
+            - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed
+              shed porch.
+            materials:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
+              textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
+              photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000503.pdf
+              textCache: .cache-nrhp-text/97000503.txt (Section 7 read; cache-first, no NPS fetch)
+              photosCache: .cache-nrhp-photos/97000503.pdf
+              photoPagesViewed:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              - 10
+              photoPagesZoomed:
+              - 1
+              - 3
+              - 5
+              - 7
+              evidenceQuotes:
+              - Daniels Residence is a 2.5 story Craftsman style home of frame construction
+              - square main block with a cross gabled roof, and a projecting rear wing
+              - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
+              - stands on a coursed stone foundation
+              - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
+                and the main gable
+              - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto
+                a balcony
+              - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+              - shingled upper gable rounded in to frame a recessed, small, multi-light window
+              - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front
+                by a turned spindle railing
+              - first floor doorway was framed by sidelights
+              - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced
+                on the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
+              - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+              - small pedimented gabled dormer projects above the porch and houses a pair of windows
+              - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in
+                the upper gable end remains
+              gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+              review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/97000503-render1.png
+              - public/data/nrhp-enrich/manual-review/97000503-render2.png
+              - public/data/nrhp-enrich/manual-review/97000503-render2-south.png
+              script: pipeline/manual/97000503.py
+            provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS
+              roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+        nrhpRef: '97000503'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
+        materials:
+          ref: '97000503'
+          name: Mansfield A. Daniels House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/97000503.py
+          model: public/models/montana/97000503.gltf
+          bytes: 154772
+          triangles: 1012
+          eaveHeightM: 6.1
+          totalHeightM: 10.6
+          heightNote: Manual model from nomination Section 7 + photos pp.1,3,5,7; ML footprint rotated NE-SW ~23.5x10m (front
+            NE end), ML height 4.31m rejected for 2.5 stories, eave 6.1m/ridge 9.7m/chimney 10.6m inferred from photo proportions.
+          iterations: 2
+          gaps:
+          - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
+            within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
+          - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown, B/W
+            photos); dark shingled gables from photos.
+          - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
+            pattern, labeled.'
+          - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed
+            shed porch.
+          materials:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
+            textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
+            photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000503.pdf
+            textCache: .cache-nrhp-text/97000503.txt (Section 7 read; cache-first, no NPS fetch)
+            photosCache: .cache-nrhp-photos/97000503.pdf
+            photoPagesViewed:
+            - 1
+            - 2
+            - 3
+            - 4
+            - 5
+            - 6
+            - 7
+            - 8
+            - 9
+            - 10
+            photoPagesZoomed:
+            - 1
+            - 3
+            - 5
+            - 7
+            evidenceQuotes:
+            - Daniels Residence is a 2.5 story Craftsman style home of frame construction
+            - square main block with a cross gabled roof, and a projecting rear wing
+            - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
+            - stands on a coursed stone foundation
+            - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
+              and the main gable
+            - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto a
+              balcony
+            - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+            - shingled upper gable rounded in to frame a recessed, small, multi-light window
+            - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front
+              by a turned spindle railing
+            - first floor doorway was framed by sidelights
+            - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced
+              on the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
+            - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+            - small pedimented gabled dormer projects above the porch and houses a pair of windows
+            - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in the
+              upper gable end remains
+            gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+            review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/97000503-render1.png
+            - public/data/nrhp-enrich/manual-review/97000503-render2.png
+            - public/data/nrhp-enrich/manual-review/97000503-render2-south.png
+            script: pipeline/manual/97000503.py
+          provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS
+            roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push.
+      state: montana
+      synthesis:
+        name: Daniels, Mansfield A., House
+        stories:
+          value: '2.5'
+          evidence: Daniels Residence is a 2½ story Craftsman style home of frame construction
+        primaryMaterial:
+          value: frame, narrow lap siding; shingled front gable
+          evidence: frame construction... clad with narrow gauge lap siding; wooden shingling trimmed the front gable
+        roofForm:
+          value: cross-gabled
+          evidence: square main block with a cross gabled roof, and a projecting rear wing
+        style:
+          value: Craftsman
+          evidence: 2½ story Craftsman style home
+        features:
+        - value: projecting porches, second-floor balcony
+          evidence: main entrance... above it a second floor doorway opens onto a balcony
+        - value: battered square porch columns
+          evidence: porches are supported by gently battered square columns, with bases and caps
+        - value: turned spindle balcony railing
+          evidence: balcony is enclosed at front by a turned spindle railing
+        - value: leaded diamond transoms
+          evidence: second story were accented with leaded diamond transoms
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/97000503.py
+        review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 2.5
+        impliedHeightM: 8.0
+        eaveHeightM: 4.31
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Daniels, Mansfield A., House
+        photo:
+          additions: projecting rear/side wing at right with lower gable
+          bays: null
+          disagree: photo appears to show rear/side elevations, not principal front described in text; battered columns/balcony
+            not verifiable
+          notes: Heavily obscured by two large shrubs; dark-shingled upper gable walls over light lap siding; usable for massing/roof
+            only
+          porch: porch visible only at far left edge, partially obscured; front balcony not visible
+          roof: steep cross-gabled roof confirmed, dark shingles, brick chimney at ridge
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 154772
+        triangles: 1012
+        iterations: 2
+        gaps:
+        - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
+          within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
+        - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown, B/W
+          photos); dark shingled gables from photos.
+        - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
+          pattern, labeled.'
+        - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed
+          shed porch.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000503.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
+          evidence:
+          - Daniels Residence is a 2.5 story Craftsman style home of frame construction
+          - square main block with a cross gabled roof, and a projecting rear wing
+          - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
+          - stands on a coursed stone foundation
+          - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
+            and the main gable
+          - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto a balcony
+          - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+          - shingled upper gable rounded in to frame a recessed, small, multi-light window
+          - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front
+            by a turned spindle railing
+          - first floor doorway was framed by sidelights
+          - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced
+            on the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
+          - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+          - small pedimented gabled dormer projects above the porch and houses a pair of windows
+          - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in the
+            upper gable end remains
+          photoPages:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/97000503.py

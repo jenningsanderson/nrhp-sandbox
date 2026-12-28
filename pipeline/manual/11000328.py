@@ -1,0 +1,19 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B,record
+from _t10_helpers import *
+from _oregon_finish import finish
+REF='11000328'; AZ=181
+# Bespoke manual sculpt tranche10 — evidence read/viewed below; form/features chosen for this building only.
+# Springfield Motors 1949 Streamline Moderne 1st L-plan,bowed showroom roof flat service roof,curved SW corner glass storefront,stucco/CMU,neon sign above curved glass,embedded photos showroom curved glass
+b=B(REF,wall=(0.86, 0.84, 0.78),roof=(0.5, 0.5, 0.48),trim=(0.93, 0.9, 0.84),accent=(0.25, 0.28, 0.3))
+EAVE=4.4; TOTAL=5.0; FRONT=front_edge(b,AZ)
+b.walls(EAVE,mat='wall')
+band(b,0,0.55,'stone',0.10)
+flat_roof2(b,EAVE)
+openings(b,FRONT,1,EAVE,spacing=3.0,w=1.05,arch=False,storefront=True,win_h=2.4)
+band(b,3.85,4.6,'accent',0.18)
+# Independent review (separate agent, did not sculpt): curved-corner glass emphasized: taller storefront glass band + sign band
+band(b,0.3,3.4,'glass',0.1)
+finish(b,EAVE,TOTAL,['Springfield Motors 1949 Streamline Moderne 1st L-plan,bowed showroom roof flat service roof,curved SW corner glass storefront,stucco/CMU,neon sign above curved glass,embedded photos showroom curved glass','Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 181'],['Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred', 'Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=False,held_reason=None,mismatch=None,az=(205-AZ)%360,height_note='Eave/total from nomination stories/form checked vs Overture height; see evidence')

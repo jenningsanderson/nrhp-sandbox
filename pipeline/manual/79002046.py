@@ -1,0 +1,27 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B,record
+from _t10_helpers import *
+from _oregon_finish import finish
+REF='79002046'; AZ=270
+# Bespoke manual sculpt tranche12 — nomination Section 7 read + photos viewed (substitute labelled where not digitized); form/features chosen for this building only.
+# 8st L-plan reinforced concrete Gothic-decorated hotel,tripartite upper openings,strip pilasters to coronet parapet,retail ground floor,photo W/S
+b=B(REF,wall=(0.62, 0.62, 0.6),roof=(0.32, 0.28, 0.24),trim=(0.93, 0.9, 0.84),accent=(0.25, 0.28, 0.3))
+EAVE=25.3; TOTAL=26.2; FRONT=front_edge(b,AZ)
+_cands=[]
+for _i,(_a,_c) in enumerate(b.edges()):
+ _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
+ if _d<60: _cands.append((_L,_i))
+if _cands: FRONT=max(_cands)[1]
+b.walls(EAVE,mat='wall')
+flat_roof2(b,EAVE)
+openings(b,FRONT,8,EAVE,spacing=3.6,w=1.6,arch=False,storefront=True,win_h=1.5)
+band(b,3.4,3.8,'trim',0.12)
+crests(b,FRONT,EAVE,8)
+# Independent review (separate agent, did not sculpt): held confirmed (solid footprint fills L courtyard); coronet parapet crests enlarged and mezzanine Tudor-arch band added per W/S photo/Sec7
+crests(b,FRONT,EAVE,14)
+panels(b,FRONT,8,3.6,5.0,w=1.4,arch=True)
+band(b,21.5,22.0,'trim',0.14)
+# Iteration2 fixes vs render1/photo: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, landmark feature raised/enlarged
+finish(b,EAVE,TOTAL,['8st L-plan reinforced concrete Gothic-decorated hotel,tripartite upper openings,strip pilasters to coronet parapet,retail ground floor,photo W/S','Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270'],['Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred','Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=True,held_reason='HELD footprint solid 34x39m rectangle fills L-plan courtyard/notch; 8st solid block misrepresents L massing',mismatch='HELD footprint solid 34x39m rectangle fills L-plan courtyard/notch; 8st solid block misrepresents L massing',az=(AZ-100)%360,height_note='Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence')

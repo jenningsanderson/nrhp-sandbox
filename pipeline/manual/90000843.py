@@ -1,0 +1,21 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B,record
+from _t10_helpers import *
+from _oregon_finish import finish
+REF='90000843'; AZ=92
+# Bespoke manual sculpt tranche10 — evidence read/viewed below; form/features chosen for this building only.
+# Astoria Elks 1923 Renaissance Revival square 3st concrete variegated brick veneer pilasters terra-cotta/crimped iron,E elevation 6 bays plate glass storefronts,entry terra-cotta BPOE emblem arch,upper paired windows diamond spandrels cornice parapet crest,photo E+corner elevations
+b=B(REF,wall=(0.58, 0.42, 0.36),roof=(0.4, 0.38, 0.35),trim=(0.93, 0.9, 0.84),accent=(0.25, 0.28, 0.3))
+EAVE=13.5; TOTAL=14.4; FRONT=front_edge(b,AZ)
+b.walls(EAVE,mat='wall')
+band(b,0,0.55,'stone',0.10)
+flat_roof2(b,EAVE)
+openings(b,FRONT,3,EAVE,spacing=4.4,w=1.05,arch=False,storefront=True,win_h=2.0)
+band(b,4.6,5.15,'trim',0.16)
+band(b,12.7,13.55,'trim',0.2)
+crests(b,FRONT,14.25,3)
+# Independent review (separate agent, did not sculpt): terra-cotta band/cornice and entry crest strengthened per E elevation Sec7
+band(b,13.5,14.1,'trim',0.24)
+finish(b,EAVE,TOTAL,['Astoria Elks 1923 Renaissance Revival square 3st concrete variegated brick veneer pilasters terra-cotta/crimped iron,E elevation 6 bays plate glass storefronts,entry terra-cotta BPOE emblem arch,upper paired windows diamond spandrels cornice parapet crest,photo E+corner elevations','Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 92'],['Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred', 'Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=False,held_reason=None,mismatch=None,az=(205-AZ)%360,height_note='Eave/total from nomination stories/form checked vs Overture height; see evidence')

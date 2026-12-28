@@ -1,0 +1,131 @@
+schema: nrhp-county-index/v1
+state: montana
+county: McCone
+countySlug: mccone
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  0b4a0523-d035-438d-94fb-a34514cd604f:
+    gersId: 0b4a0523-d035-438d-94fb-a34514cd604f
+    nrhpRefs:
+    - '80004592'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: McCone
+    countySlug: mccone
+    alsoInCounties: []
+    modelFile: models-by-gers/0b4a0523-d035-438d-94fb-a34514cd604f.gltf
+    modelPath: models/montana/mccone/models-by-gers/0b4a0523-d035-438d-94fb-a34514cd604f.gltf
+    bytes: 101543
+    sha256: 8414004d13871667c652ccabf6bedd0ae30143d1bd7c1f3d35dab3c5a2ce0bf3
+    web:
+    - ref: '80004592'
+      name: Gladstone Hotel
+      city: Circle
+      county: McCone
+      address: 101 Main St.
+      lon: -105.58652107899997
+      lat: 47.416804298000045
+      gers: 0b4a0523-d035-438d-94fb-a34514cd604f
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 7.25
+      total: 8.2
+      bytes: 101543
+      triangles: 662
+      path: models/montana/mccone/models-by-gers/0b4a0523-d035-438d-94fb-a34514cd604f.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not reconciled)
+      - HOTEL sign/lettering not modeled
+      - South front altered panels simplified
+      footprintMismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon merges main+addition
+        (no step); composed within envelope, address/road evidence supports match
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004592.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004592.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004592
+      matchEvidence:
+      - 18.8m
+      - road match main street
+      - address number 100~101
+      independentReview: true
+    metadata:
+      gersId: 0b4a0523-d035-438d-94fb-a34514cd604f
+      held: false
+      heldReason: null
+      nrhp:
+        ref: '80004592'
+        name: Gladstone Hotel
+        city: Circle
+        county: McCone
+        address: 101 Main St.
+        contributingBuildings: 1
+      model:
+        slug: '80004592'
+        name: Gladstone Hotel
+        nrhpRef: '80004592'
+        buildingId: 0b4a0523-d035-438d-94fb-a34514cd604f
+        eaveHeightM: 7.25
+        totalHeightM: 8.2
+        bytes: 101543
+        triangles: 662
+        path: models/montana/by-gers/0b4a0523-d035-438d-94fb-a34514cd604f/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/80004592.py
+          review: pipeline/manual-review/80004592-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004592.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004592.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80004592
+        materials:
+        - clapboard siding
+        - flat roof
+        - concrete block addition
+        match:
+          tier: B
+          distanceM: 18.8
+          areaM2: 326
+          heightM: 3.0100929737091064
+          evidence:
+          - 18.8m
+          - road match main street
+          - address number 100~101
+        evidence:
+        - 'Text: 1915 2-story clapboard 50x65ft, flat roof 2ft parapet, cornice W/S, NE chimney, window counts W5/S2dbl+1/E6
+          upper, display windows SW, 1948 concrete-block 1-story addition'
+        - 'Photos viewed: dark clapboard main, light cornice/parapet, ground awnings, light block addition north, SW corner
+          sign'
+        gaps:
+        - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not
+          reconciled)
+        - HOTEL sign/lettering not modeled
+        - South front altered panels simplified
+        footprintMismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon merges main+addition
+          (no step); composed within envelope, address/road evidence supports match
+        iterations: 3
+        independentReview:
+          reviewer: independent tranche 2, did not sculpt
+          iteration: 3
+          gaps:
+          - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not
+            reconciled)
+          - HOTEL sign/lettering not modeled
+          - South front altered panels simplified
+        renders:
+        - pipeline/manual-review/80004592-render1.png
+        - pipeline/manual-review/80004592-render2.png
+        - pipeline/manual-review/80004592-render3.png

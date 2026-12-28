@@ -1,0 +1,1193 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Golden Valley
+countySlug: golden_valley
+counts:
+  entries: 3
+  finished: 3
+  held: 0
+  queued: 0
+  publishableRefs: 3
+models:
+  0789a0cf-cac5-4038-82d1-bbba8975b407:
+    gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+    nrhpRefs:
+    - 07001293
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Golden Valley
+    countySlug: golden_valley
+    alsoInCounties: []
+    modelFile: models-by-gers/0789a0cf-cac5-4038-82d1-bbba8975b407.gltf
+    modelPath: models/montana/golden_valley/models-by-gers/0789a0cf-cac5-4038-82d1-bbba8975b407.gltf
+    bytes: 63148
+    sha256: ae22e6f6fa2f7ae605da118224c8d54393194eec86763855b5ae3b3407a93b95
+    web:
+    - ref: 07001293
+      name: Lavina State Bank
+      city: lavina
+      county: Golden Valley
+      address: 101 Main St.
+      lon: -108.9382582
+      lat: 46.2944715
+      gers: 0789a0cf-cac5-4038-82d1-bbba8975b407
+      confidence: high
+      provisional: false
+      eave: 4.26
+      total: 8.5
+      heightSource: overture-height
+      bytes: 63148
+      triangles: 374
+      path: models/montana/golden_valley/models-by-gers/0789a0cf-cac5-4038-82d1-bbba8975b407.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Overture height 4.26m rejected as too low for two tall stories; eave 6.9m/roof 7.0m/chimney total 8.5m by photo proportion,
+        not surveyed
+      - Painted BANK OF LAVINA / lodge sign lettering omitted (blank sign panel)
+      - Historic exterior stair to second story (covered opening, staircase under construction in nomination) not modeled
+      - Interior Masonic/post-office features not modeled
+      footprintMismatch: 'Good fit: ML footprint rectangle 16.3x7.9m, east short front / north long side matches text+photos.
+        Height mismatch only (see gaps).'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001293.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001293.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001293
+        evidence:
+        - two-story wood frame building located on the corner of Main Street and First Avenue
+        - Narrow clapboard, highlighted by cornerboards and milled trims
+        - flat roof slopes gently from the front (east) elevation to the rear (west)
+        - painted a creamy tan, with darker tan cornerboards, trim, and sashes
+        - tall, narrow brick chimney pierces the roof near the southeast corner
+        - In 1938, a two-story addition extended the building to the west
+        - east elevation features a vintage, wood entry door on its north side
+        - large display window, featuring a single plate glass fixed sash below a fixed one-light transom
+        - north elevation faces First Avenue, and is divided by a vertical narrow member
+        - west (rear) elevation has no fenestration
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''flat'',
+        ''stories'': 2.0, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+      nrhp:
+        ref: 07001293
+        point:
+        - -108.93818797499995
+        - 46.294453039000075
+        polygon: null
+        name: Lavina State Bank
+        resourceType: building
+        address: 101 Main St.
+        city: lavina
+        county: Golden Valley
+        state: MONTANA
+        certDate: 2007-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 07001293
+        name: Lavina State Bank
+        nrhpRef: 07001293
+        buildingId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+        eaveHeightM: 4.26
+        totalHeightM: 8.5
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''flat'',
+          ''stories'': 2.0, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        city: lavina
+        county: Golden Valley
+        address: 101 Main St.
+        confidence: high
+        provisional: false
+        lon: -108.9382582
+        lat: 46.2944715
+        heightSource: overture-height
+        path: models/montana/07001293.gltf
+        bytes: 63148
+        triangles: 374
+        photoSynthesis:
+          name: Lavina State Bank
+          evidence: Photos PDF p.1
+          photo:
+            bays: 2
+            porch: null
+            tower: null
+            roof: flat roof behind shallow cornice/parapet confirmed
+            additions: null
+            disagree: null
+            usable: true
+            notes: 'Corner view of 2-story clapboard building: narrow front facade 2 bays (large storefront window + door
+              below, 2 tall upper windows); long side facade 3 upper windows, large ground window near corner, small window
+              and door at far end; stop sign in foreground'
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/07001293.py
+          review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 2.0
+          impliedHeightM: 6.4
+          eaveHeightM: 4.26
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+          nrhpRef: 07001293
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001293
+          materials:
+            ref: 07001293
+            name: Lavina State Bank
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/07001293.py
+            model: public/models/montana/07001293.gltf
+            bytes: 63148
+            triangles: 374
+            eaveHeightM: 6.9
+            totalHeightM: 8.5
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/07001293-render1.png
+            - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
+            - public/data/nrhp-enrich/manual-review/07001293-render2.png
+            - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
+            - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
+            gaps:
+            - Overture height 4.26m rejected as too low for two tall stories; eave 6.9m/roof 7.0m/chimney total 8.5m by photo
+              proportion, not surveyed
+            - Painted BANK OF LAVINA / lodge sign lettering omitted (blank sign panel)
+            - Historic exterior stair to second story (covered opening, staircase under construction in nomination) not modeled
+            - Interior Masonic/post-office features not modeled
+            materials:
+              nrhpRef: 07001293
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001293.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001293.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001293
+              textCache: .cache-nrhp-text/07001293.txt
+              photosCache: .cache-nrhp-photos/07001293.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - two-story wood frame building located on the corner of Main Street and First Avenue
+              - Narrow clapboard, highlighted by cornerboards and milled trims
+              - flat roof slopes gently from the front (east) elevation to the rear (west)
+              - painted a creamy tan, with darker tan cornerboards, trim, and sashes
+              - tall, narrow brick chimney pierces the roof near the southeast corner
+              - In 1938, a two-story addition extended the building to the west
+              - east elevation features a vintage, wood entry door on its north side
+              - large display window, featuring a single plate glass fixed sash below a fixed one-light transom
+              - north elevation faces First Avenue, and is divided by a vertical narrow member
+              - west (rear) elevation has no fenestration
+              overtureRelease: 2026-11-18.0
+              gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/07001293.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/07001293-render1.png
+              - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
+              - public/data/nrhp-enrich/manual-review/07001293-render2.png
+              - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
+              - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Good fit: ML footprint rectangle 16.3x7.9m, east short front / north long side matches text+photos.
+              Height mismatch only (see gaps).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+        nrhpRef: 07001293
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001293
+        materials:
+          ref: 07001293
+          name: Lavina State Bank
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/07001293.py
+          model: public/models/montana/07001293.gltf
+          bytes: 63148
+          triangles: 374
+          eaveHeightM: 6.9
+          totalHeightM: 8.5
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/07001293-render1.png
+          - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
+          - public/data/nrhp-enrich/manual-review/07001293-render2.png
+          - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
+          - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
+          gaps:
+          - Overture height 4.26m rejected as too low for two tall stories; eave 6.9m/roof 7.0m/chimney total 8.5m by photo
+            proportion, not surveyed
+          - Painted BANK OF LAVINA / lodge sign lettering omitted (blank sign panel)
+          - Historic exterior stair to second story (covered opening, staircase under construction in nomination) not modeled
+          - Interior Masonic/post-office features not modeled
+          materials:
+            nrhpRef: 07001293
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001293.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001293.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001293
+            textCache: .cache-nrhp-text/07001293.txt
+            photosCache: .cache-nrhp-photos/07001293.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - two-story wood frame building located on the corner of Main Street and First Avenue
+            - Narrow clapboard, highlighted by cornerboards and milled trims
+            - flat roof slopes gently from the front (east) elevation to the rear (west)
+            - painted a creamy tan, with darker tan cornerboards, trim, and sashes
+            - tall, narrow brick chimney pierces the roof near the southeast corner
+            - In 1938, a two-story addition extended the building to the west
+            - east elevation features a vintage, wood entry door on its north side
+            - large display window, featuring a single plate glass fixed sash below a fixed one-light transom
+            - north elevation faces First Avenue, and is divided by a vertical narrow member
+            - west (rear) elevation has no fenestration
+            overtureRelease: 2026-11-18.0
+            gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/07001293.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/07001293-render1.png
+            - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
+            - public/data/nrhp-enrich/manual-review/07001293-render2.png
+            - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
+            - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Good fit: ML footprint rectangle 16.3x7.9m, east short front / north long side matches text+photos.
+            Height mismatch only (see gaps).'
+      state: montana
+      synthesis:
+        name: Lavina State Bank
+        stories:
+          value: 2
+          evidence: two-story wood frame building
+        primaryMaterial:
+          value: wood frame, clapboard
+          evidence: wood frame building; narrow clapboard covers walls
+        roofForm:
+          value: flat
+          evidence: flat roof slopes down slightly west
+        style: null
+        features:
+        - value: cornerboards and milled trim
+          evidence: clapboard highlighted cornerboards and milled trims
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/07001293.py
+        review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 2.0
+        impliedHeightM: 6.4
+        eaveHeightM: 4.26
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis:
+        name: Lavina State Bank
+        evidence: Photos PDF p.1
+        photo:
+          bays: 2
+          porch: null
+          tower: null
+          roof: flat roof behind shallow cornice/parapet confirmed
+          additions: null
+          disagree: null
+          usable: true
+          notes: 'Corner view of 2-story clapboard building: narrow front facade 2 bays (large storefront window + door below,
+            2 tall upper windows); long side facade 3 upper windows, large ground window near corner, small window and door
+            at far end; stop sign in foreground'
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 63148
+        triangles: 374
+        iterations: 2
+        gaps:
+        - Overture height 4.26m rejected as too low for two tall stories; eave 6.9m/roof 7.0m/chimney total 8.5m by photo
+          proportion, not surveyed
+        - Painted BANK OF LAVINA / lodge sign lettering omitted (blank sign panel)
+        - Historic exterior stair to second story (covered opening, staircase under construction in nomination) not modeled
+        - Interior Masonic/post-office features not modeled
+        footprintMismatch: 'Good fit: ML footprint rectangle 16.3x7.9m, east short front / north long side matches text+photos.
+          Height mismatch only (see gaps).'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001293.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001293.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001293
+          evidence:
+          - two-story wood frame building located on the corner of Main Street and First Avenue
+          - Narrow clapboard, highlighted by cornerboards and milled trims
+          - flat roof slopes gently from the front (east) elevation to the rear (west)
+          - painted a creamy tan, with darker tan cornerboards, trim, and sashes
+          - tall, narrow brick chimney pierces the roof near the southeast corner
+          - In 1938, a two-story addition extended the building to the west
+          - east elevation features a vintage, wood entry door on its north side
+          - large display window, featuring a single plate glass fixed sash below a fixed one-light transom
+          - north elevation faces First Avenue, and is divided by a vertical narrow member
+          - west (rear) elevation has no fenestration
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/07001293.py
+  95f828d2-5249-4367-a090-a53e082d9952:
+    gersId: 95f828d2-5249-4367-a090-a53e082d9952
+    nrhpRefs:
+    - '00001567'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Golden Valley
+    countySlug: golden_valley
+    alsoInCounties: []
+    modelFile: models-by-gers/95f828d2-5249-4367-a090-a53e082d9952.gltf
+    modelPath: models/montana/golden_valley/models-by-gers/95f828d2-5249-4367-a090-a53e082d9952.gltf
+    bytes: 493016
+    sha256: e0060609d6d6492de9391c21d61493428bf234185d731d19b49f620b6be76d26
+    web:
+    - ref: '00001567'
+      name: Slayton Mercantile Co.
+      city: Lavina
+      county: Golden Valley
+      address: 23 Main St.
+      lon: -108.9383966
+      lat: 46.2947623
+      gers: 95f828d2-5249-4367-a090-a53e082d9952
+      confidence: high
+      provisional: true
+      eave: 6.02
+      total: 9.1
+      heightSource: overture-height
+      bytes: 493016
+      triangles: 3360
+      path: models/montana/golden_valley/models-by-gers/95f828d2-5249-4367-a090-a53e082d9952.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT PARTIAL MISMATCH: ML polygon north tab (approx x -6.8..-2.0, y 6.5..14.9 in footprint-local metres) is
+        a low annex/adjacent building (photo p.7), not in the 1910 two-mass description; omitted from model. Main masses built
+        to text dimensions rooted at footprint east/south edges; ML outline is inflated vs 59x46/58x30 ft.'
+      - ML height 6.02 m rejected as incompatible with two commercial stories + parapet; front parapet 8.35 m, rear 7.35 m
+        inferred from photos/door scale.
+      - 'Only four material slots in writer: east wall = yellow brick texture, red-brick elevations = solid roof-material
+        color, flat roofs/awning/sign bands = dark accent (awning green-black); sign lettering is simplified block geometry,
+        not a texture.'
+      - South west-bay upper count 4 from photo p.5 (text wording ambiguous); chimney positions approximate; infilled north
+        windows shown as bricked panels with stone sills.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001567.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001567.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001567
+        evidence:
+        - large brick, two-story building is a good example of turn of the 20th century Western commercial architecture
+        - building consists of two rectangular masses connected by one door. The larger (front) portion measures 59 ft x 46
+          ft, while the rear portion measures 58 ft x 30 ft, and is lower in height
+        - Both sections have flat roofs, the east side containing two interior chimneys, and the west containing four
+        - primary (east) elevation is constructed of hard yellow brick, while the south, north, and west elevations are red
+          brick
+        - plate glass windows flank a double entry door that is set back into an alcove. A green awning extends the length
+          of the front facade
+        - second story has five, evenly-spaced double-hung sash windows. The windows feature gray stone sills
+        - flat brick arch, with raised keystones and end voussoirs. These arches tie into a soldier course directly below
+          a decorative cornice
+        - Painted below the second story windows and above the awning is SLAYTON MERCANTILE CO. in white block lettering with
+          a black background
+        - 'south elevation east bay: two segmental-arched single door openings at the west end of the first story, small fixed
+          arched window immediately east, five double-hung windows second story'
+        - 'sign panel painted across the parapet on the south: SLAYTON MERCANTILE CO.'
+        - west bay of the south elevation is lower in height and recessed; centered segmental-arched double doors, small fixed
+          segmental-arched windows either side, segmental-arched double-hung above
+        - 'west elevation: one segmental-arched entryway on the north side, fixed-sash window centered high in the first story'
+        - 'north west bay: three small arched fixed-pane windows now in-filled, three double-hung second story; east bay five
+          second-story openings in-filled with brick'
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+        - 17
+        - 19
+        - 21
+        - 23
+        - 25
+        - 27
+        - 29
+        - 31
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
+        ''flat'', ''stories'': 2.0, ''photoBays'': 5, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 95f828d2-5249-4367-a090-a53e082d9952
+      nrhp:
+        ref: '00001567'
+        point:
+        - -108.93882597399994
+        - 46.296480632000055
+        polygon: null
+        name: Slayton Mercantile Co.
+        resourceType: building
+        address: 23 Main St.
+        city: Lavina
+        county: Golden Valley
+        state: MONTANA
+        certDate: 2000-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '00001567'
+        name: Slayton Mercantile Co.
+        nrhpRef: '00001567'
+        buildingId: 95f828d2-5249-4367-a090-a53e082d9952
+        eaveHeightM: 6.02
+        totalHeightM: 9.1
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'',
+          ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 5, ''photoRoof'': ''flat''}. Footprint/height Overture;
+          unseen elevations inferred.'
+        city: Lavina
+        county: Golden Valley
+        address: 23 Main St.
+        confidence: high
+        provisional: true
+        lon: -108.9383966
+        lat: 46.2947623
+        heightSource: overture-height
+        path: models/montana/00001567.gltf
+        bytes: 493016
+        triangles: 3360
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Slayton Mercantile Co.
+          photo:
+            additions: low one-story wing/annex visible at right rear; attachment vs adjacent building unclear
+            bays: 5
+            disagree: null
+            notes: 'Corner view: 5-bay principal storefront facade with full-width awning and painted sign; long side elevation
+              (about 6 upper windows) visible at left; historic photo'
+            porch: null
+            roof: flat roof behind parapet confirmed; no dormers
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/00001567.py
+          review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 95f828d2-5249-4367-a090-a53e082d9952
+          nrhpRef: '00001567'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00001567
+          materials:
+            ref: '00001567'
+            name: Slayton Mercantile Co.
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/00001567.py
+            model: public/models/montana/00001567.gltf
+            bytes: 493016
+            triangles: 3360
+            eaveHeightM: 8.35
+            totalHeightM: 9.1
+            heightNote: Manual model from nomination Section 7 + photos; two masses to text dims front 59x46ft rear 58x30ft
+              rooted at footprint east/south edges; footprint north tab (low annex, photo p.7) not documented 1910 building,
+              omitted; ML height 6.02m rejected, front parapet 8.35m/rear 7.35m from 2 stories+photos.
+            iterations: 2
+            gaps:
+            - 'FOOTPRINT PARTIAL MISMATCH: ML polygon north tab (approx x -6.8..-2.0, y 6.5..14.9 in footprint-local metres)
+              is a low annex/adjacent building (photo p.7), not in the 1910 two-mass description; omitted from model. Main
+              masses built to text dimensions rooted at footprint east/south edges; ML outline is inflated vs 59x46/58x30
+              ft.'
+            - ML height 6.02 m rejected as incompatible with two commercial stories + parapet; front parapet 8.35 m, rear
+              7.35 m inferred from photos/door scale.
+            - 'Only four material slots in writer: east wall = yellow brick texture, red-brick elevations = solid roof-material
+              color, flat roofs/awning/sign bands = dark accent (awning green-black); sign lettering is simplified block geometry,
+              not a texture.'
+            - South west-bay upper count 4 from photo p.5 (text wording ambiguous); chimney positions approximate; infilled
+              north windows shown as bricked panels with stone sills.
+            materials:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00001567
+              textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001567.pdf
+              photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001567.pdf
+              textCache: .cache-nrhp-text/00001567.txt (Section 7 read; cache-first, no NPS fetch this session)
+              photosCache: .cache-nrhp-photos/00001567.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              - 11
+              - 13
+              - 15
+              - 17
+              - 19
+              - 21
+              - 23
+              - 25
+              - 27
+              - 29
+              - 31
+              photoPagesZoomed:
+              - 1
+              - 5
+              - 11
+              evidenceQuotes:
+              - large brick, two-story building is a good example of turn of the 20th century Western commercial architecture
+              - building consists of two rectangular masses connected by one door. The larger (front) portion measures 59
+                ft x 46 ft, while the rear portion measures 58 ft x 30 ft, and is lower in height
+              - Both sections have flat roofs, the east side containing two interior chimneys, and the west containing four
+              - primary (east) elevation is constructed of hard yellow brick, while the south, north, and west elevations
+                are red brick
+              - plate glass windows flank a double entry door that is set back into an alcove. A green awning extends the
+                length of the front facade
+              - second story has five, evenly-spaced double-hung sash windows. The windows feature gray stone sills
+              - flat brick arch, with raised keystones and end voussoirs. These arches tie into a soldier course directly
+                below a decorative cornice
+              - Painted below the second story windows and above the awning is SLAYTON MERCANTILE CO. in white block lettering
+                with a black background
+              - 'south elevation east bay: two segmental-arched single door openings at the west end of the first story, small
+                fixed arched window immediately east, five double-hung windows second story'
+              - 'sign panel painted across the parapet on the south: SLAYTON MERCANTILE CO.'
+              - west bay of the south elevation is lower in height and recessed; centered segmental-arched double doors, small
+                fixed segmental-arched windows either side, segmental-arched double-hung above
+              - 'west elevation: one segmental-arched entryway on the north side, fixed-sash window centered high in the first
+                story'
+              - 'north west bay: three small arched fixed-pane windows now in-filled, three double-hung second story; east
+                bay five second-story openings in-filled with brick'
+              overtureRelease: 2026-11-18.0
+              gersId: 95f828d2-5249-4367-a090-a53e082d9952
+              footprintMismatch: true
+              review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/00001567-render1.png
+              - public/data/nrhp-enrich/manual-review/00001567-render2.png
+              - public/data/nrhp-enrich/manual-review/00001567-render2-south.png
+              script: pipeline/manual/00001567.py
+            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
+              loop; documented two masses rooted at footprint east/south edges, undocumented north annex tab omitted and flagged.
+              No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text
+              only, no images.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 95f828d2-5249-4367-a090-a53e082d9952
+        nrhpRef: '00001567'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00001567
+        materials:
+          ref: '00001567'
+          name: Slayton Mercantile Co.
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/00001567.py
+          model: public/models/montana/00001567.gltf
+          bytes: 493016
+          triangles: 3360
+          eaveHeightM: 8.35
+          totalHeightM: 9.1
+          heightNote: Manual model from nomination Section 7 + photos; two masses to text dims front 59x46ft rear 58x30ft
+            rooted at footprint east/south edges; footprint north tab (low annex, photo p.7) not documented 1910 building,
+            omitted; ML height 6.02m rejected, front parapet 8.35m/rear 7.35m from 2 stories+photos.
+          iterations: 2
+          gaps:
+          - 'FOOTPRINT PARTIAL MISMATCH: ML polygon north tab (approx x -6.8..-2.0, y 6.5..14.9 in footprint-local metres)
+            is a low annex/adjacent building (photo p.7), not in the 1910 two-mass description; omitted from model. Main masses
+            built to text dimensions rooted at footprint east/south edges; ML outline is inflated vs 59x46/58x30 ft.'
+          - ML height 6.02 m rejected as incompatible with two commercial stories + parapet; front parapet 8.35 m, rear 7.35
+            m inferred from photos/door scale.
+          - 'Only four material slots in writer: east wall = yellow brick texture, red-brick elevations = solid roof-material
+            color, flat roofs/awning/sign bands = dark accent (awning green-black); sign lettering is simplified block geometry,
+            not a texture.'
+          - South west-bay upper count 4 from photo p.5 (text wording ambiguous); chimney positions approximate; infilled
+            north windows shown as bricked panels with stone sills.
+          materials:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00001567
+            textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001567.pdf
+            photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001567.pdf
+            textCache: .cache-nrhp-text/00001567.txt (Section 7 read; cache-first, no NPS fetch this session)
+            photosCache: .cache-nrhp-photos/00001567.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            - 11
+            - 13
+            - 15
+            - 17
+            - 19
+            - 21
+            - 23
+            - 25
+            - 27
+            - 29
+            - 31
+            photoPagesZoomed:
+            - 1
+            - 5
+            - 11
+            evidenceQuotes:
+            - large brick, two-story building is a good example of turn of the 20th century Western commercial architecture
+            - building consists of two rectangular masses connected by one door. The larger (front) portion measures 59 ft
+              x 46 ft, while the rear portion measures 58 ft x 30 ft, and is lower in height
+            - Both sections have flat roofs, the east side containing two interior chimneys, and the west containing four
+            - primary (east) elevation is constructed of hard yellow brick, while the south, north, and west elevations are
+              red brick
+            - plate glass windows flank a double entry door that is set back into an alcove. A green awning extends the length
+              of the front facade
+            - second story has five, evenly-spaced double-hung sash windows. The windows feature gray stone sills
+            - flat brick arch, with raised keystones and end voussoirs. These arches tie into a soldier course directly below
+              a decorative cornice
+            - Painted below the second story windows and above the awning is SLAYTON MERCANTILE CO. in white block lettering
+              with a black background
+            - 'south elevation east bay: two segmental-arched single door openings at the west end of the first story, small
+              fixed arched window immediately east, five double-hung windows second story'
+            - 'sign panel painted across the parapet on the south: SLAYTON MERCANTILE CO.'
+            - west bay of the south elevation is lower in height and recessed; centered segmental-arched double doors, small
+              fixed segmental-arched windows either side, segmental-arched double-hung above
+            - 'west elevation: one segmental-arched entryway on the north side, fixed-sash window centered high in the first
+              story'
+            - 'north west bay: three small arched fixed-pane windows now in-filled, three double-hung second story; east bay
+              five second-story openings in-filled with brick'
+            overtureRelease: 2026-11-18.0
+            gersId: 95f828d2-5249-4367-a090-a53e082d9952
+            footprintMismatch: true
+            review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/00001567-render1.png
+            - public/data/nrhp-enrich/manual-review/00001567-render2.png
+            - public/data/nrhp-enrich/manual-review/00001567-render2-south.png
+            script: pipeline/manual/00001567.py
+          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
+            loop; documented two masses rooted at footprint east/south edges, undocumented north annex tab omitted and flagged.
+            No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text
+            only, no images.
+      state: montana
+      synthesis:
+        name: Slayton Mercantile Co.
+        stories:
+          value: 2
+          evidence: large brick, two-story building
+        primaryMaterial:
+          value: brick (yellow front, red sides)
+          evidence: east hard yellow brick; other elevations red brick
+        roofForm:
+          value: flat / parapet
+          evidence: sign panel painted across parapet above cornice
+        style:
+          value: Western Commercial
+          evidence: good example Western commercial architecture; Western commercial style
+        features:
+        - value: plate-glass storefront
+          evidence: plate glass windows flank double entry alcove
+        - value: green awning
+          evidence: green awning extends length front facade
+        - value: decorative cornice
+          evidence: soldier course below decorative cornice
+        - value: painted sign panels
+          evidence: SLAYTON MERCANTILE CO. white lettering black background
+        - value: flat brick arches, keystones
+          evidence: flat brick arch, raised keystones, end voussoirs
+        color:
+          value: yellow and red brick
+          evidence: hard yellow brick front; red brick other elevations
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/00001567.py
+        review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Slayton Mercantile Co.
+        photo:
+          additions: low one-story wing/annex visible at right rear; attachment vs adjacent building unclear
+          bays: 5
+          disagree: null
+          notes: 'Corner view: 5-bay principal storefront facade with full-width awning and painted sign; long side elevation
+            (about 6 upper windows) visible at left; historic photo'
+          porch: null
+          roof: flat roof behind parapet confirmed; no dormers
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 493016
+        triangles: 3360
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT PARTIAL MISMATCH: ML polygon north tab (approx x -6.8..-2.0, y 6.5..14.9 in footprint-local metres) is
+          a low annex/adjacent building (photo p.7), not in the 1910 two-mass description; omitted from model. Main masses
+          built to text dimensions rooted at footprint east/south edges; ML outline is inflated vs 59x46/58x30 ft.'
+        - ML height 6.02 m rejected as incompatible with two commercial stories + parapet; front parapet 8.35 m, rear 7.35
+          m inferred from photos/door scale.
+        - 'Only four material slots in writer: east wall = yellow brick texture, red-brick elevations = solid roof-material
+          color, flat roofs/awning/sign bands = dark accent (awning green-black); sign lettering is simplified block geometry,
+          not a texture.'
+        - South west-bay upper count 4 from photo p.5 (text wording ambiguous); chimney positions approximate; infilled north
+          windows shown as bricked panels with stone sills.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001567.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001567.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001567
+          evidence:
+          - large brick, two-story building is a good example of turn of the 20th century Western commercial architecture
+          - building consists of two rectangular masses connected by one door. The larger (front) portion measures 59 ft x
+            46 ft, while the rear portion measures 58 ft x 30 ft, and is lower in height
+          - Both sections have flat roofs, the east side containing two interior chimneys, and the west containing four
+          - primary (east) elevation is constructed of hard yellow brick, while the south, north, and west elevations are
+            red brick
+          - plate glass windows flank a double entry door that is set back into an alcove. A green awning extends the length
+            of the front facade
+          - second story has five, evenly-spaced double-hung sash windows. The windows feature gray stone sills
+          - flat brick arch, with raised keystones and end voussoirs. These arches tie into a soldier course directly below
+            a decorative cornice
+          - Painted below the second story windows and above the awning is SLAYTON MERCANTILE CO. in white block lettering
+            with a black background
+          - 'south elevation east bay: two segmental-arched single door openings at the west end of the first story, small
+            fixed arched window immediately east, five double-hung windows second story'
+          - 'sign panel painted across the parapet on the south: SLAYTON MERCANTILE CO.'
+          - west bay of the south elevation is lower in height and recessed; centered segmental-arched double doors, small
+            fixed segmental-arched windows either side, segmental-arched double-hung above
+          - 'west elevation: one segmental-arched entryway on the north side, fixed-sash window centered high in the first
+            story'
+          - 'north west bay: three small arched fixed-pane windows now in-filled, three double-hung second story; east bay
+            five second-story openings in-filled with brick'
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 15
+          - 17
+          - 19
+          - 21
+          - 23
+          - 25
+          - 27
+          - 29
+          - 31
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/00001567.py
+  f12cb2ab-2e58-407d-a6ac-a12501f865ed:
+    gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+    nrhpRefs:
+    - '05001377'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Golden Valley
+    countySlug: golden_valley
+    alsoInCounties: []
+    modelFile: models-by-gers/f12cb2ab-2e58-407d-a6ac-a12501f865ed.gltf
+    modelPath: models/montana/golden_valley/models-by-gers/f12cb2ab-2e58-407d-a6ac-a12501f865ed.gltf
+    bytes: 246467
+    sha256: bc13432222aed6277657ce0fc9697c9439926d8dcf4b7a57f0d5f7fa044a0df9
+    web:
+    - ref: '05001377'
+      name: Adams Hotel
+      city: Lavina
+      county: Golden Valley
+      address: 1 Main St.
+      lon: -108.9383754
+      lat: 46.2954505
+      gers: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+      confidence: medium
+      provisional: false
+      eave: 5.21
+      total: 8.35
+      heightSource: overture-height
+      bytes: 246467
+      triangles: 1646
+      path: models/montana/golden_valley/models-by-gers/f12cb2ab-2e58-407d-a6ac-a12501f865ed.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Trapezoid plan not in ML footprint (see footprintMismatch)
+      - Parapet/tower heights by photo proportion; Overture ML 5.21m rejected, manifest total 9.09m too high
+      - Balcony balustrade dismantled at nomination, omitted; porch columns round per original (telephone-pole replacements
+        in photo)
+      - Sign lettering represented as painted band only, no letter geometry; east board blank per text
+      - West rear opening order approximated from S7 list
+      footprintMismatch: 'Minor: ML rectangle 24.6x18.1m used as-is; nominated trapezoid (angled north wall, west wall 10ft
+        longer than east) is not captured by ML polygon. East porch projects beyond footprint wall line.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001377
+        evidence:
+        - large, two-story, wood-frame building with a sandstone foundation
+        - 'trapezoid footprint: in order to create the illusion that the hotel is parallel to the railroad, the north wall
+          is constructed at an irregular angle'
+        - shed roof has a parapet wall around the south, east, and north sides
+        - pair of decorative towers that frame the hotel's painted sign boards
+        - decorative pent roof with exposed brackets runs the length of the east and north elevations
+        - front (east) elevation contains a full-length open porch
+        - north (side) elevation ... features twelve single window openings on the second story, and twelve openings on the
+          main floor
+        - south (side) elevation contains seven windows in the second story
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''flat'',
+        ''stories'': 2.0, ''feature:tower'': True, ''feature:porch'': True, ''photoBays'': 10, ''photoRoof'': ''flat''}. Footprint/height
+        Overture; unseen elevations inferred.'
+    metadata:
+      gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+      nrhp:
+        ref: '05001377'
+        point:
+        - -108.93838910399995
+        - 46.29532070400006
+        polygon: null
+        name: Adams Hotel
+        resourceType: building
+        address: 1 Main St.
+        city: Lavina
+        county: Golden Valley
+        state: MONTANA
+        certDate: 2005-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '05001377'
+        name: Adams Hotel
+        nrhpRef: '05001377'
+        buildingId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+        eaveHeightM: 5.21
+        totalHeightM: 8.35
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''flat'',
+          ''stories'': 2.0, ''feature:tower'': True, ''feature:porch'': True, ''photoBays'': 10, ''photoRoof'': ''flat''}.
+          Footprint/height Overture; unseen elevations inferred.'
+        city: Lavina
+        county: Golden Valley
+        address: 1 Main St.
+        confidence: medium
+        provisional: false
+        lon: -108.9383754
+        lat: 46.2954505
+        heightSource: overture-height
+        path: models/montana/05001377.gltf
+        bytes: 246467
+        triangles: 1646
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Adams Hotel
+          photo:
+            additions: null
+            bays: 10
+            disagree: null
+            notes: Oblique corner view; 2-story clapboard block, 10 upper windows on long elevation, regular ground-floor
+              windows; small building at left and house at right are adjacent
+            porch: porch/balcony at left corner elevation under pent roof with brackets; long side has no porch
+            roof: shed/flat roof behind parapet confirmed, pent roof band below parapet
+            tower: pair of decorative parapet piers/towers framing ADAMS sign board at center, plus corner piers
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/05001377.py
+          review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+          nrhpRef: '05001377'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/05001377
+          materials:
+            ref: '05001377'
+            name: Adams Hotel
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/05001377.py
+            model: public/models/montana/05001377.gltf
+            bytes: 246467
+            triangles: 1646
+            eaveHeightM: 7.55
+            totalHeightM: 8.35
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/05001377-render1.png
+            - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
+            - public/data/nrhp-enrich/manual-review/05001377-render2.png
+            - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
+            - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
+            - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
+            gaps:
+            - Trapezoid plan not in ML footprint (see footprintMismatch)
+            - Parapet/tower heights by photo proportion; Overture ML 5.21m rejected, manifest total 9.09m too high
+            - Balcony balustrade dismantled at nomination, omitted; porch columns round per original (telephone-pole replacements
+              in photo)
+            - Sign lettering represented as painted band only, no letter geometry; east board blank per text
+            - West rear opening order approximated from S7 list
+            materials:
+              nrhpRef: '05001377'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001377.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001377.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/05001377
+              textCache: .cache-nrhp-text/05001377.txt
+              photosCache: .cache-nrhp-photos/05001377.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - large, two-story, wood-frame building with a sandstone foundation
+              - 'trapezoid footprint: in order to create the illusion that the hotel is parallel to the railroad, the north
+                wall is constructed at an irregular angle'
+              - shed roof has a parapet wall around the south, east, and north sides
+              - pair of decorative towers that frame the hotel's painted sign boards
+              - decorative pent roof with exposed brackets runs the length of the east and north elevations
+              - front (east) elevation contains a full-length open porch
+              - north (side) elevation ... features twelve single window openings on the second story, and twelve openings
+                on the main floor
+              - south (side) elevation contains seven windows in the second story
+              overtureRelease: 2026-11-18.0
+              gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/05001377.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/05001377-render1.png
+              - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
+              - public/data/nrhp-enrich/manual-review/05001377-render2.png
+              - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
+              - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
+              - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Minor: ML rectangle 24.6x18.1m used as-is; nominated trapezoid (angled north wall, west wall
+              10ft longer than east) is not captured by ML polygon. East porch projects beyond footprint wall line.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+        nrhpRef: '05001377'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/05001377
+        materials:
+          ref: '05001377'
+          name: Adams Hotel
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/05001377.py
+          model: public/models/montana/05001377.gltf
+          bytes: 246467
+          triangles: 1646
+          eaveHeightM: 7.55
+          totalHeightM: 8.35
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/05001377-render1.png
+          - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
+          - public/data/nrhp-enrich/manual-review/05001377-render2.png
+          - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
+          - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
+          - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
+          gaps:
+          - Trapezoid plan not in ML footprint (see footprintMismatch)
+          - Parapet/tower heights by photo proportion; Overture ML 5.21m rejected, manifest total 9.09m too high
+          - Balcony balustrade dismantled at nomination, omitted; porch columns round per original (telephone-pole replacements
+            in photo)
+          - Sign lettering represented as painted band only, no letter geometry; east board blank per text
+          - West rear opening order approximated from S7 list
+          materials:
+            nrhpRef: '05001377'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001377.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001377.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/05001377
+            textCache: .cache-nrhp-text/05001377.txt
+            photosCache: .cache-nrhp-photos/05001377.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - large, two-story, wood-frame building with a sandstone foundation
+            - 'trapezoid footprint: in order to create the illusion that the hotel is parallel to the railroad, the north
+              wall is constructed at an irregular angle'
+            - shed roof has a parapet wall around the south, east, and north sides
+            - pair of decorative towers that frame the hotel's painted sign boards
+            - decorative pent roof with exposed brackets runs the length of the east and north elevations
+            - front (east) elevation contains a full-length open porch
+            - north (side) elevation ... features twelve single window openings on the second story, and twelve openings on
+              the main floor
+            - south (side) elevation contains seven windows in the second story
+            overtureRelease: 2026-11-18.0
+            gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/05001377.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/05001377-render1.png
+            - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
+            - public/data/nrhp-enrich/manual-review/05001377-render2.png
+            - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
+            - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
+            - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Minor: ML rectangle 24.6x18.1m used as-is; nominated trapezoid (angled north wall, west wall
+            10ft longer than east) is not captured by ML polygon. East porch projects beyond footprint wall line.'
+      state: montana
+      synthesis:
+        name: Adams Hotel
+        stories:
+          value: 2
+          evidence: large, two-story, wood-frame building
+        primaryMaterial:
+          value: wood frame with clapboard siding
+          evidence: wood-frame building; exterior walls covered with clapboard siding
+        roofForm:
+          value: shed roof with parapet
+          evidence: shed roof has a parapet wall around sides
+        style:
+          value: Colonial Revival
+          evidence: constructed in the Colonial Revival style
+        features:
+        - value: decorative towers
+          evidence: pair of decorative towers frame painted sign boards
+        - value: pent roof with brackets
+          evidence: decorative pent roof with exposed brackets
+        - value: porch balcony
+          evidence: balustrade once enclosed the balcony
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/05001377.py
+        review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Adams Hotel
+        photo:
+          additions: null
+          bays: 10
+          disagree: null
+          notes: Oblique corner view; 2-story clapboard block, 10 upper windows on long elevation, regular ground-floor windows;
+            small building at left and house at right are adjacent
+          porch: porch/balcony at left corner elevation under pent roof with brackets; long side has no porch
+          roof: shed/flat roof behind parapet confirmed, pent roof band below parapet
+          tower: pair of decorative parapet piers/towers framing ADAMS sign board at center, plus corner piers
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 246467
+        triangles: 1646
+        iterations: 2
+        gaps:
+        - Trapezoid plan not in ML footprint (see footprintMismatch)
+        - Parapet/tower heights by photo proportion; Overture ML 5.21m rejected, manifest total 9.09m too high
+        - Balcony balustrade dismantled at nomination, omitted; porch columns round per original (telephone-pole replacements
+          in photo)
+        - Sign lettering represented as painted band only, no letter geometry; east board blank per text
+        - West rear opening order approximated from S7 list
+        footprintMismatch: 'Minor: ML rectangle 24.6x18.1m used as-is; nominated trapezoid (angled north wall, west wall 10ft
+          longer than east) is not captured by ML polygon. East porch projects beyond footprint wall line.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001377.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001377.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001377
+          evidence:
+          - large, two-story, wood-frame building with a sandstone foundation
+          - 'trapezoid footprint: in order to create the illusion that the hotel is parallel to the railroad, the north wall
+            is constructed at an irregular angle'
+          - shed roof has a parapet wall around the south, east, and north sides
+          - pair of decorative towers that frame the hotel's painted sign boards
+          - decorative pent roof with exposed brackets runs the length of the east and north elevations
+          - front (east) elevation contains a full-length open porch
+          - north (side) elevation ... features twelve single window openings on the second story, and twelve openings on
+            the main floor
+          - south (side) elevation contains seven windows in the second story
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/05001377.py

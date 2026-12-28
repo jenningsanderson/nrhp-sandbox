@@ -1,0 +1,26 @@
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from _oregon_builder import B,record
+from _t10_helpers import *
+from _oregon_tranche1_helpers import gable_prism,hip_prism
+from _oregon_finish import finish
+REF='76001583'; AZ=270
+# Bespoke manual sculpt tranche11 — evidence read/viewed below; form/features chosen for this building only.
+# 1912 Late High Victorian Gothic St Mary's, cruciform brick church, polygonal apse, transepts, stained glass, tall W spire and smaller crossing spire, steep roofs; photos viewed. HELD footprint
+b=B(REF,wall=(0.55, 0.32, 0.24),roof=(0.4, 0.38, 0.36),trim=(0.85, 0.82, 0.75),accent=(0.25, 0.28, 0.3))
+b.colors['brick']=(0.55, 0.32, 0.24)
+EAVE=10; TOTAL=30; FRONT=front_edge(b,AZ)
+_cands=[]
+for _i,(_a,_c) in enumerate(b.edges()):
+ _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
+ if _d<60: _cands.append((_L,_i))
+if _cands: FRONT=max(_cands)[1]
+b.walls(EAVE); b.gable_roof(EAVE,15)
+openings(b,FRONT,1,EAVE,spacing=4.0,w=1.4,arch=True,win_h=3.6)
+prism(b,b.cx-17,b.cy+6,4.2,0,18,'wall',n=8); cone(b,b.cx-17,b.cy+6,4.6,18,30,'roof',n=8)
+prism(b,b.cx+4,b.cy+6,1.4,12,17,'wall',n=8); cone(b,b.cx+4,b.cy+6,1.7,17,22,'roof',n=8)
+# Independent review (separate agent, did not sculpt): held confirmed (2093m2 parish/school merged); TOTAL corrected 26->30 to W spire, rose/arch added on held model
+from _oregon_review_helpers import arch_front
+arch_front(b,FRONT,0.5,3.6,0.2,7.5)
+finish(b,EAVE,TOTAL,["1912 Late High Victorian Gothic St Mary's, cruciform brick church, polygonal apse, transepts, stained glass, tall W spire and smaller crossing spire, steep roofs; photos viewed. HELD footprint",'Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270'],['Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred','Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=True,held_reason='Footprint 2093 m2 includes large south parish/school block merged with cruciform church; nomination church alone is far smaller, rooted extrusion would misstate church mass',mismatch='Footprint 2093 m2 includes large south parish/school block merged with cruciform church; nomination church alone is far smaller, rooted extrusion would misstate church mass',az=-125,height_note='Eave/total from nomination stories/form and photos; see evidence')
