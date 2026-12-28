@@ -3,11 +3,11 @@ state: montana
 county: Ravalli
 countySlug: ravalli
 counts:
-  entries: 74
-  finished: 71
+  entries: 81
+  finished: 78
   held: 3
   queued: 0
-  publishableRefs: 71
+  publishableRefs: 78
 models:
   00577488-da5f-438c-8432-4fb571aef09e:
     gersId: 00577488-da5f-438c-8432-4fb571aef09e
@@ -22481,3 +22481,812 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/88001293.py
+  7b37e808-4f4a-4416-925e-cd92d183feb8:
+    gersId: 7b37e808-4f4a-4416-925e-cd92d183feb8
+    nrhpRefs:
+    - '88001292'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/7b37e808-4f4a-4416-925e-cd92d183feb8.gltf
+    modelPath: models/montana/ravalli/models-by-gers/7b37e808-4f4a-4416-925e-cd92d183feb8.gltf
+    bytes: 54951
+    sha256: 4940e91c1818ed0f468a13cf8834301d10c71641fe7a05576165c336b414bada
+    web:
+    - ref: '88001292'
+      name: Foye Rental Houses
+      city: Hamilton
+      county: Ravalli
+      address: 819 and 821 N. Fourth
+      lon: -114.161779
+      lat: 46.254445
+      gers: 7b37e808-4f4a-4416-925e-cd92d183feb8
+      confidence: medium
+      provisional: true
+      eave: 5.6
+      total: 9.3
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 54951
+      triangles: 320
+      path: models/montana/ravalli/models-by-gers/7b37e808-4f4a-4416-925e-cd92d183feb8.gltf
+      manual: true
+      iterations: 3
+      gaps: Merged footprint contains both houses; split at y~0 inferred. Unseen elevations inferred.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001292.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001292.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001292
+        evidence: &id001
+        - '819: one and one half story wood frame, steep pitched gable, drop lap siding, projecting shed south, 2/2 double
+          hungs'
+        - '821: two-story wood frame, gable roof, large shed north, low shed west, square gable windows, corbeled brick chimney
+          centre'
+        - 'contributing buildings: 2'
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '88001292'
+        name: Foye Rental Houses
+        address: 819 and 821 N. Fourth
+        city: Hamilton
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: 7b37e808-4f4a-4416-925e-cd92d183feb8
+        score: 28.8
+        assumptive: true
+        evidence:
+        - Nearest 17.7m <=25m + N 4th St road; west-side odd-number sequence north of 801 N 4th address point; 10.5x20.9m
+          polygon merges both contributing houses (819 S 1.5st + 821 N 2st). Rejected afc3ee8c (contains/adjacent 801) and
+          2d7c0f4b (small rear/shed). ASSUMPTIVE flagged.
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/88001292.py
+        review: pipeline/manual-review/88001292-REVIEW.md
+        iterations: 3
+        triangles: 320
+        eaveHeightM: 5.6
+        totalHeightM: 9.3
+      evidence:
+        quotes: *id001
+        textCache: .cache-nrhp-text/88001292.pdf
+        photosCache: .cache-nrhp-photos/88001292.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001292.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001292.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/88001292
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 7b37e808-4f4a-4416-925e-cd92d183feb8
+        nrhpRef: '88001292'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: Merged footprint contains both houses; split at y~0 inferred. Unseen elevations inferred.
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/88001292-render3.png
+        scores:
+          massingRoof: 3.5
+          openings: 3.5
+          features: 3
+          materials: 4
+          footprintFit: 3
+        fix: Separated abutting houses with 1.2m gap, steepened both gables to photo pitch (821 ridge 9.0, 819 ridge 7.6),
+          pulled sheds/lean-tos inside merged footprint, whiter board siding.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+  d9a37d6b-1d29-4fb6-8140-3fe023f004c1:
+    gersId: d9a37d6b-1d29-4fb6-8140-3fe023f004c1
+    nrhpRefs:
+    - '88001295'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/d9a37d6b-1d29-4fb6-8140-3fe023f004c1.gltf
+    modelPath: models/montana/ravalli/models-by-gers/d9a37d6b-1d29-4fb6-8140-3fe023f004c1.gltf
+    bytes: 92990
+    sha256: 6379d0621c1aae369a2e0809ff0ae2752e9b3c67a610b787feb466c999c8fe17
+    web:
+    - ref: '88001295'
+      name: Pine Apartments
+      city: Hamilton
+      county: Ravalli
+      address: 804 S. Fourth St.
+      lon: -114.158738
+      lat: 46.238967
+      gers: d9a37d6b-1d29-4fb6-8140-3fe023f004c1
+      confidence: high
+      provisional: false
+      eave: 3.5
+      total: 7.1
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 92990
+      triangles: 608
+      path: models/montana/ravalli/models-by-gers/d9a37d6b-1d29-4fb6-8140-3fe023f004c1.gltf
+      manual: true
+      iterations: 3
+      gaps: Contributing 5-bay garage rear alley not in footprint, not modeled.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001295.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001295.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001295
+        evidence: &id002
+        - moderne stucco, flat roof, completely symmetrical centre entry
+        - second floor set back with centre projection, 3/1 pairs + centre single
+        - multi-lite fixed front windows, two chimneys, 3-riser steps iron railing
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '88001295'
+        name: Pine Apartments
+        address: 804 S. Fourth St.
+        city: Hamilton
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: d9a37d6b-1d29-4fb6-8140-3fe023f004c1
+        score: 70
+        assumptive: false
+        evidence:
+        - 804A-E S 4th address points inside footprint (Overture addresses 2026-12-16.0); 800 address in northern candidate
+          643becb8 rejected as neighbor. Distance NRHP point to footprint 13.7m.
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/88001295.py
+        review: pipeline/manual-review/88001295-REVIEW.md
+        iterations: 3
+        triangles: 612
+        eaveHeightM: 3.5
+        totalHeightM: 7.1
+      evidence:
+        quotes: *id002
+        textCache: .cache-nrhp-text/88001295.pdf
+        photosCache: .cache-nrhp-photos/88001295.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001295.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001295.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/88001295
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: d9a37d6b-1d29-4fb6-8140-3fe023f004c1
+        nrhpRef: '88001295'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: Contributing 5-bay garage rear alley not in footprint, not modeled.
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/88001295-render3.png
+        scores:
+          massingRoof: 3.5
+          openings: 4
+          features: 3.5
+          materials: 4
+          footprintFit: 3.5
+        fix: Centre projection now runs both floors with entry/steps/plaque/centre-single on its face (entry was buried behind
+          1st-floor projection); 2nd-floor setback shallowed; flat-roof colour lightened.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+  f1031b59-6cf6-41c3-8c7e-3c2e4edbf941:
+    gersId: f1031b59-6cf6-41c3-8c7e-3c2e4edbf941
+    nrhpRefs:
+    - '91000745'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/f1031b59-6cf6-41c3-8c7e-3c2e4edbf941.gltf
+    modelPath: models/montana/ravalli/models-by-gers/f1031b59-6cf6-41c3-8c7e-3c2e4edbf941.gltf
+    bytes: 91345
+    sha256: b34ed749f5f900690f3df0c21537ea1865bf256a55ed73c33602744d4b7e011f
+    web:
+    - ref: '91000745'
+      name: Harrington, Rose, House
+      city: Stevensville
+      county: Ravalli
+      address: 3709 East Side Hwy.
+      lon: -114.084274
+      lat: 46.512964
+      gers: f1031b59-6cf6-41c3-8c7e-3c2e4edbf941
+      confidence: high
+      provisional: false
+      eave: 3.3
+      total: 6.9
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 91345
+      triangles: 580
+      path: models/montana/ravalli/models-by-gers/f1031b59-6cf6-41c3-8c7e-3c2e4edbf941.gltf
+      manual: true
+      iterations: 3
+      gaps: Rear enclosed porch simplified; colours inferred (B&W photo).
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000745.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000745.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000745
+        evidence: &id003
+        - Craftsman side-gable, front gable porch, shed dormer 4 single-light
+        - massive round cobble pillars on low cobble wall, half-pillars flanking steps
+        - central entrance flanked 12-over-24 cottage windows, shingle lower/clapboard upper
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '91000745'
+        name: Harrington, Rose, House
+        address: 3709 East Side Hwy.
+        city: Stevensville
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: f1031b59-6cf6-41c3-8c7e-3c2e4edbf941
+        score: 55
+        assumptive: false
+        evidence:
+        - Westmost of 3709/3713/3717 trio; modern 4045 Eastside Hwy address inside footprint, sequential with 4051/4057 east.
+          NRHP point 11.4m.
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/91000745.py
+        review: pipeline/manual-review/91000745-REVIEW.md
+        iterations: 3
+        triangles: 590
+        eaveHeightM: 3.3
+        totalHeightM: 6.9
+      evidence:
+        quotes: *id003
+        textCache: .cache-nrhp-text/91000745.pdf
+        photosCache: .cache-nrhp-photos/91000745.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000745.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000745.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000745
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: f1031b59-6cf6-41c3-8c7e-3c2e4edbf941
+        nrhpRef: '91000745'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: Rear enclosed porch simplified; colours inferred (B&W photo).
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/91000745-render3.png
+        scores:
+          massingRoof: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 4
+        fix: Shed dormer face moved south and 4 windows raised clear of porch/main roofs with sloped dormer roof; porch gable
+          lowered; steps between half-pillars at porch front; darker wall per photo.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+  01ef1858-dbab-456a-8fe1-f565f2a90584:
+    gersId: 01ef1858-dbab-456a-8fe1-f565f2a90584
+    nrhpRefs:
+    - '91000732'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/01ef1858-dbab-456a-8fe1-f565f2a90584.gltf
+    modelPath: models/montana/ravalli/models-by-gers/01ef1858-dbab-456a-8fe1-f565f2a90584.gltf
+    bytes: 84901
+    sha256: d606d78b3b70a7303a2c8d961869fa46676896147a011af5c4c29f748cc529cd
+    web:
+    - ref: '91000732'
+      name: Cochran, William, House
+      city: Stevensville
+      county: Ravalli
+      address: 3713 East Side Hwy.
+      lon: -114.084007
+      lat: 46.512959
+      gers: 01ef1858-dbab-456a-8fe1-f565f2a90584
+      confidence: high
+      provisional: false
+      eave: 3.3
+      total: 6.9
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 84901
+      triangles: 530
+      path: models/montana/ravalli/models-by-gers/01ef1858-dbab-456a-8fe1-f565f2a90584.gltf
+      manual: true
+      iterations: 3
+      gaps: North addition simplified.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000732.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000732.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000732
+        evidence: &id004
+        - 1.5st side-gable parallel street, low wide shed dormer
+        - full-width engaged porch solid shingle balustrade square 6x6 posts brackets
+        - centre door flanked pairs 9-over-1, exterior brick chimney west
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '91000732'
+        name: Cochran, William, House
+        address: 3713 East Side Hwy.
+        city: Stevensville
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: 01ef1858-dbab-456a-8fe1-f565f2a90584
+        score: 55
+        assumptive: false
+        evidence:
+        - Middle of trio; modern 4051 Eastside Hwy inside footprint. Queue nearest f1031b59 REJECTED (Harrington 3709/4045).
+          NRHP point 12.1m.
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/91000732.py
+        review: pipeline/manual-review/91000732-REVIEW.md
+        iterations: 3
+        triangles: 538
+        eaveHeightM: 3.3
+        totalHeightM: 6.9
+      evidence:
+        quotes: *id004
+        textCache: .cache-nrhp-text/91000732.pdf
+        photosCache: .cache-nrhp-photos/91000732.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000732.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000732.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000732
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 01ef1858-dbab-456a-8fe1-f565f2a90584
+        nrhpRef: '91000732'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: North addition simplified.
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/91000732-render3.png
+        scores:
+          massingRoof: 3.5
+          openings: 3
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.5
+        fix: Flat porch slab replaced with sloped engaged porch roof; shed dormer lowered with sloped roof so 4 windows clear
+          it; steps moved to porch front; dark shingle gable ends.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+  8f83a4ff-0692-4d7e-a812-2674c50b4f5b:
+    gersId: 8f83a4ff-0692-4d7e-a812-2674c50b4f5b
+    nrhpRefs:
+    - '91000733'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/8f83a4ff-0692-4d7e-a812-2674c50b4f5b.gltf
+    modelPath: models/montana/ravalli/models-by-gers/8f83a4ff-0692-4d7e-a812-2674c50b4f5b.gltf
+    bytes: 60887
+    sha256: bcf92cabcdf865671d426a1bb2e5b783a01d73b48567d0cdba504fe1d988e788
+    web:
+    - ref: '91000733'
+      name: Cook, Wilbur, House
+      city: Stevensville
+      county: Ravalli
+      address: 3717 East Side Hwy.
+      lon: -114.083626
+      lat: 46.51297
+      gers: 8f83a4ff-0692-4d7e-a812-2674c50b4f5b
+      confidence: high
+      provisional: false
+      eave: 3.35
+      total: 6.6
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 60887
+      triangles: 364
+      path: models/montana/ravalli/models-by-gers/8f83a4ff-0692-4d7e-a812-2674c50b4f5b.gltf
+      manual: true
+      iterations: 3
+      gaps: Barn/garage outbuildings not modeled (complex=matched building).
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000733.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000733.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000733
+        evidence: &id005
+        - 1.5st side-gable, shingle to sill/clapboard upper contrasting bands
+        - large front-gable shingle porch centre 6x6 posts, 21-pane door flanked 9/1, 15/1 sides
+        - east concrete block chimney, north enclosed porch addition
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '91000733'
+        name: Cook, Wilbur, House
+        address: 3717 East Side Hwy.
+        city: Stevensville
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: 8f83a4ff-0692-4d7e-a812-2674c50b4f5b
+        score: 55
+        assumptive: false
+        evidence:
+        - Eastmost of trio; modern 4057 Eastside Hwy inside footprint. Queue nearest 01ef1858 REJECTED (Cochran). NRHP point
+          18.0m.
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/91000733.py
+        review: pipeline/manual-review/91000733-REVIEW.md
+        iterations: 3
+        triangles: 364
+        eaveHeightM: 3.35
+        totalHeightM: 6.6
+      evidence:
+        quotes: *id005
+        textCache: .cache-nrhp-text/91000733.pdf
+        photosCache: .cache-nrhp-photos/91000733.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000733.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000733.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000733
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 8f83a4ff-0692-4d7e-a812-2674c50b4f5b
+        nrhpRef: '91000733'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: Barn/garage outbuildings not modeled (complex=matched building).
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/91000733-render3.png
+        scores:
+          massingRoof: 3
+          openings: 3
+          features: 3
+          materials: 3.5
+          footprintFit: 3.5
+        fix: Main ridge lowered 6.15->5.5 and centre porch gable narrowed/lowered (4.9->4.35) to photo pitch; steps moved
+          to porch front; E chimney lowered.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+  93110b1b-7f37-4ffc-95d4-4ad934a78867:
+    gersId: 93110b1b-7f37-4ffc-95d4-4ad934a78867
+    nrhpRefs:
+    - '91000752'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/93110b1b-7f37-4ffc-95d4-4ad934a78867.gltf
+    modelPath: models/montana/ravalli/models-by-gers/93110b1b-7f37-4ffc-95d4-4ad934a78867.gltf
+    bytes: 300939
+    sha256: a9f3262b3ea98215190abeb691bbf539b11b76f433b9387984ce7c05df46d432
+    web:
+    - ref: '91000752'
+      name: May, Harry, House
+      city: Stevensville
+      county: Ravalli
+      address: 526 Third St.
+      lon: -114.085211
+      lat: 46.509417
+      gers: 93110b1b-7f37-4ffc-95d4-4ad934a78867
+      confidence: high
+      provisional: false
+      eave: 3.7
+      total: 9.2
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 300939
+      triangles: 2034
+      path: models/montana/ravalli/models-by-gers/93110b1b-7f37-4ffc-95d4-4ad934a78867.gltf
+      manual: true
+      iterations: 3
+      gaps: Carriage house NW not in footprint, not modeled; deep rectangle rooted as-is.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000752.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000752.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000752
+        evidence: &id006
+        - 1.5st rectangular steep hip roof, red brick lower, hipped dormers
+        - full-width S porch Tuscan columns battered piers, leaded wreath window
+        - N oversized dormer five 1/1, E panelled bay, W five-sided bay
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '91000752'
+        name: May, Harry, House
+        address: 526 Third St.
+        city: Stevensville
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: 93110b1b-7f37-4ffc-95d4-4ad934a78867
+        score: 70
+        assumptive: false
+        evidence:
+        - 526 East 3rd address point inside 9.8x21.2m rectangular footprint; 524 in merged western candidate a9fc057c rejected.
+          NRHP point 7.5m.
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/91000752.py
+        review: pipeline/manual-review/91000752-REVIEW.md
+        iterations: 3
+        triangles: 2094
+        eaveHeightM: 3.7
+        totalHeightM: 9.2
+      evidence:
+        quotes: *id006
+        textCache: .cache-nrhp-text/91000752.pdf
+        photosCache: .cache-nrhp-photos/91000752.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000752.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000752.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000752
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 93110b1b-7f37-4ffc-95d4-4ad934a78867
+        nrhpRef: '91000752'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: Carriage house NW not in footprint, not modeled; deep rectangle rooted as-is.
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/91000752-render3.png
+        scores:
+          massingRoof: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 3.5
+        fix: E/W bays and block chimneys pulled inside 9.8m footprint rectangle; S dormer moved south with paired 2/2 windows
+          clear of hip slope, dormer windows enlarged; ridge 8.6->8.2; wreath window clear of column.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+  1243891e-7abe-4e1c-bf01-352e31fa5a0b:
+    gersId: 1243891e-7abe-4e1c-bf01-352e31fa5a0b
+    nrhpRefs:
+    - '91000766'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: models-by-gers/1243891e-7abe-4e1c-bf01-352e31fa5a0b.gltf
+    modelPath: models/montana/ravalli/models-by-gers/1243891e-7abe-4e1c-bf01-352e31fa5a0b.gltf
+    bytes: 38299
+    sha256: 02372b89c6476731b65271784e967263a7ebb9ab3d0155c1a7f026b9b00db0d8
+    web:
+    - ref: '91000766'
+      name: Williams House
+      city: Stevensville
+      county: Ravalli
+      address: 500 Fifth St.
+      lon: -114.087016
+      lat: 46.506564
+      gers: 1243891e-7abe-4e1c-bf01-352e31fa5a0b
+      confidence: high
+      provisional: false
+      eave: 3.25
+      total: 6.5
+      heightSource: nomination-photo-ratio+overture-height
+      bytes: 38299
+      triangles: 204
+      path: models/montana/ravalli/models-by-gers/1243891e-7abe-4e1c-bf01-352e31fa5a0b.gltf
+      manual: true
+      iterations: 3
+      gaps: NE addition merged in footprint north portion, simplified.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000766.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000766.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000766
+        evidence: &id007
+        - 1st Queen Anne combination hip/gable, clapboard rubble stone foundation
+        - S gabled wing west pent roof cottage window, open porch east chamfered posts
+        - W half-hexagonal bay pair+singles 1/1, NE hip addition
+        photoPages:
+        - 1
+      heightNote: Manual bespoke; footprint Overture 2026-12-16.0; heights from nomination/photo ratio checked vs Overture
+        height.
+      reviewer: independent-judge
+    metadata:
+      nrhp:
+        ref: '91000766'
+        name: Williams House
+        address: 500 Fifth St.
+        city: Stevensville
+        county: Ravalli
+        state: MONTANA
+      match:
+        status: matched
+        gers: 1243891e-7abe-4e1c-bf01-352e31fa5a0b
+        score: 70
+        assumptive: false
+        evidence:
+        - '500 5th St address inside footprint. Queue nearest ceffdbc0 REJECTED: 416 5th (twin Stone House) address inside
+          ceff. NRHP point 28.3m but address-in-footprint decisive.'
+        overtureRelease: 2026-12-16.0
+        boundsEnvelopePlus1km:
+        - -114.1746
+        - 46.23
+        - -114.0709
+        - 46.5218
+      model:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/91000766.py
+        review: pipeline/manual-review/91000766-REVIEW.md
+        iterations: 3
+        triangles: 244
+        eaveHeightM: 3.25
+        totalHeightM: 6.5
+      evidence:
+        quotes: *id007
+        textCache: .cache-nrhp-text/91000766.pdf
+        photosCache: .cache-nrhp-photos/91000766.pdf
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000766.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000766.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000766
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 1243891e-7abe-4e1c-bf01-352e31fa5a0b
+        nrhpRef: '91000766'
+        noGenericGenerator: true
+        noPhotoTextures: true
+        gaps: NE addition merged in footprint north portion, simplified.
+      reviewer: independent-judge
+      independentReview:
+        date: '2026-12-28'
+        reviewer: independent-judge
+        verdict: finished
+        render: pipeline/manual-review/91000766-render3.png
+        scores:
+          massingRoof: 3
+          openings: 3.5
+          features: 3
+          materials: 4
+          footprintFit: 3.5
+        fix: Removed invented chimney and wing gable window (neither in text/photo); main hip 5.55->4.95, wing gable 5.15->4.65,
+          NE hip and bay gable lowered to 1-story cottage pitch; porch roof thinned.
+        note: Judge did not sculpt; re-read nomination text/photos cache in index, viewed render2+photo sheet, fixed largest
+          discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
+    reviewer: independent-judge
+    iterations: 3
+churn20261228:
+  overtureRelease: 2026-12-16.0
+  boundsEnvelopePlus1km:
+  - -114.1746
+  - 46.23
+  - -114.0709
+  - 46.5218
+  refs:
+  - '88001292'
+  - '88001295'
+  - '91000745'
+  - '91000732'
+  - '91000733'
+  - '91000752'
+  - '91000766'

@@ -3,11 +3,11 @@ state: montana
 county: Gallatin
 countySlug: gallatin
 counts:
-  entries: 68
-  finished: 66
+  entries: 74
+  finished: 72
   held: 2
   queued: 0
-  publishableRefs: 66
+  publishableRefs: 72
 models:
   0450c0e1-d7c0-448c-9ee0-7b9dd719fada:
     gersId: 0450c0e1-d7c0-448c-9ee0-7b9dd719fada
@@ -21793,3 +21793,682 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/87001799.py
+  f39e06c4-7b41-4a11-b705-5c771b370461:
+    gersId: f39e06c4-7b41-4a11-b705-5c771b370461
+    nrhpRefs:
+    - '82003164'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/f39e06c4-7b41-4a11-b705-5c771b370461.gltf
+    modelPath: models/montana/gallatin/models-by-gers/f39e06c4-7b41-4a11-b705-5c771b370461.gltf
+    bytes: 79552
+    sha256: 42dbf16086501135e4778cfa096d80e2d03b1a9fe07a87849a4bc16c600a484d
+    web:
+    - ref: '82003164'
+      name: Maudlow School
+      city: Belgrade
+      county: Gallatin
+      address: Milwaukee Rd.
+      lon: -111.1714692
+      lat: 46.1076257
+      gers: f39e06c4-7b41-4a11-b705-5c771b370461
+      confidence: medium
+      provisional: true
+      eave: 6.2
+      total: 9.7
+      heightSource: photo-proportion (Overture ML rejected, see gaps)
+      bytes: 79552
+      triangles: 510
+      path: models/montana/gallatin/models-by-gers/f39e06c4-7b41-4a11-b705-5c771b370461.gltf
+      manual: true
+      iterations: 3
+      gaps: &id003
+      - Overture ML height 4.37 m rejected; eave/ridge by photo proportion
+      - South fenestration inferred; sign rendered as board, lettering not modelled
+      - Footprint parallelogram skew retained; roof centred on centroid
+      footprintMismatch: Footprint 8.6x13.4 m skewed parallelogram fits rectangular two-room plan; no text dimensions to check.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003164.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003164.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003164
+        evidence: &id002
+        - two story, detached, rectangular, frame two room school with clapboard siding and a gable roof
+        - west wall five windows upper / seven lower; east wall five upper / three lower + side door
+        - north wall central door with small window above on second level
+        - 'photo p.1: white clapboard, steep gable, 1909 SCHOOL DISTRICT 31 MAUDLOW sign, two chimneys'
+        photoPages:
+        - 1
+        cache: conflation/gallatin-churn/cache/82003164-Text.pdf + 82003164-Photos.pdf
+      heightNote: Heights by nomination/photo proportion; Overture height rejected where noted in gaps.
+    metadata:
+      gersId: f39e06c4-7b41-4a11-b705-5c771b370461
+      nrhp:
+        ref: '82003164'
+        name: Maudlow School
+        address: Milwaukee Rd.
+        city: Belgrade
+        county: Gallatin
+        state: MONTANA
+        point:
+        - -111.172230263
+        - 46.107449062
+        resourceType: building
+        tier: B
+      match:
+        status: matched-assumptive
+        assumptive: true
+        score: 28.7
+        tier: B
+        gers: f39e06c4-7b41-4a11-b705-5c771b370461
+        overtureRelease: 2026-12-16.0
+        envelope1km:
+        - -111.18518714492822
+        - 46.09840256299511
+        - -111.15927338107178
+        - 46.11649556100489
+        crs: WGS84
+        evidence:
+        - 'Reassigned in latest Overture 2026-12-16.0: f39e06c4 class school/subtype education, num_floors 2, 117.6 m2, 57.2
+          m E of NRHP point'
+        - Rejected nearest dcc65417 (25.6 m2 ML shed, 17.9 m) and 20a88462 (29.7 m2 school-tagged, 38.3 m) on size vs two-room
+          two-storey text
+        - 'Assumptive flagged: no address/name point; convergence is class+floors+size+orientation only'
+        phase1: conflation/gallatin-churn/phase1.json
+      model:
+        slug: '82003164'
+        name: Maudlow School
+        nrhpRef: '82003164'
+        buildingId: f39e06c4-7b41-4a11-b705-5c771b370461
+        eaveHeightM: 6.2
+        totalHeightM: 9.7
+        bytes: 79552
+        triangles: 510
+        manual: true
+        iterations: 3
+        script: pipeline/manual/82003164.py
+        review: pipeline/manual-review/82003164-REVIEW.md
+        reviewer: 'independent-judge 5321ac91-61c8-4fac-8664-dc46443df197 (did not sculpt) 2026-12-28'
+        judgeScores: {massingRoof: 3.5, openingsBays: 4, porchTowerFeatures: 3, materialsColor: 4, footprintFit: 3.5}
+        judgeFixRender3: 'sign centred in gable as painted lines, attic window centred (was black slab yawed off gable)'
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: f39e06c4-7b41-4a11-b705-5c771b370461
+        nrhpRef: '82003164'
+        method: Manual bespoke from nomination text+photos read/viewed, render-vs-photo iteration x3, critical judge fix render3;
+          Overture footprint roots/orients; no generator, no Overpass, no photo textures
+        materials: *id001
+        evidence: *id002
+        gaps: *id003
+        footprintMismatch: Footprint 8.6x13.4 m skewed parallelogram fits rectangular two-room plan; no text dimensions to
+          check.
+  366a865f-f021-4336-8e02-650994fa75f9:
+    gersId: 366a865f-f021-4336-8e02-650994fa75f9
+    nrhpRefs:
+    - '87001828'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/366a865f-f021-4336-8e02-650994fa75f9.gltf
+    modelPath: models/montana/gallatin/models-by-gers/366a865f-f021-4336-8e02-650994fa75f9.gltf
+    bytes: 87290
+    sha256: a35e358df9196dbd0f54307f363d9b0aa2c5074026f338f13e1a35455e84e528
+    web:
+    - ref: '87001828'
+      name: Panton House
+      city: Bozeman
+      county: Gallatin
+      address: 801 S. Seventh
+      lon: -111.0469903
+      lat: 45.6710562
+      gers: 366a865f-f021-4336-8e02-650994fa75f9
+      confidence: medium
+      provisional: true
+      eave: 6.0
+      total: 9.2
+      heightSource: photo-proportion (Overture ML rejected, see gaps)
+      bytes: 87290
+      triangles: 564
+      path: models/montana/gallatin/models-by-gers/366a865f-f021-4336-8e02-650994fa75f9.gltf
+      manual: true
+      iterations: 3
+      gaps: &id006
+      - Overture ML height 4.93 m rejected for 2.5 storeys; heights by photo proportion
+      - Footprint rectangle merges L-plan/porch/bay; bay and porch sculpted proud
+      - Infilled first-floor ell windows not distinguished
+      footprintMismatch: 'Rectangle 13.9x11.8 m vs text L-plan: ell/bay/porch read into south/east edges, labelled.'
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001828.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001828.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001828
+        evidence: &id005
+        - detached two-and-one-half story L-shaped plan, open front porch, paneled supports, beveled apron
+        - two offset front entrances, frame vestibule before north entrance, half-hexagonal two-story bay on southern ell
+        - brick veneer, cross gable roof black-brown shingles, gable dormers, boxed eaves, central brick chimney
+        - 'photo p.1 looking SW: east front, cottage window, porch across facade'
+        photoPages:
+        - 1
+        cache: conflation/gallatin-churn/cache/87001828-Text.pdf + 87001828-Photos.pdf
+      heightNote: Heights by nomination/photo proportion; Overture height rejected where noted in gaps.
+    metadata:
+      gersId: 366a865f-f021-4336-8e02-650994fa75f9
+      nrhp:
+        ref: '87001828'
+        name: Panton House
+        address: 801 S. Seventh
+        city: Bozeman
+        county: Gallatin
+        state: MONTANA
+        point:
+        - -111.034159873
+        - 45.67131575
+        resourceType: building
+        tier: B
+      match:
+        status: matched-assumptive
+        assumptive: true
+        score: 26.8
+        tier: B
+        gers: 366a865f-f021-4336-8e02-650994fa75f9
+        overtureRelease: 2026-12-16.0
+        envelope1km:
+        - -111.04701541455951
+        - 45.66226925099511
+        - -111.02130433144048
+        - 45.68036224900489
+        crs: WGS84
+        evidence:
+        - 'NRHP point (-111.03416,45.67132) is ~1 km E of 801 S 7th Ave; queue candidates rejected by contained addresses:
+          a679bae7=131 E Alderson, 43ad8ec1=129 E Alderson, d862a2da=133 E Alderson, 1b70680e=114 E College'
+        - 'Reassigned in latest Overture 2026-12-16.0 by road/number convergence: 366a865f first house S of College on W side
+          of S 7th Ave, 803 S 7th Ave address point inside footprint (801 absent in Overture), 161.0 m2, front east'
+        - 'Assumptive flagged: exact 801 address point absent; 803 point inside + corner lots 1-3 + 1893 form'
+        phase1: conflation/gallatin-churn/phase1.json
+      model:
+        slug: '87001828'
+        name: Panton House
+        nrhpRef: '87001828'
+        buildingId: 366a865f-f021-4336-8e02-650994fa75f9
+        eaveHeightM: 6.0
+        totalHeightM: 9.2
+        bytes: 87290
+        triangles: 564
+        manual: true
+        iterations: 3
+        script: pipeline/manual/87001828.py
+        review: pipeline/manual-review/87001828-REVIEW.md
+        reviewer: 'independent-judge 5321ac91-61c8-4fac-8664-dc46443df197 (did not sculpt) 2026-12-28'
+        judgeScores: {massingRoof: 3.5, openingsBays: 3, porchTowerFeatures: 3.5, materialsColor: 4, footprintFit: 3}
+        judgeFixRender3: 'half-hex bay phase=0 flat south face, bay windows flush S/SW/SE (were floating slits on point-south prism)'
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 366a865f-f021-4336-8e02-650994fa75f9
+        nrhpRef: '87001828'
+        method: Manual bespoke from nomination text+photos read/viewed, render-vs-photo iteration x3, critical judge fix render3;
+          Overture footprint roots/orients; no generator, no Overpass, no photo textures
+        materials: *id004
+        evidence: *id005
+        gaps: *id006
+        footprintMismatch: 'Rectangle 13.9x11.8 m vs text L-plan: ell/bay/porch read into south/east edges, labelled.'
+  d9619cbd-7a66-454b-9ff0-b47ddf9f0391:
+    gersId: d9619cbd-7a66-454b-9ff0-b47ddf9f0391
+    nrhpRefs:
+    - '81000346'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/d9619cbd-7a66-454b-9ff0-b47ddf9f0391.gltf
+    modelPath: models/montana/gallatin/models-by-gers/d9619cbd-7a66-454b-9ff0-b47ddf9f0391.gltf
+    bytes: 74871
+    sha256: b34f661cf37a64900a076ca4627ba649f6a7312a6fbe5dfd0a6f375fce28f876
+    web:
+    - ref: '81000346'
+      name: Rea School
+      city: Bozeman
+      county: Gallatin
+      address: W of Bozeman
+      lon: -111.1247925
+      lat: 45.672033
+      gers: d9619cbd-7a66-454b-9ff0-b47ddf9f0391
+      confidence: medium
+      provisional: true
+      eave: 3.7
+      total: 6.45
+      heightSource: photo-proportion (Overture ML rejected, see gaps)
+      bytes: 74871
+      triangles: 484
+      path: models/montana/gallatin/models-by-gers/d9619cbd-7a66-454b-9ff0-b47ddf9f0391.gltf
+      manual: true
+      iterations: 3
+      gaps: &id009
+      - 1962 east addition visible in photo is outside footprint and omitted
+      - Footprint 8.9x13.5 m longer N-S than text square plan; main hip set north, porch fills south/west
+      - Dormer windows covered in photo, modelled pale
+      footprintMismatch: Footprint length exceeds square-plan text; porch zone accounts for south strip, labelled.
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000346.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000346.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000346
+        evidence: &id008
+        - one story detached square plan frame, hip roof, clapboard siding
+        - five large windows north wall; west three small square windows + secondary/basement doors
+        - central door flanked by four symmetrical windows; raised L porch south+west
+        - gable dormer two small windows N+S; 1962 addition east wall; concrete foundation
+        - 'photo p.1: south front, steep hip, covered dormer, tall brick chimney, low east addition'
+        photoPages:
+        - 1
+        cache: conflation/gallatin-churn/cache/81000346-Text.pdf + 81000346-Photos.pdf
+      heightNote: Heights by nomination/photo proportion; Overture height rejected where noted in gaps.
+    metadata:
+      gersId: d9619cbd-7a66-454b-9ff0-b47ddf9f0391
+      nrhp:
+        ref: '81000346'
+        name: Rea School
+        address: W of Bozeman
+        city: Bozeman
+        county: Gallatin
+        state: MONTANA
+        point:
+        - -111.124995976
+        - 45.671972408
+        resourceType: building
+        tier: B
+      match:
+        status: matched-assumptive
+        assumptive: true
+        score: 31.0
+        tier: B
+        gers: d9619cbd-7a66-454b-9ff0-b47ddf9f0391
+        overtureRelease: 2026-12-16.0
+        envelope1km:
+        - -111.13785166839114
+        - 45.66292590899511
+        - -111.11214028360885
+        - 45.68101890700489
+        crs: WGS84
+        evidence:
+        - 'd9619cbd verified in latest Overture 2026-12-16.0: 121.4 m2, USGS lidar h5.3, 11.4 m E of NRHP point'
+        - 'Rejected fa506337 (171.2 m2, h3.8): 5170 Gooch Hill Road address point inside it (house); 156acee7=5130 Gooch Hill
+          likewise'
+        - 'Assumptive flagged: nearest <=25 m but no road/name point for school'
+        phase1: conflation/gallatin-churn/phase1.json
+      model:
+        slug: '81000346'
+        name: Rea School
+        nrhpRef: '81000346'
+        buildingId: d9619cbd-7a66-454b-9ff0-b47ddf9f0391
+        eaveHeightM: 3.7
+        totalHeightM: 6.45
+        bytes: 74871
+        triangles: 484
+        manual: true
+        iterations: 3
+        script: pipeline/manual/81000346.py
+        review: pipeline/manual-review/81000346-REVIEW.md
+        reviewer: 'independent-judge 5321ac91-61c8-4fac-8664-dc46443df197 (did not sculpt) 2026-12-28'
+        judgeScores: {massingRoof: 3.5, openingsBays: 3.5, porchTowerFeatures: 3.5, materialsColor: 4, footprintFit: 3}
+        judgeFixRender3: 'L-porch slabs flush east/north, stouter posts, lower apron (were floating slab tips beyond footprint)'
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: d9619cbd-7a66-454b-9ff0-b47ddf9f0391
+        nrhpRef: '81000346'
+        method: Manual bespoke from nomination text+photos read/viewed, render-vs-photo iteration x3, critical judge fix render3;
+          Overture footprint roots/orients; no generator, no Overpass, no photo textures
+        materials: *id007
+        evidence: *id008
+        gaps: *id009
+        footprintMismatch: Footprint length exceeds square-plan text; porch zone accounts for south strip, labelled.
+  f7702b83-6619-4cbe-a67f-952fb06aed82:
+    gersId: f7702b83-6619-4cbe-a67f-952fb06aed82
+    nrhpRefs:
+    - '87001838'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf
+    modelPath: models/montana/gallatin/models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf
+    bytes: 56129
+    sha256: 7bac95924050f97f271e358eae3669c7cd261c889e7b83aeba0b6f264f928f97
+    web:
+    - ref: '87001838'
+      name: Spieth Houses - 204 N. Bozeman
+      city: Bozeman
+      county: Gallatin
+      address: 204 N. Bozeman
+      lon: -111.0340839
+      lat: 45.6816521
+      gers: f7702b83-6619-4cbe-a67f-952fb06aed82
+      confidence: medium
+      provisional: true
+      eave: 4.3
+      total: 7.9
+      heightSource: photo-proportion (Overture ML rejected, see gaps)
+      bytes: 56129
+      triangles: 342
+      path: models/montana/gallatin/models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf
+      manual: true
+      iterations: 3
+      gaps: &id012
+      - Canted entrance simplified to diagonal door panel
+      - Rear T-111 enclosure not modelled
+      footprintMismatch: Footprint 8.3x14.5 m rectangle; porch sculpted proud S/W.
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001838.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001838.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001838
+        evidence: &id011
+        - '204: 1.5-storey rectangular plan, shed wrap porch Doric columns, balustrade, gable overdoor diagonal corner entrance'
+        - shiplap, gable roof asphalt shingles, boxed overhanging eaves, fish-scale gable ends, central brick chimney
+        - 'photo p.1 looking N: 204 left/west, gable front, porch wrap'
+        photoPages:
+        - 1
+        cache: conflation/gallatin-churn/cache/87001838-Text.pdf + 87001838-Photos.pdf
+      heightNote: Heights by nomination/photo proportion; Overture height rejected where noted in gaps.
+    metadata:
+      gersId: f7702b83-6619-4cbe-a67f-952fb06aed82
+      nrhp:
+        ref: '87001838'
+        name: Spieth Houses - 204 N. Bozeman
+        address: 204 N. Bozeman
+        city: Bozeman
+        county: Gallatin
+        state: MONTANA
+        point:
+        - -111.033781012
+        - 45.68193694
+        resourceType: building
+        tier: B
+      match:
+        status: matched-assumptive
+        assumptive: true
+        score: 32.5
+        tier: B
+        gers: f7702b83-6619-4cbe-a67f-952fb06aed82
+        overtureRelease: 2026-12-16.0
+        envelope1km: &id013
+        - -111.04663899384464
+        - 45.67289044099511
+        - -111.02092303015537
+        - 45.69098343900489
+        crs: WGS84
+        evidence:
+        - Exact address 204 North Bozeman Avenue point inside f7702b83 in latest Overture 2026-12-16.0 (120.7 m2, lidar h8.2)
+        - Rejected nearest 14031ada (30.0 m2 shed) and merged 4cd5f8e1 (454.5 m2, 219 E Lamme)
+        - Assumptive flagged only for NRHP point offset N of both houses; address containment is exact
+        phase1: conflation/gallatin-churn/phase1.json
+      model:
+        slug: '87001838'
+        name: Spieth Houses - 204 N. Bozeman
+        nrhpRef: '87001838'
+        buildingId: f7702b83-6619-4cbe-a67f-952fb06aed82
+        eaveHeightM: 4.3
+        totalHeightM: 7.9
+        bytes: 56129
+        triangles: 342
+        manual: true
+        iterations: 3
+        script: pipeline/manual/87001838.py
+        review: pipeline/manual-review/87001838-REVIEW.md
+        reviewer: 'independent-judge 5321ac91-61c8-4fac-8664-dc46443df197 (did not sculpt) 2026-12-28'
+        judgeScores: {massingRoof: 3.5, openingsBays: 3.5, porchTowerFeatures: 3.5, materialsColor: 3.5, footprintFit: 4}
+        judgeFixRender3: 'canted corner door seated on raised porch + roof gable overdoor (was slab hanging below apron)'
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: f7702b83-6619-4cbe-a67f-952fb06aed82
+        nrhpRef: '87001838'
+        method: Manual bespoke from nomination text+photos read/viewed, render-vs-photo iteration x3, critical judge fix render3;
+          Overture footprint roots/orients; no generator, no Overpass, no photo textures
+        materials: *id010
+        evidence: *id011
+        gaps: *id012
+        footprintMismatch: Footprint 8.3x14.5 m rectangle; porch sculpted proud S/W.
+  40136ad0-4089-4cf5-bb0a-b08f0426b95f:
+    gersId: 40136ad0-4089-4cf5-bb0a-b08f0426b95f
+    nrhpRefs:
+    - '87001838'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/40136ad0-4089-4cf5-bb0a-b08f0426b95f.gltf
+    modelPath: models/montana/gallatin/models-by-gers/40136ad0-4089-4cf5-bb0a-b08f0426b95f.gltf
+    bytes: 64432
+    sha256: cd8e26fdc16ce5320023ecc9515d411257b65b5f5e218e56838e07932165e027
+    web:
+    - ref: '87001838'
+      name: Spieth Houses - 209 E. Lamme
+      city: Bozeman
+      county: Gallatin
+      address: 209 E. Lamme
+      lon: -111.0338442
+      lat: 45.6816764
+      gers: 40136ad0-4089-4cf5-bb0a-b08f0426b95f
+      confidence: medium
+      provisional: true
+      eave: 4.3
+      total: 7.5
+      heightSource: photo-proportion (Overture ML rejected, see gaps)
+      bytes: 64432
+      triangles: 400
+      path: models/montana/gallatin/models-by-gers/40136ad0-4089-4cf5-bb0a-b08f0426b95f.gltf
+      manual: true
+      iterations: 3
+      gaps: &id016
+      - Footprint area contradicts text smaller-than-204; massing kept footprint-rooted and labelled
+      - Rear west porch simplified into wrap porch
+      footprintMismatch: 185.4 m2 footprint vs text smaller house; porch/bays included in polygon.
+      materials: &id014
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001838.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001838.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001838
+        evidence: &id015
+        - '209: smaller 1.5-storey cross-axial plan, coursed stone foundation, entrance west side of front'
+        - half-hexagonal bays south+west, cottage window leaded transom centre south bay
+        - green asphalt shingles, boxed eaves, central chimney, Doric porch SW + rear west porch
+        - 'photo p.1 looking N: 209 right/east, gable front, bay'
+        photoPages:
+        - 1
+        cache: conflation/gallatin-churn/cache/87001838-Text.pdf + 87001838-Photos.pdf
+      heightNote: Heights by nomination/photo proportion; Overture height rejected where noted in gaps.
+    metadata:
+      gersId: 40136ad0-4089-4cf5-bb0a-b08f0426b95f
+      nrhp:
+        ref: '87001838'
+        name: Spieth Houses - 209 E. Lamme
+        address: 209 E. Lamme
+        city: Bozeman
+        county: Gallatin
+        state: MONTANA
+        point:
+        - -111.033781012
+        - 45.68193694
+        resourceType: building
+        tier: B
+      match:
+        status: matched-assumptive
+        assumptive: true
+        score: 32.5
+        tier: B
+        gers: 40136ad0-4089-4cf5-bb0a-b08f0426b95f
+        overtureRelease: 2026-12-16.0
+        envelope1km: *id013
+        crs: WGS84
+        evidence:
+        - Exact address 209 East Lamme Street point inside 40136ad0 in latest Overture 2026-12-16.0 (185.4 m2, lidar h7.2)
+        - Rejected nearest shed/merged candidates as for 204
+        - 'Assumptive flagged: footprint larger than text ''smaller'' house, includes porch/bays'
+        phase1: conflation/gallatin-churn/phase1.json
+      model:
+        slug: '87001838'
+        name: Spieth Houses - 209 E. Lamme
+        nrhpRef: '87001838'
+        buildingId: 40136ad0-4089-4cf5-bb0a-b08f0426b95f
+        eaveHeightM: 4.3
+        totalHeightM: 7.5
+        bytes: 64432
+        triangles: 400
+        manual: true
+        iterations: 3
+        script: pipeline/manual/87001838.py
+        review: pipeline/manual-review/87001838-REVIEW.md
+        reviewer: 'independent-judge 5321ac91-61c8-4fac-8664-dc46443df197 (did not sculpt) 2026-12-28'
+        judgeScores: {massingRoof: 3, openingsBays: 3.5, porchTowerFeatures: 3.5, materialsColor: 4, footprintFit: 3}
+        judgeFixRender3: 'porch SW-corner only per text, south bay/cottage window exposed, flat bay faces (was full-front slab cutting bay)'
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 40136ad0-4089-4cf5-bb0a-b08f0426b95f
+        nrhpRef: '87001838'
+        method: Manual bespoke from nomination text+photos read/viewed, render-vs-photo iteration x3, critical judge fix render3;
+          Overture footprint roots/orients; no generator, no Overpass, no photo textures
+        materials: *id014
+        evidence: *id015
+        gaps: *id016
+        footprintMismatch: 185.4 m2 footprint vs text smaller house; porch/bays included in polygon.
+  5c42edec-3647-4b58-8ded-75f5b3261573:
+    gersId: 5c42edec-3647-4b58-8ded-75f5b3261573
+    nrhpRefs:
+    - '00001566'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/5c42edec-3647-4b58-8ded-75f5b3261573.gltf
+    modelPath: models/montana/gallatin/models-by-gers/5c42edec-3647-4b58-8ded-75f5b3261573.gltf
+    bytes: 114373
+    sha256: cbb63c0ff54ff3dcf2a44854ba91be45ad2eaf66e4b18b2231e590694d87074f
+    web:
+    - ref: '00001566'
+      name: Methodist Episcopal Church
+      city: Three Forks
+      county: Gallatin
+      address: 116 Cedar St.
+      lon: -111.5497582
+      lat: 45.8932509
+      gers: 5c42edec-3647-4b58-8ded-75f5b3261573
+      confidence: medium
+      provisional: true
+      eave: 5.4
+      total: 11.8
+      heightSource: photo-proportion (Overture ML rejected, see gaps)
+      bytes: 114373
+      triangles: 752
+      path: models/montana/gallatin/models-by-gers/5c42edec-3647-4b58-8ded-75f5b3261573.gltf
+      manual: true
+      iterations: 3
+      gaps: &id019
+      - Overture ML height 5.0 m rejected; eave/ridge/tower by photo proportion + 30 ft ceiling
+      - 1957 west annex separate GERS, excluded
+      - Tracery simplified to mullion bars; stained glass not textured
+      footprintMismatch: Footprint 20.4x12.7 m fits rectangular church+tower; tower sculpted at SE within footprint.
+      materials: &id017
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001566.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001566.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001566
+        evidence: &id018
+        - brick one-story rectangular Late Gothic Revival, raised concrete foundation, steeply-pitched parapetted cross-gable
+          roof
+        - large pointed-arch tracery windows gable ends north/east/south; massive Norman bell tower south side of east facade,
+          stepped parapet, corner buttresses
+        - tower shortened 20 ft after 1925 earthquake; sanctuary 32x32 ft, 30 ft ceiling
+        - 'photos pp.1,3,5,7 viewed: quake damage, original tower, current east front, south elevation'
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        cache: conflation/gallatin-churn/cache/00001566-Text.pdf + 00001566-Photos.pdf
+      heightNote: Heights by nomination/photo proportion; Overture height rejected where noted in gaps.
+    metadata:
+      gersId: 5c42edec-3647-4b58-8ded-75f5b3261573
+      nrhp:
+        ref: '00001566'
+        name: Methodist Episcopal Church
+        address: 116 Cedar St.
+        city: Three Forks
+        county: Gallatin
+        state: MONTANA
+        point:
+        - -111.550837622
+        - 45.895148114
+        resourceType: building
+        tier: B
+      match:
+        status: matched-assumptive
+        assumptive: true
+        score: 29.3
+        tier: B
+        gers: 5c42edec-3647-4b58-8ded-75f5b3261573
+        overtureRelease: 2026-12-16.0
+        envelope1km:
+        - -111.56374488122954
+        - 45.88610161499511
+        - -111.53793036277047
+        - 45.90419461300489
+        crs: WGS84
+        evidence:
+        - NRHP point ~210 m N of 116 East Cedar Street address point; queue candidates rejected (9317b9b5=3 N 1st Ave E, ef3d6003=9
+          N 1st Ave E contained addresses; ML fragments)
+        - Reassigned in latest Overture 2026-12-16.0 to named 'United Methodist Church' 5c42edec, class church/subtype religious,
+          259.8 m2, 20.4x12.7 m, 8.6 m from 116 E Cedar point
+        - 'Assumptive flagged: address point lies inside adjacent west annex 2b6609da (excluded, 1957 annex), not church footprint'
+        phase1: conflation/gallatin-churn/phase1.json
+      model:
+        slug: '00001566'
+        name: Methodist Episcopal Church
+        nrhpRef: '00001566'
+        buildingId: 5c42edec-3647-4b58-8ded-75f5b3261573
+        eaveHeightM: 5.4
+        totalHeightM: 11.8
+        bytes: 114373
+        triangles: 752
+        manual: true
+        iterations: 3
+        script: pipeline/manual/00001566.py
+        review: pipeline/manual-review/00001566-REVIEW.md
+        reviewer: 'independent-judge 5321ac91-61c8-4fac-8664-dc46443df197 (did not sculpt) 2026-12-28'
+        judgeScores: {massingRoof: 4, openingsBays: 3.5, porchTowerFeatures: 4, materialsColor: 4, footprintFit: 4}
+        judgeFixRender3: 'pointed-arch heads on E/N/S tracery windows (were rectangular slabs)'
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 5c42edec-3647-4b58-8ded-75f5b3261573
+        nrhpRef: '00001566'
+        method: Manual bespoke from nomination text+photos read/viewed, render-vs-photo iteration x3, critical judge fix render3;
+          Overture footprint roots/orients; no generator, no Overpass, no photo textures
+        materials: *id017
+        evidence: *id018
+        gaps: *id019
+        footprintMismatch: Footprint 20.4x12.7 m fits rectangular church+tower; tower sculpted at SE within footprint.

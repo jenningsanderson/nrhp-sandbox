@@ -3,11 +3,11 @@ state: montana
 county: Big Horn
 countySlug: big_horn
 counts:
-  entries: 19
-  finished: 17
-  held: 2
+  entries: 24
+  finished: 21
+  held: 3
   queued: 0
-  publishableRefs: 17
+  publishableRefs: 21
 models:
   28533ac0-ec21-40f6-87d3-0d01d14af3db:
     gersId: 28533ac0-ec21-40f6-87d3-0d01d14af3db
@@ -5506,3 +5506,1917 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/87001275.py
+  99c568ec-4dae-4231-bddb-1938cbab10ca:
+    gersId: 99c568ec-4dae-4231-bddb-1938cbab10ca
+    nrhpRefs:
+    - '91000371'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Big Horn
+    countySlug: big_horn
+    alsoInCounties: []
+    modelFile: models-by-gers/99c568ec-4dae-4231-bddb-1938cbab10ca.gltf
+    modelPath: models/montana/big_horn/models-by-gers/99c568ec-4dae-4231-bddb-1938cbab10ca.gltf
+    bytes: 85144
+    sha256: 634e69f9b12896749fc59646616c4fd1ed519cea8cd5bb5bddfd1fb9a98cc469
+    web:
+    - ref: '91000371'
+      name: Boyum, John, House
+      city: Hardin
+      county: Big Horn
+      address: 225 W. Sixth St.
+      lon: -107.61030207099998
+      lat: 45.734667467000065
+      gers: 99c568ec-4dae-4231-bddb-1938cbab10ca
+      manual: true
+      assumptive: true
+      eave: 3.3
+      total: 6.45
+      bytes: 85144
+      path: models/montana/big_horn/models-by-gers/99c568ec-4dae-4231-bddb-1938cbab10ca.gltf
+      iterations: 4
+      gaps: &id001
+      - Garage E rear contributing separate footprint not modeled
+      - Shingle/clapboard bands simplified, colours from B/W photo + text only
+      - NE footprint notch is ML geometry, roof prism covers it
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000371.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000371.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000371
+    metadata:
+      nrhp:
+        ref: '91000371'
+        name: Boyum, John, House
+        category: building
+        address: 225 W. Sixth St.
+        city: Hardin
+        county: Big Horn
+        state: Montana
+        lon: -107.61030207099998
+        lat: 45.734667467000065
+        listed: 1991-04-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000371.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000371.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000371
+      match:
+        status: matched
+        gers: 99c568ec-4dae-4231-bddb-1938cbab10ca
+        tier: B
+        queueScore: 32.2
+        distanceM: 8.88
+        areaM2: 125.2
+        assumptive: true
+        evidence:
+        - 'Nearest 4b83757f-c202-4bc7-bd59-7c25961a4192 (8.03m) rejected: contains exact address 611 North Cody Avenue, not
+          225 W Sixth'
+        - 'Reassigned 99c568ec (8.88m): contains exact address 225 6th Street West; square 12.0x12.7m footprint matches square
+          Craftsman massing'
+        candidates:
+        - gers: 4b83757f-c202-4bc7-bd59-7c25961a4192
+          distanceM: 8.03
+          areaM2: 103.3
+          widthM: 12.14
+          depthM: 8.57
+          height: 5.36897611618042
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6102326
+                - 45.7347949
+              - - -107.6102286
+                - 45.7347182
+              - - -107.6100732
+                - 45.7347221
+              - - -107.6100772
+                - 45.7347988
+              - - -107.6102326
+                - 45.7347949
+          nearAddresses:
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '619'
+            street: North Cody Avenue
+            distToFootprintM: 10.3
+            inside: false
+            lonlat:
+            - -107.61012797999996
+            - 45.73489003800006
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 22.1
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 24.9
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          alreadyInIndex: null
+        - gers: 99c568ec-4dae-4231-bddb-1938cbab10ca
+          distanceM: 8.88
+          areaM2: 125.2
+          widthM: 12.03
+          depthM: 12.68
+          height: 4.985436916351318
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6102856
+                - 45.7345884
+              - - -107.6102906
+                - 45.73448
+              - - -107.610162
+                - 45.7344771
+              - - -107.6101585
+                - 45.7345538
+              - - -107.6101424
+                - 45.7345534
+              - - -107.6101409
+                - 45.7345852
+              - - -107.6102856
+                - 45.7345884
+          nearAddresses:
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 19.0
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 19.1
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          alreadyInIndex: null
+        - gers: 58354ab5-b9c6-48e0-8f99-20ec42be2014
+          distanceM: 19.7
+          areaM2: 197.4
+          widthM: 21.5
+          depthM: 10.18
+          height: 5.020390033721924
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6102608
+                - 45.7349318
+              - - -107.6102582
+                - 45.734842
+              - - -107.6100544
+                - 45.7348449
+              - - -107.6100552
+                - 45.7348711
+              - - -107.6099843
+                - 45.7348721
+              - - -107.6099862
+                - 45.7349357
+              - - -107.6102608
+                - 45.7349318
+          nearAddresses:
+          - number: '619'
+            street: North Cody Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61012797999996
+            - 45.73489003800006
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 10.1
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '623'
+            street: North Cody Avenue
+            distToFootprintM: 20.9
+            inside: false
+            lonlat:
+            - -107.61013329899998
+            - 45.73512143800008
+          alreadyInIndex: null
+        - gers: f4c610a6-cb3e-4819-8491-2ec6257b1754
+          distanceM: 23.2
+          areaM2: 162.2
+          widthM: 12.2
+          depthM: 13.48
+          height: 5.537233829498291
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6098662
+                - 45.7345995
+              - - -107.6100217
+                - 45.7345967
+              - - -107.6100173
+                - 45.7344763
+              - - -107.6098618
+                - 45.734479
+              - - -107.6098662
+                - 45.7345995
+          nearAddresses:
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 11.4
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 18.4
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '211'
+            street: 6th Street West
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -107.60958913099995
+            - 45.734517218000065
+          alreadyInIndex: null
+        - gers: d681b6f1-2939-42a6-ab16-3f7fc7f0f825
+          distanceM: 27.9
+          areaM2: 51.7
+          widthM: 7.39
+          depthM: 7.15
+          height: 4.971519470214844
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6099519
+                - 45.7347778
+              - - -107.6099499
+                - 45.7347142
+              - - -107.6098561
+                - 45.7347156
+              - - -107.609858
+                - 45.7347792
+              - - -107.6099519
+                - 45.7347778
+          nearAddresses:
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 11.4
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '619'
+            street: North Cody Avenue
+            distToFootprintM: 18.5
+            inside: false
+            lonlat:
+            - -107.61012797999996
+            - 45.73489003800006
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 20.0
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 27.3
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id003
+        - -107.62587495062712
+        - 45.30274806172492
+        - -107.35211217029322
+        - 45.74889743356074
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: weatherboard+shingle, concrete foundation
+        roof: gabled wood-shingle (asphalt listed), shed dormers S (2 pairs 4/1) + N
+        style: Craftsman 1917
+        features: full-width screened S porch under main roof, exposed rafters/knee brackets, W multi-lit windows, small W
+          rear entry c1921, E rear garage contributing (not modeled)
+        quotes:
+        - square massing, projecting upper-level shed dormers, and ample front porch
+        - House Facing South (photo caption)
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000371.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000371.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000371
+        cache:
+        - conflation/big-horn-churn/cache/91000371-Text.pdf
+        - conflation/big-horn-churn/cache/91000371-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/big_horn/models-by-gers/99c568ec-4dae-4231-bddb-1938cbab10ca.gltf
+        bytes: 85144
+        sha256: 634e69f9b12896749fc59646616c4fd1ed519cea8cd5bb5bddfd1fb9a98cc469
+        iterations: 4
+        eaveHeightM: 3.3
+        totalHeightM: 6.45
+        script: pipeline/manual/91000371.py
+        review: pipeline/manual-review/91000371-REVIEW.md
+        reviewer: independent (separate agent, did not sculpt)
+        scores: &id002
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id001
+        independentReview:
+          date: '2026-12-28'
+          render: pipeline/manual-review/91000371-render4.png
+          note: render3 was sculptor same-agent judge; independent iteration is render4 (precedent 02000048)
+          largestDiscrepancy: S shed dormer 7.0m (~60% of S facade) vs photo ~45%, upper shingle story missing (thin band
+            only), porch screen rendered as 11 white colonnade stripes
+          fix: dormer narrowed to 5.0m centred x0.2 with pair divider, shingle band extended 2.55m->eave, porch posts reduced
+            to 4 pale posts/5 dark screen panels
+          scores: *id002
+          footprintFit: 3.5
+          demoted: false
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge pass; no generic generator, no photo textures
+        phase1: conflation/big-horn-churn/phase1.json
+        iterations:
+        - render1 az35 SE view, roof too steep, S dormer windows slits buried in slope, porch screen solid
+        - 'render2 az305 SW photo view, ridge lowered, dormers proud/taller, screen mullions added (invisible: <0.2m boxes
+          skipped by walls())'
+        - 'render3 JUDGE same-agent: mullions widened >=0.2m, dormer centre divider for two pairs'
+        renders:
+        - pipeline/manual-review/91000371-render1.png
+        - pipeline/manual-review/91000371-render2.png
+        - pipeline/manual-review/91000371-render3.png
+  0fdda678-7466-4b1a-85fa-10ea1d2ed626:
+    gersId: 0fdda678-7466-4b1a-85fa-10ea1d2ed626
+    nrhpRefs:
+    - '91000374'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Big Horn
+    countySlug: big_horn
+    alsoInCounties: []
+    modelFile: models-by-gers/0fdda678-7466-4b1a-85fa-10ea1d2ed626.gltf
+    modelPath: models/montana/big_horn/models-by-gers/0fdda678-7466-4b1a-85fa-10ea1d2ed626.gltf
+    bytes: 119381
+    sha256: 2b0e2a38e65f853e8e39155bd63929dd359193d299227ba2a11855f42503f6e7
+    web:
+    - ref: '91000374'
+      name: Eder, Charles S., House
+      city: Hardin
+      county: Big Horn
+      address: 416 W. Third St.
+      lon: -107.61246038199994
+      lat: 45.73133252900004
+      gers: 0fdda678-7466-4b1a-85fa-10ea1d2ed626
+      manual: true
+      assumptive: true
+      eave: 3.55
+      total: 6.85
+      bytes: 119381
+      path: models/montana/big_horn/models-by-gers/0fdda678-7466-4b1a-85fa-10ea1d2ed626.gltf
+      iterations: 4
+      gaps: &id004
+      - ML footprint N front narrower than photo triple-window facade; front windows compressed
+      - Intersecting roof simplified to two prisms
+      - Colours inferred from B/W photos
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000374.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000374.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000374
+    metadata:
+      nrhp:
+        ref: '91000374'
+        name: Eder, Charles S., House
+        category: building
+        address: 416 W. Third St.
+        city: Hardin
+        county: Big Horn
+        state: Montana
+        lon: -107.61246038199994
+        lat: 45.73133252900004
+        listed: 1991-04-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000374.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000374.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000374
+      match:
+        status: matched
+        gers: 0fdda678-7466-4b1a-85fa-10ea1d2ed626
+        tier: B
+        queueScore: 30.6
+        distanceM: 33.72
+        areaM2: 149.2
+        assumptive: true
+        evidence:
+        - 'Nearest 9adba5ae (12.63m) rejected: no address inside, 416 address 18.1m away, 13.5x10.7m front wider than sides
+          contradicts text (sides longer than front)'
+        - '24b5f608 (15.62m) rejected: contains 224 North Crawford Avenue'
+        - 'Reassigned 0fdda678 (33.72m from offset NRHP point): exact 416 3rd Street West address point 0.2m from footprint
+          edge; 12.0x16.0m sides-longer-than-front + east sunroom projection matches Section 7'
+        candidates:
+        - gers: 9adba5ae-a50c-47a4-ba9b-db304a61dac0
+          distanceM: 12.63
+          areaM2: 133.2
+          widthM: 13.49
+          depthM: 10.74
+          height: 3.671088933944702
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.612582
+                - 45.7311281
+              - - -107.6124142
+                - 45.7311269
+              - - -107.6124128
+                - 45.7312186
+              - - -107.6125806
+                - 45.7312198
+              - - -107.612582
+                - 45.7311281
+          nearAddresses:
+          - number: '224'
+            street: North Crawford Avenue
+            distToFootprintM: 14.7
+            inside: false
+            lonlat:
+            - -107.61222446399995
+            - 45.73118288900008
+          - number: '416'
+            street: 3rd Street West
+            distToFootprintM: 18.1
+            inside: false
+            lonlat:
+            - -107.61281363499995
+            - 45.73114502000004
+          - number: '214'
+            street: North Crawford Avenue
+            distToFootprintM: 27.3
+            inside: false
+            lonlat:
+            - -107.61222527099994
+            - 45.73091951500004
+          - number: '415'
+            street: 3rd Street West
+            distToFootprintM: 28.9
+            inside: false
+            lonlat:
+            - -107.61267046699999
+            - 45.73147202500007
+          alreadyInIndex: null
+        - gers: 24b5f608-26ab-4b9d-b057-e7027e11b00c
+          distanceM: 15.62
+          areaM2: 140.9
+          widthM: 14.11
+          depthM: 10.67
+          height: 4.574372291564941
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w868463565@1
+            update_time: '2020-11-08T22:13:14.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.612178
+                - 45.731121
+              - - -107.612178
+                - 45.731213
+              - - -107.612355
+                - 45.731213
+              - - -107.612355
+                - 45.731121
+              - - -107.612178
+                - 45.731121
+          nearAddresses:
+          - number: '224'
+            street: North Crawford Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61222446399995
+            - 45.73118288900008
+          - number: '214'
+            street: North Crawford Avenue
+            distToFootprintM: 22.4
+            inside: false
+            lonlat:
+            - -107.61222527099994
+            - 45.73091951500004
+          alreadyInIndex: null
+        - gers: 0fdda678-7466-4b1a-85fa-10ea1d2ed626
+          distanceM: 33.72
+          areaM2: 149.2
+          widthM: 12.01
+          depthM: 16.04
+          height: 5.508810997009277
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6129352
+                - 45.7310485
+              - - -107.612812
+                - 45.7310516
+              - - -107.6128175
+                - 45.7311608
+              - - -107.6128657
+                - 45.7311596
+              - - -107.6128675
+                - 45.7311944
+              - - -107.612941
+                - 45.7311926
+              - - -107.6129392
+                - 45.7311578
+              - - -107.6129713
+                - 45.731157
+              - - -107.6129693
+                - 45.7311177
+              - - -107.6129387
+                - 45.7311185
+              - - -107.6129352
+                - 45.7310485
+          nearAddresses:
+          - number: '416'
+            street: 3rd Street West
+            distToFootprintM: 0.2
+            inside: false
+            lonlat:
+            - -107.61281363499995
+            - 45.73114502000004
+          - number: '426'
+            street: 3rd Street West
+            distToFootprintM: 11.7
+            inside: false
+            lonlat:
+            - -107.61312067699998
+            - 45.73112788900005
+          alreadyInIndex: null
+        - gers: ca97ae40-76db-4be2-bdf4-bb86c07b1e72
+          distanceM: 42.28
+          areaM2: 136.8
+          widthM: 16.08
+          depthM: 9.52
+          height: 3.8063573837280273
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6124029
+                - 45.7308759
+              - - -107.6122018
+                - 45.7308734
+              - - -107.6121998
+                - 45.730952
+              - - -107.6124009
+                - 45.7309545
+              - - -107.6124029
+                - 45.7308759
+          nearAddresses:
+          - number: '214'
+            street: North Crawford Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61222527099994
+            - 45.73091951500004
+          - number: '212'
+            street: North Crawford Avenue
+            distToFootprintM: 9.2
+            inside: false
+            lonlat:
+            - -107.61222096499995
+            - 45.730790573000036
+          - number: '224'
+            street: North Crawford Avenue
+            distToFootprintM: 25.6
+            inside: false
+            lonlat:
+            - -107.61222446399995
+            - 45.73118288900008
+          - number: '206'
+            street: North Crawford Avenue
+            distToFootprintM: 26.3
+            inside: false
+            lonlat:
+            - -107.61221911999996
+            - 45.73063694000007
+          alreadyInIndex: null
+        - gers: 7b9aea27-e1ba-4bb2-a74c-cec1c3867913
+          distanceM: 44.82
+          areaM2: 101.5
+          widthM: 9.1
+          depthM: 12.24
+          height: 4.299208164215088
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6128358
+                - 45.7309758
+              - - -107.6128379
+                - 45.7308691
+              - - -107.6127279
+                - 45.7308681
+              - - -107.6127259
+                - 45.7309748
+              - - -107.6128358
+                - 45.7309758
+          nearAddresses:
+          - number: '416'
+            street: 3rd Street West
+            distToFootprintM: 18.8
+            inside: false
+            lonlat:
+            - -107.61281363499995
+            - 45.73114502000004
+          - number: '205'
+            street: North Chouteau Avenue
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -107.61307615799996
+            - 45.730775409000046
+          - number: '426'
+            street: 3rd Street West
+            distToFootprintM: 27.9
+            inside: false
+            lonlat:
+            - -107.61312067699998
+            - 45.73112788900005
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: *id003
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: clapboard+wood shingle gables/dormers, stucco concrete foundation
+        roof: side-gable front (N) + intersecting rear gable, asphalt, exposed rafters
+        style: Craftsman
+        features: N shed dormer 2 pairs 3/1, E/W rear-gable dormers, flat-roof E sunroom 6/1, centered gabled N vestibule,
+          triple windows flanking, 2 brick corbelled chimneys
+        quotes:
+        - sides of the house are longer than the front elevation
+        - largest dormer faces front (north)
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000374.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000374.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000374
+        cache:
+        - conflation/big-horn-churn/cache/91000374-Text.pdf
+        - conflation/big-horn-churn/cache/91000374-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/big_horn/models-by-gers/0fdda678-7466-4b1a-85fa-10ea1d2ed626.gltf
+        bytes: 119381
+        sha256: 2b0e2a38e65f853e8e39155bd63929dd359193d299227ba2a11855f42503f6e7
+        iterations: 4
+        eaveHeightM: 3.55
+        totalHeightM: 6.85
+        script: pipeline/manual/91000374.py
+        review: pipeline/manual-review/91000374-REVIEW.md
+        reviewer: independent (separate agent, did not sculpt)
+        scores: &id005
+          massingRoof: 3.0
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 2.5
+        gaps: *id004
+        independentReview:
+          date: '2026-12-28'
+          render: pipeline/manual-review/91000374-render4.png
+          note: render3 was sculptor same-agent judge; independent iteration is render4 (precedent 02000048)
+          largestDiscrepancy: 'N front had 3 single windows vs Section 7 triple windows flanking vestibule; E sunroom dark
+            glass + thick white zebra mullions vs photo pale 6/1 glazing. Footprint borderline: T-shaped ML polygon, N front
+            only 5.7m, sunroom strip over-long, area 149m2 — but exact 416 address 0.2m from edge, sides-longer-than-front
+            and E sunroom projection converge, so footprintFit=2.5 (not <2.5, no demotion)'
+          fix: two compressed triple-window groups flanking vestibule, sunroom glazing lightened with 10 thin dark mullions
+            + horizontal rail
+          scores: *id005
+          footprintFit: 2.5
+          demoted: false
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge pass; no generic generator, no photo textures
+        phase1: conflation/big-horn-churn/phase1.json
+        iterations:
+        - render1 NE view, sunroom full-length dark band, chimneys too tall
+        - render2 sunroom shortened+mullions (zebra), chimneys lowered, ridge lowered
+        - 'render3 JUDGE same-agent: sunroom mullions thinned/spaced, glass lightened, brick colour restored after comment
+          ate assignment'
+        renders:
+        - pipeline/manual-review/91000374-render1.png
+        - pipeline/manual-review/91000374-render2.png
+        - pipeline/manual-review/91000374-render3.png
+  f4c610a6-cb3e-4819-8491-2ec6257b1754:
+    gersId: f4c610a6-cb3e-4819-8491-2ec6257b1754
+    nrhpRefs:
+    - '91000372'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Big Horn
+    countySlug: big_horn
+    alsoInCounties: []
+    modelFile: models-by-gers/f4c610a6-cb3e-4819-8491-2ec6257b1754.gltf
+    modelPath: models/montana/big_horn/models-by-gers/f4c610a6-cb3e-4819-8491-2ec6257b1754.gltf
+    bytes: 93760
+    sha256: d8d4c276343f2825990e8d5852ca61f9bf289cd15dd50c5770fd48738be4b279
+    web:
+    - ref: '91000372'
+      name: Sullivan Rooming House
+      city: Hardin
+      county: Big Horn
+      address: 217 W. Sixth St.
+      lon: -107.61004526299996
+      lat: 45.734673341000075
+      gers: f4c610a6-cb3e-4819-8491-2ec6257b1754
+      manual: true
+      assumptive: true
+      eave: 3.45
+      total: 6.6
+      bytes: 93760
+      path: models/montana/big_horn/models-by-gers/f4c610a6-cb3e-4819-8491-2ec6257b1754.gltf
+      iterations: 4
+      gaps: &id006
+      - Stucco garage E rear contributing separate footprint not modeled
+      - Screen porch mullion rhythm simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000372.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000372.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000372
+    metadata:
+      nrhp:
+        ref: '91000372'
+        name: Sullivan Rooming House
+        category: building
+        address: 217 W. Sixth St.
+        city: Hardin
+        county: Big Horn
+        state: Montana
+        lon: -107.61004526299996
+        lat: 45.734673341000075
+        listed: 1991-04-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000372.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000372.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000372
+      match:
+        status: matched
+        gers: f4c610a6-cb3e-4819-8491-2ec6257b1754
+        tier: B
+        queueScore: 33.0
+        distanceM: 8.71
+        areaM2: 162.2
+        assumptive: true
+        evidence:
+        - 'Nearest 4b83757f (5.84m, also Boyum nearest) rejected: contains 611 North Cody Avenue; duplicate claim resolved
+          by address'
+        - 'd681b6f1 (8.70m, 51.7m2) rejected: garage-scale, no 217 address'
+        - 'Reassigned f4c610a6 (8.71m): contains exact address 217 6th Street West; 12.2x13.5m rectangle'
+        candidates:
+        - gers: 4b83757f-c202-4bc7-bd59-7c25961a4192
+          distanceM: 5.84
+          areaM2: 103.3
+          widthM: 12.14
+          depthM: 8.57
+          height: 5.36897611618042
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6102326
+                - 45.7347949
+              - - -107.6102286
+                - 45.7347182
+              - - -107.6100732
+                - 45.7347221
+              - - -107.6100772
+                - 45.7347988
+              - - -107.6102326
+                - 45.7347949
+          nearAddresses:
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '619'
+            street: North Cody Avenue
+            distToFootprintM: 10.3
+            inside: false
+            lonlat:
+            - -107.61012797999996
+            - 45.73489003800006
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 22.1
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 24.9
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          alreadyInIndex: null
+        - gers: d681b6f1-2939-42a6-ab16-3f7fc7f0f825
+          distanceM: 8.7
+          areaM2: 51.7
+          widthM: 7.39
+          depthM: 7.15
+          height: 4.971519470214844
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6099519
+                - 45.7347778
+              - - -107.6099499
+                - 45.7347142
+              - - -107.6098561
+                - 45.7347156
+              - - -107.609858
+                - 45.7347792
+              - - -107.6099519
+                - 45.7347778
+          nearAddresses:
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 11.4
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '619'
+            street: North Cody Avenue
+            distToFootprintM: 18.5
+            inside: false
+            lonlat:
+            - -107.61012797999996
+            - 45.73489003800006
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 20.0
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 27.3
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          alreadyInIndex: null
+        - gers: f4c610a6-cb3e-4819-8491-2ec6257b1754
+          distanceM: 8.71
+          areaM2: 162.2
+          widthM: 12.2
+          depthM: 13.48
+          height: 5.537233829498291
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6098662
+                - 45.7345995
+              - - -107.6100217
+                - 45.7345967
+              - - -107.6100173
+                - 45.7344763
+              - - -107.6098618
+                - 45.734479
+              - - -107.6098662
+                - 45.7345995
+          nearAddresses:
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 11.4
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 18.4
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '211'
+            street: 6th Street West
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -107.60958913099995
+            - 45.734517218000065
+          alreadyInIndex: null
+        - gers: 99c568ec-4dae-4231-bddb-1938cbab10ca
+          distanceM: 12.3
+          areaM2: 125.2
+          widthM: 12.03
+          depthM: 12.68
+          height: 4.985436916351318
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6102856
+                - 45.7345884
+              - - -107.6102906
+                - 45.73448
+              - - -107.610162
+                - 45.7344771
+              - - -107.6101585
+                - 45.7345538
+              - - -107.6101424
+                - 45.7345534
+              - - -107.6101409
+                - 45.7345852
+              - - -107.6102856
+                - 45.7345884
+          nearAddresses:
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 19.0
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 19.1
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          alreadyInIndex: null
+        - gers: 6159a224-692b-4c41-aad8-18372f37ae2c
+          distanceM: 12.86
+          areaM2: 42.8
+          widthM: 7.3
+          depthM: 7.09
+          height: 4.688812732696533
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6098785
+                - 45.7346839
+              - - -107.6098845
+                - 45.7346262
+              - - -107.6097991
+                - 45.7346219
+              - - -107.6097932
+                - 45.7346796
+              - - -107.6098785
+                - 45.7346839
+          nearAddresses:
+          - number: '217'
+            street: 6th Street West
+            distToFootprintM: 10.2
+            inside: false
+            lonlat:
+            - -107.60989862499997
+            - 45.73453464800008
+          - number: '611'
+            street: North Cody Avenue
+            distToFootprintM: 18.8
+            inside: false
+            lonlat:
+            - -107.61009823599994
+            - 45.73475315200005
+          - number: '211'
+            street: 6th Street West
+            distToFootprintM: 20.1
+            inside: false
+            lonlat:
+            - -107.60958913099995
+            - 45.734517218000065
+          - number: '225'
+            street: 6th Street West
+            distToFootprintM: 24.8
+            inside: false
+            lonlat:
+            - -107.61016555699996
+            - 45.73452093000003
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: *id003
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: stucco wood frame, concrete foundation
+        roof: gabled asphalt, exposed rafters/knee brackets
+        style: Craftsman
+        features: S dormer 3x 3/1, N dormer 2x 3/1, gable-end paired 3/1, screened porch under main roof front entry, stucco
+          garage contributing (not modeled)
+        quotes:
+        - two dormers facing north and south
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000372.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000372.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000372
+        cache:
+        - conflation/big-horn-churn/cache/91000372-Text.pdf
+        - conflation/big-horn-churn/cache/91000372-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/big_horn/models-by-gers/f4c610a6-cb3e-4819-8491-2ec6257b1754.gltf
+        bytes: 93760
+        sha256: d8d4c276343f2825990e8d5852ca61f9bf289cd15dd50c5770fd48738be4b279
+        iterations: 4
+        eaveHeightM: 3.45
+        totalHeightM: 6.6
+        script: pipeline/manual/91000372.py
+        review: pipeline/manual-review/91000372-REVIEW.md
+        reviewer: independent (separate agent, did not sculpt)
+        scores: &id007
+          massingRoof: 3.5
+          openingsBays: 4.0
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id006
+        independentReview:
+          date: '2026-12-28'
+          render: pipeline/manual-review/91000372-render4.png
+          note: render3 was sculptor same-agent judge; independent iteration is render4 (precedent 02000048)
+          largestDiscrepancy: S gable dormer peak 6.9m above main ridge 6.6m (photo peak below ridge), N dormer near-ridge
+            tower, S front only one paired window group vs photo two
+          fix: S dormer z1 6.0->5.5 (peak 6.4), N dormer z1 5.35->5.15 (peak 6.05), two paired S window groups E of porch
+          scores: *id007
+          footprintFit: 3.5
+          demoted: false
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge pass; no generic generator, no photo textures
+        phase1: conflation/big-horn-churn/phase1.json
+        iterations:
+        - render1 S dormer buried slits, porch screen hidden, E gable upper windows inside wall
+        - render2 dormer proud/taller, porch proud, gable windows proud, ridge lowered
+        - 'render3 JUDGE same-agent: N dormer lowered (tower above ridge), porch mullions widened'
+        renders:
+        - pipeline/manual-review/91000372-render1.png
+        - pipeline/manual-review/91000372-render2.png
+        - pipeline/manual-review/91000372-render3.png
+  ba3a2eb3-eeb2-415a-941b-2b11e08275e3:
+    gersId: ba3a2eb3-eeb2-415a-941b-2b11e08275e3
+    nrhpRefs:
+    - '91000380'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Big Horn
+    countySlug: big_horn
+    alsoInCounties: []
+    modelFile: models-by-gers/ba3a2eb3-eeb2-415a-941b-2b11e08275e3.gltf
+    modelPath: models/montana/big_horn/models-by-gers/ba3a2eb3-eeb2-415a-941b-2b11e08275e3.gltf
+    bytes: 99849
+    sha256: 8d04966532fd82cf82232ff7c17f4b4a9e0e7cc84dfb59c3525ea8982fe82108
+    web:
+    - ref: '91000380'
+      name: Sullivan, James J., House
+      city: Hardin
+      county: Big Horn
+      address: 220 W. Third St.
+      lon: -107.60961892099999
+      lat: 45.73103749000006
+      gers: ba3a2eb3-eeb2-415a-941b-2b11e08275e3
+      manual: true
+      assumptive: true
+      eave: 3.45
+      total: 6.85
+      bytes: 99849
+      path: models/montana/big_horn/models-by-gers/ba3a2eb3-eeb2-415a-941b-2b11e08275e3.gltf
+      iterations: 4
+      gaps: &id008
+      - Porch gable merges into main roof slope
+      - Trellises/landscaping not modeled
+      - Rear gambrel basement entry simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000380.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000380.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000380
+    metadata:
+      nrhp:
+        ref: '91000380'
+        name: Sullivan, James J., House
+        category: building
+        address: 220 W. Third St.
+        city: Hardin
+        county: Big Horn
+        state: Montana
+        lon: -107.60961892099999
+        lat: 45.73103749000006
+        listed: 1991-04-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000380.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000380.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000380
+      match:
+        status: matched
+        gers: ba3a2eb3-eeb2-415a-941b-2b11e08275e3
+        tier: B
+        queueScore: 30.1
+        distanceM: 16.66
+        areaM2: 147.3
+        assumptive: true
+        evidence:
+        - 'Nearest c4ef3e49 (13.99m, 534.5m2 merged/oversize) rejected: contains 214 North Crow Avenue'
+        - 'Reassigned ba3a2eb3 (16.66m): contains exact address 220 3rd Street West; 11.7x13.5m footprint with SW notch'
+        candidates:
+        - gers: c4ef3e49-21c4-492c-8dfc-842fe3cb0e9b
+          distanceM: 13.99
+          areaM2: 534.5
+          widthM: 30.85
+          depthM: 17.42
+          height: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w621189222@1
+            update_time: '2018-08-30T11:45:35.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6090589
+                - 45.730995
+              - - -107.6094545
+                - 45.7309866
+              - - -107.6094477
+                - 45.7308306
+              - - -107.6090521
+                - 45.730839
+              - - -107.6090589
+                - 45.730995
+          nearAddresses:
+          - number: '214'
+            street: North Crow Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.60924267999997
+            - 45.73094039600005
+          - number: '204'
+            street: 3rd Street West
+            distToFootprintM: 9.8
+            inside: false
+            lonlat:
+            - -107.60934080399994
+            - 45.73107681500005
+          alreadyInIndex: null
+        - gers: ba3a2eb3-eeb2-415a-941b-2b11e08275e3
+          distanceM: 16.66
+          areaM2: 147.3
+          widthM: 11.69
+          depthM: 13.53
+          height: 4.666914939880371
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6099108
+                - 45.7310971
+              - - -107.6099103
+                - 45.731081
+              - - -107.609823
+                - 45.7310825
+              - - -107.6098273
+                - 45.7312034
+              - - -107.6099763
+                - 45.7312008
+              - - -107.6099725
+                - 45.731096
+              - - -107.6099108
+                - 45.7310971
+          nearAddresses:
+          - number: '220'
+            street: 3rd Street West
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.60985330799997
+            - 45.73115135200004
+          - number: '226'
+            street: 3rd Street West
+            distToFootprintM: 14.1
+            inside: false
+            lonlat:
+            - -107.61015570099994
+            - 45.73113393600005
+          alreadyInIndex: null
+        - gers: d95d2f55-a50a-40e1-bd07-ef08582ff7f8
+          distanceM: 18.6
+          areaM2: 50.4
+          widthM: 8.43
+          depthM: 6.15
+          height: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6098528
+                - 45.7308942
+              - - -107.6098513
+                - 45.7308399
+              - - -107.6097441
+                - 45.7308413
+              - - -107.6097455
+                - 45.7308956
+              - - -107.6098528
+                - 45.7308942
+          nearAddresses:
+          - number: '211'
+            street: North Cody Avenue
+            distToFootprintM: 26.7
+            inside: false
+            lonlat:
+            - -107.61018786999995
+            - 45.73079145000003
+          - number: '220'
+            street: 3rd Street West
+            distToFootprintM: 28.6
+            inside: false
+            lonlat:
+            - -107.60985330799997
+            - 45.73115135200004
+          - number: '205'
+            street: North Cody Avenue
+            distToFootprintM: 29.1
+            inside: false
+            lonlat:
+            - -107.61012297699995
+            - 45.73065965600006
+          alreadyInIndex: null
+        - gers: 764b398d-50c0-47cd-b8d2-b3b24a98e4a3
+          distanceM: 27.67
+          areaM2: 31.6
+          widthM: 6.24
+          depthM: 5.85
+          height: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.609832
+                - 45.7308105
+              - - -107.6098352
+                - 45.7307619
+              - - -107.6097602
+                - 45.7307595
+              - - -107.6097571
+                - 45.7308081
+              - - -107.609832
+                - 45.7308105
+          nearAddresses:
+          - number: '205'
+            street: North Cody Avenue
+            distToFootprintM: 25.1
+            inside: false
+            lonlat:
+            - -107.61012297699995
+            - 45.73065965600006
+          - number: '211'
+            street: North Cody Avenue
+            distToFootprintM: 27.6
+            inside: false
+            lonlat:
+            - -107.61018786999995
+            - 45.73079145000003
+          alreadyInIndex: null
+        - gers: e492905d-bf3c-4bfc-981b-2b99df86617a
+          distanceM: 33.58
+          areaM2: 339.7
+          widthM: 17.24
+          depthM: 24.61
+          height: 3.388404607772827
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.6102141
+                - 45.7310475
+              - - -107.6102133
+                - 45.7310045
+              - - -107.6100497
+                - 45.731006
+              - - -107.6100523
+                - 45.7311482
+              - - -107.6101182
+                - 45.7311476
+              - - -107.6101197
+                - 45.7312244
+              - - -107.6102281
+                - 45.7312234
+              - - -107.6102276
+                - 45.731196
+              - - -107.610272
+                - 45.7311956
+              - - -107.6102692
+                - 45.731047
+              - - -107.6102141
+                - 45.7310475
+          nearAddresses:
+          - number: '226'
+            street: 3rd Street West
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.61015570099994
+            - 45.73113393600005
+          - number: '220'
+            street: 3rd Street West
+            distToFootprintM: 15.5
+            inside: false
+            lonlat:
+            - -107.60985330799997
+            - 45.73115135200004
+          - number: '211'
+            street: North Cody Avenue
+            distToFootprintM: 23.7
+            inside: false
+            lonlat:
+            - -107.61018786999995
+            - 45.73079145000003
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: *id003
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: weatherboard, concrete foundation
+        roof: gable wood shingle, exposed rafters/knee brackets
+        style: Craftsman
+        features: NE+SW gabled dormers 2x 4/1 each, front porch under main roof projecting NW corner screened, decorative
+          brick porch columns, 2 brick corbelled chimneys opposite corners, rear porch
+        quotes:
+        - front porch ... projects outward at the northwest corner
+        - three exposed corners of the porch have decorative brick columns
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000380.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000380.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000380
+        cache:
+        - conflation/big-horn-churn/cache/91000380-Text.pdf
+        - conflation/big-horn-churn/cache/91000380-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/big_horn/models-by-gers/ba3a2eb3-eeb2-415a-941b-2b11e08275e3.gltf
+        bytes: 99849
+        sha256: 8d04966532fd82cf82232ff7c17f4b4a9e0e7cc84dfb59c3525ea8982fe82108
+        iterations: 4
+        eaveHeightM: 3.45
+        totalHeightM: 6.85
+        script: pipeline/manual/91000380.py
+        review: pipeline/manual-review/91000380-REVIEW.md
+        reviewer: independent (separate agent, did not sculpt)
+        scores: &id009
+          massingRoof: 3.5
+          openingsBays: 3.0
+          features: 4.0
+          materials: 3.5
+          footprintFit: 3.0
+        gaps: *id008
+        independentReview:
+          date: '2026-12-28'
+          render: pipeline/manual-review/91000380-render4.png
+          note: render3 was sculptor same-agent judge; independent iteration is render4 (precedent 02000048)
+          largestDiscrepancy: NE dormer at E corner hidden behind chunky chimney, brick porch columns red slabs obscuring
+            screen, porch gable merging into main slope, chimneys oversize caps
+          fix: NE dormer inset x3.2->2.4, porch columns 0.55->0.42m, porch gable peak 4.15->4.35, chimneys 0.8/1.0m cap ->0.62/0.8m
+            and lowered, screen posts thinned
+          scores: *id009
+          footprintFit: 3.0
+          demoted: false
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge pass; no generic generator, no photo textures
+        phase1: conflation/big-horn-churn/phase1.json
+        iterations:
+        - render1 NW view, chimneys too tall, W gable upper windows buried, NE chimney on dormer
+        - render2 chimneys lowered/moved, gable windows proud, porch mullions
+        - 'render3 JUDGE same-agent: mullions widened, roof overhang spike reduced'
+        renders:
+        - pipeline/manual-review/91000380-render1.png
+        - pipeline/manual-review/91000380-render2.png
+        - pipeline/manual-review/91000380-render3.png
+  unmatched-87001276:
+    gersId: null
+    nrhpRefs:
+    - '87001276'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: nearest candidates are Helen Street houses (223
+      N Helen inside 29ac1998); square poured-concrete jail footprint absent. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '87001276'
+    staleHeldReason: null
+    county: Big Horn
+    countySlug: big_horn
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '87001276'
+        name: Lodge Grass City Jail
+        category: building
+        address: Alley S of Third Ave.
+        city: Lodge Grass
+        county: Big Horn
+        state: Montana
+        lon: -107.36523207499994
+        lat: 45.31697984400006
+        listed: 1987-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001276.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001276.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001276
+      match:
+        status: unmatched
+        gers: null
+        tier: B
+        queueScore: 32.4
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest d860f650 (7.34m, 69.2m2 14.8x7.6m) and 29ac1998 (8.08m, 99.4m2, contains 223 North Helen Street) rejected:
+          Helen Street houses, not square poured-concrete jail'
+        - No small square concrete footprint in latest Overture envelope; jail footprint absent/demolished or below ML detection
+          - held unmatched, not forced
+        candidates:
+        - gers: d860f650-aa62-4b2a-93c9-c99d3401620a
+          distanceM: 7.34
+          areaM2: 69.2
+          widthM: 14.83
+          depthM: 7.61
+          height: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3652176
+                - 45.3169146
+              - - -107.3653931
+                - 45.3168857
+              - - -107.3653788
+                - 45.3168428
+              - - -107.3652033
+                - 45.3168717
+              - - -107.3652176
+                - 45.3169146
+          nearAddresses:
+          - number: '217'
+            street: North Helen Street
+            distToFootprintM: 2.1
+            inside: false
+            lonlat:
+            - -107.36532882499995
+            - 45.316915702000074
+          - number: '213'
+            street: North Helen Street
+            distToFootprintM: 9.2
+            inside: false
+            lonlat:
+            - -107.36537092799995
+            - 45.31675982000007
+          - number: '223'
+            street: North Helen Street
+            distToFootprintM: 17.3
+            inside: false
+            lonlat:
+            - -107.36536146899999
+            - 45.31705119800006
+          alreadyInIndex: null
+        - gers: 29ac1998-5182-4665-a6ed-bce2f34b3bb7
+          distanceM: 8.08
+          areaM2: 99.4
+          widthM: 12.91
+          depthM: 10.89
+          height: 4.564108371734619
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.365317
+                - 45.3171162
+              - - -107.3654577
+                - 45.3170925
+              - - -107.3654316
+                - 45.3170158
+              - - -107.3652908
+                - 45.3170396
+              - - -107.365317
+                - 45.3171162
+          nearAddresses:
+          - number: '223'
+            street: North Helen Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.36536146899999
+            - 45.31705119800006
+          - number: '217'
+            street: North Helen Street
+            distToFootprintM: 12.7
+            inside: false
+            lonlat:
+            - -107.36532882499995
+            - 45.316915702000074
+          - number: '303'
+            street: North Helen Street
+            distToFootprintM: 22.5
+            inside: false
+            lonlat:
+            - -107.36553084899998
+            - 45.31728819300008
+          - number: '213'
+            street: North Helen Street
+            distToFootprintM: 28.8
+            inside: false
+            lonlat:
+            - -107.36537092799995
+            - 45.31675982000007
+          alreadyInIndex: null
+        - gers: 4eeac6af-e079-471d-9c3b-b04195879e4e
+          distanceM: 19.87
+          areaM2: 84.2
+          widthM: 13.65
+          depthM: 8.86
+          height: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3655183
+                - 45.3168018
+              - - -107.3655002
+                - 45.3167432
+              - - -107.3653427
+                - 45.3167672
+              - - -107.3653608
+                - 45.3168258
+              - - -107.3655183
+                - 45.3168018
+          nearAddresses:
+          - number: '213'
+            street: North Helen Street
+            distToFootprintM: 0.3
+            inside: false
+            lonlat:
+            - -107.36537092799995
+            - 45.31675982000007
+          - number: '217'
+            street: North Helen Street
+            distToFootprintM: 10.3
+            inside: false
+            lonlat:
+            - -107.36532882499995
+            - 45.316915702000074
+          - number: '207'
+            street: North Helen Street
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -107.36528074499995
+            - 45.316580402000056
+          - number: '214'
+            street: North Helen Street
+            distToFootprintM: 22.6
+            inside: false
+            lonlat:
+            - -107.36576920899995
+            - 45.316669037000054
+          - number: '220'
+            street: North Helen Street
+            distToFootprintM: 24.6
+            inside: false
+            lonlat:
+            - -107.36582685799999
+            - 45.316842681000026
+          - number: '223'
+            street: North Helen Street
+            distToFootprintM: 25.1
+            inside: false
+            lonlat:
+            - -107.36536146899999
+            - 45.31705119800006
+          alreadyInIndex: null
+        - gers: 583ea66d-bda5-4013-b8b6-ed12e515e0b0
+          distanceM: 25.58
+          areaM2: 159.6
+          widthM: 15.36
+          depthM: 14.69
+          height: 3.4772300720214844
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3652962
+                - 45.3167542
+              - - -107.365458
+                - 45.3167261
+              - - -107.3654206
+                - 45.3166194
+              - - -107.3652588
+                - 45.3166475
+              - - -107.3652962
+                - 45.3167542
+          nearAddresses:
+          - number: '213'
+            street: North Helen Street
+            distToFootprintM: 2.0
+            inside: false
+            lonlat:
+            - -107.36537092799995
+            - 45.31675982000007
+          - number: '207'
+            street: North Helen Street
+            distToFootprintM: 6.8
+            inside: false
+            lonlat:
+            - -107.36528074499995
+            - 45.316580402000056
+          - number: '217'
+            street: North Helen Street
+            distToFootprintM: 18.1
+            inside: false
+            lonlat:
+            - -107.36532882499995
+            - 45.316915702000074
+          - number: '205'
+            street: North Helen Street
+            distToFootprintM: 19.6
+            inside: false
+            lonlat:
+            - -107.36527521799997
+            - 45.31646278800008
+          - number: '214'
+            street: North Helen Street
+            distToFootprintM: 25.2
+            inside: false
+            lonlat:
+            - -107.36576920899995
+            - 45.316669037000054
+          - number: '212'
+            street: North Helen Street
+            distToFootprintM: 25.9
+            inside: false
+            lonlat:
+            - -107.36574687699999
+            - 45.31658082800004
+          alreadyInIndex: null
+        - gers: 9f50a04c-9a51-4c3f-88b1-92f0164d381e
+          distanceM: 29.31
+          areaM2: 48.4
+          widthM: 9.78
+          depthM: 7.23
+          height: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.364825
+                - 45.317158
+              - - -107.364842
+                - 45.317206
+              - - -107.364951
+                - 45.317187
+              - - -107.364934
+                - 45.317139
+              - - -107.364825
+                - 45.317158
+          nearAddresses:
+          - number: '224'
+            street: North Main Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.36488663699998
+            - 45.31717359600003
+          - number: '220'
+            street: North Main Street
+            distToFootprintM: 29.9
+            inside: false
+            lonlat:
+            - -107.36447598899997
+            - 45.31704977100003
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: *id003
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: poured concrete
+        roof: flat
+        style: municipal jail 1930
+        features: square, S single metal door, W single small barred window, iron cot inside
+        quotes:
+        - Square poured concrete structure, with a flat roof
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001276.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001276.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87001276
+        cache:
+        - conflation/big-horn-churn/cache/87001276-Text.pdf
+        - conflation/big-horn-churn/cache/87001276-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        iterations: 0
+        reviewer: independent (separate agent, did not sculpt) — held confirmed
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        independentReview:
+          date: '2026-12-28'
+          heldConfirmed: true
+          footprintFit: 1
+          note: 'Square poured-concrete flat-roof jail (S metal door, W small barred window) has no candidate footprint: nearest
+            d860f650 69.2m2 14.8x7.6m and 29ac1998 99.4m2 containing 223 North Helen Street are Helen Street houses. Forcing
+            either fabricates siting. Held unmatched, no model file.'
+      provenance:
+        method: 'Phase1 county churn 2026-12-28: envelope of 5 unmatched Tier A/B points +1km, latest Overture via STAC range-read,
+          candidate rejection/reassignment by exact-address-inside-footprint'
+        phase1: conflation/big-horn-churn/phase1.json
+        review: pipeline/manual-review/87001276-REVIEW.md
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  date: '2026-12-28'
+  scope: Big Horn unmatched Tier A/B not in index (5)
+  bounds: *id003
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32613
+  buildingsFetched: 4294
+  addressesFetched: 3179
+  phase1: conflation/big-horn-churn/phase1.json
