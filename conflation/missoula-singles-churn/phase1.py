@@ -1,0 +1,84 @@
+import json, sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT/'pipeline'))
+import overture_reader as ov
+from shapely.geometry import Point, mapping
+from shapely.ops import transform as shp_transform
+from pyproj import Transformer
+import yaml
+TO_UTM=Transformer.from_crs("EPSG:4326","EPSG:32612",always_xy=True)
+TO_WGS=Transformer.from_crs("EPSG:32612","EPSG:4326",always_xy=True)
+refs=['11000701','86000584','00001522','87002306','97000974','94000865','97000501','79001415','91000422','86002787','82003173','94000140','11000951']  # Missoula 2 + singles 11, Tier B unmatched not in any county index 2026-12-28 (Rosebud/Chouteau excluded, other batch)
+q={i['ref']:i for i in json.load(open(ROOT/'conflation/montana-review-queue.json'))['items']}
+import glob,re
+claimed={}
+for _p in glob.glob(str(ROOT/'models/montana/*/index.yaml')):
+    _t=open(_p).read()
+    for _g in re.findall(r'^  ([0-9a-f-]{36}):',_t,re.M): claimed.setdefault(_g,[]).append(_p.split('/')[-2])
+    assert all(r not in _t for r in refs), _p
+release=ov.overture_latest_release(); print('latest via STAC',release,flush=True)
+def utm_geom(g): return shp_transform(TO_UTM.transform,g)
+out={'release':release,'expansionM':1000,'crs':'WGS84 envelope, metric EPSG:32612',
+ 'note':'Per-target 1km envelopes (Missoula 2 + 11 single-county Tier B; whole-county envelopes not fetched), following Carbon/Gallatin churn pattern','records':{}}
+cols=["id","names","sources","height","num_floors","subtype","class","facade_color","facade_material","roof_material","roof_shape","roof_color","roof_height","has_parts","geometry","bbox","version"]
+for r in refs:
+    i=q[r]; cx,cy=TO_UTM.transform(i['lon'],i['lat'])
+    corners=[TO_WGS.transform(x,y) for x,y in [(cx-1000,cy-1000),(cx+1000,cy-1000),(cx+1000,cy+1000),(cx-1000,cy+1000)]]
+    bbox=(min(c[0] for c in corners),min(c[1] for c in corners),max(c[0] for c in corners),max(c[1] for c in corners))
+    rows,prov=ov.read_overture_type(release,"buildings","building",bbox,cols)
+    addr,aprov=ov.read_overture_type(release,"addresses","address",bbox,["id","number","street","unit","postcode","address_levels","sources","geometry","bbox"])
+    places,pprov=ov.read_overture_type(release,"places","place",bbox,["id","names","categories","addresses","sources","geometry","bbox"])
+    print(r,i['name'],'bbox',bbox,'buildings',len(rows),'addresses',len(addr),'places',len(places),flush=True)
+    buildings=[]; addresses=[]; place_pts=[]
+    for row in rows:
+        g=ov.geom_from_row(row)
+        if g is not None: buildings.append((row,g,utm_geom(g)))
+    for row in addr:
+        g=ov.geom_from_row(row)
+        if g is not None: addresses.append((row,g,utm_geom(g)))
+    for row in places:
+        g=ov.geom_from_row(row)
+        if g is not None: place_pts.append((row,g,utm_geom(g)))
+    p=Point(i['lon'],i['lat']); pu=utm_geom(p)
+    cands=[]
+    for row,g,gu in buildings:
+        d=pu.distance(gu)
+        if d>250: continue
+        near_addr=[]
+        for arow,ag,agu in addresses:
+            if gu.distance(agu)<=30:
+                near_addr.append({'number':arow.get('number'),'street':arow.get('street'),'distToFootprintM':round(gu.distance(agu),1),'inside':bool(gu.contains(agu)),'lonlat':[ag.x,ag.y]})
+        near_addr.sort(key=lambda x:x['distToFootprintM'])
+        near_places=[]
+        for prow,pg,pgu in place_pts:
+            if gu.distance(pgu)<=30:
+                near_places.append({'name':ov.primary_name(prow),'categories':prow.get('categories'),'addresses':prow.get('addresses'),'distToFootprintM':round(gu.distance(pgu),1),'inside':bool(gu.contains(pgu))})
+        near_places.sort(key=lambda x:x['distToFootprintM'])
+        cands.append({'gers':row['id'],'distanceM':round(d,2),'pointInside':bool(gu.contains(pu)),
+          'areaM2':round(gu.area,1),'boundsUTM':[round(v,1) for v in gu.bounds],
+          'widthM':round(gu.bounds[2]-gu.bounds[0],2),'depthM':round(gu.bounds[3]-gu.bounds[1],2),
+          'height':row.get('height'),'num_floors':row.get('num_floors'),'subtype':row.get('subtype'),'class':row.get('class'),
+          'roof_shape':row.get('roof_shape'),'roof_height':row.get('roof_height'),'facade_material':row.get('facade_material'),'facade_color':row.get('facade_color'),
+          'names':row.get('names'),'name':ov.primary_name(row),'sources':ov.source_summary(row),'geometry':mapping(g),
+          'centroid':[g.centroid.x,g.centroid.y],'alreadyInIndex':claimed.get(row['id']),'nearAddresses':near_addr[:6],'nearPlaces':near_places[:6]})
+    cands.sort(key=lambda c:c['distanceM'])
+    near_pt=[]
+    for arow,ag,agu in addresses:
+        d=pu.distance(agu)
+        if d<=300: near_pt.append({'number':arow.get('number'),'street':arow.get('street'),'distToNrhpM':round(d,1),'lonlat':[ag.x,ag.y]})
+    near_pt.sort(key=lambda x:x['distToNrhpM'])
+    near_places_pt=[]
+    for prow,pg,pgu in place_pts:
+        d=pu.distance(pgu)
+        if d<=300: near_places_pt.append({'name':ov.primary_name(prow),'categories':prow.get('categories'),'addresses':prow.get('addresses'),'distToNrhpM':round(d,1),'lonlat':[pg.x,pg.y]})
+    near_places_pt.sort(key=lambda x:x['distToNrhpM'])
+    out['records'][r]={'queue':{k:i.get(k) for k in ('ref','name','address','city','county','lon','lat','tier','score','description','contributingBuildings','certDate','nominationTextUrl','nominationPhotosUrl','nrhpUrl','resourceType')},
+      'envelope1km':bbox,'buildingsFetched':len(rows),'addressesFetched':len(addr),'placesFetched':len(places),
+      'provenance':{k:prov.get(k) for k in ('part_files','row_groups_read','row_groups_total','bytes_transferred','http_requests')},
+      'candidates':cands[:12],'nearAddressesToPoint':near_pt[:15],'nearPlacesToPoint':near_places_pt[:15]}
+    for c in cands[:8]: print(' ',c['gers'][:8],'d',c['distanceM'],'in',c['pointInside'],'area',c['areaM2'],c['widthM'],'x',c['depthM'],'h',c['height'],'name',c['name'],'src',[s.get('dataset') for s in c['sources']],'claimed',c['alreadyInIndex'],'addr',[(a['number'],a['street'],a['distToFootprintM'],a['inside']) for a in c['nearAddresses'][:3]],'places',[(pl['name'],pl['distToFootprintM'],pl['inside']) for pl in c['nearPlaces'][:3]])
+    print(' addrNearPoint',[(a['number'],a['street'],a['distToNrhpM']) for a in near_pt[:8]])
+    print(' placesNearPoint',[(pl['name'],pl['distToNrhpM']) for pl in near_places_pt[:8]])
+Path(__file__).with_name('phase1.json').write_text(json.dumps(out,indent=1))
+print('wrote phase1.json release',release)
