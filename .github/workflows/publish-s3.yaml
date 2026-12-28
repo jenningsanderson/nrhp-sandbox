@@ -1,0 +1,67 @@
+# Publishes the map and its models to s3://yetigeolabs-nrhp-usw2, which is served at
+# https://nrhp.yetigeolabs.com once CloudFront is on. The bucket and role are in
+# jenningsanderson/yetigeolabs, infra/nrhp/.
+#
+# Everything uploaded here is public, so only models listed in a state's
+# manifest-web.json (publishable ones) are copied. Held models stay in git.
+name: publish-s3
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "models/**", ".github/workflows/publish-s3.yaml"]
+  workflow_dispatch:
+permissions: { contents: read, id-token: write }
+concurrency: { group: publish-s3, cancel-in-progress: false }
+env:
+  BUCKET: yetigeolabs-nrhp-usw2
+jobs:
+  publish:
+    # The role only trusts main. Don't add `environment:` to this job: it changes
+    # the OIDC subject and AWS will refuse the role.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble site and publishable models
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp site/index.html site/*.js _site/
+          for manifest in models/*/manifest-web.json; do
+            jq -er '.models[].path' "$manifest"
+            echo "$manifest"
+          done | sort -u > files.txt
+          rsync -a --files-from=files.txt ./ _site/
+          echo "$(wc -l < files.txt) model and manifest files"
+          du -sh _site
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::812718984223:role/NRHPGithubPublish
+          aws-region: us-west-2
+
+      # Models go up before the manifests and page that point at them.
+      - name: Upload
+        run: |
+          set -euo pipefail
+          aws s3 sync _site/models "s3://$BUCKET/models" --only-show-errors \
+            --exclude "*" --include "*.gltf" \
+            --content-type model/gltf+json --cache-control "public, max-age=3600"
+          aws s3 cp _site/models "s3://$BUCKET/models" --recursive --only-show-errors \
+            --exclude "*" --include "*/manifest-web.json" \
+            --content-type application/json --cache-control "public, max-age=300"
+          aws s3 cp _site "s3://$BUCKET" --recursive --only-show-errors \
+            --exclude "models/*" --cache-control "public, max-age=300"
+
+      # Limited to models/, so the parquet at the bucket root is never touched.
+      - name: Remove models that are no longer publishable
+        run: aws s3 sync _site/models "s3://$BUCKET/models" --delete --size-only
+
+      # Set the NRHP_DISTRIBUTION_ID repository variable once CloudFront is on.
+      - name: Clear the CloudFront cache
+        if: vars.NRHP_DISTRIBUTION_ID != ''
+        env:
+          DISTRIBUTION_ID: ${{ vars.NRHP_DISTRIBUTION_ID }}
+        run: aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION_ID" --paths "/*"
