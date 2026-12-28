@@ -30,7 +30,7 @@ jobs:
       - name: Configure AWS (OIDC)
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          role-to-assume: arn:aws:iam::812718984223:role/NRHPGithubPublish
           aws-region: us-west-2
       - name: Publish to S3
         env:

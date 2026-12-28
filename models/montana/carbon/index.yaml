@@ -3,11 +3,11 @@ state: montana
 county: Carbon
 countySlug: carbon
 counts:
-  entries: 41
-  finished: 40
-  held: 1
+  entries: 44
+  finished: 42
+  held: 2
   queued: 0
-  publishableRefs: 40
+  publishableRefs: 42
 models:
   00cb6ed1-e36c-4667-b881-fb92db0e125e:
     gersId: 00cb6ed1-e36c-4667-b881-fb92db0e125e
@@ -12110,3 +12110,1097 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/86000884.py
+  unmatched-87001246:
+    gersId: null
+    nrhpRefs:
+    - '87001246'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Demolished (Carbon County Preservation Plan updated 2022 lists 87001246 *demolished) and no defensible footprint
+      in latest Overture 2026-12-16.0: nearest 51235bc2 is Bridger Town Hall/Police (314 E Broadway/108 S D St), other candidates
+      addressed Broadway buildings or merged elevator complex, none with elevator height/form. Held unmatched census entry,
+      no model file.'
+    heldRefs:
+    - '87001246'
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '87001246'
+        name: Wool Warehouse
+        category: building
+        address: E. Bridger
+        city: Bridger
+        county: Carbon
+        state: Montana
+        lon: -108.90960206699998
+        lat: 45.295652690000054
+        listed: 1987-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001246.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001246.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001246
+      match:
+        status: unmatched
+        gers: null
+        tier: B
+        queueScore: 28.9
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest 51235bc2 (17.36m, 320.9m2) rejected: named Bridger Town Hall/Police in latest Overture, contains 314 East
+          Broadway Avenue + 108 South D Street, places Bridger Police Department inside / Town of Bridger + City Court adjacent
+          - municipal reuse/other building, not a 2400 sq ft (223m2) board-and-batten wool warehouse with two-story elevator'
+        - 'fabef500 (27.63m, 165.9m2, contains 404 East Broadway) and c0e3a982 (35.78m, 132.9m2, contains 403 East Broadway)
+          rejected: addressed Broadway buildings, too small, no elevator height (ML h~4.0/3.8 vs photo two-story elevated
+          portion + headhouse)'
+        - 'cf0ce096 (49.84m, 616.5m2 merged elevator-complex-scale, contains 311 East Broadway) rejected as a footprint: oversize
+          merged polygon, cannot root warehouse form in it without fabrication'
+        - Carbon County Preservation Plan (updated 2022) lists 'Wool Warehouse, Bridger (87001246) *demolished' (search result
+          2026-12-28, static1.squarespace.com 2022 Preservation Plan Final.pdf); consistent with no tall elevator footprint
+          among latest-Overture candidates (all h 3.1-4.3m). Held unmatched census entry, no model file, not forced onto Town
+          Hall
+        candidates:
+        - gers: 51235bc2-1c5b-4634-ab00-183d8a481fc3
+          distanceM: 17.36
+          areaM2: 320.9
+          widthM: 19.39
+          depthM: 27.31
+          height: 3.775308609008789
+          name: Bridger Town Hall/Police
+          names:
+            primary: Bridger Town Hall/Police
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w875996646@2
+            update_time: '2020-11-25T06:43:10.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9097677
+                - 45.2955491
+              - - -108.9099864
+                - 45.2955658
+              - - -108.9100231
+                - 45.2953274
+              - - -108.909906
+                - 45.2953185
+              - - -108.9098822
+                - 45.2954734
+              - - -108.9097805
+                - 45.2954657
+              - - -108.9097677
+                - 45.2955491
+          nearAddresses:
+          - number: '314'
+            street: East Broadway Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90988218899997
+            - 45.29550584100008
+          - number: '108'
+            street: South D Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90994244999996
+            - 45.295391522000045
+          - number: '110'
+            street: South D Street
+            distToFootprintM: 15.5
+            inside: false
+            lonlat:
+            - -108.90993572499997
+            - 45.29518087200006
+          - number: '310'
+            street: East Broadway Avenue
+            distToFootprintM: 25.9
+            inside: false
+            lonlat:
+            - -108.91035174299998
+            - 45.29530115100005
+          nearPlaces:
+          - name: Bridger Police Department
+            categories: null
+            addresses:
+            - freeform: 108 S D St
+              locality: Bridger
+              postcode: 59014-7723
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Town of Bridger
+            categories: null
+            addresses:
+            - freeform: 108 S D St Rear 2
+              locality: Bridger
+              postcode: '59014'
+              region: US-MT
+              country: US
+            distToFootprintM: 3.1
+            inside: false
+          - name: Bridger City Court
+            categories: null
+            addresses:
+            - freeform: 314 E Broadway Ave
+              locality: Bridger
+              postcode: '59014'
+              region: US-MT
+              country: US
+            distToFootprintM: 3.9
+            inside: false
+          alreadyInIndex: null
+        - gers: fabef500-7de4-4d4a-b93d-a1c710188277
+          distanceM: 27.63
+          areaM2: 165.9
+          widthM: 11.0
+          depthM: 15.42
+          height: 3.9995453357696533
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9093197
+                - 45.295504
+              - - -108.9093227
+                - 45.2953663
+              - - -108.9091845
+                - 45.2953648
+              - - -108.9091815
+                - 45.2955025
+              - - -108.9093197
+                - 45.295504
+          nearAddresses:
+          - number: '404'
+            street: East Broadway Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90921150499997
+            - 45.29542468100004
+          - number: '406'
+            street: East Broadway Avenue
+            distToFootprintM: 27.1
+            inside: false
+            lonlat:
+            - -108.90883793799998
+            - 45.29542349400003
+          - number: '111'
+            street: South D Street
+            distToFootprintM: 29.9
+            inside: false
+            lonlat:
+            - -108.90925118499996
+            - 45.29509668600008
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: c0e3a982-deb2-46e4-b86c-9614d6dfb5eb
+          distanceM: 35.78
+          areaM2: 132.9
+          widthM: 9.16
+          depthM: 14.56
+          height: 3.785590171813965
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9092992
+                - 45.2960275
+              - - -108.9093043
+                - 45.2958966
+              - - -108.9091879
+                - 45.2958944
+              - - -108.9091828
+                - 45.2960252
+              - - -108.9092992
+                - 45.2960275
+          nearAddresses:
+          - number: '403'
+            street: East Broadway Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90924167699995
+            - 45.29592250200005
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: cf0ce096-b9f9-44d0-b9cd-098cef252683
+          distanceM: 49.84
+          areaM2: 616.5
+          widthM: 22.39
+          depthM: 40.34
+          height: 4.2576189041137695
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9103009
+                - 45.2961636
+              - - -108.9103409
+                - 45.2958396
+              - - -108.9102051
+                - 45.2958313
+              - - -108.9101876
+                - 45.2959736
+              - - -108.9100571
+                - 45.2959657
+              - - -108.9100479
+                - 45.2960406
+              - - -108.9100905
+                - 45.2960432
+              - - -108.9100859
+                - 45.2960806
+              - - -108.9100619
+                - 45.2960792
+              - - -108.910052
+                - 45.2961597
+              - - -108.9100866
+                - 45.2961618
+              - - -108.9100836
+                - 45.2961861
+              - - -108.9102247
+                - 45.2961948
+              - - -108.9102291
+                - 45.2961592
+              - - -108.9103009
+                - 45.2961636
+          nearAddresses:
+          - number: '311'
+            street: East Broadway Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.91026603699999
+            - 45.29602037700005
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: 5393f0b2-b86c-44c4-914d-f416311523fe
+          distanceM: 51.13
+          areaM2: 233.5
+          widthM: 27.24
+          depthM: 8.94
+          height: 3.4958670139312744
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.910111
+                - 45.2951328
+              - - -108.909765
+                - 45.2951295
+              - - -108.9097635
+                - 45.2952069
+              - - -108.9101095
+                - 45.2952102
+              - - -108.910111
+                - 45.2951328
+          nearAddresses:
+          - number: '110'
+            street: South D Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90993572499997
+            - 45.29518087200006
+          - number: '108'
+            street: South D Street
+            distToFootprintM: 20.3
+            inside: false
+            lonlat:
+            - -108.90994244999996
+            - 45.295391522000045
+          - number: '310'
+            street: East Broadway Avenue
+            distToFootprintM: 21.5
+            inside: false
+            lonlat:
+            - -108.91035174299998
+            - 45.29530115100005
+          - number: '312'
+            street: East Sunnyside Avenue
+            distToFootprintM: 22.7
+            inside: false
+            lonlat:
+            - -108.91037351999995
+            - 45.29504742000006
+          nearPlaces:
+          - name: Town of Bridger
+            categories: null
+            addresses:
+            - freeform: 108 S D St Rear 2
+              locality: Bridger
+              postcode: '59014'
+              region: US-MT
+              country: US
+            distToFootprintM: 25.7
+            inside: false
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id003
+        - -108.92267584909914
+        - 45.28642321920926
+        - -108.89652426019829
+        - 45.30488086897446
+        expansionM: 1000
+      evidence:
+        stories: 1 + two-story elevated portion/headhouse
+        materials: wood frame, board-and-batten main, plank elevated, concrete foundation
+        roof: gable storage + elevated section, rolled cover
+        style: Northern Pacific wool warehouse 1900, bean-cleaning elevator added 1920s
+        features: 2400 sq ft, loading dock 3 sides, two cargo doors with five-light transoms on W (rail) and E (street) elevations,
+          windows plank-covered, adjacent abandoned NP rail bed
+        quotes:
+        - 'large wood frame warehouse is composed of two sections: the two-story elevated portion and the large, gable roofed
+          storage portion'
+        - Two cargo doors with five-light transoms above are found on both the west elevation facing the rail line as well
+          as the east elevation facing the street
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001246.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001246.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87001246
+        cache:
+        - conflation/carbon-churn/cache/87001246-Text.pdf
+        - conflation/carbon-churn/cache/87001246-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        iterations: 0
+        reviewer: independent critical judge (separate agent from sculptor, 2026-12-28; re-read nomination cache + photos
+          + render3, fixed largest discrepancy, render4)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1.0
+      provenance:
+        method: 'Phase1 Carbon churn 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment by address-inside/size/name/demolished evidence'
+        phase1: conflation/carbon-churn/phase1.json
+        review: pipeline/manual-review/87001246-REVIEW.md
+  fb772406-3f83-4c9f-b860-cfb83b9840f8:
+    gersId: fb772406-3f83-4c9f-b860-cfb83b9840f8
+    nrhpRefs:
+    - '89000155'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: models-by-gers/fb772406-3f83-4c9f-b860-cfb83b9840f8.gltf
+    modelPath: models/montana/carbon/models-by-gers/fb772406-3f83-4c9f-b860-cfb83b9840f8.gltf
+    bytes: 65248
+    sha256: 32d0da5a103ee7e68eb5a0910036ee53b8b6e5426f60c9421a45cdf6086c6cbb
+    web:
+    - ref: '89000155'
+      name: Lockhart, Caroline, Ranch
+      city: Dead Hill
+      county: Carbon
+      address: Davis Creek, 70 mi. S of Hardin
+      lon: -108.24058549299997
+      lat: 45.13804765400005
+      gers: fb772406-3f83-4c9f-b860-cfb83b9840f8
+      manual: true
+      assumptive: true
+      eave: 2.7
+      total: 4.55
+      bytes: 65248
+      path: models/montana/carbon/models-by-gers/fb772406-3f83-4c9f-b860-cfb83b9840f8.gltf
+      iterations: 4
+      gaps: &id001
+      - 13 other contributing resources (cabins, bunk/store, shop, garage, corrals etc) not modeled; main house only
+      - ML footprint irregular/merged ells; roof prisms simplified vs actual intersecting ell roofs
+      - North fenestration inferred; interior 12-room plan not modeled
+      - Colours from B/W photos + log/shingle text
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000155.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000155.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000155
+    metadata:
+      nrhp:
+        ref: '89000155'
+        name: Lockhart, Caroline, Ranch
+        category: building
+        address: Davis Creek, 70 mi. S of Hardin
+        city: Dead Hill
+        county: Carbon
+        state: Montana
+        lon: -108.24058549299997
+        lat: 45.13804765400005
+        listed: 1989-11-
+        description: null
+        contributingBuildings: 14
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000155.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000155.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89000155
+      match:
+        status: matched
+        gers: fb772406-3f83-4c9f-b860-cfb83b9840f8
+        tier: B
+        queueScore: 32.0
+        distanceM: 15.12
+        areaM2: 168.3
+        assumptive: true
+        evidence:
+        - 'Nearest f1e78fff (8.57m, 39.4m2, 7.5x8.9m) rejected as main house: cabin-scale; nomination guest cabin 20x12ft
+          SW of main house / cabins SW - this is an outbuilding, not the 12-room main ranch house'
+        - 'Reassigned fb772406 (15.12m, 168.3m2, 25.0x12.8m irregular): contains exact address 246 Deadman Creek Road; large
+          irregular plan matches ''central block with ells on either end'', 12 rooms, single-story log main house (contributing=14
+          complex; main house only modeled)'
+        candidates:
+        - gers: f1e78fff-ba1b-41f7-b5ac-109d44585add
+          distanceM: 8.57
+          areaM2: 39.4
+          widthM: 7.53
+          depthM: 8.92
+          height: 4.218870639801025
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.240553
+                - 45.1379059
+              - - -108.2405837
+                - 45.1379706
+              - - -108.2406464
+                - 45.1379558
+              - - -108.2406157
+                - 45.1378911
+              - - -108.240553
+                - 45.1379059
+          nearAddresses:
+          - number: '246'
+            street: Deadman Creek Road
+            distToFootprintM: 24.9
+            inside: false
+            lonlat:
+            - -108.24025456399994
+            - 45.13797935500003
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: fb772406-3f83-4c9f-b860-cfb83b9840f8
+          distanceM: 15.12
+          areaM2: 168.3
+          widthM: 25.03
+          depthM: 12.75
+          height: 4.4544219970703125
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.2403056
+                - 45.138001
+              - - -108.2403156
+                - 45.1380222
+              - - -108.2404049
+                - 45.1380012
+              - - -108.2403727
+                - 45.1379331
+              - - -108.2401772
+                - 45.137979
+              - - -108.2401523
+                - 45.1379263
+              - - -108.2400895
+                - 45.137941
+              - - -108.2401366
+                - 45.1380407
+              - - -108.2403056
+                - 45.138001
+          nearAddresses:
+          - number: '246'
+            street: Deadman Creek Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.24025456399994
+            - 45.13797935500003
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: 4bc949dc-7a7e-4df2-9271-4d867fbbb769
+          distanceM: 31.33
+          areaM2: 26.4
+          widthM: 7.0
+          depthM: 7.25
+          height: 2.708251476287842
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.2407017
+                - 45.1383249
+              - - -108.2407383
+                - 45.1383682
+              - - -108.2407897
+                - 45.1383465
+              - - -108.2407531
+                - 45.1383033
+              - - -108.2407017
+                - 45.1383249
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: 9bb79fe0-18bd-4219-abd4-b0aff278a759
+          distanceM: 67.4
+          areaM2: 30.0
+          widthM: 6.92
+          depthM: 6.76
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.240282
+                - 45.1386147
+              - - -108.2402147
+                - 45.1385985
+              - - -108.2401926
+                - 45.1386443
+              - - -108.2402599
+                - 45.1386604
+              - - -108.240282
+                - 45.1386147
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: 5033aacb-c9cc-43d8-9b21-e1fdecee758f
+          distanceM: 79.14
+          areaM2: 113.8
+          widthM: 21.06
+          depthM: 14.99
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.24088
+                - 45.138778
+              - - -108.240848
+                - 45.138735
+              - - -108.24061
+                - 45.138822
+              - - -108.240642
+                - 45.138865
+              - - -108.24088
+                - 45.138778
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id004
+        - -108.25372120122269
+        - 45.12874861029605
+        - -108.22744580106269
+        - 45.147345460296165
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: log walls chinked red mud then mortar, stone foundation, limestone chimney
+        roof: gable, wood shingle (NPS replaced 1984)
+        style: vernacular log ranch house, central Wasson block pre-1926 + Lockhart additions 1926-38
+        features: 12 rooms, central block with ells either end (N ell right, S ell left), limestone fireplace/chimney west
+          end living room c.1930, 4/4 double-sash windows; 14 contributing resources, main house only modeled
+        quotes:
+        - structure contained 12 rooms, a central block with ells on either end
+        - house is single story, gable roofed
+        - chimney built of limestone quarried on the place was added to the west end of the living room
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000155.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000155.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/89000155
+        cache:
+        - conflation/carbon-churn/cache/89000155-Text.pdf
+        - conflation/carbon-churn/cache/89000155-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/carbon/models-by-gers/fb772406-3f83-4c9f-b860-cfb83b9840f8.gltf
+        bytes: 65248
+        sha256: 32d0da5a103ee7e68eb5a0910036ee53b8b6e5426f60c9421a45cdf6086c6cbb
+        iterations: 4
+        eaveHeightM: 2.7
+        totalHeightM: 4.55
+        script: pipeline/manual/89000155.py
+        review: pipeline/manual-review/89000155-REVIEW.md
+        reviewer: independent critical judge (separate agent from sculptor, 2026-12-28; re-read nomination cache + photos
+          + render3, fixed largest discrepancy, render4)
+        scores:
+          massingRoof: 3.0
+          openingsBays: 3.0
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.0
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge pass; no generic generator, no photo textures
+        phase1: conflation/carbon-churn/phase1.json
+        iterations:
+        - render1 axis-aligned roofs overwhelmed irregular plan, S openings floating, chimney hidden
+        - render2 roofs lowered, chimney SW, openings moved to assumed S wall - still floating (plan rotated)
+        - 'render3 JUDGE same-agent: roof/openings/chimney rotated ~19deg to diagonal S wall in footprint; long log elevation
+          + E ell + W stone stack match photos'
+        - 'INDEP JUDGE render4: roof prisms shrunk/lowered (was slab overhanging walls); limestone chimney attached/slimmer/lower/darker;
+          south 4/4 windows 2->5; denser log/chink courses.'
+        renders:
+        - pipeline/manual-review/89000155-render1.png
+        - pipeline/manual-review/89000155-render2.png
+        - pipeline/manual-review/89000155-render3.png
+        - pipeline/manual-review/89000155-render4.png
+  8c87cf36-1754-475a-b867-fa03db2f33bc:
+    gersId: 8c87cf36-1754-475a-b867-fa03db2f33bc
+    nrhpRefs:
+    - '92001780'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Carbon
+    countySlug: carbon
+    alsoInCounties: []
+    modelFile: models-by-gers/8c87cf36-1754-475a-b867-fa03db2f33bc.gltf
+    modelPath: models/montana/carbon/models-by-gers/8c87cf36-1754-475a-b867-fa03db2f33bc.gltf
+    bytes: 89585
+    sha256: 10c99d8d2fc25a3d3079bb067d63ed3d6e607c534c42f86c03ce74b202a40cbe
+    web:
+    - ref: '92001780'
+      name: Benson, Dr. Theodore J., House
+      city: Fromberg
+      county: Carbon
+      address: 10 N. Montana
+      lon: -108.90955337799994
+      lat: 45.39232795200007
+      gers: 8c87cf36-1754-475a-b867-fa03db2f33bc
+      manual: true
+      assumptive: true
+      eave: 3.05
+      total: 7.05
+      bytes: 89585
+      path: models/montana/carbon/models-by-gers/8c87cf36-1754-475a-b867-fa03db2f33bc.gltf
+      iterations: 4
+      gaps: &id002
+      - Barn/garage W end lot (c2e946f3) contributing, separate footprint not modeled
+      - Footprint merges porch+main+rear additions; zone splits inferred from text/photo
+      - Address point inside is 12 Montana Ave N vs listed 10 N Montana (assumptive flagged)
+      - Colours from B/W photos + text materials
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001780.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001780.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001780
+    metadata:
+      nrhp:
+        ref: '92001780'
+        name: Benson, Dr. Theodore J., House
+        category: building
+        address: 10 N. Montana
+        city: Fromberg
+        county: Carbon
+        state: Montana
+        lon: -108.90955337799994
+        lat: 45.39232795200007
+        listed: 1993-01-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001780.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001780.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/92001780
+      match:
+        status: matched
+        gers: 8c87cf36-1754-475a-b867-fa03db2f33bc
+        tier: B
+        queueScore: 31.6
+        distanceM: 9.58
+        areaM2: 153.0
+        assumptive: true
+        evidence:
+        - 'Nearest 8c87cf36 (9.58m, 153.0m2, 18.3x9.6m E-W rectangle) accepted assumptive: contains 12 Montana Avenue North
+          (listed 10 N. Montana - adjacent/renumbered address point inside footprint), east end toward N Montana Ave which
+          house faces east onto; long E-W plan = enclosed east porch + main block + west rear additions merged'
+        - '2b133bd1 (11.23m, 85.3m2, SE) rejected: south of house lot, site of moved doctor''s office / other building, no
+          Montana Ave address inside'
+        - c2e946f3 (12.56m, 51.2m2, W) identified as contributing barn/garage at west end of lot by alley (text) - separate
+          footprint, not modeled, not the house
+        - 'a3f2ddab / 2d119131 rejected: already claimed in index (92001783 / 92001781 Fromberg Methodist-Episcopal Church,
+          contains 14 Montana Avenue North + church place inside)'
+        candidates:
+        - gers: 8c87cf36-1754-475a-b867-fa03db2f33bc
+          distanceM: 9.58
+          areaM2: 153.0
+          widthM: 18.32
+          depthM: 9.61
+          height: 3.757323980331421
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9095111
+                - 45.3924088
+              - - -108.9092833
+                - 45.3924141
+              - - -108.9092869
+                - 45.3924912
+              - - -108.9095147
+                - 45.3924859
+              - - -108.9095111
+                - 45.3924088
+          nearAddresses:
+          - number: '12'
+            street: Montana Avenue North
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90939097299997
+            - 45.39243977600006
+          - number: '14'
+            street: Montana Avenue North
+            distToFootprintM: 21.1
+            inside: false
+            lonlat:
+            - -108.90940075999998
+            - 45.39267873400007
+          nearPlaces:
+          - name: Fromberg United Methodist Church
+            categories: null
+            addresses:
+            - freeform: 14 N Montana Ave
+              locality: Fromberg
+              postcode: '59029'
+              region: US-MT
+              country: US
+            distToFootprintM: 19.0
+            inside: false
+          alreadyInIndex: null
+        - gers: 2b133bd1-e4a3-4b28-ab09-e68f3b409775
+          distanceM: 11.23
+          areaM2: 85.3
+          widthM: 9.87
+          depthM: 10.41
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9094125
+                - 45.3921702
+              - - -108.9093213
+                - 45.3921699
+              - - -108.9093207
+                - 45.3922622
+              - - -108.909444
+                - 45.3922626
+              - - -108.9094443
+                - 45.3922193
+              - - -108.9094121
+                - 45.3922192
+              - - -108.9094125
+                - 45.3921702
+          nearAddresses:
+          - number: '209'
+            street: West River Street
+            distToFootprintM: 15.9
+            inside: false
+            lonlat:
+            - -108.90953874199994
+            - 45.392058328000076
+          - number: '12'
+            street: Montana Avenue North
+            distToFootprintM: 19.7
+            inside: false
+            lonlat:
+            - -108.90939097299997
+            - 45.39243977600006
+          - number: '201'
+            street: West River Street
+            distToFootprintM: 22.9
+            inside: false
+            lonlat:
+            - -108.90926806899995
+            - 45.39196700400004
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: c2e946f3-3c41-478a-ad03-3edfc03ee7ee
+          distanceM: 12.56
+          areaM2: 51.2
+          widthM: 8.39
+          depthM: 6.35
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9096539
+                - 45.3924696
+              - - -108.9097594
+                - 45.3924729
+              - - -108.909763
+                - 45.3924173
+              - - -108.9096575
+                - 45.3924139
+              - - -108.9096539
+                - 45.3924696
+          nearAddresses:
+          - number: '12'
+            street: Montana Avenue North
+            distToFootprintM: 20.7
+            inside: false
+            lonlat:
+            - -108.90939097299997
+            - 45.39243977600006
+          nearPlaces: []
+          alreadyInIndex: null
+        - gers: a3f2ddab-8b07-417c-9649-4c4462e89423
+          distanceM: 18.58
+          areaM2: 190.5
+          widthM: 13.94
+          depthM: 16.01
+          height: 4.532963752746582
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9094391
+                - 45.3921096
+              - - -108.9094847
+                - 45.3921094
+              - - -108.9094852
+                - 45.392161
+              - - -108.9096112
+                - 45.3921605
+              - - -108.90961
+                - 45.3920192
+              - - -108.9094383
+                - 45.39202
+              - - -108.9094391
+                - 45.3921096
+          nearAddresses:
+          - number: '209'
+            street: West River Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.90953874199994
+            - 45.392058328000076
+          - number: '201'
+            street: West River Street
+            distToFootprintM: 14.6
+            inside: false
+            lonlat:
+            - -108.90926806899995
+            - 45.39196700400004
+          - number: '215'
+            street: West River Street
+            distToFootprintM: 23.6
+            inside: false
+            lonlat:
+            - -108.90991155599994
+            - 45.39205482800003
+          nearPlaces: []
+          alreadyInIndex:
+          - '92001783'
+        - gers: 2f025a89-e5d4-473b-81cd-ec5c959e55df
+          distanceM: 20.56
+          areaM2: 20.6
+          widthM: 5.04
+          depthM: 4.92
+          height: 3.7869179248809814
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9097882
+                - 45.3922452
+              - - -108.9098469
+                - 45.392242
+              - - -108.9098426
+                - 45.3922019
+              - - -108.9097839
+                - 45.3922051
+              - - -108.9097882
+                - 45.3922452
+          nearAddresses:
+          - number: '215'
+            street: West River Street
+            distToFootprintM: 17.2
+            inside: false
+            lonlat:
+            - -108.90991155599994
+            - 45.39205482800003
+          - number: '209'
+            street: West River Street
+            distToFootprintM: 25.2
+            inside: false
+            lonlat:
+            - -108.90953874199994
+            - 45.392058328000076
+          nearPlaces: []
+          alreadyInIndex: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id005
+        - -108.92264998412458
+        - 45.38309824122196
+        - -108.89645272671136
+        - 45.401556366428096
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: wood frame, clapboard main, wood shingles gambrel ends, concrete foundation
+        roof: front-facing (east) gambrel 1912, wood shingle, wide boxed eaves partial returns, open gambrel eaves purlin
+          tails
+        style: Colonial Revival
+        features: three-quarter-length shed dormers both sides, full-length enclosed east porch low hip roof, two west rear
+          additions (N hip 1912/15, S flat porch 1940), exterior brick chimneys N+W, 1/1 windows single+paired; barn west
+          end lot contributing, not modeled
+        quotes:
+        - house faces east onto North Montana Avenue
+        - front-facing gambrel roof was added in 1912
+        - three-quarter length dormer projects from both sides of the roof
+        - barn stands behind the house at the west end of the lot
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001780.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001780.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/92001780
+        cache:
+        - conflation/carbon-churn/cache/92001780-Text.pdf
+        - conflation/carbon-churn/cache/92001780-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/carbon/models-by-gers/8c87cf36-1754-475a-b867-fa03db2f33bc.gltf
+        bytes: 89585
+        sha256: 10c99d8d2fc25a3d3079bb067d63ed3d6e607c534c42f86c03ce74b202a40cbe
+        iterations: 4
+        eaveHeightM: 3.05
+        totalHeightM: 7.05
+        script: pipeline/manual/92001780.py
+        review: pipeline/manual-review/92001780-REVIEW.md
+        reviewer: independent critical judge (separate agent from sculptor, 2026-12-28; re-read nomination cache + photos
+          + render3, fixed largest discrepancy, render4)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id002
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge pass; no generic generator, no photo textures
+        phase1: conflation/carbon-churn/phase1.json
+        iterations:
+        - render1 NE view, gambrel-end fan bottom hole (white triangle), N chimney through dormer oversized, porch/rear roof
+          slabs
+        - render2 fan closed, low-hip porch + N rear hip, chimneys moved to N-wall W end + W wall
+        - 'render3 JUDGE same-agent: N chimney slimmed/lowered; gambrel+dormers+enclosed porch match E/S photos'
+        - 'INDEP JUDGE render4: brick chimneys slimmed/lowered with stone caps (were red towers); dormer lights 4->3/side
+          per south photo. Photo caption confirms 12 Montana Ave = address inside footprint.'
+        renders:
+        - pipeline/manual-review/92001780-render1.png
+        - pipeline/manual-review/92001780-render2.png
+        - pipeline/manual-review/92001780-render3.png
+        - pipeline/manual-review/92001780-render4.png
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  date: '2026-12-28'
+  scope: Carbon unmatched Tier A/B not in index (3, all Tier B)
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/carbon-churn/phase1.json
+  envelopes:
+    '87001246': *id003
+    '89000155': *id004
+    '92001780': *id005
+  fetched:
+    '87001246':
+      buildingsFetched: 619
+      addressesFetched: 410
+      placesFetched: 66
+    '89000155':
+      buildingsFetched: 5
+      addressesFetched: 1
+      placesFetched: 0
+    '92001780':
+      buildingsFetched: 495
+      addressesFetched: 292
+      placesFetched: 26

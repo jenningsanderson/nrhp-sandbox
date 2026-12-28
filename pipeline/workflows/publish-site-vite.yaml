@@ -1,0 +1,31 @@
+# Jennings lands this: replace/augment .github/workflows/publish-s3.yaml
+# site step with Vite build. Muse GitHub App has no Workflows permission.
+name: publish-site-vite
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/publish-site-vite.yaml']
+  workflow_dispatch:
+permissions: { contents: read, id-token: write }
+concurrency: { group: publish-site-vite, cancel-in-progress: false }
+jobs:
+  build-and-publish:
+    if: github.ref == 'refs/heads/main'  # role trusts main; no environment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22', cache: npm, cache-dependency-path: site/package-lock.json }
+      - run: npm ci && npm run typecheck && npm run build
+        working-directory: site
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::812718984223:role/NRHPGithubPublish
+          aws-region: us-west-2
+      - name: Sync built site to S3 root (assets immutable, index no-cache)
+        run: |
+          # no --delete: bucket root also holds parquet/models; stale hashed assets are harmless
+          aws s3 sync site/dist/ s3://yetigeolabs-nrhp-usw2/ \
+            --cache-control 'public,max-age=31536000,immutable'
+          aws s3 cp site/dist/index.html s3://yetigeolabs-nrhp-usw2/index.html \
+            --cache-control 'no-cache'
