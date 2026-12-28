@@ -6,7 +6,9 @@
 - `pipeline/` scripts incl. bespoke manual sculpting scripts + `county_index.py` validator.
 - `conflation/` NRHP<->GERS/OSM matching docs and progress.
 
-Pages workflow assembles artifact by copying `models/montana/` beside site; no duplication in git.
+GitHub Pages serves the Vite build. The map reads viewport model blobs
+from the GeoParquet published to S3; see [publishing](pipeline/PUBLISHING.md)
+for deployment and access requirements.
 
 ## Optional: reset git history (owner only, destructive)
 

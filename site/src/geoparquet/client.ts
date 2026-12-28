@@ -46,8 +46,9 @@ export function selectRowGroups(metadata: Metadata, v: Bbox): number[] {
   const picked: number[] = [];
   metadata.row_groups.forEach((_, i) => {
     const b = rowGroupBbox(metadata, i);
-    if (b.xmin === undefined || (b.xmax! >= v.xmin && b.xmin <= v.xmax &&
-        b.ymax! >= v.ymin && b.ymin! <= v.ymax)) picked.push(i);
+    if (b.xmin === undefined || b.xmax === undefined || b.ymin === undefined ||
+        b.ymax === undefined || (b.xmax >= v.xmin && b.xmin <= v.xmax &&
+        b.ymax >= v.ymin && b.ymin <= v.ymax)) picked.push(i);
   });
   return picked;
 }
@@ -74,7 +75,10 @@ export class GeoParquetClient {
       let s = 0;
       this.starts = this.metadata.row_groups.map(rg => { const v = s; s += Number(rg.num_rows); return v; });
       return this.metadata;
-    })();
+    })().catch(error => {
+      this.initPromise = null;
+      throw error;
+    });
     return this.initPromise;
   }
 
@@ -86,11 +90,13 @@ export class GeoParquetClient {
     let p = this.inFlight.get(key);
     if (!p) {
       const rg = this.metadata!.row_groups[gi];
-      p = parquetReadObjects({
+      p = (parquetReadObjects({
         file: this.file!, metadata: this.metadata!, compressors,
         rowStart: this.starts[gi], rowEnd: this.starts[gi] + Number(rg.num_rows),
         columns,
-      }) as Promise<NrhpRow[]>;
+      }) as Promise<NrhpRow[]>).then(rows => rows.map(row => ({
+        ...row, model_bytes: row.model_bytes == null ? undefined : Number(row.model_bytes),
+      })));
       p.then(rows => { this.rgCache.set(key, rows); this.inFlight.delete(key); },
              () => this.inFlight.delete(key));
       this.inFlight.set(key, p);
