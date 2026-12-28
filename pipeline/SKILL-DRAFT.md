@@ -55,3 +55,23 @@ Spend most time on sculpting. Reviewer is a very critical judge, not a rubber st
   porch/tower/features, materials/color, footprint fit. Each below bar => specific fix, re-render, re-judge.
 - Loop until judge passes or footprint itself is wrong => held with reason.
 - Judge never sculpted that building. Demotions and fix lists recorded in REVIEW.md + index.
+
+## Lessons from Lewis & Clark test 2026-12-28 (4 finished, 6 held / 10)
+- Latest Overture via STAC must be actually fetched + GERS re-verified; cached older geometry is not latest.
+- Candidate rejection + reassignment step required: nearest was wrong in 3/10; reassign by size/address/name/marker convergence, record rejection evidence.
+- Validator must allow unmatched/held census entries with no GERS/file (unmatched-<ref>).
+- Judge footprint-fit <2.5/5 => demote held.
+- Nomination PDF cache paths recorded in index, shared sculptor+judge.
+
+## Publishing (2026-12-28)
+Generated GeoParquet models/nrhp_buildings.parquet per pipeline/PUBLISHING.md:
+Hilbert-sorted (state,hilbert), 64-row groups, bbox covering, Polygon Z envelope,
+model blob embedded. Browser range connector site/parquet-connector.js (hyparquet).
+
+## Anchor rule (2026-12-28, Civic Center)
+Sculpt origin = footprint ring vertex-mean (all builders). County-index web
+lon/lat must be that origin, NEVER the NRHP locator point (Civic Center was
+57.7 m off; Wold Barn index lon had a digit error, 467 km). Record anchor at
+sculpt time; pipeline/model_anchors.py backfills/audits models/model-anchors.json
+(bounds-validated), manifest + GeoParquet consumers override with verified anchors.
+Unverified (bounds mismatch: complex/merged/reassigned) keep index anchor, flagged.

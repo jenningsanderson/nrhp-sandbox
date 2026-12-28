@@ -179,7 +179,22 @@ def validate():
     print("VALIDATE", "OK" if ok else "FAILED")
     return ok
 
+def load_anchors():
+    """Verified sculpt-origin anchors (pipeline/model_anchors.py).
+
+    County-index web lon/lat is not reliably the sculpt origin: late /
+    assumptive matches carry the NRHP locator point (Civic Center was
+    57.7 m off its footprint). Verified anchors override it everywhere
+    a model is placed; unverified entries keep the index anchor.
+    """
+    p = ROOT / "models" / "model-anchors.json"
+    if not p.exists():
+        return {}
+    return {g: a for g, a in json.load(open(p)).get("anchors", {}).items()
+            if a.get("verified")}
+
 def manifest():
+    anchors = load_anchors()
     for state in STATES:
         models = []
         for idx, data in load_indexes(state):
@@ -187,7 +202,12 @@ def manifest():
                 if not e["publishable"]:
                     continue
                 for web in e.get("web") or []:
-                    w = dict(web); w["path"] = e["modelPath"]; models.append(w)
+                    w = dict(web); w["path"] = e["modelPath"]
+                    a = anchors.get(gers)
+                    if a:
+                        w["lon"], w["lat"] = a["lon"], a["lat"]
+                        w["anchorMethod"] = a["method"]
+                    models.append(w)
         if models:
             out = ROOT / "models" / state / "manifest-web.json"
             json.dump({"state": state, "count": len(models),

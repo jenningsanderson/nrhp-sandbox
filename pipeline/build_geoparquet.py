@@ -5,11 +5,16 @@ Protocol: pipeline/PUBLISHING.md. Source of truth stays county index.yaml +
 models-by-gers/<GERS>.gltf files; parquet is a generated distribution artifact.
 Geometry = 3D envelope: footprint Polygon Z (every vertex z = total height,
 min_z=0) + bbox covering struct + height_m/min_z/max_z columns.
-lon/lat = MODEL ANCHOR (county index web lon/lat: the footprint centroid the
-bespoke sculpt was rooted at), never the centroid of a fallback NRHP
-circumscribed polygon -- that shifted e.g. Montana Capitol 177 m and
-Pittock Mansion ~1 km (2026-12-28). Without a cached footprint, geometry
-falls back to a Point at the anchor, not the NRHP polygon.
+lon/lat = MODEL ANCHOR = sculpt origin. County-index web lon/lat is NOT
+reliably that origin: assumptive/late matches carry the NRHP locator
+point (Algeria Shrine Temple / Helena Civic Center sat 57.7 m NE of its
+Overture footprint), original matches a rounded centroid (median 2.9 m
+off origin). Verified anchors from models/model-anchors.json
+(pipeline/model_anchors.py: footprint ring vertex-mean, model bounds
+checked against footprint bounds) override the index anchor, and the
+registry footprint WKB gives the Polygon Z envelope in CI where no
+footprint cache exists. Never the NRHP circumscribed polygon centroid
+(Capitol 177 m, Pittock ~1 km, 2026-12-28).
 Model blob = GLB binary converted from source glTF (sha256 column = source glTF sha, verified); GLB+ZSTD ~7% smaller and parses directly.
 PUBLISHED parquet contains ONLY hand-built models: status=finished,
 publishable=true, manual=true. Held/queued/unmatched are excluded
@@ -75,10 +80,18 @@ def to_glb(gltf_bytes):
             + struct.pack("<I4s", len(js), b"JSON") + js
             + struct.pack("<I4s", len(binb), b"BIN\0") + binb)
 
+def load_anchors():
+    p = os.path.join(ROOT, "models", "model-anchors.json")
+    if not os.path.exists(p):
+        return {}
+    return json.load(open(p)).get("anchors", {})
+
 def main():
     footprints = load_footprints()
+    anchors = load_anchors()
     rows = []
-    stats = {"no_footprint": 0, "point_geom": 0, "blob": 0, "raw_bytes": 0}
+    stats = {"no_footprint": 0, "point_geom": 0, "blob": 0, "raw_bytes": 0,
+             "anchor_verified": 0, "anchor_unverified": 0, "anchor_missing": 0}
     for idx_path in sorted(glob.glob(os.path.join(ROOT, "models", "*", "*", "index.yaml"))):
         with open(idx_path) as f:
             idx = yaml.safe_load(f)
@@ -101,13 +114,26 @@ def main():
                     height = meta[_k].get("totalHeightM")
             lon = web.get("lon") or (nrhp.get("point") or [None, None])[0]
             lat = web.get("lat") or (nrhp.get("point") or [None, None])[1]
+            # Verified sculpt-origin anchor overrides index web lon/lat
+            # (which may be the NRHP locator point, not the footprint).
+            anchor = anchors.get(gers)
+            if anchor and anchor.get("verified"):
+                lon, lat = anchor["lon"], anchor["lat"]
+                stats["anchor_verified"] += 1
+            elif anchor:
+                stats["anchor_unverified"] += 1
+            else:
+                stats["anchor_missing"] += 1
             # geometry: footprint Polygon Z envelope, else Point at model
             # anchor. NEVER the NRHP circumscribed polygon: its centroid is
             # the grounds/district centre, not the building, and using it
             # as lon/lat misplaced models by up to ~1 km.
             geom = None; geom_source = None
+            if anchor and anchor.get("verified") and anchor.get("footprintWkbHex"):
+                geom = from_wkb(bytes.fromhex(anchor["footprintWkbHex"]))
+                geom_source = "overture-footprint"
             b = footprints.get(gers)
-            if b:
+            if geom is None and b:
                 geom = from_wkb(bytes.fromhex(b["geometry_wkb_hex"]))
                 geom_source = "overture-footprint"
                 if height is None:

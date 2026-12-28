@@ -10,7 +10,7 @@
 ## Schema
 gers_id, nrhp_refs[], name, state, county, city, address,
 status (finished|held|queued), publishable, held_reason,
-lon, lat (model anchor: footprint centroid the sculpt was rooted at), height_m, min_z=0, max_z=height_m,
+lon, lat (model anchor: sculpt origin = footprint ring vertex-mean, verified in models/model-anchors.json; never NRHP locator point), height_m, min_z=0, max_z=height_m,
 geometry_source (overture-footprint|nrhp-polygon|nrhp-point),
 bbox {xmin,ymin,xmax,ymax} (GeoParquet covering column),
 geometry (WKB), model_blob (large_binary, GLB converted from source glTF;
