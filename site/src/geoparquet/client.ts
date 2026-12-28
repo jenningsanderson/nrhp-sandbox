@@ -92,6 +92,10 @@ export class GeoParquetClient {
       const rg = this.metadata!.row_groups[gi];
       p = (parquetReadObjects({
         file: this.file!, metadata: this.metadata!, compressors,
+        // utf8:false keeps plain BYTE_ARRAY (model_blob GLB, geometry) as
+        // Uint8Array; hyparquet otherwise UTF-8-decodes every BYTE_ARRAY,
+        // corrupting binary GLB. STRING logical columns still decode.
+        utf8: false,
         rowStart: this.starts[gi], rowEnd: this.starts[gi] + Number(rg.num_rows),
         columns,
       }) as Promise<NrhpRow[]>).then(rows => rows.map(row => ({
