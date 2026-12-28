@@ -1,0 +1,255 @@
+{
+ "group": "A",
+ "county": "Lewis and Clark",
+ "state": "montana",
+ "pipeline": "SKILL-DRAFT v3 (county test)",
+ "overtureLatest": "2026-12-16.0",
+ "candidateSource": "conflation/montana-review-queue.json (cached 2026-11-18)",
+ "friction": "Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run.",
+ "indexEdited": false,
+ "results": [
+  {
+   "ref": "88000434",
+   "name": "Algeria Shrine Temple",
+   "city": "Helena",
+   "match": {
+    "decision": "matched-assumptive",
+    "assumptive": true,
+    "score": 29.0,
+    "tier": "B",
+    "gers": "0e68ba88-65ff-4ab0-a54a-5c3d34eb55f6",
+    "distanceM": 10.5,
+    "evidence": [
+     "Candidate named 'Helena Civic Center' = nomination common name for Algeria Shrine Temple",
+     "Neill/Park corner; south front edge 25 m, building extends north widening east (auditorium/ballroom + 1938-39 east fire-station addition)",
+     "Footprint area ~3590 m2, height 9.11 m consistent with ballroom/auditorium walls; minaret not in Overture height"
+    ]
+   },
+   "status": "publishable",
+   "iterations": 2,
+   "iterationNotes": [
+    "render1 (az315): arch recess blank pale, doors hidden, towers merged into facade, east dome underscaled",
+    "render2: dark patterned recess + blind arches, 5 arched doors proud, protruding flanking towers, larger east onion dome, diamond parapet band"
+   ],
+   "evidenceSummary": "Moorish Revival 1921; 35x50 ft recessed Moorish arch, 5 arched double doors, west minaret 175 ft/53.3 m, east onion dome, red brick first floor, buff diamond brick above, barrel-vault auditorium 48 ft, north 10 circular windows.",
+   "gaps": [
+    "Diamond/intersecting brick pattern simplified to bands/blocks",
+    "Barrel vault low-contrast from SW render; crenellation lost 1935 not modelled",
+    "Unseen elevations sparse/inferred; colours from text (photos B&W)",
+    "Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run."
+   ],
+   "script": "pipeline/manual/88000434.py",
+   "review": "pipeline/manual-review/88000434-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/88000434-render1.png",
+    "pipeline/manual-review/88000434-render2.png"
+   ],
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/0e68ba88-65ff-4ab0-a54a-5c3d34eb55f6.gltf",
+    "bytes": 255778,
+    "sha256": "256b8232cf2bfb24f874e241008d6984fb8e2c21b36aebb9830021f5e11d5764",
+    "triangles": 1727
+   },
+   "materials": {
+    "nominationTextUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000434.pdf",
+    "nominationPhotosUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000434.pdf",
+    "nrhpUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/88000434",
+    "cache": "cache hit ~/workspace/helena-procedural-buildings/.cache-nrhp/pdfs/88000434-{Text,Photos}.pdf"
+   }
+  },
+  {
+   "ref": "70000357",
+   "name": "Former Montana Executive Mansion",
+   "city": "Helena",
+   "match": {
+    "decision": "held-wrong-footprint-duplicate-claim",
+    "assumptive": false,
+    "score": 26.2,
+    "tier": "X",
+    "gers": "95eeca2a-095b-43b9-9284-6133eba8870c",
+    "distanceM": 22.6,
+    "evidence": [
+     "Candidate alreadyMatched=true; county index already finished this GERS as Kluge House 70000358",
+     "Candidate is 10.5x6.2 m rotated rectangle, area 65 m2 -- cannot be 3-story 20-room Chessman Mansion",
+     "Nomination: 3-story pressed brick Victorian, Cass Gilbert 1884-85, turrets/cupolas, wraparound porch; carriage house also stands (candidate may be a secondary building, but it is already claimed)"
+    ]
+   },
+   "status": "held",
+   "iterations": 2,
+   "iterationNotes": [
+    "Evidence-form model only (nominal 14x12 m, NOT candidate footprint, NOT sited): render1 porch/dormer crude",
+    "render2: steeper roof, front gabled dormer, thinner porch roof; glTF extras held=true, overtureBuildingId=null"
+   ],
+   "evidenceSummary": "3-story brick Victorian mansion, offset roof, turrets/cupolas/chimneys, wraparound porch, gabled dormer, arched north opening.",
+   "gaps": [
+    "Needs rematch to true mansion footprint (queue candidates 2/3 also implausible: 27 m2 shed; 145 m2 irregular at 59.8 m -- not verified)",
+    "Evidence-form dimensions inferred, nomination gives none; do not publish as sited",
+    "Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run."
+   ],
+   "script": "pipeline/manual/70000357.py",
+   "review": "pipeline/manual-review/70000357-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/70000357-render1.png",
+    "pipeline/manual-review/70000357-render2.png"
+   ],
+   "model": {
+    "file": "conflation/lewis-clark-test/held/70000357.gltf",
+    "bytes": 144632,
+    "sha256": "44b65cc0d1bb07229a1af1945006018b632067c3c35d739ab4025f3f4c1c6efe",
+    "triangles": 962
+   },
+   "materials": {
+    "nominationTextUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000357.pdf",
+    "nominationPhotosUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000357.pdf",
+    "nrhpUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/70000357",
+    "cache": "cache hit ~/workspace/helena-procedural-buildings/.cache-nrhp/pdfs/70000357-{Text,Photos}.pdf"
+   }
+  },
+  {
+   "ref": "02000048",
+   "name": "Montana State Arsenal, Armory and Drill Hall",
+   "city": "Helena",
+   "match": {
+    "decision": "matched-assumptive",
+    "assumptive": true,
+    "score": 25.3,
+    "tier": "B",
+    "gers": "16e71681-e607-4dd2-8514-3d012f5ef647",
+    "distanceM": 14.6,
+    "evidence": [
+     "1100 North Main, NW corner Main/Lyndale; footprint rotated ~29 deg, front SE stepped bays",
+     "Area ~2355 m2 vs nomination 148x153 ft = 2103 m2; bbox 67x58 m is diagonal of rotated ~45x47 m block",
+     "Overture height 5.98 m understates two tall stories; eave 8.6 m from photo/story proportions"
+    ]
+   },
+   "status": "publishable",
+   "iterations": 3,
+   "iterationNotes": [
+    "render1: entry at west end, drill-hall vault invisible",
+    "render2: entry centred attempt landed inside front wall; vault raised/lightened (render2 file superseded)",
+    "render3: entry pilasters/doors on SE front wall (edges 11-12), visible; footprint front stepped/asymmetric vs symmetric 7-bay facade = labelled gap"
+   ],
+   "evidenceSummary": "Art Moderne 1940-42, 7-bay, flat roof/parapet, raised arched drill-hall roof, white + blue/black/gray bands, 4 pilasters beyond roofline, 3 double doors, bay window counts per Section 7 (front 3/1/2, east 8/9, west 5/5, north 6/6).",
+   "gaps": [
+    "Footprint front asymmetry vs symmetric facade; entry sits on protruding bay west-of-centre in plan",
+    "12x12-light glazing simplified to dark panels; signage lettering omitted; rear third level/slope simplified",
+    "Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run."
+   ],
+   "script": "pipeline/manual/02000048.py",
+   "review": "pipeline/manual-review/02000048-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/02000048-render1.png",
+    "pipeline/manual-review/02000048-render3.png"
+   ],
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/16e71681-e607-4dd2-8514-3d012f5ef647.gltf",
+    "bytes": 238685,
+    "sha256": "33485431f5dbc9e708dbb8d0c9846bb8dab5e795fdf13d767a44a631ea68a5a7",
+    "triangles": 1619
+   },
+   "materials": {
+    "nominationTextUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000048.pdf",
+    "nominationPhotosUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000048.pdf",
+    "nrhpUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/02000048",
+    "cache": "fetched cache-first sequential to conflation/lewis-clark-test/cache/02000048-{Text,Photos}.pdf (200, no 429)"
+   }
+  },
+  {
+   "ref": "80004273",
+   "name": "Silver Creek School",
+   "city": "Helena",
+   "match": {
+    "decision": "matched-assumptive",
+    "assumptive": true,
+    "score": 26.6,
+    "tier": "B",
+    "gers": "fd0040cc-89b5-49c7-bcf9-f1049c358cb9",
+    "distanceM": 23.7,
+    "evidence": [
+     "Sierra Rd east of I-15; nearest candidate, rectangle 16.8x10.2 m area 171 m2, height 4.18 m",
+     "Long axis E-W fits gable-front west + north side addition (left in front photo, right in rear photo)",
+     "Mismatch: nomination original 50x42 ft (15.2x12.8 m) vs footprint 16.8x10.2 m merging main+1920s addition"
+    ]
+   },
+   "status": "publishable",
+   "iterations": 2,
+   "iterationNotes": [
+    "render1: roof too shallow, diamond window square",
+    "render2: steeper gable (ridge 8.05 m), true diamond gable window, chimney raised"
+   ],
+   "evidenceSummary": "1888 brick-veneer school, steep gable front, gabled entry vestibule, diamond gable window, 4 tall side windows, lower north addition 3 windows, belfry gone by 1979 (not modelled), rock foundation.",
+   "gaps": [
+    "Main/addition split inside merged rectangle inferred",
+    "Front orientation (west) inferred from footprint axis + photo addition side, not stated in text",
+    "Colours: dark red-brown from 'Little Red School' + B&W photos",
+    "Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run."
+   ],
+   "script": "pipeline/manual/80004273.py",
+   "review": "pipeline/manual-review/80004273-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/80004273-render1.png",
+    "pipeline/manual-review/80004273-render2.png"
+   ],
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/fd0040cc-89b5-49c7-bcf9-f1049c358cb9.gltf",
+    "bytes": 42634,
+    "sha256": "3e3ef96c7bb452e41205679ac705e9290958322a635a15437476c4bcf071788c",
+    "triangles": 254
+   },
+   "materials": {
+    "nominationTextUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004273.pdf",
+    "nominationPhotosUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004273.pdf",
+    "nrhpUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/80004273",
+    "cache": "fetched cache-first sequential to conflation/lewis-clark-test/cache/80004273-{Text,Photos}.pdf (200, no 429)"
+   }
+  },
+  {
+   "ref": "86003674",
+   "name": "Lincoln Community Hall",
+   "city": "Lincoln",
+   "match": {
+    "decision": "matched-assumptive-footprint-mismatch",
+    "assumptive": true,
+    "score": 30.0,
+    "tier": "B",
+    "gers": "de7c1e34-ce3c-4db5-abdd-3cce4c803233",
+    "distanceM": 13.1,
+    "evidence": [
+     "MT 200 south side, entrance south; nearest candidate, bbox 32.2x21.3 m area 541 m2, height 4.20 m",
+     "Total extent fits octagon (17.6 m across flats from 24 ft sides) + east wing + rear addition",
+     "MISMATCH: candidate polygon is rectangularised/merged blob with no octagon; form from nomination/photos rooted in candidate extent/orientation"
+    ]
+   },
+   "status": "publishable",
+   "iterations": 2,
+   "iterationNotes": [
+    "render1: conical roof read as hip blob, apex too low",
+    "render2: apex 11.3 m, alternating facet shading, larger south vestibule"
+   ],
+   "evidenceSummary": "1918 octagonal log hall, 8-sided conical roof, 24 ft sides each with horizontal sliding window, dull red logs, south gabled vestibule double doors, 1920 rear log addition, east clapboard wing, west shed.",
+   "gaps": [
+    "Footprint polygon does not contain octagon -- coordinator/judge should decide if mismatch demotes to held",
+    "Addition extents inferred within candidate bbox; log chinking simplified to courses",
+    "Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run."
+   ],
+   "script": "pipeline/manual/86003674.py",
+   "review": "pipeline/manual-review/86003674-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/86003674-render1.png",
+    "pipeline/manual-review/86003674-render2.png"
+   ],
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/de7c1e34-ce3c-4db5-abdd-3cce4c803233.gltf",
+    "bytes": 64946,
+    "sha256": "21fb4189456f65145d62c1fb06eb9b8ed1ac58c59462e9751a539e5ebbecaedd",
+    "triangles": 404
+   },
+   "materials": {
+    "nominationTextUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003674.pdf",
+    "nominationPhotosUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003674.pdf",
+    "nrhpUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/86003674",
+    "cache": "fetched cache-first sequential to conflation/lewis-clark-test/cache/86003674-{Text,Photos}.pdf (200, no 429)"
+   }
+  }
+ ]
+}

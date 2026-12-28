@@ -152,7 +152,7 @@ def validate():
                 if gers in seen_gers:
                     print("DUPLICATE GERS", state, gers); ok = False
                 seen_gers.add(gers)
-                assert e["gersId"] == gers and e["status"] in ("finished", "held", "queued")
+                assert (e["gersId"] == gers or (e["gersId"] is None and gers.startswith("unmatched-"))) and e["status"] in ("finished", "held", "queued", "unmatched")
                 assert e["publishable"] == (e["status"] == "finished")
                 if e["status"] == "finished": finished += 1; pub_refs += len(e.get("web") or []) or len(e["nrhpRefs"])
                 elif e["status"] == "held": held += 1
@@ -165,7 +165,7 @@ def validate():
                     if p.stat().st_size != e["bytes"] or sha256(p) != e["sha256"]:
                         print("HASH/BYTES MISMATCH", p); ok = False
                     hashes.setdefault(e["sha256"], []).append(gers)
-                elif e["status"] != "queued":
+                elif e["status"] not in ("queued", "held", "unmatched"):
                     print("NO FILE BUT NOT QUEUED", state, gers); ok = False
             # every file on disk indexed
             on_disk = {p.stem for p in (idx.parent / "models-by-gers").glob("*.gltf")} \
