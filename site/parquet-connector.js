@@ -3,10 +3,9 @@
 // Flow: HEAD/Range footer -> hyparquet metadata -> row groups whose bbox
 // covering statistics intersect viewport -> range-fetch only those row-group
 // column chunks (model_blob etc.) -> rows -> caller renders glTF blobs.
-// Requires a server honoring HTTP Range. Default: Jennings S3 bucket
-// s3://yetigeolabs-usw2/nrhp/ (us-west-2). NOTE 2026-12-28: public HEAD
-// on latest.parquet returned 403 — bucket policy/CORS not yet public;
-// connector will work once public-read on nrhp/* is enabled.
+// Requires a server honoring HTTP Range. Default: latest.parquet in
+// s3://yetigeolabs-nrhp-usw2 (us-west-2), written by pipeline/publish_s3.py.
+// Change the host to nrhp.yetigeolabs.com once CloudFront is on.
 import { parquetMetadataAsync, parquetReadObjects } from 'hyparquet';
 import { compressors } from 'hyparquet-compressors';
 
@@ -38,7 +37,7 @@ export function selectRowGroups(metadata, viewport) {
 }
 
 export const DEFAULT_PARQUET_URL =
-  'https://yetigeolabs-usw2.s3.us-west-2.amazonaws.com/nrhp/latest.parquet';
+  'https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet';
 
 export class NrhpParquetConnector {
   constructor(url = DEFAULT_PARQUET_URL) { this.url = url; this.metadata = null; this.file = null; }
