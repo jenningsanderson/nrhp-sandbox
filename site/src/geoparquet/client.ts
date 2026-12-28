@@ -24,7 +24,7 @@ export interface QueryStats {
 }
 const MODEL_COLUMNS = ['gers_id','nrhp_refs','name','state','county','city','address',
   'status','publishable','lon','lat','height_m','bbox','model_blob','model_format',
-  'model_sha256','model_bytes','match_score','materials_json','provenance_json'];
+  'model_sha256','model_bytes','materials_json']; // provenance/match stay in file, not fetched per viewport
 const CATALOG_COLUMNS = MODEL_COLUMNS.filter(c => c !== 'model_blob');
 
 type Metadata = Awaited<ReturnType<typeof parquetMetadataAsync>>;
@@ -104,17 +104,41 @@ export class GeoParquetClient {
     return p.then(rows => ({ rows, fetched: true }));
   }
 
-  async queryViewport(viewport: Bbox, { withModels = true } = {}):
+  async queryViewport(viewport: Bbox, { withModels = true, limit = 0, center }: { withModels?: boolean; limit?: number; center?: { lon: number; lat: number } } = {}):
       Promise<{ rows: NrhpRow[]; stats: QueryStats }> {
     const metadata = await this.init();
     const selected = selectRowGroups(metadata, viewport);
     const columns = withModels ? MODEL_COLUMNS : CATALOG_COLUMNS;
     const fetched: number[] = []; let cacheHits = 0; const rows: NrhpRow[] = [];
-    const parts = await Promise.all(selected.map(async gi => {
-      const r = await this.fetchRowGroup(gi, columns);
-      if (r.fetched) fetched.push(gi); else cacheHits++;
-      return r.rows;
-    }));
+    // With a limit (map caps resident models at 40), fetch row groups
+    // nearest the viewport centre first and stop once enough in-viewport
+    // models are in hand -- dense Portland otherwise pulls every group.
+    let ordered = selected;
+    if (limit > 0 && center) {
+      const dist = (gi: number) => { const b = rowGroupBbox(metadata, gi);
+        const dx = Math.max((b.xmin ?? center.lon) - center.lon, 0, center.lon - (b.xmax ?? center.lon));
+        const dy = Math.max((b.ymin ?? center.lat) - center.lat, 0, center.lat - (b.ymax ?? center.lat));
+        return dx * dx + dy * dy; };
+      ordered = [...selected].sort((a, b) => dist(a) - dist(b));
+    }
+    const parts: NrhpRow[][] = [];
+    if (limit > 0) {
+      let inView = 0;
+      for (const gi of ordered) {
+        const r = await this.fetchRowGroup(gi, columns);
+        if (r.fetched) fetched.push(gi); else cacheHits++;
+        parts.push(r.rows);
+        inView += r.rows.filter(row => row.lon >= viewport.xmin && row.lon <= viewport.xmax &&
+          row.lat >= viewport.ymin && row.lat <= viewport.ymax).length;
+        if (inView >= limit) break;
+      }
+    } else {
+      parts.push(...await Promise.all(selected.map(async gi => {
+        const r = await this.fetchRowGroup(gi, columns);
+        if (r.fetched) fetched.push(gi); else cacheHits++;
+        return r.rows;
+      })));
+    }
     for (const part of parts) for (const r of part) {
       if (r.publishable === false) continue;               // manual-only published file
       if (withModels && !r.model_blob) continue;

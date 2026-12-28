@@ -10,10 +10,11 @@
 ## Schema
 gers_id, nrhp_refs[], name, state, county, city, address,
 status (finished|held|queued), publishable, held_reason,
-lon, lat (footprint centroid), height_m, min_z=0, max_z=height_m,
+lon, lat (model anchor: footprint centroid the sculpt was rooted at), height_m, min_z=0, max_z=height_m,
 geometry_source (overture-footprint|nrhp-polygon|nrhp-point),
 bbox {xmin,ymin,xmax,ymax} (GeoParquet covering column),
-geometry (WKB), model_blob (large_binary, raw glTF), model_format=gltf,
+geometry (WKB), model_blob (large_binary, GLB converted from source glTF;
+model_sha256 = source glTF sha), model_format=glb,
 model_bytes, model_sha256, model_path,
 match_score, match_evidence (JSON), materials_json, provenance_json.
 
@@ -35,10 +36,15 @@ The builder uses locally cached Overture footprints if available, otherwise
 NRHP polygons or points. GitHub-hosted runners do not have that local cache.
 
 ## Geographic sorting / range requests (imperative)
-- Rows sorted Hilbert curve order of footprint centroid, within state
-  partition (state, hilbert) so row groups are spatially compact.
-- Row groups: 64 rows — small enough that a city viewport fetches a few
-  groups, large enough footer stays modest. ZSTD level 9.
+- Rows sorted in proper Hilbert curve (xy2d) order over the dataset
+  extent (not global lon/lat, not partitioned by state — both wreck
+  row-group locality), so row groups are spatially compact.
+- Row groups: 32 rows, ZSTD level 19, GLB model blobs (2026-12-28
+  efficiency pass: Helena viewport 4.18 MB -> ~0.95 MB estimated
+  combined; proper Hilbert alone 1.22 MB at 32 rows).
+- Reader fetches row groups nearest the viewport centre first and stops
+  once 40 in-viewport models are in hand (the resident-model cap), so
+  dense areas do not pull every intersecting group.
 - bbox covering column + per-column statistics in footer: readers prune
   row groups by bbox stats before fetching any data pages.
 
@@ -50,8 +56,10 @@ hyparquet + hyparquet-compressors:
    publishable + exact bbox intersect.
 4. GLTFLoader.parse(model_blob) into three.js / MapLibre custom layer
    at lon/lat.
-The map fetches models for the viewport at zoom 13.5 or closer, with no
-manifest or whole-file catalog. The S3 endpoint must support public range
+The map fetches models for the viewport at zoom 13.5 or closer (lean
+columns only: provenance/match stay in the file, not fetched per
+viewport; limit/centre fetch as above), with no manifest or whole-file
+catalog. The S3 endpoint must support public range
 requests and CORS.
 
 ## Build / validate

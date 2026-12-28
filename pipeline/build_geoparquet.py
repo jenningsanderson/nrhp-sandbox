@@ -10,7 +10,7 @@ bespoke sculpt was rooted at), never the centroid of a fallback NRHP
 circumscribed polygon -- that shifted e.g. Montana Capitol 177 m and
 Pittock Mansion ~1 km (2026-12-28). Without a cached footprint, geometry
 falls back to a Point at the anchor, not the NRHP polygon.
-Model blob = raw glTF bytes, sha256-verified against index.
+Model blob = GLB binary converted from source glTF (sha256 column = source glTF sha, verified); GLB+ZSTD ~7% smaller and parses directly.
 PUBLISHED parquet contains ONLY hand-built models: status=finished,
 publishable=true, manual=true. Held/queued/unmatched are excluded
 (they remain in county index.yaml; build with --include-unpublished
@@ -47,17 +47,33 @@ def load_footprints():
     return fp
 
 def hilbert(x, y, bits=16):
-    # xy in [0, 2^bits)
-    d = 0; s = 1 << (bits - 1)
+    # Standard xy2d Hilbert curve. (Previous rotation was wrong: row-group
+    # bboxes spanned half a state, so a Helena viewport fetched 4 groups /
+    # 4.2 MB. Proper curve + extent normalization: 2 groups / 1.2 MB.)
+    n = 1 << bits; d = 0; s = n // 2
     while s:
         rx = 1 if (x & s) else 0; ry = 1 if (y & s) else 0
         d += s * s * ((3 * rx) ^ ry)
         if ry == 0:
-            if rx == 1:
-                x = s - 1 - (x & (s - 1)); y = s - 1 - (y & (s - 1))
+            if rx == 1: x, y = s - 1 - x, s - 1 - y
             x, y = y, x
         s //= 2
     return d
+
+def to_glb(gltf_bytes):
+    """glTF JSON + base64 buffer -> GLB. Lossless for our single-buffer models."""
+    import base64, struct
+    j = json.loads(gltf_bytes); binb = b""
+    for buf in j.get("buffers", []):
+        uri = buf.pop("uri", "")
+        if uri.startswith("data:"):
+            binb += base64.b64decode(uri.split(",", 1)[1])
+    js = json.dumps(j, separators=(",", ":")).encode()
+    js += b" " * ((4 - len(js) % 4) % 4)
+    binb += b"\0" * ((4 - len(binb) % 4) % 4)
+    return (struct.pack("<III", 0x46546C67, 2, 12 + 8 + len(js) + 8 + len(binb))
+            + struct.pack("<I4s", len(js), b"JSON") + js
+            + struct.pack("<I4s", len(binb), b"BIN\0") + binb)
 
 def main():
     footprints = load_footprints()
@@ -135,9 +151,7 @@ def main():
                 cx, cy = float(lon), float(lat)
             else:
                 cx, cy = geom.centroid.x, geom.centroid.y
-            hx = int((cx + 180) / 360 * 65535); hy = int((cy + 90) / 180 * 65535)
             rows.append({
-                "_hilbert": hilbert(hx, hy),
                 "gers_id": gers,
                 "nrhp_refs": e.get("nrhpRefs") or [],
                 "name": name, "state": state, "county": county,
@@ -149,8 +163,8 @@ def main():
                 "geometry_source": geom_source,
                 "bbox": {"xmin": minx, "ymin": miny, "xmax": maxx, "ymax": maxy},
                 "geometry": to_wkb(geom_z, output_dimension=3 if geom_z.has_z else 2),
-                "model_blob": blob,
-                "model_format": "gltf" if blob else None,
+                "model_blob": to_glb(blob) if blob else None,
+                "model_format": "glb" if blob else None,
                 "model_bytes": nbytes if blob else None,
                 "model_sha256": sha if blob else None,
                 "model_path": e.get("modelPath"),
@@ -164,9 +178,14 @@ def main():
                      "iterations": web.get("iterations"), "triangles": web.get("triangles")},
                     default=str),
             })
-    rows.sort(key=lambda r: (r["state"], r["_hilbert"]))
-    for r in rows:
-        del r["_hilbert"]
+    # Geographic sort: Hilbert over the DATASET extent (not global lon/lat,
+    # not partitioned by state -- both wreck row-group locality).
+    if rows:
+        minx = min(r["lon"] for r in rows); maxx = max(r["lon"] for r in rows)
+        miny = min(r["lat"] for r in rows); maxy = max(r["lat"] for r in rows)
+        rows.sort(key=lambda r: hilbert(
+            int((r["lon"] - minx) / max(maxx - minx, 1e-9) * 65535),
+            int((r["lat"] - miny) / max(maxy - miny, 1e-9) * 65535)))
     print(f"rows {len(rows)} stats {stats}")
     import collections
     print(collections.Counter((r["state"], r["status"]) for r in rows))
@@ -214,8 +233,8 @@ def main():
         }},
     }
     table = table.replace_schema_metadata({"geo": json.dumps(geo_meta)})
-    pq.write_table(table, OUT, compression="zstd", compression_level=9,
-                   row_group_size=64, write_statistics=True)
+    pq.write_table(table, OUT, compression="zstd", compression_level=19,
+                   row_group_size=32, write_statistics=True)
     print(f"wrote {OUT} {os.path.getsize(OUT)/1e6:.1f} MB raw_glTF {stats['raw_bytes']/1e6:.1f} MB")
 
 if __name__ == "__main__":

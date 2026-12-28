@@ -125,7 +125,7 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
     this.lastViewport = viewport;
     const requestId = ++this.requestId;
     try {
-      const { rows, stats } = await this.client.queryViewport(bbox);
+      const { rows, stats } = await this.client.queryViewport(bbox, { limit: MAX_LOADED, center: { lon: c.lng, lat: c.lat } });
       if (requestId !== this.requestId) return;
       this.rows.clear();
       for (const r of rows) this.rows.set(r.gers_id, r);
