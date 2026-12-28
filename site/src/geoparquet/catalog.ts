@@ -2,7 +2,10 @@ import type { ManifestModel } from '../types';
 import type { NrhpRow } from './client';
 
 export function modelsFromRows(rows: NrhpRow[]): ManifestModel[] {
-  return rows.filter(r => r.publishable !== false && r.model_format === 'gltf' && r.model_blob)
+  // Published blobs are GLB since the efficiency pass (was glTF JSON);
+  // accept both so a format change never silently empties the map.
+  return rows.filter(r => r.publishable !== false &&
+      (r.model_format === 'glb' || r.model_format === 'gltf') && r.model_blob)
     .map(r => {
       const provenance = r.provenance_json ? JSON.parse(r.provenance_json) : {};
       const materials = r.materials_json ? JSON.parse(r.materials_json) : {};
