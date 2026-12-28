@@ -53,7 +53,6 @@ export class GeoParquetProtocol {
     try {
       maplibre.addProtocol('geoparquet', async params => this.handle(params.url));
     } catch { /* already registered (HMR) */ }
-    void this.init(); // footer once, up front
     return this;
   }
 }

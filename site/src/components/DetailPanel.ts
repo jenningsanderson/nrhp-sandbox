@@ -15,13 +15,19 @@ export class DetailPanel {
     Height ${m.total??'—'} m total / ${m.eave??'—'} m eave (${esc(m.heightSource||'')})
     · ${m.triangles?.toLocaleString()??'—'} triangles · ${Math.round((m.bytes||0)/1024)} KB<br>
     Materials: <a href="${esc(mat.text)}" target="_blank" rel="noreferrer">nomination text</a> ·
-    <a href="${esc(mat.photos)}" target="_blank" rel="noreferrer">nomination photos</a> ·
-    <a href="${esc(m.path)}" download>model .gltf</a>
+    <a href="${esc(mat.photos)}" target="_blank" rel="noreferrer">nomination photos</a>
+    ${row?.model_blob ? ' · <button id="download-model">Download model .gltf</button>' : ''}
     ${mat.evidence?.length?`<br>Evidence: ${mat.evidence.slice(0,3).map(esc).join('; ')}`:''}
     ${m.heightNote?`<br>${esc(m.heightNote)}`:''}
     ${m.footprintMismatch?`<br><span class="gap">Footprint note: ${esc(m.footprintMismatch)}</span>`:''}
     ${m.gaps?.length?`<br><span class="gap">Gaps: ${m.gaps.map(esc).join('; ')}</span>`:''}</div>`;
     this.el.style.display='block';
     this.el.querySelector('#close')!.addEventListener('click',()=>this.hide());
+    this.el.querySelector('#download-model')?.addEventListener('click', () => {
+      if (!row?.model_blob) return;
+      const url = URL.createObjectURL(new Blob([Uint8Array.from(row.model_blob)], {type:'model/gltf+json'}));
+      const link = document.createElement('a'); link.href = url; link.download = `${m.gers}.gltf`;
+      link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
   }
 }
