@@ -3,9 +3,9 @@ state: montana
 county: Ravalli
 countySlug: ravalli
 counts:
-  entries: 81
+  entries: 82
   finished: 78
-  held: 3
+  held: 4
   queued: 0
   publishableRefs: 78
 models:
@@ -23275,6 +23275,305 @@ models:
           discrepancy in bespoke script, re-rendered render3. Footprint >=2.5, not held.
     reviewer: independent-judge
     iterations: 3
+  unmatched-91000758:
+    gersId: null
+    nrhpRefs:
+    - '91000758'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: candidates addressed 801 East 2nd Street / 232 Railroad
+      Avenue, none converges with 214 Pine St (Block 25 Lots 1-2), NRHP point in empty area. Held unmatched census entry,
+      no model file.'
+    heldRefs:
+    - '91000758'
+    staleHeldReason: null
+    county: Ravalli
+    countySlug: ravalli
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '91000758'
+        name: Metcalf House
+        category: building
+        address: 214 Pine St.
+        city: Stevensville
+        county: Ravalli
+        state: Montana
+        lon: -114.08275482199997
+        lat: 46.509524389000035
+        listed: 1991-06-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000758.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000758.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000758
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 25.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest b526395c (28.5m, 52.7m2 small) and 461194f4 (28.6m, 212.5m2 S) rejected: no Pine Street address convergence;
+          near addresses are 801 East 2nd Street (66b7cdd4 contains it, 38.5m, 155m2) and 232 Railroad Avenue (532a8a3e warehouse),
+          none matches 214 Pine St / Block 25 Lots 1-2'
+        - NRHP point sits in empty area between E 2nd/Railroad candidates; forcing 66b7cdd4 (801 E 2nd) would fabricate renumbering
+          without evidence. Held unmatched census entry, no model file
+        candidates:
+        - gers: b526395c-7133-4554-b0d0-fe4fbd186b19
+          distanceM: 28.53
+          areaM2: 52.7
+          widthM: 8.23
+          depthM: 7.01
+          height: 5.614516258239746
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1347457868@1
+            update_time: '2024-12-31T02:22:36.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0824497
+                - 46.5097313
+              - - -114.0824504
+                - 46.5096715
+              - - -114.0823471
+                - 46.509671
+              - - -114.0823465
+                - 46.5097307
+              - - -114.0824497
+                - 46.5097313
+          nearAddresses:
+          - number: '801'
+            street: East 2Nd Street
+            distToFootprintM: 14.9
+            inside: false
+            lonlat:
+            - -114.08240317799999
+            - 46.50986479300008
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 461194f4-d378-46b9-8fef-cbf823949d52
+          distanceM: 28.62
+          areaM2: 212.5
+          widthM: 13.68
+          depthM: 16.13
+          height: 4.5648016929626465
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1347457859@1
+            update_time: '2024-12-31T02:22:36.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0830979
+                - 46.5091512
+              - - -114.0829236
+                - 46.5091536
+              - - -114.0829278
+                - 46.5092964
+              - - -114.083102
+                - 46.509294
+              - - -114.0830979
+                - 46.5091512
+          nearAddresses:
+          - number: '232'
+            street: Railroad Avenue
+            distToFootprintM: 24.4
+            inside: false
+            lonlat:
+            - -114.08300417199996
+            - 46.508933254000056
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 66b7cdd4-2e1e-4c0a-8fe1-22b1feb7215a
+          distanceM: 38.5
+          areaM2: 155.3
+          widthM: 13.06
+          depthM: 13.79
+          height: 4.745558738708496
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1347457867@1
+            update_time: '2024-12-31T02:22:36.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0824139
+                - 46.5098981
+              - - -114.0824165
+                - 46.50978
+              - - -114.0822543
+                - 46.5097783
+              - - -114.082252
+                - 46.509881
+              - - -114.082315
+                - 46.5098817
+              - - -114.0823147
+                - 46.5098971
+              - - -114.0824139
+                - 46.5098981
+          nearAddresses:
+          - number: '801'
+            street: East 2Nd Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.08240317799999
+            - 46.50986479300008
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 532a8a3e-5829-475f-907e-df8798b1b037
+          distanceM: 46.08
+          areaM2: 787.8
+          widthM: 21.94
+          depthM: 38.69
+          height: 2.3400042057037354
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1347457858@1
+            update_time: '2024-12-31T02:22:36.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0829136
+                - 46.5091247
+              - - -114.0831845
+                - 46.5091241
+              - - -114.0831834
+                - 46.5088693
+              - - -114.0831807
+                - 46.5088693
+              - - -114.0831803
+                - 46.5087826
+              - - -114.0829121
+                - 46.5087832
+              - - -114.0829136
+                - 46.5091247
+          nearAddresses:
+          - number: '232'
+            street: Railroad Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.08300417199996
+            - 46.508933254000056
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: a2ce3a08-d882-4aa9-b22f-86a63dcfe061
+          distanceM: 86.8
+          areaM2: 28.7
+          widthM: 6.82
+          depthM: 5.64
+          height: 0.9985272288322449
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.0816363
+                - 46.5094092
+              - - -114.0815572
+                - 46.5094021
+              - - -114.0815494
+                - 46.5094439
+              - - -114.0816285
+                - 46.5094509
+              - - -114.0816363
+                - 46.5094092
+          nearAddresses:
+          - number: '799'
+            street: East 2Nd Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -114.08162346299997
+            - 46.50944498100006
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -114.09628129344532
+        - 46.50018613157514
+        - -114.06923262833672
+        - 46.5188613680266
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: wood frame clapboard contrasting widths, ashlar cast concrete block foundation, asphalt shingle
+        roof: broad gable length of house, projecting eaves exposed rafters, S gabled dormer
+        style: simplified Craftsman bungalow
+        features: W facade projecting gable entry porch off-center, cottage fixed window diamond leaded, E full-width enclosed
+          sunporch ca1930, garage SE corner
+        quotes:
+        - 1.5-story wood-framed residence, rectangular, oriented toward Pine Street to the west
+        - west facade dominated by a projecting entry porch
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000758.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000758.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000758
+        cache:
+        - conflation/montana-tierc-batchc/cache/91000758-Text.pdf
+        - conflation/montana-tierc-batchc/cache/91000758-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/91000758-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs Pine St parcel/address verification or OSM/field check before GERS assignment
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection; held
+          unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
 churn20261228:
   overtureRelease: 2026-12-16.0
   boundsEnvelopePlus1km:
@@ -23290,3 +23589,11 @@ churn20261228:
   - '91000733'
   - '91000752'
   - '91000766'
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCBatchC:
+  date: '2026-12-28'
+  refs:
+  - '91000758'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/montana-tierc-batchc/phase1.json

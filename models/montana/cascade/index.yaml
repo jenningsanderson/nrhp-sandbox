@@ -3,11 +3,11 @@ state: montana
 county: Cascade
 countySlug: cascade
 counts:
-  entries: 20
-  finished: 20
+  entries: 21
+  finished: 21
   held: 0
   queued: 0
-  publishableRefs: 20
+  publishableRefs: 21
 models:
   090d6dba-4f32-4d0f-8f12-27b2703ef56b:
     gersId: 090d6dba-4f32-4d0f-8f12-27b2703ef56b
@@ -7149,3 +7149,363 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/03001329.py
+  f7588331-79f6-44a5-9206-ce11a93c94d4:
+    gersId: f7588331-79f6-44a5-9206-ce11a93c94d4
+    nrhpRefs:
+    - '80002400'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Cascade
+    countySlug: cascade
+    alsoInCounties: []
+    modelFile: models-by-gers/f7588331-79f6-44a5-9206-ce11a93c94d4.gltf
+    modelPath: models/montana/cascade/models-by-gers/f7588331-79f6-44a5-9206-ce11a93c94d4.gltf
+    bytes: 25278
+    sha256: 2da2253f300f2cc7d467723be3e612a567bf92a2d3a96676c27ebef8c4b65ab6
+    web:
+    - ref: '80002400'
+      name: Belt Jail
+      city: Belt
+      county: Cascade
+      address: Castner St.
+      lon: -110.92858571499994
+      lat: 47.38556833400003
+      gers: f7588331-79f6-44a5-9206-ce11a93c94d4
+      manual: true
+      assumptive: true
+      eave: 3.65
+      total: 4.0
+      bytes: 25278
+      path: models/montana/cascade/models-by-gers/f7588331-79f6-44a5-9206-ce11a93c94d4.gltf
+      iterations: 3
+      gaps: &id001
+      - Assumptive size-based reassignment; verify stone jail identity in field/OSM
+      - Shed roof pitch approximated flat+parapet
+      - Barred windows suggested dark, no bar geometry
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002400.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002400.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002400
+    metadata:
+      nrhp:
+        ref: '80002400'
+        name: Belt Jail
+        category: building
+        address: Castner St.
+        city: Belt
+        county: Cascade
+        state: Montana
+        lon: -110.92858571499994
+        lat: 47.38556833400003
+        listed: 1980-03-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002400.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002400.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002400
+      match:
+        status: matched
+        gers: f7588331-79f6-44a5-9206-ce11a93c94d4
+        tier: C
+        queueScore: 24.3
+        distanceM: 39.35
+        areaM2: 87.5
+        assumptive: true
+        evidence:
+        - 'Nearest cb2f05c5 (30.5m, 209.5m2, 21x20m, contains 33 Castner Street) rejected: 2.6x jail area, oversize/other
+          building, cannot root 28x30ft stone jail in it'
+        - 'Reassigned f7588331 (39.4m, 87.5m2, rotated square): size/shape fits 80m2 jail; 37 Castner Street adjacent NE.
+          Assumptive: no jail name/address point on footprint'
+        - '909f873b (46m, 113m2, S) rejected: 23 Castner Street house-scale S'
+        candidates:
+        - gers: cb2f05c5-9e6b-4aa9-b661-aa0e69e84209
+          distanceM: 30.49
+          areaM2: 209.5
+          widthM: 20.68
+          depthM: 19.57
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w969953664@1
+            update_time: '2021-08-03T02:26:51.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.928856
+                - 47.385779
+              - - -110.928661
+                - 47.385856
+              - - -110.928746
+                - 47.385955
+              - - -110.928839
+                - 47.385919
+              - - -110.928833
+                - 47.385912
+              - - -110.928935
+                - 47.385872
+              - - -110.928856
+                - 47.385779
+          nearAddresses:
+          - number: '33'
+            street: Castner Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -110.92882499599995
+            - 47.385906711000075
+          - number: '37'
+            street: Castner Street
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -110.92849346199995
+            - 47.38604138900007
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: f7588331-79f6-44a5-9206-ce11a93c94d4
+          distanceM: 39.35
+          areaM2: 87.5
+          widthM: 12.53
+          depthM: 12.89
+          height: 3.588484287261963
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w969953665@1
+            update_time: '2021-08-03T02:26:51.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.928592
+                - 47.386037
+              - - -110.928695
+                - 47.385999
+              - - -110.928632
+                - 47.385921
+              - - -110.928529
+                - 47.385959
+              - - -110.928592
+                - 47.386037
+          nearAddresses:
+          - number: '37'
+            street: Castner Street
+            distToFootprintM: 6.8
+            inside: false
+            lonlat:
+            - -110.92849346199995
+            - 47.38604138900007
+          - number: '33'
+            street: Castner Street
+            distToFootprintM: 13.5
+            inside: false
+            lonlat:
+            - -110.92882499599995
+            - 47.385906711000075
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 909f873b-35ff-4bc8-b2ea-865d7c84d795
+          distanceM: 45.96
+          areaM2: 113.3
+          widthM: 11.28
+          depthM: 10.55
+          height: 3.1583635807037354
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1104534844@1
+            update_time: '2022-10-16T23:56:23.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9290487
+                - 47.3852997
+              - - -110.9291923
+                - 47.3853027
+              - - -110.9291943
+                - 47.3852103
+              - - -110.9290448
+                - 47.3852077
+              - - -110.9290487
+                - 47.3852997
+          nearAddresses:
+          - number: '23'
+            street: Castner Street
+            distToFootprintM: 28.1
+            inside: false
+            lonlat:
+            - -110.92939376599998
+            - 47.38551578000005
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: dc1e945d-0573-4e41-9bc3-7e3adc4c46d2
+          distanceM: 46.33
+          areaM2: 23.0
+          widthM: 4.35
+          depthM: 5.66
+          height: 2.61517333984375
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.927927
+                - 47.3854939
+              - - -110.9279821
+                - 47.3854926
+              - - -110.9279796
+                - 47.385443
+              - - -110.9279245
+                - 47.3854442
+              - - -110.927927
+                - 47.3854939
+          nearAddresses:
+          - number: '100'
+            street: 2nd Avenue South
+            distToFootprintM: 17.7
+            inside: false
+            lonlat:
+            - -110.92773189199994
+            - 47.38558162500004
+          - number: '103'
+            street: 3rd Avenue South
+            distToFootprintM: 23.8
+            inside: false
+            lonlat:
+            - -110.92798349499998
+            - 47.385229062000064
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 045a5d4b-aa37-46e6-9d08-13cc6f263465
+          distanceM: 49.8
+          areaM2: 154.3
+          widthM: 16.46
+          depthM: 14.01
+          height: 4.577240467071533
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w969953663@1
+            update_time: '2021-08-03T02:26:51.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.929336
+                - 47.385557
+              - - -110.929415
+                - 47.385544
+              - - -110.929406
+                - 47.38552
+              - - -110.929445
+                - 47.385513
+              - - -110.929415
+                - 47.385431
+              - - -110.929227
+                - 47.385463
+              - - -110.929257
+                - 47.385545
+              - - -110.929328
+                - 47.385533
+              - - -110.929336
+                - 47.385557
+          nearAddresses:
+          - number: '23'
+            street: Castner Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -110.92939376599998
+            - 47.38551578000005
+          - number: '3'
+            street: 5th Street South
+            distToFootprintM: 21.9
+            inside: false
+            lonlat:
+            - -110.92962968199998
+            - 47.38529822100003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -110.94184468560663
+        - 47.376561161889306
+        - -110.9153222350625
+        - 47.394573965819845
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: buff sandstone random ashlar, larger stones front, dressed sills/lintels
+        roof: solid 2x8 slightly pitched shed, built-up covering
+        style: stone jail 28x30ft
+        features: front W 2 tall barred windows flanking central door, no side openings, rear 3 high horizontal barred windows
+        quotes:
+        - one-story jail was built of native stone
+        - measures 28 by 30 feet (28-4 x 30-4 in nomination)
+        - no openings on the sides of the building
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002400.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002400.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/80002400
+        cache:
+        - conflation/montana-tierc-batchc/cache/80002400-Text.pdf
+        - conflation/montana-tierc-batchc/cache/80002400-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/cascade/models-by-gers/f7588331-79f6-44a5-9206-ce11a93c94d4.gltf
+        bytes: 25278
+        sha256: 2da2253f300f2cc7d467723be3e612a567bf92a2d3a96676c27ebef8c4b65ab6
+        iterations: 3
+        eaveHeightM: 3.65
+        totalHeightM: 4.0
+        script: pipeline/manual/80002400.py
+        review: pipeline/manual-review/80002400-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 4
+          features: 3.5
+          materials: 4
+          footprintFit: 3.5
+        gaps: *id001
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/80002400-render1.png
+        - pipeline/manual-review/80002400-render2.png
+        - pipeline/manual-review/80002400-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCBatchC:
+  date: '2026-12-28'
+  refs:
+  - '80002400'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/montana-tierc-batchc/phase1.json

@@ -3,11 +3,11 @@ state: montana
 county: Deer Lodge
 countySlug: deer_lodge
 counts:
-  entries: 23
-  finished: 22
+  entries: 24
+  finished: 23
   held: 1
   queued: 0
-  publishableRefs: 23
+  publishableRefs: 24
 models:
   1167efa6-6dda-4767-aba4-9734c4da48d3:
     gersId: 1167efa6-6dda-4767-aba4-9734c4da48d3
@@ -7938,3 +7938,542 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/98001295.py
+  faeb387e-f940-4e50-98f4-bad408a09482:
+    gersId: faeb387e-f940-4e50-98f4-bad408a09482
+    nrhpRefs:
+    - '00001522'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Deer Lodge
+    countySlug: deer_lodge
+    alsoInCounties: []
+    modelFile: models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf
+    modelPath: models/montana/deer_lodge/models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf
+    bytes: 109321
+    sha256: f911e1e50b122ae4a82e8a2ba058a14a865ea8f9770751c8c21efeae3b20dbdc
+    web:
+    - ref: '00001522'
+      name: Branscombe Automobile Machine Shop
+      city: Anaconda
+      county: Deer Lodge
+      address: 125 West Commercial
+      lon: -112.95476732999998
+      lat: 46.13215546500004
+      gers: faeb387e-f940-4e50-98f4-bad408a09482
+      manual: true
+      assumptive: true
+      eave: 7.2
+      total: 8.35
+      bytes: 109321
+      path: models/montana/deer_lodge/models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf
+      iterations: 3
+      gaps: &id001
+      - Footprint contains 115 W Commercial vs listed 125; also known 109 Hickory
+      - South 2-story addition zone inferred within single rectangle
+      - Diamond parapet panels approximated as blocks
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001522.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001522.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001522
+    metadata:
+      nrhp:
+        ref: '00001522'
+        name: Branscombe Automobile Machine Shop
+        category: building
+        address: 125 West Commercial
+        city: Anaconda
+        county: Deer Lodge
+        state: Montana
+        lon: -112.95476732999998
+        lat: 46.13215546500004
+        listed: 2000-12-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001522.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001522.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00001522
+      match:
+        status: matched
+        gers: faeb387e-f940-4e50-98f4-bad408a09482
+        tier: B
+        queueScore: 30.6
+        distanceM: 221.4
+        areaM2: 419.8
+        assumptive: true
+        evidence:
+        - 'Nearest 82c27f38 Holy Family Catholic Church / ee9a5748 hospital (12-25m) rejected: named church/hospital on W
+          Pennsylvania Ave, NRHP point offset ~170m north of building'
+        - '10501d9e/d879ef8a (336/156m2, contain 10 Main Street addresses) rejected: north side of W Commercial, front would
+          face south, contrary to north front facade'
+        - 'Reassigned faeb387e (420m2, 28.2x14.8m rotated rectangle, ML h4.91): south side of W Commercial fronting north,
+          contains 115 W Commercial Ave (listed 125, adjacent renumber), 25m from Brewery Antiques/Western Montana Fur Center
+          place points at 125 W Commercial; size = 3-bay front x 5-bay length + south addition'
+        candidates:
+        - gers: 82c27f38-4a84-4308-bd1d-fc2c12329e50
+          distanceM: 12.61
+          distToNrhpM: null
+          areaM2: 1021.2
+          widthM: 34.47
+          depthM: 34.09
+          height: 4.526055812835693
+          name: Holy Family Catholic Church
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w335232056@6
+            update_time: '2025-08-14T03:55:45.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.9542026
+                - 46.1325386
+              - - -112.9546486
+                - 46.132531
+              - - -112.9546452
+                - 46.1324354
+              - - -112.9546377
+                - 46.1322244
+              - - -112.9542774
+                - 46.1322319
+              - - -112.9542808
+                - 46.13244
+              - - -112.9542023
+                - 46.1324406
+              - - -112.9542026
+                - 46.1324589
+              - - -112.9542026
+                - 46.1325386
+          nearAddresses:
+          - number: '217'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 10.8
+            inside: false
+            lonlat:
+            - -112.95413764199998
+            - 46.13226738800006
+          nearPlaces:
+          - name: Anaconda Catholic Community
+            categories: null
+            addresses:
+            - freeform: 217 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1927
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Holy Family
+            categories: null
+            addresses:
+            - freeform: 217 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1927
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Dr. James G. Hueftle, MD
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania St
+              locality: Anaconda
+              postcode: '59711'
+              region: US-MT
+              country: US
+            distToFootprintM: 29.6
+            inside: false
+          - name: Andrew Bognanno, M.D.
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: '59711'
+              region: US-MT
+              country: US
+            distToFootprintM: 29.6
+            inside: false
+          hits: null
+        - gers: ee9a5748-7e66-41a9-8037-c5751bbfd3ee
+          distanceM: 25.07
+          distToNrhpM: null
+          areaM2: 1607.6
+          widthM: 47.2
+          depthM: 68.96
+          height: 4.898284912109375
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1333008063@1
+            update_time: '2024-11-11T20:58:03.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.9553485
+                - 46.1324309
+              - - -112.9554505
+                - 46.1321399
+              - - -112.9551855
+                - 46.1320949
+              - - -112.9551325
+                - 46.1322439
+              - - -112.9550715
+                - 46.1322339
+              - - -112.9550435
+                - 46.1323139
+              - - -112.9550965
+                - 46.1323229
+              - - -112.9550755
+                - 46.1323809
+              - - -112.9552455
+                - 46.1324099
+              - - -112.9552335
+                - 46.1324449
+              - - -112.9549815
+                - 46.1324019
+              - - -112.9549575
+                - 46.1324719
+              - - -112.9548915
+                - 46.1324609
+              - - -112.9548545
+                - 46.1325649
+              - - -112.9549115
+                - 46.1325739
+              - - -112.9548815
+                - 46.1326569
+              - - -112.9552265
+                - 46.1327149
+              - - -112.9553155
+                - 46.1324629
+              - - -112.9552725
+                - 46.1324549
+              - - -112.9552845
+                - 46.1324199
+              - - -112.9553485
+                - 46.1324309
+          nearAddresses:
+          - number: '305'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.95513158099999
+            - 46.13258372100006
+          - number: '305'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.95524030599995
+            - 46.132268063000026
+          - number: '305'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 21.9
+            inside: false
+            lonlat:
+            - -112.95572968399995
+            - 46.132105041000045
+          nearPlaces:
+          - name: Community Hospital & Nursing Home of Anaconda Foundation
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1900
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Pintler Surgical Specialists
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1900
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Dr. James G. Hueftle, MD
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania St
+              locality: Anaconda
+              postcode: '59711'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Andrew Bognanno, M.D.
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: '59711'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Anaconda Pediatrics
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1900
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Baker Shawna Md
+            categories: null
+            addresses:
+            - freeform: 305 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1900
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          hits: null
+        - gers: d34968bb-863c-4e64-8a68-0c71f889bca2
+          distanceM: 38.51
+          distToNrhpM: null
+          areaM2: 576.0
+          widthM: 23.08
+          depthM: 26.68
+          height: null
+          name: Anaconda Catholic Community
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1422214200@1
+            update_time: '2025-08-14T03:55:45.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.953987
+                - 46.1324607
+              - - -112.9542026
+                - 46.1324589
+              - - -112.9542023
+                - 46.1324406
+              - - -112.9542808
+                - 46.13244
+              - - -112.9542774
+                - 46.1322319
+              - - -112.9542772
+                - 46.1322182
+              - - -112.9541972
+                - 46.1322189
+              - - -112.9541973
+                - 46.1322288
+              - - -112.9539831
+                - 46.1322305
+              - - -112.953987
+                - 46.1324607
+          nearAddresses:
+          - number: '217'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.95413764199998
+            - 46.13226738800006
+          nearPlaces:
+          - name: Anaconda Catholic Community
+            categories: null
+            addresses:
+            - freeform: 217 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1927
+              region: US-MT
+              country: US
+            distToFootprintM: 16.3
+            inside: false
+          - name: Holy Family
+            categories: null
+            addresses:
+            - freeform: 217 W Pennsylvania Ave
+              locality: Anaconda
+              postcode: 59711-1927
+              region: US-MT
+              country: US
+            distToFootprintM: 17.5
+            inside: false
+          hits: null
+        - gers: ec15e467-cde0-4484-8799-8ed6c3f525b6
+          distanceM: 79.89
+          distToNrhpM: null
+          areaM2: 572.8
+          widthM: 33.16
+          depthM: 27.4
+          height: 5.0778727531433105
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w895029663@1
+            update_time: '2021-01-13T18:55:52.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.953402
+                - 46.1319266
+              - - -112.9537587
+                - 46.1319944
+              - - -112.9538275
+                - 46.1318205
+              - - -112.9534708
+                - 46.1317527
+              - - -112.953402
+                - 46.1319266
+          nearAddresses:
+          - number: '8'
+            street: North Main Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.95357157799998
+            - 46.131855588000064
+          nearPlaces: []
+          hits: null
+        - gers: 613483ea-3547-4d79-9713-4e351dd1d882
+          distanceM: 86.49
+          distToNrhpM: null
+          areaM2: 62.2
+          widthM: 10.09
+          depthM: 10.33
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.954463
+                - 46.13298
+              - - -112.954556
+                - 46.133003
+              - - -112.954592
+                - 46.132934
+              - - -112.954499
+                - 46.132911
+              - - -112.954463
+                - 46.13298
+          nearAddresses:
+          - number: '222'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.95451789399999
+            - 46.132918274000076
+          - number: '105'
+            street: North Locust Street
+            distToFootprintM: 9.4
+            inside: false
+            lonlat:
+            - -112.95444493899998
+            - 46.13306562400004
+          - number: '220'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 10.8
+            inside: false
+            lonlat:
+            - -112.95436329899997
+            - 46.13288613000003
+          - number: '107'
+            street: North Locust Street
+            distToFootprintM: 21.3
+            inside: false
+            lonlat:
+            - -112.95439727399997
+            - 46.13316680600008
+          - number: '218'
+            street: West Pennsylvania Avenue
+            distToFootprintM: 28.3
+            inside: false
+            lonlat:
+            - -112.95414645399995
+            - 46.13283921200008
+          nearPlaces: []
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id002
+        - -112.96802559622591
+        - 46.122938576482674
+        - -112.9415132712631
+        - 46.14137101225423
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: brick, concrete foundation
+        roof: flat tar, stepped parapet
+        style: Commercial Style 1916
+        features: 3 bays wide x 5 long, brick pilasters per bay, diamond brick panel in parapet each bay, pair 6/6 upper windows
+          per front bay, central entry (ex garage doors), display windows west, overhead door east, 2-story south brick addition
+        quotes:
+        - blocky, rectangular, two-story, brick, commercial building
+        - stepped parapet wall and is three bays wide and five bays long
+        - central bay slightly projects
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001522.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001522.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/00001522
+        cache:
+        - conflation/missoula-singles-churn/cache/00001522-Text.pdf
+        - conflation/missoula-singles-churn/cache/00001522-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/deer_lodge/models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf
+        bytes: 109321
+        sha256: f911e1e50b122ae4a82e8a2ba058a14a865ea8f9770751c8c21efeae3b20dbdc
+        iterations: 3
+        eaveHeightM: 7.2
+        totalHeightM: 8.35
+        script: pipeline/manual/00001522.py
+        review: pipeline/manual-review/00001522-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 4
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        iterations:
+        - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/00001522-render1.png
+        - pipeline/manual-review/00001522-render2.png
+        - pipeline/manual-review/00001522-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '00001522': *id002
