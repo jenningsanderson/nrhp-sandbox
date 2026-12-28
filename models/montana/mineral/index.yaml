@@ -3,11 +3,11 @@ state: montana
 county: Mineral
 countySlug: mineral
 counts:
-  entries: 9
-  finished: 9
+  entries: 10
+  finished: 10
   held: 0
   queued: 0
-  publishableRefs: 9
+  publishableRefs: 10
 models:
   067a5879-72c6-4f30-9614-d8a964930f6b:
     gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
@@ -2390,3 +2390,400 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/96001601.py
+  ea16349d-f215-428b-a0e4-2ee1abc7eb04:
+    gersId: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+    nrhpRefs:
+    - '97000253'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+    modelPath: models/montana/mineral/models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+    bytes: 173869
+    sha256: 36f30963ff52b9c3fad11cb72e4ddaa80fcb2d2b12a09fe0b2aab56c6e118ae8
+    web:
+    - ref: '97000253'
+      name: Superior School
+      city: Superior
+      county: Mineral
+      address: River Rd., approximately .25 mi N of US 10
+      lon: -114.89012167719997
+      lat: 47.19500984560004
+      gers: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+      manual: true
+      assumptive: true
+      eave: 7.6
+      total: 18.0
+      bytes: 173869
+      path: models/montana/mineral/models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+      iterations: 3
+      gaps: &id001
+      - Merged complex footprint; main/gym/1947 zones simplified to single hip mass + tower/dormers
+      - Web lon corrected -114.89012, queue lon retained in metadata
+      - Boiler house not separately modeled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000253.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000253.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000253
+    metadata:
+      nrhp:
+        ref: '97000253'
+        name: Superior School
+        category: building
+        address: River Rd., approximately .25 mi N of US 10
+        city: Superior
+        county: Mineral
+        state: Montana
+        lon: -108.89012167719997
+        lat: 47.19500984560004
+        listed: 1997-03-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000253.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000253.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000253
+      match:
+        status: matched
+        gers: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+        tier: N
+        queueScore: null
+        distanceM: 7.1
+        areaM2: 2131.2
+        assumptive: true
+        evidence:
+        - 'Queue point lon -108.89012 is digit error (empty envelope, 0 buildings); corrected lon -114.89012 (River Street
+          Superior, lat unchanged) envelope: ea16349d (7m,2131m2 complex, contains 100/150 River Street) accepted, identity
+          certain'
+        - e198e584 (31m,633m2,105 Cedar/116 2nd Ave E) and River St houses W rejected addressed neighbours; footprint is merged
+          main+1925 gym+1947 addition complex, footprint-fit 3/5 labelled, zones simplified
+        candidates:
+        - gers: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+          distanceM: 7.1
+          areaM2: 2131.2
+          widthM: 43.6
+          depthM: 87.3
+          height: 6.116819858551025
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1482001269@1
+            update_time: '2026-02-22T18:31:02.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8904787
+                - 47.1950498
+              - - -114.8905085
+                - 47.1945804
+              - - -114.8903731
+                - 47.1945765
+              - - -114.8903751
+                - 47.1945455
+              - - -114.8900779
+                - 47.1945368
+              - - -114.8900671
+                - 47.1947078
+              - - -114.8902464
+                - 47.1947131
+              - - -114.8902337
+                - 47.1949132
+              - - -114.8902004
+                - 47.1949122
+              - - -114.8902027
+                - 47.1948758
+              - - -114.8901358
+                - 47.1948739
+              - - -114.8901312
+                - 47.1949467
+              - - -114.8902276
+                - 47.1949495
+              - - -114.8902218
+                - 47.1950404
+              - - -114.8902765
+                - 47.195042
+              - - -114.8902721
+                - 47.1951112
+              - - -114.8899925
+                - 47.195103
+              - - -114.8899825
+                - 47.1952613
+              - - -114.8902754
+                - 47.1952698
+              - - -114.8902732
+                - 47.1953044
+              - - -114.8904568
+                - 47.1953098
+              - - -114.890471
+                - 47.195087
+              - - -114.8904079
+                - 47.1950851
+              - - -114.8904102
+                - 47.1950478
+              - - -114.8904787
+                - 47.1950498
+          nearAddresses:
+          - number: '100'
+            street: River Street
+            dist: 0.0
+            inside: true
+          - number: '150'
+            street: River Street
+            dist: 0.0
+            inside: true
+          - number: '150'
+            street: River Street
+            dist: 0.0
+            inside: true
+          - number: '160'
+            street: River Street
+            dist: 0.0
+            inside: true
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: e198e584-9844-41da-8e36-4354e34f4466
+          distanceM: 31.2
+          areaM2: 633.3
+          widthM: 28.0
+          depthM: 27.1
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897441469@1
+            update_time: '2021-01-20T07:34:04.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8896444
+                - 47.1947339
+              - - -114.8899823
+                - 47.1947458
+              - - -114.8899992
+                - 47.1945242
+              - - -114.8896612
+                - 47.1945124
+              - - -114.8896444
+                - 47.1947339
+          nearAddresses:
+          - number: '105'
+            street: Cedar Street
+            dist: 0.0
+            inside: true
+          - number: '116'
+            street: 2nd Avenue East
+            dist: 23.1
+            inside: false
+          - number: '110'
+            street: 2nd Avenue East
+            dist: 23.1
+            inside: false
+          - number: '110'
+            street: 2nd Avenue East
+            dist: 23.1
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: eb3a5b2f-b8cb-4b1f-b1ab-1c765265509f
+          distanceM: 56.8
+          areaM2: 168.5
+          widthM: 17.3
+          depthM: 11.4
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897441444@1
+            update_time: '2021-01-20T07:34:04.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8891509
+                - 47.1951103
+              - - -114.8893695
+                - 47.1951144
+              - - -114.8893732
+                - 47.1950231
+              - - -114.8891546
+                - 47.195019
+              - - -114.8891509
+                - 47.1951103
+          nearAddresses:
+          - number: '201'
+            street: Riverside Avenue East
+            dist: 4.5
+            inside: false
+          - number: '104'
+            street: Cedar Street
+            dist: 10.8
+            inside: false
+          - number: '203'
+            street: Riverside Avenue East
+            dist: 18.7
+            inside: false
+          - number: '106'
+            street: Cedar Street
+            dist: 24.2
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: 53878e7c-9b40-4afb-b94b-6cc7c907971f
+          distanceM: 61.9
+          areaM2: 119.8
+          widthM: 13.2
+          depthM: 11.1
+          height: 4.2456278800964355
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8893051
+                - 47.1947961
+              - - -114.8893064
+                - 47.1947715
+              - - -114.8891724
+                - 47.1947683
+              - - -114.8891678
+                - 47.1948584
+              - - -114.8893339
+                - 47.1948624
+              - - -114.8893373
+                - 47.1947969
+              - - -114.8893051
+                - 47.1947961
+          nearAddresses:
+          - number: '106'
+            street: Cedar Street
+            dist: 0.0
+            inside: true
+          - number: '104'
+            street: Cedar Street
+            dist: 7.0
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: 55bb4ff3-755e-4949-bc01-7c6b5ba8bb51
+          distanceM: 62.2
+          areaM2: 127.8
+          widthM: 13.8
+          depthM: 11.0
+          height: 4.561130046844482
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8891322
+                - 47.1949666
+              - - -114.8893036
+                - 47.1949713
+              - - -114.8893087
+                - 47.194883
+              - - -114.8891373
+                - 47.1948784
+              - - -114.8891322
+                - 47.1949666
+          nearAddresses:
+          - number: '104'
+            street: Cedar Street
+            dist: 0.0
+            inside: true
+          - number: '106'
+            street: Cedar Street
+            dist: 8.8
+            inside: false
+          - number: '201'
+            street: Riverside Avenue East
+            dist: 20.3
+            inside: false
+          - number: '203'
+            street: Riverside Avenue East
+            dist: 23.7
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -108.90366865378685
+        - 47.18577375176743
+        - -108.87657024936937
+        - 47.2042445570581
+        expansionM: 1000
+      evidence:
+        stories: 2.5
+        materials: brick, concrete daylight basement, stone lintels
+        roof: low hip asphalt, hipped dormers all elevations
+        style: Colonial Revival school 1915
+        features: central west entry/bell tower frame belfry pyramidal roof finial, symmetrical 1/1 segmental arches, 1925
+          gym annex, 1947 classroom addition, boiler house rear
+        quotes:
+        - raised 2.5-story brick building
+        - central entry/bell tower with frame belfry dominates the front facade
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000253.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000253.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/97000253
+        cache:
+        - conflation/tierc-t3/cache/97000253-Text.pdf
+        - conflation/tierc-t3/cache/97000253-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/mineral/models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+        bytes: 173869
+        sha256: 36f30963ff52b9c3fad11cb72e4ddaa80fcb2d2b12a09fe0b2aab56c6e118ae8
+        iterations: 3
+        eaveHeightM: 7.6
+        totalHeightM: 18.0
+        script: pipeline/manual/97000253.py
+        review: pipeline/manual-review/97000253-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id001
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/97000253-render1.png
+        - pipeline/manual-review/97000253-render2.png
+        - pipeline/manual-review/97000253-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '97000253'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json

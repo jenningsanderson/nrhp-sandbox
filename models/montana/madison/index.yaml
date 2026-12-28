@@ -3,11 +3,11 @@ state: montana
 county: Madison
 countySlug: madison
 counts:
-  entries: 7
-  finished: 6
-  held: 1
+  entries: 9
+  finished: 7
+  held: 2
   queued: 0
-  publishableRefs: 6
+  publishableRefs: 7
 models:
   0201efa5-d48f-4488-9b5f-489ce544e9c5:
     gersId: 0201efa5-d48f-4488-9b5f-489ce544e9c5
@@ -1905,3 +1905,532 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/15000150.py
+  unmatched-87001266:
+    gersId: null
+    nrhpRefs:
+    - '87001266'
+    status: held
+    publishable: false
+    held: true
+    heldReason: No footprint within 300m in latest Overture. Held census, no model file.
+    heldRefs:
+    - '87001266'
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '87001266'
+        name: Powder House
+        category: building
+        address: 1/2 mi. SE of Pony on Potosi Rd.
+        city: Pony
+        county: Madison
+        state: Montana
+        lon: -111.87692755819997
+        lat: 45.65634648980007
+        listed: 1987-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001266.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001266.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001266
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: null
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - No candidate within 300m in +1km envelope (40 buildings fetched, all farther Pony); small stone square footprint
+          absent. Held census, no model.
+        candidates: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.88990387066083
+        - 45.64724744296118
+        - -111.86395535645806
+        - 45.66544414204157
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: coursed rubble stone
+        roof: gable corrugated metal
+        style: powder house
+        features: square, S riveted steel door, no windows, vent holes
+        quotes:
+        - one story square building with a gable roof
+        - no windows
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001266.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001266.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87001266
+        cache:
+        - conflation/tierc-t4/cache/87001266-Text.pdf
+        - conflation/tierc-t4/cache/87001266-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/87001266-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; footprint redraw/field verify
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held census, no sculpt (footprint/complex not defensible)'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders: []
+  bd77306d-739c-464c-bf4b-028486eeabd5:
+    gersId: bd77306d-739c-464c-bf4b-028486eeabd5
+    nrhpRefs:
+    - '85003380'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+    modelPath: models/montana/madison/models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+    bytes: 81925
+    sha256: bd0ae2a1c246f97441f21b9a1188998cf724314b5d85307e05725948a0168e83
+    web:
+    - ref: '85003380'
+      name: Saint Mary of the Assumption
+      city: Laurin
+      county: Madison
+      address: Off MT 287
+      lon: -112.10805347999997
+      lat: 45.354146842000034
+      gers: bd77306d-739c-464c-bf4b-028486eeabd5
+      manual: true
+      assumptive: true
+      eave: 5.4
+      total: 14.8
+      bytes: 81925
+      path: models/montana/madison/models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+      iterations: 3
+      gaps: &id001
+      - Tower octagon suggested square+spire
+      - Dormers simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003380.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003380.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003380
+    metadata:
+      nrhp:
+        ref: '85003380'
+        name: Saint Mary of the Assumption
+        category: building
+        address: Off MT 287
+        city: Laurin
+        county: Madison
+        state: Montana
+        lon: -112.10805347999997
+        lat: 45.354146842000034
+        listed: 1985-10-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003380.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003380.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85003380
+      match:
+        status: matched
+        gers: bd77306d-739c-464c-bf4b-028486eeabd5
+        tier: C
+        queueScore: null
+        distanceM: 8.7
+        areaM2: 222.4
+        assumptive: true
+        evidence:
+        - 'Queue point ~1km E of Laurin; supplemental +1km at published church coords: bd77306d NAMED Saint Mary of the Assumption
+          Catholic Church accepted'
+        - d797dc84/d51f996f ML splits of same church rejected
+        candidates:
+        - gers: d797dc84-4ff0-47d1-b975-60745659a747
+          distanceM: 0.0
+          areaM2: 137.3
+          widthM: 13.33
+          depthM: 15.35
+          height: 3.7290198802948
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.120771
+                - 45.354137
+              - - -112.120815
+                - 45.354252
+              - - -112.120943
+                - 45.354228
+              - - -112.120899
+                - 45.354113
+              - - -112.120771
+                - 45.354137
+          nearAddresses:
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 7.6
+            inside: false
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          - number: '28'
+            street: Laurin Loop
+            distToFootprintM: 26.2
+            inside: false
+            lonlat:
+            - -112.12075339999996
+            - 45.353896690000056
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 3.0
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: bd77306d-739c-464c-bf4b-028486eeabd5
+          distanceM: 8.7
+          areaM2: 222.4
+          widthM: 22.6
+          depthM: 17.24
+          height: 4.520461082458496
+          name: Saint Mary of the Assumption Catholic Church
+          names:
+            primary: Saint Mary of the Assumption Catholic Church
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1419556023@1
+            update_time: '2025-08-03T04:18:07.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.1206993
+                - 45.3541168
+              - - -112.1208801
+                - 45.3540768
+              - - -112.1208378
+                - 45.3539872
+              - - -112.1206552
+                - 45.3540312
+              - - -112.1206487
+                - 45.3540222
+              - - -112.1205908
+                - 45.3540357
+              - - -112.120606
+                - 45.3540668
+              - - -112.1206023
+                - 45.3540739
+              - - -112.1206023
+                - 45.3540858
+              - - -112.1206092
+                - 45.3541017
+              - - -112.1206221
+                - 45.354113
+              - - -112.1206354
+                - 45.3541191
+              - - -112.1206469
+                - 45.3541443
+              - - -112.1207081
+                - 45.3541307
+              - - -112.1206993
+                - 45.3541168
+          nearAddresses:
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 10.4
+            inside: false
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '28'
+            street: Laurin Loop
+            distToFootprintM: 11.7
+            inside: false
+            lonlat:
+            - -112.12075339999996
+            - 45.353896690000056
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 1.2
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: d51f996f-3762-44f8-b7ed-9eedea266f18
+          distanceM: 11.98
+          areaM2: 75.2
+          widthM: 11.94
+          depthM: 10.69
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.12072
+                - 45.354266
+              - - -112.120684
+                - 45.354203
+              - - -112.120567
+                - 45.354236
+              - - -112.120603
+                - 45.3543
+              - - -112.12072
+                - 45.354266
+          nearAddresses:
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 13.2
+            inside: false
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 14.3
+            inside: false
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 19.8
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: fb51c6a6-7f9e-40e4-b76c-6f2a8f8e075c
+          distanceM: 25.58
+          areaM2: 180.7
+          widthM: 16.72
+          depthM: 15.4
+          height: 4.669264316558838
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.12065
+                - 45.353847
+              - - -112.120687
+                - 45.353957
+              - - -112.120865
+                - 45.353928
+              - - -112.120828
+                - 45.353817
+              - - -112.12065
+                - 45.353847
+          nearAddresses:
+          - number: '28'
+            street: Laurin Loop
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12075339999996
+            - 45.353896690000056
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 13.7
+            inside: false
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 27.2
+            inside: false
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '24'
+            street: Laurin Loop
+            distToFootprintM: 29.5
+            inside: false
+            lonlat:
+            - -112.12052039999998
+            - 45.35359775900008
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 17.6
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: 6821a9ac-f605-4a77-b8da-ff303e875f66
+          distanceM: 56.18
+          areaM2: 129.6
+          widthM: 13.91
+          depthM: 13.55
+          height: 3.4791312217712402
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.12099
+                - 45.354766
+              - - -112.120954
+                - 45.354668
+              - - -112.120811
+                - 45.354694
+              - - -112.120846
+                - 45.354791
+              - - -112.12099
+                - 45.354766
+          nearAddresses:
+          - number: '6'
+            street: Stagecoach Nw Lane
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12088770099996
+            - 45.354734661000066
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -112.12099554464348
+        - 45.345022636554766
+        - -112.09511546016836
+        - 45.36326968377083
+        expansionM: 1000
+      evidence:
+        stories: nave+3st tower
+        materials: sandstone granite foundation
+        roof: fish-scale metal gable 4 dormers/side
+        style: Gothic Revival Link & Haire
+        features: cruciform, shouldered bell tower octagonal roof, stained Gothic arches, oak doors
+        quotes:
+        - modified cruciform ecclesiastical Gothic plan
+        - three story, single bell tower with an octagonal roof
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003380.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003380.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/85003380
+        cache:
+        - conflation/tierc-t4/cache/85003380-Text.pdf
+        - conflation/tierc-t4/cache/85003380-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: finished
+        file: models/montana/madison/models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+        bytes: 81925
+        sha256: bd0ae2a1c246f97441f21b9a1188998cf724314b5d85307e05725948a0168e83
+        iterations: 3
+        eaveHeightM: 5.4
+        totalHeightM: 14.8
+        script: pipeline/manual/85003380.py
+        review: pipeline/manual-review/85003380-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 4
+          materials: 4
+          footprintFit: 4
+        gaps: *id001
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment incl supplemental corrected-center +1km envelopes
+          (phase1b/c) where queue point demonstrably erroneous; MANUAL bespoke from nomination text read + photos viewed,
+          rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/85003380-render1.png
+        - pipeline/manual-review/85003380-render2.png
+        - pipeline/manual-review/85003380-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCT4:
+  date: '2026-12-28'
+  refs:
+  - '87001266'
+  - '85003380'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t4/phase1.json

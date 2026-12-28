@@ -3,9 +3,9 @@ state: montana
 county: Granite
 countySlug: granite
 counts:
-  entries: 7
+  entries: 8
   finished: 7
-  held: 0
+  held: 1
   queued: 0
   publishableRefs: 7
 models:
@@ -1633,6 +1633,253 @@ models:
         - pipeline/manual-review/86002787-render1.png
         - pipeline/manual-review/86002787-render2.png
         - pipeline/manual-review/86002787-render3.png
+  unmatched-74001096:
+    gersId: null
+    nrhpRefs:
+    - '74001096'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: place point 43m away, nearest building 136m/60m2
+      vs 98x48ft/437m2 hall ruin. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '74001096'
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '74001096'
+        name: Miners Union Hall
+        category: building
+        address: E of Philipsburg in Deerlodge National Forest
+        city: Philipsburg
+        county: Granite
+        state: Montana
+        lon: -113.24951656599995
+        lat: 46.31765903200005
+        listed: 1974-12-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001096.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001096.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/74001096
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - Miners Union Hall place point 43m from NRHP point but no footprint there; nearest 86019fc5 (136m,60m2) rejected
+          1/7 of 437m2 hall, other Granite ghost-town buildings 237m+ rejected. Ruin walls absent in latest Overture. Held
+          unmatched, no model
+        candidates:
+        - gers: 86019fc5-d127-42c6-9b47-7ddc9f44809d
+          distanceM: 136.39
+          areaM2: 60.0
+          widthM: 11.37
+          depthM: 9.96
+          height: 3.5623228549957275
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.250386
+                - 46.318728
+              - - -113.250426
+                - 46.318778
+              - - -113.250534
+                - 46.318736
+              - - -113.250494
+                - 46.318687
+              - - -113.250386
+                - 46.318728
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 35037030-74ca-4a59-81e2-208dd7d9080b
+          distanceM: 237.32
+          areaM2: 85.8
+          widthM: 11.29
+          depthM: 14.54
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.246599
+                - 46.316972
+              - - -113.246526
+                - 46.316866
+              - - -113.246449
+                - 46.316891
+              - - -113.246521
+                - 46.316997
+              - - -113.246599
+                - 46.316972
+          nearAddresses:
+          - number: '7'
+            street: Magnolia Avenue
+            distToFootprintM: 3.9
+            inside: false
+            lonlat:
+            - -113.24642165599994
+            - 46.31693232600003
+          nearPlaces: []
+          alreadyInIndexCounty: granite
+        - gers: 7486fe13-634a-4074-b74a-a6f083f7de2a
+          distanceM: 331.32
+          areaM2: 128.6
+          widthM: 16.67
+          depthM: 11.99
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1331462027@1
+            update_time: '2024-11-06T20:05:30.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.247304
+                - 46.315066
+              - - -113.247492
+                - 46.315029
+              - - -113.247462
+                - 46.314955
+              - - -113.247274
+                - 46.314992
+              - - -113.247304
+                - 46.315066
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 18e9163c-9923-4786-ab4b-ce6ab858b0ad
+          distanceM: 338.61
+          areaM2: 62.9
+          widthM: 10.91
+          depthM: 11.45
+          height: 4.152599811553955
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.245708
+                - 46.315947
+              - - -113.24578
+                - 46.316013
+              - - -113.245851
+                - 46.315977
+              - - -113.245779
+                - 46.31591
+              - - -113.245708
+                - 46.315947
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 060a1d93-27fb-4439-8cba-23f4e8519064
+          distanceM: 341.77
+          areaM2: 28.9
+          widthM: 4.84
+          depthM: 6.44
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1331462028@1
+            update_time: '2024-11-06T20:05:30.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.247208
+                - 46.314975
+              - - -113.247148
+                - 46.314978
+              - - -113.247153
+                - 46.315034
+              - - -113.247213
+                - 46.315031
+              - - -113.247208
+                - 46.314975
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -113.26286640532452
+        - 46.3084100035497
+        - -113.23617097255222
+        - 46.32690673131279
+        expansionM: 1000
+      evidence:
+        stories: 3
+        materials: granite foundation/first floor, red brick upper, granite trim, cast-iron/wood front
+        roof: mansard sheet metal (main hall fallen in), lodge roof remains
+        style: 1890 miners union hall 98x48ft ruin
+        features: faces north into mountain, main hall 18ft ceiling stage, lodge 30x44ft, shell remains
+        quotes:
+        - three-story masonry structure
+        - overall dimensions are approximately 98 feet by 48 feet
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001096.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001096.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/74001096
+        cache:
+        - conflation/tierc-t3/cache/74001096-Text.pdf
+        - conflation/tierc-t3/cache/74001096-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/74001096-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs OSM ruin footprint added (98x48ft) before sculpt
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurn:
   missoulaSingles2026-12-28:
@@ -1642,3 +1889,11 @@ pipelineChurn:
     phase1: conflation/missoula-singles-churn/phase1.json
     envelopes:
       '86002787': *id002
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '74001096'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json

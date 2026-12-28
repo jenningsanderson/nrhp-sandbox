@@ -3,11 +3,11 @@ state: montana
 county: Broadwater
 countySlug: broadwater
 counts:
-  entries: 4
-  finished: 4
+  entries: 5
+  finished: 5
   held: 0
   queued: 0
-  publishableRefs: 4
+  publishableRefs: 5
 models:
   1206b7d7-ea35-47f7-9cbd-e9e132f1e761:
     gersId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
@@ -1659,3 +1659,192 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/91001941.py
+  5071a1b4-d695-4709-8598-61ac5a2d4baa:
+    gersId: 5071a1b4-d695-4709-8598-61ac5a2d4baa
+    nrhpRefs:
+    - '01001014'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Broadwater
+    countySlug: broadwater
+    alsoInCounties: []
+    modelFile: models-by-gers/5071a1b4-d695-4709-8598-61ac5a2d4baa.gltf
+    modelPath: models/montana/broadwater/models-by-gers/5071a1b4-d695-4709-8598-61ac5a2d4baa.gltf
+    bytes: 44391
+    sha256: ed8f99f31878e921f86b3de719291f72426b4c5770f4b43a8b6c859a74852787
+    web:
+    - ref: '01001014'
+      name: Eagle Guard Station
+      city: Townsend
+      county: Broadwater
+      address: 11 mi. W of Townsend
+      lon: -111.7472381302857
+      lat: 46.323873626714324
+      gers: 5071a1b4-d695-4709-8598-61ac5a2d4baa
+      manual: true
+      assumptive: true
+      eave: 2.65
+      total: 5.3
+      bytes: 44391
+      path: models/montana/broadwater/models-by-gers/5071a1b4-d695-4709-8598-61ac5a2d4baa.gltf
+      iterations: 3
+      gaps: &id001
+      - Assumptive pair identification, point offset 204m; verify in field/OSM
+      - Tack shed/woodshed/outhouse not modeled
+      - Log notch detail suggested by courses
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001014.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001014.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001014
+    metadata:
+      nrhp:
+        ref: '01001014'
+        name: Eagle Guard Station
+        category: building
+        address: 11 mi. W of Townsend
+        city: Townsend
+        county: Broadwater
+        state: Montana
+        lon: -111.7472381302857
+        lat: 46.323873626714324
+        listed: 2001-09-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001014.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001014.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/01001014
+      match:
+        status: matched
+        gers: 5071a1b4-d695-4709-8598-61ac5a2d4baa
+        tier: C
+        queueScore: null
+        distanceM: 204.43
+        areaM2: 75.5
+        assumptive: true
+        evidence:
+        - '5071a1b4 (204m,75.5m2,14.4x5.2m vs cabin 14x4.4m) accepted assumptive pair with a83a9833 tack shed (213m,25.6m2
+          vs 15x18ft=25.1m2): only 2 buildings in 1km envelope, size pair convergence, NRHP point offset W'
+        - No competing candidate in envelope
+        candidates:
+        - gers: 5071a1b4-d695-4709-8598-61ac5a2d4baa
+          distanceM: 204.43
+          areaM2: 75.5
+          widthM: 14.57
+          depthM: 5.6
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.7443948
+                - 46.323905
+              - - -111.7443972
+                - 46.323952
+              - - -111.7445847
+                - 46.3239474
+              - - -111.7445823
+                - 46.3239004
+              - - -111.7443948
+                - 46.323905
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: a83a9833-2581-4a8c-bf5a-daf5cd3bc71b
+          distanceM: 213.21
+          areaM2: 25.6
+          widthM: 5.97
+          depthM: 6.19
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.744526
+                - 46.323485
+              - - -111.74451
+                - 46.32344
+              - - -111.744448
+                - 46.32345
+              - - -111.744464
+                - 46.323496
+              - - -111.744526
+                - 46.323485
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.76035219048303
+        - 46.31478895402936
+        - -111.73412832904516
+        - 46.332956862515005
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: unpeeled log V-notch, lime/mud chinking, fieldstone/concrete foundation
+        roof: gable double roof sod+cedar shingle, dormer middle room
+        style: 1895 log cabin guard station 46x14.5ft
+        features: 3 rooms, S doors/windows, E window, telephone box, stovepipes; tack shed 15x18ft contributing not modeled
+        quotes:
+        - one-story log building measuring 46 by 14 6 in plan dimension
+        - double-roof design
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001014.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001014.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/01001014
+        cache:
+        - conflation/tierc-t3/cache/01001014-Text.pdf
+        - conflation/tierc-t3/cache/01001014-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/broadwater/models-by-gers/5071a1b4-d695-4709-8598-61ac5a2d4baa.gltf
+        bytes: 44391
+        sha256: ed8f99f31878e921f86b3de719291f72426b4c5770f4b43a8b6c859a74852787
+        iterations: 3
+        eaveHeightM: 2.65
+        totalHeightM: 5.3
+        script: pipeline/manual/01001014.py
+        review: pipeline/manual-review/01001014-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 3.5
+        gaps: *id001
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/01001014-render1.png
+        - pipeline/manual-review/01001014-render2.png
+        - pipeline/manual-review/01001014-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '01001014'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json

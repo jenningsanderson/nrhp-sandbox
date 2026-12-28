@@ -3,9 +3,9 @@ state: montana
 county: Sanders
 countySlug: sanders
 counts:
-  entries: 21
+  entries: 22
   finished: 20
-  held: 1
+  held: 2
   queued: 0
   publishableRefs: 20
 models:
@@ -4971,6 +4971,183 @@ models:
         - pipeline/manual-review/86002777-render1.png
         - pipeline/manual-review/86002777-render2.png
         - pipeline/manual-review/86002777-render3.png
+  unmatched-90000990:
+    gersId: null
+    nrhpRefs:
+    - '90000990'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: nearest 318m addressed 54 Lower East Fork Road.
+      Held unmatched census entry, no model file.'
+    heldRefs:
+    - '90000990'
+    staleHeldReason: null
+    county: Sanders
+    countySlug: sanders
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '90000990'
+        name: Bull River Guard Station
+        category: building
+        address: On banks of Bull R. near confluence with E. Fork Bull R., Kootenai NF
+        city: Noxon
+        county: Sanders
+        state: Montana
+        lon: -115.77768294039997
+        lat: 48.10880171620005
+        listed: 1990-06-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000990.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000990.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000990
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: null
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - Nearest 5f0132fe (318m,61m2, contains 54 Lower East Fork Road) rejected addressed house NW; 7a4a8286 (506m,211m2,38
+          Lower East Fork) rejected. Guard station footprint absent in latest Overture. Held unmatched, no model
+        candidates:
+        - gers: 5f0132fe-5028-4e18-8eec-9d99a1146aa6
+          distanceM: 318.32
+          areaM2: 61.2
+          widthM: 10.9
+          depthM: 10.62
+          height: 3.0267274379730225
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+            confidence: 0.9973999857902527
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -115.7817097
+                - 48.1100095
+              - - -115.7816524
+                - 48.1099545
+              - - -115.781562
+                - 48.1099965
+              - - -115.7816193
+                - 48.1100515
+              - - -115.7817097
+                - 48.1100095
+          nearAddresses:
+          - number: '54'
+            street: Lower East Fork Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -115.78159608799996
+            - 48.10998548300006
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 7a4a8286-fbaa-4883-8b8b-6a26831e9e81
+          distanceM: 505.71
+          areaM2: 211.2
+          widthM: 14.21
+          depthM: 17.06
+          height: 4.0035858154296875
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+            confidence: 0.9860000014305115
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -115.7838036
+                - 48.1107905
+              - - -115.783815
+                - 48.1109017
+              - - -115.7839311
+                - 48.1108964
+              - - -115.7839269
+                - 48.1108554
+              - - -115.7840003
+                - 48.110852
+              - - -115.783989
+                - 48.1107409
+              - - -115.7838114
+                - 48.110749
+              - - -115.7838156
+                - 48.11079
+              - - -115.7838036
+                - 48.1107905
+          nearAddresses:
+          - number: '38'
+            street: Lower East Fork Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -115.78386313099998
+            - 48.110839455000075
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -115.79190535097352
+        - 48.099277552181995
+        - -115.76346515426259
+        - 48.118324649538195
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: log square notch, mortar/split-pole chinking, concrete foundation
+        roof: steep gable wood shingle, shingled gable ends, brick chimney
+        style: 1908 guard station office/dwelling
+        features: shed porches front NE + rear SW, 2/2 windows, barns gone (foundation), outhouse noncontributing
+        quotes:
+        - one and one-half story, log bearing building with a rectangular floor plan with porches
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000990.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000990.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/90000990
+        cache:
+        - conflation/tierc-t3/cache/90000990-Text.pdf
+        - conflation/tierc-t3/cache/90000990-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/90000990-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs OSM footprint/field verification on Bull River floodplain
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCBatchC:
   date: '2026-12-28'
@@ -4980,3 +5157,11 @@ pipelineChurnTierCBatchC:
   expansionM: 1000
   crs: WGS84; metric EPSG:32612
   phase1: conflation/montana-tierc-batchc/phase1.json
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '90000990'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json

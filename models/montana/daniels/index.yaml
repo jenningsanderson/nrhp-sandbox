@@ -3,9 +3,9 @@ state: montana
 county: Daniels
 countySlug: daniels
 counts:
-  entries: 2
+  entries: 3
   finished: 2
-  held: 0
+  held: 1
   queued: 0
   publishableRefs: 2
 models:
@@ -777,3 +777,262 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/97000503.py
+  d9896f9f-1d0f-466f-9b9b-d04f15424dba:
+    gersId: d9896f9f-1d0f-466f-9b9b-d04f15424dba
+    nrhpRefs:
+    - 05000279
+    status: held
+    publishable: false
+    held: true
+    heldReason: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m) gambrel barn;
+      identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit 2/5, sculpted model held
+      from manifest pending footprint redraw/rematch in latest Overture.
+    heldRefs:
+    - 05000279
+    staleHeldReason: null
+    county: Daniels
+    countySlug: daniels
+    alsoInCounties: []
+    modelFile: models-by-gers/d9896f9f-1d0f-466f-9b9b-d04f15424dba.gltf
+    modelPath: models/montana/daniels/models-by-gers/d9896f9f-1d0f-466f-9b9b-d04f15424dba.gltf
+    bytes: 64237
+    sha256: 6e42b61bf46994799403259c3df1bf60fe84f6a833cec1e083eaa86d3ae9c59e
+    web: []
+    metadata:
+      nrhp:
+        ref: 05000279
+        name: LaPierre Barn
+        category: building
+        address: Approx. 3.5 mi. NW of Scobey on Tande Ranch Rd.
+        city: Scobey
+        county: Daniels
+        state: Montana
+        lon: -105.47888403399998
+        lat: 48.84489159640007
+        listed: 2005-04-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000279.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000279.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/05000279
+      match:
+        status: matched
+        gers: d9896f9f-1d0f-466f-9b9b-d04f15424dba
+        tier: C
+        queueScore: 0.0
+        distanceM: 96.6
+        areaM2: 285.0
+        assumptive: true
+        evidence:
+        - 'Candidate d9896f9f ML rectangle 9.3x30.8m/285m2 (97m SW, contains 140 Tande Lane) sculpted for judge: length fits
+          84ft N-S axis but width 9.3m vs 54ft/16.5m, longitudinal ML split/partial; footprint-fit 2/5 <2.5 demoted held'
+        - 6ad7f5c6 (65m, 120m2 diagonal) and 2e2035c2 (101m, 156m2) rejected split/ancillary fragments; place 'LaPierre Barn'
+          45m E of NRHP point has no footprint
+        candidates:
+        - gers: 6ad7f5c6-a6a7-4aaa-84e6-2f5b71a050fb
+          distM: 64.6
+          area: 120.3
+          w: 20.6
+          d: 15.4
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -105.479565
+          - 48.844455
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -105.479546
+                - 48.844504
+              - - -105.479644
+                - 48.844527
+              - - -105.479686
+                - 48.844451
+              - - -105.479423
+                - 48.844389
+              - - -105.479405
+                - 48.844423
+              - - -105.479569
+                - 48.844462
+              - - -105.479546
+                - 48.844504
+        - gers: d9896f9f-1d0f-466f-9b9b-d04f15424dba
+          distM: 96.6
+          area: 285.0
+          w: 9.3
+          d: 30.8
+          h: 3.7405221462249756
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -105.479446
+          - 48.843949
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -105.4795097
+                - 48.8440872
+              - - -105.4795075
+                - 48.8438101
+              - - -105.4793814
+                - 48.8438105
+              - - -105.4793836
+                - 48.8440876
+              - - -105.4795097
+                - 48.8440872
+        - gers: 2e2035c2-b8e7-4cd4-a949-01c023b52154
+          distM: 101.3
+          area: 156.0
+          w: 10.9
+          d: 14.6
+          h: 3.9796974658966064
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -105.480071
+          - 48.844289
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -105.4801424
+                - 48.8442224
+              - - -105.479996
+                - 48.8442241
+              - - -105.4799995
+                - 48.8443547
+              - - -105.4801459
+                - 48.844353
+              - - -105.4801424
+                - 48.8442224
+        - gers: 74106028-de0b-413a-8135-5e8a23c2baaa
+          distM: 149.4
+          area: 31.4
+          w: 7.0
+          d: 7.2
+          h: 10.366727828979492
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -105.478082
+          - 48.843619
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -105.4780394
+                - 48.8436458
+              - - -105.4780947
+                - 48.8436528
+              - - -105.4781051
+                - 48.8436171
+              - - -105.4781284
+                - 48.8436201
+              - - -105.4781349
+                - 48.8435979
+              - - -105.4780563
+                - 48.843588
+              - - -105.4780394
+                - 48.8436458
+        - gers: f0d2a751-d70e-4bd5-9501-21e1544f6b8d
+          distM: 647.7
+          area: 67.6
+          w: 7.2
+          d: 9.5
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -105.486622
+          - 48.847797
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -105.486572
+                - 48.8477551
+              - - -105.4865739
+                - 48.8478399
+              - - -105.4866716
+                - 48.8478389
+              - - -105.4866698
+                - 48.8477542
+              - - -105.486572
+                - 48.8477551
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -105.49260143459534
+        - 48.83583864575724
+        - -105.46517151511556
+        - 48.85394295738118
+        expansionM: 1000
+      evidence:
+        stories: 2.5
+        materials: balloon-frame milled lumber, concrete foundation
+        roof: gambrel wood shingles, E shed/N hip 1916 addition, cross-gabled louvered cupola
+        style: banked gambrel barn 1910/1916
+        features: 54x84ft ridge 30ft, E/W loft dormer doors+ramps, S three bays center gabled extension, N sliding door/passage/transoms,
+          small 4-light windows
+        quotes:
+        - building measures fifty-four feet wide and is eighty-four feet long
+        - rafters soar to the ridge thirty feet above the ground
+        - steeple-like, cross-gabled and louvered cupola
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000279.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000279.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/05000279
+        cache:
+        - conflation/tierc-t5/cache/05000279-Text.pdf
+        - conflation/tierc-t5/cache/05000279-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: held
+        file: models/montana/daniels/models-by-gers/d9896f9f-1d0f-466f-9b9b-d04f15424dba.gltf
+        bytes: 64237
+        sha256: 6e42b61bf46994799403259c3df1bf60fe84f6a833cec1e083eaa86d3ae9c59e
+        iterations: 3
+        eaveHeightM: 3.9
+        totalHeightM: 11.7
+        script: pipeline/manual/05000279.py
+        review: pipeline/manual-review/05000279-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3
+          features: 3.5
+          materials: 3.5
+          footprintFit: 2
+        gaps:
+        - 'HELD footprint-fit 2/5: thin split polygon cannot contain 54ft width + E/N additions'
+        - Ramps/addition volumes omitted on narrow polygon
+      provenance:
+        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t5/phase1.json
+        phase1b: conflation/tierc-t5/phase1b.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/05000279-render1.png
+        - pipeline/manual-review/05000279-render2.png
+        - pipeline/manual-review/05000279-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCT5:
+  date: '2026-12-28'
+  refs:
+  - 05000279
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612/32613 by lon
+  phase1: conflation/tierc-t5/phase1.json
+  phase1b: conflation/tierc-t5/phase1b.json
