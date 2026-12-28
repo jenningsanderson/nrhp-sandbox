@@ -71,26 +71,49 @@ Parquet lives on S3, not git (34 MB rewritten per publish; national ~1 GB).
 Git keeps county indexes, model files, builder, connector, schema, and
 `models/parquet-release.json` (url/version/sha256 of current release).
 
-Bucket: s3://yetigeolabs-nrhp-usw2 (us-west-2), files at the bucket root.
-Public URL: https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet
-Everything in the bucket is public, including held rows in the parquet.
-
-The bucket, its policy and CORS are managed by CloudFormation in
-jenningsanderson/yetigeolabs, infra/nrhp/. Change them there, not with
-`aws s3api put-bucket-*`. Don't publish to yetigeolabs-usw2: that is the
-private Photostore bucket.
+Bucket: s3://yetigeolabs-usw2/nrhp/ (us-west-2, Jennings, exists 2026-12-28).
+Defaults in publish_s3.py/connector: bucket yetigeolabs-usw2, prefix nrhp,
+public URL https://yetigeolabs-usw2.s3.us-west-2.amazonaws.com/nrhp/latest.parquet
+NOTE 2026-12-28: public HEAD on nrhp/latest.parquet and nrhp/nrhp_buildings.parquet
+returned 403 — file present per Jennings but not public-readable yet. Enable:
+  aws s3api put-bucket-cors --bucket yetigeolabs-usw2 --cors-configuration file://pipeline/s3-cors.json
+  # disable Block Public Access for policy, then:
+  aws s3api put-bucket-policy --bucket yetigeolabs-usw2 --policy file://pipeline/s3-bucket-policy.json
+  aws s3api put-bucket-versioning --bucket yetigeolabs-usw2 --versioning-configuration Status=Enabled
 
 Publish (dry-run default):
-  aws sso login  # bucket and region are defaulted
+  export AWS_PROFILE=... AWS_REGION=us-west-2  # bucket/prefix defaulted
   python3 pipeline/build_geoparquet.py
   python3 pipeline/publish_s3.py            # dry-run: keys, version, sha256
   python3 pipeline/publish_s3.py --execute  # upload + verify 206/PAR1, writes models/parquet-release.json
   git add models/parquet-release.json && git commit && git push
 
-Keys: v<date>-<sha8>.parquet (immutable, 1y cache),
-latest.parquet + latest.json (5m cache). The connector defaults to
-latest.parquet; pin a versioned URL from parquet-release.json if needed.
+Keys: nrhp/v<date>-<sha8>.parquet (immutable, 1y cache),
+nrhp/latest.parquet + latest.json (5m cache). Map connector
+reads latest.json or pins versioned URL from parquet-release.json.
 
-CloudFront: planned at https://nrhp.yetigeolabs.com, waiting on AWS account
-verification. Once it is on, set NRHP_PUBLIC_BASE=https://nrhp.yetigeolabs.com
-before publishing, and change the connector's default URL.
+CloudFront (optional, recommended at scale): origin = bucket (OAC or public),
+cache policy respect origin Cache-Control, forward Range header, compress OFF
+(parquet already ZSTD; Range + gzip breaks offsets), CORS response headers
+policy mirroring s3-cors.json. Set NRHP_PUBLIC_BASE=https://<dist>.cloudfront.net
+before publish so latest.json/release URLs use CDN.
+
+
+## Published parquet = hand-built models only (Jennings 2026-12-28)
+`nrhp_buildings.parquet` / S3 `latest.parquet` includes ONLY entries with
+`status=finished`, `publishable=true`, `manual=true` (bespoke sculpted).
+Held, queued, and unmatched records are excluded from the published file;
+they remain in county `index.yaml`. For local inspection of everything,
+`python3 pipeline/build_geoparquet.py --include-unpublished` writes a
+separate `models/nrhp_buildings_unpublished.parquet` — never publish that.
+
+## Automatic build + S3 publish on models/** changes
+Workflow file prepared at `pipeline/workflows/publish-parquet-s3.yaml`.
+Muse's GitHub App lacks Workflows permission, so Jennings lands it:
+copy to `.github/workflows/publish-parquet-s3.yaml`, commit, push.
+It triggers on push to main with paths `models/**` (plus pipeline builder
+paths and manual dispatch), builds the manual-only parquet, and runs
+`publish_s3.py --execute` using AWS OIDC role assumption
+(`secrets.AWS_ROLE_ARN`, region us-west-2, bucket yetigeolabs-nrhp-usw2).
+No long-lived AWS keys. The existing publish-s3 workflow (site+manifests)
+remains separate; this one owns the parquet.
