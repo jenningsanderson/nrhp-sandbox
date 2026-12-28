@@ -3,11 +3,11 @@ state: montana
 county: Chouteau
 countySlug: chouteau
 counts:
-  entries: 11
-  finished: 10
+  entries: 13
+  finished: 12
   held: 1
   queued: 0
-  publishableRefs: 10
+  publishableRefs: 12
 models:
   1d9b595b-14aa-4aee-9adf-07f16705437a:
     gersId: 1d9b595b-14aa-4aee-9adf-07f16705437a
@@ -3542,6 +3542,720 @@ models:
         - pipeline/manual-review/80002410-render1.png
         - pipeline/manual-review/80002410-render2.png
         - pipeline/manual-review/80002410-render3.png
+  0e8a2d76-b328-45ff-8aa0-5c389cf099c1:
+    gersId: 0e8a2d76-b328-45ff-8aa0-5c389cf099c1
+    nrhpRefs:
+    - '80002404'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Chouteau
+    countySlug: chouteau
+    alsoInCounties: []
+    modelFile: models-by-gers/0e8a2d76-b328-45ff-8aa0-5c389cf099c1.gltf
+    modelPath: models/montana/chouteau/models-by-gers/0e8a2d76-b328-45ff-8aa0-5c389cf099c1.gltf
+    bytes: 163551
+    sha256: 1b88924bf817b7f6935610a2af7e60583f4da03eebbc6d6a13ea660911606701
+    web:
+    - ref: '80002404'
+      name: Chouteau County Courthouse
+      city: Fort Benton
+      county: Chouteau
+      address: 1308 Franklin St.
+      lon: -110.671618
+      lat: 47.817644
+      gers: 0e8a2d76-b328-45ff-8aa0-5c389cf099c1
+      manual: true
+      assumptive: true
+      eave: 9.4
+      total: 19.0
+      bytes: 163551
+      path: models/montana/chouteau/models-by-gers/0e8a2d76-b328-45ff-8aa0-5c389cf099c1.gltf
+      iterations: 3
+      gaps: &id004
+      - Polygon merges 62x88ft main + rear addition; roof slab longer than main block
+      - Tower dome pyramidal approximation, 1884 pediment not lettered
+      - Colours from B/W photos + brick text
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002404.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002404.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002404
+    metadata:
+      nrhp:
+        ref: '80002404'
+        name: Chouteau County Courthouse
+        category: building
+        address: 1308 Franklin St.
+        city: Fort Benton
+        county: Chouteau
+        state: Montana
+        lon: -110.66547902199994
+        lat: 47.81754162400006
+        listed: 1980-09-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002404.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002404.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002404
+      match:
+        status: matched
+        gers: 0e8a2d76-b328-45ff-8aa0-5c389cf099c1
+        tier: C
+        queueScore: 6.7
+        distanceM: 441.1
+        areaM2: 695.5
+        assumptive: true
+        evidence:
+        - Nearest Front St candidates 117-157m (River Market 2d0b854f, Chamber a1dcaef5 claimed Engine House, Capital Theatre,
+          Governor's Keep) rejected named other buildings; NRHP point offset ~440m E of 1308 Franklin St
+        - 'Reassigned named 0e8a2d76 ''Chouteau County Courthouse'' (441m, 695.5m2, rotated grid polygon main+rear addition
+          merged); places Chouteau County Clerk of Court + MSU Extension at 1308 Franklin St at building. Assumptive: polygon
+          merges main+addition, tower/bay positions inferred'
+        candidates:
+        - gers: e9e19283-5261-4c36-9991-c8492fdaa2e8
+          distM: 117.0
+          area: 4.1
+          w: 2.8
+          d: 2.7
+          h: 2.4384
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -110.667048
+          - 47.817409
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.6670608
+                - 47.8174139
+              - - -110.6670669
+                - 47.8174059
+              - - -110.6670414
+                - 47.8173973
+              - - -110.6670296
+                - 47.8174128
+              - - -110.6670551
+                - 47.8174215
+              - - -110.6670608
+                - 47.8174139
+        - gers: 2d0b854f-4cfa-4db3-a8bf-e0ad08775a2a
+          distM: 125.4
+          area: 843.0
+          w: 45.3
+          d: 37.7
+          h: 5.013975620269775
+          floors: null
+          name: River Market
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -110.667145
+          - 47.818158
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.6669433
+                - 47.8182162
+              - - -110.6669506
+                - 47.8182094
+              - - -110.6671907
+                - 47.8183262
+              - - -110.6672644
+                - 47.8182579
+              - - -110.6672932
+                - 47.8182312
+              - - -110.6673297
+                - 47.818249
+              - - -110.667426
+                - 47.8181597
+              - - -110.6674525
+                - 47.8181351
+              - - -110.6673488
+                - 47.8180847
+              - - -110.6673222
+                - 47.8181093
+              - - -110.6671997
+                - 47.8180497
+              - - -110.6670701
+                - 47.8179867
+              - - -110.6668714
+                - 47.8181709
+              - - -110.6668642
+                - 47.8181775
+              - - -110.6668569
+                - 47.8181843
+              - - -110.6668466
+                - 47.8181939
+              - - -110.6669258
+                - 47.8182324
+              - - -110.666936
+                - 47.818223
+              - - -110.6669433
+                - 47.8182162
+        - gers: a1dcaef5-8ae3-480e-bd4e-98c1930a1e45
+          distM: 129.6
+          area: 152.5
+          w: 17.6
+          d: 19.7
+          h: 3.373211622238159
+          floors: 2
+          name: Fort Benton Chamber Of Commerce
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -110.667292
+          - 47.817261
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.6673324
+                - 47.8172867
+              - - -110.6673381
+                - 47.8172813
+              - - -110.6673519
+                - 47.8172691
+              - - -110.6673992
+                - 47.8172266
+              - - -110.6674073
+                - 47.8172193
+              - - -110.6674099
+                - 47.8172169
+              - - -110.6674089
+                - 47.8172164
+              - - -110.6674007
+                - 47.8172123
+              - - -110.6673653
+                - 47.8171946
+              - - -110.6673208
+                - 47.8171722
+              - - -110.6673101
+                - 47.8171819
+              - - -110.6672918
+                - 47.8171983
+              - - -110.6672628
+                - 47.8172244
+              - - -110.6672355
+                - 47.817249
+              - - -110.6672237
+                - 47.8172596
+              - - -110.6671989
+                - 47.817282
+              - - -110.667174
+                - 47.8173044
+              - - -110.6672432
+                - 47.8173391
+              - - -110.6672631
+                - 47.817349
+              - - -110.6672725
+                - 47.8173406
+              - - -110.6672869
+                - 47.8173276
+              - - -110.6673128
+                - 47.8173042
+              - - -110.6673324
+                - 47.8172867
+        - gers: dbfafaf1-c5ef-4e10-ac5c-7af075f99601
+          distM: 132.6
+          area: 346.3
+          w: 32.9
+          d: 28.1
+          h: null
+          floors: null
+          name: Capital Theatre
+          src:
+          - OpenStreetMap
+          centroid:
+          - -110.667392
+          - 47.817977
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.6672297
+                - 47.8178386
+              - - -110.6671733
+                - 47.8178909
+              - - -110.6673298
+                - 47.8179669
+              - - -110.6673199
+                - 47.8179761
+              - - -110.6672821
+                - 47.8180112
+              - - -110.6674478
+                - 47.8180917
+              - - -110.6674955
+                - 47.8180475
+              - - -110.6675555
+                - 47.8180767
+              - - -110.6676119
+                - 47.8180244
+              - - -110.6674584
+                - 47.8179498
+              - - -110.6672297
+                - 47.8178386
+        - gers: 2e810aa2-5723-48dc-8ea9-7a26627f9ff3
+          distM: 135.1
+          area: 85.3
+          w: 19.5
+          d: 15.6
+          h: 3.6576
+          floors: 1
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -110.66736
+          - 47.81788
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.6672614
+                - 47.8178092
+              - - -110.6672402
+                - 47.8178289
+              - - -110.6672297
+                - 47.8178386
+              - - -110.6674584
+                - 47.8179498
+              - - -110.6674901
+                - 47.8179204
+              - - -110.6672614
+                - 47.8178092
+        - gers: 0e8a2d76-b328-45ff-8aa0-5c389cf099c1
+          distM: 441.1
+          area: 695.5
+          w: 38.0
+          d: 36.1
+          h: 9.185576438903809
+          floors: 3
+          name: Chouteau County Courthouse
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -110.671618
+          - 47.817644
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.6714321
+                - 47.8175151
+              - - -110.6714142
+                - 47.8175065
+              - - -110.6714076
+                - 47.8175127
+              - - -110.6713964
+                - 47.8175231
+              - - -110.671386
+                - 47.8175328
+              - - -110.6713716
+                - 47.8175463
+              - - -110.6713893
+                - 47.8175548
+              - - -110.6713786
+                - 47.8175648
+              - - -110.6713885
+                - 47.8175695
+              - - -110.6713814
+                - 47.8175762
+              - - -110.6713913
+                - 47.817581
+              - - -110.6713745
+                - 47.8175967
+              - - -110.6714143
+                - 47.8176159
+              - - -110.6713972
+                - 47.8176319
+              - - -110.6716067
+                - 47.8177331
+              - - -110.6715834
+                - 47.817755
+              - - -110.6716782
+                - 47.8178008
+              - - -110.6716855
+                - 47.817794
+              - - -110.6717324
+                - 47.8178167
+              - - -110.6718779
+                - 47.8176808
+              - - -110.671781
+                - 47.817634
+              - - -110.6717965
+                - 47.8176196
+              - - -110.6717511
+                - 47.8175977
+              - - -110.6715425
+                - 47.8174969
+              - - -110.6715277
+                - 47.8175107
+              - - -110.6714878
+                - 47.8174915
+              - - -110.6714699
+                - 47.8175081
+              - - -110.6714599
+                - 47.8175033
+              - - -110.6714527
+                - 47.8175101
+              - - -110.6714427
+                - 47.8175052
+              - - -110.6714321
+                - 47.8175151
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -110.67889287899425
+        - 47.808504604798266
+        - -110.65206054945277
+        - 47.82657709898788
+        expansionM: 1000
+      evidence:
+        stories: 2.5
+        materials: soft local brick, cut granite trim, daylight basement
+        roof: modified hip flat top, painted metal tower dome
+        style: Queen Anne 1883-84
+        features: 62x88ft, square clock tower left front (no clock), 3 gabled bays front+sides, straight lintels 1st/arched
+          2nd, 2-story rear addition hip roof no rear openings
+        quotes:
+        - two-and-one-half story rectangular building of soft local brick with cut granite stone trim
+        - large square tower on the left front corner with three large gabled bays on front and the two sides
+        - building is 62 feet by 88 feet
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002404.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002404.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/80002404
+        cache:
+        - conflation/tierc-t5/cache/80002404-Text.pdf
+        - conflation/tierc-t5/cache/80002404-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/chouteau/models-by-gers/0e8a2d76-b328-45ff-8aa0-5c389cf099c1.gltf
+        bytes: 163551
+        sha256: 1b88924bf817b7f6935610a2af7e60583f4da03eebbc6d6a13ea660911606701
+        iterations: 3
+        eaveHeightM: 9.4
+        totalHeightM: 19.0
+        script: pipeline/manual/80002404.py
+        review: pipeline/manual-review/80002404-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id004
+      provenance:
+        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t5/phase1.json
+        phase1b: conflation/tierc-t5/phase1b.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/80002404-render1.png
+        - pipeline/manual-review/80002404-render2.png
+        - pipeline/manual-review/80002404-render3.png
+  f79c2b2b-2712-4c88-a49f-5f8f616fd04a:
+    gersId: f79c2b2b-2712-4c88-a49f-5f8f616fd04a
+    nrhpRefs:
+    - 08001383
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Chouteau
+    countySlug: chouteau
+    alsoInCounties: []
+    modelFile: models-by-gers/f79c2b2b-2712-4c88-a49f-5f8f616fd04a.gltf
+    modelPath: models/montana/chouteau/models-by-gers/f79c2b2b-2712-4c88-a49f-5f8f616fd04a.gltf
+    bytes: 47047
+    sha256: d257066fd0338ad9b4ac100e6efe9075c7e609a105633b58a04061b154d4d377
+    web:
+    - ref: 08001383
+      name: Eagle Butte School
+      city: Fort Benton
+      county: Chouteau
+      address: Eagle Butte School Rd., 23 mi. off MT 80
+      lon: -110.16993
+      lat: 47.88573
+      gers: f79c2b2b-2712-4c88-a49f-5f8f616fd04a
+      manual: true
+      assumptive: true
+      eave: 3.35
+      total: 5.55
+      bytes: 47047
+      path: models/montana/chouteau/models-by-gers/f79c2b2b-2712-4c88-a49f-5f8f616fd04a.gltf
+      iterations: 3
+      gaps: &id005
+      - Footprint oversize vs 52x20ft text
+      - Windows plywood-covered in photos, modeled as sash per text
+      - Cistern structure not modeled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001383.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001383.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001383
+    metadata:
+      nrhp:
+        ref: 08001383
+        name: Eagle Butte School
+        category: building
+        address: Eagle Butte School Rd., 23 mi. off MT 80
+        city: Fort Benton
+        county: Chouteau
+        state: Montana
+        lon: -110.17073566499994
+        lat: 47.887646077000056
+        listed: 2009-01-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001383.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001383.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/08001383
+      match:
+        status: matched
+        gers: f79c2b2b-2712-4c88-a49f-5f8f616fd04a
+        tier: C
+        queueScore: null
+        distanceM: 211.9
+        areaM2: 131.1
+        assumptive: true
+        evidence:
+        - Named f79c2b2b 'Eagle Butte School' (212m S of NRHP point, contains 3536 Eagle Butte School Road) accepted; only
+          building within 1km except far N/NE clusters >1km
+        - Polygon 7.8x17.8m/131m2 vs text 6.1x15.85m/97m2 oversize ~35% area, labelled; identity name+address exact, footprint-fit
+          3/5
+        candidates:
+        - gers: f79c2b2b-2712-4c88-a49f-5f8f616fd04a
+          distM: 211.9
+          area: 131.1
+          w: 7.8
+          d: 17.8
+          h: null
+          floors: null
+          name: Eagle Butte School
+          src:
+          - OpenStreetMap
+          centroid:
+          - -110.16993
+          - 47.88573
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.1698819
+                - 47.8858097
+              - - -110.1699811
+                - 47.8858088
+              - - -110.1699779
+                - 47.8856498
+              - - -110.1698787
+                - 47.8856507
+              - - -110.1698819
+                - 47.8858097
+        - gers: 6d2643cb-0f8f-44de-a4c7-e70c728d10d5
+          distM: 1007.2
+          area: 40.8
+          w: 7.3
+          d: 7.3
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -110.17046
+          - 47.896739
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.1704902
+                - 47.8967128
+              - - -110.1704666
+                - 47.8967061
+              - - -110.1704412
+                - 47.8967083
+              - - -110.1704209
+                - 47.8967186
+              - - -110.1704109
+                - 47.8967344
+              - - -110.1704142
+                - 47.8967514
+              - - -110.1704296
+                - 47.8967651
+              - - -110.1704532
+                - 47.8967717
+              - - -110.1704786
+                - 47.8967696
+              - - -110.1704989
+                - 47.8967592
+              - - -110.1705088
+                - 47.8967434
+              - - -110.1705056
+                - 47.8967264
+              - - -110.1704902
+                - 47.8967128
+        - gers: 0db103eb-f5ff-4cb0-8257-7cac7e36107c
+          distM: 1009.7
+          area: 42.7
+          w: 7.5
+          d: 7.4
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -110.170569
+          - 47.896763
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.1706083
+                - 47.8967418
+              - - -110.1705873
+                - 47.8967313
+              - - -110.1705613
+                - 47.8967292
+              - - -110.1705373
+                - 47.8967361
+              - - -110.1705216
+                - 47.8967502
+              - - -110.1705185
+                - 47.8967676
+              - - -110.1705288
+                - 47.8967837
+              - - -110.1705498
+                - 47.8967942
+              - - -110.1705757
+                - 47.8967963
+              - - -110.1705998
+                - 47.8967894
+              - - -110.1706155
+                - 47.8967753
+              - - -110.1706186
+                - 47.8967579
+              - - -110.1706083
+                - 47.8967418
+        - gers: 8297b900-6b5c-4650-a568-789a9fe80462
+          distM: 1122.9
+          area: 45.9
+          w: 4.4
+          d: 10.8
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -110.158942
+          - 47.893977
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.158914
+                - 47.893928
+              - - -110.158914
+                - 47.894025
+              - - -110.158971
+                - 47.894025
+              - - -110.158971
+                - 47.893928
+              - - -110.158914
+                - 47.893928
+        - gers: 984f09c3-9cab-46c6-ac25-777789df361f
+          distM: 1126.1
+          area: 38.1
+          w: 7.7
+          d: 5.1
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -110.159059
+          - 47.894111
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.159008
+                - 47.894134
+              - - -110.15911
+                - 47.894134
+              - - -110.15911
+                - 47.894089
+              - - -110.159008
+                - 47.894089
+              - - -110.159008
+                - 47.894134
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -110.18425217900013
+        - 47.87855230115135
+        - -110.15721451948573
+        - 47.89673834112986
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: wood frame narrow clapboard, stone/cobblestone foundation
+        roof: front-gabled asphalt shingles two sections teacherage lower, exposed rafters brackets
+        style: Craftsman rural school 1915 Plan C1
+        features: 52x20ft N-S, north entry flanked 1/1, sign Eagle Butte Dist 14, west ribbon 4x 6/6, south pair 2/2, east
+          teacherage door, flagpole north ridge, cistern structure not modeled
+        quotes:
+        - wood-frame, single-story rectangular schoolhouse with an attached teacherage
+        - measures 52 feet long by 20 feet wide
+        - west elevation of the schoolhouse has a ribbon of four window openings
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001383.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001383.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/08001383
+        cache:
+        - conflation/tierc-t5/cache/08001383-Text.pdf
+        - conflation/tierc-t5/cache/08001383-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/chouteau/models-by-gers/f79c2b2b-2712-4c88-a49f-5f8f616fd04a.gltf
+        bytes: 47047
+        sha256: d257066fd0338ad9b4ac100e6efe9075c7e609a105633b58a04061b154d4d377
+        iterations: 3
+        eaveHeightM: 3.35
+        totalHeightM: 5.55
+        script: pipeline/manual/08001383.py
+        review: pipeline/manual-review/08001383-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 4
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id005
+      provenance:
+        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t5/phase1.json
+        phase1b: conflation/tierc-t5/phase1b.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/08001383-render1.png
+        - pipeline/manual-review/08001383-render2.png
+        - pipeline/manual-review/08001383-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurnRosebudChouteau:
   date: '2026-12-28'
@@ -3549,3 +4263,12 @@ pipelineChurnRosebudChouteau:
   expansionM: 1000
   crs: WGS84; metric EPSG:32612
   phase1: conflation/rosebud-chouteau-churn/phase1.json
+pipelineChurnTierCT5:
+  date: '2026-12-28'
+  refs:
+  - '80002404'
+  - 08001383
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612/32613 by lon
+  phase1: conflation/tierc-t5/phase1.json
+  phase1b: conflation/tierc-t5/phase1b.json

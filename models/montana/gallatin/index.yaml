@@ -3,11 +3,11 @@ state: montana
 county: Gallatin
 countySlug: gallatin
 counts:
-  entries: 75
-  finished: 73
-  held: 2
+  entries: 87
+  finished: 80
+  held: 7
   queued: 0
-  publishableRefs: 73
+  publishableRefs: 80
 models:
   0450c0e1-d7c0-448c-9ee0-7b9dd719fada:
     gersId: 0450c0e1-d7c0-448c-9ee0-7b9dd719fada
@@ -22756,6 +22756,3702 @@ models:
         - pipeline/manual-review/82003168-render1.png
         - pipeline/manual-review/82003168-render2.png
         - pipeline/manual-review/82003168-render3.png
+  456c7b5a-4c07-460f-8112-227f54caeade:
+    gersId: 456c7b5a-4c07-460f-8112-227f54caeade
+    nrhpRefs:
+    - '83001063'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/456c7b5a-4c07-460f-8112-227f54caeade.gltf
+    modelPath: models/montana/gallatin/models-by-gers/456c7b5a-4c07-460f-8112-227f54caeade.gltf
+    bytes: 59653
+    sha256: 03ccd98a59875c0eb4ce6b088ad277f6579c32d9f237b6856becf6f3e6927f87
+    web:
+    - ref: '83001063'
+      name: Bozeman National Fish Hatchery
+      city: Bozeman
+      county: Gallatin
+      address: 4050 Bridger Canyon Rd.
+      lon: -110.97881700085014
+      lat: 45.70571096491636
+      gers: 456c7b5a-4c07-460f-8112-227f54caeade
+      manual: true
+      assumptive: true
+      eave: 5.5
+      total: 8.35
+      bytes: 59653
+      path: models/montana/gallatin/models-by-gers/456c7b5a-4c07-460f-8112-227f54caeade.gltf
+      iterations: 3
+      gaps: &id021
+      - Assumptive reassignment 786m N of queue point; verify superintendent house identity in field/OSM
+      - Bath cottage contributing building not modeled (no defensible separate footprint)
+      - Veranda U-wrap simplified to E porch; colours from B/W photos
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001063.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001063.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001063
+    metadata:
+      nrhp:
+        ref: '83001063'
+        name: Bozeman National Fish Hatchery
+        category: building
+        address: 4050 Bridger Canyon Rd.
+        city: Bozeman
+        county: Gallatin
+        state: Montana
+        lon: -110.97894264699994
+        lat: 45.69859173100008
+        listed: 1983-01-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001063.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001063.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83001063
+      match:
+        status: matched
+        gers: 456c7b5a-4c07-460f-8112-227f54caeade
+        tier: C
+        queueScore: null
+        distanceM: 786.4
+        areaM2: 150.7
+        assumptive: true
+        evidence:
+        - No building within 555m of queue point; hatchery cluster 600-950m N. Nearest 858b52a6 (324.5m2, contains 9850 Fish
+          Hatchery Rd) and c13811f9 (390.3m2, 9900 Fish Hatchery Rd) rejected oversize hatchery buildings
+        - 'Reassigned 456c7b5a (786m, 150.7m2 17.2x9.4 E-W, h7.1, contains 4054 Bridger Canyon Rd vs nomination 4050): E-W
+          extent = rear 12x20 addition + 24x30 main + E veranda merged, height 2-story. Assumptive'
+        - '1f18e689 (70.6m2) and fa01a93c (66.7m2, h4.6) house-size rejected: no address, S of complex, height too low/no
+          height for 2-story house; 18a151ae (205m2, 4056 Bridger Canyon, MOSS place) rejected oversize long bar'
+        candidates:
+        - gers: 858b52a6-e10e-4266-a181-1be13fc1368a
+          distanceM: 555.5
+          areaM2: 324.5
+          widthM: 27.9
+          depthM: 17.0
+          height: 6.2
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w968652848@1
+            update_time: '2021-07-30T03:43:05.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.981474
+                - 45.703422
+              - - -110.981444
+                - 45.703311
+              - - -110.981116
+                - 45.703354
+              - - -110.981146
+                - 45.703464
+              - - -110.981474
+                - 45.703422
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '9850'
+            street: Fish Hatchery Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 19f13ae8-9d2d-4cb1-af00-82b25f1d3e8a
+          distanceM: 584.9
+          areaM2: 191.1
+          widthM: 16.1
+          depthM: 17.7
+          height: 4.2
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w968652847@1
+            update_time: '2021-07-30T03:43:05.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.981141
+                - 45.703736
+              - - -110.981139
+                - 45.703665
+              - - -110.980934
+                - 45.703668
+              - - -110.980939
+                - 45.703824
+              - - -110.981027
+                - 45.703823
+              - - -110.981025
+                - 45.703738
+              - - -110.981141
+                - 45.703736
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 1f18e689-c4d7-4f7e-a6f1-eddee5b502d8
+          distanceM: 598.0
+          areaM2: 70.6
+          widthM: 10.2
+          depthM: 7.3
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w968652846@1
+            update_time: '2021-07-30T03:43:05.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9789986
+                - 45.703974
+              - - -110.9788706
+                - 45.703977
+              - - -110.9788726
+                - 45.70404
+              - - -110.9790016
+                - 45.704038
+              - - -110.9789986
+                - 45.703974
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: c13811f9-3f09-4223-91b3-c5d9a5d138f9
+          distanceM: 604.5
+          areaM2: 390.3
+          widthM: 29.7
+          depthM: 21.1
+          height: 6.1
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w968652845@1
+            update_time: '2021-07-30T03:43:05.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.980213
+                - 45.704157
+              - - -110.980212
+                - 45.703968
+              - - -110.980134
+                - 45.703968
+              - - -110.980134
+                - 45.704057
+              - - -110.979831
+                - 45.704058
+              - - -110.979832
+                - 45.704158
+              - - -110.980213
+                - 45.704157
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '9900'
+            street: Fish Hatchery Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 0b480cff-cdbf-46b7-8439-0ba94b25263e
+          distanceM: 668.5
+          areaM2: 434.4
+          widthM: 38.6
+          depthM: 21.1
+          height: 2.831342935562134
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w968652852@1
+            update_time: '2021-07-30T03:43:05.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.984486
+                - 45.703351
+              - - -110.984031
+                - 45.703439
+              - - -110.984072
+                - 45.703541
+              - - -110.984527
+                - 45.703454
+              - - -110.984486
+                - 45.703351
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 456c7b5a-4c07-460f-8112-227f54caeade
+          distanceM: 786.4
+          areaM2: 150.7
+          widthM: 17.2
+          depthM: 9.4
+          height: 7.1
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w968652843@1
+            update_time: '2021-08-09T00:08:26.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9787073
+                - 45.7057495
+              - - -110.9789244
+                - 45.7057525
+              - - -110.9789287
+                - 45.705674
+              - - -110.9787102
+                - 45.7056681
+              - - -110.9787073
+                - 45.7057495
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '4054'
+            street: Bridger Canyon Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -110.99178890269468
+        - 45.68958781454227
+        - -110.96609226949964
+        - 45.707594190558055
+        expansionM: 1000
+        candidateSource: '83001063'
+      evidence:
+        stories: 2
+        materials: wood frame, shiplap 1st story, patterned shingles above, wood shingle roof
+        roof: gable apex N/S, E hip dormer 2 DH, W shed dormers, rear W smaller gable
+        style: Queen Anne Shingle ca.1896
+        features: U-veranda E lathed posts, N/S tall DH 2x2/story, circular attic windows N/S, brick chimney; bath cottage
+          10x12 N/rear not modeled
+        quotes:
+        - two story, basically rectangular building, approximately 24 x 30 feet, with a U-shaped veranda to the east
+        - small circular window is beneath the peak on the north and south ends
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001063.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001063.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/83001063
+        cache:
+        - conflation/tierc-t2/cache/83001063-Text.pdf
+        - conflation/tierc-t2/cache/83001063-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/456c7b5a-4c07-460f-8112-227f54caeade.gltf
+        bytes: 59653
+        sha256: 03ccd98a59875c0eb4ce6b088ad277f6579c32d9f237b6856becf6f3e6927f87
+        iterations: 3
+        eaveHeightM: 5.5
+        totalHeightM: 8.35
+        script: pipeline/manual/83001063.py
+        review: pipeline/manual-review/83001063-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id021
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/83001063-render1.png
+        - pipeline/manual-review/83001063-render2.png
+        - pipeline/manual-review/83001063-render3.png
+  eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca:
+    gersId: eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca
+    nrhpRefs:
+    - '87002321'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca.gltf
+    modelPath: models/montana/gallatin/models-by-gers/eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca.gltf
+    bytes: 65395
+    sha256: 6980fd3a45b607f07d323a5eda0ab41b82dc4dacf98a1d6cb98ee0ef9c9a1566
+    web:
+    - ref: '87002321'
+      name: Johnson House
+      city: Bozeman
+      county: Gallatin
+      address: 506 N. Bozeman
+      lon: -111.0341106509595
+      lat: 45.68423545465014
+      gers: eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca
+      manual: true
+      assumptive: false
+      eave: 5.8
+      total: 8.5
+      bytes: 65395
+      path: models/montana/gallatin/models-by-gers/eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca.gltf
+      iterations: 3
+      gaps: &id022
+      - L-plan ell filled in Overture square footprint; porch/trigable read approximated
+      - Greenhouse addition S (1987, under construction) not modeled
+      - 'Colours: blue roof from text, brick from photo/text'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002321.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002321.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002321
+    metadata:
+      nrhp:
+        ref: '87002321'
+        name: Johnson House
+        category: building
+        address: 506 N. Bozeman
+        city: Bozeman
+        county: Gallatin
+        state: Montana
+        lon: -111.26506121099999
+        lat: 45.683884429000045
+        listed: 1988-01-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002321.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002321.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87002321
+      match:
+        status: matched
+        gers: eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca
+        tier: C
+        queueScore: null
+        distanceM: 221.0
+        areaM2: 135.9
+        assumptive: false
+        evidence:
+        - Queue point 18.1km W of nomination UTM 12/497420/5058750 (Churchill/Anderson Rd candidates rejected, wrong site)
+        - 'Corrected +1km envelope at nomination UTM: eb99ee1f CONTAINS exact 506 North Bozeman Avenue address point, 135.9m2;
+          square footprint = L-plan+porch+rear addition merged. Identity not assumptive'
+        candidates:
+        - gers: 36955a5c-d283-4d14-8599-6648e97cda38
+          distanceM: 9.3
+          areaM2: 233.4
+          widthM: 18.0
+          depthM: 15.4
+          height: 4.497655868530273
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w737477913@1
+            update_time: '2019-10-22T05:56:43.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0332446
+                - 45.6824421
+              - - -111.0334731
+                - 45.6824456
+              - - -111.0334755
+                - 45.6823663
+              - - -111.0334051
+                - 45.6823652
+              - - -111.0334068
+                - 45.6823092
+              - - -111.0332487
+                - 45.6823069
+              - - -111.0332446
+                - 45.6824421
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: a54c72ad-7f30-4b35-91e7-d1524b58c960
+          distanceM: 10.8
+          areaM2: 159.6
+          widthM: 15.9
+          depthM: 11.0
+          height: 4.4
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w737477903@1
+            update_time: '2019-10-22T05:56:43.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0334553
+                - 45.6821853
+              - - -111.0332526
+                - 45.6821864
+              - - -111.0332533
+                - 45.6822515
+              - - -111.0332955
+                - 45.6822513
+              - - -111.0332958
+                - 45.682284
+              - - -111.0334564
+                - 45.6822831
+              - - -111.0334553
+                - 45.6821853
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: a98bf024-1855-42ee-8d15-d560c3c7bde9
+          distanceM: 17.0
+          areaM2: 173.8
+          widthM: 16.6
+          depthM: 12.2
+          height: 6.5
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w737477905@1
+            update_time: '2019-10-22T05:56:43.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0329898
+                - 45.6820696
+              - - -111.0328499
+                - 45.6820699
+              - - -111.0328501
+                - 45.682113
+              - - -111.0327775
+                - 45.6821131
+              - - -111.0327778
+                - 45.6821793
+              - - -111.0329903
+                - 45.6821789
+              - - -111.0329898
+                - 45.6820696
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 52b49370-a98b-4989-8008-9535fe223799
+          distanceM: 21.6
+          areaM2: 158.6
+          widthM: 18.0
+          depthM: 9.5
+          height: 4.6
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w737477902@1
+            update_time: '2019-10-22T05:56:43.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0335277
+                - 45.6820655
+              - - -111.0332998
+                - 45.6820606
+              - - -111.0332963
+                - 45.682141
+              - - -111.0335242
+                - 45.6821458
+              - - -111.0335277
+                - 45.6820655
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 13d8c758-7148-4f46-9718-d9764eb147a9
+          distanceM: 24.1
+          areaM2: 149.2
+          widthM: 9.9
+          depthM: 15.3
+          height: 7.2
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w737477904@1
+            update_time: '2019-10-22T05:56:43.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.032821
+                - 45.6822663
+              - - -111.0326953
+                - 45.6822656
+              - - -111.0326937
+                - 45.6824028
+              - - -111.0328194
+                - 45.6824035
+              - - -111.032821
+                - 45.6822663
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca
+          distanceM: 221.0
+          areaM2: 135.9
+          widthM: 12.0
+          depthM: 12.2
+          height: 3.91678524017334
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w737482053@1
+            update_time: '2019-10-22T06:26:44.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0340392
+                - 45.6841807
+              - - -111.0340335
+                - 45.6842863
+              - - -111.0341822
+                - 45.6842901
+              - - -111.0341878
+                - 45.6841847
+              - - -111.0340392
+                - 45.6841807
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.27794721104489
+        - 45.67485316861944
+        - -111.2521793293933
+        - 45.69291425035475
+        expansionM: 1000
+        candidateSource: 87002321-utm
+      evidence:
+        stories: 2
+        materials: brick bearing wall, rubble foundation, shingle gables
+        roof: trigabled, blue asphalt shingles, overhanging eaves enclosed soffits
+        style: Queen Anne vernacular 1889
+        features: L-plan, hipped porch in ell pedimented gable overdoor 6 turned posts, segmental arches, shutters, central
+          brick chimney, rear shed addition; barn non-contributing not modeled
+        quotes:
+        - fine trigabled vernacular house with Queen Anne detailing
+        - hipped roofed open porch in the interior joint of the ell
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002321.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002321.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87002321
+        cache:
+        - conflation/tierc-t2/cache/87002321-Text.pdf
+        - conflation/tierc-t2/cache/87002321-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca.gltf
+        bytes: 65395
+        sha256: 6980fd3a45b607f07d323a5eda0ab41b82dc4dacf98a1d6cb98ee0ef9c9a1566
+        iterations: 3
+        eaveHeightM: 5.8
+        totalHeightM: 8.5
+        script: pipeline/manual/87002321.py
+        review: pipeline/manual-review/87002321-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 3
+        gaps: *id022
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/87002321-render1.png
+        - pipeline/manual-review/87002321-render2.png
+        - pipeline/manual-review/87002321-render3.png
+  ea10ed56-b90a-4167-886f-460bf7b1b21c:
+    gersId: ea10ed56-b90a-4167-886f-460bf7b1b21c
+    nrhpRefs:
+    - '81000347'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/ea10ed56-b90a-4167-886f-460bf7b1b21c.gltf
+    modelPath: models/montana/gallatin/models-by-gers/ea10ed56-b90a-4167-886f-460bf7b1b21c.gltf
+    bytes: 28826
+    sha256: 99c8f1bf934f55c22cdba185675619e84b5fc284d33b033920ea36fcdd3e520d
+    web:
+    - ref: '81000347'
+      name: Lower Bridger School
+      city: Bozeman
+      county: Gallatin
+      address: E of Bozeman
+      lon: -110.9318289
+      lat: 45.7116775
+      gers: ea10ed56-b90a-4167-886f-460bf7b1b21c
+      manual: true
+      assumptive: true
+      eave: 3.5
+      total: 6.3
+      bytes: 28826
+      path: models/montana/gallatin/models-by-gers/ea10ed56-b90a-4167-886f-460bf7b1b21c.gltf
+      iterations: 3
+      gaps: &id023
+      - Assumptive reassignment to 7001 Bridger Canyon; verify school vs house in field/OSM
+      - Footprint larger than photo school (ML merge/privies?)
+      - Privies S not modeled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000347.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000347.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000347
+    metadata:
+      nrhp:
+        ref: '81000347'
+        name: Lower Bridger School
+        category: building
+        address: E of Bozeman
+        city: Bozeman
+        county: Gallatin
+        state: Montana
+        lon: -110.92961229099996
+        lat: 45.70307249900003
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 3
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000347.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000347.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000347
+      match:
+        status: matched
+        gers: ea10ed56-b90a-4167-886f-460bf7b1b21c
+        tier: C
+        queueScore: 0.0
+        distanceM: 964.6
+        areaM2: 127.5
+        assumptive: true
+        evidence:
+        - 'Place ''Lower Bridger School'' inside 3c228c9d (453.4m2, 7003 Bridger Canyon Rd, 855m N of queue pt) rejected as
+          root: expanded fire hall/community building, oversize merged vs one-room school'
+        - 'Reassigned ea10ed56 (965m, 127.5m2 11.2x14.6, 7001 Bridger Canyon Rd, 150m NW of place point): only school-scale
+          building at Kelly Canyon corner. Assumptive'
+        - 'Nearest a1b7e48b (98m, 64.8m2) rejected: no name/address convergence, S of corner site'
+        candidates:
+        - gers: a1b7e48b-fccd-4528-9f45-abe5d563c06d
+          distanceM: 97.6
+          areaM2: 64.8
+          widthM: 6.3
+          depthM: 11.3
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9287027
+                - 45.7023636
+              - - -110.9286277
+                - 45.7023656
+              - - -110.9286331
+                - 45.7024654
+              - - -110.9287081
+                - 45.7024634
+              - - -110.9287027
+                - 45.7023636
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 2d2a8f6c-4694-4e79-861a-67dba08c17ad
+          distanceM: 115.6
+          areaM2: 43.8
+          widthM: 5.9
+          depthM: 7.9
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9283892
+                - 45.7024099
+              - - -110.9283168
+                - 45.7024113
+              - - -110.9283197
+                - 45.7024813
+              - - -110.9283921
+                - 45.7024798
+              - - -110.9283892
+                - 45.7024099
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: eb1f063d-34bd-4da2-8d0f-d73ddd231628
+          distanceM: 134.7
+          areaM2: 281.2
+          widthM: 17.4
+          depthM: 17.2
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9282553
+                - 45.7023203
+              - - -110.9282484
+                - 45.7021706
+              - - -110.9280314
+                - 45.7021755
+              - - -110.9280383
+                - 45.7023252
+              - - -110.9282553
+                - 45.7023203
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '6800'
+            street: Bridger Canyon Road
+            distM: 25.3
+            inside: false
+          nearPlaces: []
+        - gers: ed0fc27b-f77b-4326-ae7a-79427515ef01
+          distanceM: 157.7
+          areaM2: 46.5
+          widthM: 7.9
+          depthM: 6.3
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9279248
+                - 45.7022872
+              - - -110.9279219
+                - 45.702233
+              - - -110.9278228
+                - 45.7022356
+              - - -110.9278257
+                - 45.7022898
+              - - -110.9279248
+                - 45.7022872
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '6800'
+            street: Bridger Canyon Road
+            distM: 24.2
+            inside: false
+          nearPlaces: []
+        - gers: e54725be-e544-41ac-acfd-8383b9465d2a
+          distanceM: 161.4
+          areaM2: 22.5
+          widthM: 5.8
+          depthM: 4.9
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9278537
+                - 45.7021928
+              - - -110.9278609
+                - 45.7022308
+              - - -110.9279281
+                - 45.7022246
+              - - -110.9279209
+                - 45.7021866
+              - - -110.9278537
+                - 45.7021928
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: ea10ed56-b90a-4167-886f-460bf7b1b21c
+          distanceM: 964.6
+          areaM2: 127.5
+          widthM: 11.2
+          depthM: 14.6
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9319011
+                - 45.7117315
+              - - -110.9318778
+                - 45.711612
+              - - -110.9317567
+                - 45.7116235
+              - - -110.93178
+                - 45.711743
+              - - -110.9319011
+                - 45.7117315
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '7001'
+            street: Bridger Canyon Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -110.94246748000792
+        - 45.69406305072199
+        - -110.91675297922458
+        - 45.71208049361797
+        expansionM: 1000
+        candidateSource: '81000347'
+      evidence:
+        stories: 1
+        materials: frame, clapboard covered white wood shingles
+        roof: gable-ended
+        style: enclosed vestibule type E schoolhouse 1887/1920s
+        features: enclosed entry vestibule N, window band relocated W wall, privies S not modeled, community center
+        quotes:
+        - enclosed entry vestibule was added to the north side
+        - clapboard siding has been covered with white wood shingles
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000347.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000347.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000347
+        cache:
+        - conflation/tierc-t2/cache/81000347-Text.pdf
+        - conflation/tierc-t2/cache/81000347-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/ea10ed56-b90a-4167-886f-460bf7b1b21c.gltf
+        bytes: 28826
+        sha256: 99c8f1bf934f55c22cdba185675619e84b5fc284d33b033920ea36fcdd3e520d
+        iterations: 3
+        eaveHeightM: 3.5
+        totalHeightM: 6.3
+        script: pipeline/manual/81000347.py
+        review: pipeline/manual-review/81000347-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id023
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/81000347-render1.png
+        - pipeline/manual-review/81000347-render2.png
+        - pipeline/manual-review/81000347-render3.png
+  f4a42f41-0ba5-466f-9c07-4597d85349bf:
+    gersId: f4a42f41-0ba5-466f-9c07-4597d85349bf
+    nrhpRefs:
+    - '81000356'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint f4a42f41 518.5m2 merged/expanded bar vs one-room 1922 school + 1965 addition in nomination photo;
+      identity plausible (55m, 7777 Chapman Rd) but footprint-fit 2/5, sculpted model held from manifest pending footprint
+      split/rematch.
+    heldRefs:
+    - '81000356'
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/f4a42f41-0ba5-466f-9c07-4597d85349bf.gltf
+    modelPath: models/montana/gallatin/models-by-gers/f4a42f41-0ba5-466f-9c07-4597d85349bf.gltf
+    bytes: 53435
+    sha256: 05adb0d0535fac99ae95281bb13b770fe90a0018f9fe607cb7767ae99b8f61b6
+    web: []
+    metadata:
+      nrhp:
+        ref: '81000356'
+        name: Cottonwood School
+        category: building
+        address: SE of Gallatin Gateway
+        city: Gallatin Gateway
+        county: Gallatin
+        state: Montana
+        lon: -111.12715534199998
+        lat: 45.63319391600004
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000356.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000356.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000356
+      match:
+        status: matched
+        gers: f4a42f41-0ba5-466f-9c07-4597d85349bf
+        tier: C
+        queueScore: 15.7
+        distanceM: 55.0
+        areaM2: 518.5
+        assumptive: true
+        evidence:
+        - Nearest f4a42f41 (55m, contains 7777 Chapman Rd) identity plausible BUT 518.5m2 29.7x40.6 merged/expanded bar >>
+          historic main+1965 addition in photo; judge footprint-fit 2/5 <2.5, sculpted model HELD
+        - '2ef05c75 (130m, 236.6m2, Gooch Hill Rd addresses) rejected: no school name/address convergence'
+        candidates:
+        - gers: f4a42f41-0ba5-466f-9c07-4597d85349bf
+          distanceM: 55.0
+          areaM2: 518.5
+          widthM: 29.7
+          depthM: 40.6
+          height: 4.116118431091309
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w933216422@1
+            update_time: '2021-04-21T07:59:58.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.127129
+                - 45.632699
+              - - -111.127261
+                - 45.632644
+              - - -111.127103
+                - 45.632459
+              - - -111.127169
+                - 45.632431
+              - - -111.127113
+                - 45.632364
+              - - -111.127033
+                - 45.632397
+              - - -111.126979
+                - 45.632334
+              - - -111.126879
+                - 45.632375
+              - - -111.126926
+                - 45.632431
+              - - -111.126907
+                - 45.632438
+              - - -111.127129
+                - 45.632699
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '7777'
+            street: Chapman Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 2ef05c75-713d-4a21-be6f-4d3d4dabc7f3
+          distanceM: 130.0
+          areaM2: 236.6
+          widthM: 23.9
+          depthM: 23.5
+          height: 4.828056812286377
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w921505930@1
+            update_time: '2021-03-23T22:26:28.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.128683
+                - 45.634063
+              - - -111.128774
+                - 45.633998
+              - - -111.128558
+                - 45.633852
+              - - -111.128467
+                - 45.633917
+              - - -111.128683
+                - 45.634063
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '7660'
+            street: Gooch Hill Road
+            distM: 5.9
+            inside: false
+          - number: '7662'
+            street: Gooch Hill Road
+            distM: 23.3
+            inside: false
+          nearPlaces: []
+        - gers: 3e39aeed-71b8-412d-9cc3-e264bd651c32
+          distanceM: 174.3
+          areaM2: 53.1
+          widthM: 10.2
+          depthM: 11.0
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w921505929@1
+            update_time: '2021-03-23T22:26:28.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.128985
+                - 45.634098
+              - - -111.12891
+                - 45.634166
+              - - -111.128966
+                - 45.634197
+              - - -111.129041
+                - 45.634129
+              - - -111.128985
+                - 45.634098
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '7662'
+            street: Gooch Hill Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 626fb1b0-bcb2-4240-b4d0-0ded0bc7d14e
+          distanceM: 206.3
+          areaM2: 120.3
+          widthM: 16.2
+          depthM: 11.0
+          height: 2.9
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w933216421@1
+            update_time: '2021-04-21T07:59:58.000Z'
+          - dataset: USGS Lidar
+            license: LicenseRef-Public-Domain-US
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.124414
+                - 45.632842
+              - - -111.124349
+                - 45.632842
+              - - -111.124349
+                - 45.632887
+              - - -111.124494
+                - 45.632886
+              - - -111.124494
+                - 45.632839
+              - - -111.124557
+                - 45.632839
+              - - -111.124556
+                - 45.632788
+              - - -111.124414
+                - 45.632789
+              - - -111.124414
+                - 45.632842
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: fd8861ad-7804-4bd8-84e7-3d88c92cd7dc
+          distanceM: 213.9
+          areaM2: 37.2
+          widthM: 6.8
+          depthM: 8.1
+          height: 2.8881759643554688
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w921505928@1
+            update_time: '2021-03-23T22:26:28.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.129334
+                - 45.634491
+              - - -111.129313
+                - 45.634429
+              - - -111.129247
+                - 45.63444
+              - - -111.129269
+                - 45.634502
+              - - -111.129334
+                - 45.634491
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '7664'
+            street: Gooch Hill Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.14000770982733
+        - 45.624178010362336
+        - -111.11430708176772
+        - 45.642208375449286
+        expansionM: 1000
+        candidateSource: '81000356'
+      evidence:
+        stories: 1
+        materials: frame clapboard
+        roof: gable-ended, entry gable S
+        style: Plew plan schoolhouse 1922
+        features: 6 large windows N, transoms+basement entry W, S entry door flanked 2 windows, 1965 classroom addition E
+        quotes:
+        - Six large windows are located on the north wall
+        - In 1965, a classroom addition was attached to the east wall
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000356.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000356.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000356
+        cache:
+        - conflation/tierc-t2/cache/81000356-Text.pdf
+        - conflation/tierc-t2/cache/81000356-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: held
+        file: models/montana/gallatin/models-by-gers/f4a42f41-0ba5-466f-9c07-4597d85349bf.gltf
+        bytes: 53435
+        sha256: 05adb0d0535fac99ae95281bb13b770fe90a0018f9fe607cb7767ae99b8f61b6
+        iterations: 3
+        eaveHeightM: 3.7
+        totalHeightM: 6.4
+        script: pipeline/manual/81000356.py
+        review: pipeline/manual-review/81000356-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 2.5
+          openingsBays: 3
+          features: 3
+          materials: 3.5
+          footprintFit: 2
+        gaps:
+        - 'HELD footprint-fit 2/5: merged/expanded polygon cannot root 1922 form'
+        - Needs footprint split (historic core vs later expansion) or field verification
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/81000356-render1.png
+        - pipeline/manual-review/81000356-render2.png
+        - pipeline/manual-review/81000356-render3.png
+  b02963a9-c090-4baa-8559-db3501a42edb:
+    gersId: b02963a9-c090-4baa-8559-db3501a42edb
+    nrhpRefs:
+    - '82003167'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/b02963a9-c090-4baa-8559-db3501a42edb.gltf
+    modelPath: models/montana/gallatin/models-by-gers/b02963a9-c090-4baa-8559-db3501a42edb.gltf
+    bytes: 48045
+    sha256: f1ebbc95d62c0c0441a5e7271606a6129756cd62e4d7e6dbc93bf1f4579e0608
+    web:
+    - ref: '82003167'
+      name: Crail Ranch Buildings
+      city: Gallatin Gateway
+      county: Gallatin
+      address: Meadow Village
+      lon: -111.29555899999997
+      lat: 45.2692887
+      gers: b02963a9-c090-4baa-8559-db3501a42edb
+      manual: true
+      assumptive: true
+      eave: 2.95
+      total: 5.35
+      bytes: 48045
+      path: models/montana/gallatin/models-by-gers/b02963a9-c090-4baa-8559-db3501a42edb.gltf
+      iterations: 3
+      gaps: &id024
+      - Assumptive size/site reassignment in corrected envelope; verify main house vs other cabins
+      - Older 12x16 cabin contributing building not modeled (no defensible separate footprint)
+      - Lean-to merged into footprint, not read separately
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003167.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003167.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003167
+    metadata:
+      nrhp:
+        ref: '82003167'
+        name: Crail Ranch Buildings
+        category: building
+        address: Meadow Village
+        city: Gallatin Gateway
+        county: Gallatin
+        state: Montana
+        lon: -111.32061766199996
+        lat: 45.268560224000055
+        listed: 1982-04-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003167.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003167.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003167
+      match:
+        status: matched
+        gers: b02963a9-c090-4baa-8559-db3501a42edb
+        tier: C
+        queueScore: 0.0
+        distanceM: 77.8
+        areaM2: 68.5
+        assumptive: true
+        evidence:
+        - Queue point 1.9km W of museum site (2110 Spotted Elk); nearest 43199d06 cabin-scale 27.5m2 there rejected wrong
+          site
+        - 'Corrected +1km envelope at museum coords: museum place inside 2c16562e (517.5m2, Crail Ranch Dr condos) rejected
+          merged condos'
+        - 'Reassigned b02963a9 (78m from museum coords, 68.5m2 12.2x5.9): only small long rectangle near museum, dims = 38x17ft
+          main + N lean-to. Assumptive'
+        candidates:
+        - gers: d76b6b6d-5fb5-4175-beb5-8bdbc4ecdacb
+          distanceM: 5.5
+          areaM2: 250.1
+          widthM: 26.2
+          depthM: 21.1
+          height: 5.240968227386475
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w234625887@1
+            update_time: '2013-08-22T18:04:48.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2964634
+                - 45.2696567
+              - - -111.2962919
+                - 45.2697859
+              - - -111.296384
+                - 45.2698464
+              - - -111.296495
+                - 45.2697627
+              - - -111.2965445
+                - 45.2697953
+              - - -111.2966253
+                - 45.2697344
+              - - -111.296548
+                - 45.2696837
+              - - -111.2965277
+                - 45.269699
+              - - -111.2964634
+                - 45.2696567
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '2120'
+            street: Spotted Elk Road
+            distM: 1.8
+            inside: false
+          - number: '2140'
+            street: Spotted Elk Road
+            distM: 19.5
+            inside: false
+          - number: '2100'
+            street: Spotted Elk Road
+            distM: 27.1
+            inside: false
+          nearPlaces: []
+        - gers: c3c5f887-2fe6-4ef0-b5c6-33dcabb69f86
+          distanceM: 39.6
+          areaM2: 308.9
+          widthM: 25.0
+          depthM: 25.5
+          height: 5.272143363952637
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w234625358@1
+            update_time: '2013-08-22T18:04:24.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2965887
+                - 45.2694187
+              - - -111.296514
+                - 45.2695042
+              - - -111.2966791
+                - 45.2695756
+              - - -111.2966534
+                - 45.2696051
+              - - -111.2967523
+                - 45.2696479
+              - - -111.2968331
+                - 45.2695553
+              - - -111.2967513
+                - 45.2695199
+              - - -111.2967927
+                - 45.2694726
+              - - -111.2967096
+                - 45.2694366
+              - - -111.2966878
+                - 45.2694616
+              - - -111.2965887
+                - 45.2694187
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '2140'
+            street: Spotted Elk Road
+            distM: 0.0
+            inside: true
+          - number: '2160'
+            street: Spotted Elk Road
+            distM: 20.0
+            inside: false
+          - number: '2120'
+            street: Spotted Elk Road
+            distM: 23.7
+            inside: false
+          nearPlaces: []
+        - gers: aa1bf59a-f10c-4cd7-af92-44c49f2737cb
+          distanceM: 41.5
+          areaM2: 517.6
+          widthM: 30.9
+          depthM: 25.6
+          height: 5.569596290588379
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w234625723@1
+            update_time: '2013-08-22T18:04:41.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2954632
+                - 45.2701036
+              - - -111.2954891
+                - 45.2701835
+              - - -111.2955816
+                - 45.2701686
+              - - -111.2955788
+                - 45.2701599
+              - - -111.2956168
+                - 45.2701537
+              - - -111.2955956
+                - 45.2700885
+              - - -111.295664
+                - 45.2700775
+              - - -111.2956851
+                - 45.2701428
+              - - -111.2957161
+                - 45.2701378
+              - - -111.295719
+                - 45.2701466
+              - - -111.2958235
+                - 45.2701298
+              - - -111.2957978
+                - 45.2700503
+              - - -111.2958103
+                - 45.2700483
+              - - -111.2957909
+                - 45.2699884
+              - - -111.2957783
+                - 45.2699904
+              - - -111.2957627
+                - 45.2699929
+              - - -111.2957508
+                - 45.269956
+              - - -111.2956874
+                - 45.2699662
+              - - -111.2956831
+                - 45.2699529
+              - - -111.2955212
+                - 45.2699789
+              - - -111.2955256
+                - 45.2699922
+              - - -111.2954319
+                - 45.2700072
+              - - -111.2954431
+                - 45.2700417
+              - - -111.2954295
+                - 45.2700439
+              - - -111.2954496
+                - 45.2701058
+              - - -111.2954632
+                - 45.2701036
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '68'
+            street: Spotted Elk Road
+            distM: 0.0
+            inside: true
+          - number: '78'
+            street: Spotted Elk Road
+            distM: 0.0
+            inside: true
+          - number: '120'
+            street: Crail Ranch Drive
+            distM: 11.5
+            inside: false
+          - number: '2100'
+            street: Spotted Elk Road
+            distM: 21.1
+            inside: false
+          - number: '110'
+            street: Crail Ranch Drive
+            distM: 24.3
+            inside: false
+          - number: '125'
+            street: Crail Ranch Drive
+            distM: 27.2
+            inside: false
+          nearPlaces:
+          - name: Crail Ranch Homestead Museum
+            distM: 25.2
+            inside: false
+        - gers: 0901d31d-b5f5-4b9c-ad90-88c74093639c
+          distanceM: 42.9
+          areaM2: 324.9
+          widthM: 26.2
+          depthM: 19.5
+          height: 5.186889171600342
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2968289
+                - 45.270094
+              - - -111.2967161
+                - 45.2700794
+              - - -111.2966959
+                - 45.2701571
+              - - -111.2968438
+                - 45.2701761
+              - - -111.2968317
+                - 45.2702227
+              - - -111.2969809
+                - 45.2702419
+              - - -111.2969911
+                - 45.2702026
+              - - -111.2970002
+                - 45.2702038
+              - - -111.2970294
+                - 45.2700915
+              - - -111.296836
+                - 45.2700666
+              - - -111.2968289
+                - 45.270094
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '2113'
+            street: Spotted Elk Road
+            distM: 0.0
+            inside: true
+          - number: '2115'
+            street: Spotted Elk Road
+            distM: 0.0
+            inside: true
+          - number: '2125'
+            street: Spotted Elk Road
+            distM: 14.8
+            inside: false
+          - number: '2105'
+            street: Spotted Elk Road
+            distM: 19.2
+            inside: false
+          nearPlaces: []
+        - gers: e7738885-9264-4b3e-a04e-fb94054442c1
+          distanceM: 45.1
+          areaM2: 187.1
+          widthM: 19.2
+          depthM: 18.2
+          height: 5.500681400299072
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w234625866@1
+            update_time: '2013-08-22T18:04:47.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2964215
+                - 45.2702525
+              - - -111.2965248
+                - 45.270363
+              - - -111.2966535
+                - 45.2703034
+              - - -111.2966411
+                - 45.2702903
+              - - -111.2966665
+                - 45.2702785
+              - - -111.2965919
+                - 45.2701987
+              - - -111.2964949
+                - 45.2702436
+              - - -111.2964785
+                - 45.2702261
+              - - -111.2964215
+                - 45.2702525
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '2105'
+            street: Spotted Elk Road
+            distM: 0.0
+            inside: true
+          - number: '2115'
+            street: Spotted Elk Road
+            distM: 17.2
+            inside: false
+          - number: '2113'
+            street: Spotted Elk Road
+            distM: 23.1
+            inside: false
+          - number: '2095'
+            street: Spotted Elk Road
+            distM: 25.4
+            inside: false
+          nearPlaces: []
+        - gers: b02963a9-c090-4baa-8559-db3501a42edb
+          distanceM: 77.8
+          areaM2: 68.5
+          widthM: 12.2
+          depthM: 5.9
+          height: 1.8418006896972656
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2954828
+                - 45.2693154
+              - - -111.2956368
+                - 45.269313
+              - - -111.2956352
+                - 45.269262
+              - - -111.2954812
+                - 45.2692644
+              - - -111.2954828
+                - 45.2693154
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.33341773677189
+        - 45.25952237208037
+        - -111.3078216166899
+        - 45.27759666127187
+        expansionM: 1000
+        candidateSource: 82003167-corrected
+      evidence:
+        stories: 1.5
+        materials: hand-hewn logs dovetail notches mortar chinking, concrete chimneys
+        roof: straight gable, wood shingles N asphalt S, shed dormer over stair
+        style: log homestead ca.1905
+        features: 38x17ft main, shed porch front stoop, 10x17 lean-to N, chimneys both ends; 12x16 round-log cabin not modeled
+        quotes:
+        - one and a half story log home
+        - rectangular building, 38 x 17 feet
+        - logs, hand hewn to a flat surface and joined with dove-tail notches
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003167.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003167.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/82003167
+        cache:
+        - conflation/tierc-t2/cache/82003167-Text.pdf
+        - conflation/tierc-t2/cache/82003167-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/b02963a9-c090-4baa-8559-db3501a42edb.gltf
+        bytes: 48045
+        sha256: f1ebbc95d62c0c0441a5e7271606a6129756cd62e4d7e6dbc93bf1f4579e0608
+        iterations: 3
+        eaveHeightM: 2.95
+        totalHeightM: 5.35
+        script: pipeline/manual/82003167.py
+        review: pipeline/manual-review/82003167-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 3.5
+        gaps: *id024
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/82003167-render1.png
+        - pipeline/manual-review/82003167-render2.png
+        - pipeline/manual-review/82003167-render3.png
+  9efa0320-f513-4814-a681-ca7fe9061d3c:
+    gersId: 9efa0320-f513-4814-a681-ca7fe9061d3c
+    nrhpRefs:
+    - '81000364'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture splits double-length Trident School into 9efa0320 (65.8m2) + d6d00dec (39.8m2); sculpted fragment
+      footprint-fit 2/5, held from manifest pending footprint merge/redraw.
+    heldRefs:
+    - '81000364'
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/9efa0320-f513-4814-a681-ca7fe9061d3c.gltf
+    modelPath: models/montana/gallatin/models-by-gers/9efa0320-f513-4814-a681-ca7fe9061d3c.gltf
+    bytes: 34785
+    sha256: 9d3f2d4c2b3a3658cbf0f3d8c790e625f2773980949bde68ac04a7fde216b619
+    web: []
+    metadata:
+      nrhp:
+        ref: '81000364'
+        name: Trident School
+        category: building
+        address: S of Trident
+        city: Trident
+        county: Gallatin
+        state: Montana
+        lon: -111.47400791899997
+        lat: 45.94940527800003
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000364.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000364.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000364
+      match:
+        status: matched
+        gers: 9efa0320-f513-4814-a681-ca7fe9061d3c
+        tier: C
+        queueScore: 16.9
+        distanceM: 51.8
+        areaM2: 65.8
+        assumptive: true
+        evidence:
+        - Nearest 9efa0320 (52m, 65.8m2) + d6d00dec (70m, 39.8m2 W) are ML split fragments of double-length school; neither
+          roots whole form. Sculpted on 9efa, judge footprint-fit 2/5 HELD pending footprint merge/redraw
+        - '380d8cb0/d122caa3 (>1100m2 S) rejected: Trident cement plant industrial scale'
+        candidates:
+        - gers: 9efa0320-f513-4814-a681-ca7fe9061d3c
+          distanceM: 51.8
+          areaM2: 65.8
+          widthM: 12.7
+          depthM: 10.7
+          height: 2.0294888019561768
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4747969
+                - 45.9492943
+              - - -111.4746711
+                - 45.9493462
+              - - -111.4747094
+                - 45.9493911
+              - - -111.4748352
+                - 45.9493392
+              - - -111.4747969
+                - 45.9492943
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: d6d00dec-316a-4ecf-a8e3-235adef7ff39
+          distanceM: 69.6
+          areaM2: 39.8
+          widthM: 8.4
+          depthM: 8.1
+          height: 5.62946891784668
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4748858
+                - 45.9492754
+              - - -111.4749166
+                - 45.949326
+              - - -111.474994
+                - 45.9493033
+              - - -111.4749632
+                - 45.9492526
+              - - -111.4748858
+                - 45.9492754
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 380d8cb0-aaa8-48db-b443-5c97519bb034
+          distanceM: 244.5
+          areaM2: 1232.8
+          widthM: 47.6
+          depthM: 48.3
+          height: 8.491947174072266
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4729263
+                - 45.9470198
+              - - -111.4729305
+                - 45.9470191
+              - - -111.4728038
+                - 45.9470973
+              - - -111.4730682
+                - 45.9473042
+              - - -111.4734173
+                - 45.9470886
+              - - -111.4734051
+                - 45.9470538
+              - - -111.4733823
+                - 45.9470577
+              - - -111.4733519
+                - 45.9469713
+              - - -111.4733747
+                - 45.9469573
+              - - -111.4733507
+                - 45.9469385
+              - - -111.4733304
+                - 45.946951
+              - - -111.4732354
+                - 45.9468767
+              - - -111.4732326
+                - 45.9468687
+              - - -111.4731473
+                - 45.9468833
+              - - -111.4729263
+                - 45.9470198
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: be0fd900-af88-4eea-be56-cd2985375da7
+          distanceM: 254.1
+          areaM2: 294.2
+          widthM: 24.5
+          depthM: 24.8
+          height: 7.544216632843018
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4753911
+                - 45.9473316
+              - - -111.4755268
+                - 45.9472452
+              - - -111.4753465
+                - 45.9471082
+              - - -111.4752108
+                - 45.9471946
+              - - -111.4753911
+                - 45.9473316
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '4000'
+            street: Trident Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 85954518-d255-42ac-95f0-0a6a7d859d96
+          distanceM: 279.8
+          areaM2: 110.9
+          widthM: 15.6
+          depthM: 14.0
+          height: 3.9485580921173096
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4749287
+                - 45.9468998
+              - - -111.4748322
+                - 45.9468297
+              - - -111.4747279
+                - 45.9468991
+              - - -111.4747855
+                - 45.946941
+              - - -111.4748065
+                - 45.946927
+              - - -111.4748454
+                - 45.9469553
+              - - -111.4749287
+                - 45.9468998
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.48698903404215
+        - 45.9403509272983
+        - -111.46103098010576
+        - 45.95845819117669
+        expansionM: 1000
+        candidateSource: '81000364'
+      evidence:
+        stories: 1
+        materials: frame stucco (cement company product)
+        roof: gable, small enclosed cupola over E door
+        style: double-length gable school 1911+1914 addition
+        features: 6 windows S original, 1914 addition 3 large bays+small window S, centered doors E
+        quotes:
+        - double length, gable ended, rectangular form
+        - addition has a centered door on the east side with a small enclosed cupola above
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000364.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000364.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000364
+        cache:
+        - conflation/tierc-t2/cache/81000364-Text.pdf
+        - conflation/tierc-t2/cache/81000364-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: held
+        file: models/montana/gallatin/models-by-gers/9efa0320-f513-4814-a681-ca7fe9061d3c.gltf
+        bytes: 34785
+        sha256: 9d3f2d4c2b3a3658cbf0f3d8c790e625f2773980949bde68ac04a7fde216b619
+        iterations: 3
+        eaveHeightM: 3.7
+        totalHeightM: 5.9
+        script: pipeline/manual/81000364.py
+        review: pipeline/manual-review/81000364-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3
+          features: 3.5
+          materials: 3.5
+          footprintFit: 2
+        gaps:
+        - 'HELD footprint-fit 2/5: split footprint, model is E fragment only'
+        - Needs footprint merge of 9efa+d6d0 or redraw
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/81000364-render1.png
+        - pipeline/manual-review/81000364-render2.png
+        - pipeline/manual-review/81000364-render3.png
+  97b650fc-683d-442c-950d-b1b2fee2aac0:
+    gersId: 97b650fc-683d-442c-950d-b1b2fee2aac0
+    nrhpRefs:
+    - '81000342'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/97b650fc-683d-442c-950d-b1b2fee2aac0.gltf
+    modelPath: models/montana/gallatin/models-by-gers/97b650fc-683d-442c-950d-b1b2fee2aac0.gltf
+    bytes: 38844
+    sha256: 8d984370cae561d91cbe293e3199f2db7e45c46dee694091987a369ebca5f3b4
+    web:
+    - ref: '81000342'
+      name: Reese Creek School
+      city: Belgrade
+      county: Gallatin
+      address: NE of Belgrade
+      lon: -111.08001475
+      lat: 45.87577030000001
+      gers: 97b650fc-683d-442c-950d-b1b2fee2aac0
+      manual: true
+      assumptive: true
+      eave: 3.7
+      total: 6.5
+      bytes: 38844
+      path: models/montana/gallatin/models-by-gers/97b650fc-683d-442c-950d-b1b2fee2aac0.gltf
+      iterations: 3
+      gaps: &id025
+      - Assumptive point-offset reassignment; community-center place convergence strong
+      - Cupola glazing simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000342.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000342.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000342
+    metadata:
+      nrhp:
+        ref: '81000342'
+        name: Reese Creek School
+        category: building
+        address: NE of Belgrade
+        city: Belgrade
+        county: Gallatin
+        state: Montana
+        lon: -111.08034790299996
+        lat: 45.87461906000004
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000342.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000342.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000342
+      match:
+        status: matched
+        gers: 97b650fc-683d-442c-950d-b1b2fee2aac0
+        tier: C
+        queueScore: 0.0
+        distanceM: 123.8
+        areaM2: 100.9
+        assumptive: true
+        evidence:
+        - 'Nearest 53be3da9 (123m, 167m2) rejected: place Touch of Health inside, business/house'
+        - 'Reassigned 97b650fc (124m, 100.9m2 8.7x12.0, contains 13685 Springhill Rd, place Reese Creek Community Center 26.9m):
+          name/use convergence with text community center. Assumptive point offset'
+        candidates:
+        - gers: 53be3da9-2629-4dc0-9e11-a42cef96e9cb
+          distanceM: 123.2
+          areaM2: 167.0
+          widthM: 13.2
+          depthM: 14.9
+          height: 3.7426507472991943
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0807026
+                - 45.8758325
+              - - -111.0807964
+                - 45.8758338
+              - - -111.0808001
+                - 45.8757012
+              - - -111.0807025
+                - 45.8756999
+              - - -111.0807019
+                - 45.8757231
+              - - -111.0806332
+                - 45.8757222
+              - - -111.0806306
+                - 45.8758166
+              - - -111.080703
+                - 45.8758176
+              - - -111.0807026
+                - 45.8758325
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '13645'
+            street: Springhill Road
+            distM: 12.1
+            inside: false
+          - number: '13683'
+            street: Springhill Road
+            distM: 27.2
+            inside: false
+          nearPlaces:
+          - name: Touch of Health
+            distM: 0.0
+            inside: true
+        - gers: 97b650fc-683d-442c-950d-b1b2fee2aac0
+          distanceM: 123.8
+          areaM2: 100.9
+          widthM: 8.7
+          depthM: 12.0
+          height: 3.0736300945281982
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0799584
+                - 45.8757178
+              - - -111.0799612
+                - 45.8758242
+              - - -111.0800711
+                - 45.8758228
+              - - -111.0800683
+                - 45.8757164
+              - - -111.0799584
+                - 45.8757178
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '13685'
+            street: Springhill Road
+            distM: 0.0
+            inside: true
+          - number: '13683'
+            street: Springhill Road
+            distM: 25.0
+            inside: false
+          nearPlaces:
+          - name: Reese Creek Community Center
+            distM: 26.9
+            inside: false
+        - gers: b6766829-b0d0-47da-a942-9730ef025bd8
+          distanceM: 125.9
+          areaM2: 111.1
+          widthM: 14.0
+          depthM: 8.5
+          height: 2.479766607284546
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0808575
+                - 45.873434
+              - - -111.0806806
+                - 45.8734379
+              - - -111.080684
+                - 45.8735107
+              - - -111.0808608
+                - 45.8735067
+              - - -111.0808575
+                - 45.873434
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: c8ded4b9-1ec7-4895-82df-2a53cf688855
+          distanceM: 137.0
+          areaM2: 180.8
+          widthM: 8.9
+          depthM: 22.3
+          height: 3.656167984008789
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0809083
+                - 45.8760004
+              - - -111.0809087
+                - 45.875978
+              - - -111.0809623
+                - 45.8759785
+              - - -111.0809657
+                - 45.8758012
+              - - -111.0808547
+                - 45.8758001
+              - - -111.0808509
+                - 45.8759999
+              - - -111.0809083
+                - 45.8760004
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '13645'
+            street: Springhill Road
+            distM: 0.0
+            inside: true
+          nearPlaces:
+          - name: Touch of Health
+            distM: 12.0
+            inside: false
+        - gers: e63465fd-e646-4d62-bc5d-17077618e8fb
+          distanceM: 139.8
+          areaM2: 222.3
+          widthM: 14.1
+          depthM: 16.5
+          height: 4.592340469360352
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.0802776
+                - 45.8758763
+              - - -111.0802729
+                - 45.8760219
+              - - -111.0804499
+                - 45.8760247
+              - - -111.0804545
+                - 45.8758791
+              - - -111.0802776
+                - 45.8758763
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '13683'
+            street: Springhill Road
+            distM: 0.0
+            inside: true
+          - number: '13685'
+            street: Springhill Road
+            distM: 24.7
+            inside: false
+          nearPlaces:
+          - name: Touch of Health
+            distM: 29.1
+            inside: false
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.09324837302643
+        - 45.865608735299794
+        - -111.0674515932089
+        - 45.883627923139855
+        expansionM: 1000
+        candidateSource: '81000342'
+      evidence:
+        stories: 1
+        materials: balloon frame, concrete block foundation
+        roof: gable, large enclosed cupola S gable end
+        style: rectangular balloon frame type D 1906
+        features: central recessed door S, basement stair S, community center
+        quotes:
+        - rectangular, balloon framed schoolhouse with a central recessed door on the southern wall
+        - south end of the gable is terminated by a large enclosed cupola
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000342.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000342.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000342
+        cache:
+        - conflation/tierc-t2/cache/81000342-Text.pdf
+        - conflation/tierc-t2/cache/81000342-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/97b650fc-683d-442c-950d-b1b2fee2aac0.gltf
+        bytes: 38844
+        sha256: 8d984370cae561d91cbe293e3199f2db7e45c46dee694091987a369ebca5f3b4
+        iterations: 3
+        eaveHeightM: 3.7
+        totalHeightM: 6.5
+        script: pipeline/manual/81000342.py
+        review: pipeline/manual-review/81000342-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 4
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id025
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/81000342-render1.png
+        - pipeline/manual-review/81000342-render2.png
+        - pipeline/manual-review/81000342-render3.png
+  unmatched-81000344:
+    gersId: null
+    nrhpRefs:
+    - '81000344'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint: nearest addressed building is larger two-room/third school across road; 1901 Sedan
+      School reportedly moved 1988 (local history), NE cluster candidates have no name/address convergence. Held unmatched
+      census entry, no model file.'
+    heldRefs:
+    - '81000344'
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '81000344'
+        name: Sedan School
+        category: building
+        address: NE of Belgrade
+        city: Belgrade
+        county: Gallatin
+        state: Montana
+        lon: -110.85146884399995
+        lat: 45.95825586900003
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000344.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000344.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000344
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest 8ad81aeb (109m, 168.2m2, contains 26600 Bridger Canyon Rd) rejected: larger building NE, consistent with
+          1921 third/two-room school across road, not 1901 building'
+        - '1c76b102 (151m, 112.2m2) and 63255c2c (187m, 88.5m2 L) NE cluster rejected: no name/address convergence; local
+          history (sedanmontana.net) says 1901 second schoolhouse became teacherage and was sold/moved in 1988, so no defensible
+          footprint at original site in latest Overture. Held unmatched census, no model'
+        candidates:
+        - gers: 8ad81aeb-d18c-41a6-aedd-c332b7da9173
+          distanceM: 108.6
+          areaM2: 168.2
+          widthM: 17.2
+          depthM: 20.3
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.8499398
+                - 45.9587064
+              - - -110.8500435
+                - 45.9587488
+              - - -110.8501618
+                - 45.9586087
+              - - -110.8500581
+                - 45.9585664
+              - - -110.8499398
+                - 45.9587064
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '26600'
+            street: Bridger Canyon Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 1c76b102-ed0b-4f26-acf6-8c62d05ee1e3
+          distanceM: 151.0
+          areaM2: 112.2
+          widthM: 11.7
+          depthM: 10.1
+          height: 3.9739325046539307
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.8497239
+                - 45.9589537
+              - - -110.8497275
+                - 45.9588653
+              - - -110.8495801
+                - 45.9588625
+              - - -110.8495765
+                - 45.9589508
+              - - -110.8497239
+                - 45.9589537
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 63255c2c-ed16-4611-9b19-2001b5ed78f2
+          distanceM: 186.9
+          areaM2: 88.5
+          widthM: 12.5
+          depthM: 13.6
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.849555
+                - 45.95928
+              - - -110.849498
+                - 45.959265
+              - - -110.849473
+                - 45.959311
+              - - -110.849426
+                - 45.959299
+              - - -110.849394
+                - 45.95936
+              - - -110.849499
+                - 45.959387
+              - - -110.849555
+                - 45.95928
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: ae9a5064-bc9e-4540-9420-b6afff0c7aa8
+          distanceM: 210.3
+          areaM2: 391.2
+          widthM: 32.8
+          depthM: 21.2
+          height: 3.9970457553863525
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.8491282
+                - 45.9592679
+              - - -110.8490832
+                - 45.9591574
+              - - -110.8488001
+                - 45.9592131
+              - - -110.8488162
+                - 45.9592528
+              - - -110.8487045
+                - 45.9592747
+              - - -110.848734
+                - 45.9593473
+              - - -110.8489029
+                - 45.9593141
+              - - -110.8489162
+                - 45.9593469
+              - - -110.8489907
+                - 45.9593322
+              - - -110.8489767
+                - 45.9592977
+              - - -110.8491282
+                - 45.9592679
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '10'
+            street: Sedan Road
+            distM: 11.6
+            inside: false
+          nearPlaces: []
+        - gers: d810dc90-c62e-4e41-bdd3-0146dc28416d
+          distanceM: 231.5
+          areaM2: 183.0
+          widthM: 20.4
+          depthM: 19.8
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.8538615
+                - 45.9567449
+              - - -110.8537761
+                - 45.9566794
+              - - -110.8535981
+                - 45.9567917
+              - - -110.8536835
+                - 45.9568572
+              - - -110.8538615
+                - 45.9567449
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -110.86439556314501
+        - 45.94923798647463
+        - -110.83853794623714
+        - 45.96727229056459
+        expansionM: 1000
+        candidateSource: '81000344'
+      evidence:
+        stories: 1
+        materials: balloon frame
+        roof: gable-ended
+        style: gable balloon frame type B 1901
+        features: 3 windows N+S walls, door E decorative half-circle above, back door W to gable privy, larger two-room school
+          across road
+        quotes:
+        - three evenly spaced windows on both the north and south walls
+        - larger two room school house across the road
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000344.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000344.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000344
+        cache:
+        - conflation/tierc-t2/cache/81000344-Text.pdf
+        - conflation/tierc-t2/cache/81000344-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/81000344-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; 1901 building reportedly moved 1988, present location not in envelope evidence
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target +1km envelope (+corrected/GNIS envelope where noted), latest
+          Overture via STAC actual fetch, candidate rejection; held unmatched, no sculpt (footprint/site not defensible)'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders: []
+  c8abf2d5-f5b5-4761-8182-891cabc2731c:
+    gersId: c8abf2d5-f5b5-4761-8182-891cabc2731c
+    nrhpRefs:
+    - '81000360'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/c8abf2d5-f5b5-4761-8182-891cabc2731c.gltf
+    modelPath: models/montana/gallatin/models-by-gers/c8abf2d5-f5b5-4761-8182-891cabc2731c.gltf
+    bytes: 41357
+    sha256: d7adb5577b7056300db117ee3f22199c436a712fef3d4f14c1fdea84a6e7afa7
+    web:
+    - ref: '81000360'
+      name: Dry Creek School
+      city: Manhattan
+      county: Gallatin
+      address: E of Manhattan
+      lon: -111.21792395
+      lat: 45.87487225
+      gers: c8abf2d5-f5b5-4761-8182-891cabc2731c
+      manual: true
+      assumptive: true
+      eave: 3.7
+      total: 6.4
+      bytes: 41357
+      path: models/montana/gallatin/models-by-gers/c8abf2d5-f5b5-4761-8182-891cabc2731c.gltf
+      iterations: 3
+      gaps: &id026
+      - Queue point 549m W of school; identity convergence strong
+      - Open cupola posts simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000360.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000360.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000360
+    metadata:
+      nrhp:
+        ref: '81000360'
+        name: Dry Creek School
+        category: building
+        address: E of Manhattan
+        city: Manhattan
+        county: Gallatin
+        state: Montana
+        lon: -111.22505218699996
+        lat: 45.874425863000056
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000360.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000360.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000360
+      match:
+        status: matched
+        gers: c8abf2d5-f5b5-4761-8182-891cabc2731c
+        tier: C
+        queueScore: null
+        distanceM: 548.8
+        areaM2: 123.7
+        assumptive: true
+        evidence:
+        - 'Nearest 5f8ce319 (247m, 155.7m2, 1525 Dry Creek School Rd near) rejected: no school place, house cluster'
+        - 'Reassigned c8abf2d5 (549m E, 123.7m2, CONTAINS 1030 Dry Creek School Road, place Dry Creek School 18.5m): name+road
+          convergence. Assumptive point offset only'
+        candidates:
+        - gers: 5f8ce319-530d-4962-95fd-e7faf3bbe1f1
+          distanceM: 247.4
+          areaM2: 155.7
+          widthM: 17.3
+          depthM: 11.2
+          height: 4.471682548522949
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2221299
+                - 45.8732367
+              - - -111.2221312
+                - 45.8732459
+              - - -111.2220674
+                - 45.8732503
+              - - -111.2220785
+                - 45.873328
+              - - -111.222291
+                - 45.8733133
+              - - -111.2222786
+                - 45.8732264
+              - - -111.2221299
+                - 45.8732367
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '1525'
+            street: Dry Creek School Road
+            distM: 11.2
+            inside: false
+          nearPlaces: []
+        - gers: b177f059-06e5-49da-bc1f-82c32818ab46
+          distanceM: 253.3
+          areaM2: 283.2
+          widthM: 30.0
+          depthM: 19.1
+          height: 4.2644500732421875
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.221836
+                - 45.8755543
+              - - -111.2221711
+                - 45.8756501
+              - - -111.2222225
+                - 45.8755629
+              - - -111.2219792
+                - 45.8754934
+              - - -111.2219721
+                - 45.8755054
+              - - -111.2218803
+                - 45.8754792
+              - - -111.221836
+                - 45.8755543
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '1235'
+            street: West Dry Creek Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 4e361a50-9341-4d72-aa87-25205aca2f5e
+          distanceM: 276.4
+          areaM2: 148.9
+          widthM: 15.5
+          depthM: 10.0
+          height: 3.0390963554382324
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2219653
+                - 45.8759671
+              - - -111.2221621
+                - 45.8759694
+              - - -111.2221642
+                - 45.8758816
+              - - -111.2219674
+                - 45.8758794
+              - - -111.2219653
+                - 45.8759671
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 92e873ac-8970-4508-b663-5a9e4a3c8309
+          distanceM: 283.9
+          areaM2: 278.1
+          widthM: 29.3
+          depthM: 10.0
+          height: 4.535414695739746
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2221614
+                - 45.8760787
+              - - -111.2221629
+                - 45.8759928
+              - - -111.2217875
+                - 45.8759897
+              - - -111.221786
+                - 45.8760756
+              - - -111.2221614
+                - 45.8760787
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 37d416c3-10ff-4370-a047-d48eeee31657
+          distanceM: 327.9
+          areaM2: 103.6
+          widthM: 20.3
+          depthM: 10.5
+          height: 1.3633333444595337
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.2216888
+                - 45.8724849
+              - - -111.2219313
+                - 45.872436
+              - - -111.2219123
+                - 45.8723903
+              - - -111.2216697
+                - 45.8724392
+              - - -111.2216888
+                - 45.8724849
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: c8abf2d5-f5b5-4761-8182-891cabc2731c
+          distanceM: 548.8
+          areaM2: 123.7
+          widthM: 12.9
+          depthM: 10.0
+          height: 2.069133996963501
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.218004
+                - 45.8748269
+              - - -111.2178405
+                - 45.8748299
+              - - -111.2178439
+                - 45.8749176
+              - - -111.2180074
+                - 45.8749146
+              - - -111.218004
+                - 45.8748269
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '1030'
+            street: Dry Creek School Road
+            distM: 0.0
+            inside: true
+          nearPlaces:
+          - name: Dry Creek School
+            distM: 18.5
+            inside: false
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.2379758850529
+        - 45.86539928686492
+        - -111.21213264902796
+        - 45.88345098778274
+        expansionM: 1000
+        candidateSource: '81000360'
+      evidence:
+        stories: 1
+        materials: frame
+        roof: gable, open cupola W end
+        style: balloon frame type D 1902
+        features: central recessed door E, window band, community center
+        quotes:
+        - central door of this building has been recessed on the east wall
+        - open cupola appears on the west end of the roof
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000360.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000360.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000360
+        cache:
+        - conflation/tierc-t2/cache/81000360-Text.pdf
+        - conflation/tierc-t2/cache/81000360-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/c8abf2d5-f5b5-4761-8182-891cabc2731c.gltf
+        bytes: 41357
+        sha256: d7adb5577b7056300db117ee3f22199c436a712fef3d4f14c1fdea84a6e7afa7
+        iterations: 3
+        eaveHeightM: 3.7
+        totalHeightM: 6.4
+        script: pipeline/manual/81000360.py
+        review: pipeline/manual-review/81000360-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 4
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id026
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/81000360-render1.png
+        - pipeline/manual-review/81000360-render2.png
+        - pipeline/manual-review/81000360-render3.png
+  unmatched-66000433:
+    gersId: null
+    nrhpRefs:
+    - '66000433'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Three Forks of the Missouri is a site/landmark (river confluence), no historic building in nomination; held
+      unmatched census entry tier S, no model file, candidates not forced.
+    heldRefs:
+    - '66000433'
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '66000433'
+        name: Three Forks of the Missouri
+        category: site
+        address: NE of Three Forks on the Missouri River, Missouri Headwaters State Monument
+        city: Three Forks
+        county: Gallatin
+        state: Montana
+        lon: -111.53630537399994
+        lat: 45.90517896500006
+        listed: 1966-10-
+        description: null
+        contributingBuildings: 6
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000433.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000433.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/66000433
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 0.0
+        distanceM: null
+        areaM2: null
+        assumptive: false
+        evidence:
+        - 'Site/landmark, not a building: nomination describes river confluence, no extant historic building to root in a
+          footprint. Nearest buildings Old Town Rd/Three Forks town rejected, not forced. Held unmatched census (tier S),
+          no model'
+        candidates:
+        - gers: 82c7a330-d9af-4f4a-be92-2311ee19eb0d
+          distanceM: 142.4
+          areaM2: 332.9
+          widthM: 18.9
+          depthM: 30.0
+          height: 2.8647983074188232
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.5342814
+                - 45.9054212
+              - - -111.5343216
+                - 45.9054212
+              - - -111.5343216
+                - 45.9055705
+              - - -111.5345255
+                - 45.9055705
+              - - -111.5345255
+                - 45.9054914
+              - - -111.5344879
+                - 45.9054914
+              - - -111.5344879
+                - 45.9054585
+              - - -111.5344182
+                - 45.9054585
+              - - -111.5344182
+                - 45.9053017
+              - - -111.5343162
+                - 45.9053017
+              - - -111.5343162
+                - 45.9053857
+              - - -111.5342814
+                - 45.9053857
+              - - -111.5342814
+                - 45.9054212
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '170'
+            street: Old Town Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: a1baa3cc-8d72-4275-ae30-8d66cad565c8
+          distanceM: 155.8
+          areaM2: 22.5
+          widthM: 6.1
+          depthM: 3.8
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.5344397
+                - 45.9056975
+              - - -111.534362
+                - 45.9056971
+              - - -111.5343615
+                - 45.9057306
+              - - -111.5344393
+                - 45.9057311
+              - - -111.5344397
+                - 45.9056975
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: e12ebabc-12fe-46c9-b133-c92862aa67a3
+          distanceM: 159.9
+          areaM2: 37.7
+          widthM: 3.9
+          depthM: 9.8
+          height: 1.3432494401931763
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.5355226
+                - 45.9066119
+              - - -111.5355725
+                - 45.9066114
+              - - -111.5355707
+                - 45.9065237
+              - - -111.5355209
+                - 45.9065242
+              - - -111.5355226
+                - 45.9066119
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 955410f3-2d1c-477d-abcd-86d43bf4ce2b
+          distanceM: 174.8
+          areaM2: 78.1
+          widthM: 8.2
+          depthM: 10.1
+          height: 2.8104052543640137
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w893997995@1
+            update_time: '2021-01-10T18:40:11.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.5363494
+                - 45.906841
+              - - -111.5364513
+                - 45.9068424
+              - - -111.5364538
+                - 45.9067535
+              - - -111.5363519
+                - 45.9067521
+              - - -111.5363494
+                - 45.906841
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '90'
+            street: West Old Town Main Street
+            distM: 19.2
+            inside: false
+          nearPlaces: []
+        - gers: 1c8b9fc1-e061-4f4a-8604-4709444cba84
+          distanceM: 177.7
+          areaM2: 25.4
+          widthM: 4.1
+          depthM: 6.5
+          height: 1.784380316734314
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.5358192
+                - 45.9068075
+              - - -111.5358702
+                - 45.9068067
+              - - -111.5358682
+                - 45.9067488
+              - - -111.5358173
+                - 45.9067496
+              - - -111.5358192
+                - 45.9068075
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '50'
+            street: West Old Town Main Street
+            distM: 14.9
+            inside: false
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.54928605983012
+        - 45.89611764554638
+        - -111.52332885441092
+        - 45.914238853536766
+        expansionM: 1000
+        candidateSource: '66000433'
+      evidence:
+        stories: null
+        materials: n/a site
+        roof: n/a
+        style: National Historic Landmark site
+        features: confluence Jefferson/Madison/Gallatin forming Missouri River, Lewis & Clark 1805, state park/farm land;
+          no historic building described
+        quotes:
+        - Three Forks, comprising the present day Jefferson, Madison and Gallatin Rivers, form the Missouri River
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000433.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000433.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/66000433
+        cache:
+        - conflation/tierc-t2/cache/66000433-Text.pdf
+        - conflation/tierc-t2/cache/66000433-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/66000433-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 0
+        gaps:
+        - Held site census entry; building model not applicable
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target +1km envelope (+corrected/GNIS envelope where noted), latest
+          Overture via STAC actual fetch, candidate rejection; held unmatched, no sculpt (footprint/site not defensible)'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders: []
+  unmatched-81000358:
+    gersId: null
+    nrhpRefs:
+    - '81000358'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture: only ranch cluster 773m+ ENE, no candidate converges with log
+      school; GNIS-coordinate envelope likewise empty near point. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '81000358'
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '81000358'
+        name: Spanish Creek School
+        category: building
+        address: NW of Gallatin Gateway
+        city: Gallatin Gateway
+        county: Gallatin
+        state: Montana
+        lon: -111.33128027299995
+        lat: 45.49077422000005
+        listed: 1981-07-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000358.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000358.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000358
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: null
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Only 8 buildings in +1km envelope, all 773m+ ENE ranch cluster (2750/2749 Spanish Creek Rd addressed houses/barns);
+          833d4d68 33.4m2 cabin-scale there rejected: no name/address convergence, forcing would fabricate siting'
+        - GNIS historical school coords envelope also nearest 565m (same cluster). Log school likely demolished/not in Overture
+          ML. Held unmatched census, no model
+        candidates:
+        - gers: 9a5858c7-8797-4355-8942-e0ec199cc528
+          distanceM: 772.9
+          areaM2: 197.5
+          widthM: 9.1
+          depthM: 25.2
+          height: 2.894946813583374
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.3221016
+                - 45.4937814
+              - - -111.3222033
+                - 45.4937845
+              - - -111.3222173
+                - 45.4935612
+              - - -111.3221156
+                - 45.4935581
+              - - -111.3221016
+                - 45.4937814
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 509aae9d-c51d-49bc-a5bf-dca758014414
+          distanceM: 779.8
+          areaM2: 153.9
+          widthM: 13.1
+          depthM: 14.2
+          height: 4.244903564453125
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.3219269
+                - 45.4933599
+              - - -111.3219273
+                - 45.4933844
+              - - -111.3219675
+                - 45.4933841
+              - - -111.3219662
+                - 45.4932946
+              - - -111.3219379
+                - 45.4932948
+              - - -111.3219374
+                - 45.4932583
+              - - -111.3217994
+                - 45.4932593
+              - - -111.3218009
+                - 45.4933635
+              - - -111.3218719
+                - 45.493363
+              - - -111.3218722
+                - 45.4933867
+              - - -111.321899
+                - 45.4933865
+              - - -111.3218986
+                - 45.4933601
+              - - -111.3219269
+                - 45.4933599
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '2750'
+            street: Spanish Creek Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        - gers: 0218ec5e-46f4-400e-b3d6-f35c9f435047
+          distanceM: 821.2
+          areaM2: 92.9
+          widthM: 8.4
+          depthM: 12.7
+          height: 3.3883907794952393
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.321498
+                - 45.4934751
+              - - -111.3214006
+                - 45.4934708
+              - - -111.3213908
+                - 45.4935802
+              - - -111.3214882
+                - 45.4935845
+              - - -111.321498
+                - 45.4934751
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: 1e9ae497-9d95-4871-a0ff-800f2852cd55
+          distanceM: 828.9
+          areaM2: 108.5
+          widthM: 7.7
+          depthM: 15.5
+          height: 2.7135941982269287
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.3214705
+                - 45.4937611
+              - - -111.3214766
+                - 45.493624
+              - - -111.3213855
+                - 45.493622
+              - - -111.3213794
+                - 45.4937591
+              - - -111.3214705
+                - 45.4937611
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: e2800ef7-9dd4-481c-9d9c-58cafdb98e05
+          distanceM: 830.6
+          areaM2: 434.5
+          widthM: 15.1
+          depthM: 30.6
+          height: 3.7804534435272217
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.3216642
+                - 45.4945025
+              - - -111.3218478
+                - 45.494505
+              - - -111.3218555
+                - 45.4942325
+              - - -111.3216719
+                - 45.49423
+              - - -111.3216642
+                - 45.4945025
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '2749'
+            street: Spanish Creek Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.34413248082772
+        - 45.481735393881834
+        - -111.31843214188143
+        - 45.499811621300864
+        expansionM: 1000
+        candidateSource: '81000358'
+      evidence:
+        stories: 1
+        materials: peeled log, half-lap/tenon notching vertical corner boards, mud chinking
+        roof: gable, enclosed entry porch
+        style: homestead cabin school pre-1896/1902
+        features: window centered N+S, central door E, wood stove near entry, abandoned 1946
+        quotes:
+        - one story, detached log building with a gable roof
+        - window centered on both the north and south walls with a central door on the east wall
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000358.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000358.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/81000358
+        cache:
+        - conflation/tierc-t2/cache/81000358-Text.pdf
+        - conflation/tierc-t2/cache/81000358-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/81000358-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs field/OSM verification whether log school extant
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target +1km envelope (+corrected/GNIS envelope where noted), latest
+          Overture via STAC actual fetch, candidate rejection; held unmatched, no sculpt (footprint/site not defensible)'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders: []
+  39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9:
+    gersId: 39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9
+    nrhpRefs:
+    - '83001068'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Gallatin
+    countySlug: gallatin
+    alsoInCounties: []
+    modelFile: models-by-gers/39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9.gltf
+    modelPath: models/montana/gallatin/models-by-gers/39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9.gltf
+    bytes: 34375
+    sha256: fd9af722b9d9363b5415357c03077737c14c1e7fc4198014e558459d5686dffa
+    web:
+    - ref: '83001068'
+      name: Upper Madison School
+      city: Three Forks
+      county: Gallatin
+      address: Buffalo Jump Rd.
+      lon: -111.47534497467421
+      lat: 45.74337872472853
+      gers: 39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9
+      manual: true
+      assumptive: true
+      eave: 3.5
+      total: 6.0
+      bytes: 34375
+      path: models/montana/gallatin/models-by-gers/39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9.gltf
+      iterations: 3
+      gaps: &id027
+      - Queue point 460m E; identity convergence definite
+      - Privies W not modeled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001068.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001068.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001068
+    metadata:
+      nrhp:
+        ref: '83001068'
+        name: Upper Madison School
+        category: building
+        address: Buffalo Jump Rd.
+        city: Three Forks
+        county: Gallatin
+        state: Montana
+        lon: -111.46936125799999
+        lat: 45.74375977600005
+        listed: 1983-01-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001068.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001068.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83001068
+      match:
+        status: matched
+        gers: 39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9
+        tier: N
+        queueScore: null
+        distanceM: 459.8
+        areaM2: 100.2
+        assumptive: true
+        evidence:
+        - Nearest 32c23a48/d2c7ce11 (348/360m, 10900 Buffalo Jump Rd) rejected farm cluster
+        - 'Reassigned 39ab8cd8 (460m W, 100.2m2 14.7x7.1, CONTAINS 10975 Buffalo Jump Rd, place Old Madisson Valley School
+          House 0.9m): definite name/address convergence. Queue tier N noted'
+        candidates:
+        - gers: 32c23a48-5c40-4ab7-98b1-2932d3fe5da5
+          distanceM: 347.7
+          areaM2: 135.1
+          widthM: 17.3
+          depthM: 8.3
+          height: 3.587536096572876
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.47405
+                - 45.7439487
+              - - -111.474047
+                - 45.7438776
+              - - -111.4738273
+                - 45.7438821
+              - - -111.4738303
+                - 45.7439532
+              - - -111.47405
+                - 45.7439487
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '10900'
+            street: Buffalo Jump Road
+            distM: 27.3
+            inside: false
+          nearPlaces: []
+        - gers: d2c7ce11-a00b-4805-a422-68d00d249d43
+          distanceM: 359.7
+          areaM2: 187.6
+          widthM: 21.0
+          depthM: 19.9
+          height: 4.48831844329834
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4741573
+                - 45.744154
+              - - -111.4742379
+                - 45.7440871
+              - - -111.4740477
+                - 45.7439756
+              - - -111.4739671
+                - 45.7440425
+              - - -111.4741573
+                - 45.744154
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '10900'
+            street: Buffalo Jump Road
+            distM: 6.3
+            inside: false
+          nearPlaces: []
+        - gers: 39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9
+          distanceM: 459.8
+          areaM2: 100.2
+          widthM: 14.7
+          depthM: 7.1
+          height: 3.5320346355438232
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4754383
+                - 45.7434104
+              - - -111.4754394
+                - 45.7433487
+              - - -111.4752517
+                - 45.743347
+              - - -111.4752506
+                - 45.7434088
+              - - -111.4754383
+                - 45.7434104
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '10975'
+            street: Buffalo Jump Road
+            distM: 0.0
+            inside: true
+          nearPlaces:
+          - name: Old Madisson Valley School House
+            distM: 0.9
+            inside: false
+        - gers: 81875e24-8612-4a20-8ec0-ad049d11e232
+          distanceM: 467.4
+          areaM2: 103.7
+          widthM: 11.2
+          depthM: 10.4
+          height: 2.114321708679199
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.475288
+                - 45.7448878
+              - - -111.4751516
+                - 45.7448827
+              - - -111.4751449
+                - 45.7449705
+              - - -111.4752813
+                - 45.7449755
+              - - -111.475288
+                - 45.7448878
+          alreadyInIndexCounty: null
+          nearAddresses: []
+          nearPlaces: []
+        - gers: eff649e1-bf41-46d5-8d6f-a524477cd956
+          distanceM: 514.5
+          areaM2: 137.9
+          widthM: 15.7
+          depthM: 9.6
+          height: 4.8829450607299805
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -111.4753434
+                - 45.7459834
+              - - -111.4753437
+                - 45.745974
+              - - -111.4754241
+                - 45.7459753
+              - - -111.4754266
+                - 45.7459005
+              - - -111.4752282
+                - 45.7458973
+              - - -111.4752254
+                - 45.7459815
+              - - -111.4753434
+                - 45.7459834
+          alreadyInIndexCounty: null
+          nearAddresses:
+          - number: '10787'
+            street: Buffalo Jump Road
+            distM: 0.0
+            inside: true
+          nearPlaces: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.48229360922772
+        - 45.734705805907026
+        - -111.45643303784726
+        - 45.752812318470504
+        expansionM: 1000
+        candidateSource: '83001068'
+      evidence:
+        stories: 1
+        materials: wood frame shiplap, concrete foundation
+        roof: gable-ended, vestibule gable E
+        style: enclosed vestibule type E 1900/1920s form
+        features: enclosed entry vestibule E, window band one side (S), privies W not modeled
+        quotes:
+        - wood frame, gable ended school house with ship lap siding
+        - enclosed entry vestibule has been added to the east wall
+        - band of windows on one side of the building only
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001068.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001068.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/83001068
+        cache:
+        - conflation/tierc-t2/cache/83001068-Text.pdf
+        - conflation/tierc-t2/cache/83001068-Photos.pdf
+        label: null
+        readViewed: Nomination/inventory text read (pdftotext) + photo pages viewed (pdftoppm sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/gallatin/models-by-gers/39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9.gltf
+        bytes: 34375
+        sha256: fd9af722b9d9363b5415357c03077737c14c1e7fc4198014e558459d5686dffa
+        iterations: 3
+        eaveHeightM: 3.5
+        totalHeightM: 6.0
+        script: pipeline/manual/83001068.py
+        review: pipeline/manual-review/83001068-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 4
+          features: 4
+          materials: 3.5
+          footprintFit: 4
+        gaps: *id027
+      provenance:
+        method: 'Tier C tranche 2 Gallatin 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC actual
+          fetch (buildings/addresses/places phase1+1b all-envelope+1c joins; corrected-center envelopes phase1d/UTM where
+          queue point demonstrably wrong), candidate rejection/reassignment, claimed GERS excluded; MANUAL bespoke from nomination
+          text read + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical
+          judge; no generic generator, no photo textures, no Overpass'
+        phase1: conflation/tierc-t2/phase1.json
+        phase1b: conflation/tierc-t2/phase1b.json
+        phase1c: conflation/tierc-t2/phase1c.json
+        phase1d: conflation/tierc-t2/phase1d.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/83001068-render1.png
+        - pipeline/manual-review/83001068-render2.png
+        - pipeline/manual-review/83001068-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCBatchC:
   date: '2026-12-28'
@@ -22764,3 +26460,21 @@ pipelineChurnTierCBatchC:
   expansionM: 1000
   crs: WGS84; metric EPSG:32612
   phase1: conflation/montana-tierc-batchc/phase1.json
+pipelineChurnTierCT2Gallatin:
+  date: '2026-12-28'
+  refs:
+  - '83001063'
+  - '87002321'
+  - '81000347'
+  - '81000356'
+  - '82003167'
+  - '81000364'
+  - '81000342'
+  - '81000344'
+  - '81000360'
+  - '66000433'
+  - '81000358'
+  - '83001068'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t2/phase1.json
