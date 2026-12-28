@@ -3,11 +3,11 @@ state: montana
 county: Silver Bow
 countySlug: silver_bow
 counts:
-  entries: 12
-  finished: 12
+  entries: 13
+  finished: 13
   held: 0
   queued: 0
-  publishableRefs: 12
+  publishableRefs: 13
 models:
   080d6f69-f7cd-4be4-acc1-b941b1ecd581:
     gersId: 080d6f69-f7cd-4be4-acc1-b941b1ecd581
@@ -4290,3 +4290,406 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/95000661.py
+  a7234907-c2eb-48f1-b079-4cae883250be:
+    gersId: a7234907-c2eb-48f1-b079-4cae883250be
+    nrhpRefs:
+    - '87002306'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Silver Bow
+    countySlug: silver_bow
+    alsoInCounties: []
+    modelFile: models-by-gers/a7234907-c2eb-48f1-b079-4cae883250be.gltf
+    modelPath: models/montana/silver_bow/models-by-gers/a7234907-c2eb-48f1-b079-4cae883250be.gltf
+    bytes: 139145
+    sha256: d63797b84b1f530c261660de43a750dac38a7645c313954f0994b37192e399bd
+    web:
+    - ref: '87002306'
+      name: Madison Grade School
+      city: Butte
+      county: Silver Bow
+      address: 45 E. Greenwood
+      lon: -112.53581175499994
+      lat: 45.989801456000066
+      gers: a7234907-c2eb-48f1-b079-4cae883250be
+      manual: true
+      assumptive: true
+      eave: 4.6
+      total: 10.9
+      bytes: 139145
+      path: models/montana/silver_bow/models-by-gers/a7234907-c2eb-48f1-b079-4cae883250be.gltf
+      iterations: 3
+      gaps: &id001
+      - Rectangle merges 1917 school + 1955 rear extension; gable projections not traced
+      - Rear extension modelled as flat-roof north strip
+      - Terra-cotta detail simplified to bands/towers
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002306.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002306.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002306
+    metadata:
+      nrhp:
+        ref: '87002306'
+        name: Madison Grade School
+        category: building
+        address: 45 E. Greenwood
+        city: Butte
+        county: Silver Bow
+        state: Montana
+        lon: -112.53581175499994
+        lat: 45.989801456000066
+        listed: 1988-01-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002306.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002306.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87002306
+      match:
+        status: matched
+        gers: a7234907-c2eb-48f1-b079-4cae883250be
+        tier: B
+        queueScore: 29.8
+        distanceM: 14.74
+        areaM2: 1261.8
+        assumptive: true
+        evidence:
+        - 'Nearest a7234907 (14.7m, 1261.8m2, 39.4x31.8m rectangle, ML h4.78) accepted assumptive: contains 45 West Greenwood
+          Avenue (listed 45 E Greenwood); rectangle merges 1917 school + 1955 rear extension, gable projections not traced'
+        - Other candidates are S Colorado St houses 25m+, no school scale/address
+        candidates:
+        - gers: a7234907-c2eb-48f1-b079-4cae883250be
+          distanceM: 14.74
+          distToNrhpM: null
+          areaM2: 1261.8
+          widthM: 40.04
+          depthM: 32.76
+          height: 4.777606010437012
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888546288@1
+            update_time: '2020-12-26T07:04:32.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.536511
+                - 45.989653
+              - - -112.536002
+                - 45.989653
+              - - -112.536002
+                - 45.989941
+              - - -112.536511
+                - 45.989941
+              - - -112.536511
+                - 45.989653
+          nearAddresses:
+          - number: '45'
+            street: West Greenwood Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.53623924399994
+            - 45.98986039700003
+          - number: '2324'
+            street: South Dakota Street
+            distToFootprintM: 14.3
+            inside: false
+            lonlat:
+            - -112.53658482399999
+            - 45.99005880300007
+          - number: '2329'
+            street: South Colorado Street
+            distToFootprintM: 19.7
+            inside: false
+            lonlat:
+            - -112.53581808099995
+            - 45.99006346500005
+          nearPlaces: []
+          hits: null
+        - gers: c633a083-0171-4107-a76d-47c3bc285cde
+          distanceM: 25.7
+          distToNrhpM: null
+          areaM2: 100.3
+          widthM: 13.62
+          depthM: 7.7
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888546484@1
+            update_time: '2020-12-26T07:06:49.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.53548
+                - 45.989821
+              - - -112.53548
+                - 45.989754
+              - - -112.535306
+                - 45.989754
+              - - -112.535306
+                - 45.989821
+              - - -112.53548
+                - 45.989821
+          nearAddresses:
+          - number: '2336'
+            street: South Colorado Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.53536054599999
+            - 45.98978589800004
+          - number: '2340'
+            street: South Colorado Street
+            distToFootprintM: 11.4
+            inside: false
+            lonlat:
+            - -112.53535556999998
+            - 45.989651681000055
+          - number: '2330'
+            street: South Colorado Street
+            distToFootprintM: 13.2
+            inside: false
+            lonlat:
+            - -112.53541368299994
+            - 45.98994010400003
+          nearPlaces: []
+          hits: null
+        - gers: a19adf7a-2ef5-406a-a1ed-36c1e7f1b138
+          distanceM: 26.37
+          distToNrhpM: null
+          areaM2: 84.4
+          widthM: 13.21
+          depthM: 6.7
+          height: 3.904761791229248
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888546483@1
+            update_time: '2020-12-26T07:06:49.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.535512
+                - 45.989972
+              - - -112.535512
+                - 45.989914
+              - - -112.535343
+                - 45.989914
+              - - -112.535343
+                - 45.989972
+              - - -112.535512
+                - 45.989972
+          nearAddresses:
+          - number: '2330'
+            street: South Colorado Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.53541368299994
+            - 45.98994010400003
+          - number: '2336'
+            street: South Colorado Street
+            distToFootprintM: 14.2
+            inside: false
+            lonlat:
+            - -112.53536054599999
+            - 45.98978589800004
+          - number: '2329'
+            street: South Colorado Street
+            distToFootprintM: 25.8
+            inside: false
+            lonlat:
+            - -112.53581808099995
+            - 45.99006346500005
+          - number: '2340'
+            street: South Colorado Street
+            distToFootprintM: 29.2
+            inside: false
+            lonlat:
+            - -112.53535556999998
+            - 45.989651681000055
+          nearPlaces: []
+          hits: null
+        - gers: 193d3bb4-40fa-4373-83d0-ffa4d9020689
+          distanceM: 29.23
+          distToNrhpM: null
+          areaM2: 114.7
+          widthM: 12.19
+          depthM: 9.79
+          height: 4.254497528076172
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888546485@1
+            update_time: '2020-12-26T07:06:49.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.535472
+                - 45.989601
+              - - -112.535317
+                - 45.989601
+              - - -112.535317
+                - 45.989687
+              - - -112.535472
+                - 45.989687
+              - - -112.535472
+                - 45.989601
+          nearAddresses:
+          - number: '2340'
+            street: South Colorado Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.53535556999998
+            - 45.989651681000055
+          - number: '2336'
+            street: South Colorado Street
+            distToFootprintM: 11.0
+            inside: false
+            lonlat:
+            - -112.53536054599999
+            - 45.98978589800004
+          - number: '2330'
+            street: South Colorado Street
+            distToFootprintM: 28.1
+            inside: false
+            lonlat:
+            - -112.53541368299994
+            - 45.98994010400003
+          nearPlaces: []
+          hits: null
+        - gers: 303a81a9-c31a-49b9-a038-1a2a27956573
+          distanceM: 48.54
+          distToNrhpM: null
+          areaM2: 74.8
+          widthM: 5.91
+          depthM: 13.33
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888546296@1
+            update_time: '2020-12-26T07:04:32.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.535207
+                - 45.990035
+              - - -112.535207
+                - 45.989916
+              - - -112.535134
+                - 45.989916
+              - - -112.535134
+                - 45.990035
+              - - -112.535207
+                - 45.990035
+          nearAddresses:
+          - number: '2330'
+            street: South Colorado Street
+            distToFootprintM: 16.0
+            inside: false
+            lonlat:
+            - -112.53541368299994
+            - 45.98994010400003
+          - number: '2336'
+            street: South Colorado Street
+            distToFootprintM: 18.7
+            inside: false
+            lonlat:
+            - -112.53536054599999
+            - 45.98978589800004
+          - number: '2323'
+            street: South Main Street
+            distToFootprintM: 27.7
+            inside: false
+            lonlat:
+            - -112.53483477699996
+            - 45.99017186700007
+          nearPlaces: []
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id002
+        - -112.54897023004285
+        - 45.98063015837018
+        - -112.52265745959222
+        - 45.998971389415715
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: polychromated brick veneer, white terra cotta trim, concrete foundation
+        roof: slate intersecting gables, main E-W + 3 N-S gables
+        style: Collegiate Gothic 1917
+        features: south central gable entry recessed terra-cotta surround, mock towers crenelated parapets flanking gables,
+          10/10 + 8/8 windows terra-cotta trim, terra-cotta bands/caps, 2 chimneys, 1955 flat rear extension
+        quotes:
+        - one-story, polychromated brick-veneer Collegiate Gothic style structure
+        - slate roof of intersecting gables
+        - south facade contains the main entry in the central gable end
+        - flanking the gable end are two mock towers with white crenelated parapets
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002306.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002306.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87002306
+        cache:
+        - conflation/missoula-singles-churn/cache/87002306-Text.pdf
+        - conflation/missoula-singles-churn/cache/87002306-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/silver_bow/models-by-gers/a7234907-c2eb-48f1-b079-4cae883250be.gltf
+        bytes: 139145
+        sha256: d63797b84b1f530c261660de43a750dac38a7645c313954f0994b37192e399bd
+        iterations: 3
+        eaveHeightM: 4.6
+        totalHeightM: 10.9
+        script: pipeline/manual/87002306.py
+        review: pipeline/manual-review/87002306-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 4
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        iterations:
+        - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/87002306-render1.png
+        - pipeline/manual-review/87002306-render2.png
+        - pipeline/manual-review/87002306-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '87002306': *id002

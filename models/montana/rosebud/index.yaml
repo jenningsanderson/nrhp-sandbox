@@ -3,11 +3,11 @@ state: montana
 county: Rosebud
 countySlug: rosebud
 counts:
-  entries: 11
-  finished: 11
+  entries: 14
+  finished: 14
   held: 0
   queued: 0
-  publishableRefs: 11
+  publishableRefs: 14
 models:
   00c2083f-d51f-412c-bda6-d8fb7ee00bfa:
     gersId: 00c2083f-d51f-412c-bda6-d8fb7ee00bfa
@@ -3736,3 +3736,891 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/04001381.py
+  909c8459-6bd5-4fc0-946d-219fcaf029b4:
+    gersId: 909c8459-6bd5-4fc0-946d-219fcaf029b4
+    nrhpRefs:
+    - '90000086'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Rosebud
+    countySlug: rosebud
+    alsoInCounties: []
+    modelFile: models-by-gers/909c8459-6bd5-4fc0-946d-219fcaf029b4.gltf
+    modelPath: models/montana/rosebud/models-by-gers/909c8459-6bd5-4fc0-946d-219fcaf029b4.gltf
+    bytes: 33892
+    sha256: 681193a28689968b507f0f39656010a3562bcef9b77b2542a8951c4a12b97b68
+    web:
+    - ref: '90000086'
+      name: Brotherhood of Locomotive Engineers Hall
+      city: Forsyth
+      county: Rosebud
+      address: 262 S. 7th Ave.
+      lon: -106.67983
+      lat: 46.262049
+      gers: 909c8459-6bd5-4fc0-946d-219fcaf029b4
+      manual: true
+      assumptive: true
+      eave: 3.1
+      total: 6.15
+      bytes: 33892
+      path: models/montana/rosebud/models-by-gers/909c8459-6bd5-4fc0-946d-219fcaf029b4.gltf
+      iterations: 3
+      gaps: &id001
+      - Assumptive footprint (see evidence); if field/OSM shows hall merged into 5295fa09, rematch needed
+      - Colours white stucco per text, B/W photo
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000086.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000086.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000086
+    metadata:
+      nrhp:
+        ref: '90000086'
+        name: Brotherhood of Locomotive Engineers Hall
+        category: building
+        address: 262 S. 7th Ave.
+        city: Forsyth
+        county: Rosebud
+        state: Montana
+        lon: -106.68091796499999
+        lat: 46.26170470300008
+        listed: 1990-02-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000086.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000086.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000086
+      match:
+        status: matched
+        gers: 909c8459-6bd5-4fc0-946d-219fcaf029b4
+        tier: B
+        queueScore: 29.6
+        distanceM: 87.6
+        areaM2: 49.3
+        assumptive: true
+        evidence:
+        - 'Nearest cb708d59/b2dee74d (15-16m, S 6th Ave houses 250/242) rejected: NRHP point is a block west of listed 262
+          S 7th Ave; west-side-of-7th text + address sequence 209/241/245/262/280/350 S 7th places hall NW of 280 house'
+        - '5295fa09 (197.6m2, contains 280 South 7TH Avenue) rejected as hall: house-scale merged plan, not small single-level
+          rectangular hall'
+        - 'Reassigned 909c8459 (49.3m2, 8.6x5.6m rectangle, 87.6m from NRHP pt) immediately NW of 280 house along 7th Ave
+          = 262 address position, small end-gable scale; marker at S7th/Front postal 278 corroborates vicinity. ASSUMPTIVE:
+          could be ancillary building; no name/address point inside'
+        candidates:
+        - gers: cb708d59-9710-4716-bc9c-7ef05adea1fc
+          distM: 15.6
+          area: 108.1
+          w: 21.8
+          d: 17.4
+          h: 3.2640509605407715
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.681195
+          - 46.261549
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6810498
+                - 46.2615884
+              - - -106.6810818
+                - 46.2616231
+              - - -106.6813395
+                - 46.2615094
+              - - -106.6813074
+                - 46.2614747
+              - - -106.6810498
+                - 46.2615884
+        - gers: b2dee74d-f7c4-488c-8847-35057dbedd19
+          distM: 16.1
+          area: 126.9
+          w: 20.0
+          d: 16.3
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.681256
+          - 46.261635
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.68112
+                - 46.2616678
+              - - -106.681155
+                - 46.2617071
+              - - -106.6813146
+                - 46.2616392
+              - - -106.6813251
+                - 46.2616509
+              - - -106.6813785
+                - 46.2616282
+              - - -106.6813665
+                - 46.2616148
+              - - -106.6813848
+                - 46.261607
+              - - -106.6813502
+                - 46.2615681
+              - - -106.6812449
+                - 46.261613
+              - - -106.6812283
+                - 46.2615943
+              - - -106.6811831
+                - 46.2616135
+              - - -106.6812008
+                - 46.2616334
+              - - -106.68112
+                - 46.2616678
+        - gers: 25902a41-db59-4ea0-be2e-805f3fd1f9d7
+          distM: 18.7
+          area: 111.4
+          w: 15.0
+          d: 13.8
+          h: 4.536467552185059
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.680673
+          - 46.261857
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.680579
+                - 46.2618552
+              - - -106.6806355
+                - 46.2619207
+              - - -106.6807732
+                - 46.261864
+              - - -106.6807178
+                - 46.2617997
+              - - -106.6806642
+                - 46.2618218
+              - - -106.6806493
+                - 46.2618044
+              - - -106.6806109
+                - 46.2618202
+              - - -106.6806248
+                - 46.2618363
+              - - -106.680579
+                - 46.2618552
+        - gers: 3e2a627f-8033-4554-afd8-3125b23eb316
+          distM: 19.3
+          area: 89.4
+          w: 18.0
+          d: 14.8
+          h: 2.565455913543701
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.681102
+          - 46.26148
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6809824
+                - 46.2615116
+              - - -106.681013
+                - 46.2615447
+              - - -106.6812212
+                - 46.261453
+              - - -106.681189
+                - 46.2614182
+              - - -106.6810954
+                - 46.2614594
+              - - -106.6810853
+                - 46.2614483
+              - - -106.6810584
+                - 46.2614601
+              - - -106.6810702
+                - 46.2614729
+              - - -106.6809824
+                - 46.2615116
+        - gers: 03c4a84e-6229-42cc-8424-15ca72ecfb8b
+          distM: 21.3
+          area: 127.1
+          w: 20.8
+          d: 16.7
+          h: 2.755298376083374
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.680759
+          - 46.261963
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6806226
+                - 46.2619875
+              - - -106.6806631
+                - 46.2620344
+              - - -106.6807596
+                - 46.2619945
+              - - -106.6808861
+                - 46.2619423
+              - - -106.6808958
+                - 46.2619383
+              - - -106.6808553
+                - 46.2618914
+              - - -106.6806226
+                - 46.2619875
+        - gers: 909c8459-6bd5-4fc0-946d-219fcaf029b4
+          distM: 87.6
+          area: 49.3
+          w: 10.4
+          d: 9.6
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.67983
+          - 46.262049
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6797628
+                - 46.2620472
+              - - -106.6798013
+                - 46.2620907
+              - - -106.6798973
+                - 46.2620501
+              - - -106.6798589
+                - 46.2620066
+              - - -106.6797628
+                - 46.2620472
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -106.6945608252669
+        - 46.252240071293606
+        - -106.66727090653232
+        - 46.271168156948804
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: wood frame stucco over clapboard, stone foundation
+        roof: end-gable corrugated metal
+        style: vernacular gable-front c.1895
+        features: entry E gable end transom, high narrow 2/2 windows symmetric, triangular pediments, red brick chimney rear
+          W
+        quotes:
+        - small single-level wood-framed building, rectangular in plan, with a wood-framed end-gable roof
+        - only entry door is on the street (east) elevation
+        - red brick chimney with a corbled cap is centered on the rear (west) wall
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000086.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000086.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/90000086
+        cache:
+        - conflation/rosebud-chouteau-churn/cache/90000086-Text.pdf
+        - conflation/rosebud-chouteau-churn/cache/90000086-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheet) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/rosebud/models-by-gers/909c8459-6bd5-4fc0-946d-219fcaf029b4.gltf
+        bytes: 33892
+        sha256: 681193a28689968b507f0f39656010a3562bcef9b77b2542a8951c4a12b97b68
+        iterations: 3
+        eaveHeightM: 3.1
+        totalHeightM: 6.15
+        script: pipeline/manual/90000086.py
+        review: pipeline/manual-review/90000086-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 3
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (STAC-discovered, range-read per-target 1km envelope), candidate rejection/reassignment, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        phase1: conflation/rosebud-chouteau-churn/phase1.json
+        phase1b: conflation/rosebud-chouteau-churn/phase1b.json
+        iterations:
+        - render1 initial sculpt vs photos
+        - render2 judge fixes (see REVIEW.md)
+        - render3 same-agent critical judge pass
+        renders:
+        - pipeline/manual-review/90000086-render1.png
+        - pipeline/manual-review/90000086-render2.png
+        - pipeline/manual-review/90000086-render3.png
+  0ffb28fa-debe-4d13-b94c-4a5a8202473a:
+    gersId: 0ffb28fa-debe-4d13-b94c-4a5a8202473a
+    nrhpRefs:
+    - '90000087'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Rosebud
+    countySlug: rosebud
+    alsoInCounties: []
+    modelFile: models-by-gers/0ffb28fa-debe-4d13-b94c-4a5a8202473a.gltf
+    modelPath: models/montana/rosebud/models-by-gers/0ffb28fa-debe-4d13-b94c-4a5a8202473a.gltf
+    bytes: 37639
+    sha256: 2142ef495cf50e3f3b5f3f06d03de091f01a4cc81a16e1d7015592b41cebca27
+    web:
+    - ref: '90000087'
+      name: Forsyth Water Pumping Station
+      city: Forsyth
+      county: Rosebud
+      address: 3rd Ave. at the Yellowstone River
+      lon: -106.690135
+      lat: 46.266395
+      gers: 0ffb28fa-debe-4d13-b94c-4a5a8202473a
+      manual: true
+      assumptive: true
+      eave: 4.4
+      total: 5.5
+      bytes: 37639
+      path: models/montana/rosebud/models-by-gers/0ffb28fa-debe-4d13-b94c-4a5a8202473a.gltf
+      iterations: 3
+      gaps: &id002
+      - Windows largely blocked in 1989 photo; modeled as 2/2 per text remnants
+      - Roof slight slope approximated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000087.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000087.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000087
+    metadata:
+      nrhp:
+        ref: '90000087'
+        name: Forsyth Water Pumping Station
+        category: building
+        address: 3rd Ave. at the Yellowstone River
+        city: Forsyth
+        county: Rosebud
+        state: Montana
+        lon: -106.69027081199994
+        lat: 46.26624678300004
+        listed: 1990-02-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000087.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000087.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000087
+      match:
+        status: matched
+        gers: 0ffb28fa-debe-4d13-b94c-4a5a8202473a
+        tier: B
+        queueScore: 30.4
+        distanceM: 13.3
+        areaM2: 108.1
+        assumptive: true
+        evidence:
+        - 'Nearest 0ffb28fa (13.3m, 108.1m2 OSM rectangle) accepted: N end of N 3rd Ave at Yellowstone River/dike, S facade
+          vehicular entry orientation matches text'
+        - '7c158b77 (18.2m, 57.4m2 W) rejected: bridge-side smaller structure, not main rectangular brick station'
+        - 'f3468a87 (34.6m, contains 547 North 3RD Avenue) rejected: addressed house E'
+        candidates:
+        - gers: 0ffb28fa-debe-4d13-b94c-4a5a8202473a
+          distM: 13.3
+          area: 108.1
+          w: 14.3
+          d: 14.8
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.690135
+          - 46.266395
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6901465
+                - 46.266329
+              - - -106.690044
+                - 46.2663731
+              - - -106.6901237
+                - 46.2664617
+              - - -106.6902262
+                - 46.2664176
+              - - -106.6901465
+                - 46.266329
+        - gers: 7c158b77-7028-4351-88ee-79e619e07163
+          distM: 18.2
+          area: 57.4
+          w: 10.8
+          d: 12.7
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.690411
+          - 46.26643
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6903419
+                - 46.2664083
+              - - -106.6903892
+                - 46.2664609
+              - - -106.6904124
+                - 46.266451
+              - - -106.6904507
+                - 46.2664935
+              - - -106.6904766
+                - 46.2664824
+              - - -106.6904378
+                - 46.2664393
+              - - -106.6904596
+                - 46.2664299
+              - - -106.6904128
+                - 46.2663778
+              - - -106.6903419
+                - 46.2664083
+        - gers: cff22f6f-ae67-4b40-abb9-10447b804e65
+          distM: 31.0
+          area: 4.3
+          w: 2.9
+          d: 2.8
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.69067
+          - 46.266338
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6906505
+                - 46.2663386
+              - - -106.6906739
+                - 46.2663505
+              - - -106.6906887
+                - 46.2663365
+              - - -106.6906653
+                - 46.2663246
+              - - -106.6906505
+                - 46.2663386
+        - gers: f3468a87-2c76-4b89-a845-8577608bd564
+          distM: 34.6
+          area: 294.7
+          w: 25.5
+          d: 22.0
+          h: 5.185989856719971
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -106.689735
+          - 46.266427
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6898938
+                - 46.2664167
+              - - -106.6898186
+                - 46.2663255
+              - - -106.6895625
+                - 46.2664265
+              - - -106.6896368
+                - 46.2665165
+              - - -106.6897331
+                - 46.2664786
+              - - -106.6897592
+                - 46.2665102
+              - - -106.6898463
+                - 46.2664758
+              - - -106.6898212
+                - 46.2664453
+              - - -106.6898938
+                - 46.2664167
+        - gers: 71e4689b-52a7-4289-9c9c-9e6ec1f4816b
+          distM: 46.0
+          area: 60.9
+          w: 11.0
+          d: 10.8
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -106.689605
+          - 46.266226
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -106.6896755
+                - 46.2662353
+              - - -106.689625
+                - 46.2661783
+              - - -106.6895345
+                - 46.2662166
+              - - -106.6895851
+                - 46.2662736
+              - - -106.6896755
+                - 46.2662353
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -106.70391348546497
+        - 46.25678306909578
+        - -106.67662393911414
+        - 46.27570931826618
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: load-bearing red brick, concrete foundation/floor
+        roof: wood end-gable slight slope, asphalt
+        style: vernacular industrial 1906
+        features: reinforced corners, overhanging brick cornice, S vehicular overhead door metal lintel, concrete sills brick
+          relieving arches
+        quotes:
+        - single-level rectangular building constructed of load-bearing red brick with reinforced corners
+        - primary (south) facade is marked by a large vehicular entry area
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000087.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000087.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/90000087
+        cache:
+        - conflation/rosebud-chouteau-churn/cache/90000087-Text.pdf
+        - conflation/rosebud-chouteau-churn/cache/90000087-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheet) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/rosebud/models-by-gers/0ffb28fa-debe-4d13-b94c-4a5a8202473a.gltf
+        bytes: 37639
+        sha256: 2142ef495cf50e3f3b5f3f06d03de091f01a4cc81a16e1d7015592b41cebca27
+        iterations: 3
+        eaveHeightM: 4.4
+        totalHeightM: 5.5
+        script: pipeline/manual/90000087.py
+        review: pipeline/manual-review/90000087-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 4
+        gaps: *id002
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (STAC-discovered, range-read per-target 1km envelope), candidate rejection/reassignment, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        phase1: conflation/rosebud-chouteau-churn/phase1.json
+        phase1b: conflation/rosebud-chouteau-churn/phase1b.json
+        iterations:
+        - render1 initial sculpt vs photos
+        - render2 judge fixes (see REVIEW.md)
+        - render3 same-agent critical judge pass
+        renders:
+        - pipeline/manual-review/90000087-render1.png
+        - pipeline/manual-review/90000087-render2.png
+        - pipeline/manual-review/90000087-render3.png
+  f0d646cb-9ecc-4372-9b73-6857ae054259:
+    gersId: f0d646cb-9ecc-4372-9b73-6857ae054259
+    nrhpRefs:
+    - '94001068'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Rosebud
+    countySlug: rosebud
+    alsoInCounties: []
+    modelFile: models-by-gers/f0d646cb-9ecc-4372-9b73-6857ae054259.gltf
+    modelPath: models/montana/rosebud/models-by-gers/f0d646cb-9ecc-4372-9b73-6857ae054259.gltf
+    bytes: 81823
+    sha256: 50c225af487928291668137aedec0ceb3445b059ac999e3a1b7ad55f7cceb06f
+    web:
+    - ref: '94001068'
+      name: Ingomar Public School
+      city: Ingomar
+      county: Rosebud
+      address: Second Ave.
+      lon: -107.372874
+      lat: 46.576835
+      gers: f0d646cb-9ecc-4372-9b73-6857ae054259
+      manual: true
+      assumptive: true
+      eave: 3.6
+      total: 11.6
+      bytes: 81823
+      path: models/montana/rosebud/models-by-gers/f0d646cb-9ecc-4372-9b73-6857ae054259.gltf
+      iterations: 3
+      gaps: &id003
+      - Porch/tower positions inferred within L footprint from S photos
+      - Interior not modeled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001068.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001068.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001068
+    metadata:
+      nrhp:
+        ref: '94001068'
+        name: Ingomar Public School
+        category: building
+        address: Second Ave.
+        city: Ingomar
+        county: Rosebud
+        state: Montana
+        lon: -107.37194370599997
+        lat: 46.577232397000046
+        listed: 1994-09-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001068.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001068.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94001068
+      match:
+        status: matched
+        gers: f0d646cb-9ecc-4372-9b73-6857ae054259
+        tier: B
+        queueScore: 27.0
+        distanceM: 69.3
+        areaM2: 381.4
+        assumptive: true
+        evidence:
+        - 'Nearest 258fd211 (22.7m, 120.2m2, contains 501 First Avenue) rejected: house NE, not L-plan school on Second Ave'
+        - 'Reassigned f0d646cb (69.3m, 381.4m2 L-plan, 403 Second Avenue at S edge) : L-shaped plan, S entrance/bell-tower/window-bank
+          composition matches photos; boundary excludes gymnasium W'
+        - '59a416ab (523m2 NW, 306 Third Street) rejected: 1965 steel gymnasium excluded by nomination boundary'
+        candidates:
+        - gers: 258fd211-44d2-427f-9a0b-07ec0f12656b
+          distM: 22.7
+          area: 120.2
+          w: 18.9
+          d: 18.8
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -107.371911
+          - 46.577509
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3717921
+                - 46.5774592
+              - - -107.3719799
+                - 46.5775985
+              - - -107.3720315
+                - 46.5775657
+              - - -107.3718993
+                - 46.5774676
+              - - -107.371919
+                - 46.577455
+              - - -107.3718948
+                - 46.5774371
+              - - -107.3718769
+                - 46.5774485
+              - - -107.3718455
+                - 46.5774252
+              - - -107.3717921
+                - 46.5774592
+        - gers: 07921d55-98df-4218-909c-18bdb80d5fb3
+          distM: 56.0
+          area: 17.1
+          w: 6.2
+          d: 3.5
+          h: null
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -107.371804
+          - 46.576723
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.371764
+                - 46.576711
+              - - -107.371766
+                - 46.576737
+              - - -107.371843
+                - 46.576734
+              - - -107.371841
+                - 46.576708
+              - - -107.371764
+                - 46.576711
+        - gers: f0d646cb-9ecc-4372-9b73-6857ae054259
+          distM: 69.3
+          area: 381.4
+          w: 25.0
+          d: 19.7
+          h: 5.326303005218506
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          centroid:
+          - -107.372874
+          - 46.576835
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3727297
+                - 46.576763
+              - - -107.372732
+                - 46.5769284
+              - - -107.3729069
+                - 46.5769273
+              - - -107.3729061
+                - 46.576873
+              - - -107.3730481
+                - 46.5768721
+              - - -107.3730465
+                - 46.5767609
+              - - -107.3727297
+                - 46.576763
+        - gers: ea924af9-69f5-40e0-9548-12f7c110f8ee
+          distM: 86.2
+          area: 20.6
+          w: 5.7
+          d: 5.2
+          h: 3.8562660217285156
+          floors: null
+          name: null
+          src:
+          - Microsoft ML Buildings
+          centroid:
+          - -107.373063
+          - 46.577028
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3730893
+                - 46.5770057
+              - - -107.3730268
+                - 46.5770131
+              - - -107.3730363
+                - 46.5770507
+              - - -107.3730987
+                - 46.5770432
+              - - -107.3730893
+                - 46.5770057
+        - gers: 99c1312a-6c36-43b7-8808-b0f1c27af3ee
+          distM: 89.1
+          area: 137.5
+          w: 17.0
+          d: 9.3
+          h: null
+          floors: null
+          name: null
+          src:
+          - OpenStreetMap
+          centroid:
+          - -107.372592
+          - 46.577985
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3725044
+                - 46.5779762
+              - - -107.3725031
+                - 46.5780259
+              - - -107.3726919
+                - 46.5780284
+              - - -107.3726941
+                - 46.5779479
+              - - -107.3724751
+                - 46.5779451
+              - - -107.3724743
+                - 46.5779758
+              - - -107.3725044
+                - 46.5779762
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -107.38556606963623
+        - 46.56783679421402
+        - -107.35831705873255
+        - 46.58662675756824
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: wood weatherboard, concrete foundation
+        roof: large hip flared eaves, wood shingle
+        style: hip-roofed schoolhouse 1913/1915
+        features: L-plan, S portico/porch, bell tower pyramidal roof flagpole open carillon crossbuck windows, banks double-hung
+          windows, brick chimney
+        quotes:
+        - large hip-roofed building that is L-shaped in plan
+        - bell tower projecting upward from the center of the south-facing downslope of the roof
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001068.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001068.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/94001068
+        cache:
+        - conflation/rosebud-chouteau-churn/cache/94001068-Text.pdf
+        - conflation/rosebud-chouteau-churn/cache/94001068-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheet) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/rosebud/models-by-gers/f0d646cb-9ecc-4372-9b73-6857ae054259.gltf
+        bytes: 81823
+        sha256: 50c225af487928291668137aedec0ceb3445b059ac999e3a1b7ad55f7cceb06f
+        iterations: 3
+        eaveHeightM: 3.6
+        totalHeightM: 11.6
+        script: pipeline/manual/94001068.py
+        review: pipeline/manual-review/94001068-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 4
+          openingsBays: 4
+          features: 4.5
+          materials: 4
+          footprintFit: 4
+        gaps: *id003
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (STAC-discovered, range-read per-target 1km envelope), candidate rejection/reassignment, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        phase1: conflation/rosebud-chouteau-churn/phase1.json
+        phase1b: conflation/rosebud-chouteau-churn/phase1b.json
+        iterations:
+        - render1 initial sculpt vs photos
+        - render2 judge fixes (see REVIEW.md)
+        - render3 same-agent critical judge pass
+        renders:
+        - pipeline/manual-review/94001068-render1.png
+        - pipeline/manual-review/94001068-render2.png
+        - pipeline/manual-review/94001068-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnRosebudChouteau:
+  date: '2026-12-28'
+  scope: Rosebud unmatched Tier B not in index (3)
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/rosebud-chouteau-churn/phase1.json

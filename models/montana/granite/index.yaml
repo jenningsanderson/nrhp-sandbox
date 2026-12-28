@@ -3,11 +3,11 @@ state: montana
 county: Granite
 countySlug: granite
 counts:
-  entries: 6
-  finished: 6
+  entries: 7
+  finished: 7
   held: 0
   queued: 0
-  publishableRefs: 6
+  publishableRefs: 7
 models:
   0ecef72d-9a61-425a-abd4-2dd10ca564ea:
     gersId: 0ecef72d-9a61-425a-abd4-2dd10ca564ea
@@ -1298,3 +1298,347 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/80002420.py
+  bf5198c5-d22a-4b76-ad72-fa055368118f:
+    gersId: bf5198c5-d22a-4b76-ad72-fa055368118f
+    nrhpRefs:
+    - '86002787'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Granite
+    countySlug: granite
+    alsoInCounties: []
+    modelFile: models-by-gers/bf5198c5-d22a-4b76-ad72-fa055368118f.gltf
+    modelPath: models/montana/granite/models-by-gers/bf5198c5-d22a-4b76-ad72-fa055368118f.gltf
+    bytes: 58557
+    sha256: 447e6de9e3f89f4128b15d75e55fddc863b760e423cf223dba1b848f66abdde2
+    web:
+    - ref: '86002787'
+      name: Ringeling House
+      city: Philipsburg
+      county: Granite
+      address: Caledonian Mining Claim, E of Doe and Morse Addition
+      lon: -113.29001143399995
+      lat: 46.327745125000035
+      gers: bf5198c5-d22a-4b76-ad72-fa055368118f
+      manual: true
+      assumptive: true
+      eave: 3.45
+      total: 6.55
+      bytes: 58557
+      path: models/montana/granite/models-by-gers/bf5198c5-d22a-4b76-ad72-fa055368118f.gltf
+      iterations: 3
+      gaps: &id001
+      - Single exterior photo (looking NE); other elevations inferred
+      - Garage east via breezeway not separate footprint, not modeled
+      - Intersecting roofs simplified prisms
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002787.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002787.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002787
+    metadata:
+      nrhp:
+        ref: '86002787'
+        name: Ringeling House
+        category: building
+        address: Caledonian Mining Claim, E of Doe and Morse Addition
+        city: Philipsburg
+        county: Granite
+        state: Montana
+        lon: -113.29001143399995
+        lat: 46.327745125000035
+        listed: 1986-12-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002787.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002787.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86002787
+      match:
+        status: matched
+        gers: bf5198c5-d22a-4b76-ad72-fa055368118f
+        tier: B
+        queueScore: 28.0
+        distanceM: 19.88
+        areaM2: 147.9
+        assumptive: true
+        evidence:
+        - 'Nearest bf5198c5 (19.9m, 147.9m2, 12.3x11.9m OSM) accepted assumptive: immediately north of 423 Galena Road address
+          point / NRHP point, square 1.5-story brick house plan'
+        - '0f561426 (206m2, contains 421 Galena Road, long 21.5m N-S plan) rejected: addressed neighbour SW, plan too long
+          for house+garage east breezeway in photo looking NE'
+        - Garage east connected by breezeway (text) is not a separate footprint in latest Overture; not modeled
+        candidates:
+        - gers: bf5198c5-d22a-4b76-ad72-fa055368118f
+          distanceM: 19.88
+          distToNrhpM: null
+          areaM2: 147.9
+          widthM: 12.81
+          depthM: 12.46
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w790340986@1
+            update_time: '2020-04-10T10:52:13.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.290138
+                - 46.327901
+              - - -113.290136
+                - 46.328009
+              - - -113.290296
+                - 46.32801
+              - - -113.290298
+                - 46.327902
+              - - -113.290138
+                - 46.327901
+          nearAddresses:
+          - number: '423'
+            street: Galena Road
+            distToFootprintM: 12.4
+            inside: false
+            lonlat:
+            - -113.29008672899994
+            - 46.327794862000076
+          nearPlaces: []
+          hits: null
+        - gers: 0f561426-89c0-48ab-b4d1-43c9758016c3
+          distanceM: 29.81
+          distToNrhpM: null
+          areaM2: 206.0
+          widthM: 12.95
+          depthM: 21.46
+          height: 3.3110835552215576
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w790340990@1
+            update_time: '2020-04-10T10:52:13.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.290528
+                - 46.327737
+              - - -113.290538
+                - 46.327549
+              - - -113.290421
+                - 46.327546
+              - - -113.290418
+                - 46.327613
+              - - -113.290376
+                - 46.327612
+              - - -113.290374
+                - 46.327651
+              - - -113.290409
+                - 46.327651
+              - - -113.290405
+                - 46.327733
+              - - -113.290528
+                - 46.327737
+          nearAddresses:
+          - number: '421'
+            street: Galena Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.29038464299998
+            - 46.327629451000064
+          - number: '423'
+            street: Galena Road
+            distToFootprintM: 25.5
+            inside: false
+            lonlat:
+            - -113.29008672899994
+            - 46.327794862000076
+          nearPlaces: []
+          hits: null
+        - gers: 6d1dd07a-8c7d-44d5-b12c-96ac356ba966
+          distanceM: 62.91
+          distToNrhpM: null
+          areaM2: 96.1
+          widthM: 9.96
+          depthM: 13.06
+          height: 3.520907402038574
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w790340988@1
+            update_time: '2020-04-10T10:52:13.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.290946
+                - 46.327941
+              - - -113.290946
+                - 46.327826
+              - - -113.29082
+                - 46.327826
+              - - -113.29082
+                - 46.327908
+              - - -113.290919
+                - 46.327908
+              - - -113.290919
+                - 46.327941
+              - - -113.290946
+                - 46.327941
+          nearAddresses:
+          - number: '415'
+            street: Galena Road
+            distToFootprintM: 0.1
+            inside: false
+            lonlat:
+            - -113.29094700499996
+            - 46.327868452000075
+          nearPlaces: []
+          hits: null
+        - gers: 4c52e788-934c-425a-9255-a1434c4fa524
+          distanceM: 76.88
+          distToNrhpM: null
+          areaM2: 131.6
+          widthM: 10.09
+          depthM: 13.84
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w790340987@1
+            update_time: '2020-04-10T10:52:13.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.291008
+                - 46.327787
+              - - -113.291008
+                - 46.327909
+              - - -113.291134
+                - 46.327909
+              - - -113.291134
+                - 46.327787
+              - - -113.291008
+                - 46.327787
+          nearAddresses:
+          - number: '415'
+            street: Galena Road
+            distToFootprintM: 4.7
+            inside: false
+            lonlat:
+            - -113.29094700499996
+            - 46.327868452000075
+          nearPlaces: []
+          hits: null
+        - gers: 6edb4cef-552c-480d-bec4-47056e925d67
+          distanceM: 84.07
+          distToNrhpM: null
+          areaM2: 45.8
+          widthM: 4.34
+          depthM: 11.78
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w790340984@1
+            update_time: '2020-04-10T10:52:13.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.290319
+                - 46.32701
+              - - -113.29032
+                - 46.326905
+              - - -113.290269
+                - 46.326905
+              - - -113.290268
+                - 46.32701
+              - - -113.290319
+                - 46.32701
+          nearAddresses:
+          - number: '418'
+            street: Galena Road
+            distToFootprintM: 14.1
+            inside: false
+            lonlat:
+            - -113.29050156199997
+            - 46.32700244900008
+          nearPlaces: []
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id002
+        - -113.3033700612279
+        - 46.31849172631452
+        - -113.27665705444686
+        - 46.33699719696566
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: brick, rubble stone foundation, asbestos siding bay
+        roof: intersecting gable + shed + hipped, wood shingle
+        style: Victorian residence 1887
+        features: enclosed porch, bay windows, brick chimneys (five listed), 1/1 + 2/2 double-hung, garage east breezeway
+          not in footprint
+        quotes:
+        - 1.5-story brick residence with intersecting gable and shed roofs
+        - features an enclosed porch, bay windows, brick chimney
+        - garage to the east has been connected by a breezeway
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002787.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002787.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/86002787
+        cache:
+        - conflation/missoula-singles-churn/cache/86002787-Text.pdf
+        - conflation/missoula-singles-churn/cache/86002787-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/granite/models-by-gers/bf5198c5-d22a-4b76-ad72-fa055368118f.gltf
+        bytes: 58557
+        sha256: 447e6de9e3f89f4128b15d75e55fddc863b760e423cf223dba1b848f66abdde2
+        iterations: 3
+        eaveHeightM: 3.45
+        totalHeightM: 6.55
+        script: pipeline/manual/86002787.py
+        review: pipeline/manual-review/86002787-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3
+          features: 3
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        iterations:
+        - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/86002787-render1.png
+        - pipeline/manual-review/86002787-render2.png
+        - pipeline/manual-review/86002787-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '86002787': *id002

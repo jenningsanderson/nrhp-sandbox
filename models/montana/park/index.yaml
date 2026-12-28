@@ -3,11 +3,11 @@ state: montana
 county: Park
 countySlug: park
 counts:
-  entries: 18
-  finished: 18
+  entries: 19
+  finished: 19
   held: 0
   queued: 0
-  publishableRefs: 18
+  publishableRefs: 19
 models:
   012d5230-449c-4a2f-bc68-035c49d10472:
     gersId: 012d5230-449c-4a2f-bc68-035c49d10472
@@ -5364,3 +5364,364 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/100004940.py
+  137096e0-c8a8-4493-913c-e715e3b14842:
+    gersId: 137096e0-c8a8-4493-913c-e715e3b14842
+    nrhpRefs:
+    - '79001415'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    modelFile: models-by-gers/137096e0-c8a8-4493-913c-e715e3b14842.gltf
+    modelPath: models/montana/park/models-by-gers/137096e0-c8a8-4493-913c-e715e3b14842.gltf
+    bytes: 50884
+    sha256: 97093ab378a721f22036e178765ba85f537596cf56242041bb6754b4ca93195d
+    web:
+    - ref: '79001415'
+      name: Krohne Island House
+      city: Livingston
+      county: Park
+      address: Krohne Island
+      lon: -110.54243772099994
+      lat: 45.67067633200003
+      gers: 137096e0-c8a8-4493-913c-e715e3b14842
+      manual: true
+      assumptive: true
+      eave: 3.55
+      total: 6.9
+      bytes: 50884
+      path: models/montana/park/models-by-gers/137096e0-c8a8-4493-913c-e715e3b14842.gltf
+      iterations: 3
+      gaps: &id001
+      - Front orientation inferred from photo looking east
+      - Screened porch/bay simplified; flat-deck balustrade rails only
+      - Ashlar coursing as bands, no stone texture
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001415.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001415.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001415
+    metadata:
+      nrhp:
+        ref: '79001415'
+        name: Krohne Island House
+        category: building
+        address: Krohne Island
+        city: Livingston
+        county: Park
+        state: Montana
+        lon: -110.54243772099994
+        lat: 45.67067633200003
+        listed: 1979-09-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001415.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001415.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001415
+      match:
+        status: matched
+        gers: 137096e0-c8a8-4493-913c-e715e3b14842
+        tier: B
+        queueScore: 27.3
+        distanceM: 21.96
+        areaM2: 113.3
+        assumptive: true
+        evidence:
+        - 'Nearest 137096e0 (22.0m, 113.3m2, 14.4x7.8m rotated rectangle, ML h4.38) accepted assumptive: contains 1500 East
+          Callender Street + Krohne John D place inside; end of E Callender = Krohne Island per photo caption'
+        - 'a0e77dd7 (141m2, 1492 E Callender) / 3c56c3ae (1490) rejected: neighbouring houses west'
+        candidates:
+        - gers: 137096e0-c8a8-4493-913c-e715e3b14842
+          distanceM: 21.96
+          distToNrhpM: null
+          areaM2: 113.3
+          widthM: 16.51
+          depthM: 13.72
+          height: 4.381713390350342
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w924636951@1
+            update_time: '2021-04-01T04:35:44.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.542153
+                - 45.670723
+              - - -110.541989
+                - 45.670784
+              - - -110.542037
+                - 45.670846
+              - - -110.542201
+                - 45.670785
+              - - -110.542153
+                - 45.670723
+          nearAddresses:
+          - number: '1500'
+            street: East Callender Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -110.54208198099997
+            - 45.67078444300006
+          - number: '1492'
+            street: East Callender Street
+            distToFootprintM: 29.2
+            inside: false
+            lonlat:
+            - -110.54221353399998
+            - 45.67107743500003
+          nearPlaces:
+          - name: Krohne John D
+            categories: null
+            addresses:
+            - freeform: 1500 E Callender St
+              locality: Livingston
+              postcode: '59047'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          hits: null
+        - gers: a0e77dd7-3f40-46fd-a87a-cc7eaedbf3d4
+          distanceM: 37.56
+          distToNrhpM: null
+          areaM2: 141.0
+          widthM: 17.75
+          depthM: 16.57
+          height: 4.38337516784668
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w893901502@1
+            update_time: '2021-04-01T04:35:44.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.5422041
+                - 45.6711465
+              - - -110.5423601
+                - 45.6710641
+              - - -110.5422881
+                - 45.6709977
+              - - -110.5421321
+                - 45.6710801
+              - - -110.5422041
+                - 45.6711465
+          nearAddresses:
+          - number: '1492'
+            street: East Callender Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -110.54221353399998
+            - 45.67107743500003
+          - number: '1500'
+            street: East Callender Street
+            distToFootprintM: 28.6
+            inside: false
+            lonlat:
+            - -110.54208198099997
+            - 45.67078444300006
+          nearPlaces:
+          - name: Krohne John D
+            categories: null
+            addresses:
+            - freeform: 1500 E Callender St
+              locality: Livingston
+              postcode: '59047'
+              region: US-MT
+              country: US
+            distToFootprintM: 27.4
+            inside: false
+          hits: null
+        - gers: 3c56c3ae-67f3-48fa-aab5-1a6025d3c81a
+          distanceM: 40.13
+          distToNrhpM: null
+          areaM2: 46.6
+          widthM: 7.67
+          depthM: 8.8
+          height: 4.653763294219971
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w924636952@1
+            update_time: '2021-04-01T04:35:44.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.542839
+                - 45.670987
+              - - -110.542916
+                - 45.670975
+              - - -110.542894
+                - 45.670908
+              - - -110.542818
+                - 45.67092
+              - - -110.542839
+                - 45.670987
+          nearAddresses:
+          - number: '1490'
+            street: East Callender Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -110.54288504799996
+            - 45.67096170000008
+          nearPlaces: []
+          hits: null
+        - gers: 03f00e50-f6d2-44ef-882f-25331ed6c66f
+          distanceM: 52.21
+          distToNrhpM: null
+          areaM2: 169.5
+          widthM: 16.44
+          depthM: 10.48
+          height: 3.7288522720336914
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w893901503@1
+            update_time: '2021-04-01T04:35:44.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.5418413
+                - 45.6702904
+              - - -110.5420513
+                - 45.6702924
+              - - -110.5420531
+                - 45.6701991
+              - - -110.5418431
+                - 45.6701972
+              - - -110.5418413
+                - 45.6702904
+          nearAddresses: []
+          nearPlaces: []
+          hits: null
+        - gers: 9c0897fe-1c3e-46fe-91b7-9c92bfdf15a4
+          distanceM: 55.48
+          distToNrhpM: null
+          areaM2: 53.9
+          widthM: 10.54
+          depthM: 9.94
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w924636953@1
+            update_time: '2021-04-01T04:35:44.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.5418288
+                - 45.6710715
+              - - -110.5419193
+                - 45.6710311
+              - - -110.5418747
+                - 45.6709822
+              - - -110.5417841
+                - 45.6710227
+              - - -110.5418288
+                - 45.6710715
+          nearAddresses:
+          - number: '1492'
+            street: East Callender Street
+            distToFootprintM: 23.5
+            inside: false
+            lonlat:
+            - -110.54221353399998
+            - 45.67107743500003
+          - number: '1500'
+            street: East Callender Street
+            distToFootprintM: 27.3
+            inside: false
+            lonlat:
+            - -110.54208198099997
+            - 45.67078444300006
+          nearPlaces: []
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id002
+        - -110.55534714652586
+        - 45.66162362351236
+        - -110.52952418024871
+        - 45.67972761565323
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: rock-faced coursed ashlar sandstone, wood projections
+        roof: shingled hip with flat deck + low wooden balustrade
+        style: vernacular stone residence c.1910
+        features: front gabled bay screened porch below, round-headed window above, back shed porch from eaves, tall windows
+          sides, fountain/orchard grounds not modeled
+        quotes:
+        - 1.5-story rectangular stone structure with a shingled hip roof, which has a flat deck surrounded by a low wooden
+          balustrade
+        - front gabled bay forms a screened porch below. Above is a room lit with a round-headed window
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001415.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001415.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/79001415
+        cache:
+        - conflation/missoula-singles-churn/cache/79001415-Text.pdf
+        - conflation/missoula-singles-churn/cache/79001415-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/park/models-by-gers/137096e0-c8a8-4493-913c-e715e3b14842.gltf
+        bytes: 50884
+        sha256: 97093ab378a721f22036e178765ba85f537596cf56242041bb6754b4ca93195d
+        iterations: 3
+        eaveHeightM: 3.55
+        totalHeightM: 6.9
+        script: pipeline/manual/79001415.py
+        review: pipeline/manual-review/79001415-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        iterations:
+        - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/79001415-render1.png
+        - pipeline/manual-review/79001415-render2.png
+        - pipeline/manual-review/79001415-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '79001415': *id002

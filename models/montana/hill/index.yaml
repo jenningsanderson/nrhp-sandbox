@@ -3,9 +3,9 @@ state: montana
 county: Hill
 countySlug: hill
 counts:
-  entries: 6
+  entries: 7
   finished: 6
-  held: 0
+  held: 1
   queued: 0
   publishableRefs: 6
 models:
@@ -1827,3 +1827,706 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/80002421.py
+  unmatched-94000865:
+    gersId: null
+    nrhpRefs:
+    - '94000865'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Merged/oversize footprint in latest Overture 2026-12-16.0: 832ac439 (1682.6m2, 61.5x45.6m) contains exact
+      140 1st Street + Old Station Brewing/Parker''s places but also 114/124 1st Street neighbours; station+1958 addition
+      is only part of polygon, footprint-fit <2.5/5, sculpting it would fabricate massing. Held census entry, no model file,
+      needs footprint splitting.'
+    heldRefs:
+    - '94000865'
+    staleHeldReason: null
+    county: Hill
+    countySlug: hill
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '94000865'
+        name: Heltne Oil Company
+        category: building
+        address: 140 First St.
+        city: Havre
+        county: Hill
+        state: Montana
+        lon: -109.67953071599999
+        lat: 48.553803463000065
+        listed: 1994-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000865.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000865.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000865
+      match:
+        status: unmatched
+        gers: null
+        tier: B
+        queueScore: 27.7
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest b5b8f5a5 (3292m2, 202/228 1st St, Eagles Club etc) and 7a914c89 (2843m2) rejected: merged downtown blocks
+          north/east'
+        - 832ac439 contains 140 1st Street exact + brewery places at 140 1st, but 1682.6m2 merged polygon also contains 114/124
+          1st Street; 1939 L station + 30x52ft 1958 addition is a fraction of it
+        - '4fe141ac (668m2, 137 2nd St) rejected: south neighbour, no 140 1st address inside'
+        candidates:
+        - gers: b5b8f5a5-8cd7-410c-b8c5-9a9790b84e88
+          distanceM: 20.92
+          distToNrhpM: null
+          areaM2: 3292.1
+          widthM: 87.99
+          depthM: 51.57
+          height: 6.032011985778809
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888717536@1
+            update_time: '2020-12-26T20:01:02.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.6784673
+                - 48.5535166
+              - - -109.6795927
+                - 48.5536192
+              - - -109.6796663
+                - 48.5532655
+              - - -109.679275
+                - 48.5532298
+              - - -109.67925
+                - 48.5533499
+              - - -109.6791344
+                - 48.5533394
+              - - -109.6791576
+                - 48.5532274
+              - - -109.6790656
+                - 48.5532191
+              - - -109.6790713
+                - 48.5531912
+              - - -109.678545
+                - 48.5531432
+              - - -109.6784673
+                - 48.5535166
+          nearAddresses:
+          - number: '202'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67937608999995
+            - 48.55340884000003
+          - number: '228'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67880463699998
+            - 48.55340444800004
+          - number: '114'
+            street: 3rd Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67867046299995
+            - 48.553234685000064
+          - number: '220'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67891529999997
+            - 48.55341446600005
+          - number: '218'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67903822799997
+            - 48.55342555300007
+          - number: '230'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67868046899997
+            - 48.55345871000003
+          nearPlaces:
+          - name: The New You
+            categories: null
+            addresses:
+            - freeform: 108 3rd Ave
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Palace Bar
+            categories: null
+            addresses:
+            - freeform: 228 1st St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Kralich Insurance
+            categories: null
+            addresses:
+            - freeform: 230 1st St
+              locality: Havre
+              postcode: 59501-3504
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Northern Home Essentials
+            categories: null
+            addresses:
+            - freeform: 218 1st St
+              locality: Havre
+              postcode: 59501-3504
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Fraternal Order Of Eagles
+            categories: null
+            addresses:
+            - freeform: 202 1st St
+              locality: Havre
+              postcode: 59501-3504
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Eagles Club
+            categories: null
+            addresses:
+            - freeform: 202 1st St
+              locality: Havre
+              postcode: 59501-3504
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          hits: null
+        - gers: 7a914c89-eb1e-4e01-bdba-29e4f64c2a6e
+          distanceM: 23.32
+          distToNrhpM: null
+          areaM2: 2842.6
+          widthM: 75.68
+          depthM: 57.17
+          height: 5.80211067199707
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888717550@1
+            update_time: '2020-12-26T20:01:02.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.6803951
+                - 48.5543867
+              - - -109.6806568
+                - 48.5544132
+              - - -109.6807556
+                - 48.5539865
+              - - -109.6804871
+                - 48.5539592
+              - - -109.6804779
+                - 48.5539992
+              - - -109.6802755
+                - 48.5539787
+              - - -109.6802853
+                - 48.5539364
+              - - -109.6798191
+                - 48.5538893
+              - - -109.6797215
+                - 48.5543122
+              - - -109.680204
+                - 48.554361
+              - - -109.680232
+                - 48.5542397
+              - - -109.6803049
+                - 48.5542471
+              - - -109.6803253
+                - 48.5541587
+              - - -109.6805713
+                - 48.5541836
+              - - -109.6805417
+                - 48.5543117
+              - - -109.6804154
+                - 48.5542989
+              - - -109.6803951
+                - 48.5543867
+          nearAddresses:
+          - number: '48'
+            street: 2nd Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67996263999999
+            - 48.55395523900006
+          - number: '120'
+            street: Main Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.68056409299999
+            - 48.554221735000056
+          - number: '115'
+            street: 1st Street
+            distToFootprintM: 11.7
+            inside: false
+            lonlat:
+            - -109.68086499099996
+            - 48.55420436500003
+          nearPlaces:
+          - name: Cowan and Son
+            categories: null
+            addresses:
+            - freeform: '48 2nd Ave #101'
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: sundogs
+            categories: null
+            addresses:
+            - freeform: 48 2nd Ave
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Pit Stop Grille
+            categories: null
+            addresses:
+            - freeform: 104 1st St
+              locality: Havre
+              postcode: 59501-3502
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: false
+          - name: Youth Dynamics
+            categories: null
+            addresses:
+            - freeform: '48 2nd Ave #202'
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Xcel Havre
+            categories: null
+            addresses:
+            - freeform: 48 2nd Ave
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Gregory Dugdale - Raymond James
+            categories: null
+            addresses:
+            - freeform: 115 1st St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          hits: null
+        - gers: 2da30fbb-ce25-4d8c-8991-ebb0e08b1dca
+          distanceM: 36.08
+          distToNrhpM: null
+          areaM2: 1495.8
+          widthM: 49.88
+          depthM: 46.54
+          height: 6.377274990081787
+          name: U.S. Bank
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888717530@2
+            update_time: '2024-01-17T09:48:28.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.6788389
+                - 48.5542078
+              - - -109.6789723
+                - 48.5542196
+              - - -109.6790471
+                - 48.5538507
+              - - -109.6784147
+                - 48.5537945
+              - - -109.6783664
+                - 48.5540326
+              - - -109.6786963
+                - 48.5540619
+              - - -109.6788389
+                - 48.5542078
+          nearAddresses:
+          - number: '201'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.67869051199995
+            - 48.55392860400008
+          nearPlaces:
+          - name: Spectrum Havre MT
+            categories: null
+            addresses:
+            - freeform: 999-901 3rd Ave
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: U.S. Bank
+            categories: null
+            addresses:
+            - freeform: 235 1st St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.8
+            inside: false
+          - name: Havre Station
+            categories: null
+            addresses:
+            - freeform: 235 Main St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 12.8
+            inside: false
+          - name: Gibson Chiropractic
+            categories: null
+            addresses:
+            - freeform: 230 1st St
+              locality: HAVRE
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 15.1
+            inside: false
+          - name: JCPenney
+            categories: null
+            addresses:
+            - freeform: 220 1st St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 21.2
+            inside: false
+          hits: null
+        - gers: 832ac439-3827-49e4-bdec-0e3dca2c318e
+          distanceM: 46.74
+          distToNrhpM: null
+          areaM2: 1682.6
+          widthM: 61.52
+          depthM: 45.59
+          height: 4.747280120849609
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888717554@1
+            update_time: '2020-12-26T20:01:02.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.6803082
+                - 48.553688
+              - - -109.6807293
+                - 48.5537279
+              - - -109.68081
+                - 48.5533545
+              - - -109.6803792
+                - 48.5533137
+              - - -109.6803485
+                - 48.5534558
+              - - -109.6799898
+                - 48.5534218
+              - - -109.6799724
+                - 48.5535021
+              - - -109.6801017
+                - 48.5535144
+              - - -109.6800901
+                - 48.5535677
+              - - -109.6803293
+                - 48.5535904
+              - - -109.6803082
+                - 48.553688
+          nearAddresses:
+          - number: '114'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.68064016699998
+            - 48.55352288100005
+          - number: '124'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.68042534499995
+            - 48.553503189000025
+          - number: '140'
+            street: 1st Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.68015754199996
+            - 48.55347905200006
+          - number: '108'
+            street: 1st Street
+            distToFootprintM: 19.5
+            inside: false
+            lonlat:
+            - -109.68100057499998
+            - 48.55370948800004
+          - number: '109'
+            street: 2nd Street
+            distToFootprintM: 27.1
+            inside: false
+            lonlat:
+            - -109.68088053299999
+            - 48.55311517500007
+          nearPlaces:
+          - name: Old Station Brewing Co.
+            categories: null
+            addresses:
+            - freeform: 140 1st St
+              locality: Havre
+              postcode: 59501-3502
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Parker's Bbq Pit
+            categories: null
+            addresses:
+            - freeform: 140 1st St
+              locality: Havre
+              postcode: 59501-3502
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Eat with ME
+            categories: null
+            addresses:
+            - freeform: 140 1st St
+              locality: Havre
+              postcode: 59501-3502
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Farmers Insurance - Kathee Kalthoff
+            categories: null
+            addresses:
+            - freeform: 108 1st St Ste 4
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 18.2
+            inside: false
+          - name: Bobbie Jean Dolphay
+            categories: null
+            addresses:
+            - freeform: 108 1st St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 18.2
+            inside: false
+          - name: Sharp Financial Services
+            categories: null
+            addresses:
+            - freeform: 108 1st St  Ste 1
+              locality: Havre
+              postcode: 59501-3517
+              region: US-MT
+              country: US
+            distToFootprintM: 20.5
+            inside: false
+          hits: null
+        - gers: 4fe141ac-5183-4998-8d19-267850173d45
+          distanceM: 74.79
+          distToNrhpM: null
+          areaM2: 668.5
+          widthM: 21.03
+          depthM: 44.64
+          height: 4.384906768798828
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w888717553@1
+            update_time: '2020-12-26T20:01:02.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.680031
+                - 48.5532184
+              - - -109.6802394
+                - 48.5532389
+              - - -109.6803254
+                - 48.5528564
+              - - -109.680117
+                - 48.5528359
+              - - -109.680031
+                - 48.5532184
+          nearAddresses:
+          - number: '137'
+            street: 2nd Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.68013111599998
+            - 48.55302194700005
+          - number: '140'
+            street: 1st Street
+            distToFootprintM: 27.3
+            inside: false
+            lonlat:
+            - -109.68015754199996
+            - 48.55347905200006
+          - number: '119'
+            street: 2nd Street
+            distToFootprintM: 28.7
+            inside: false
+            lonlat:
+            - -109.68067894299998
+            - 48.55303339500006
+          nearPlaces:
+          - name: Beaver Creek Perk
+            categories: null
+            addresses:
+            - freeform: 137 2nd St
+              locality: Havre
+              postcode: '59501'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Darla’s Designs
+            categories: null
+            addresses:
+            - freeform: 137 2nd St
+              locality: Havre
+              postcode: 59501-3507
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: Eat with ME
+            categories: null
+            addresses:
+            - freeform: 140 1st St
+              locality: Havre
+              postcode: 59501-3502
+              region: US-MT
+              country: US
+            distToFootprintM: 26.5
+            inside: false
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id001
+        - -109.69331009665032
+        - 48.544653384145406
+        - -109.66574653553367
+        - 48.56295203085776
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: glazed tan brick, darker brown trim, concrete block 1958 addition
+        roof: flat
+        style: Moderne service station 1939
+        features: L-shaped facing east 2nd Ave, ornamental pilasters H-features over doors, diagonal NE office corner wrap
+          windows, 2 service bays east, pump islands
+        quotes:
+        - 1939 building is an 'L' shaped, flat roof structure, facing east along 2nd Avenue
+        - ornamental pilasters that extend several feet above the windows
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000865.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000865.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/94000865
+        cache:
+        - conflation/missoula-singles-churn/cache/94000865-Text.pdf
+        - conflation/missoula-singles-churn/cache/94000865-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: held
+        file: null
+        iterations: 0
+        reviewer: same-agent critical judge (depth 2/2, NOT independent)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - 'Held: exact-address footprint is merged 1682.6m2 block containing neighbours; 1939 L-shaped station is only part.
+          Footprint-fit <2.5/5, needs footprint splitting. No model.'
+      provenance:
+        method: 'Phase1 Missoula+singles churn 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC
+          range-read (buildings/addresses/places), candidate rejection/reassignment by address-inside/size/name/place convergence
+          (phase1b keyword search)'
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        review: pipeline/manual-review/94000865-REVIEW.md
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '94000865': *id001

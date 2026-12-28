@@ -3,9 +3,9 @@ state: montana
 county: Big Horn
 countySlug: big_horn
 counts:
-  entries: 24
+  entries: 25
   finished: 21
-  held: 3
+  held: 4
   queued: 0
   publishableRefs: 21
 models:
@@ -7410,6 +7410,360 @@ models:
           candidate rejection/reassignment by exact-address-inside-footprint'
         phase1: conflation/big-horn-churn/phase1.json
         review: pipeline/manual-review/87001276-REVIEW.md
+  7c626859-6c67-4205-8202-447f54059ce2:
+    gersId: 7c626859-6c67-4205-8202-447f54059ce2
+    nrhpRefs:
+    - '87001270'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 4.2x20.6m thin merged polygon vs two-story jerkinhead house ~7-8m wide in nomination photos; identity
+      plausible (123/117 3rd Ave sequence) but footprint-fit 2/5, sculpted model held from manifest pending footprint split/rematch
+      in latest Overture.
+    heldRefs:
+    - '87001270'
+    staleHeldReason: null
+    county: Big Horn
+    countySlug: big_horn
+    alsoInCounties: []
+    modelFile: models-by-gers/7c626859-6c67-4205-8202-447f54059ce2.gltf
+    modelPath: models/montana/big_horn/models-by-gers/7c626859-6c67-4205-8202-447f54059ce2.gltf
+    bytes: 56612
+    sha256: bd73e54aba33facb37aa6981a03d070472f5d3d8739745f46689f8523a513e43
+    web: []
+    metadata:
+      nrhp:
+        ref: '87001270'
+        name: Baldwin House
+        category: building
+        address: 25 Third Ave.
+        city: Lodge Grass
+        county: Big Horn
+        state: Montana
+        lon: -107.36728293499999
+        lat: 45.31720736800003
+        listed: 1987-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001270.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001270.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001270
+      match:
+        status: matched
+        gers: 7c626859-6c67-4205-8202-447f54059ce2
+        tier: C
+        queueScore: 21.1
+        distanceM: 39.62
+        areaM2: 87.3
+        assumptive: true
+        evidence:
+        - 'Nearest 7c626859 (39.6m, 87.3m2, thin 4.2x20.6m N-S) between 123 and 117 3rd Avenue points (25 Third renumbered):
+          identity plausible as merged main+sunroom+rear addition, BUT footprint width 4.2m vs photo house width ~7-8m; judge
+          footprint-fit 2/5 <2.5, demoted held pending footprint split/rematch, model sculpted but not publishable'
+        candidates:
+        - gers: 7c626859-6c67-4205-8202-447f54059ce2
+          distanceM: 39.62
+          areaM2: 87.3
+          widthM: 9.54
+          depthM: 21.13
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3667875
+                - 45.3172762
+              - - -107.3667292
+                - 45.3170941
+              - - -107.3666769
+                - 45.3171024
+              - - -107.3667352
+                - 45.3172845
+              - - -107.3667875
+                - 45.3172762
+          nearAddresses:
+          - number: '117'
+            street: 3rd Avenue
+            distToFootprintM: 8.9
+            inside: false
+            lonlat:
+            - -107.36657321399997
+            - 45.31706891500005
+          - number: '123'
+            street: 3rd Avenue
+            distToFootprintM: 13.0
+            inside: false
+            lonlat:
+            - -107.36689313699998
+            - 45.31707550400006
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 9488bcd4-e409-477a-99cf-b32a125cd06c
+          distanceM: 51.46
+          areaM2: 83.7
+          widthM: 17.93
+          depthM: 7.2
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.367309
+                - 45.316745
+              - - -107.36753
+                - 45.31673
+              - - -107.367524
+                - 45.316687
+              - - -107.367303
+                - 45.316702
+              - - -107.367309
+                - 45.316745
+          nearAddresses:
+          - number: '224'
+            street: North Wolf Lays Down Street
+            distToFootprintM: 0.5
+            inside: false
+            lonlat:
+            - -107.36739361599996
+            - 45.31674358300006
+          - number: '131'
+            street: 3rd Avenue
+            distToFootprintM: 23.7
+            inside: false
+            lonlat:
+            - -107.36734122599995
+            - 45.31695654400005
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 065899a9-0455-4e61-a899-f41b5f547f49
+          distanceM: 72.06
+          areaM2: 94.5
+          widthM: 13.5
+          depthM: 9.19
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3665591
+                - 45.3166345
+              - - -107.3665682
+                - 45.3167018
+              - - -107.3667277
+                - 45.3166912
+              - - -107.3667187
+                - 45.3166239
+              - - -107.3665591
+                - 45.3166345
+          nearAddresses:
+          - number: '120'
+            street: 3rd Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.36660192399995
+            - 45.31667142300006
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 57a04171-fa51-44ab-93ea-7846dbdf971e
+          distanceM: 77.72
+          areaM2: 89.1
+          widthM: 18.88
+          depthM: 6.54
+          height: 3.590583324432373
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.3660568
+                - 45.3172108
+              - - -107.3662923
+                - 45.3172025
+              - - -107.3662892
+                - 45.3171593
+              - - -107.3660537
+                - 45.3171675
+              - - -107.3660568
+                - 45.3172108
+          nearAddresses:
+          - number: '107'
+            street: 3rd Avenue
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -107.36607674599998
+            - 45.317167665000056
+          - number: '306'
+            street: North Helen Street
+            distToFootprintM: 10.4
+            inside: false
+            lonlat:
+            - -107.36599467999997
+            - 45.31729350400008
+          - number: '117'
+            street: 3rd Avenue
+            distToFootprintM: 24.4
+            inside: false
+            lonlat:
+            - -107.36657321399997
+            - 45.31706891500005
+          - number: '224'
+            street: North Helen Street
+            distToFootprintM: 26.1
+            inside: false
+            lonlat:
+            - -107.36597382499997
+            - 45.31693981900003
+          - number: '310'
+            street: North Helen Street
+            distToFootprintM: 26.6
+            inside: false
+            lonlat:
+            - -107.36603892599999
+            - 45.31744947900006
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 83199966-905e-44d7-be4d-0ea8076d7757
+          distanceM: 87.92
+          areaM2: 79.1
+          widthM: 18.59
+          depthM: 7.34
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -107.366278
+                - 45.317586
+              - - -107.366271
+                - 45.317547
+              - - -107.366042
+                - 45.317567
+              - - -107.366049
+                - 45.317606
+              - - -107.366278
+                - 45.317586
+          nearAddresses:
+          - number: '316'
+            street: North Helen Street
+            distToFootprintM: 0.8
+            inside: false
+            lonlat:
+            - -107.36608036699994
+            - 45.317610341000034
+          - number: '314'
+            street: North Helen Street
+            distToFootprintM: 1.5
+            inside: false
+            lonlat:
+            - -107.36605686299998
+            - 45.31755237800007
+          - number: '310'
+            street: North Helen Street
+            distToFootprintM: 13.0
+            inside: false
+            lonlat:
+            - -107.36603892599999
+            - 45.31744947900006
+          - number: '318'
+            street: North Helen Street
+            distToFootprintM: 17.1
+            inside: false
+            lonlat:
+            - -107.36614938499997
+            - 45.317752073000065
+          - number: '313'
+            street: North Helen Street
+            distToFootprintM: 28.5
+            inside: false
+            lonlat:
+            - -107.36568331099994
+            - 45.31761052100006
+          - number: '322'
+            street: North Helen Street
+            distToFootprintM: 28.7
+            inside: false
+            lonlat:
+            - -107.36619129299999
+            - 45.31785319200003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -107.38058851119683
+        - 45.30781795263233
+        - -107.3539733512363
+        - 45.32659559945302
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: shiplap siding, masonite rear addition
+        roof: jerkinhead asphalt, return cornices open eaves
+        style: two-story wooden dwelling
+        features: S central window each floor, E 1-story screened sunroom door S, N 1-story gable addition
+        quotes:
+        - two story wooden rectangular dwelling
+        - Jerkin head roof, with return cornices and open eaves
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001270.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001270.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87001270
+        cache:
+        - conflation/montana-tierc-batchc/cache/87001270-Text.pdf
+        - conflation/montana-tierc-batchc/cache/87001270-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: models/montana/big_horn/models-by-gers/7c626859-6c67-4205-8202-447f54059ce2.gltf
+        bytes: 56612
+        sha256: bd73e54aba33facb37aa6981a03d070472f5d3d8739745f46689f8523a513e43
+        iterations: 3
+        eaveHeightM: 5.7
+        totalHeightM: 8.15
+        script: pipeline/manual/87001270.py
+        review: pipeline/manual-review/87001270-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3
+          features: 3
+          materials: 3.5
+          footprintFit: 2
+        gaps:
+        - 'HELD footprint-fit 2/5: thin ML polygon cannot contain photo house width'
+        - Sunroom/rear addition zones inferred inside merged polygon
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/87001270-render1.png
+        - pipeline/manual-review/87001270-render2.png
+        - pipeline/manual-review/87001270-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurn:
   date: '2026-12-28'
@@ -7420,3 +7774,10 @@ pipelineChurn:
   buildingsFetched: 4294
   addressesFetched: 3179
   phase1: conflation/big-horn-churn/phase1.json
+pipelineChurnTierCBatchC:
+  date: '2026-12-28'
+  refs:
+  - '87001270'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/montana-tierc-batchc/phase1.json

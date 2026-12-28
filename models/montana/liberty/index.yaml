@@ -3,11 +3,11 @@ state: montana
 county: Liberty
 countySlug: liberty
 counts:
-  entries: 1
-  finished: 1
+  entries: 2
+  finished: 2
   held: 0
   queued: 0
-  publishableRefs: 1
+  publishableRefs: 2
 models:
   71094751-0a3b-471a-909a-260090936421:
     gersId: 71094751-0a3b-471a-909a-260090936421
@@ -403,3 +403,359 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/97000975.py
+  451c5ce3-c95a-4d07-b360-aef9163d4d26:
+    gersId: 451c5ce3-c95a-4d07-b360-aef9163d4d26
+    nrhpRefs:
+    - '97000974'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Liberty
+    countySlug: liberty
+    alsoInCounties: []
+    modelFile: models-by-gers/451c5ce3-c95a-4d07-b360-aef9163d4d26.gltf
+    modelPath: models/montana/liberty/models-by-gers/451c5ce3-c95a-4d07-b360-aef9163d4d26.gltf
+    bytes: 62722
+    sha256: 61fd2757fbbd36ffdd46db4879f8b8c306b9db48a7b475c560aa62fcca860d97
+    web:
+    - ref: '97000974'
+      name: First Episcopal Methodist Church of Chester
+      city: Chester
+      county: Liberty
+      address: Jct. of Second St. and Madison
+      lon: -110.96316487799999
+      lat: 48.51080863900006
+      gers: 451c5ce3-c95a-4d07-b360-aef9163d4d26
+      manual: true
+      assumptive: true
+      eave: 4.35
+      total: 9.85
+      bytes: 62722
+      path: models/montana/liberty/models-by-gers/451c5ce3-c95a-4d07-b360-aef9163d4d26.gltf
+      iterations: 3
+      gaps: &id001
+      - Siding colour from B/W photo (dark) + museum use; lettering not modelled
+      - Bell tower louvres simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000974.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000974.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000974
+    metadata:
+      nrhp:
+        ref: '97000974'
+        name: First Episcopal Methodist Church of Chester
+        category: building
+        address: Jct. of Second St. and Madison
+        city: Chester
+        county: Liberty
+        state: Montana
+        lon: -110.96316487799999
+        lat: 48.51080863900006
+        listed: 1997-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000974.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000974.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000974
+      match:
+        status: matched
+        gers: 451c5ce3-c95a-4d07-b360-aef9163d4d26
+        tier: B
+        queueScore: 31.9
+        distanceM: 9.2
+        areaM2: 148.2
+        assumptive: true
+        evidence:
+        - '451c5ce3 (9.2m, 148.2m2, 16.6x8.9m, named Liberty County Museum, museum place inside) accepted: nomination church
+          is now Liberty County Museum (photo gable lettering), east front, long axis E-W'
+        - 'ad627638 (72m2) / bb15ec6e (156m2) / 38f29ff5 rejected: adjacent museum-complex/other buildings, no name/place
+          inside'
+        - '370aa5c4 (283m2, First Episcopal Methodist Church place at edge) rejected: larger later church building east across
+          Madison Ave, not the museum church'
+        candidates:
+        - gers: ad627638-69d9-4075-a3e4-26400a55bb50
+          distanceM: 8.96
+          distToNrhpM: null
+          areaM2: 72.0
+          widthM: 8.02
+          depthM: 10.85
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w344159624@1
+            update_time: '2015-05-10T21:45:49.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9632408
+                - 48.5109692
+              - - -110.9633358
+                - 48.510963
+              - - -110.9633223
+                - 48.5108716
+              - - -110.9632273
+                - 48.5108778
+              - - -110.9632408
+                - 48.5109692
+          nearAddresses:
+          - number: '230'
+            street: 2nd Street East
+            distToFootprintM: 24.9
+            inside: false
+            lonlat:
+            - -110.96290232999996
+            - 48.51097055300005
+          nearPlaces:
+          - name: Liberty County Museum
+            categories: null
+            addresses:
+            - freeform: 230 2nd St E
+              locality: Chester
+              postcode: '59522'
+              region: US-MT
+              country: US
+            distToFootprintM: 10.0
+            inside: false
+          hits: null
+        - gers: 451c5ce3-c95a-4d07-b360-aef9163d4d26
+          distanceM: 9.2
+          distToNrhpM: null
+          areaM2: 148.2
+          widthM: 17.34
+          depthM: 10.27
+          height: 3.90021014213562
+          name: Liberty County Museum
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w344159617@3
+            update_time: '2025-11-09T05:35:29.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9629821
+                - 48.5109822
+              - - -110.9632067
+                - 48.5109697
+              - - -110.9631966
+                - 48.5108899
+              - - -110.962972
+                - 48.5109024
+              - - -110.9629821
+                - 48.5109822
+          nearAddresses:
+          - number: '230'
+            street: 2nd Street East
+            distToFootprintM: 5.8
+            inside: false
+            lonlat:
+            - -110.96290232999996
+            - 48.51097055300005
+          nearPlaces:
+          - name: Liberty County Museum
+            categories: null
+            addresses:
+            - freeform: 230 2nd St E
+              locality: Chester
+              postcode: '59522'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          hits: null
+        - gers: bb15ec6e-833c-49cd-ad57-c7323f4c7ee5
+          distanceM: 12.68
+          distToNrhpM: null
+          areaM2: 156.2
+          widthM: 12.7
+          depthM: 14.67
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w344159626@1
+            update_time: '2015-05-10T21:45:50.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.9633475
+                - 48.5109622
+              - - -110.9635018
+                - 48.5109525
+              - - -110.9634843
+                - 48.5108303
+              - - -110.9633299
+                - 48.51084
+              - - -110.9633475
+                - 48.5109622
+          nearAddresses: []
+          nearPlaces:
+          - name: Liberty County Museum
+            categories: null
+            addresses:
+            - freeform: 230 2nd St E
+              locality: Chester
+              postcode: '59522'
+              region: US-MT
+              country: US
+            distToFootprintM: 18.0
+            inside: false
+          hits: null
+        - gers: 38f29ff5-608e-4907-880f-58ddeff09d7b
+          distanceM: 24.0
+          distToNrhpM: null
+          areaM2: 130.4
+          widthM: 11.82
+          depthM: 11.9
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.963236
+                - 48.511126
+              - - -110.96323
+                - 48.511023
+              - - -110.963076
+                - 48.511027
+              - - -110.963082
+                - 48.51113
+              - - -110.963236
+                - 48.511126
+          nearAddresses:
+          - number: '230'
+            street: 2nd Street East
+            distToFootprintM: 14.3
+            inside: false
+            lonlat:
+            - -110.96290232999996
+            - 48.51097055300005
+          nearPlaces:
+          - name: Liberty County Museum
+            categories: null
+            addresses:
+            - freeform: 230 2nd St E
+              locality: Chester
+              postcode: '59522'
+              region: US-MT
+              country: US
+            distToFootprintM: 9.1
+            inside: false
+          hits: null
+        - gers: 9cdad557-79c0-4bd2-b289-5fb3635ab1a7
+          distanceM: 33.95
+          distToNrhpM: null
+          areaM2: 91.4
+          widthM: 9.68
+          depthM: 9.45
+          height: null
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -110.963526
+                - 48.511158
+              - - -110.963526
+                - 48.511073
+              - - -110.963395
+                - 48.511073
+              - - -110.963395
+                - 48.511158
+              - - -110.963526
+                - 48.511158
+          nearAddresses: []
+          nearPlaces:
+          - name: Liberty County Museum
+            categories: null
+            addresses:
+            - freeform: 230 2nd St E
+              locality: Chester
+              postcode: '59522'
+              region: US-MT
+              country: US
+            distToFootprintM: 26.0
+            inside: false
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id002
+        - -110.9767088342472
+        - 48.501807122565424
+        - -110.94961612814653
+        - 48.51980855149822
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: wood lap siding/clapboard, raised concrete basement 1947
+        roof: gable, wood shingle
+        style: gable-front church 1911, turned east 1947
+        features: square bell tower centered on front gable, pyramidal shingled cap, 5 double-hung windows each side (shuttered),
+          east central double doors multipane transom, 4 concrete steps, squared-off vestibule front
+        quotes:
+        - one story rectangular building with a gable roof
+        - square bell tower centered on the roof gable
+        - five double hung windows on each side
+        - main facade faces east
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000974.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000974.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/97000974
+        cache:
+        - conflation/missoula-singles-churn/cache/97000974-Text.pdf
+        - conflation/missoula-singles-churn/cache/97000974-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/liberty/models-by-gers/451c5ce3-c95a-4d07-b360-aef9163d4d26.gltf
+        bytes: 62722
+        sha256: 61fd2757fbbd36ffdd46db4879f8b8c306b9db48a7b475c560aa62fcca860d97
+        iterations: 3
+        eaveHeightM: 4.35
+        totalHeightM: 9.85
+        script: pipeline/manual/97000974.py
+        review: pipeline/manual-review/97000974-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 4
+          openingsBays: 4
+          features: 4
+          materials: 3
+          footprintFit: 4
+        gaps: *id001
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        iterations:
+        - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/97000974-render1.png
+        - pipeline/manual-review/97000974-render2.png
+        - pipeline/manual-review/97000974-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '97000974': *id002

@@ -3,11 +3,11 @@ state: montana
 county: Stillwater
 countySlug: stillwater
 counts:
-  entries: 7
-  finished: 6
+  entries: 9
+  finished: 8
   held: 1
   queued: 0
-  publishableRefs: 7
+  publishableRefs: 9
 models:
   0f4993de-73cd-42a5-b4b0-e08c95706075:
     gersId: 0f4993de-73cd-42a5-b4b0-e08c95706075
@@ -2243,3 +2243,755 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/100004277.py
+  4304bf9d-35b0-4236-a3da-75b8f5a80bdd:
+    gersId: 4304bf9d-35b0-4236-a3da-75b8f5a80bdd
+    nrhpRefs:
+    - '02000047'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Stillwater
+    countySlug: stillwater
+    alsoInCounties: []
+    modelFile: models-by-gers/4304bf9d-35b0-4236-a3da-75b8f5a80bdd.gltf
+    modelPath: models/montana/stillwater/models-by-gers/4304bf9d-35b0-4236-a3da-75b8f5a80bdd.gltf
+    bytes: 54328
+    sha256: 7943453e198a617297ef6f9a99c997a9f7bc85c1cc085be9db35d8ab08ce56c8
+    web:
+    - ref: '02000047'
+      name: Halfway House
+      city: Columbus
+      county: Stillwater
+      address: 3951 MT 78
+      lon: -109.33323351499996
+      lat: 45.56879031300008
+      gers: 4304bf9d-35b0-4236-a3da-75b8f5a80bdd
+      manual: true
+      assumptive: true
+      eave: 6.0
+      total: 8.7
+      bytes: 54328
+      path: models/montana/stillwater/models-by-gers/4304bf9d-35b0-4236-a3da-75b8f5a80bdd.gltf
+      iterations: 3
+      gaps: &id001
+      - Footprint merges house+porch+additions; porch wrap simplified to E front
+      - Chicken coop/garage outbuildings not modeled
+      - Colours from B/W photos
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000047.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000047.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000047
+    metadata:
+      nrhp:
+        ref: '02000047'
+        name: Halfway House
+        category: building
+        address: 3951 MT 78
+        city: Columbus
+        county: Stillwater
+        state: Montana
+        lon: -109.33323351499996
+        lat: 45.56879031300008
+        listed: 2002-02-
+        description: null
+        contributingBuildings: 3
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000047.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000047.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000047
+      match:
+        status: matched
+        gers: 4304bf9d-35b0-4236-a3da-75b8f5a80bdd
+        tier: C
+        queueScore: 22.7
+        distanceM: 35.21
+        areaM2: 199.3
+        assumptive: true
+        evidence:
+        - 'Nearest 4304bf9d (35.2m, 199.3m2) accepted assumptive: only house-scale footprint within 81m in rural Stillwater
+          Valley, square-ish plan = Four-Square+porch+additions merged; 3951 Highway 78 address point 192m NW is address/point
+          offset, no competing house'
+        - '7a4e6801 (81m, 308m2, contains 2 Barham Road) rejected: addressed Barham Rd property SE, oversize'
+        candidates:
+        - gers: 4304bf9d-35b0-4236-a3da-75b8f5a80bdd
+          distanceM: 35.21
+          areaM2: 199.3
+          widthM: 19.95
+          depthM: 19.19
+          height: 3.7632369995117188
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.3333064
+                - 45.5683945
+              - - -109.3333936
+                - 45.5684941
+              - - -109.3335613
+                - 45.5684221
+              - - -109.333474
+                - 45.5683225
+              - - -109.3333064
+                - 45.5683945
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 7a4e6801-feb3-47ea-bffe-e2cadf887e33
+          distanceM: 81.15
+          areaM2: 307.9
+          widthM: 22.67
+          depthM: 27.97
+          height: 4.673676013946533
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.3333819
+                - 45.5678884
+              - - -109.3335585
+                - 45.5680966
+              - - -109.3336676
+                - 45.5680513
+              - - -109.3336082
+                - 45.5679813
+              - - -109.3336611
+                - 45.5679593
+              - - -109.3336022
+                - 45.5678899
+              - - -109.3335474
+                - 45.5679127
+              - - -109.333489
+                - 45.5678438
+              - - -109.3333819
+                - 45.5678884
+          nearAddresses:
+          - number: '2'
+            street: Barham Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.33352636999996
+            - 45.56796459900005
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 5125b255-ebf9-4964-9fb2-c6acbb5d0500
+          distanceM: 119.7
+          areaM2: 115.0
+          widthM: 14.49
+          depthM: 15.39
+          height: 4.050568580627441
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.3347828
+                - 45.5693334
+              - - -109.334701
+                - 45.5692383
+              - - -109.3345986
+                - 45.5692814
+              - - -109.3346804
+                - 45.5693765
+              - - -109.3347828
+                - 45.5693334
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 856cdbb4-8bd7-4ad8-8261-74883880824b
+          distanceM: 133.28
+          areaM2: 225.3
+          widthM: 20.13
+          depthM: 21.08
+          height: 4.0742692947387695
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.3315854
+                - 45.5684763
+              - - -109.3315165
+                - 45.5684565
+              - - -109.3315401
+                - 45.5684163
+              - - -109.3314713
+                - 45.5683965
+              - - -109.3314854
+                - 45.5683724
+              - - -109.3314028
+                - 45.5683486
+              - - -109.3313274
+                - 45.5684772
+              - - -109.3315477
+                - 45.5685405
+              - - -109.3315854
+                - 45.5684763
+          nearAddresses:
+          - number: '4'
+            street: Whitebird Creek Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -109.33143500199998
+            - 45.568459261000044
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 1aa2a881-5fb2-402d-a45c-871db90d316b
+          distanceM: 139.5
+          areaM2: 21.7
+          widthM: 6.12
+          depthM: 5.17
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -109.3314109
+                - 45.5690361
+              - - -109.3314217
+                - 45.569072
+              - - -109.3314885
+                - 45.5690622
+              - - -109.3314777
+                - 45.5690263
+              - - -109.3314109
+                - 45.5690361
+          nearAddresses:
+          - number: '2'
+            street: Whitebird Creek Road
+            distToFootprintM: 22.1
+            inside: false
+            lonlat:
+            - -109.33113473799995
+            - 45.56908028700008
+          nearPlaces:
+          - name: Whitebird Excavation & Services, LLC
+            categories: null
+            addresses:
+            - freeform: Columbus, MT
+              locality: Columbus
+              postcode: null
+              region: MT
+              country: US
+            distToFootprintM: 22.5
+            inside: false
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -109.34630754021104
+        - 45.55960547860858
+        - -109.32015540297711
+        - 45.57797381276737
+        expansionM: 1000
+      evidence:
+        stories: 2
+        materials: fieldstone foundation, metal siding over clapboard, brick chimney
+        roof: hipped asphalt, open hip wrap porch E+N
+        style: American Four-Square vernacular
+        features: centered entry flanked tall 1/1, 2 upper facade 1/1 shutters, turned porch posts, 2 small gable additions
+          N
+        quotes:
+        - vernacular American Four-Square building that stands two stories high
+        - open, hip-roofed, wrap-around porch dominates the east facade
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000047.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000047.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/02000047
+        cache:
+        - conflation/montana-tierc-batchc/cache/02000047-Text.pdf
+        - conflation/montana-tierc-batchc/cache/02000047-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/stillwater/models-by-gers/4304bf9d-35b0-4236-a3da-75b8f5a80bdd.gltf
+        bytes: 54328
+        sha256: 7943453e198a617297ef6f9a99c997a9f7bc85c1cc085be9db35d8ab08ce56c8
+        iterations: 3
+        eaveHeightM: 6.0
+        totalHeightM: 8.7
+        script: pipeline/manual/02000047.py
+        review: pipeline/manual-review/02000047-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3.5
+        gaps: *id001
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/02000047-render1.png
+        - pipeline/manual-review/02000047-render2.png
+        - pipeline/manual-review/02000047-render3.png
+  a43986e2-217a-42a3-8436-6520972b5171:
+    gersId: a43986e2-217a-42a3-8436-6520972b5171
+    nrhpRefs:
+    - '91000422'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Stillwater
+    countySlug: stillwater
+    alsoInCounties: []
+    modelFile: models-by-gers/a43986e2-217a-42a3-8436-6520972b5171.gltf
+    modelPath: models/montana/stillwater/models-by-gers/a43986e2-217a-42a3-8436-6520972b5171.gltf
+    bytes: 66549
+    sha256: 2dacf9d8a8450749e5b14faf2d9ff9d2430fe01994ab65ae0d720ee2cf8890cf
+    web:
+    - ref: '91000422'
+      name: Stoltz House
+      city: Park City
+      county: Stillwater
+      address: 405 SW. First St.
+      lon: -108.91289315299997
+      lat: 45.62903197000003
+      gers: a43986e2-217a-42a3-8436-6520972b5171
+      manual: true
+      assumptive: true
+      eave: 3.35
+      total: 6.9
+      bytes: 66549
+      path: models/montana/stillwater/models-by-gers/a43986e2-217a-42a3-8436-6520972b5171.gltf
+      iterations: 3
+      gaps: &id002
+      - Rear wing/enclosed NW porch inferred within rectangle
+      - Scalloped gable shingles not textured
+      - Dormers simplified gable forms
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000422.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000422.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000422
+    metadata:
+      nrhp:
+        ref: '91000422'
+        name: Stoltz House
+        category: building
+        address: 405 SW. First St.
+        city: Park City
+        county: Stillwater
+        state: Montana
+        lon: -108.91289315299997
+        lat: 45.62903197000003
+        listed: 1991-04-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000422.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000422.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000422
+      match:
+        status: matched
+        gers: a43986e2-217a-42a3-8436-6520972b5171
+        tier: B
+        queueScore: 29.0
+        distanceM: 272.1
+        areaM2: 163.0
+        assumptive: true
+        evidence:
+        - 'Near-point candidates rejected: 928cf1a6/6c0e9fc4 Park City High School (402/404 1st SE, place inside), 5ba15dd7
+          contains 322 1st SE - NRHP point offset into SE quadrant/school'
+        - 'Reassigned a43986e2 (272.1m, 163.0m2, 14.5x11.2m rotated rectangle, ML h6.96): contains exact 405 1st Street Southwest
+          (listed 405 SW First St), neighbour sequence 406/415 1st SW confirms; height matches steep dormer peaks'
+        candidates:
+        - gers: 5ba15dd7-223d-4c75-8a25-b2ccdb7b2d97
+          distanceM: 17.17
+          distToNrhpM: null
+          areaM2: 182.1
+          widthM: 18.97
+          depthM: 16.39
+          height: 3.7963991165161133
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9128387
+                - 45.6292003
+              - - -108.9128458
+                - 45.6292207
+              - - -108.9127901
+                - 45.6292302
+              - - -108.9128103
+                - 45.6292877
+              - - -108.9129115
+                - 45.6292704
+              - - -108.9129295
+                - 45.6293217
+              - - -108.9130307
+                - 45.6293044
+              - - -108.9129854
+                - 45.6291752
+              - - -108.9128387
+                - 45.6292003
+          nearAddresses:
+          - number: '322'
+            street: 1st Street Southeast
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.91292369999996
+            - 45.629228924000074
+          - number: '314'
+            street: 1st Street Southeast
+            distToFootprintM: 15.0
+            inside: false
+            lonlat:
+            - -108.91305646499995
+            - 45.629439226000045
+          nearPlaces: []
+          hits: null
+        - gers: 928cf1a6-f557-4df2-9633-b3172d6477f0
+          distanceM: 18.06
+          distToNrhpM: null
+          areaM2: 450.4
+          widthM: 23.74
+          depthM: 32.51
+          height: 4.432971477508545
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9128951
+                - 45.6288621
+              - - -108.9127882
+                - 45.6286105
+              - - -108.9125984
+                - 45.6286499
+              - - -108.9127053
+                - 45.6289016
+              - - -108.9128951
+                - 45.6288621
+          nearAddresses:
+          - number: '404'
+            street: 1st Street Southeast
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.91270217899995
+            - 45.62869213400006
+          - number: '402'
+            street: 1st Street Southeast
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.91276064099998
+            - 45.62880007100006
+          - number: '108'
+            street: 4th Avenue Southeast
+            distToFootprintM: 4.8
+            inside: false
+            lonlat:
+            - -108.91261610599997
+            - 45.62884222300005
+          - number: '406'
+            street: 1st Street Southeast
+            distToFootprintM: 13.9
+            inside: false
+            lonlat:
+            - -108.91258402299997
+            - 45.62852205200005
+          - number: '110'
+            street: 4th Avenue Southeast
+            distToFootprintM: 14.4
+            inside: false
+            lonlat:
+            - -108.91249769799998
+            - 45.62886528700005
+          - number: '408'
+            street: 1st Street Southeast
+            distToFootprintM: 27.2
+            inside: false
+            lonlat:
+            - -108.91250656399995
+            - 45.62841355300003
+          nearPlaces:
+          - name: Park City High School
+            categories: null
+            addresses:
+            - freeform: 110 4th Ave SE
+              locality: Park City
+              postcode: 59063-9446
+              region: US-MT
+              country: US
+            distToFootprintM: 13.1
+            inside: false
+          hits: null
+        - gers: 6c0e9fc4-b08f-4545-ad12-4a81162fb044
+          distanceM: 21.21
+          distToNrhpM: null
+          areaM2: 381.8
+          widthM: 23.89
+          depthM: 25.59
+          height: 3.4242849349975586
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.912349
+                - 45.6288123
+              - - -108.9124268
+                - 45.6289929
+              - - -108.9126505
+                - 45.6289457
+              - - -108.9125727
+                - 45.6287652
+              - - -108.912349
+                - 45.6288123
+          nearAddresses:
+          - number: '110'
+            street: 4th Avenue Southeast
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -108.91249769799998
+            - 45.62886528700005
+          - number: '108'
+            street: 4th Avenue Southeast
+            distToFootprintM: 0.8
+            inside: false
+            lonlat:
+            - -108.91261610599997
+            - 45.62884222300005
+          - number: '402'
+            street: 1st Street Southeast
+            distToFootprintM: 12.9
+            inside: false
+            lonlat:
+            - -108.91276064099998
+            - 45.62880007100006
+          - number: '404'
+            street: 1st Street Southeast
+            distToFootprintM: 13.0
+            inside: false
+            lonlat:
+            - -108.91270217899995
+            - 45.62869213400006
+          - number: '406'
+            street: 1st Street Southeast
+            distToFootprintM: 27.0
+            inside: false
+            lonlat:
+            - -108.91258402299997
+            - 45.62852205200005
+          - number: '405'
+            street: 2nd Street Southeast
+            distToFootprintM: 29.5
+            inside: false
+            lonlat:
+            - -108.91200273499999
+            - 45.62892519600007
+          nearPlaces:
+          - name: Park City High School
+            categories: null
+            addresses:
+            - freeform: 110 4th Ave SE
+              locality: Park City
+              postcode: 59063-9446
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          hits: null
+        - gers: 11864014-c8da-4796-b19f-937284c5aec9
+          distanceM: 23.77
+          distToNrhpM: null
+          areaM2: 119.2
+          widthM: 14.4
+          depthM: 14.98
+          height: 3.3545820713043213
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9127034
+                - 45.6292567
+              - - -108.9126639
+                - 45.6291729
+              - - -108.9125938
+                - 45.6291891
+              - - -108.9125754
+                - 45.6291502
+              - - -108.9125222
+                - 45.6291624
+              - - -108.91258
+                - 45.6292851
+              - - -108.9127034
+                - 45.6292567
+          nearAddresses:
+          - number: '322'
+            street: 1st Street Southeast
+            distToFootprintM: 17.5
+            inside: false
+            lonlat:
+            - -108.91292369999996
+            - 45.629228924000074
+          nearPlaces:
+          - name: Park City High School
+            categories: null
+            addresses:
+            - freeform: 110 4th Ave SE
+              locality: Park City
+              postcode: 59063-9446
+              region: US-MT
+              country: US
+            distToFootprintM: 22.8
+            inside: false
+          hits: null
+        - gers: 8f3d18ad-928c-4da9-9672-95796f9103e4
+          distanceM: 40.16
+          distToNrhpM: null
+          areaM2: 136.7
+          widthM: 14.58
+          depthM: 15.02
+          height: 4.094700813293457
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -108.9124139
+                - 45.6294051
+              - - -108.9125529
+                - 45.6293754
+              - - -108.9125076
+                - 45.6292716
+              - - -108.9123686
+                - 45.6293012
+              - - -108.9124139
+                - 45.6294051
+          nearAddresses:
+          - number: '323'
+            street: 2nd
+            distToFootprintM: 19.0
+            inside: false
+            lonlat:
+            - -108.91215428499999
+            - 45.62939462600008
+          - number: '315'
+            street: 2nd Street Southeast
+            distToFootprintM: 27.4
+            inside: false
+            lonlat:
+            - -108.91222487199997
+            - 45.629612734000034
+          nearPlaces: []
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id003
+        - -108.92604560283844
+        - 45.619802042564274
+        - -108.89973660731953
+        - 45.638260589677344
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: wood frame, narrow lapped siding, scalloped shingle gables, rusticated stone foundation
+        roof: gable parallel to street (north front), rear wing perpendicular gable, asphalt
+        style: Neo-Classical Revival / vernacular 1906
+        features: full front porch hipped roof Doric columns spindle balustrade, 3 steep gabled dormers, central entry, polygonal
+          east bay, 1/1 windows, rear wing + enclosed NW wrap porch
+        quotes:
+        - full porch across the front facade, capped by a series of three steeply-pitched gabled dormers
+        - porch is covered with a projecting hipped roof, supported on wooden Doric columns
+        - shallow, polygonal bay projects from the east side
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000422.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000422.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/91000422
+        cache:
+        - conflation/missoula-singles-churn/cache/91000422-Text.pdf
+        - conflation/missoula-singles-churn/cache/91000422-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/stillwater/models-by-gers/a43986e2-217a-42a3-8436-6520972b5171.gltf
+        bytes: 66549
+        sha256: 2dacf9d8a8450749e5b14faf2d9ff9d2430fe01994ab65ae0d720ee2cf8890cf
+        iterations: 3
+        eaveHeightM: 3.35
+        totalHeightM: 6.9
+        script: pipeline/manual/91000422.py
+        review: pipeline/manual-review/91000422-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3.5
+          features: 3.5
+          materials: 4
+          footprintFit: 4
+        gaps: *id002
+      provenance:
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
+          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        iterations:
+        - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/91000422-render1.png
+        - pipeline/manual-review/91000422-render2.png
+        - pipeline/manual-review/91000422-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCBatchC:
+  date: '2026-12-28'
+  refs:
+  - '02000047'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/montana-tierc-batchc/phase1.json
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '91000422': *id003

@@ -3,9 +3,9 @@ state: montana
 county: Custer
 countySlug: custer
 counts:
-  entries: 12
+  entries: 13
   finished: 12
-  held: 0
+  held: 1
   queued: 0
   publishableRefs: 12
 models:
@@ -4416,3 +4416,289 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/82003161.py
+  unmatched-97000501:
+    gersId: null
+    nrhpRefs:
+    - '97000501'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: jail is 20ft2in x 12ft (22.5m2); smallest candidate
+      within 250m is 39.8m2 and Ismay Jail place point (167m from NRHP point) has no building within 39.9m (nearest e087ac6e
+      136.3m2 house-scale, f15adae2 contains 20 Jail House Drive 221.8m2). Tiny jail missing from Overture/ML. Held unmatched
+      census entry, no model file.'
+    heldRefs:
+    - '97000501'
+    staleHeldReason: null
+    county: Custer
+    countySlug: custer
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '97000501'
+        name: Ismay Jail
+        category: building
+        address: Jailhouse Rd., W of jct. with  East St.
+        city: Ismay
+        county: Custer
+        state: Montana
+        lon: -104.79331516999997
+        lat: 46.49815211900005
+        listed: 1997-06-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000501.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000501.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000501
+      match:
+        status: unmatched
+        gers: null
+        tier: B
+        queueScore: 27.0
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest 99d69411 (306.9m2, 101 S Railroad) / 62e06640 (743.7m2) rejected: town buildings 14-33x jail footprint'
+        - 'Ismay Jail place point 167m from NRHP point: nearest building e087ac6e 39.9m away, 136.3m2; f15adae2 contains 20
+          Jail House Drive but 221.8m2 - neither is 6.1x3.7m jail'
+        - No candidate <39.8m2 within 250m; forcing any would fabricate siting/form
+        candidates:
+        - gers: 99d69411-c33e-42a5-a32b-c4fdd4af2ddb
+          distanceM: 22.94
+          distToNrhpM: null
+          areaM2: 306.9
+          widthM: 23.99
+          depthM: 24.39
+          height: 6.672113418579102
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1350308119@1
+            update_time: '2025-01-11T05:39:36.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.7937853
+                - 46.4979976
+              - - -104.7937526
+                - 46.4979751
+              - - -104.7935958
+                - 46.4980827
+              - - -104.7937585
+                - 46.498195
+              - - -104.7938669
+                - 46.4981206
+              - - -104.7938503
+                - 46.4981091
+              - - -104.7939102
+                - 46.4980681
+              - - -104.7937967
+                - 46.4979898
+              - - -104.7937853
+                - 46.4979976
+          nearAddresses:
+          - number: '101'
+            street: South Railroad Street
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -104.79367501299998
+            - 46.49802876900003
+          nearPlaces: []
+          hits: null
+        - gers: 62e06640-7e1b-4767-a3f2-143989f692dd
+          distanceM: 44.73
+          distToNrhpM: null
+          areaM2: 743.7
+          widthM: 41.84
+          depthM: 39.66
+          height: 5.795010566711426
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1350308122@1
+            update_time: '2025-01-11T05:39:36.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.7934533
+                - 46.4976295
+              - - -104.7931003
+                - 46.4973852
+              - - -104.7929218
+                - 46.4975073
+              - - -104.7932748
+                - 46.4977517
+              - - -104.7934533
+                - 46.4976295
+          nearAddresses: []
+          nearPlaces: []
+          hits: null
+        - gers: 0d9d7d48-dcf4-437f-be9a-a0f08dc70aaf
+          distanceM: 49.29
+          distToNrhpM: null
+          areaM2: 62.6
+          widthM: 12.2
+          depthM: 11.27
+          height: 2.546281337738037
+          name: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.7939136
+                - 46.49831
+              - - -104.7940191
+                - 46.4983772
+              - - -104.7940692
+                - 46.4983399
+              - - -104.7939638
+                - 46.4982727
+              - - -104.7939136
+                - 46.49831
+          nearAddresses: []
+          nearPlaces: []
+          hits: null
+        - gers: 6dd96d1a-01f5-423f-b868-aac255d1f1c3
+          distanceM: 51.46
+          distToNrhpM: null
+          areaM2: 171.6
+          widthM: 19.81
+          depthM: 10.89
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1248901354@1
+            update_time: '2024-02-10T19:38:47.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.7928708
+                - 46.4985767
+              - - -104.7928682
+                - 46.4984957
+              - - -104.7926214
+                - 46.4984993
+              - - -104.792624
+                - 46.4985804
+              - - -104.7928708
+                - 46.4985767
+          nearAddresses:
+          - number: '201'
+            street: Liberty Downs
+            distToFootprintM: 20.5
+            inside: false
+            lonlat:
+            - -104.79235708799996
+            - 46.49847602300008
+          nearPlaces: []
+          hits: null
+        - gers: 8e7ee782-dedb-48a7-87a7-ef050797e4e6
+          distanceM: 55.11
+          distToNrhpM: null
+          areaM2: 53.2
+          widthM: 10.57
+          depthM: 10.83
+          height: null
+          name: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1248901351@1
+            update_time: '2024-02-10T19:38:47.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.7925892
+                - 46.4984403
+              - - -104.7926804
+                - 46.4983812
+              - - -104.7926312
+                - 46.4983451
+              - - -104.79254
+                - 46.4984042
+              - - -104.7925892
+                - 46.4984403
+          nearAddresses:
+          - number: '201'
+            street: Liberty Downs
+            distToFootprintM: 16.2
+            inside: false
+            lonlat:
+            - -104.79235708799996
+            - 46.49847602300008
+          nearPlaces: []
+          hits: null
+        overtureRelease: 2026-12-16.0
+        bounds: &id001
+        - -104.80729051331765
+        - 46.48849910125563
+        - -104.7793356271426
+        - 46.50780408455377
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: local red brick, concrete slab
+        roof: barrel poured concrete, brick false front
+        style: square block jail 1909
+        features: 20ft2x12ft, wall 8ft2, false front 12ft8 above 11ft2 roof arc, south centered door, small barred windows
+          west+north, brick chimney
+        quotes:
+        - building measures 20'2" by 12'
+        - roof is a barrel form of poured concrete
+        - 12' 8" false front of brick extends above the 11' 2" concrete roof
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000501.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000501.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/97000501
+        cache:
+        - conflation/missoula-singles-churn/cache/97000501-Text.pdf
+        - conflation/missoula-singles-churn/cache/97000501-Photos.pdf
+        label: null
+        readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
+      model:
+        status: held
+        file: null
+        iterations: 0
+        reviewer: same-agent critical judge (depth 2/2, NOT independent)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - 'Held unmatched: 22.5m2 jail missing from Overture/ML; no candidate <39.8m2 within 250m. Forcing nearest would fabricate.
+          No model.'
+      provenance:
+        method: 'Phase1 Missoula+singles churn 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC
+          range-read (buildings/addresses/places), candidate rejection/reassignment by address-inside/size/name/place convergence
+          (phase1b keyword search)'
+        phase1: conflation/missoula-singles-churn/phase1.json
+        phase1b: conflation/missoula-singles-churn/phase1b.json
+        review: pipeline/manual-review/97000501-REVIEW.md
+overtureLatest: 2026-12-16.0
+pipelineChurn:
+  missoulaSingles2026-12-28:
+    scope: Missoula 2 + single-county Tier B remaining (11 singles; 13 total, all Tier B)
+    expansionM: 1000
+    crs: WGS84; metric EPSG:32612
+    phase1: conflation/missoula-singles-churn/phase1.json
+    envelopes:
+      '97000501': *id001

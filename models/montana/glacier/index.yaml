@@ -3,11 +3,11 @@ state: montana
 county: Glacier
 countySlug: glacier
 counts:
-  entries: 12
-  finished: 11
+  entries: 14
+  finished: 13
   held: 1
   queued: 0
-  publishableRefs: 11
+  publishableRefs: 13
 models:
   027eb113-bf9b-4461-871d-c8b9026bde46:
     gersId: 027eb113-bf9b-4461-871d-c8b9026bde46
@@ -3498,3 +3498,539 @@ models:
         method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
           loop; no generic generator.
         script: pipeline/manual/100004092.py
+  41d8eed1-ec29-4a03-bdb2-2312329001cd:
+    gersId: 41d8eed1-ec29-4a03-bdb2-2312329001cd
+    nrhpRefs:
+    - '95001570'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Glacier
+    countySlug: glacier
+    alsoInCounties: []
+    modelFile: models-by-gers/41d8eed1-ec29-4a03-bdb2-2312329001cd.gltf
+    modelPath: models/montana/glacier/models-by-gers/41d8eed1-ec29-4a03-bdb2-2312329001cd.gltf
+    bytes: 42073
+    sha256: d4a63045fb9d4ed92a154a1375c5ac32997c52f0b77dd4cc97333c46a0cd9da7
+    web:
+    - ref: '95001570'
+      name: Many Glacier Barn and Bunkhouse
+      city: St. Mary
+      county: Glacier
+      address: Glacier Rt. 3 at Apikuni Flat, Glacier NP
+      lon: -113.64351633399997
+      lat: 48.80112755400006
+      gers: 41d8eed1-ec29-4a03-bdb2-2312329001cd
+      manual: true
+      assumptive: true
+      eave: 3.85
+      total: 6.35
+      bytes: 42073
+      path: models/montana/glacier/models-by-gers/41d8eed1-ec29-4a03-bdb2-2312329001cd.gltf
+      iterations: 3
+      gaps: &id001
+      - Bunkhouse contributing building not modeled (defe2b84 vs 3cae4f45 ambiguity, concession bunkhouse excluded per text)
+      - Catslide/shed roof junctions simplified to main gable + lean-tos
+      - Colours from B/W photos + text
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001570.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001570.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001570
+    metadata:
+      nrhp:
+        ref: '95001570'
+        name: Many Glacier Barn and Bunkhouse
+        category: building
+        address: Glacier Rt. 3 at Apikuni Flat, Glacier NP
+        city: St. Mary
+        county: Glacier
+        state: Montana
+        lon: -113.64351633399997
+        lat: 48.80112755400006
+        listed: 1996-01-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001570.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001570.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001570
+      match:
+        status: matched
+        gers: 41d8eed1-ec29-4a03-bdb2-2312329001cd
+        tier: C
+        queueScore: 30.0
+        distanceM: 49.47
+        areaM2: 156.2
+        assumptive: true
+        evidence:
+        - 'Nearest 41d8eed1 (49.5m, 156.2m2, irregular 13x15m) accepted: Overture name ''Barn'', contains 35 Many Glacier
+          Concession Barn Road; irregular plan matches text irregular barn+catslide+shed'
+        - '3cae4f45 Residence (98.8m, contains place Many Glacier Bunkhouse + 27 Barn Rd) and defe2b84 Bunkhouse (102m, 29
+          Barn Rd) rejected for barn entry: bunkhouse/concession buildings NW; text excludes adjacent concession bunkhouse
+          and bunkhouse identity between the two is ambiguous, so bunkhouse not modeled rather than forced'
+        - 'eb9123bb Barn (106m, 192m2, 33 Barn Rd) rejected: second barn NE, farther, not the HS-486 barn south of road at
+          NRHP point'
+        candidates:
+        - gers: 41d8eed1-ec29-4a03-bdb2-2312329001cd
+          distanceM: 49.47
+          areaM2: 156.2
+          widthM: 13.0
+          depthM: 15.0
+          height: null
+          name: Barn
+          names:
+            primary: Barn
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w83326189@1
+            update_time: '2010-10-30T02:16:02.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.6437019
+                - 48.8015947
+              - - -113.6436733
+                - 48.8015683
+              - - -113.6435781
+                - 48.8015705
+              - - -113.6435716
+                - 48.8017056
+              - - -113.6437346
+                - 48.8016974
+              - - -113.6437446
+                - 48.8016297
+              - - -113.6437038
+                - 48.8016306
+              - - -113.6437019
+                - 48.8015947
+          nearAddresses:
+          - number: '35'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.64363884799997
+            - 48.801650238000036
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 3cae4f45-c51f-46a9-94cf-9866a0283cf5
+          distanceM: 98.81
+          areaM2: 201.9
+          widthM: 17.77
+          depthM: 12.71
+          height: null
+          name: Residence
+          names:
+            primary: Residence
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w83326752@1
+            update_time: '2010-10-30T02:17:39.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.6442992
+                - 48.8019592
+              - - -113.6445338
+                - 48.8019426
+              - - -113.6445284
+                - 48.8018396
+              - - -113.6442872
+                - 48.8018556
+              - - -113.6442992
+                - 48.8019592
+          nearAddresses:
+          - number: '27'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.64443809399995
+            - 48.80190106900005
+          - number: '29'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 8.5
+            inside: false
+            lonlat:
+            - -113.64418367799999
+            - 48.80196715800008
+          nearPlaces:
+          - name: Many Glacier Bunkhouse
+            categories: null
+            addresses:
+            - freeform: ''
+              locality: Glacier County
+              postcode: '59417'
+              region: null
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          alreadyInIndexCounty: null
+        - gers: defe2b84-86ce-4f6b-a1b0-c2bed0121434
+          distanceM: 102.08
+          areaM2: 56.6
+          widthM: 10.69
+          depthM: 9.63
+          height: null
+          name: Bunkhouse
+          names:
+            primary: Bunkhouse
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w83326746@1
+            update_time: '2010-10-30T02:17:37.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.6441381
+                - 48.8020123
+              - - -113.6442449
+                - 48.8019735
+              - - -113.6442134
+                - 48.8019239
+              - - -113.6440987
+                - 48.8019612
+              - - -113.6441381
+                - 48.8020123
+          nearAddresses:
+          - number: '29'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.64418367799999
+            - 48.80196715800008
+          - number: '27'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 16.2
+            inside: false
+            lonlat:
+            - -113.64443809399995
+            - 48.80190106900005
+          nearPlaces:
+          - name: Many Glacier Bunkhouse
+            categories: null
+            addresses:
+            - freeform: ''
+              locality: Glacier County
+              postcode: '59417'
+              region: null
+              country: US
+            distToFootprintM: 16.3
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: eb9123bb-2322-4335-b52e-269b47860517
+          distanceM: 106.22
+          areaM2: 192.1
+          widthM: 19.99
+          depthM: 17.99
+          height: null
+          name: Barn
+          names:
+            primary: Barn
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w83326374@1
+            update_time: '2010-10-30T02:16:34.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.642476
+                - 48.8019736
+              - - -113.6426561
+                - 48.8020324
+              - - -113.6427463
+                - 48.8019359
+              - - -113.6425524
+                - 48.8018729
+              - - -113.642476
+                - 48.8019736
+          nearAddresses:
+          - number: '33'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.64261153599995
+            - 48.801929217000065
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: bcda76bd-3f96-456a-a183-22b10c61b2a3
+          distanceM: 120.65
+          areaM2: 66.2
+          widthM: 10.09
+          depthM: 6.57
+          height: null
+          name: Utility
+          names:
+            primary: Utility
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w83326705@1
+            update_time: '2010-10-30T02:17:30.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.6418757
+                - 48.8010806
+              - - -113.6418726
+                - 48.8010216
+              - - -113.6417353
+                - 48.8010248
+              - - -113.6417384
+                - 48.8010837
+              - - -113.6418757
+                - 48.8010806
+          nearAddresses:
+          - number: '53'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -113.64181798899995
+            - 48.801049145000036
+          - number: '55'
+            street: Many Glacier Concession Barn Road
+            distToFootprintM: 8.2
+            inside: false
+            lonlat:
+            - -113.64162533099994
+            - 48.80105280600003
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -113.65759463458778
+        - 48.791828310296246
+        - -113.62944288333358
+        - 48.810425372607455
+        expansionM: 1000
+      evidence:
+        stories: 1/1.5 barn
+        materials: wood frame, lower board-and-batten, upper wide lapped boards, concrete foundation
+        roof: gable+catslide NE+shed extension, wood shingles, wide eaves exposed rafter/purlin
+        style: NPS Rustic 1938
+        features: 'Z-brace plank doors ground+hayloft front/rear, 6-light casements, shed overhang S gable, feeder lean-to;
+          bunkhouse contributing #2 not modeled'
+        quotes:
+        - barn is a combination one-story/one-and-one-half story, irregularly shaped wood-frame building
+        - lower walls are board and batten, while the upper walls are covered with wide lapped boards
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001570.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001570.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/95001570
+        cache:
+        - conflation/montana-tierc-batchc/cache/95001570-Text.pdf
+        - conflation/montana-tierc-batchc/cache/95001570-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/glacier/models-by-gers/41d8eed1-ec29-4a03-bdb2-2312329001cd.gltf
+        bytes: 42073
+        sha256: d4a63045fb9d4ed92a154a1375c5ac32997c52f0b77dd4cc97333c46a0cd9da7
+        iterations: 3
+        eaveHeightM: 3.85
+        totalHeightM: 6.35
+        script: pipeline/manual/95001570.py
+        review: pipeline/manual-review/95001570-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3.5
+          openingsBays: 3
+          features: 3.5
+          materials: 3.5
+          footprintFit: 4
+        gaps: *id001
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/95001570-render1.png
+        - pipeline/manual-review/95001570-render2.png
+        - pipeline/manual-review/95001570-render3.png
+  1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d:
+    gersId: 1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d
+    nrhpRefs:
+    - '01000203'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Glacier
+    countySlug: glacier
+    alsoInCounties: []
+    modelFile: models-by-gers/1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d.gltf
+    modelPath: models/montana/glacier/models-by-gers/1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d.gltf
+    bytes: 31578
+    sha256: f392585d26893602ec25a80bf931610bdb71146f68bc02fbfdc45374ca1e3a61
+    web:
+    - ref: '01000203'
+      name: Lee Creek Snowshoe Cabin
+      city: Glacier National Park
+      county: Glacier
+      address: NE corner of Glacier National Park
+      lon: -113.62307660899995
+      lat: 48.98622207600005
+      gers: 1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d
+      manual: true
+      assumptive: true
+      eave: 2.55
+      total: 4.35
+      bytes: 31578
+      path: models/montana/glacier/models-by-gers/1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d.gltf
+      iterations: 3
+      gaps: &id002
+      - Porch side partial enclosures simplified
+      - Log notch detail suggested by courses, not modeled per-log
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000203.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000203.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000203
+    metadata:
+      nrhp:
+        ref: '01000203'
+        name: Lee Creek Snowshoe Cabin
+        category: building
+        address: NE corner of Glacier National Park
+        city: Glacier National Park
+        county: Glacier
+        state: Montana
+        lon: -113.62307660899995
+        lat: 48.98622207600005
+        listed: 2001-03-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000203.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000203.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/01000203
+      match:
+        status: matched
+        gers: 1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d
+        tier: C
+        queueScore: 15.4
+        distanceM: 56.08
+        areaM2: 44.4
+        assumptive: true
+        evidence:
+        - 'Only building in 1km envelope: 1a09afe4 (56.1m, 44.4m2) Overture name ''Patrol Cabin'' = Lee Creek Patrol Cabin
+          alias in nomination; place ''Lee Creek Snowshoe Cabin'' 80m E; NRHP point is locator offset SE, no competing candidate'
+        candidates:
+        - gers: 1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d
+          distanceM: 56.08
+          areaM2: 44.4
+          widthM: 9.09
+          depthM: 9.69
+          height: null
+          name: Patrol Cabin
+          names:
+            primary: Patrol Cabin
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w83325889@1
+            update_time: '2026-10-06T22:25:46.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -113.6238797
+                - 48.9864102
+              - - -113.623943
+                - 48.9863803
+              - - -113.6238778
+                - 48.9863231
+              - - -113.6238172
+                - 48.9863512
+              - - -113.6238797
+                - 48.9864102
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -113.63720488174062
+        - 48.97692451654781
+        - -113.60895323623534
+        - 48.99551819908728
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: log reverse saddle notch, wood-strip chinking, stone piers
+        roof: log-framed gable, corrugated metal, extends to full-width front porch
+        style: NPS Rustic snowshoe cabin
+        features: 2 shuttered windows, vertical plank door, stoop on log base, woodstove metal flue, brown finish
+        quotes:
+        - single-level structure constructed of logs with a reverse saddle notching
+        - roofline extends to create a large log-framed front porch running the width of the cabin
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000203.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000203.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/01000203
+        cache:
+        - conflation/montana-tierc-batchc/cache/01000203-Text.pdf
+        - conflation/montana-tierc-batchc/cache/01000203-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/glacier/models-by-gers/1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d.gltf
+        bytes: 31578
+        sha256: f392585d26893602ec25a80bf931610bdb71146f68bc02fbfdc45374ca1e3a61
+        iterations: 3
+        eaveHeightM: 2.55
+        totalHeightM: 4.35
+        script: pipeline/manual/01000203.py
+        review: pipeline/manual-review/01000203-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 4
+          materials: 4
+          footprintFit: 4
+        gaps: *id002
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/01000203-render1.png
+        - pipeline/manual-review/01000203-render2.png
+        - pipeline/manual-review/01000203-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCBatchC:
+  date: '2026-12-28'
+  refs:
+  - '95001570'
+  - '01000203'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/montana-tierc-batchc/phase1.json
