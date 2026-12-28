@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+# 82003168 Little Bear School, Bear Creek Rd Gallatin Gateway -- MANUAL, Tier C C.
+# Evidence 2026-12-28: inventory text + photo from north. One-story log gable
+# roof 1913, squared overlapped logs joint covered vertical board, 2 square
+# windows east wall, front door with heater 5ft inside, privy ~50ft south.
+# Photo: steep gable, front gable end door flanked square windows, side windows,
+# small chimney at ridge.
+# Match reassigned aa38e71b (77m, 99m2, 9.2x11.5m): school-scale rectangle W of
+# nearest ebe28443 rejected (175m2, contains 15815 Portnell Road -- house).
+# Assumptive: no name/address on aa38e71b; NRHP point 77m SE.
+import sys, math
+sys.path.insert(0,'pipeline/manual')
+from _tierc_batchc_builder import B, finish, ROOT
+from _big_horn_helpers import band, panels
+REF='82003168'; GERS='aa38e71b-6e3d-48a6-99b8-30d86a03e3bd'
+b=B(REF, wall=(0.40,0.30,0.20), roof=(0.36,0.32,0.29), trim=(0.32,0.24,0.16), accent=(0.48,0.37,0.26))
+b.colors['glass']=(0.20,0.26,0.30); b.colors['door']=(0.30,0.21,0.14); b.colors['stone']=(0.55,0.52,0.48); b.colors['brick']=(0.52,0.33,0.26)
+EAVE=3.05
+b.walls(EAVE,mat='wall')
+for h in (0.55,1.1,1.65,2.2): band(b,h,h+0.09,'accent',0.05)  # squared log courses
+band(b,0,0.3,'stone',0.07)
+b.gable_roof(EAVE,5.95)               # steep gable, N-S principal axis
+panels(b,0,3,1.05,2.25,w=0.95,door_at=1)   # north front gable end
+panels(b,3,2,1.15,2.25,w=0.9)              # east wall 2 square windows (text)
+panels(b,1,2,1.15,2.25,w=0.9)              # west wall
+panels(b,2,1,1.15,2.25,w=0.9)              # south end
+b.box('brick',b.cx,b.cy+2.2,5.2,6.45,0.45,0.45)  # ridge chimney (photo)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=180)  # JUDGE r1: N front viewpoint (photo from north)

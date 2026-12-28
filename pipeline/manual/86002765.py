@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+# 86002765 Tourist Hotel, 101 Main St Thompson Falls -- MANUAL, Tier C batch C.
+# Evidence 2026-12-28: inventory text + photo looking west. Rectangular 2-story
+# American-bond brick, flat built-up roof, concrete foundation, N facade tan
+# pressed brick/tile, recessed entry, fixed window left, stair door right, 3
+# original upper double-hung, HOTEL sign, 5 upper E windows, glass-block lower
+# E, 1-story kitchen S/E, 1963 cinder additions E/W, S slant-roof open porch,
+# interior chimney off W wall. Main block 27x62ft (8.2x18.9m).
+# Match: 81979e2a contains/adjacent 801 Main Street West (101 renumbered),
+# 16.1x26.8m/218m2 = main+kitchen+cinder additions merged; c24b2b82 W rejected
+# (Gem Saloon 808 Main, already claimed), e0e9ba09 E rejected (merged Genki block).
+import sys, math
+sys.path.insert(0,'pipeline/manual')
+from _tierc_batchc_builder import B, finish, ROOT
+from _big_horn_helpers import band, panels
+REF='86002765'; GERS='81979e2a-8a9d-488d-b62b-bec588fa9668'
+b=B(REF, wall=(0.62,0.42,0.32), roof=(0.35,0.33,0.31), trim=(0.80,0.72,0.60), accent=(0.72,0.60,0.46))
+b.colors['glass']=(0.20,0.26,0.30); b.colors['door']=(0.28,0.20,0.15); b.colors['stone']=(0.58,0.56,0.52); b.colors['brick']=(0.58,0.38,0.29)
+EAVE=7.0
+b.walls(EAVE,mat='wall')
+band(b,0,0.45,'stone',0.07)
+band(b,3.35,3.6,'accent',0.09)        # sign / floor band
+band(b,6.55,7.0,'accent',0.10)        # protruding brick roof band N/E
+b.flat_roof(EAVE)
+# north front (edge2, short end): recessed entry + fixed + stair door, 3 upper
+panels(b,2,3,0.4,2.9,w=1.05,door_at=1)
+panels(b,2,3,4.15,6.15,w=0.95)
+b.box('accent',b.cx+2.2,b.cy+11.6,3.7,4.7,0.18,1.5,yaw=0.26)  # projecting HOTEL sign slab (blank)
+# east long side (edge1): 5 upper, glass-block lower
+panels(b,1,5,4.15,6.15,w=0.95)
+panels(b,1,4,0.9,2.7,w=1.5,mat='glass')
+# west long side (edge3): sparse (common-wall side in part)
+panels(b,3,3,4.15,6.15,w=0.9)
+# south kitchen/additions + slant porch: lower volume at S end inside footprint
+b.box('accent',b.cx-1.0,b.cy-8.6,0,3.1,8.5,4.6,yaw=0.26)  # JUDGE r1: S addition protruded beyond footprint
+b.box('roof',b.cx-1.0,b.cy-8.6,3.1,3.45,9.0,5.0,yaw=0.26)
+panels(b,0,3,0.5,2.6,w=0.95,door_at=1)
+b.box('brick',b.cx-4.6,b.cy+2.0,6.8,8.1,0.55,0.55)  # chimney off west wall
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/sanders/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=90)  # JUDGE r1: N front + E side viewpoint

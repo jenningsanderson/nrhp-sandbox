@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+# 86000584 Camp Paxson main lodge (building No.1 only of 20) -- MANUAL bespoke.
+# Evidence: Section 7 + photos (lodge SW view). 76x60ft larch log, low gable
+# cedar shingle wide eaves, stone chimney, west log-slab addition, entry porch.
+# Footprint 87224841 irregular ML polygon contains 4200 Boy Scout Rd.
+import sys,math
+sys.path.insert(0,'pipeline/manual')
+from _missoula_singles_builder import B,finish,ROOT
+from _big_horn_helpers import band,panels,win
+from _oregon_tranche1_helpers import gable_prism
+REF='86000584'; GERS='87224841-f1df-4258-b8c3-e6e78b87ca04'
+b=B(REF,wall=(0.42,0.30,0.19),roof=(0.38,0.32,0.26),trim=(0.55,0.42,0.28),accent=(0.50,0.38,0.24))
+b.colors['glass']=(0.18,0.24,0.28); b.colors['stone']=(0.52,0.50,0.46); b.colors['door']=(0.28,0.19,0.11); b.colors['brick']=(0.52,0.48,0.44)
+EAVE=3.1; b.walls(EAVE); band(b,0,0.4,'stone',0.08)
+# log courses: horizontal trim bands
+for h in (0.9,1.5,2.1,2.7): band(b,h,h+0.12,'accent',0.05)
+# render2: explicit lodge gable prism (fan roof over irregular ML polygon was flat/oversize)
+gable_prism(b,-0.5,0.5,22.5,15.0,EAVE,6.15,axis='x',over=0.4,yaw=-0.42)  # judge: roof shrunk, walls/log courses visible
+# west addition under main roof prism; second prism removed by judge (double-slab)
+# openings on long south/west edges (photo SW front): edges 7,8,9 south-ish, 5,6 west
+for e,c in [(7,2),(9,3),(5,2),(12,2)]: panels(b,e,c,1.05,2.25,w=0.95)
+panels(b,8,1,0.95,2.3,w=1.05,door_at=0)
+# covered entry porch SW: box roof slab + posts near pts[8]
+px,py=b.pts[8]
+# judge render3: floating porch slab/posts removed (entry door panels remain)
+pass  # porch posts removed
+# stone chimney near west-center ridge
+b.box('stone',-5.5,2.8,3.6,6.7,1.15,1.15); b.box('stone',-5.5,2.8,6.7,6.92,1.4,1.4)
+# upright corner posts (replaced saddle notches)
+for x,y in [b.pts[0],b.pts[5],b.pts[10],b.pts[13]]: b.box('trim',x,y,0,3.35,0.42,0.42)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=205)
