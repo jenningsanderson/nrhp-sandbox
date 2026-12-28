@@ -40,7 +40,7 @@ export const DEFAULT_PARQUET_URL =
   'https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet';
 
 export class NrhpParquetConnector {
-  constructor(url = DEFAULT_PARQUET_URL) { this.url = url; this.metadata = null; this.file = null; }
+  constructor(url = DEFAULT_PARQUET_URL) { this.url = url; this.metadata = null; this.file = null; this._rgCache = new Map(); }
   async open() {
     // asyncBufferFromUrl issues Range requests for footer/metadata only.
     const { asyncBufferFromUrl } = await import('hyparquet');
@@ -58,13 +58,15 @@ export class NrhpParquetConnector {
     });
     for (const gi of groups) {
       const rg = this.metadata.row_groups[gi];
-      const part = await parquetReadObjects({
+      if (this._rgCache.has(gi)) { var part = this._rgCache.get(gi); }
+      else { var part = await parquetReadObjects({
         file: this.file, metadata: this.metadata, compressors,
         rowStart: starts[gi], rowEnd: starts[gi] + Number(rg.num_rows),
-        columns: ['gers_id','nrhp_refs','name','state','county','city','status',
+        columns: ['gers_id','nrhp_refs','name','state','county','city','address','status',
                   'publishable','lon','lat','height_m','bbox','model_blob',
-                  'model_format','model_sha256'],
-      });
+                  'model_format','model_sha256','model_bytes','match_score',
+                  'materials_json','provenance_json'],
+      }); this._rgCache.set(gi, part); }
       for (const r of part) {
         if (publishableOnly && !r.publishable) continue;
         if (!r.model_blob) continue;

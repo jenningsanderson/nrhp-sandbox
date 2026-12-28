@@ -42,7 +42,9 @@
   "maplibre-gl":"https://esm.sh/maplibre-gl@5.24.2",
   "three":"https://esm.sh/three@0.170.0",
   "three/addons/":"https://esm.sh/three@0.170.0/examples/jsm/",
-  "pmtiles":"https://esm.sh/pmtiles@4.5.0"
+  "pmtiles":"https://esm.sh/pmtiles@4.5.0",
+  "hyparquet":"https://esm.sh/hyparquet@1.35.3",
+  "hyparquet-compressors":"https://esm.sh/hyparquet-compressors@1.1.5"
 }}
 </script>
 <script type="module">
@@ -50,6 +52,7 @@ import maplibregl from 'maplibre-gl';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { Protocol } from 'pmtiles';
+import { NrhpParquetConnector } from './parquet-connector.js';
 
 const MAX_LOADED = 40;        // hard cap on resident models
 const MAX_CONCURRENT = 4;     // parallel glTF fetches
@@ -113,6 +116,10 @@ const loading = new Set();
 const queue = [];
 let active = 0;
 const loader = new GLTFLoader();
+const parquet = new NrhpParquetConnector();
+const parquetRows = new Map(); // gers -> row (with model_blob)
+let parquetOk = null; // null unknown, true/false
+window.__parquet = parquet; window.__parquetRows = parquetRows;
 let renderer, scene, camera;
 
 function disposeScene(root) {
@@ -134,7 +141,7 @@ function pump() {
     const model = queue.shift();
     if (loaded.has(model.ref) || loading.has(model.ref)) continue;
     loading.add(model.ref); active++;
-    loader.load(model.path, gltf => {
+    const onGltf = gltf => {
       loading.delete(model.ref); active--;
       // place: local meters (x east, y up, z south) -> mercator via group matrix in render
       gltf.scene.userData.model = model;
@@ -145,11 +152,22 @@ function pump() {
       evict();
       map.triggerRepaint();
       pump();
-    }, undefined, err => {
+    };
+    const onErr = err => {
       loading.delete(model.ref); active--;
       console.warn('model load failed', model.ref, err);
       pump();
-    });
+    };
+    const row = parquetRows.get(model.gers);
+    if (row?.model_blob) {
+      const buf = typeof row.model_blob === 'string' ? row.model_blob
+        : row.model_blob instanceof Uint8Array
+        ? row.model_blob.buffer.slice(row.model_blob.byteOffset, row.model_blob.byteOffset + row.model_blob.byteLength)
+        : row.model_blob;
+      loader.parse(buf, '', onGltf, onErr);
+    } else {
+      loader.load(model.path, onGltf, undefined, onErr); // fallback: manifest path
+    }
   }
 }
 function placeOnTerrain(obj) {
@@ -162,7 +180,7 @@ function evict() {
   const sorted = [...loaded.entries()].sort((a, b) => a[1].lastUsed - b[1].lastUsed);
   while (loaded.size > MAX_LOADED && sorted.length) unload(sorted.shift()[0]);
 }
-function refreshModels() {
+async function refreshModels() {
   if (map.getZoom() < MIN_MODEL_ZOOM) {
     // zoomed out: dots carry the story; drop resident models
     for (const ref of [...loaded.keys()]) unload(ref);
@@ -179,6 +197,20 @@ function refreshModels() {
     .sort((a, c) => ((a.lon - center.lng) ** 2 + (a.lat - center.lat) ** 2) -
                     ((c.lon - center.lng) ** 2 + (c.lat - center.lat) ** 2))
     .slice(0, MAX_LOADED);
+  // Fetch model blobs for this viewport via GeoParquet range requests.
+  if (parquetOk !== false) {
+    try {
+      const { rows, rowGroupsFetched, rowGroupsTotal } = await parquet.modelsInViewport({
+        xmin: b.getWest() - padX, xmax: b.getEast() + padX,
+        ymin: b.getSouth() - padY, ymax: b.getNorth() + padY });
+      for (const r of rows) parquetRows.set(r.gers_id, r);
+      parquetOk = true;
+      window.__lastParquetFetch = { rowGroupsFetched, rowGroupsTotal, rows: rows.length };
+    } catch (e) {
+      parquetOk = false;
+      console.warn('parquet connector failed, falling back to manifest paths', e);
+    }
+  }
   const wantedRefs = new Set(wanted.map(m => m.ref));
   for (const ref of [...loaded.keys()]) if (!wantedRefs.has(ref)) unload(ref);
   for (const m of wanted) {
@@ -187,7 +219,7 @@ function refreshModels() {
     else if (!loading.has(m.ref) && !queue.includes(m)) queue.push(m);
   }
   pump();
-  statusEl.textContent = `${models.length} manual models · ${loaded.size} loaded here`;
+  statusEl.textContent = `${models.length} manual models · ${loaded.size} loaded here · ${parquetOk ? 'GeoParquet (S3 range)' : 'manifest fallback'}`;
   map.triggerRepaint();
 }
 
@@ -255,7 +287,9 @@ map.on('load', () => {
 // ---- info box ------------------------------------------------------------
 function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function showInfo(m) {
-  const mat = m.materials || {};
+  const row = parquetRows.get(m.gers);
+  let pqMat = {}; try { pqMat = JSON.parse(row?.materials_json || '{}'); } catch {}
+  const mat = { ...pqMat, ...(m.materials || {}) };
   infoEl.innerHTML = `
     <button id="close" aria-label="Close">×</button>
     <h2>${esc(m.name)}</h2>
@@ -263,7 +297,7 @@ function showInfo(m) {
       ${esc(m.address || '')}${m.city ? ' · ' + esc(m.city) : ''}${m.county ? ', ' + esc(m.county) + ' County' : ''}<br>
       NRHP <a href="${esc(mat.asset)}" target="_blank" rel="noreferrer">${esc(m.ref)}</a>
       · match ${esc(m.confidence || '')}${m.provisional ? ' (provisional)' : ''} · manual model${m.iterations ? `, ${m.iterations} review iterations` : ''}<br>
-      GERS <code>${esc(m.gers)}</code><br>
+      GERS <code>${esc(m.gers)}</code>${row ? ` · source GeoParquet blob ${Math.round((row.model_bytes||0)/1024)} KB sha256 ${esc(String(row.model_sha256||'').slice(0,12))}…` : ''}<br>
       Height ${m.total ?? '—'} m total / ${m.eave ?? '—'} m eave (${esc(m.heightSource || '')})
       · ${m.triangles?.toLocaleString() ?? '—'} triangles · ${Math.round((m.bytes || 0) / 1024)} KB<br>
       Materials:
