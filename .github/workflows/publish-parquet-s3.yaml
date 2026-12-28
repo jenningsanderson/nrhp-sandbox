@@ -1,12 +1,5 @@
 name: publish-parquet-s3
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'models/**'
-      - 'pipeline/build_geoparquet.py'
-      - 'pipeline/publish_s3.py'
-      - '.github/workflows/publish-parquet-s3.yaml'
   workflow_dispatch:
 permissions:
   contents: read
