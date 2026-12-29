@@ -4,10 +4,10 @@ county: Marion
 countySlug: marion
 counts:
   entries: 79
-  finished: 60
-  held: 19
+  finished: 66
+  held: 13
   queued: 0
-  publishableRefs: 60
+  publishableRefs: 66
 models:
   0153f2ff-6412-495d-bbf7-208272a72217:
     gersId: 0153f2ff-6412-495d-bbf7-208272a72217
@@ -2449,194 +2449,6 @@ models:
         verdict: publishable
         render: pipeline/manual-review/75001593-render3.png
         iterations: 3
-  19541ce6-e8e1-4d81-bc35-2325aa3ef37f:
-    gersId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
-    nrhpRefs:
-    - '82003736'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 2311m2/58x107m spans whole priory complex beyond 37x120ft main block + U wings; modelled on footprint,
-      needs rematch
-    heldRefs:
-    - '82003736'
-    staleHeldReason: null
-    county: Marion
-    countySlug: marion
-    alsoInCounties: []
-    modelFile: models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
-    modelPath: models/oregon/marion/models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
-    bytes: 1459726
-    sha256: 47fcc1089a5f152ba5433ff6f034545c2801366a7a1d526254833308b7229cfe
-    web: []
-    metadata:
-      gersId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
-      nrhp:
-        ref: '82003736'
-        point:
-        - -122.80052055399995
-        - 45.06265142400008
-        polygon: null
-        name: Queen of Angels Priory
-        resourceType: building
-        address: 840 S. Main St.
-        city: Mount Angel
-        county: Marion
-        state: OREGON
-        certDate: 1982-07-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 6
-        isNationalHistoricLandmark: false
-      model:
-        slug: '82003736'
-        name: Queen of Angels Priory
-        nrhpRef: '82003736'
-        buildingId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
-        eaveHeightM: 13.5
-        totalHeightM: 16.5
-        heightNote: Overture height adopted/checked vs nomination stories; see evidence
-        city: Mount Angel
-        county: Marion
-        address: 840 S. Main St.
-        confidence: high
-        provisional: false
-        lon: -122.8006142
-        lat: 45.0626068
-        heightSource: area-default
-        path: models/oregon/by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f/model.gltf
-        bytes: 1459726
-        triangles: 10099
-        nrhpRefs:
-        - '82003736'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/82003736.py
-          review: pipeline/manual-review/82003736-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
-        nrhpRef: '82003736'
-        matchScore: 99.9
-        runnerUpScore: 45.9
-        evidence:
-        - 'Nomination: 4st brick convent 37x120ft high stuccoed basement, Mansard attic dormers, west front symmetrical 5
-          bays each side central hip pavilion, segmental 2nd/round-arch 3rd sash, porch deck, square louvered belfry spire
-          cross, 1902/1913 U wings; photos historic west front + north/west'
-        - Queue footprint 2311m2 height None floors None score 99.9 front edge 42
-        sources:
-        - OpenStreetMap
-        osmRecordIds:
-        - w1153633255@1
-        heightSource: area-default
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003736
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf
-          cache: conflation/oregon/cache/82003736-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf
-          cache: conflation/oregon/cache/82003736-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003736
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        iterations: 3
-        renders:
-        - pipeline/manual-review/82003736-render1.png
-        - pipeline/manual-review/82003736-render2.png
-        - pipeline/manual-review/82003736-render3.png
-        footprintMismatch: footprint-merged-complex
-        matchEvidence:
-        - NRHP point 0.2 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
-        queueScore: 99.9
-        confidence: high
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
-          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
-            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
-            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
-            No procedural/generator model.
-          finding: 'Section 7/photo: Mansard attic with dormers and a louvered belfry spire, not a flat roof; roof rebuilt
-            as footprint hip (Mansard read) and belfry spire shortened from 24.5 m. Still held (complex footprint).'
-          verdict: held
-          render: pipeline/manual-review/82003736-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/82003736.py
-        review: pipeline/manual-review/82003736-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/82003736-render1.png
-        - pipeline/manual-review/82003736-render2.png
-        - pipeline/manual-review/82003736-render3.png
-        eaveHeightM: 13.5
-        totalHeightM: 16.5
-        bytes: 1459726
-        triangles: 10099
-        held: true
-        heldReason: Footprint 2311m2/58x107m spans whole priory complex beyond 37x120ft main block + U wings; modelled on
-          footprint, needs rematch
-        footprintMismatch: footprint-merged-complex
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf
-          cache: conflation/oregon/cache/82003736-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf
-          cache: conflation/oregon/cache/82003736-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003736
-        evidence:
-        - 'Nomination: 4st brick convent 37x120ft high stuccoed basement, Mansard attic dormers, west front symmetrical 5
-          bays each side central hip pavilion, segmental 2nd/round-arch 3rd sash, porch deck, square louvered belfry spire
-          cross, 1902/1913 U wings; photos historic west front + north/west'
-        - Queue footprint 2311m2 height None floors None score 99.9 front edge 42
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
-          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
-            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
-            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
-            No procedural/generator model.
-          finding: 'Section 7/photo: Mansard attic with dormers and a louvered belfry spire, not a flat roof; roof rebuilt
-            as footprint hip (Mansard read) and belfry spire shortened from 24.5 m. Still held (complex footprint).'
-          verdict: held
-          render: pipeline/manual-review/82003736-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '82003736'
-      held: true
-      heldReason: Footprint 2311m2/58x107m spans whole priory complex beyond 37x120ft main block + U wings; modelled on footprint,
-        needs rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
-        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
-          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
-          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
-          No procedural/generator model.
-        finding: 'Section 7/photo: Mansard attic with dormers and a louvered belfry spire, not a flat roof; roof rebuilt as
-          footprint hip (Mansard read) and belfry spire shortened from 24.5 m. Still held (complex footprint).'
-        verdict: held
-        render: pipeline/manual-review/82003736-render3.png
-        iterations: 3
   1c7ae2df-b2d8-423d-ac98-74f807020f03:
     gersId: 1c7ae2df-b2d8-423d-ac98-74f807020f03
     nrhpRefs:
@@ -4500,190 +4312,6 @@ models:
           chimney added
         render: pipeline/manual-review/82003738-render3.png
         verdict: publishable
-  37a3cab8-7168-4c05-acb1-a4edbe370f0c:
-    gersId: 37a3cab8-7168-4c05-acb1-a4edbe370f0c
-    nrhpRefs:
-    - '82003737'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch
-    heldRefs:
-    - '82003737'
-    staleHeldReason: null
-    county: Marion
-    countySlug: marion
-    alsoInCounties: []
-    modelFile: models-by-gers/37a3cab8-7168-4c05-acb1-a4edbe370f0c.gltf
-    modelPath: models/oregon/marion/models-by-gers/37a3cab8-7168-4c05-acb1-a4edbe370f0c.gltf
-    bytes: 121603
-    sha256: 74c76b3ffc047a2bca94aff4a8afded7a6c7e7a14f463b94571e92663188e5d8
-    web: []
-    metadata:
-      gersId: 37a3cab8-7168-4c05-acb1-a4edbe370f0c
-      nrhp:
-        ref: '82003737'
-        point:
-        - -123.03904051699999
-        - 44.94030323000004
-        polygon: null
-        name: Farrar Building
-        resourceType: building
-        address: 351-373 State St.
-        city: Salem
-        county: Marion
-        state: OREGON
-        certDate: 1982-08-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '82003737'
-        name: Farrar Building
-        nrhpRef: '82003737'
-        buildingId: 37a3cab8-7168-4c05-acb1-a4edbe370f0c
-        eaveHeightM: 5.2
-        totalHeightM: 6.0
-        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
-        city: Salem
-        county: Marion
-        address: 351-373 State St.
-        confidence: medium
-        provisional: false
-        lon: -123.0389998
-        lat: 44.9403114
-        heightSource: overture-floors
-        path: models/oregon/by-gers/37a3cab8-7168-4c05-acb1-a4edbe370f0c/model.gltf
-        bytes: 121603
-        triangles: 807
-        nrhpRefs:
-        - '82003737'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/82003737.py
-          review: pipeline/manual-review/82003737-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 37a3cab8-7168-4c05-acb1-a4edbe370f0c
-        nrhpRef: '82003737'
-        matchScore: 55.0
-        runnerUpScore: 33.1
-        evidence:
-        - 'Sec7: Farrar 1st brick ~82x80ft square, 4 shop bays plate glass tile bulkheads recessed entries leaded transoms
-          flat canopy, 5 pilasters, elaborate galvanized sheet-metal cornice arcade/frieze/cartouches, skylights; photos to
-          verify'
-        - Queue footprint 941m2 height None floors 2 score 55.0 front azimuth 200 (nomination/photo)
-        sources:
-        - OpenStreetMap
-        osmRecordIds:
-        - w201329299@6
-        heightSource: overture-floors
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003737
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf
-          cache: conflation/oregon/cache/82003737-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf
-          cache: conflation/oregon/cache/82003737-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003737
-        gaps:
-        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
-        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
-        iterations: 3
-        renders:
-        - pipeline/manual-review/82003737-render1.png
-        - pipeline/manual-review/82003737-render2.png
-        - pipeline/manual-review/82003737-render3.png
-        footprintMismatch: footprint-oversize
-        matchEvidence:
-        - NRHP point inside footprint
-        queueScore: 55.0
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
-          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
-            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
-            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
-          finding: elaborate sheet-metal cornice arcade and flat canopy not legible; added canopy, five pilasters and arcade
-            cornice band; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front
-            azimuth (render2 generally showed rear/side)
-          verdict: held
-          render: pipeline/manual-review/82003737-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/82003737.py
-        review: pipeline/manual-review/82003737-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/82003737-render1.png
-        - pipeline/manual-review/82003737-render2.png
-        - pipeline/manual-review/82003737-render3.png
-        eaveHeightM: 5.2
-        totalHeightM: 6.0
-        bytes: 121603
-        triangles: 807
-        held: true
-        heldReason: Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch
-        footprintMismatch: footprint-oversize
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf
-          cache: conflation/oregon/cache/82003737-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf
-          cache: conflation/oregon/cache/82003737-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003737
-        evidence:
-        - 'Sec7: Farrar 1st brick ~82x80ft square, 4 shop bays plate glass tile bulkheads recessed entries leaded transoms
-          flat canopy, 5 pilasters, elaborate galvanized sheet-metal cornice arcade/frieze/cartouches, skylights; photos to
-          verify'
-        - Queue footprint 941m2 height None floors 2 score 55.0 front azimuth 200 (nomination/photo)
-        gaps:
-        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
-        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute/embedded labelled), render-vs-photo
-          iteration x3 incl. separate independent review; Overture footprint/GERS roots it; no generic generator, no photo
-          textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
-          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
-            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
-            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
-          finding: elaborate sheet-metal cornice arcade and flat canopy not legible; added canopy, five pilasters and arcade
-            cornice band; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front
-            azimuth (render2 generally showed rear/side)
-          verdict: held
-          render: pipeline/manual-review/82003737-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '82003737'
-      held: true
-      heldReason: Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 23)
-        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub; substitute
-          photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3 principal front
-          elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
-        finding: elaborate sheet-metal cornice arcade and flat canopy not legible; added canopy, five pilasters and arcade
-          cornice band; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front
-          azimuth (render2 generally showed rear/side)
-        verdict: held
-        render: pipeline/manual-review/82003737-render3.png
-        iterations: 3
   3a42a1ed-c263-4a6b-bbbd-29855191a6a3:
     gersId: 3a42a1ed-c263-4a6b-bbbd-29855191a6a3
     nrhpRefs:
@@ -5233,523 +4861,6 @@ models:
       - '78002303'
       held: false
       heldReason: null
-  4387dc35-bd20-4dcb-be9d-f319702358ac:
-    gersId: 4387dc35-bd20-4dcb-be9d-f319702358ac
-    nrhpRefs:
-    - '79002122'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint is a 44m-long narrow strip (365m2) vs remaining block about 70ft frontage with deep plan; partial/merged
-      strip needs rematch
-    heldRefs:
-    - '79002122'
-    staleHeldReason: null
-    county: Marion
-    countySlug: marion
-    alsoInCounties: []
-    modelFile: models-by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac.gltf
-    modelPath: models/oregon/marion/models-by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac.gltf
-    bytes: 143762
-    sha256: e2f0d125e3bc60e0fd8801d34b33e2a51dbb7fbdd512079319d5f2f29ef7ee61
-    web: []
-    metadata:
-      gersId: 4387dc35-bd20-4dcb-be9d-f319702358ac
-      nrhp:
-        ref: '79002122'
-        point:
-        - -123.03986547999995
-        - 44.94192331000005
-        polygon: null
-        name: Starkey-McCully Block
-        resourceType: building
-        address: 223-233 Commercial St., NE
-        city: Salem
-        county: Marion
-        state: OREGON
-        certDate: 1979-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '79002122'
-        name: Starkey-McCully Block
-        nrhpRef: '79002122'
-        buildingId: 4387dc35-bd20-4dcb-be9d-f319702358ac
-        eaveHeightM: 8.0
-        totalHeightM: 9.2
-        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
-        city: Salem
-        county: Marion
-        address: 223-233 Commercial St., NE
-        confidence: medium
-        provisional: true
-        lon: -123.0401674
-        lat: 44.9420259
-        heightSource: area-default
-        path: models/oregon/by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac/model.gltf
-        bytes: 143762
-        triangles: 955
-        nrhpRefs:
-        - '79002122'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/79002122.py
-          review: pipeline/manual-review/79002122-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 4387dc35-bd20-4dcb-be9d-f319702358ac
-        nrhpRef: '79002122'
-        matchScore: 78.5
-        runnerUpScore: 78.5
-        evidence:
-        - 2st brick Starkey-McCully Block 1867, cast-iron arcade 17 ground bays originally, trabeated 2nd openings, bracketed
-          cornice/parapet, remaining northerly 70ft; historic photo Court St
-        - Queue footprint 365m2 height None floors None score 78.5 front edge 2 (W)
-        sources:
-        - OpenStreetMap
-        osmRecordIds:
-        - w201300236@3
-        heightSource: area-default
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79002122
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002122.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002122.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002122.pdf
-          cache: conflation/oregon/cache/79002122-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002122.pdf
-          cache: conflation/oregon/cache/79002122-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002122
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint is a 44m-long narrow strip (365m2) vs remaining block about 70ft frontage with deep plan; partial/merged
-          strip needs rematch'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/79002122-render1.png
-        - pipeline/manual-review/79002122-render2.png
-        - pipeline/manual-review/79002122-render3.png
-        footprintMismatch: footprint-mismatch
-        matchEvidence:
-        - NRHP point 4.2 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 78.5
-        confidence: medium
-        independentReview: held confirmed; floating awning + oversize arch removed, cast-iron arcade arch + bracketed cornice
-          band
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/79002122.py
-        review: pipeline/manual-review/79002122-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/79002122-render1.png
-        - pipeline/manual-review/79002122-render2.png
-        - pipeline/manual-review/79002122-render3.png
-        eaveHeightM: 8.0
-        totalHeightM: 9.2
-        bytes: 143762
-        triangles: 955
-        held: true
-        heldReason: Footprint is a 44m-long narrow strip (365m2) vs remaining block about 70ft frontage with deep plan; partial/merged
-          strip needs rematch
-        footprintMismatch: footprint-mismatch
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002122.pdf
-          cache: conflation/oregon/cache/79002122-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002122.pdf
-          cache: conflation/oregon/cache/79002122-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002122
-        evidence:
-        - 2st brick Starkey-McCully Block 1867, cast-iron arcade 17 ground bays originally, trabeated 2nd openings, bracketed
-          cornice/parapet, remaining northerly 70ft; historic photo Court St
-        - Queue footprint 365m2 height None floors None score 78.5 front edge 2 (W)
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint is a 44m-long narrow strip (365m2) vs remaining block about 70ft frontage with deep plan; partial/merged
-          strip needs rematch'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: held confirmed; floating awning + oversize arch removed, cast-iron arcade arch + bracketed cornice
-          band
-      nrhpRefs:
-      - '79002122'
-      held: true
-      heldReason: Footprint is a 44m-long narrow strip (365m2) vs remaining block about 70ft frontage with deep plan; partial/merged
-        strip needs rematch
-      independentReview:
-        reviewer: separate agent (did not sculpt)
-        tranche: 25
-        fix: held confirmed; floating awning + oversize arch removed, cast-iron arcade arch + bracketed cornice band
-        demotedByReviewer: false
-        render3: pipeline/manual-review/79002122-render3.png
-        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/79002122-Text.pdf), nomination photos viewed
-          (79002122-Photos.pdf), render2 compared, render3 saved
-  4979e1d9-786c-4f3d-af2d-568e8add3d26:
-    gersId: 4979e1d9-786c-4f3d-af2d-568e8add3d26
-    nrhpRefs:
-    - '80003353'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch
-    heldRefs:
-    - '80003353'
-    staleHeldReason: null
-    county: Marion
-    countySlug: marion
-    alsoInCounties: []
-    modelFile: models-by-gers/4979e1d9-786c-4f3d-af2d-568e8add3d26.gltf
-    modelPath: models/oregon/marion/models-by-gers/4979e1d9-786c-4f3d-af2d-568e8add3d26.gltf
-    bytes: 77610
-    sha256: c3fc6e23bb200d8490b3cb5b2a585866b86922d40a58c96afa0e5e8653aedfde
-    web: []
-    metadata:
-      gersId: 4979e1d9-786c-4f3d-af2d-568e8add3d26
-      nrhp:
-        ref: '80003353'
-        point:
-        - -122.80721726999997
-        - 44.941001579000044
-        polygon: null
-        name: Geer, R. C., Farmhouse
-        resourceType: building
-        address: E of Salem at 12390 Sunnyview Rd.
-        city: Salem
-        county: Marion
-        state: OREGON
-        certDate: 1980-02-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 2
-        isNationalHistoricLandmark: false
-      model:
-        slug: '80003353'
-        name: Geer, R. C., Farmhouse
-        nrhpRef: '80003353'
-        buildingId: 4979e1d9-786c-4f3d-af2d-568e8add3d26
-        eaveHeightM: 5.8
-        totalHeightM: 8.4
-        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
-        city: Salem
-        county: Marion
-        address: E of Salem at 12390 Sunnyview Rd.
-        confidence: low
-        provisional: true
-        lon: -122.8072318
-        lat: 44.940944
-        heightSource: overture-height
-        path: models/oregon/by-gers/4979e1d9-786c-4f3d-af2d-568e8add3d26/model.gltf
-        bytes: 77610
-        triangles: 496
-        nrhpRefs:
-        - '80003353'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/80003353.py
-          review: pipeline/manual-review/80003353-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 4979e1d9-786c-4f3d-af2d-568e8add3d26
-        nrhpRef: '80003353'
-        matchScore: 34.5
-        runnerUpScore: 33.5
-        evidence:
-        - Federal farmhouse 2st front wing 36ft +1.5st back wing total 63ft, shiplap, gable roofs, 8ft embracing porch; photo
-          long porch front
-        - Queue footprint 68m2 height 5.09668493270874 floors None score 34.5 front edge 3
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w1475447305@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
-          cache: conflation/oregon/cache/80003353-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
-          cache: conflation/oregon/cache/80003353-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/80003353-render1.png
-        - pipeline/manual-review/80003353-render2.png
-        - pipeline/manual-review/80003353-render3.png
-        footprintMismatch: footprint-mismatch
-        matchEvidence:
-        - NRHP point 1.3 m from footprint
-        queueScore: 34.5
-        confidence: low
-        independentReview: held confirmed; embracing porch narrowed, azimuth to front
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/80003353.py
-        review: pipeline/manual-review/80003353-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/80003353-render1.png
-        - pipeline/manual-review/80003353-render2.png
-        - pipeline/manual-review/80003353-render3.png
-        eaveHeightM: 5.8
-        totalHeightM: 8.4
-        bytes: 77610
-        triangles: 496
-        held: true
-        heldReason: Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch
-        footprintMismatch: footprint-mismatch
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
-          cache: conflation/oregon/cache/80003353-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
-          cache: conflation/oregon/cache/80003353-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
-        evidence:
-        - Federal farmhouse 2st front wing 36ft +1.5st back wing total 63ft, shiplap, gable roofs, 8ft embracing porch; photo
-          long porch front
-        - Queue footprint 68m2 height 5.09668493270874 floors None score 34.5 front edge 3
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: held confirmed; embracing porch narrowed, azimuth to front
-      nrhpRefs:
-      - '80003353'
-      held: true
-      heldReason: Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch
-      independentReview:
-        reviewer: separate agent (did not sculpt)
-        tranche: 29
-        fix: held confirmed; embracing porch narrowed, azimuth to front
-        render: pipeline/manual-review/80003353-render3.png
-  4be71a67-b3c1-4545-93d3-ba33db0fbe83:
-    gersId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
-    nrhpRefs:
-    - '81000509'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Listing is ensemble of three houses (841/835/821 Saginaw); single 198m2 footprint is only one house fragment
-      of ensemble, needs rematch/multi-packet
-    heldRefs:
-    - '81000509'
-    staleHeldReason: null
-    county: Marion
-    countySlug: marion
-    alsoInCounties: []
-    modelFile: models-by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83.gltf
-    modelPath: models/oregon/marion/models-by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83.gltf
-    bytes: 105344
-    sha256: 97cd3fb654b7217d85fec120f4dead909f8c8b34114624101a2344ee2c2cfc8e
-    web: []
-    metadata:
-      gersId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
-      nrhp:
-        ref: '81000509'
-        point:
-        - -123.045308896
-        - 44.93309932000005
-        polygon: null
-        name: Minto, John and Douglas, Houses
-        resourceType: building
-        address: 841, 835 and 821 Saginaw St., S.
-        city: Salem
-        county: Marion
-        state: OREGON
-        certDate: 1981-12-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 3
-        isNationalHistoricLandmark: false
-      model:
-        slug: '81000509'
-        name: Minto, John and Douglas, Houses
-        nrhpRef: '81000509'
-        buildingId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
-        eaveHeightM: 6.4
-        totalHeightM: 8.8
-        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
-        city: Salem
-        county: Marion
-        address: 841, 835 and 821 Saginaw St., S.
-        confidence: medium
-        provisional: false
-        lon: -123.0456624
-        lat: 44.9331297
-        heightSource: overture-height
-        path: models/oregon/by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83/model.gltf
-        bytes: 105344
-        triangles: 688
-        nrhpRefs:
-        - '81000509'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/81000509.py
-          review: pipeline/manual-review/81000509-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
-        nrhpRef: '81000509'
-        matchScore: 72.4
-        runnerUpScore: 30.9
-        evidence:
-        - 'Nomination: ensemble three Minto houses; John Minto 841 2st frame vernacular farmhouse L-plan gable roof inner
-          angle to street hip-roofed front porch square posts solid railing lapped weatherboards tall 1-over-1 sash; Douglas
-          houses 835 Colonial Bungalow hip jerkinhead gables Doric porch and 821 English Cottage stucco rolled eaves eyebrow
-          dormer; photos ensemble + John Minto gable/porch'
-        - Queue footprint 198m2 height 7.038941383361816 score 72.4 front edge 0 (az 90)
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w794212036@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed, render-vs-photo iteration x3 (incl. separate
-          independent review); Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000509
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000509.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000509.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000509.pdf
-          cache: conflation/oregon/cache/81000509-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000509.pdf
-          cache: conflation/oregon/cache/81000509-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000509
-        gaps:
-        - Only one footprint modelled; other two houses absent
-        - Render iteration in REVIEW
-        iterations: 3
-        renders:
-        - pipeline/manual-review/81000509-render1.png
-        - pipeline/manual-review/81000509-render2.png
-        - pipeline/manual-review/81000509-render3.png
-        footprintMismatch: footprint-ensemble-fragment
-        matchEvidence:
-        - NRHP point 21.7 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 72.4
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 20)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in
-            the bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed
-            rear/side). No procedural/generator model.
-          finding: held confirmed (three-house ensemble, single footprint); John Minto hip-roofed porch with solid railing
-            emphasised, held flag retained
-          verdict: held
-          render: pipeline/manual-review/81000509-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/81000509.py
-        review: pipeline/manual-review/81000509-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/81000509-render1.png
-        - pipeline/manual-review/81000509-render2.png
-        - pipeline/manual-review/81000509-render3.png
-        eaveHeightM: 6.4
-        totalHeightM: 8.8
-        bytes: 105344
-        triangles: 688
-        held: true
-        heldReason: Listing is ensemble of three houses (841/835/821 Saginaw); single 198m2 footprint is only one house fragment
-          of ensemble, needs rematch/multi-packet
-        footprintMismatch: footprint-ensemble-fragment
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000509.pdf
-          cache: conflation/oregon/cache/81000509-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000509.pdf
-          cache: conflation/oregon/cache/81000509-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000509
-        evidence:
-        - 'Nomination: ensemble three Minto houses; John Minto 841 2st frame vernacular farmhouse L-plan gable roof inner
-          angle to street hip-roofed front porch square posts solid railing lapped weatherboards tall 1-over-1 sash; Douglas
-          houses 835 Colonial Bungalow hip jerkinhead gables Doric porch and 821 English Cottage stucco rolled eaves eyebrow
-          dormer; photos ensemble + John Minto gable/porch'
-        - Queue footprint 198m2 height 7.038941383361816 score 72.4 front edge 0 (az 90)
-        gaps:
-        - Only one footprint modelled; other two houses absent
-        - Render iteration in REVIEW
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed, render-vs-photo iteration x3 (incl. separate
-          independent review); Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 20)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in
-            the bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed
-            rear/side). No procedural/generator model.
-          finding: held confirmed (three-house ensemble, single footprint); John Minto hip-roofed porch with solid railing
-            emphasised, held flag retained
-          verdict: held
-          render: pipeline/manual-review/81000509-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '81000509'
-      held: true
-      heldReason: Listing is ensemble of three houses (841/835/821 Saginaw); single 198m2 footprint is only one house fragment
-        of ensemble, needs rematch/multi-packet
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 20)
-        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in the
-          bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed rear/side).
-          No procedural/generator model.
-        finding: held confirmed (three-house ensemble, single footprint); John Minto hip-roofed porch with solid railing emphasised,
-          held flag retained
-        verdict: held
-        render: pipeline/manual-review/81000509-render3.png
-        iterations: 3
   4c79588b-db17-408b-9415-2ae023e94e61:
     gersId: 4c79588b-db17-408b-9415-2ae023e94e61
     nrhpRefs:
@@ -14051,179 +13162,6 @@ models:
       - '89002063'
       held: false
       heldReason: null
-  f9295f77-4009-40e3-ba42-9f22d3792483:
-    gersId: f9295f77-4009-40e3-ba42-9f22d3792483
-    nrhpRefs:
-    - '96001050'
-    status: held
-    publishable: false
-    held: true
-    heldReason: 'Footprint mismatch: Overture footprint is the modern 1947 Victor Point School across the road (2179 m2),
-      not the 1889 24x32 ft schoolhouse; model is true-form at centroid, held for rematch'
-    heldRefs:
-    - '96001050'
-    staleHeldReason: null
-    county: Marion
-    countySlug: marion
-    alsoInCounties: []
-    modelFile: models-by-gers/f9295f77-4009-40e3-ba42-9f22d3792483.gltf
-    modelPath: models/oregon/marion/models-by-gers/f9295f77-4009-40e3-ba42-9f22d3792483.gltf
-    bytes: 50816
-    sha256: 9be868b9276bd778449e9ac5bdca2b322d48b7980aa93d56c0372253165333f7
-    web: []
-    metadata:
-      gersId: f9295f77-4009-40e3-ba42-9f22d3792483
-      nrhp:
-        ref: '96001050'
-        point:
-        - -122.75541849299998
-        - 44.916371541000046
-        polygon: null
-        name: Victor Point School
-        resourceType: building
-        address: 1175 Victor Point Rd., SE
-        city: Silverton
-        county: Marion
-        state: OREGON
-        certDate: 1996-09-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '96001050'
-        name: Victor Point School
-        nrhpRef: '96001050'
-        buildingId: f9295f77-4009-40e3-ba42-9f22d3792483
-        eaveHeightM: 3.6
-        totalHeightM: 6.1
-        heightNote: Eave/ridge from text storey + photo pitch; Overture heightM 4.54 belongs to wrong (modern) footprint
-        city: Silverton
-        county: Marion
-        address: 1175 Victor Point Rd., SE
-        confidence: high
-        provisional: false
-        lon: -122.7559349
-        lat: 44.9158595
-        heightSource: overture-height
-        path: models/oregon/by-gers/f9295f77-4009-40e3-ba42-9f22d3792483/model.gltf
-        bytes: 50816
-        triangles: 310
-        nrhpRefs:
-        - '96001050'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/96001050.py
-          review: pipeline/manual-review/96001050-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: f9295f77-4009-40e3-ba42-9f22d3792483
-        nrhpRef: '96001050'
-        matchScore: 96.8
-        runnerUpScore: 30.8
-        evidence:
-        - 'Text S.5: 1889 single-story one-room balloon-frame school, front-gabled 24x32ft main volume facing west, centred
-          gabled vestibule, rock-pier foundation/waterskirt, shiplap siding, boxed eaves, pent hood, tall 4/4 sash, north
-          bank of 7 (c.1930), south/rear blind, belfry removed after 1943 and bell cote missing'
-        - 'Photos 1-4 viewed: white shiplap, steep dark gable, lower vestibule gable, blind shingled south elevation, tall
-          side windows'
-        - 'FOOTPRINT WRONG: queue footprint 2179m2/55x64m is the modern school across the road (opened 1947, text), ~30x the
-          71m2 schoolhouse; true form sculpted at centroid only'
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w794583808@3
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001050
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf
-          cache: conflation/oregon/cache/96001050-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf
-          cache: conflation/oregon/cache/96001050-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/96001050
-        gaps:
-        - Held for rematch to the small schoolhouse footprint NE of Doerfler/Victor Point Rd intersection; not publishable
-          as sited
-        - Belfry/bell cote modelled absent as at nomination; chimney removed in 1980s, absent
-        iterations: 3
-        renders:
-        - pipeline/manual-review/96001050-render1.png
-        - pipeline/manual-review/96001050-render2.png
-        - pipeline/manual-review/96001050-render3.png
-        footprintMismatch:
-          footprintAreaM2: 2179
-          expectedAreaM2: 71
-          note: modern school across road
-        matchEvidence:
-        - NRHP point 37.7 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.75
-        queueScore: 96.8
-        confidence: high
-        independentReview: true
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/96001050.py
-        review: pipeline/manual-review/96001050-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/96001050-render1.png
-        - pipeline/manual-review/96001050-render2.png
-        - pipeline/manual-review/96001050-render3.png
-        eaveHeightM: 3.6
-        totalHeightM: 6.1
-        bytes: 50816
-        triangles: 310
-        held: true
-        heldReason: 'Footprint mismatch: Overture footprint is the modern 1947 Victor Point School across the road (2179 m2),
-          not the 1889 24x32 ft schoolhouse; model is true-form at centroid, held for rematch'
-        footprintMismatch:
-          footprintAreaM2: 2179
-          expectedAreaM2: 71
-          note: modern school across road
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf
-          cache: conflation/oregon/cache/96001050-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf
-          cache: conflation/oregon/cache/96001050-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/96001050
-        evidence:
-        - 'Text S.5: 1889 single-story one-room balloon-frame school, front-gabled 24x32ft main volume facing west, centred
-          gabled vestibule, rock-pier foundation/waterskirt, shiplap siding, boxed eaves, pent hood, tall 4/4 sash, north
-          bank of 7 (c.1930), south/rear blind, belfry removed after 1943 and bell cote missing'
-        - 'Photos 1-4 viewed: white shiplap, steep dark gable, lower vestibule gable, blind shingled south elevation, tall
-          side windows'
-        - 'FOOTPRINT WRONG: queue footprint 2179m2/55x64m is the modern school across the road (opened 1947, text), ~30x the
-          71m2 schoolhouse; true form sculpted at centroid only'
-        gaps:
-        - Held for rematch to the small schoolhouse footprint NE of Doerfler/Victor Point Rd intersection; not publishable
-          as sited
-        - Belfry/bell cote modelled absent as at nomination; chimney removed in 1980s, absent
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: true
-      nrhpRefs:
-      - '96001050'
-      held: true
-      heldReason: 'Footprint mismatch: Overture footprint is the modern 1947 Victor Point School across the road (2179 m2),
-        not the 1889 24x32 ft schoolhouse; model is true-form at centroid, held for rematch'
-      independentReview: true
   f95e6994-d980-4163-b568-f8db4d3bb687:
     gersId: f95e6994-d980-4163-b568-f8db4d3bb687
     nrhpRefs:
@@ -14788,3 +13726,1133 @@ models:
       - '74001700'
       held: false
       heldReason: null
+  35870537-669f-44ff-a3fb-6b20007007e7:
+    gersId: 35870537-669f-44ff-a3fb-6b20007007e7
+    nrhpRefs: &id001
+    - '82003737'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: models-by-gers/35870537-669f-44ff-a3fb-6b20007007e7.gltf
+    modelPath: models/oregon/marion/models-by-gers/35870537-669f-44ff-a3fb-6b20007007e7.gltf
+    bytes: 53872
+    sha256: d188643316ccfcc174a0ed811192d00de617bd79c036fd8bba29af11cd0f8154
+    web:
+    - ref: '82003737'
+      name: Farrar Building
+      city: Salem
+      county: Marion
+      address: 351-373 State St.
+      lon: -123.03937728803051
+      lat: 44.94037993862887
+      gers: 35870537-669f-44ff-a3fb-6b20007007e7
+      confidence: medium
+      provisional: true
+      assumptive: true
+      manual: true
+      iterations: 3
+      eave: 5.6
+      total: 6.9
+      bytes: 53872
+      path: models/oregon/marion/models-by-gers/35870537-669f-44ff-a3fb-6b20007007e7.gltf
+      gaps: &id002
+      - Shopfront detail simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003737
+      matchEvidence: &id003
+      - REASSIGNED 35870537 648m2 25.4x25.7m contains 363-367 State vs 25.0x24.4m
+      - Old 37a3cab8 named Gray Building contains 393 rejected; 381 rejected
+      independentReview: false
+      independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+    metadata:
+      gersId: 35870537-669f-44ff-a3fb-6b20007007e7
+      nrhp:
+        ref: '82003737'
+        point:
+        - -123.03904051699999
+        - 44.94030323000004
+        polygon: null
+        name: Farrar Building
+        resourceType: building
+        address: 351-373 State St.
+        city: Salem
+        county: Marion
+        state: OREGON
+        certDate: 1982-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '82003737'
+        name: Farrar Building
+        nrhpRef: '82003737'
+        buildingId: 35870537-669f-44ff-a3fb-6b20007007e7
+        eaveHeightM: 5.6
+        totalHeightM: 6.9
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Salem
+        county: Marion
+        address: 351-373 State St.
+        confidence: medium
+        provisional: true
+        lon: -123.03937728803051
+        lat: 44.94037993862887
+        heightSource: overture-floors
+        path: models/oregon/marion/models-by-gers/35870537-669f-44ff-a3fb-6b20007007e7.gltf
+        bytes: 53872
+        triangles: 807
+        nrhpRefs: *id001
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted-rematch
+          script: conflation/oregon-jackson-marion/scripts/82003737.py
+          review: conflation/oregon-jackson-marion/reviews/82003737-REVIEW.md
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 35870537-669f-44ff-a3fb-6b20007007e7
+        nrhpRef: '82003737'
+        matchScore: 55.0
+        runnerUpScore: 33.1
+        evidence:
+        - 1st brick 82x80ft 4 shop bays plate glass recessed entries canopy pilasters galvanized cornice skylights
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w201329299@6
+        heightSource: overture-floors
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003737
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf
+        materials: &id005
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf
+          cache: conflation/oregon-jackson-marion/cache/82003737-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf
+          cache: conflation/oregon-jackson-marion/cache/82003737-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003737
+        gaps: *id002
+        iterations: 3
+        renders: &id004
+        - conflation/oregon-jackson-marion/renders/82003737-render1.png
+        - conflation/oregon-jackson-marion/renders/82003737-render2.png
+        - conflation/oregon-jackson-marion/renders/82003737-render3.png
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        matchEvidence: *id003
+        queueScore: 55.0
+        confidence: medium
+        independentReview: same-agent critical judge (depth 2/2, NOT independent review)
+        rematch:
+          date: '2026-12-28'
+          oldGers: 37a3cab8-7168-4c05-acb1-a4edbe370f0c
+          gersList:
+          - 35870537-669f-44ff-a3fb-6b20007007e7
+          expansionM: 1000
+          envelope1km:
+          - -123.0517233332042
+          - 44.931296168838564
+          - -123.02636166190638
+          - 44.949308872958895
+          phase1: conflation/oregon-jackson-marion/phase1.json
+          scores: &id006
+            massingRoof: 4
+            openingsBays: 4
+            features: 3.5
+            materials: 3.5
+            footprintFit: 4
+          assumptive: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: conflation/oregon-jackson-marion/scripts/82003737.py
+        review: conflation/oregon-jackson-marion/reviews/82003737-REVIEW.md
+        iterations: 3
+        renders: *id004
+        eaveHeightM: 5.6
+        totalHeightM: 6.9
+        bytes: 53872
+        held: false
+        heldReason: null
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        materials: *id005
+        evidence:
+        - 1st brick 82x80ft 4 shop bays plate glass recessed entries canopy pilasters galvanized cornice skylights
+        gaps: *id002
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        scores: *id006
+        reviewer: same-agent critical judge second/third pass (depth 2/2, NOT independent review)
+      nrhpRefs:
+      - '82003737'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub; substitute
+          photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3 principal front
+          elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+        finding: elaborate sheet-metal cornice arcade and flat canopy not legible; added canopy, five pilasters and arcade
+          cornice band; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front
+          azimuth (render2 generally showed rear/side)
+        verdict: held
+        render: pipeline/manual-review/82003737-render3.png
+        iterations: 3
+  8c75920a-5e2d-41f9-a926-eb7962cbad29:
+    gersId: 8c75920a-5e2d-41f9-a926-eb7962cbad29
+    nrhpRefs: &id007
+    - '96001050'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: models-by-gers/8c75920a-5e2d-41f9-a926-eb7962cbad29.gltf
+    modelPath: models/oregon/marion/models-by-gers/8c75920a-5e2d-41f9-a926-eb7962cbad29.gltf
+    bytes: 38688
+    sha256: 43bcaa80e1ba8fdee43c29705cecf57d8f742a73af98d749b7ac2cade55768d3
+    web:
+    - ref: '96001050'
+      name: Victor Point School
+      city: Silverton
+      county: Marion
+      address: 1175 Victor Point Rd., SE
+      lon: -122.75519800000001
+      lat: 44.916346
+      gers: 8c75920a-5e2d-41f9-a926-eb7962cbad29
+      confidence: medium
+      provisional: true
+      assumptive: true
+      manual: true
+      iterations: 3
+      eave: 4.2
+      total: 7.4
+      bytes: 38688
+      path: models/oregon/marion/models-by-gers/8c75920a-5e2d-41f9-a926-eb7962cbad29.gltf
+      gaps: &id008
+      - Address across road assumptive (1156 vs 1175)
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001050
+      matchEvidence: &id009
+      - REASSIGNED 8c75920a 89m2 8.4x10.6m contains 1156 Victor Point across road vs 7.3x9.8m
+      - Old f9295f77 named Victor Point Elementary modern school rejected; fragment rejected
+      independentReview: false
+      independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+    metadata:
+      gersId: 8c75920a-5e2d-41f9-a926-eb7962cbad29
+      nrhp:
+        ref: '96001050'
+        point:
+        - -122.75541849299998
+        - 44.916371541000046
+        polygon: null
+        name: Victor Point School
+        resourceType: building
+        address: 1175 Victor Point Rd., SE
+        city: Silverton
+        county: Marion
+        state: OREGON
+        certDate: 1996-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001050'
+        name: Victor Point School
+        nrhpRef: '96001050'
+        buildingId: 8c75920a-5e2d-41f9-a926-eb7962cbad29
+        eaveHeightM: 4.2
+        totalHeightM: 7.4
+        heightNote: Eave/ridge from text storey + photo pitch; Overture heightM 4.54 belongs to wrong (modern) footprint
+        city: Silverton
+        county: Marion
+        address: 1175 Victor Point Rd., SE
+        confidence: medium
+        provisional: true
+        lon: -122.75519800000001
+        lat: 44.916346
+        heightSource: overture-height
+        path: models/oregon/marion/models-by-gers/8c75920a-5e2d-41f9-a926-eb7962cbad29.gltf
+        bytes: 38688
+        triangles: 310
+        nrhpRefs: *id007
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted-rematch
+          script: conflation/oregon-jackson-marion/scripts/96001050.py
+          review: conflation/oregon-jackson-marion/reviews/96001050-REVIEW.md
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 8c75920a-5e2d-41f9-a926-eb7962cbad29
+        nrhpRef: '96001050'
+        matchScore: 96.8
+        runnerUpScore: 30.8
+        evidence:
+        - 1889 one-room front-gabled 24x32ft west vestibule rock-pier shiplap pent hood tall sash north bank
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w794583808@3
+        heightSource: overture-height
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001050
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf
+        materials: &id011
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf
+          cache: conflation/oregon-jackson-marion/cache/96001050-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf
+          cache: conflation/oregon-jackson-marion/cache/96001050-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/96001050
+        gaps: *id008
+        iterations: 3
+        renders: &id010
+        - conflation/oregon-jackson-marion/renders/96001050-render1.png
+        - conflation/oregon-jackson-marion/renders/96001050-render2.png
+        - conflation/oregon-jackson-marion/renders/96001050-render3.png
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        matchEvidence: *id009
+        queueScore: 96.8
+        confidence: high
+        independentReview: same-agent critical judge (depth 2/2, NOT independent review)
+        rematch:
+          date: '2026-12-28'
+          oldGers: f9295f77-4009-40e3-ba42-9f22d3792483
+          gersList:
+          - 8c75920a-5e2d-41f9-a926-eb7962cbad29
+          expansionM: 1000
+          envelope1km:
+          - -122.76812406188249
+          - 44.90734172986878
+          - -122.74270896809263
+          - 44.92539994934053
+          phase1: conflation/oregon-jackson-marion/phase1.json
+          scores: &id012
+            massingRoof: 4
+            openingsBays: 4
+            features: 4
+            materials: 3.5
+            footprintFit: 4
+          assumptive: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: conflation/oregon-jackson-marion/scripts/96001050.py
+        review: conflation/oregon-jackson-marion/reviews/96001050-REVIEW.md
+        iterations: 3
+        renders: *id010
+        eaveHeightM: 4.2
+        totalHeightM: 7.4
+        bytes: 38688
+        held: false
+        heldReason: null
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        materials: *id011
+        evidence:
+        - 1889 one-room front-gabled 24x32ft west vestibule rock-pier shiplap pent hood tall sash north bank
+        gaps: *id008
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        scores: *id012
+        reviewer: same-agent critical judge second/third pass (depth 2/2, NOT independent review)
+      nrhpRefs:
+      - '96001050'
+      held: false
+      heldReason: null
+      independentReview: true
+  4be71a67-b3c1-4545-93d3-ba33db0fbe83:
+    gersId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+    nrhpRefs: &id013
+    - '81000509'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: models-by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83.gltf
+    modelPath: models/oregon/marion/models-by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83.gltf
+    bytes: 98461
+    sha256: 91b82d7049b234cfc3cb410f4c7486f9ebae99b8c841f8404f874aa173e9e6c2
+    web:
+    - ref: '81000509'
+      name: Minto, John and Douglas, Houses
+      city: Salem
+      county: Marion
+      address: 841, 835 and 821 Saginaw St., S.
+      lon: -123.04566864095925
+      lat: 44.933138387285595
+      gers: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+      confidence: medium
+      provisional: true
+      assumptive: true
+      manual: true
+      iterations: 3
+      eave: 6.0
+      total: 9.4
+      bytes: 98461
+      path: models/oregon/marion/models-by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83.gltf
+      gaps: &id014
+      - Per-house detailing simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000509.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000509.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000509
+      matchEvidence: &id015
+      - ENSEMBLE old 4be71a67=821 + da5b30ee=835 + 868f89dc=841 exact Saginaw addresses
+      - 830 Saginaw opposite rejected; GERS=821, other GERS in metadata
+      independentReview: false
+      independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+    metadata:
+      gersId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+      nrhp:
+        ref: '81000509'
+        point:
+        - -123.045308896
+        - 44.93309932000005
+        polygon: null
+        name: Minto, John and Douglas, Houses
+        resourceType: building
+        address: 841, 835 and 821 Saginaw St., S.
+        city: Salem
+        county: Marion
+        state: OREGON
+        certDate: 1981-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 3
+        isNationalHistoricLandmark: false
+      model:
+        slug: '81000509'
+        name: Minto, John and Douglas, Houses
+        nrhpRef: '81000509'
+        buildingId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+        eaveHeightM: 6.0
+        totalHeightM: 9.4
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Salem
+        county: Marion
+        address: 841, 835 and 821 Saginaw St., S.
+        confidence: medium
+        provisional: true
+        lon: -123.04566864095925
+        lat: 44.933138387285595
+        heightSource: overture-height
+        path: models/oregon/marion/models-by-gers/4be71a67-b3c1-4545-93d3-ba33db0fbe83.gltf
+        bytes: 98461
+        triangles: 688
+        nrhpRefs: *id013
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted-rematch
+          script: conflation/oregon-jackson-marion/scripts/81000509.py
+          review: conflation/oregon-jackson-marion/reviews/81000509-REVIEW.md
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+        nrhpRef: '81000509'
+        matchScore: 72.4
+        runnerUpScore: 30.9
+        evidence:
+        - Ensemble 841 John Minto L-plan gable porch, 835 Colonial Bungalow hip, 821 Douglas house
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w794212036@1
+        heightSource: overture-height
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000509
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000509.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000509.pdf
+        materials: &id017
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000509.pdf
+          cache: conflation/oregon-jackson-marion/cache/81000509-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000509.pdf
+          cache: conflation/oregon-jackson-marion/cache/81000509-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000509
+        gaps: *id014
+        iterations: 3
+        renders: &id016
+        - conflation/oregon-jackson-marion/renders/81000509-render1.png
+        - conflation/oregon-jackson-marion/renders/81000509-render2.png
+        - conflation/oregon-jackson-marion/renders/81000509-render3.png
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        matchEvidence: *id015
+        queueScore: 72.4
+        confidence: medium
+        independentReview: same-agent critical judge (depth 2/2, NOT independent review)
+        rematch:
+          date: '2026-12-28'
+          oldGers: 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+          gersList:
+          - 4be71a67-b3c1-4545-93d3-ba33db0fbe83
+          - da5b30ee-641c-4137-8c69-366febb53b98
+          - 868f89dc-b823-4168-bba6-66ad6c708332
+          expansionM: 1000
+          envelope1km:
+          - -123.05799110350631
+          - 44.924091553508894
+          - -123.03263064811355
+          - 44.942105669073825
+          phase1: conflation/oregon-jackson-marion/phase1.json
+          scores: &id018
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 3.5
+          assumptive: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: conflation/oregon-jackson-marion/scripts/81000509.py
+        review: conflation/oregon-jackson-marion/reviews/81000509-REVIEW.md
+        iterations: 3
+        renders: *id016
+        eaveHeightM: 6.0
+        totalHeightM: 9.4
+        bytes: 98461
+        held: false
+        heldReason: null
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        materials: *id017
+        evidence:
+        - Ensemble 841 John Minto L-plan gable porch, 835 Colonial Bungalow hip, 821 Douglas house
+        gaps: *id014
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        scores: *id018
+        reviewer: same-agent critical judge second/third pass (depth 2/2, NOT independent review)
+      nrhpRefs:
+      - '81000509'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 20)
+        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in the
+          bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed rear/side).
+          No procedural/generator model.
+        finding: held confirmed (three-house ensemble, single footprint); John Minto hip-roofed porch with solid railing emphasised,
+          held flag retained
+        verdict: held
+        render: pipeline/manual-review/81000509-render3.png
+        iterations: 3
+  4387dc35-bd20-4dcb-be9d-f319702358ac:
+    gersId: 4387dc35-bd20-4dcb-be9d-f319702358ac
+    nrhpRefs: &id019
+    - '79002122'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: models-by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac.gltf
+    modelPath: models/oregon/marion/models-by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac.gltf
+    bytes: 79790
+    sha256: e3ed1a363819a997c874a980015a281e538fe63703db5b520ee7113fdaf8e404
+    web:
+    - ref: '79002122'
+      name: Starkey-McCully Block
+      city: Salem
+      county: Marion
+      address: 223-233 Commercial St., NE
+      lon: -123.0401708629443
+      lat: 44.942027155166414
+      gers: 4387dc35-bd20-4dcb-be9d-f319702358ac
+      confidence: medium
+      provisional: true
+      assumptive: true
+      manual: true
+      iterations: 3
+      eave: 8.8
+      total: 9.1
+      bytes: 79790
+      path: models/oregon/marion/models-by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac.gltf
+      gaps: &id020
+      - Depth ~47m oversize rear mass in slices, assumptive
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002122.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002122.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002122
+      matchEvidence: &id021
+      - SLICES old 4387dc35=233 Commercial + f1278f5b=223, combined 22.5m frontage vs remaining ~21.3m
+      - 247 Commercial claimed neighbour rejected; GERS=233, 223 GERS in metadata
+      independentReview: false
+      independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+    metadata:
+      gersId: 4387dc35-bd20-4dcb-be9d-f319702358ac
+      nrhp:
+        ref: '79002122'
+        point:
+        - -123.03986547999995
+        - 44.94192331000005
+        polygon: null
+        name: Starkey-McCully Block
+        resourceType: building
+        address: 223-233 Commercial St., NE
+        city: Salem
+        county: Marion
+        state: OREGON
+        certDate: 1979-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '79002122'
+        name: Starkey-McCully Block
+        nrhpRef: '79002122'
+        buildingId: 4387dc35-bd20-4dcb-be9d-f319702358ac
+        eaveHeightM: 8.8
+        totalHeightM: 9.1
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Salem
+        county: Marion
+        address: 223-233 Commercial St., NE
+        confidence: medium
+        provisional: true
+        lon: -123.0401708629443
+        lat: 44.942027155166414
+        heightSource: area-default
+        path: models/oregon/marion/models-by-gers/4387dc35-bd20-4dcb-be9d-f319702358ac.gltf
+        bytes: 79790
+        triangles: 955
+        nrhpRefs: *id019
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted-rematch
+          script: conflation/oregon-jackson-marion/scripts/79002122.py
+          review: conflation/oregon-jackson-marion/reviews/79002122-REVIEW.md
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 4387dc35-bd20-4dcb-be9d-f319702358ac
+        nrhpRef: '79002122'
+        matchScore: 78.5
+        runnerUpScore: 78.5
+        evidence:
+        - 2st brick 1867 cast-iron arcade trabeated openings bracketed cornice remaining northerly 70ft
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w201300236@3
+        heightSource: area-default
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79002122
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002122.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002122.pdf
+        materials: &id023
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002122.pdf
+          cache: conflation/oregon-jackson-marion/cache/79002122-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002122.pdf
+          cache: conflation/oregon-jackson-marion/cache/79002122-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002122
+        gaps: *id020
+        iterations: 3
+        renders: &id022
+        - conflation/oregon-jackson-marion/renders/79002122-render1.png
+        - conflation/oregon-jackson-marion/renders/79002122-render2.png
+        - conflation/oregon-jackson-marion/renders/79002122-render3.png
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        matchEvidence: *id021
+        queueScore: 78.5
+        confidence: medium
+        independentReview: same-agent critical judge (depth 2/2, NOT independent review)
+        rematch:
+          date: '2026-12-28'
+          oldGers: 4387dc35-bd20-4dcb-be9d-f319702358ac
+          gersList:
+          - 4387dc35-bd20-4dcb-be9d-f319702358ac
+          - f1278f5b-7e65-4f41-8b12-d50116ef8e07
+          expansionM: 1000
+          envelope1km:
+          - -123.05254878195915
+          - 44.93291615980214
+          - -123.0271861394862
+          - 44.950929041973545
+          phase1: conflation/oregon-jackson-marion/phase1.json
+          scores: &id024
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 2.5
+          assumptive: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: conflation/oregon-jackson-marion/scripts/79002122.py
+        review: conflation/oregon-jackson-marion/reviews/79002122-REVIEW.md
+        iterations: 3
+        renders: *id022
+        eaveHeightM: 8.8
+        totalHeightM: 9.1
+        bytes: 79790
+        held: false
+        heldReason: null
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        materials: *id023
+        evidence:
+        - 2st brick 1867 cast-iron arcade trabeated openings bracketed cornice remaining northerly 70ft
+        gaps: *id020
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        scores: *id024
+        reviewer: same-agent critical judge second/third pass (depth 2/2, NOT independent review)
+      nrhpRefs:
+      - '79002122'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 25
+        fix: held confirmed; floating awning + oversize arch removed, cast-iron arcade arch + bracketed cornice band
+        demotedByReviewer: false
+        render3: pipeline/manual-review/79002122-render3.png
+        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/79002122-Text.pdf), nomination photos viewed
+          (79002122-Photos.pdf), render2 compared, render3 saved
+  4d2556f2-1052-4c01-9031-59cb13d7d6b7:
+    gersId: 4d2556f2-1052-4c01-9031-59cb13d7d6b7
+    nrhpRefs: &id025
+    - '80003353'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: models-by-gers/4d2556f2-1052-4c01-9031-59cb13d7d6b7.gltf
+    modelPath: models/oregon/marion/models-by-gers/4d2556f2-1052-4c01-9031-59cb13d7d6b7.gltf
+    bytes: 57678
+    sha256: ec705da3243284634a9bafec58fe90c69c457aa5a38ce2b0ec5abed32a8b63fa
+    web:
+    - ref: '80003353'
+      name: Geer, R. C., Farmhouse
+      city: Salem
+      county: Marion
+      address: E of Salem at 12390 Sunnyview Rd.
+      lon: -122.80736475678141
+      lat: 44.94110618661758
+      gers: 4d2556f2-1052-4c01-9031-59cb13d7d6b7
+      confidence: medium
+      provisional: true
+      assumptive: true
+      manual: true
+      iterations: 3
+      eave: 5.8
+      total: 9.2
+      bytes: 57678
+      path: models/oregon/marion/models-by-gers/4d2556f2-1052-4c01-9031-59cb13d7d6b7.gltf
+      gaps: &id026
+      - Lobe delineation assumptive within farmstead polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
+      matchEvidence: &id027
+      - REASSIGNED/LOBE 4d2556f2 contains exact 12390 Sunnyview 414m2 farmstead mass, farmhouse lobe modelled
+      - Old 4979e1d9 68m2 fragment rejected; neighbour rejected
+      independentReview: false
+      independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+    metadata:
+      gersId: 4d2556f2-1052-4c01-9031-59cb13d7d6b7
+      nrhp:
+        ref: '80003353'
+        point:
+        - -122.80721726999997
+        - 44.941001579000044
+        polygon: null
+        name: Geer, R. C., Farmhouse
+        resourceType: building
+        address: E of Salem at 12390 Sunnyview Rd.
+        city: Salem
+        county: Marion
+        state: OREGON
+        certDate: 1980-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '80003353'
+        name: Geer, R. C., Farmhouse
+        nrhpRef: '80003353'
+        buildingId: 4d2556f2-1052-4c01-9031-59cb13d7d6b7
+        eaveHeightM: 5.8
+        totalHeightM: 9.2
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Salem
+        county: Marion
+        address: E of Salem at 12390 Sunnyview Rd.
+        confidence: medium
+        provisional: true
+        lon: -122.80736475678141
+        lat: 44.94110618661758
+        heightSource: overture-height
+        path: models/oregon/marion/models-by-gers/4d2556f2-1052-4c01-9031-59cb13d7d6b7.gltf
+        bytes: 57678
+        triangles: 496
+        nrhpRefs: *id025
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted-rematch
+          script: conflation/oregon-jackson-marion/scripts/80003353.py
+          review: conflation/oregon-jackson-marion/reviews/80003353-REVIEW.md
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 4d2556f2-1052-4c01-9031-59cb13d7d6b7
+        nrhpRef: '80003353'
+        matchScore: 34.5
+        runnerUpScore: 33.5
+        evidence:
+        - Federal 2st front wing 36ft + 1.5st back wing total 63ft shiplap gables embracing porch
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1475447305@1
+        heightSource: overture-height
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
+        materials: &id029
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
+          cache: conflation/oregon-jackson-marion/cache/80003353-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
+          cache: conflation/oregon-jackson-marion/cache/80003353-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
+        gaps: *id026
+        iterations: 3
+        renders: &id028
+        - conflation/oregon-jackson-marion/renders/80003353-render1.png
+        - conflation/oregon-jackson-marion/renders/80003353-render2.png
+        - conflation/oregon-jackson-marion/renders/80003353-render3.png
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        matchEvidence: *id027
+        queueScore: 34.5
+        confidence: low
+        independentReview: same-agent critical judge (depth 2/2, NOT independent review)
+        rematch:
+          date: '2026-12-28'
+          oldGers: 4979e1d9-786c-4f3d-af2d-568e8add3d26
+          gersList:
+          - 4d2556f2-1052-4c01-9031-59cb13d7d6b7
+          expansionM: 1000
+          envelope1km:
+          - -122.819920234256
+          - 44.93197751049001
+          - -122.79451034457497
+          - 44.95002423993226
+          phase1: conflation/oregon-jackson-marion/phase1.json
+          scores: &id030
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 2.5
+          assumptive: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: conflation/oregon-jackson-marion/scripts/80003353.py
+        review: conflation/oregon-jackson-marion/reviews/80003353-REVIEW.md
+        iterations: 3
+        renders: *id028
+        eaveHeightM: 5.8
+        totalHeightM: 9.2
+        bytes: 57678
+        held: false
+        heldReason: null
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        materials: *id029
+        evidence:
+        - Federal 2st front wing 36ft + 1.5st back wing total 63ft shiplap gables embracing porch
+        gaps: *id026
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        scores: *id030
+        reviewer: same-agent critical judge second/third pass (depth 2/2, NOT independent review)
+      nrhpRefs:
+      - '80003353'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: held confirmed; embracing porch narrowed, azimuth to front
+        render: pipeline/manual-review/80003353-render3.png
+  19541ce6-e8e1-4d81-bc35-2325aa3ef37f:
+    gersId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+    nrhpRefs: &id031
+    - '82003736'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Marion
+    countySlug: marion
+    alsoInCounties: []
+    modelFile: models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
+    modelPath: models/oregon/marion/models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
+    bytes: 207105
+    sha256: b6bd7b30cc2e40d8fda533030d98d448aa50a4dafc03a5326e2cf4da0ee1e28d
+    web:
+    - ref: '82003736'
+      name: Queen of Angels Priory
+      city: Mount Angel
+      county: Marion
+      address: 840 S. Main St.
+      lon: -122.80061464657368
+      lat: 45.06261858481898
+      gers: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+      confidence: medium
+      provisional: true
+      assumptive: true
+      manual: true
+      iterations: 3
+      eave: 13.2
+      total: 21.7
+      bytes: 207105
+      path: models/oregon/marion/models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
+      gaps: &id032
+      - Main/wings massing simplified; footprint-fit borderline 2.5
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003736
+      matchEvidence: &id033
+      - LOBE old 19541ce6 contains exact 840 S Main 2311m2 articulated main+U wings; main text-dimension prism on west lobe,
+        wings lower
+      - Fragment 3afd75ad rejected
+      independentReview: false
+      independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+    metadata:
+      gersId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+      nrhp:
+        ref: '82003736'
+        point:
+        - -122.80052055399995
+        - 45.06265142400008
+        polygon: null
+        name: Queen of Angels Priory
+        resourceType: building
+        address: 840 S. Main St.
+        city: Mount Angel
+        county: Marion
+        state: OREGON
+        certDate: 1982-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 6
+        isNationalHistoricLandmark: false
+      model:
+        slug: '82003736'
+        name: Queen of Angels Priory
+        nrhpRef: '82003736'
+        buildingId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+        eaveHeightM: 13.2
+        totalHeightM: 21.7
+        heightNote: Overture height adopted/checked vs nomination stories; see evidence
+        city: Mount Angel
+        county: Marion
+        address: 840 S. Main St.
+        confidence: medium
+        provisional: true
+        lon: -122.80061464657368
+        lat: 45.06261858481898
+        heightSource: area-default
+        path: models/oregon/marion/models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
+        bytes: 207105
+        triangles: 10099
+        nrhpRefs: *id031
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted-rematch
+          script: conflation/oregon-jackson-marion/scripts/82003736.py
+          review: conflation/oregon-jackson-marion/reviews/82003736-REVIEW.md
+      provenance:
+        overtureRelease: 2026-12-16.0
+        gersId: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+        nrhpRef: '82003736'
+        matchScore: 99.9
+        runnerUpScore: 45.9
+        evidence:
+        - 4st brick main 37x120ft Mansard dormers west front central pavilion belfry spire U wings
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w1153633255@1
+        heightSource: area-default
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003736
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf
+        materials: &id035
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf
+          cache: conflation/oregon-jackson-marion/cache/82003736-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf
+          cache: conflation/oregon-jackson-marion/cache/82003736-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003736
+        gaps: *id032
+        iterations: 3
+        renders: &id034
+        - conflation/oregon-jackson-marion/renders/82003736-render1.png
+        - conflation/oregon-jackson-marion/renders/82003736-render2.png
+        - conflation/oregon-jackson-marion/renders/82003736-render3.png
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        matchEvidence: *id033
+        queueScore: 99.9
+        confidence: high
+        independentReview: same-agent critical judge (depth 2/2, NOT independent review)
+        rematch:
+          date: '2026-12-28'
+          oldGers: 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+          gersList:
+          - 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+          expansionM: 1000
+          envelope1km:
+          - -122.81325153023029
+          - 45.05362675914635
+          - -122.78778559135182
+          - 45.07167467582395
+          phase1: conflation/oregon-jackson-marion/phase1.json
+          scores: &id036
+            massingRoof: 3
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 2.5
+          assumptive: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: conflation/oregon-jackson-marion/scripts/82003736.py
+        review: conflation/oregon-jackson-marion/reviews/82003736-REVIEW.md
+        iterations: 3
+        renders: *id034
+        eaveHeightM: 13.2
+        totalHeightM: 21.7
+        bytes: 207105
+        held: false
+        heldReason: null
+        footprintMismatch: rematch-lobe/merged assumptive, see matchEvidence
+        materials: *id035
+        evidence:
+        - 4st brick main 37x120ft Mansard dormers west front central pavilion belfry spire U wings
+        gaps: *id032
+        method: MANUAL bespoke re-sculpt 2026-12-28 from nomination Text read + Photos viewed (cache conflation/oregon-jackson-marion/cache/),
+          latest Overture 2026-12-16.0 via STAC per-target +1km envelope, candidate rejection/reassignment/lobe, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures
+        scores: *id036
+        reviewer: same-agent critical judge second/third pass (depth 2/2, NOT independent review)
+      nrhpRefs:
+      - '82003736'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+          No procedural/generator model.
+        finding: 'Section 7/photo: Mansard attic with dormers and a louvered belfry spire, not a flat roof; roof rebuilt as
+          footprint hip (Mansard read) and belfry spire shortened from 24.5 m. Still held (complex footprint).'
+        verdict: held
+        render: pipeline/manual-review/82003736-render3.png
+        iterations: 3
+overtureLatest: 2026-12-16.0
+oregonJacksonMarionRematch:
+  date: '2026-12-28'
+  refs:
+  - '82003737'
+  - '96001050'
+  - '81000509'
+  - '79002122'
+  - '80003353'
+  - '82003736'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32610
+  phase1: conflation/oregon-jackson-marion/phase1.json
+  overtureRelease: 2026-12-16.0
+  note: first feasible lobe/merged/address subset; no manifest regeneration, no push

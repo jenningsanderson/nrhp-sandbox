@@ -4,188 +4,11 @@ county: Clackamas
 countySlug: clackamas
 counts:
   entries: 62
-  finished: 46
-  held: 16
+  finished: 49
+  held: 13
   queued: 0
-  publishableRefs: 46
+  publishableRefs: 49
 models:
-  022572d4-16b0-44ee-ad5c-248b87165a64:
-    gersId: 022572d4-16b0-44ee-ad5c-248b87165a64
-    nrhpRefs:
-    - '82003722'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint merges church with parsonage/other south block (661m2 vs ~170m2 church); modelled church only in
-      north lobe, needs rematch
-    heldRefs:
-    - '82003722'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/022572d4-16b0-44ee-ad5c-248b87165a64.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/022572d4-16b0-44ee-ad5c-248b87165a64.gltf
-    bytes: 102402
-    sha256: d8e9105acda2bdca8c2e5de9c7c232272180b8e43082b5fed5bd9618f048b529
-    web: []
-    metadata:
-      gersId: 022572d4-16b0-44ee-ad5c-248b87165a64
-      nrhp:
-        ref: '82003722'
-        point:
-        - -122.65678547999994
-        - 45.21349393600008
-        polygon: null
-        name: Macksburg Lutheran Church
-        resourceType: building
-        address: 10210 S. Macksburg Rd.
-        city: Canby
-        county: Clackamas
-        state: OREGON
-        certDate: 1982-06-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '82003722'
-        name: Macksburg Lutheran Church
-        nrhpRef: '82003722'
-        buildingId: 022572d4-16b0-44ee-ad5c-248b87165a64
-        eaveHeightM: 4.3
-        totalHeightM: 14.45
-        heightNote: Main eave 4.3m/ridge 7.7m from photo proportions vs 26ft width in text; spire+cross top 14.45m from photos
-          (Overture heightM 3.23 is not the church)
-        city: Canby
-        county: Clackamas
-        address: 10210 S. Macksburg Rd.
-        confidence: high
-        provisional: false
-        lon: -122.6568659
-        lat: 45.2135432
-        heightSource: overture-height
-        path: models/oregon/by-gers/022572d4-16b0-44ee-ad5c-248b87165a64/model.gltf
-        bytes: 102402
-        triangles: 658
-        nrhpRefs:
-        - '82003722'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/82003722.py
-          review: pipeline/manual-review/82003722-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 022572d4-16b0-44ee-ad5c-248b87165a64
-        nrhpRef: '82003722'
-        matchScore: 95.0
-        runnerUpScore: 24.2
-        evidence:
-        - 'Text Item 7: Rural Gothic shiplap church, main 26x40ft steep gable, 4 triangular-arch windows/side, square louvered
-          belfry with 4 gables + patterned-shingle spire + cross at north gable, 1965 25x17ft board-and-batten narthex (5
-          slit windows, canopied side entrance), 1929 south addition (blind sides, 2 end windows, brick end chimney), concrete
-          foundation'
-        - 'Photos viewed: white church, dark steep roofs, tall side windows, prominent belfry/spire, lower narthex and south
-          addition, parsonage separate to west'
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w111894670@7
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
-          cache: conflation/oregon/cache/82003722-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
-          cache: conflation/oregon/cache/82003722-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
-        gaps:
-        - 'HELD: queue footprint 661m2 merges church north lobe with a large east-west south block (parsonage/other); church
-          modelled at text dims centred in north lobe only, south block not modelled - needs rematch to a church-only footprint'
-        - South addition length (~4.5m) inferred from footprint lobe length minus text main+narthex; belfry/spire heights
-          from photo proportions
-        - Render1->2 iteration recorded in REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/82003722-render1.png
-        - pipeline/manual-review/82003722-render2.png
-        - pipeline/manual-review/82003722-render3.png
-        footprintMismatch:
-          footprintAreaM2: 661
-          textChurchAreaM2: 170
-          note: 'L-shaped polygon: north lobe 12.7x24m contains church; south east-west block 27.5x12.8m is parsonage/other
-            buildings, not modelled'
-        matchEvidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
-        queueScore: 95.0
-        confidence: high
-        independentReview: true
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/82003722.py
-        review: pipeline/manual-review/82003722-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/82003722-render1.png
-        - pipeline/manual-review/82003722-render2.png
-        - pipeline/manual-review/82003722-render3.png
-        eaveHeightM: 4.3
-        totalHeightM: 14.45
-        bytes: 102402
-        triangles: 658
-        held: true
-        heldReason: Footprint merges church with parsonage/other south block (661m2 vs ~170m2 church); modelled church only
-          in north lobe, needs rematch
-        footprintMismatch:
-          footprintAreaM2: 661
-          textChurchAreaM2: 170
-          note: 'L-shaped polygon: north lobe 12.7x24m contains church; south east-west block 27.5x12.8m is parsonage/other
-            buildings, not modelled'
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
-          cache: conflation/oregon/cache/82003722-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
-          cache: conflation/oregon/cache/82003722-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
-        evidence:
-        - 'Text Item 7: Rural Gothic shiplap church, main 26x40ft steep gable, 4 triangular-arch windows/side, square louvered
-          belfry with 4 gables + patterned-shingle spire + cross at north gable, 1965 25x17ft board-and-batten narthex (5
-          slit windows, canopied side entrance), 1929 south addition (blind sides, 2 end windows, brick end chimney), concrete
-          foundation'
-        - 'Photos viewed: white church, dark steep roofs, tall side windows, prominent belfry/spire, lower narthex and south
-          addition, parsonage separate to west'
-        gaps:
-        - 'HELD: queue footprint 661m2 merges church north lobe with a large east-west south block (parsonage/other); church
-          modelled at text dims centred in north lobe only, south block not modelled - needs rematch to a church-only footprint'
-        - South addition length (~4.5m) inferred from footprint lobe length minus text main+narthex; belfry/spire heights
-          from photo proportions
-        - Render1->2 iteration recorded in REVIEW.md
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: true
-      nrhpRefs:
-      - '82003722'
-      held: true
-      heldReason: Footprint merges church with parsonage/other south block (661m2 vs ~170m2 church); modelled church only
-        in north lobe, needs rematch
-      independentReview: true
   09fa0e6f-cd57-470b-8499-d2dfced32ce1:
     gersId: 09fa0e6f-cd57-470b-8499-d2dfced32ce1
     nrhpRefs:
@@ -1153,189 +976,6 @@ models:
         verdict: publishable
         demotedFromPublishable: false
         heldReason: null
-  1585c43b-9728-472d-aad2-525eed043001:
-    gersId: 1585c43b-9728-472d-aad2-525eed043001
-    nrhpRefs:
-    - '75001580'
-    status: held
-    publishable: false
-    held: true
-    heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
-      rectangle - rematch'
-    heldRefs:
-    - '75001580'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/1585c43b-9728-472d-aad2-525eed043001.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/1585c43b-9728-472d-aad2-525eed043001.gltf
-    bytes: 84330
-    sha256: 2d84e7fac9fe04091f108c0f09936b74beedb5199d0e5cd8be90bdf312be0d76
-    web: []
-    metadata:
-      gersId: 1585c43b-9728-472d-aad2-525eed043001
-      nrhp:
-        ref: '75001580'
-        point:
-        - -122.71426653099996
-        - 45.15872402100007
-        polygon: null
-        name: Rock Creek Methodist Church
-        resourceType: building
-        address: W of Molalla off OR 211
-        city: Molalla
-        county: Clackamas
-        state: OREGON
-        certDate: 1975-10-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '75001580'
-        name: Rock Creek Methodist Church
-        nrhpRef: '75001580'
-        buildingId: 1585c43b-9728-472d-aad2-525eed043001
-        eaveHeightM: 3.9
-        totalHeightM: 5.9
-        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
-        city: Molalla
-        county: Clackamas
-        address: W of Molalla off OR 211
-        confidence: medium
-        provisional: false
-        lon: -122.7142728
-        lat: 45.1587815
-        heightSource: overture-height
-        path: models/oregon/by-gers/1585c43b-9728-472d-aad2-525eed043001/model.gltf
-        bytes: 84330
-        triangles: 548
-        nrhpRefs:
-        - '75001580'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/75001580.py
-          review: pipeline/manual-review/75001580-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 1585c43b-9728-472d-aad2-525eed043001
-        nrhpRef: '75001580'
-        matchScore: 64.8
-        runnerUpScore: 0.0
-        evidence:
-        - 1st rectangular 20x24ft frame church,shiplap,3 double-hung 9-light windows N+S,blind E,W double-door entrance,added
-          vestibule,photo S
-        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
-        sources:
-        - Microsoft ML Buildings
-        osmRecordIds: []
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/75001580
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
-          cache: conflation/oregon/cache/75001580-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
-          cache: conflation/oregon/cache/75001580-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/75001580
-        gaps:
-        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
-          rhythm inferred
-        - Colours from nomination materials; B&W photos do not document paint colour
-        iterations: 3
-        renders:
-        - pipeline/manual-review/75001580-render1.png
-        - pipeline/manual-review/75001580-render2.png
-        - pipeline/manual-review/75001580-render3.png
-        footprintMismatch: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7;
-          oversize rectangle - rematch'
-        matchEvidence:
-        - NRHP point 0.6 m from footprint
-        - name similarity 0.75
-        queueScore: 64.8
-        confidence: medium
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/75001580.py
-        review: pipeline/manual-review/75001580-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/75001580-render1.png
-        - pipeline/manual-review/75001580-render2.png
-        - pipeline/manual-review/75001580-render3.png
-        eaveHeightM: 3.9
-        totalHeightM: 5.9
-        bytes: 84330
-        triangles: 548
-        held: true
-        heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
-          rectangle - rematch'
-        footprintMismatch: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7;
-          oversize rectangle - rematch'
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
-          cache: conflation/oregon/cache/75001580-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
-          cache: conflation/oregon/cache/75001580-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/75001580
-        evidence:
-        - 1st rectangular 20x24ft frame church,shiplap,3 double-hung 9-light windows N+S,blind E,W double-door entrance,added
-          vestibule,photo S
-        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
-        gaps:
-        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
-          rhythm inferred
-        - Colours from nomination materials; B&W photos do not document paint colour
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate agent (did not sculpt this tranche)
-          tranche: 12
-          state: oregon
-          section7Reread: true
-          photosViewed: nomination Photos PDF
-          render2Compared: true
-          render3: pipeline/manual-review/75001580-render3.png
-          fix: 'DEMOTED held: footprint 9x12m/98m2 rectangle vs 20x24ft (45m2) church+later vestibule; roof pitch lowered
-            (TOTAL 6.6->5.9) and tall 9/6 window band added per S photo/Sec7'
-          verdict: held
-          demotedFromPublishable: true
-          heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
-            rectangle - rematch'
-      nrhpRefs:
-      - '75001580'
-      held: true
-      heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
-        rectangle - rematch'
-      independentReview:
-        reviewer: separate agent (did not sculpt this tranche)
-        tranche: 12
-        state: oregon
-        section7Reread: true
-        photosViewed: nomination Photos PDF
-        render2Compared: true
-        render3: pipeline/manual-review/75001580-render3.png
-        fix: 'DEMOTED held: footprint 9x12m/98m2 rectangle vs 20x24ft (45m2) church+later vestibule; roof pitch lowered (TOTAL
-          6.6->5.9) and tall 9/6 window band added per S photo/Sec7'
-        verdict: held
-        demotedFromPublishable: true
-        heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
-          rectangle - rematch'
   16290898-714b-4138-abc4-03568825d30b:
     gersId: 16290898-714b-4138-abc4-03568825d30b
     nrhpRefs:
@@ -2815,346 +2455,6 @@ models:
         triangles: 518
         held: false
         note: Manual bespoke model rooted in Overture footprint; see review for evidence, gaps and footprint mismatch notes.
-  45e2adea-1920-40f9-938b-aac72e6f3c52:
-    gersId: 45e2adea-1920-40f9-938b-aac72e6f3c52
-    nrhpRefs:
-    - '90000832'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint merges described square main house (south lobe) with a second angled north lobe (705m2 total); modelled
-      south lobe only, needs rematch
-    heldRefs:
-    - '90000832'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52.gltf
-    bytes: 65108
-    sha256: 30e2216e832014ccb55addb943df2dd639d7ef964d62e6bcf405b3c3ec5a6b85
-    web: []
-    metadata:
-      gersId: 45e2adea-1920-40f9-938b-aac72e6f3c52
-      nrhp:
-        ref: '90000832'
-        point:
-        - -122.718051592
-        - 45.40435674100007
-        polygon: null
-        name: Bates, John M. and Elizabeth, House No. 4
-        resourceType: building
-        address: 4101 South Shore Blvd.
-        city: Lake Oswego
-        county: Clackamas
-        state: OREGON
-        certDate: 1990-06-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '90000832'
-        name: Bates, John M. and Elizabeth, House No. 4
-        nrhpRef: '90000832'
-        buildingId: 45e2adea-1920-40f9-938b-aac72e6f3c52
-        eaveHeightM: 3.6
-        totalHeightM: 7.6
-        heightNote: Eave 3.4m/ridge 6.4m from 1-story+daylight basement text and photo proportions; Overture heightM 6.9 close
-          to ridge+chimney
-        city: Lake Oswego
-        county: Clackamas
-        address: 4101 South Shore Blvd.
-        confidence: high
-        provisional: false
-        lon: -122.7180571
-        lat: 45.4044028
-        heightSource: overture-height
-        path: models/oregon/by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52/model.gltf
-        bytes: 65108
-        triangles: 403
-        nrhpRefs:
-        - '90000832'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/90000832.py
-          review: pipeline/manual-review/90000832-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 45e2adea-1920-40f9-938b-aac72e6f3c52
-        nrhpRef: '90000832'
-        matchScore: 100.0
-        runnerUpScore: 24.7
-        evidence:
-        - 'Text Sec.7: 1954 Wade Pipes house, square main volume around enclosed central courtyard, white stucco, dark-stained
-          vertical-board flat gables N/E/S, cedar-shingle roof, open front porch hipped hood on slender iron rods + recessed
-          door, 2-story 3-sided east bay oversized windows, irregular metal casements, daylight basement, 2-bay garage in
-          plan'
-        - 'Photos viewed: low white stucco house under broad dark cedar hip/gable roof, wide eaves, east bay band windows,
-          brick chimney, rubblestone street wall'
-        sources:
-        - OpenStreetMap
-        osmRecordIds:
-        - w349957529@2
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
-          cache: conflation/oregon/cache/90000832-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
-          cache: conflation/oregon/cache/90000832-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
-        gaps:
-        - 'HELD: footprint 705m2 is two angled lobes joined by a neck; south lobe modelled as the square main volume, north
-          lobe (garage/other merged) not modelled - needs rematch'
-        - Courtyard shown only as recessed roof court; interior court walls not visible from outside in photos
-        - Render1->2 iteration recorded in REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/90000832-render1.png
-        - pipeline/manual-review/90000832-render2.png
-        - pipeline/manual-review/90000832-render3.png
-        footprintMismatch:
-          footprintAreaM2: 705
-          note: south lobe ~19x20m modelled; north lobe ~14x15m at a different angle joined by neck, not modelled
-        matchEvidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        queueScore: 100.0
-        confidence: high
-        independentReview: true
-        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
-          reviewer children.
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/90000832.py
-        review: pipeline/manual-review/90000832-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/90000832-render1.png
-        - pipeline/manual-review/90000832-render2.png
-        - pipeline/manual-review/90000832-render3.png
-        eaveHeightM: 3.6
-        totalHeightM: 7.6
-        bytes: 65108
-        triangles: 403
-        held: true
-        heldReason: Footprint merges described square main house (south lobe) with a second angled north lobe (705m2 total);
-          modelled south lobe only, needs rematch
-        footprintMismatch:
-          footprintAreaM2: 705
-          note: south lobe ~19x20m modelled; north lobe ~14x15m at a different angle joined by neck, not modelled
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
-          cache: conflation/oregon/cache/90000832-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
-          cache: conflation/oregon/cache/90000832-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
-        evidence:
-        - 'Text Sec.7: 1954 Wade Pipes house, square main volume around enclosed central courtyard, white stucco, dark-stained
-          vertical-board flat gables N/E/S, cedar-shingle roof, open front porch hipped hood on slender iron rods + recessed
-          door, 2-story 3-sided east bay oversized windows, irregular metal casements, daylight basement, 2-bay garage in
-          plan'
-        - 'Photos viewed: low white stucco house under broad dark cedar hip/gable roof, wide eaves, east bay band windows,
-          brick chimney, rubblestone street wall'
-        gaps:
-        - 'HELD: footprint 705m2 is two angled lobes joined by a neck; south lobe modelled as the square main volume, north
-          lobe (garage/other merged) not modelled - needs rematch'
-        - Courtyard shown only as recessed roof court; interior court walls not visible from outside in photos
-        - Render1->2 iteration recorded in REVIEW.md
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: true
-        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
-          reviewer children.
-      nrhpRefs:
-      - '90000832'
-      held: true
-      heldReason: Footprint merges described square main house (south lobe) with a second angled north lobe (705m2 total);
-        modelled south lobe only, needs rematch
-  50ae14cc-ad15-4672-8623-f7401cf11628:
-    gersId: 50ae14cc-ad15-4672-8623-f7401cf11628
-    nrhpRefs:
-    - '14000180'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
-      needs rematch
-    heldRefs:
-    - '14000180'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/50ae14cc-ad15-4672-8623-f7401cf11628.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/50ae14cc-ad15-4672-8623-f7401cf11628.gltf
-    bytes: 164294
-    sha256: a04837627b8f40274721aa3230ad7935308ac508a552d9724b392166f7c554ed
-    web: []
-    metadata:
-      gersId: 50ae14cc-ad15-4672-8623-f7401cf11628
-      nrhp:
-        ref: '14000180'
-        point:
-        - -122.60551323899995
-        - 45.35522769200003
-        polygon: null
-        name: Oregon City Carnegie Library
-        resourceType: building
-        address: 606 John Adams St.
-        city: Oregon City
-        county: Clackamas
-        state: OREGON
-        certDate: 2014-05-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '14000180'
-        name: Oregon City Carnegie Library
-        nrhpRef: '14000180'
-        buildingId: 50ae14cc-ad15-4672-8623-f7401cf11628
-        eaveHeightM: 5.8
-        totalHeightM: 7.6
-        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
-        city: Oregon City
-        county: Clackamas
-        address: 606 John Adams St.
-        confidence: medium
-        provisional: true
-        lon: -122.6040391
-        lat: 45.355269
-        heightSource: overture-height
-        path: models/oregon/by-gers/50ae14cc-ad15-4672-8623-f7401cf11628/model.gltf
-        bytes: 164294
-        triangles: 1103
-        nrhpRefs:
-        - '14000180'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/14000180.py
-          review: pipeline/manual-review/14000180-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 50ae14cc-ad15-4672-8623-f7401cf11628
-        nrhpRef: '14000180'
-        matchScore: 69.0
-        runnerUpScore: 30.7
-        evidence:
-        - 1st+basement American Renaissance/Georgian Revival Carnegie library, red/yellow brick, paired pilasters, central
-          pedimented portico, window bands, modillion entablature; embedded photo primary facade
-        - Queue footprint 1271m2 height 7.0 floors None score 69.0 front edge 9 (W)
-        sources:
-        - OpenStreetMap
-        - USGS Lidar
-        osmRecordIds:
-        - w352182363@6
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/14000180
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000180.pdf
-        materials:
-        - kind: nominationTextEmbeddedPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
-          cache: conflation/oregon/cache/14000180-Text.pdf
-          note: Photos PDF is placeholder; exterior photo embedded in Text PDF and viewed
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/14000180
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
-          needs rematch'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/14000180-render1.png
-        - pipeline/manual-review/14000180-render2.png
-        - pipeline/manual-review/14000180-render3.png
-        footprintMismatch: footprint-mismatch
-        matchEvidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.60
-        queueScore: 69.0
-        confidence: medium
-        independentReview: held confirmed; floating awning removed, portico reduced + pediment added, pilaster/entablature
-          bands
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/14000180.py
-        review: pipeline/manual-review/14000180-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/14000180-render1.png
-        - pipeline/manual-review/14000180-render2.png
-        - pipeline/manual-review/14000180-render3.png
-        eaveHeightM: 5.8
-        totalHeightM: 7.6
-        bytes: 164294
-        triangles: 1103
-        held: true
-        heldReason: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent
-          mass, needs rematch
-        footprintMismatch: footprint-mismatch
-        materials:
-        - kind: nominationTextEmbeddedPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
-          cache: conflation/oregon/cache/14000180-Text.pdf
-          note: Photos PDF is placeholder; exterior photo embedded in Text PDF and viewed
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/14000180
-        evidence:
-        - 1st+basement American Renaissance/Georgian Revival Carnegie library, red/yellow brick, paired pilasters, central
-          pedimented portico, window bands, modillion entablature; embedded photo primary facade
-        - Queue footprint 1271m2 height 7.0 floors None score 69.0 front edge 9 (W)
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
-          needs rematch'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: held confirmed; floating awning removed, portico reduced + pediment added, pilaster/entablature
-          bands
-      nrhpRefs:
-      - '14000180'
-      held: true
-      heldReason: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
-        needs rematch
-      independentReview:
-        reviewer: separate agent (did not sculpt)
-        tranche: 25
-        fix: held confirmed; floating awning removed, portico reduced + pediment added, pilaster/entablature bands
-        demotedByReviewer: false
-        render3: pipeline/manual-review/14000180-render3.png
-        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/14000180-Text.pdf), nomination photos viewed
-          (14000180-Photos.pdf, embedded exterior photos in Text PDF), render2 compared, render3 saved
   570f18cf-3af7-4165-acfe-0541c222c0a3:
     gersId: 570f18cf-3af7-4165-acfe-0541c222c0a3
     nrhpRefs:
@@ -3794,376 +3094,6 @@ models:
         - pipeline/manual-review/83002144-render2.png
         - pipeline/manual-review/83002144-render3.png
       iterations: 3
-  648ca816-54fd-493d-9399-3be51ccbcd97:
-    gersId: 648ca816-54fd-493d-9399-3be51ccbcd97
-    nrhpRefs:
-    - '74001675'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges
-      adjacent mass, needs rematch
-    heldRefs:
-    - '74001675'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/648ca816-54fd-493d-9399-3be51ccbcd97.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/648ca816-54fd-493d-9399-3be51ccbcd97.gltf
-    bytes: 113085
-    sha256: dad5c69f9173f88cda41c29ca5a7598d4fe8e368bbd995449fcacee9a6df40ea
-    web: []
-    metadata:
-      gersId: 648ca816-54fd-493d-9399-3be51ccbcd97
-      nrhp:
-        ref: '74001675'
-        point:
-        - -122.57981571199997
-        - 45.142339210000046
-        polygon: null
-        name: Dibble, Horace L., House
-        resourceType: building
-        address: 616 S. Molalla Ave.
-        city: Molalla
-        county: Clackamas
-        state: OREGON
-        certDate: 1974-12-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '74001675'
-        name: Dibble, Horace L., House
-        nrhpRef: '74001675'
-        buildingId: 648ca816-54fd-493d-9399-3be51ccbcd97
-        eaveHeightM: 5.6
-        totalHeightM: 8.2
-        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
-        city: Molalla
-        county: Clackamas
-        address: 616 S. Molalla Ave.
-        confidence: medium
-        provisional: false
-        lon: -122.5801129
-        lat: 45.1427448
-        heightSource: overture-height
-        path: models/oregon/by-gers/648ca816-54fd-493d-9399-3be51ccbcd97/model.gltf
-        bytes: 113085
-        triangles: 742
-        nrhpRefs:
-        - '74001675'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/74001675.py
-          review: pipeline/manual-review/74001675-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 648ca816-54fd-493d-9399-3be51ccbcd97
-        nrhpRef: '74001675'
-        matchScore: 66.1
-        runnerUpScore: 41.7
-        evidence:
-        - 'Sec7: 1859 saltbox 2st east front 1st rear lean-to, lapped siding, large brick chimney west slope, box cornice
-          returns; photo saltbox form'
-        - Queue footprint 201m2 height 4.495112419128418 score 66.1 front edge 4 (az 110)
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w975818065@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
-          cache: conflation/oregon/cache/74001675-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
-          cache: conflation/oregon/cache/74001675-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
-        gaps:
-        - Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges adjacent
-          mass, needs rematch; modelled on footprint as held packet, excluded from publishable
-        - Render iteration in REVIEW
-        iterations: 3
-        renders:
-        - pipeline/manual-review/74001675-render1.png
-        - pipeline/manual-review/74001675-render2.png
-        - pipeline/manual-review/74001675-render3.png
-        footprintMismatch: footprint-oversize
-        matchEvidence:
-        - NRHP point 39.8 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 66.1
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
-            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
-            model.
-          finding: 'held confirmed: long merged footprint vs saltbox farmhouse; azimuth corrected to east front, invented
-            porch narrowed to small front porch in photo'
-          verdict: held
-          render: pipeline/manual-review/74001675-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/74001675.py
-        review: pipeline/manual-review/74001675-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/74001675-render1.png
-        - pipeline/manual-review/74001675-render2.png
-        - pipeline/manual-review/74001675-render3.png
-        eaveHeightM: 5.6
-        totalHeightM: 8.2
-        bytes: 113085
-        triangles: 742
-        held: true
-        heldReason: Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges
-          adjacent mass, needs rematch
-        footprintMismatch: footprint-oversize
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
-          cache: conflation/oregon/cache/74001675-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
-          cache: conflation/oregon/cache/74001675-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
-        evidence:
-        - 'Sec7: 1859 saltbox 2st east front 1st rear lean-to, lapped siding, large brick chimney west slope, box cornice
-          returns; photo saltbox form'
-        - Queue footprint 201m2 height 4.495112419128418 score 66.1 front edge 4 (az 110)
-        gaps:
-        - Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges adjacent
-          mass, needs rematch; modelled on footprint as held packet, excluded from publishable
-        - Render iteration in REVIEW
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
-            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
-            model.
-          finding: 'held confirmed: long merged footprint vs saltbox farmhouse; azimuth corrected to east front, invented
-            porch narrowed to small front porch in photo'
-          verdict: held
-          render: pipeline/manual-review/74001675-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '74001675'
-      held: true
-      heldReason: Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges
-        adjacent mass, needs rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 21)
-        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
-          bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator model.
-        finding: 'held confirmed: long merged footprint vs saltbox farmhouse; azimuth corrected to east front, invented porch
-          narrowed to small front porch in photo'
-        verdict: held
-        render: pipeline/manual-review/74001675-render3.png
-        iterations: 3
-  64beee76-7046-44c8-acd5-9fe041ede3fd:
-    gersId: 64beee76-7046-44c8-acd5-9fe041ede3fd
-    nrhpRefs:
-    - '93000456'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges extra
-      mass, needs rematch
-    heldRefs:
-    - '93000456'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd.gltf
-    bytes: 145778
-    sha256: 37382b89ba09d9707fcc647d8d8bb7c9cc86800698d585d014b419b694c31d2b
-    web: []
-    metadata:
-      gersId: 64beee76-7046-44c8-acd5-9fe041ede3fd
-      nrhp:
-        ref: '93000456'
-        point:
-        - -122.55237342499998
-        - 45.17077948000008
-        polygon: null
-        name: Vaughan, William Hatchette, House
-        resourceType: building
-        address: 14900 S. Macksburg Rd.
-        city: Molalla
-        county: Clackamas
-        state: OREGON
-        certDate: 1993-05-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '93000456'
-        name: Vaughan, William Hatchette, House
-        nrhpRef: '93000456'
-        buildingId: 64beee76-7046-44c8-acd5-9fe041ede3fd
-        eaveHeightM: 6.6
-        totalHeightM: 9.0
-        heightNote: Overture height adopted/checked vs nomination stories; see evidence
-        city: Molalla
-        county: Clackamas
-        address: 14900 S. Macksburg Rd.
-        confidence: high
-        provisional: false
-        lon: -122.5523929
-        lat: 45.17089
-        heightSource: overture-height
-        path: models/oregon/by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd/model.gltf
-        bytes: 145778
-        triangles: 969
-        nrhpRefs:
-        - '93000456'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/93000456.py
-          review: pipeline/manual-review/93000456-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 64beee76-7046-44c8-acd5-9fe041ede3fd
-        nrhpRef: '93000456'
-        matchScore: 100.0
-        runnerUpScore: 26.0
-        evidence:
-        - 'Nomination: 2.5st Italianate L-plan 38x32ft +1st rear wing, weatherboard, gabled boxed eaves, ornate 1-bay porch+balcony,
-          polygonal bays flanking, paired chimneys; photos front NE + NW'
-        - Queue footprint 401m2 height 4.781402587890625 floors None score 100.0 front edge 0
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w1465772056@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93000456
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
-          cache: conflation/oregon/cache/93000456-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
-          cache: conflation/oregon/cache/93000456-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/93000456
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        iterations: 3
-        renders:
-        - pipeline/manual-review/93000456-render1.png
-        - pipeline/manual-review/93000456-render2.png
-        - pipeline/manual-review/93000456-render3.png
-        footprintMismatch: footprint-oversize-merged
-        matchEvidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        queueScore: 100.0
-        confidence: high
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
-          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
-            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
-            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
-            No procedural/generator model.
-          finding: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following
-            gable. Still held for rematch.
-          verdict: held
-          render: pipeline/manual-review/93000456-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/93000456.py
-        review: pipeline/manual-review/93000456-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/93000456-render1.png
-        - pipeline/manual-review/93000456-render2.png
-        - pipeline/manual-review/93000456-render3.png
-        eaveHeightM: 6.6
-        totalHeightM: 9.0
-        bytes: 145778
-        triangles: 969
-        held: true
-        heldReason: Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges
-          extra mass, needs rematch
-        footprintMismatch: footprint-oversize-merged
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
-          cache: conflation/oregon/cache/93000456-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
-          cache: conflation/oregon/cache/93000456-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/93000456
-        evidence:
-        - 'Nomination: 2.5st Italianate L-plan 38x32ft +1st rear wing, weatherboard, gabled boxed eaves, ornate 1-bay porch+balcony,
-          polygonal bays flanking, paired chimneys; photos front NE + NW'
-        - Queue footprint 401m2 height 4.781402587890625 floors None score 100.0 front edge 0
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
-          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
-            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
-            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
-            No procedural/generator model.
-          finding: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following
-            gable. Still held for rematch.
-          verdict: held
-          render: pipeline/manual-review/93000456-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '93000456'
-      held: true
-      heldReason: Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges extra
-        mass, needs rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
-        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
-          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
-          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
-          No procedural/generator model.
-        finding: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following
-          gable. Still held for rematch.
-        verdict: held
-        render: pipeline/manual-review/93000456-render3.png
-        iterations: 3
   6832b773-71d6-4c70-a518-ffddada4cc6b:
     gersId: 6832b773-71d6-4c70-a518-ffddada4cc6b
     nrhpRefs:
@@ -6628,151 +5558,6 @@ models:
       - '100005321'
       held: false
       heldReason: null
-  9dbc7ffe-ae15-4083-a1de-d1923335ea17:
-    gersId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
-    nrhpRefs:
-    - '93001502'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split
-    heldRefs:
-    - '93001502'
-    staleHeldReason: null
-    county: Clackamas
-    countySlug: clackamas
-    alsoInCounties: []
-    modelFile: models-by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17.gltf
-    modelPath: models/oregon/clackamas/models-by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17.gltf
-    bytes: 146202
-    sha256: d260d320f5ea60a810b5a38b5fd78d95326e5c60980c93d2f9de5bbec94e2848
-    web: []
-    metadata:
-      gersId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
-      nrhp:
-        ref: '93001502'
-        point:
-        - -122.26019923999996
-        - 45.39591453200006
-        polygon: null
-        name: Smith, R. S., Motor Company Building
-        resourceType: building
-        address: 39150 Pioneer Blvd.
-        city: Sandy
-        county: Clackamas
-        state: OREGON
-        certDate: 1994-01-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '93001502'
-        name: Smith, R. S., Motor Company Building
-        nrhpRef: '93001502'
-        buildingId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
-        eaveHeightM: 5.0
-        totalHeightM: 6.2
-        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 5.4
-        city: Sandy
-        county: Clackamas
-        address: 39150 Pioneer Blvd.
-        confidence: medium
-        provisional: false
-        lon: -122.2606526
-        lat: 45.3960725
-        heightSource: overture-height
-        path: models/oregon/by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17/model.gltf
-        bytes: 146202
-        triangles: 972
-        nrhpRefs:
-        - '93001502'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/93001502.py
-          review: pipeline/manual-review/93001502-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
-        nrhpRef: '93001502'
-        matchScore: 78.3
-        runnerUpScore: 16.6
-        evidence: 1st Smith Motor 86.5x75ft Mission curvilinear parapet west half + flat canopy gas bay east, 16ft ceilings,
-          scored concrete; photo north/side
-        sources:
-        - OpenStreetMap
-        osmRecordIds:
-        - w329230151@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
-          generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93001502
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
-          cache: conflation/oregon/cache/93001502-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
-          cache: conflation/oregon/cache/93001502-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/93001502
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
-          secondary buildings not in matched footprint noted in evidence where applicable
-        iterations: 3
-        renders:
-        - pipeline/manual-review/93001502-render1.png
-        - pipeline/manual-review/93001502-render2.png
-        - pipeline/manual-review/93001502-render3.png
-        footprintMismatch: footprint-oversize-merged
-        matchEvidence:
-        - NRHP point 4.8 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 78.3
-        confidence: medium
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/93001502.py
-        review: pipeline/manual-review/93001502-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/93001502-render1.png
-        - pipeline/manual-review/93001502-render2.png
-        - pipeline/manual-review/93001502-render3.png
-        eaveHeightM: 5.0
-        totalHeightM: 6.2
-        bytes: 146202
-        triangles: 972
-        held: true
-        heldReason: HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split
-        footprintMismatch: footprint-oversize-merged
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
-          cache: conflation/oregon/cache/93001502-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
-          cache: conflation/oregon/cache/93001502-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/93001502
-        evidence: 1st Smith Motor 86.5x75ft Mission curvilinear parapet west half + flat canopy gas bay east, 16ft ceilings,
-          scored concrete; photo north/side
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
-          secondary buildings not in matched footprint noted in evidence where applicable
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
-          generator, no photo textures
-      nrhpRefs:
-      - '93001502'
-      held: true
-      heldReason: HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split
   9f9660c6-9ba8-4c76-9c79-8b212c6e886c:
     gersId: 9f9660c6-9ba8-4c76-9c79-8b212c6e886c
     nrhpRefs:
@@ -11563,3 +10348,1925 @@ models:
       - pipeline/manual-review/93001501-render1.png
       - pipeline/manual-review/93001501-render2.png
       - pipeline/manual-review/93001501-render3.png
+  022572d4-16b0-44ee-ad5c-248b87165a64:
+    gersId: 022572d4-16b0-44ee-ad5c-248b87165a64
+    nrhpRefs:
+    - '82003722'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/022572d4-16b0-44ee-ad5c-248b87165a64.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/022572d4-16b0-44ee-ad5c-248b87165a64.gltf
+    bytes: 47962
+    sha256: 9dd0f78f4d8bea2765f8d89b23ce569637c169941ca6b03ffad20fdc40fafd1f
+    web:
+    - ref: '82003722'
+      name: Macksburg Lutheran Church
+      city: Canby
+      county: Clackamas
+      address: 10210 S. Macksburg Rd.
+      lon: -122.65690141684182
+      lat: 45.21345033979634
+      gers: 022572d4-16b0-44ee-ad5c-248b87165a64
+      manual: true
+      assumptive: true
+      eave: 4.3
+      total: 14.45
+      bytes: 47962
+      path: models/oregon/clackamas/models-by-gers/022572d4-16b0-44ee-ad5c-248b87165a64.gltf
+      iterations: 2
+      gaps: &id002
+      - South block not modelled; shared polygon split/redraw still needed for clean GERS
+      - Belfry/spire heights photo proportions
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
+      matchEvidence: &id001
+      - 'Current 022572d4 named Macksburg Lutheran Church, place inside, point inside; polygon L: north lobe 12.8x24m delineated
+        vs south E-W block 27.5x13.7m parsonage/other rejected as non-historic mass'
+      - Church modelled at text dims 7.9x21.9m centred in north lobe only (lobe rule); cb5b0179 122m2 30.8m E rejected preschool/other
+      independentReview: false
+    metadata:
+      gersId: 022572d4-16b0-44ee-ad5c-248b87165a64
+      nrhp:
+        ref: '82003722'
+        point:
+        - -122.65678547999994
+        - 45.21349393600008
+        polygon: null
+        name: Macksburg Lutheran Church
+        resourceType: building
+        address: 10210 S. Macksburg Rd.
+        city: Canby
+        county: Clackamas
+        state: OREGON
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '82003722'
+        name: Macksburg Lutheran Church
+        nrhpRef: '82003722'
+        buildingId: 022572d4-16b0-44ee-ad5c-248b87165a64
+        eaveHeightM: 4.3
+        totalHeightM: 14.45
+        heightNote: Main eave 4.3m/ridge 7.7m from photo proportions vs 26ft width in text; spire+cross top 14.45m from photos
+          (Overture heightM 3.23 is not the church)
+        city: Canby
+        county: Clackamas
+        address: 10210 S. Macksburg Rd.
+        confidence: high
+        provisional: false
+        lon: -122.6568659
+        lat: 45.2135432
+        heightSource: overture-height
+        path: models/oregon/by-gers/022572d4-16b0-44ee-ad5c-248b87165a64/model.gltf
+        bytes: 102402
+        triangles: 658
+        nrhpRefs:
+        - '82003722'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/82003722.py
+          review: pipeline/manual-review/82003722-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 022572d4-16b0-44ee-ad5c-248b87165a64
+        nrhpRef: '82003722'
+        matchScore: 95.0
+        runnerUpScore: 24.2
+        evidence:
+        - 'Text Item 7: Rural Gothic shiplap church, main 26x40ft steep gable, 4 triangular-arch windows/side, square louvered
+          belfry with 4 gables + patterned-shingle spire + cross at north gable, 1965 25x17ft board-and-batten narthex (5
+          slit windows, canopied side entrance), 1929 south addition (blind sides, 2 end windows, brick end chimney), concrete
+          foundation'
+        - 'Photos viewed: white church, dark steep roofs, tall side windows, prominent belfry/spire, lower narthex and south
+          addition, parsonage separate to west'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w111894670@7
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
+          cache: conflation/oregon/cache/82003722-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
+          cache: conflation/oregon/cache/82003722-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
+        gaps:
+        - 'HELD: queue footprint 661m2 merges church north lobe with a large east-west south block (parsonage/other); church
+          modelled at text dims centred in north lobe only, south block not modelled - needs rematch to a church-only footprint'
+        - South addition length (~4.5m) inferred from footprint lobe length minus text main+narthex; belfry/spire heights
+          from photo proportions
+        - Render1->2 iteration recorded in REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/82003722-render1.png
+        - pipeline/manual-review/82003722-render2.png
+        - pipeline/manual-review/82003722-render3.png
+        footprintMismatch:
+          footprintAreaM2: 661
+          textChurchAreaM2: 170
+          note: 'L-shaped polygon: north lobe 12.7x24m contains church; south east-west block 27.5x12.8m is parsonage/other
+            buildings, not modelled'
+        matchEvidence:
+        - NRHP point inside footprint
+        - name similarity 1.00
+        queueScore: 95.0
+        confidence: high
+        independentReview: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/82003722.py
+        review: pipeline/manual-review/82003722-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/82003722-render1.png
+        - pipeline/manual-review/82003722-render2.png
+        - pipeline/manual-review/82003722-render3.png
+        eaveHeightM: 4.3
+        totalHeightM: 14.45
+        bytes: 102402
+        triangles: 658
+        held: true
+        heldReason: Footprint merges church with parsonage/other south block (661m2 vs ~170m2 church); modelled church only
+          in north lobe, needs rematch
+        footprintMismatch:
+          footprintAreaM2: 661
+          textChurchAreaM2: 170
+          note: 'L-shaped polygon: north lobe 12.7x24m contains church; south east-west block 27.5x12.8m is parsonage/other
+            buildings, not modelled'
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
+          cache: conflation/oregon/cache/82003722-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
+          cache: conflation/oregon/cache/82003722-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/82003722
+        evidence:
+        - 'Text Item 7: Rural Gothic shiplap church, main 26x40ft steep gable, 4 triangular-arch windows/side, square louvered
+          belfry with 4 gables + patterned-shingle spire + cross at north gable, 1965 25x17ft board-and-batten narthex (5
+          slit windows, canopied side entrance), 1929 south addition (blind sides, 2 end windows, brick end chimney), concrete
+          foundation'
+        - 'Photos viewed: white church, dark steep roofs, tall side windows, prominent belfry/spire, lower narthex and south
+          addition, parsonage separate to west'
+        gaps:
+        - 'HELD: queue footprint 661m2 merges church north lobe with a large east-west south block (parsonage/other); church
+          modelled at text dims centred in north lobe only, south block not modelled - needs rematch to a church-only footprint'
+        - South addition length (~4.5m) inferred from footprint lobe length minus text main+narthex; belfry/spire heights
+          from photo proportions
+        - Render1->2 iteration recorded in REVIEW.md
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+      nrhpRefs:
+      - '82003722'
+      held: true
+      heldReason: Footprint merges church with parsonage/other south block (661m2 vs ~170m2 church); modelled church only
+        in north lobe, needs rematch
+      independentReview: true
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/82003722-candidates.png
+        chosenGers: 022572d4-16b0-44ee-ad5c-248b87165a64
+        previousGers: 022572d4-16b0-44ee-ad5c-248b87165a64
+        distanceM: 0.0
+        areaM2: 660.7
+        widthM: 27.5
+        depthM: 36.9
+        name: Macksburg Lutheran Church
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w111894670@7
+          update_time: '2026-08-21T23:22:40.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+        nearAddresses:
+        - number: '10190'
+          street: South Macksburg Road
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Macksburg Preschool
+          categories: null
+          addresses:
+          - freeform: 10210 S Macksburg Rd
+            locality: Canby
+            postcode: '97013'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Macksburg Lutheran Church
+          categories: null
+          addresses:
+          - freeform: 10210 S Macksburg Rd
+            locality: Canby
+            postcode: '97013'
+            region: US-OR
+            country: US
+          distM: 2.5
+          inside: false
+        rejectionReassignmentLobe: *id001
+        evidence:
+          summary: Rural Gothic shiplap church main 26x40ft steep gable 4 triangular-arch windows/side, belfry+spire+cross
+            N gable, 1965 narthex, 1929 S addition
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003722.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003722.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/82003722
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/82003722-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/82003722-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/clackamas/models-by-gers/022572d4-16b0-44ee-ad5c-248b87165a64.gltf
+          bytes: 47962
+          sha256: 9dd0f78f4d8bea2765f8d89b23ce569637c169941ca6b03ffad20fdc40fafd1f
+          iterations: 2
+          eaveHeightM: 4.3
+          totalHeightM: 14.45
+          script: conflation/oregon-clackamas-lane-yamhill/82003722.py
+          review: conflation/oregon-clackamas-lane-yamhill/82003722-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/82003722-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/82003722-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 4
+            materials: 3.5
+            footprintFit: 3
+          gaps: *id002
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  45e2adea-1920-40f9-938b-aac72e6f3c52:
+    gersId: 45e2adea-1920-40f9-938b-aac72e6f3c52
+    nrhpRefs:
+    - '90000832'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52.gltf
+    bytes: 23991
+    sha256: d575f9838479ff670398a51ea09a53232b9c6ff87da47157db22f309c407cc4d
+    web:
+    - ref: '90000832'
+      name: Bates, John M. and Elizabeth, House No. 4
+      city: Lake Oswego
+      county: Clackamas
+      address: 4101 South Shore Blvd.
+      lon: -122.71809751370128
+      lat: 45.40439868468999
+      gers: 45e2adea-1920-40f9-938b-aac72e6f3c52
+      manual: true
+      assumptive: true
+      eave: 3.6
+      total: 7.0
+      bytes: 23991
+      path: models/oregon/clackamas/models-by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52.gltf
+      iterations: 2
+      gaps: &id004
+      - North lobe not modelled; courtyard interior not modelled
+      - Shared polygon split needed
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
+      matchEvidence: &id003
+      - 'Current 45e2adea contains exact 4101 South Shore Blvd, point inside; two angled lobes joined by neck: south lobe
+        ~19x19m delineated square house, north lobe rejected garage/other merged mass'
+      - 9a10580e 4155 South Shore rejected neighbouring house
+      independentReview: false
+    metadata:
+      gersId: 45e2adea-1920-40f9-938b-aac72e6f3c52
+      nrhp:
+        ref: '90000832'
+        point:
+        - -122.718051592
+        - 45.40435674100007
+        polygon: null
+        name: Bates, John M. and Elizabeth, House No. 4
+        resourceType: building
+        address: 4101 South Shore Blvd.
+        city: Lake Oswego
+        county: Clackamas
+        state: OREGON
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000832'
+        name: Bates, John M. and Elizabeth, House No. 4
+        nrhpRef: '90000832'
+        buildingId: 45e2adea-1920-40f9-938b-aac72e6f3c52
+        eaveHeightM: 3.6
+        totalHeightM: 7.6
+        heightNote: Eave 3.4m/ridge 6.4m from 1-story+daylight basement text and photo proportions; Overture heightM 6.9 close
+          to ridge+chimney
+        city: Lake Oswego
+        county: Clackamas
+        address: 4101 South Shore Blvd.
+        confidence: high
+        provisional: false
+        lon: -122.7180571
+        lat: 45.4044028
+        heightSource: overture-height
+        path: models/oregon/by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52/model.gltf
+        bytes: 65108
+        triangles: 403
+        nrhpRefs:
+        - '90000832'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/90000832.py
+          review: pipeline/manual-review/90000832-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 45e2adea-1920-40f9-938b-aac72e6f3c52
+        nrhpRef: '90000832'
+        matchScore: 100.0
+        runnerUpScore: 24.7
+        evidence:
+        - 'Text Sec.7: 1954 Wade Pipes house, square main volume around enclosed central courtyard, white stucco, dark-stained
+          vertical-board flat gables N/E/S, cedar-shingle roof, open front porch hipped hood on slender iron rods + recessed
+          door, 2-story 3-sided east bay oversized windows, irregular metal casements, daylight basement, 2-bay garage in
+          plan'
+        - 'Photos viewed: low white stucco house under broad dark cedar hip/gable roof, wide eaves, east bay band windows,
+          brick chimney, rubblestone street wall'
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w349957529@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
+          cache: conflation/oregon/cache/90000832-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
+          cache: conflation/oregon/cache/90000832-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
+        gaps:
+        - 'HELD: footprint 705m2 is two angled lobes joined by a neck; south lobe modelled as the square main volume, north
+          lobe (garage/other merged) not modelled - needs rematch'
+        - Courtyard shown only as recessed roof court; interior court walls not visible from outside in photos
+        - Render1->2 iteration recorded in REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000832-render1.png
+        - pipeline/manual-review/90000832-render2.png
+        - pipeline/manual-review/90000832-render3.png
+        footprintMismatch:
+          footprintAreaM2: 705
+          note: south lobe ~19x20m modelled; north lobe ~14x15m at a different angle joined by neck, not modelled
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/90000832.py
+        review: pipeline/manual-review/90000832-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000832-render1.png
+        - pipeline/manual-review/90000832-render2.png
+        - pipeline/manual-review/90000832-render3.png
+        eaveHeightM: 3.6
+        totalHeightM: 7.6
+        bytes: 65108
+        triangles: 403
+        held: true
+        heldReason: Footprint merges described square main house (south lobe) with a second angled north lobe (705m2 total);
+          modelled south lobe only, needs rematch
+        footprintMismatch:
+          footprintAreaM2: 705
+          note: south lobe ~19x20m modelled; north lobe ~14x15m at a different angle joined by neck, not modelled
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
+          cache: conflation/oregon/cache/90000832-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
+          cache: conflation/oregon/cache/90000832-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
+        evidence:
+        - 'Text Sec.7: 1954 Wade Pipes house, square main volume around enclosed central courtyard, white stucco, dark-stained
+          vertical-board flat gables N/E/S, cedar-shingle roof, open front porch hipped hood on slender iron rods + recessed
+          door, 2-story 3-sided east bay oversized windows, irregular metal casements, daylight basement, 2-bay garage in
+          plan'
+        - 'Photos viewed: low white stucco house under broad dark cedar hip/gable roof, wide eaves, east bay band windows,
+          brick chimney, rubblestone street wall'
+        gaps:
+        - 'HELD: footprint 705m2 is two angled lobes joined by a neck; south lobe modelled as the square main volume, north
+          lobe (garage/other merged) not modelled - needs rematch'
+        - Courtyard shown only as recessed roof court; interior court walls not visible from outside in photos
+        - Render1->2 iteration recorded in REVIEW.md
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      nrhpRefs:
+      - '90000832'
+      held: true
+      heldReason: Footprint merges described square main house (south lobe) with a second angled north lobe (705m2 total);
+        modelled south lobe only, needs rematch
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/90000832-candidates.png
+        chosenGers: 45e2adea-1920-40f9-938b-aac72e6f3c52
+        previousGers: 45e2adea-1920-40f9-938b-aac72e6f3c52
+        distanceM: 0.0
+        areaM2: 705.4
+        widthM: 26.2
+        depthM: 46.1
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w349957529@2
+          update_time: '2026-04-06T18:59:52.000Z'
+        nearAddresses:
+        - number: '4101'
+          street: South Shore Boulevard
+          distM: 0.0
+          inside: true
+        - number: '4155'
+          street: South Shore Boulevard
+          distM: 14.1
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe: *id003
+        evidence:
+          summary: 1954 Wade Pipes square main volume courtyard, white stucco dark-board gables cedar hip, front porch, E
+            2st bay, daylight basement
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/90000832
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/90000832-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/90000832-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/clackamas/models-by-gers/45e2adea-1920-40f9-938b-aac72e6f3c52.gltf
+          bytes: 23991
+          sha256: d575f9838479ff670398a51ea09a53232b9c6ff87da47157db22f309c407cc4d
+          iterations: 2
+          eaveHeightM: 3.6
+          totalHeightM: 7.0
+          script: conflation/oregon-clackamas-lane-yamhill/90000832.py
+          review: conflation/oregon-clackamas-lane-yamhill/90000832-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/90000832-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/90000832-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 3.5
+            materials: 3.5
+            footprintFit: 3
+          gaps: *id004
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  1585c43b-9728-472d-aad2-525eed043001:
+    gersId: 1585c43b-9728-472d-aad2-525eed043001
+    nrhpRefs: &id005
+    - '75001580'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture 2026-12-16.0 ML footprint 1585c43b 8.4x11.8m/98.5m2 long axis N-S contradicts nomination 20x24ft
+      church S long elevation + vestibule east (~60m2); identity plausible (Rock Creek Church place inside) but footprint-fit
+      1.5/5, held pending footprint redraw/rematch.
+    heldRefs: *id005
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/1585c43b-9728-472d-aad2-525eed043001.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/1585c43b-9728-472d-aad2-525eed043001.gltf
+    bytes: 24492
+    sha256: 6adab63b2fb323084a17852facdebe7f4441763dfa3766401a21259a455efb84
+    web: []
+    metadata:
+      gersId: 1585c43b-9728-472d-aad2-525eed043001
+      nrhp:
+        ref: '75001580'
+        point:
+        - -122.71426653099996
+        - 45.15872402100007
+        polygon: null
+        name: Rock Creek Methodist Church
+        resourceType: building
+        address: W of Molalla off OR 211
+        city: Molalla
+        county: Clackamas
+        state: OREGON
+        certDate: 1975-10-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '75001580'
+        name: Rock Creek Methodist Church
+        nrhpRef: '75001580'
+        buildingId: 1585c43b-9728-472d-aad2-525eed043001
+        eaveHeightM: 3.9
+        totalHeightM: 5.9
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Molalla
+        county: Clackamas
+        address: W of Molalla off OR 211
+        confidence: medium
+        provisional: false
+        lon: -122.7142728
+        lat: 45.1587815
+        heightSource: overture-height
+        path: models/oregon/by-gers/1585c43b-9728-472d-aad2-525eed043001/model.gltf
+        bytes: 84330
+        triangles: 548
+        nrhpRefs:
+        - '75001580'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/75001580.py
+          review: pipeline/manual-review/75001580-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 1585c43b-9728-472d-aad2-525eed043001
+        nrhpRef: '75001580'
+        matchScore: 64.8
+        runnerUpScore: 0.0
+        evidence:
+        - 1st rectangular 20x24ft frame church,shiplap,3 double-hung 9-light windows N+S,blind E,W double-door entrance,added
+          vestibule,photo S
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/75001580
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
+          cache: conflation/oregon/cache/75001580-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
+          cache: conflation/oregon/cache/75001580-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/75001580
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/75001580-render1.png
+        - pipeline/manual-review/75001580-render2.png
+        - pipeline/manual-review/75001580-render3.png
+        footprintMismatch: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7;
+          oversize rectangle - rematch'
+        matchEvidence:
+        - NRHP point 0.6 m from footprint
+        - name similarity 0.75
+        queueScore: 64.8
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/75001580.py
+        review: pipeline/manual-review/75001580-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/75001580-render1.png
+        - pipeline/manual-review/75001580-render2.png
+        - pipeline/manual-review/75001580-render3.png
+        eaveHeightM: 3.9
+        totalHeightM: 5.9
+        bytes: 84330
+        triangles: 548
+        held: true
+        heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
+          rectangle - rematch'
+        footprintMismatch: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7;
+          oversize rectangle - rematch'
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
+          cache: conflation/oregon/cache/75001580-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
+          cache: conflation/oregon/cache/75001580-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/75001580
+        evidence:
+        - 1st rectangular 20x24ft frame church,shiplap,3 double-hung 9-light windows N+S,blind E,W double-door entrance,added
+          vestibule,photo S
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 12
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF
+          render2Compared: true
+          render3: pipeline/manual-review/75001580-render3.png
+          fix: 'DEMOTED held: footprint 9x12m/98m2 rectangle vs 20x24ft (45m2) church+later vestibule; roof pitch lowered
+            (TOTAL 6.6->5.9) and tall 9/6 window band added per S photo/Sec7'
+          verdict: held
+          demotedFromPublishable: true
+          heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
+            rectangle - rematch'
+      nrhpRefs:
+      - '75001580'
+      held: true
+      heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
+        rectangle - rematch'
+      independentReview:
+        reviewer: separate agent (did not sculpt this tranche)
+        tranche: 12
+        state: oregon
+        section7Reread: true
+        photosViewed: nomination Photos PDF
+        render2Compared: true
+        render3: pipeline/manual-review/75001580-render3.png
+        fix: 'DEMOTED held: footprint 9x12m/98m2 rectangle vs 20x24ft (45m2) church+later vestibule; roof pitch lowered (TOTAL
+          6.6->5.9) and tall 9/6 window band added per S photo/Sec7'
+        verdict: held
+        demotedFromPublishable: true
+        heldReason: 'HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize
+          rectangle - rematch'
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/75001580-candidates.png
+        chosenGers: 1585c43b-9728-472d-aad2-525eed043001
+        previousGers: 1585c43b-9728-472d-aad2-525eed043001
+        distanceM: 0.6
+        areaM2: 98.5
+        widthM: 8.7
+        depthM: 11.9
+        name: null
+        sources:
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+        nearAddresses: []
+        nearPlaces:
+        - name: Rock Creek Church
+          categories: null
+          addresses:
+          - freeform: 7448 S Sconce Rd
+            locality: Canby
+            postcode: 97013-9529
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        rejectionReassignmentLobe:
+        - Current 1585c43b ML rectangle 8.4x11.8m/98.5m2 contains Rock Creek Church place, point 0.6m; but long axis N-S contradicts
+          S long elevation+vestibule E, area vs ~60m2 church+vestibule
+        - Nearest others 62m+ farm buildings rejected
+        evidence:
+          summary: 20x24ft frame church shiplap 3 windows N+S blind E W doors later vestibule E end
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001580.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001580.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/75001580
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/75001580-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/75001580-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/clackamas/models-by-gers/1585c43b-9728-472d-aad2-525eed043001.gltf
+          bytes: 24492
+          sha256: 6adab63b2fb323084a17852facdebe7f4441763dfa3766401a21259a455efb84
+          iterations: 2
+          eaveHeightM: 3.9
+          totalHeightM: 5.9
+          script: conflation/oregon-clackamas-lane-yamhill/75001580.py
+          review: conflation/oregon-clackamas-lane-yamhill/75001580-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/75001580-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/75001580-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 2.5
+            materials: 3.5
+            footprintFit: 1.5
+          gaps:
+          - HELD footprint-fit 1.5/5 orientation/oversize ML rectangle
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  64beee76-7046-44c8-acd5-9fe041ede3fd:
+    gersId: 64beee76-7046-44c8-acd5-9fe041ede3fd
+    nrhpRefs: &id006
+    - '93000456'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint 64beee76 401m2 vs house+wing+garage 247m2, hexagon merges extra mass with no delineated
+      historic lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.
+    heldRefs: *id006
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd.gltf
+    bytes: 34666
+    sha256: 0a092f103310788124c66fc5adc3107b92fd5004ef958edde108ee057c095610
+    web: []
+    metadata:
+      gersId: 64beee76-7046-44c8-acd5-9fe041ede3fd
+      nrhp:
+        ref: '93000456'
+        point:
+        - -122.55237342499998
+        - 45.17077948000008
+        polygon: null
+        name: Vaughan, William Hatchette, House
+        resourceType: building
+        address: 14900 S. Macksburg Rd.
+        city: Molalla
+        county: Clackamas
+        state: OREGON
+        certDate: 1993-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '93000456'
+        name: Vaughan, William Hatchette, House
+        nrhpRef: '93000456'
+        buildingId: 64beee76-7046-44c8-acd5-9fe041ede3fd
+        eaveHeightM: 6.6
+        totalHeightM: 9.0
+        heightNote: Overture height adopted/checked vs nomination stories; see evidence
+        city: Molalla
+        county: Clackamas
+        address: 14900 S. Macksburg Rd.
+        confidence: high
+        provisional: false
+        lon: -122.5523929
+        lat: 45.17089
+        heightSource: overture-height
+        path: models/oregon/by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd/model.gltf
+        bytes: 145778
+        triangles: 969
+        nrhpRefs:
+        - '93000456'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/93000456.py
+          review: pipeline/manual-review/93000456-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 64beee76-7046-44c8-acd5-9fe041ede3fd
+        nrhpRef: '93000456'
+        matchScore: 100.0
+        runnerUpScore: 26.0
+        evidence:
+        - 'Nomination: 2.5st Italianate L-plan 38x32ft +1st rear wing, weatherboard, gabled boxed eaves, ornate 1-bay porch+balcony,
+          polygonal bays flanking, paired chimneys; photos front NE + NW'
+        - Queue footprint 401m2 height 4.781402587890625 floors None score 100.0 front edge 0
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1465772056@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93000456
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
+          cache: conflation/oregon/cache/93000456-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
+          cache: conflation/oregon/cache/93000456-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/93000456
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/93000456-render1.png
+        - pipeline/manual-review/93000456-render2.png
+        - pipeline/manual-review/93000456-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following
+            gable. Still held for rematch.
+          verdict: held
+          render: pipeline/manual-review/93000456-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/93000456.py
+        review: pipeline/manual-review/93000456-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/93000456-render1.png
+        - pipeline/manual-review/93000456-render2.png
+        - pipeline/manual-review/93000456-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 9.0
+        bytes: 145778
+        triangles: 969
+        held: true
+        heldReason: Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges
+          extra mass, needs rematch
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
+          cache: conflation/oregon/cache/93000456-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
+          cache: conflation/oregon/cache/93000456-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/93000456
+        evidence:
+        - 'Nomination: 2.5st Italianate L-plan 38x32ft +1st rear wing, weatherboard, gabled boxed eaves, ornate 1-bay porch+balcony,
+          polygonal bays flanking, paired chimneys; photos front NE + NW'
+        - Queue footprint 401m2 height 4.781402587890625 floors None score 100.0 front edge 0
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following
+            gable. Still held for rematch.
+          verdict: held
+          render: pipeline/manual-review/93000456-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '93000456'
+      held: true
+      heldReason: Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges extra
+        mass, needs rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+          No procedural/generator model.
+        finding: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following
+          gable. Still held for rematch.
+        verdict: held
+        render: pipeline/manual-review/93000456-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/93000456-candidates.png
+        chosenGers: 64beee76-7046-44c8-acd5-9fe041ede3fd
+        previousGers: 64beee76-7046-44c8-acd5-9fe041ede3fd
+        distanceM: 0.0
+        areaM2: 401.3
+        widthM: 25.0
+        depthM: 32.6
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w1465772056@1
+          update_time: '2026-01-10T04:15:03.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+        nearAddresses:
+        - number: '14900'
+          street: South Macksburg Road
+          distM: 0.0
+          inside: true
+        nearPlaces: []
+        rejectionReassignmentLobe:
+        - Current 64beee76 contains exact 14900 S Macksburg Rd point inside, but 401m2 hexagon no delineated lobe vs 247m2
+          house+wing+garage total
+        - c0188260 200m2 25.7m rejected unaddressed outbuilding/other
+        evidence:
+          summary: 2.5st Italianate 38x32ft + rear wing 30x24 + garage 30x24 weatherboard ornate porch/balcony polygonal bays
+            paired chimneys
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/93000456
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/93000456-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/93000456-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/clackamas/models-by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd.gltf
+          bytes: 34666
+          sha256: 0a092f103310788124c66fc5adc3107b92fd5004ef958edde108ee057c095610
+          iterations: 2
+          eaveHeightM: 6.6
+          totalHeightM: 9.0
+          script: conflation/oregon-clackamas-lane-yamhill/93000456.py
+          review: conflation/oregon-clackamas-lane-yamhill/93000456-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/93000456-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/93000456-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3
+            footprintFit: 2
+          gaps:
+          - HELD footprint-fit 2/5 merged oversize no lobe articulation
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194:
+    gersId: 23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194
+    nrhpRefs:
+    - '74001675'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194.gltf
+    bytes: 22988
+    sha256: 83e8f383f72f4d276806debda2c8d709a3f1e9d9504752839c33dcf34498593a
+    web:
+    - ref: '74001675'
+      name: Dibble, Horace L., House
+      city: Molalla
+      county: Clackamas
+      address: 616 S. Molalla Ave.
+      lon: -122.58004569999999
+      lat: 45.14239705
+      gers: 23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194
+      manual: true
+      assumptive: true
+      eave: 5.2
+      total: 8.2
+      bytes: 22988
+      path: models/oregon/clackamas/models-by-gers/23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194.gltf
+      iterations: 2
+      gaps: &id008
+      - Address 620 museum vs NRHP 616 adjacent numbering labelled assumptive
+      - Old GERS packet superseded
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
+      matchEvidence: &id007
+      - 'REASSIGNED: rejected current 648ca816 201m2/25.7m long (contains 616 S Molalla but Dibble places 23.9m outside, VonderAhe
+        library nearer)'
+      - Accepted 23cf0b21 88.7m2 12.3x11.7m contains 620 S Molalla Ave + Molalla Area Historical Society/Dibble House Museum
+        places inside, NRHP point 14.2m; saltbox scale fits
+      independentReview: false
+    metadata:
+      gersId: 648ca816-54fd-493d-9399-3be51ccbcd97
+      nrhp:
+        ref: '74001675'
+        point:
+        - -122.57981571199997
+        - 45.142339210000046
+        polygon: null
+        name: Dibble, Horace L., House
+        resourceType: building
+        address: 616 S. Molalla Ave.
+        city: Molalla
+        county: Clackamas
+        state: OREGON
+        certDate: 1974-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '74001675'
+        name: Dibble, Horace L., House
+        nrhpRef: '74001675'
+        buildingId: 648ca816-54fd-493d-9399-3be51ccbcd97
+        eaveHeightM: 5.6
+        totalHeightM: 8.2
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Molalla
+        county: Clackamas
+        address: 616 S. Molalla Ave.
+        confidence: medium
+        provisional: false
+        lon: -122.5801129
+        lat: 45.1427448
+        heightSource: overture-height
+        path: models/oregon/by-gers/648ca816-54fd-493d-9399-3be51ccbcd97/model.gltf
+        bytes: 113085
+        triangles: 742
+        nrhpRefs:
+        - '74001675'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/74001675.py
+          review: pipeline/manual-review/74001675-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 648ca816-54fd-493d-9399-3be51ccbcd97
+        nrhpRef: '74001675'
+        matchScore: 66.1
+        runnerUpScore: 41.7
+        evidence:
+        - 'Sec7: 1859 saltbox 2st east front 1st rear lean-to, lapped siding, large brick chimney west slope, box cornice
+          returns; photo saltbox form'
+        - Queue footprint 201m2 height 4.495112419128418 score 66.1 front edge 4 (az 110)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w975818065@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
+          cache: conflation/oregon/cache/74001675-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
+          cache: conflation/oregon/cache/74001675-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
+        gaps:
+        - Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges adjacent
+          mass, needs rematch; modelled on footprint as held packet, excluded from publishable
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/74001675-render1.png
+        - pipeline/manual-review/74001675-render2.png
+        - pipeline/manual-review/74001675-render3.png
+        footprintMismatch: footprint-oversize
+        matchEvidence:
+        - NRHP point 39.8 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 66.1
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: 'held confirmed: long merged footprint vs saltbox farmhouse; azimuth corrected to east front, invented
+            porch narrowed to small front porch in photo'
+          verdict: held
+          render: pipeline/manual-review/74001675-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/74001675.py
+        review: pipeline/manual-review/74001675-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/74001675-render1.png
+        - pipeline/manual-review/74001675-render2.png
+        - pipeline/manual-review/74001675-render3.png
+        eaveHeightM: 5.6
+        totalHeightM: 8.2
+        bytes: 113085
+        triangles: 742
+        held: true
+        heldReason: Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges
+          adjacent mass, needs rematch
+        footprintMismatch: footprint-oversize
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
+          cache: conflation/oregon/cache/74001675-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
+          cache: conflation/oregon/cache/74001675-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/74001675
+        evidence:
+        - 'Sec7: 1859 saltbox 2st east front 1st rear lean-to, lapped siding, large brick chimney west slope, box cornice
+          returns; photo saltbox form'
+        - Queue footprint 201m2 height 4.495112419128418 score 66.1 front edge 4 (az 110)
+        gaps:
+        - Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges adjacent
+          mass, needs rematch; modelled on footprint as held packet, excluded from publishable
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: 'held confirmed: long merged footprint vs saltbox farmhouse; azimuth corrected to east front, invented
+            porch narrowed to small front porch in photo'
+          verdict: held
+          render: pipeline/manual-review/74001675-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '74001675'
+      held: true
+      heldReason: Footprint 201m2/24.7m long vs nomination saltbox farmhouse (photo modest 2st/1st lean-to); oversize/merges
+        adjacent mass, needs rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+          bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator model.
+        finding: 'held confirmed: long merged footprint vs saltbox farmhouse; azimuth corrected to east front, invented porch
+          narrowed to small front porch in photo'
+        verdict: held
+        render: pipeline/manual-review/74001675-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/74001675-candidates.png
+        chosenGers: 23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194
+        previousGers: 648ca816-54fd-493d-9399-3be51ccbcd97
+        distanceM: 14.2
+        areaM2: 88.7
+        widthM: 12.3
+        depthM: 11.7
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w975817719@1
+          update_time: '2021-08-23T21:52:22.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+        nearAddresses:
+        - number: '620'
+          street: South Molalla Avenue
+          distM: 0.0
+          inside: true
+        - number: '624'
+          street: South Molalla Avenue
+          distM: 16.4
+          inside: false
+        - number: '600'
+          street: Metzler Avenue
+          distM: 24.1
+          inside: false
+        nearPlaces:
+        - name: Molalla Area Historical Society
+          categories: null
+          addresses:
+          - freeform: 620 S Molalla Ave
+            locality: Molalla
+            postcode: 97038-9114
+            region: OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Dibble House Molalla Museum And Historical Society
+          categories: null
+          addresses:
+          - freeform: 620 S Molalla Ave
+            locality: Molalla
+            postcode: '97038'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Dibble House Museum
+          categories: null
+          addresses:
+          - freeform: 620 S Molalla Ave
+            locality: Molalla
+            postcode: '97038'
+            region: US-OR
+            country: US
+          distM: 7.5
+          inside: false
+        - name: VonderAhe House & Dorothy Del Ridings Historical Research Library
+          categories: null
+          addresses:
+          - freeform: 600 Metzler St
+            locality: Molalla
+            postcode: '97038'
+            region: US-OR
+            country: US
+          distM: 23.8
+          inside: false
+        rejectionReassignmentLobe: *id007
+        evidence:
+          summary: 1859 saltbox 2st E front 1st rear lean-to lapped siding large brick chimney box cornice small porch
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001675.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001675.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/74001675
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/74001675-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/74001675-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/clackamas/models-by-gers/23cf0b21-3dc0-4bcf-828c-2bd3c1dfa194.gltf
+          bytes: 22988
+          sha256: 83e8f383f72f4d276806debda2c8d709a3f1e9d9504752839c33dcf34498593a
+          iterations: 2
+          eaveHeightM: 5.2
+          totalHeightM: 8.2
+          script: conflation/oregon-clackamas-lane-yamhill/74001675.py
+          review: conflation/oregon-clackamas-lane-yamhill/74001675-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/74001675-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/74001675-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 3.5
+          gaps: *id008
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  50ae14cc-ad15-4672-8623-f7401cf11628:
+    gersId: 50ae14cc-ad15-4672-8623-f7401cf11628
+    nrhpRefs: &id009
+    - '14000180'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint 50ae14cc 1270m2 merges 58x68ft Carnegie library (367m2) with later expansion/adjacent
+      mass; exact address/library place identity but historic lobe not delineated, footprint-fit 2/5, held pending split/rematch.
+    heldRefs: *id009
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/50ae14cc-ad15-4672-8623-f7401cf11628.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/50ae14cc-ad15-4672-8623-f7401cf11628.gltf
+    bytes: 46965
+    sha256: 8a82d75c83acd2e96066fbc40353b08c20fca591f12a281705bbc5a8ed877e65
+    web: []
+    metadata:
+      gersId: 50ae14cc-ad15-4672-8623-f7401cf11628
+      nrhp:
+        ref: '14000180'
+        point:
+        - -122.60551323899995
+        - 45.35522769200003
+        polygon: null
+        name: Oregon City Carnegie Library
+        resourceType: building
+        address: 606 John Adams St.
+        city: Oregon City
+        county: Clackamas
+        state: OREGON
+        certDate: 2014-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '14000180'
+        name: Oregon City Carnegie Library
+        nrhpRef: '14000180'
+        buildingId: 50ae14cc-ad15-4672-8623-f7401cf11628
+        eaveHeightM: 5.8
+        totalHeightM: 7.6
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Oregon City
+        county: Clackamas
+        address: 606 John Adams St.
+        confidence: medium
+        provisional: true
+        lon: -122.6040391
+        lat: 45.355269
+        heightSource: overture-height
+        path: models/oregon/by-gers/50ae14cc-ad15-4672-8623-f7401cf11628/model.gltf
+        bytes: 164294
+        triangles: 1103
+        nrhpRefs:
+        - '14000180'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/14000180.py
+          review: pipeline/manual-review/14000180-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 50ae14cc-ad15-4672-8623-f7401cf11628
+        nrhpRef: '14000180'
+        matchScore: 69.0
+        runnerUpScore: 30.7
+        evidence:
+        - 1st+basement American Renaissance/Georgian Revival Carnegie library, red/yellow brick, paired pilasters, central
+          pedimented portico, window bands, modillion entablature; embedded photo primary facade
+        - Queue footprint 1271m2 height 7.0 floors None score 69.0 front edge 9 (W)
+        sources:
+        - OpenStreetMap
+        - USGS Lidar
+        osmRecordIds:
+        - w352182363@6
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/14000180
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000180.pdf
+        materials:
+        - kind: nominationTextEmbeddedPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
+          cache: conflation/oregon/cache/14000180-Text.pdf
+          note: Photos PDF is placeholder; exterior photo embedded in Text PDF and viewed
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/14000180
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
+          needs rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/14000180-render1.png
+        - pipeline/manual-review/14000180-render2.png
+        - pipeline/manual-review/14000180-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - exact Overture address inside/on footprint
+        - name similarity 0.60
+        queueScore: 69.0
+        confidence: medium
+        independentReview: held confirmed; floating awning removed, portico reduced + pediment added, pilaster/entablature
+          bands
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/14000180.py
+        review: pipeline/manual-review/14000180-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/14000180-render1.png
+        - pipeline/manual-review/14000180-render2.png
+        - pipeline/manual-review/14000180-render3.png
+        eaveHeightM: 5.8
+        totalHeightM: 7.6
+        bytes: 164294
+        triangles: 1103
+        held: true
+        heldReason: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent
+          mass, needs rematch
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationTextEmbeddedPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
+          cache: conflation/oregon/cache/14000180-Text.pdf
+          note: Photos PDF is placeholder; exterior photo embedded in Text PDF and viewed
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/14000180
+        evidence:
+        - 1st+basement American Renaissance/Georgian Revival Carnegie library, red/yellow brick, paired pilasters, central
+          pedimented portico, window bands, modillion entablature; embedded photo primary facade
+        - Queue footprint 1271m2 height 7.0 floors None score 69.0 front edge 9 (W)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
+          needs rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: held confirmed; floating awning removed, portico reduced + pediment added, pilaster/entablature
+          bands
+      nrhpRefs:
+      - '14000180'
+      held: true
+      heldReason: Footprint 1271m2 bbox50x47m vs original library about 58x68ft (367m2); merges later expansion/adjacent mass,
+        needs rematch
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 25
+        fix: held confirmed; floating awning removed, portico reduced + pediment added, pilaster/entablature bands
+        demotedByReviewer: false
+        render3: pipeline/manual-review/14000180-render3.png
+        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/14000180-Text.pdf), nomination photos viewed
+          (14000180-Photos.pdf, embedded exterior photos in Text PDF), render2 compared, render3 saved
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/14000180-candidates.png
+        chosenGers: 50ae14cc-ad15-4672-8623-f7401cf11628
+        previousGers: 50ae14cc-ad15-4672-8623-f7401cf11628
+        distanceM: 89.5
+        areaM2: 1270.6
+        widthM: 49.6
+        depthM: 47.5
+        name: Oregon City Public Library
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w352182363@6
+          update_time: '2025-09-08T05:00:26.000Z'
+        - dataset: USGS Lidar
+          license: LicenseRef-Public-Domain-US
+        nearAddresses:
+        - number: '606'
+          street: John Adams Street
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Oregon City Public Library
+          categories: null
+          addresses:
+          - freeform: 606 John Adams St
+            locality: Oregon City
+            postcode: '97045'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Notyoureyesss
+          categories: null
+          addresses:
+          - freeform: 606 John Adams St
+            locality: Oregon City
+            postcode: 97045-2348
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Carnegie Park
+          categories: null
+          addresses:
+          - freeform: 606 John Adams St
+            locality: Oregon City
+            postcode: '97045'
+            region: US-OR
+            country: US
+          distM: 14.9
+          inside: false
+        rejectionReassignmentLobe:
+        - Current 50ae14cc contains exact 606 John Adams St + Oregon City Public Library place, but 1270m2/49.6x47.5m merges
+          original 367m2 with later expansion; original lobe not unambiguously delineated, NRHP point 89.5m W
+        - Ermatinger/Stevens-Crawford named houses rejected
+        evidence:
+          summary: Georgian Revival Carnegie library 58x68ft brick pilasters pedimented portico window bands (embedded photos;
+            Photos PDF not digitized)
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000180.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000180.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/14000180
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/14000180-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/14000180-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/clackamas/models-by-gers/50ae14cc-ad15-4672-8623-f7401cf11628.gltf
+          bytes: 46965
+          sha256: 8a82d75c83acd2e96066fbc40353b08c20fca591f12a281705bbc5a8ed877e65
+          iterations: 2
+          eaveHeightM: 5.8
+          totalHeightM: 7.6
+          script: conflation/oregon-clackamas-lane-yamhill/14000180.py
+          review: conflation/oregon-clackamas-lane-yamhill/14000180-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/14000180-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/14000180-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3.5
+            footprintFit: 2
+          gaps:
+          - HELD footprint-fit 2/5 expansion merged, lobe identity unestablished
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  9dbc7ffe-ae15-4083-a1de-d1923335ea17:
+    gersId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
+    nrhpRefs: &id010
+    - '93001502'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint 9dbc7ffe 1390m2/63.5m long vs 86.5x75ft building (603m2) merges adjacent mass; exact
+      address inside but historic lobe ambiguous, footprint-fit 2/5, held pending split/rematch.
+    heldRefs: *id010
+    staleHeldReason: null
+    county: Clackamas
+    countySlug: clackamas
+    alsoInCounties: []
+    modelFile: models-by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17.gltf
+    modelPath: models/oregon/clackamas/models-by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17.gltf
+    bytes: 28204
+    sha256: 379f8c709409434014073d56cd0e908633c9cec8b395af482bc9d0fc9d14f15c
+    web: []
+    metadata:
+      gersId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
+      nrhp:
+        ref: '93001502'
+        point:
+        - -122.26019923999996
+        - 45.39591453200006
+        polygon: null
+        name: Smith, R. S., Motor Company Building
+        resourceType: building
+        address: 39150 Pioneer Blvd.
+        city: Sandy
+        county: Clackamas
+        state: OREGON
+        certDate: 1994-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '93001502'
+        name: Smith, R. S., Motor Company Building
+        nrhpRef: '93001502'
+        buildingId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
+        eaveHeightM: 5.0
+        totalHeightM: 6.2
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 5.4
+        city: Sandy
+        county: Clackamas
+        address: 39150 Pioneer Blvd.
+        confidence: medium
+        provisional: false
+        lon: -122.2606526
+        lat: 45.3960725
+        heightSource: overture-height
+        path: models/oregon/by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17/model.gltf
+        bytes: 146202
+        triangles: 972
+        nrhpRefs:
+        - '93001502'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/93001502.py
+          review: pipeline/manual-review/93001502-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
+        nrhpRef: '93001502'
+        matchScore: 78.3
+        runnerUpScore: 16.6
+        evidence: 1st Smith Motor 86.5x75ft Mission curvilinear parapet west half + flat canopy gas bay east, 16ft ceilings,
+          scored concrete; photo north/side
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w329230151@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/93001502
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
+          cache: conflation/oregon/cache/93001502-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
+          cache: conflation/oregon/cache/93001502-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/93001502
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
+          secondary buildings not in matched footprint noted in evidence where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/93001502-render1.png
+        - pipeline/manual-review/93001502-render2.png
+        - pipeline/manual-review/93001502-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point 4.8 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 78.3
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/93001502.py
+        review: pipeline/manual-review/93001502-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/93001502-render1.png
+        - pipeline/manual-review/93001502-render2.png
+        - pipeline/manual-review/93001502-render3.png
+        eaveHeightM: 5.0
+        totalHeightM: 6.2
+        bytes: 146202
+        triangles: 972
+        held: true
+        heldReason: HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
+          cache: conflation/oregon/cache/93001502-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
+          cache: conflation/oregon/cache/93001502-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/93001502
+        evidence: 1st Smith Motor 86.5x75ft Mission curvilinear parapet west half + flat canopy gas bay east, 16ft ceilings,
+          scored concrete; photo north/side
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
+          secondary buildings not in matched footprint noted in evidence where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+      nrhpRefs:
+      - '93001502'
+      held: true
+      heldReason: HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/93001502-candidates.png
+        chosenGers: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
+        previousGers: 9dbc7ffe-ae15-4083-a1de-d1923335ea17
+        distanceM: 4.8
+        areaM2: 1390.5
+        widthM: 63.5
+        depthM: 27.6
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w329230151@1
+          update_time: '2015-02-20T01:02:28.000Z'
+        nearAddresses:
+        - number: '40000'
+          street: Pioneer Boulevard
+          distM: 0.0
+          inside: true
+        - number: '39150'
+          street: Pioneer Boulevard
+          distM: 0.0
+          inside: true
+        - number: '39100'
+          street: Pioneer Boulevard
+          distM: 0.0
+          inside: true
+        - number: '39080'
+          street: Pioneer Boulevard
+          distM: 0.0
+          inside: true
+        - number: '39090'
+          street: Pioneer Boulevard
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: A Place 4 Your Face
+          categories: null
+          addresses:
+          - freeform: 39070 Pioneer Blvd
+            locality: Sandy
+            postcode: 97055-8012
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Sandy Main Street
+          categories: null
+          addresses:
+          - freeform: 39084 Proctor Blvd
+            locality: Sandy
+            postcode: 97055-8064
+            region: US-OR
+            country: US
+          distM: 1.5
+          inside: false
+        - name: Gateway Pub
+          categories: null
+          addresses:
+          - freeform: 39100 Pioneer Blvd
+            locality: Sandy
+            postcode: '97055'
+            region: US-OR
+            country: US
+          distM: 2.0
+          inside: false
+        - name: Imagine Anything Art
+          categories: null
+          addresses:
+          - freeform: 39090-A Pioneer Blvd
+            locality: Sandy
+            postcode: '97055'
+            region: US-OR
+            country: US
+          distM: 3.9
+          inside: false
+        - name: BDK's Boardshop
+          categories: null
+          addresses:
+          - freeform: 39090 Pioneer Blvd Ste A
+            locality: Sandy
+            postcode: '97055'
+            region: US-OR
+            country: US
+          distM: 4.0
+          inside: false
+        rejectionReassignmentLobe:
+        - Current 9dbc7ffe contains 39150 Pioneer Blvd but 1390m2/63.5x27.6m vs 603m2 building; E/W lobes both plausible size,
+          historic lobe identity unestablished
+        - Ace Hardware e90a6a34 rejected named other
+        evidence:
+          summary: Smith Motor 86.5x75ft Mission curvilinear parapet W half flat canopy gas bay E scored concrete
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/93001502
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/93001502-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/93001502-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/clackamas/models-by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17.gltf
+          bytes: 28204
+          sha256: 379f8c709409434014073d56cd0e908633c9cec8b395af482bc9d0fc9d14f15c
+          iterations: 2
+          eaveHeightM: 5.0
+          totalHeightM: 6.2
+          script: conflation/oregon-clackamas-lane-yamhill/93001502.py
+          review: conflation/oregon-clackamas-lane-yamhill/93001502-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/93001502-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/93001502-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3
+            footprintFit: 2
+          gaps:
+          - HELD footprint-fit 2/5 merged adjacent mass, lobe ambiguous
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+overtureLatest: 2026-12-16.0
+pipelineChurnOregonCly20261228:
+  date: '2026-12-28'
+  refs:
+  - '82003722'
+  - '90000832'
+  - '75001580'
+  - '93000456'
+  - '74001675'
+  - '14000180'
+  - '93001502'
+  expansionM: 1000
+  phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json

@@ -4,10 +4,10 @@ county: Yamhill
 countySlug: yamhill
 counts:
   entries: 50
-  finished: 36
-  held: 14
+  finished: 38
+  held: 12
   queued: 0
-  publishableRefs: 36
+  publishableRefs: 38
 models:
   01face28-dca6-496e-b3e4-c3179b336640:
     gersId: 01face28-dca6-496e-b3e4-c3179b336640
@@ -570,170 +570,6 @@ models:
         tranche: 29
         fix: bay glass slab split per story, azimuth to front
         render: pipeline/manual-review/87000405-render3.png
-  0b42a8e1-3b40-4bc7-b1d1-de35cb680296:
-    gersId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
-    nrhpRefs:
-    - '87000344'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch
-    heldRefs:
-    - '87000344'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296.gltf
-    bytes: 62120
-    sha256: 0007a48682a683ff8a5b156eca78e9812f0e48c4f68009e826a5370223f9c40e
-    web: []
-    metadata:
-      gersId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
-      nrhp:
-        ref: '87000344'
-        point:
-        - -123.08030729299998
-        - 45.22059796500008
-        polygon: null
-        name: Diehl--Seitters House
-        resourceType: building
-        address: 527 Church St.
-        city: Dayton
-        county: Yamhill
-        state: OREGON
-        certDate: 1987-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '87000344'
-        name: Diehl--Seitters House
-        nrhpRef: '87000344'
-        buildingId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
-        eaveHeightM: 3.4
-        totalHeightM: 5.8
-        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
-        city: Dayton
-        county: Yamhill
-        address: 527 Church St.
-        confidence: medium
-        provisional: false
-        lon: -123.081011
-        lat: 45.220711
-        heightSource: overture-height
-        path: models/oregon/by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296/model.gltf
-        bytes: 62120
-        triangles: 388
-        nrhpRefs:
-        - '87000344'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/87000344.py
-          review: pipeline/manual-review/87000344-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
-        nrhpRef: '87000344'
-        matchScore: 64.2
-        runnerUpScore: 38.5
-        evidence:
-        - 'Sec7: 1st Classic Revival clapboard 28x54ft, medium gable eave to SE street, rear shed wing, small front porch
-          lattice; photo white gable house porch'
-        - Queue footprint 204m2 height 4.679654598236084 score 64.2 front azimuth ~144
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w824038277@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000344
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
-          cache: conflation/oregon/cache/87000344-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
-          cache: conflation/oregon/cache/87000344-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000344
-        gaps:
-        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
-          palette from nomination material/photo tone where B/W
-        - 'HELD: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000344-render1.png
-        - pipeline/manual-review/87000344-render2.png
-        - pipeline/manual-review/87000344-render3.png
-        footprintMismatch: footprint-oversize
-        matchEvidence:
-        - NRHP point 45.0 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 64.2
-        confidence: medium
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/87000344.py
-        review: pipeline/manual-review/87000344-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000344-render1.png
-        - pipeline/manual-review/87000344-render2.png
-        - pipeline/manual-review/87000344-render3.png
-        eaveHeightM: 3.4
-        totalHeightM: 5.8
-        bytes: 62120
-        triangles: 388
-        held: true
-        heldReason: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs
-          rematch
-        footprintMismatch: footprint-oversize
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
-          cache: conflation/oregon/cache/87000344-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
-          cache: conflation/oregon/cache/87000344-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000344
-        evidence:
-        - 'Sec7: 1st Classic Revival clapboard 28x54ft, medium gable eave to SE street, rear shed wing, small front porch
-          lattice; photo white gable house porch'
-        - Queue footprint 204m2 height 4.679654598236084 score 64.2 front azimuth ~144
-        gaps:
-        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
-          palette from nomination material/photo tone where B/W
-        - 'HELD: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-      nrhpRefs:
-      - '87000344'
-      held: true
-      heldReason: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs
-        rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 22)
-        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos for 11000295/100002647/14000961/15000052;
-          substitute SHPO description, no nomination photo, for 100006186) and render2, fixed largest discrepancy in the bespoke
-          script, regenerated, rendered render3. No procedural/generator model.
-        finding: held confirmed (204m2 vs 28x54ft=140m2, length oversize); lattice front porch and boxed-eave cornice per
-          Sec7 added; held flag retained
-        verdict: held
-        render: pipeline/manual-review/87000344-render3.png
-        iterations: 3
   2639b595-d41a-4b7d-b9eb-62b7b8451d71:
     gersId: 2639b595-d41a-4b7d-b9eb-62b7b8451d71
     nrhpRefs:
@@ -1678,170 +1514,6 @@ models:
         verdict: publishable
         demotedFromPublishable: false
         heldReason: null
-  3ef20b2f-8587-4cc9-92bf-8af0423e0048:
-    gersId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
-    nrhpRefs:
-    - '83002180'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 243m2 bbox17x16m vs Sec7 ground plan c.36x40ft (134m2) excl. veranda; merges adjacent volume, needs
-      rematch
-    heldRefs:
-    - '83002180'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
-    bytes: 113267
-    sha256: 05735a311017d5cf5c5c6dce4504efa3e3720770706cfb240509bb73b70d7cd3
-    web: []
-    metadata:
-      gersId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
-      nrhp:
-        ref: '83002180'
-        point:
-        - -123.19401558099997
-        - 45.21127983200006
-        polygon: null
-        name: Fenton, Frank W., House
-        resourceType: building
-        address: 434 N. Evans St.
-        city: McMinnville
-        county: Yamhill
-        state: OREGON
-        certDate: 1983-09-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '83002180'
-        name: Fenton, Frank W., House
-        nrhpRef: '83002180'
-        buildingId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
-        eaveHeightM: 7.0
-        totalHeightM: 10.0
-        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
-        city: McMinnville
-        county: Yamhill
-        address: 434 N. Evans St.
-        confidence: low
-        provisional: true
-        lon: -123.1941519
-        lat: 45.21123
-        heightSource: overture-height
-        path: models/oregon/by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048/model.gltf
-        bytes: 113267
-        triangles: 749
-        nrhpRefs:
-        - '83002180'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/83002180.py
-          review: pipeline/manual-review/83002180-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
-        nrhpRef: '83002180'
-        matchScore: 34.2
-        runnerUpScore: 28.8
-        evidence:
-        - 2.5st balloon frame 36x40ft, low hip broad eaves brackets, 2 brick chimneys, front gable dormers, oriel+polygonal
-          bay, veranda; photo hip roof porch
-        - Queue footprint 243m2 height 6.055202484130859 floors None score 34.2 front edge 7
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w243009646@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
-          cache: conflation/oregon/cache/83002180-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
-          cache: conflation/oregon/cache/83002180-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        iterations: 3
-        renders:
-        - pipeline/manual-review/83002180-render1.png
-        - pipeline/manual-review/83002180-render2.png
-        - pipeline/manual-review/83002180-render3.png
-        footprintMismatch: footprint-mismatch
-        matchEvidence:
-        - NRHP point 2.4 m from footprint
-        queueScore: 34.2
-        confidence: low
-        independentReview: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3,
-          1-story polygonal bay to south edge6, oriel to north edge0, azimuth to west front
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/83002180.py
-        review: pipeline/manual-review/83002180-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/83002180-render1.png
-        - pipeline/manual-review/83002180-render2.png
-        - pipeline/manual-review/83002180-render3.png
-        eaveHeightM: 7.0
-        totalHeightM: 10.0
-        bytes: 113267
-        triangles: 749
-        held: true
-        heldReason: Footprint 243m2 bbox17x16m vs Sec7 ground plan c.36x40ft (134m2) excl. veranda; merges adjacent volume,
-          needs rematch
-        footprintMismatch: footprint-mismatch
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
-          cache: conflation/oregon/cache/83002180-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
-          cache: conflation/oregon/cache/83002180-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
-        evidence:
-        - 2.5st balloon frame 36x40ft, low hip broad eaves brackets, 2 brick chimneys, front gable dormers, oriel+polygonal
-          bay, veranda; photo hip roof porch
-        - Queue footprint 243m2 height 6.055202484130859 floors None score 34.2 front edge 7
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3,
-          1-story polygonal bay to south edge6, oriel to north edge0, azimuth to west front
-      nrhpRefs:
-      - '83002180'
-      held: true
-      heldReason: Footprint 243m2 bbox17x16m vs Sec7 ground plan c.36x40ft (134m2) excl. veranda; merges adjacent volume,
-        needs rematch
-      independentReview:
-        reviewer: separate agent (did not sculpt)
-        tranche: 29
-        fix: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3, 1-story polygonal
-          bay to south edge6, oriel to north edge0, azimuth to west front
-        render: pipeline/manual-review/83002180-render3.png
   47bf519a-f211-47bd-a856-e1b3635a7f08:
     gersId: 47bf519a-f211-47bd-a856-e1b3635a7f08
     nrhpRefs:
@@ -3972,194 +3644,6 @@ models:
       - '84000493'
       held: false
       heldReason: null
-  79b05433-276b-4368-ad6e-26e171b818c2:
-    gersId: 79b05433-276b-4368-ad6e-26e171b818c2
-    nrhpRefs:
-    - '87000334'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 316m2/24x25m vs house+garage 64x30ft (178m2 max); polygon merges porch/garage/adjacent mass
-      or is wrong, needs rematch/split
-    heldRefs:
-    - '87000334'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/79b05433-276b-4368-ad6e-26e171b818c2.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/79b05433-276b-4368-ad6e-26e171b818c2.gltf
-    bytes: 87438
-    sha256: 05179bd5deaac9155be9a60c91f79c6fd3da5a7069806537237c8e189fac4a17
-    web: []
-    metadata:
-      gersId: 79b05433-276b-4368-ad6e-26e171b818c2
-      nrhp:
-        ref: '87000334'
-        point:
-        - -123.07967107899998
-        - 45.221048489000054
-        polygon: null
-        name: Carter-Goodrich House
-        resourceType: building
-        address: 521 Church St.
-        city: Dayton
-        county: Yamhill
-        state: OREGON
-        certDate: 1987-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '87000334'
-        name: Carter-Goodrich House
-        nrhpRef: '87000334'
-        buildingId: 79b05433-276b-4368-ad6e-26e171b818c2
-        eaveHeightM: 3.6
-        totalHeightM: 6.8
-        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 4.467629909515381
-        city: Dayton
-        county: Yamhill
-        address: 521 Church St.
-        confidence: medium
-        provisional: false
-        lon: -123.079912
-        lat: 45.221101
-        heightSource: overture-height
-        path: models/oregon/by-gers/79b05433-276b-4368-ad6e-26e171b818c2/model.gltf
-        bytes: 87438
-        triangles: 564
-        nrhpRefs:
-        - '87000334'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/87000334.py
-          review: pipeline/manual-review/87000334-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 79b05433-276b-4368-ad6e-26e171b818c2
-        nrhpRef: '87000334'
-        matchScore: 77.8
-        runnerUpScore: 29.7
-        evidence: 1st+attic Bungalow rectangular shiplap, gable roof brackets wide eaves shed dormers, 1/1 sash grouped, leaded
-          front window, wraparound porch fluted metal columns, rear garage addition, house+garage 64x30ft; photo front + site
-          plan
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w824038450@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000334
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
-          cache: conflation/oregon/cache/87000334-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
-          cache: conflation/oregon/cache/87000334-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000334
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000334-render1.png
-        - pipeline/manual-review/87000334-render2.png
-        - pipeline/manual-review/87000334-render3.png
-        footprintMismatch: footprint-oversize-merged
-        matchEvidence:
-        - NRHP point 6.4 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 77.8
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'HELD confirmed: 316m2/24x25m footprint vs house+garage 64x30ft (178m2 max) in Section 7, and the render
-            is an elongated merged mass unlike the compact bungalow photo. Shed dormers modelled as the plural in the text;
-            still held for rematch/split.'
-          verdict: held
-          render: pipeline/manual-review/87000334-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/87000334.py
-        review: pipeline/manual-review/87000334-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000334-render1.png
-        - pipeline/manual-review/87000334-render2.png
-        - pipeline/manual-review/87000334-render3.png
-        eaveHeightM: 3.6
-        totalHeightM: 6.8
-        bytes: 87438
-        triangles: 564
-        held: true
-        heldReason: HELD footprint 316m2/24x25m vs house+garage 64x30ft (178m2 max); polygon merges porch/garage/adjacent
-          mass or is wrong, needs rematch/split
-        footprintMismatch: footprint-oversize-merged
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
-          cache: conflation/oregon/cache/87000334-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
-          cache: conflation/oregon/cache/87000334-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000334
-        evidence: 1st+attic Bungalow rectangular shiplap, gable roof brackets wide eaves shed dormers, 1/1 sash grouped, leaded
-          front window, wraparound porch fluted metal columns, rear garage addition, house+garage 64x30ft; photo front + site
-          plan
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'HELD confirmed: 316m2/24x25m footprint vs house+garage 64x30ft (178m2 max) in Section 7, and the render
-            is an elongated merged mass unlike the compact bungalow photo. Shed dormers modelled as the plural in the text;
-            still held for rematch/split.'
-          verdict: held
-          render: pipeline/manual-review/87000334-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '87000334'
-      held: true
-      heldReason: HELD footprint 316m2/24x25m vs house+garage 64x30ft (178m2 max); polygon merges porch/garage/adjacent mass
-        or is wrong, needs rematch/split
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-          model.'
-        finding: 'HELD confirmed: 316m2/24x25m footprint vs house+garage 64x30ft (178m2 max) in Section 7, and the render
-          is an elongated merged mass unlike the compact bungalow photo. Shed dormers modelled as the plural in the text;
-          still held for rematch/split.'
-        verdict: held
-        render: pipeline/manual-review/87000334-render3.png
-        iterations: 3
   7e9a8eb1-7304-47a5-81cc-876b138fe7c3:
     gersId: 7e9a8eb1-7304-47a5-81cc-876b138fe7c3
     nrhpRefs:
@@ -4688,173 +4172,6 @@ models:
       heldReason: 'footprint-merged-or-wrong: 270m2/18.6x28.6m vs main volume 36x30ft (~100m2) plus ell/porches'
       independentReview: twin polygonal bays narrowed, chimney total corrected, azimuth to north facade; held confirmed (270m2
         vs 36x30ft main volume)
-  9c27efbc-2ff9-427e-8c2d-5f0d40835cb3:
-    gersId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
-    nrhpRefs:
-    - '87000408'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
-      rematch
-    heldRefs:
-    - '87000408'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3.gltf
-    bytes: 92344
-    sha256: 1b55410f733bfec0f7e625a0198ec00909a7c42717529118809bd929d9b12f6c
-    web: []
-    metadata:
-      gersId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
-      nrhp:
-        ref: '87000408'
-        point:
-        - -123.07304891299998
-        - 45.221863057000064
-        polygon: null
-        name: Stuart, Dr., House
-        resourceType: building
-        address: 103 Ferry St.
-        city: Dayton
-        county: Yamhill
-        state: OREGON
-        certDate: 1987-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '87000408'
-        name: Stuart, Dr., House
-        nrhpRef: '87000408'
-        buildingId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
-        eaveHeightM: 6.0
-        totalHeightM: 8.6
-        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
-        city: Dayton
-        county: Yamhill
-        address: 103 Ferry St.
-        confidence: medium
-        provisional: false
-        lon: -123.0731612
-        lat: 45.2216848
-        heightSource: overture-height
-        path: models/oregon/by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3/model.gltf
-        bytes: 92344
-        triangles: 604
-        nrhpRefs:
-        - '87000408'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/87000408.py
-          review: pipeline/manual-review/87000408-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
-        nrhpRef: '87000408'
-        matchScore: 53.0
-        runnerUpScore: 45.6
-        evidence:
-        - L-plan 2st shiplap, gable roof boxed eaves, 1/1 sash, shed-roof front porch chamfered posts, 25x34ft; photo gable
-          front
-        - Queue footprint 179m2 height 5.110066890716553 floors None score 53.0 front edge 2 (E)
-        sources:
-        - Microsoft ML Buildings
-        osmRecordIds: []
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000408
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
-          cache: conflation/oregon/cache/87000408-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
-          cache: conflation/oregon/cache/87000408-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000408
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
-          rematch'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000408-render1.png
-        - pipeline/manual-review/87000408-render2.png
-        - pipeline/manual-review/87000408-render3.png
-        footprintMismatch: footprint-mismatch
-        matchEvidence:
-        - NRHP point 11.5 m from footprint
-        - exact address 6.0 m from footprint
-        queueScore: 53.0
-        confidence: medium
-        independentReview: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/87000408.py
-        review: pipeline/manual-review/87000408-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000408-render1.png
-        - pipeline/manual-review/87000408-render2.png
-        - pipeline/manual-review/87000408-render3.png
-        eaveHeightM: 6.0
-        totalHeightM: 8.6
-        bytes: 92344
-        triangles: 604
-        held: true
-        heldReason: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
-          rematch
-        footprintMismatch: footprint-mismatch
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
-          cache: conflation/oregon/cache/87000408-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
-          cache: conflation/oregon/cache/87000408-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000408
-        evidence:
-        - L-plan 2st shiplap, gable roof boxed eaves, 1/1 sash, shed-roof front porch chamfered posts, 25x34ft; photo gable
-          front
-        - Queue footprint 179m2 height 5.110066890716553 floors None score 53.0 front edge 2 (E)
-        gaps:
-        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
-        - Render iteration in REVIEW
-        - Colours inferred where nomination photos are B&W
-        - 'HELD: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
-          rematch'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front
-      nrhpRefs:
-      - '87000408'
-      held: true
-      heldReason: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
-        rematch
-      independentReview:
-        reviewer: separate agent (did not sculpt)
-        tranche: 25
-        fix: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front
-        demotedByReviewer: false
-        render3: pipeline/manual-review/87000408-render3.png
-        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/87000408-Text.pdf), nomination photos viewed
-          (87000408-Photos.pdf), render2 compared, render3 saved
   9e496f42-3f81-4ad6-a475-9f50c9360fcf:
     gersId: 9e496f42-3f81-4ad6-a475-9f50c9360fcf
     nrhpRefs:
@@ -5370,188 +4687,6 @@ models:
       - '99000355'
       held: false
       heldReason: null
-  afeaa9cc-799f-4de0-9c18-d487d44d3f68:
-    gersId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
-    nrhpRefs:
-    - '87000333'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass,
-      needs rematch
-    heldRefs:
-    - '87000333'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68.gltf
-    bytes: 60410
-    sha256: 61c836a5e958ff2d9f312e53480fe57195d1036cf30ac60dbe434b29d794254d
-    web: []
-    metadata:
-      gersId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
-      nrhp:
-        ref: '87000333'
-        point:
-        - -123.07355631099995
-        - 45.22024244700003
-        polygon: null
-        name: Cain House
-        resourceType: building
-        address: 208 Alder St.
-        city: Dayton
-        county: Yamhill
-        state: OREGON
-        certDate: 1987-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '87000333'
-        name: Cain House
-        nrhpRef: '87000333'
-        buildingId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
-        eaveHeightM: 3.4
-        totalHeightM: 5.6
-        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
-        city: Dayton
-        county: Yamhill
-        address: 208 Alder St.
-        confidence: medium
-        provisional: false
-        lon: -123.0739913
-        lat: 45.2201952
-        heightSource: overture-height
-        path: models/oregon/by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68/model.gltf
-        bytes: 60410
-        triangles: 382
-        nrhpRefs:
-        - '87000333'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/87000333.py
-          review: pipeline/manual-review/87000333-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
-        nrhpRef: '87000333'
-        matchScore: 70.8
-        runnerUpScore: 53.4
-        evidence:
-        - 'Sec7: T-plan 1st 26x32ft, tongue-groove siding, gable wood shingles boxed eaves, hip-roof front porch 4 turned
-          posts, 3 bays; photo small cottage porch'
-        - Queue footprint 207m2 height 4.70179557800293 score 70.8 front edge 1 (az 318)
-        sources:
-        - Microsoft ML Buildings
-        osmRecordIds: []
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000333
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
-          cache: conflation/oregon/cache/87000333-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
-          cache: conflation/oregon/cache/87000333-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000333
-        gaps:
-        - Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs
-          rematch; modelled on footprint as held packet, excluded from publishable
-        - Render iteration in REVIEW
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000333-render1.png
-        - pipeline/manual-review/87000333-render2.png
-        - pipeline/manual-review/87000333-render3.png
-        footprintMismatch: footprint-oversize
-        matchEvidence:
-        - NRHP point 26.4 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 70.8
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
-            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
-            model.
-          finding: 'held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front
-            porch elevation, porch widened'
-          verdict: held
-          render: pipeline/manual-review/87000333-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/87000333.py
-        review: pipeline/manual-review/87000333-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000333-render1.png
-        - pipeline/manual-review/87000333-render2.png
-        - pipeline/manual-review/87000333-render3.png
-        eaveHeightM: 3.4
-        totalHeightM: 5.6
-        bytes: 60410
-        triangles: 382
-        held: true
-        heldReason: Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent
-          mass, needs rematch
-        footprintMismatch: footprint-oversize
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
-          cache: conflation/oregon/cache/87000333-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
-          cache: conflation/oregon/cache/87000333-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000333
-        evidence:
-        - 'Sec7: T-plan 1st 26x32ft, tongue-groove siding, gable wood shingles boxed eaves, hip-roof front porch 4 turned
-          posts, 3 bays; photo small cottage porch'
-        - Queue footprint 207m2 height 4.70179557800293 score 70.8 front edge 1 (az 318)
-        gaps:
-        - Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs
-          rematch; modelled on footprint as held packet, excluded from publishable
-        - Render iteration in REVIEW
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
-            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
-            model.
-          finding: 'held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front
-            porch elevation, porch widened'
-          verdict: held
-          render: pipeline/manual-review/87000333-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '87000333'
-      held: true
-      heldReason: Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass,
-        needs rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 21)
-        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
-          bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator model.
-        finding: 'held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front
-          porch elevation, porch widened'
-        verdict: held
-        render: pipeline/manual-review/87000333-render3.png
-        iterations: 3
   b2a90fa6-d5ed-4e12-bde8-23bd93b17234:
     gersId: b2a90fa6-d5ed-4e12-bde8-23bd93b17234
     nrhpRefs:
@@ -5755,198 +4890,6 @@ models:
         verdict: publishable
         render: pipeline/manual-review/94001022-render3.png
         iterations: 3
-  b8b16bb9-26c6-4c09-9528-859d21f71ba2:
-    gersId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
-    nrhpRefs:
-    - '87000335'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2) building;
-      needs split/rematch
-    heldRefs:
-    - '87000335'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2.gltf
-    bytes: 451588
-    sha256: 0fc0f658d6aaabb1ad9771d3f88c24482e7cc9f1455e6a58e2ce230d611ffdf6
-    web: []
-    metadata:
-      gersId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
-      nrhp:
-        ref: '87000402'
-        point:
-        - -123.07572167699999
-        - 45.22033104800005
-        polygon: null
-        name: Oregon Mutual Merchant Fire Insurance Association Office
-        resourceType: building
-        address: 308 Ferry St.
-        city: Dayton
-        county: Yamhill
-        state: OREGON
-        certDate: 1987-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '87000335'
-        name: Commercial Club--Stuckey, S. C., Building
-        nrhpRef: '87000335'
-        buildingId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
-        eaveHeightM: 7.6
-        totalHeightM: 8.4
-        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 6.647799491882324
-        city: Dayton
-        county: Yamhill
-        address: 308 Ferry St.
-        confidence: high
-        provisional: false
-        lon: -123.0757602
-        lat: 45.220399
-        heightSource: overture-height
-        path: models/oregon/by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2/model.gltf
-        bytes: 451588
-        triangles: 3098
-        nrhpRefs:
-        - '87000335'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/87000335.py
-          review: pipeline/manual-review/87000335-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
-        nrhpRef: '87000402'
-        matchScore: 100.0
-        runnerUpScore: 24.4
-        evidence: 2st brick Commercial Club-Stuckey 60x70ft common bond rowlock/soldier cornice title blocks 1911, stringcourse,
-          4-bay 2nd 1/1 sash transoms, 3-bay 1st two storefronts flanking central arched entry; photo front + plat map
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w824039437@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000335
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
-          cache: conflation/oregon/cache/87000335-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
-          cache: conflation/oregon/cache/87000335-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000335
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000335-render1.png
-        - pipeline/manual-review/87000335-render2.png
-        - pipeline/manual-review/87000335-render3.png
-        footprintMismatch: footprint-oversize-merged-dayton-block
-        matchEvidence:
-        - NRHP point 7.5 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 77.4
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm
-            set to the documented four-bay second storey and awning reduced; still held for split/rematch.'
-          verdict: held
-          render: pipeline/manual-review/87000335-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/87000335.py
-        review: pipeline/manual-review/87000335-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/87000335-render1.png
-        - pipeline/manual-review/87000335-render2.png
-        - pipeline/manual-review/87000335-render3.png
-        eaveHeightM: 7.6
-        totalHeightM: 8.4
-        bytes: 451588
-        triangles: 3098
-        held: true
-        heldReason: HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2)
-          building; needs split/rematch
-        footprintMismatch: footprint-oversize-merged-dayton-block
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
-          cache: conflation/oregon/cache/87000335-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
-          cache: conflation/oregon/cache/87000335-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000335
-        evidence: 2st brick Commercial Club-Stuckey 60x70ft common bond rowlock/soldier cornice title blocks 1911, stringcourse,
-          4-bay 2nd 1/1 sash transoms, 3-bay 1st two storefronts flanking central arched entry; photo front + plat map
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm
-            set to the documented four-bay second storey and awning reduced; still held for split/rematch.'
-          verdict: held
-          render: pipeline/manual-review/87000335-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '87000335'
-      held: true
-      heldReason: HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2) building;
-        needs split/rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-          model.'
-        finding: 'HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm
-          set to the documented four-bay second storey and awning reduced; still held for split/rematch.'
-        verdict: held
-        render: pipeline/manual-review/87000335-render3.png
-        iterations: 3
-      sharedFootprintRefs:
-      - ref: '87000402'
-        name: Oregon Mutual Merchant Fire Insurance Association Office
-        note: same merged GERS footprint; its earlier held model in this packet was superseded by 87000386 held model; needs
-          split/rematch
-      - ref: '87000335'
-        note: same merged GERS footprint, not modelled here
-      - ref: '87000363'
-        note: same merged GERS footprint, not modelled here
   c07e48de-3339-472d-a9c6-f8a4512d8a8e:
     gersId: c07e48de-3339-472d-a9c6-f8a4512d8a8e
     nrhpRefs:
@@ -8131,174 +7074,6 @@ models:
         render3: pipeline/manual-review/87000398-render3.png
         sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/87000398-Text.pdf), nomination photos viewed
           (conflation/oregon/cache/87000398-Photos.pdf), render2 compared, render3 saved
-  e9de7ae2-7cde-48f4-af5f-996bfaa2c59b:
-    gersId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
-    nrhpRefs:
-    - '100002598'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 387m2 vs 54x52ft barn (261m2); merges former outbuilding/breezeway mass, needs rematch
-    heldRefs:
-    - '100002598'
-    staleHeldReason: null
-    county: Yamhill
-    countySlug: yamhill
-    alsoInCounties: []
-    modelFile: models-by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b.gltf
-    modelPath: models/oregon/yamhill/models-by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b.gltf
-    bytes: 69308
-    sha256: 41383410fcb485ff8a499a6ce3627960cb0c167ed9e18d86d4a92cc73b64e4eb
-    web: []
-    metadata:
-      gersId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
-      nrhp:
-        ref: '100002598'
-        point:
-        - -123.17821699999996
-        - 45.29102800000004
-        polygon: null
-        name: Wennerberg, John B., Barn
-        resourceType: building
-        address: 501 S Park St.
-        city: Carlton
-        county: Yamhill
-        state: OREGON
-        certDate: 2018-06-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '100002598'
-        name: Wennerberg, John B., Barn
-        nrhpRef: '100002598'
-        buildingId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
-        eaveHeightM: 5.4
-        totalHeightM: 11.0
-        heightNote: Eave/total from nomination stories/dimensions + photos, checked vs Overture height 4.774007320404053;
-          see evidence
-        city: Carlton
-        county: Yamhill
-        address: 501 S Park St.
-        confidence: medium
-        provisional: false
-        lon: -123.1782533
-        lat: 45.2909945
-        heightSource: overture-height
-        path: models/oregon/by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b/model.gltf
-        bytes: 69308
-        triangles: 444
-        nrhpRefs:
-        - '100002598'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/100002598.py
-          review: pipeline/manual-review/100002598-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
-        nrhpRef: '100002598'
-        matchScore: 55.0
-        runnerUpScore: 28.2
-        evidence:
-        - 'Sec7+embedded photos: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower
-          fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level; photos red steep barn rusty
-          metal roof'
-        - Queue footprint 387m2 GERS e9de7ae2-7cde-48f4-af5f-996bfaa2c59b front az 181deg
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w824700928@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
-          it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
-          cache: conflation/oregon/cache/100002598-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
-          cache: conflation/oregon/cache/100002598-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
-        gaps:
-        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
-        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
-        - Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed
-        iterations: 3
-        renders:
-        - pipeline/manual-review/100002598-render1.png
-        - pipeline/manual-review/100002598-render2.png
-        - pipeline/manual-review/100002598-render3.png
-        footprintMismatch: footprint-oversize-merged
-        matchEvidence:
-        - NRHP point inside footprint
-        queueScore: 55.0
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 24)
-          reviewerSession: 1f668b62-ca1a-471b-bacd-fc69712a9683
-          sculptorSession: unknown/not in handoff
-          method: Re-read Section 7 nomination text, viewed nomination photos (embedded-photo exterior pages located in Text
-            PDF where separate Photos PDF absent/stub; substitute SHPO nomination for 100011838) and render2, fixed largest
-            discrepancy in the bespoke script, regenerated, rendered render3. No procedural/generator model, no photo textures.
-          finding: doors on long side vs end-opening Dutch barn; added gable-end sliding/hayloft door panels on front gable
-            reading, boxed eave band. Held merged outbuilding/breezeway confirmed
-          verdict: held
-          render: pipeline/manual-review/100002598-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/100002598.py
-        review: pipeline/manual-review/100002598-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/100002598-render1.png
-        - pipeline/manual-review/100002598-render2.png
-        - pipeline/manual-review/100002598-render3.png
-        eaveHeightM: 5.4
-        totalHeightM: 11.0
-        bytes: 69308
-        triangles: 444
-        held: true
-        heldReason: Footprint 387m2 vs 54x52ft barn (261m2); merges former outbuilding/breezeway mass, needs rematch
-        footprintMismatch: footprint-oversize-merged
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
-          cache: conflation/oregon/cache/100002598-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
-          cache: conflation/oregon/cache/100002598-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
-        evidence:
-        - 'Sec7+embedded photos: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower
-          fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level; photos red steep barn rusty
-          metal roof'
-        - Queue footprint 387m2 GERS e9de7ae2-7cde-48f4-af5f-996bfaa2c59b front az 181deg
-        gaps:
-        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
-        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
-        - Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
-          it; no generic generator, no photo textures
-      nrhpRefs:
-      - '100002598'
-      held: true
-      heldReason: Footprint 387m2 vs 54x52ft barn (261m2); merges former outbuilding/breezeway mass, needs rematch
   ec9c3723-8ded-4e92-a8bc-e42b5991381f:
     gersId: ec9c3723-8ded-4e92-a8bc-e42b5991381f
     nrhpRefs:
@@ -9186,3 +7961,1878 @@ models:
         tranche: 29
         fix: invented front gablet replaced by low shed dormer (I-plan photo), azimuth to recessed porch front
         render: pipeline/manual-review/87000385-render3.png
+  0b42a8e1-3b40-4bc7-b1d1-de35cb680296:
+    gersId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
+    nrhpRefs: &id001
+    - '87000344'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint 0b42a8e1 204m2 plain parallelogram ~24m long vs 28x54ft house (140m2) merges rear
+      structures with no delineated lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.
+    heldRefs: *id001
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296.gltf
+    bytes: 20676
+    sha256: 90c1a9cce0622b52563b12cccd12ccd95bf3bb39a79c1fe31498d443d3a806fe
+    web: []
+    metadata:
+      gersId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
+      nrhp:
+        ref: '87000344'
+        point:
+        - -123.08030729299998
+        - 45.22059796500008
+        polygon: null
+        name: Diehl--Seitters House
+        resourceType: building
+        address: 527 Church St.
+        city: Dayton
+        county: Yamhill
+        state: OREGON
+        certDate: 1987-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87000344'
+        name: Diehl--Seitters House
+        nrhpRef: '87000344'
+        buildingId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
+        eaveHeightM: 3.4
+        totalHeightM: 5.8
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Dayton
+        county: Yamhill
+        address: 527 Church St.
+        confidence: medium
+        provisional: false
+        lon: -123.081011
+        lat: 45.220711
+        heightSource: overture-height
+        path: models/oregon/by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296/model.gltf
+        bytes: 62120
+        triangles: 388
+        nrhpRefs:
+        - '87000344'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87000344.py
+          review: pipeline/manual-review/87000344-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
+        nrhpRef: '87000344'
+        matchScore: 64.2
+        runnerUpScore: 38.5
+        evidence:
+        - 'Sec7: 1st Classic Revival clapboard 28x54ft, medium gable eave to SE street, rear shed wing, small front porch
+          lattice; photo white gable house porch'
+        - Queue footprint 204m2 height 4.679654598236084 score 64.2 front azimuth ~144
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w824038277@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000344
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
+          cache: conflation/oregon/cache/87000344-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
+          cache: conflation/oregon/cache/87000344-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000344
+        gaps:
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
+          palette from nomination material/photo tone where B/W
+        - 'HELD: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000344-render1.png
+        - pipeline/manual-review/87000344-render2.png
+        - pipeline/manual-review/87000344-render3.png
+        footprintMismatch: footprint-oversize
+        matchEvidence:
+        - NRHP point 45.0 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 64.2
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87000344.py
+        review: pipeline/manual-review/87000344-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000344-render1.png
+        - pipeline/manual-review/87000344-render2.png
+        - pipeline/manual-review/87000344-render3.png
+        eaveHeightM: 3.4
+        totalHeightM: 5.8
+        bytes: 62120
+        triangles: 388
+        held: true
+        heldReason: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs
+          rematch
+        footprintMismatch: footprint-oversize
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
+          cache: conflation/oregon/cache/87000344-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
+          cache: conflation/oregon/cache/87000344-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000344
+        evidence:
+        - 'Sec7: 1st Classic Revival clapboard 28x54ft, medium gable eave to SE street, rear shed wing, small front porch
+          lattice; photo white gable house porch'
+        - Queue footprint 204m2 height 4.679654598236084 score 64.2 front azimuth ~144
+        gaps:
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
+          palette from nomination material/photo tone where B/W
+        - 'HELD: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+      nrhpRefs:
+      - '87000344'
+      held: true
+      heldReason: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs
+        rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 22)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos for 11000295/100002647/14000961/15000052;
+          substitute SHPO description, no nomination photo, for 100006186) and render2, fixed largest discrepancy in the bespoke
+          script, regenerated, rendered render3. No procedural/generator model.
+        finding: held confirmed (204m2 vs 28x54ft=140m2, length oversize); lattice front porch and boxed-eave cornice per
+          Sec7 added; held flag retained
+        verdict: held
+        render: pipeline/manual-review/87000344-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/87000344-candidates.png
+        chosenGers: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
+        previousGers: 0b42a8e1-3b40-4bc7-b1d1-de35cb680296
+        distanceM: 45.0
+        areaM2: 203.8
+        widthM: 21.0
+        depthM: 24.4
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w824038277@1
+          update_time: '2020-07-08T05:15:51.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.8830999732017517
+        nearAddresses:
+        - number: '527'
+          street: Church Street
+          distM: 0.0
+          inside: true
+        - number: '531'
+          street: Church Street
+          distM: 15.2
+          inside: false
+        - number: '533'
+          street: Church Street
+          distM: 19.7
+          inside: false
+        - number: '212'
+          street: Reeder Place
+          distM: 19.9
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe:
+        - Current 0b42a8e1 contains exact 527 Church St but plain parallelogram 204m2 length ~24m vs 16.5m house, rear structures
+          merged no articulation; NRHP point 45m E
+        - f7fff5a9 137m2 contains 531 Church rejected neighbour despite area fit
+        evidence:
+          summary: 1st Classic Revival clapboard 28x54ft medium gable rear shed wing small lattice porch
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/87000344
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000344-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000344-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/yamhill/models-by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296.gltf
+          bytes: 20676
+          sha256: 90c1a9cce0622b52563b12cccd12ccd95bf3bb39a79c1fe31498d443d3a806fe
+          iterations: 2
+          eaveHeightM: 3.4
+          totalHeightM: 5.8
+          script: conflation/oregon-clackamas-lane-yamhill/87000344.py
+          review: conflation/oregon-clackamas-lane-yamhill/87000344-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000344-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000344-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3.5
+            footprintFit: 2
+          gaps:
+          - HELD footprint-fit 2/5 length oversize merged rear
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  3ef20b2f-8587-4cc9-92bf-8af0423e0048:
+    gersId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+    nrhpRefs:
+    - '83002180'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
+    bytes: 35242
+    sha256: 7605c90a487ac3d6cbbd0b406f56d8cfde41fab0f5fc8946d098a3bd2d0dfb97
+    web:
+    - ref: '83002180'
+      name: Fenton, Frank W., House
+      city: McMinnville
+      county: Yamhill
+      address: 434 N. Evans St.
+      lon: -123.19414434178078
+      lat: 45.211229501538426
+      gers: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+      manual: true
+      assumptive: true
+      eave: 7.0
+      total: 10.0
+      bytes: 35242
+      path: models/oregon/yamhill/models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
+      iterations: 2
+      gaps: &id003
+      - Oversize vs ground plan labelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
+      matchEvidence: &id002
+      - Current 3ef20b2f contains exact 434 NE Evans St + Yamhill County places, point 2.4m; 243m2 vs 134m2+veranda/bays stepped
+        polygon articulates house mass
+      - Yamhill County Clerk 17e9e475 rejected named other
+      independentReview: false
+    metadata:
+      gersId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+      nrhp:
+        ref: '83002180'
+        point:
+        - -123.19401558099997
+        - 45.21127983200006
+        polygon: null
+        name: Fenton, Frank W., House
+        resourceType: building
+        address: 434 N. Evans St.
+        city: McMinnville
+        county: Yamhill
+        state: OREGON
+        certDate: 1983-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '83002180'
+        name: Fenton, Frank W., House
+        nrhpRef: '83002180'
+        buildingId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+        eaveHeightM: 7.0
+        totalHeightM: 10.0
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: McMinnville
+        county: Yamhill
+        address: 434 N. Evans St.
+        confidence: low
+        provisional: true
+        lon: -123.1941519
+        lat: 45.21123
+        heightSource: overture-height
+        path: models/oregon/by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048/model.gltf
+        bytes: 113267
+        triangles: 749
+        nrhpRefs:
+        - '83002180'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/83002180.py
+          review: pipeline/manual-review/83002180-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+        nrhpRef: '83002180'
+        matchScore: 34.2
+        runnerUpScore: 28.8
+        evidence:
+        - 2.5st balloon frame 36x40ft, low hip broad eaves brackets, 2 brick chimneys, front gable dormers, oriel+polygonal
+          bay, veranda; photo hip roof porch
+        - Queue footprint 243m2 height 6.055202484130859 floors None score 34.2 front edge 7
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w243009646@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
+          cache: conflation/oregon/cache/83002180-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
+          cache: conflation/oregon/cache/83002180-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/83002180-render1.png
+        - pipeline/manual-review/83002180-render2.png
+        - pipeline/manual-review/83002180-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - NRHP point 2.4 m from footprint
+        queueScore: 34.2
+        confidence: low
+        independentReview: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3,
+          1-story polygonal bay to south edge6, oriel to north edge0, azimuth to west front
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/83002180.py
+        review: pipeline/manual-review/83002180-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/83002180-render1.png
+        - pipeline/manual-review/83002180-render2.png
+        - pipeline/manual-review/83002180-render3.png
+        eaveHeightM: 7.0
+        totalHeightM: 10.0
+        bytes: 113267
+        triangles: 749
+        held: true
+        heldReason: Footprint 243m2 bbox17x16m vs Sec7 ground plan c.36x40ft (134m2) excl. veranda; merges adjacent volume,
+          needs rematch
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
+          cache: conflation/oregon/cache/83002180-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
+          cache: conflation/oregon/cache/83002180-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002180
+        evidence:
+        - 2.5st balloon frame 36x40ft, low hip broad eaves brackets, 2 brick chimneys, front gable dormers, oriel+polygonal
+          bay, veranda; photo hip roof porch
+        - Queue footprint 243m2 height 6.055202484130859 floors None score 34.2 front edge 7
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3,
+          1-story polygonal bay to south edge6, oriel to north edge0, azimuth to west front
+      nrhpRefs:
+      - '83002180'
+      held: true
+      heldReason: Footprint 243m2 bbox17x16m vs Sec7 ground plan c.36x40ft (134m2) excl. veranda; merges adjacent volume,
+        needs rematch
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3, 1-story polygonal
+          bay to south edge6, oriel to north edge0, azimuth to west front
+        render: pipeline/manual-review/83002180-render3.png
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/83002180-candidates.png
+        chosenGers: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+        previousGers: 3ef20b2f-8587-4cc9-92bf-8af0423e0048
+        distanceM: 2.4
+        areaM2: 243.4
+        widthM: 16.8
+        depthM: 15.9
+        name: Yamhill County Commissioners' Office
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w243009646@1
+          update_time: '2017-12-09T00:11:33.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9799000024795532
+        nearAddresses:
+        - number: '434'
+          street: Northeast Evans Street
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Yamhill County
+          categories: null
+          addresses:
+          - freeform: 500 NE Baker St
+            locality: McMinnville
+            postcode: '97128'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Cummins Goodman Fish Denley
+          categories: null
+          addresses:
+          - freeform: 434 NE Evans St
+            locality: McMinnville
+            postcode: 97128-4607
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Bishop Creek Services Inc
+          categories: null
+          addresses:
+          - freeform: 434 NE Evans St
+            locality: McMinnville
+            postcode: 97128-4607
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Yamhill County Emergency Management
+          categories: null
+          addresses:
+          - freeform: 535 NE 5th St
+            locality: McMinnville
+            postcode: 97128-4531
+            region: US-OR
+            country: US
+          distM: 22.0
+          inside: false
+        - name: Yamhill County Clerk
+          categories: null
+          addresses:
+          - freeform: 414 NE Evans St
+            locality: McMinnville
+            postcode: '97128'
+            region: US-OR
+            country: US
+          distM: 23.8
+          inside: false
+        rejectionReassignmentLobe: *id002
+        evidence:
+          summary: 2.5st balloon frame 36x40ft low hip brackets chimneys dormers oriel/polygonal bay veranda
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/83002180
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/83002180-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/83002180-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/yamhill/models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
+          bytes: 35242
+          sha256: 7605c90a487ac3d6cbbd0b406f56d8cfde41fab0f5fc8946d098a3bd2d0dfb97
+          iterations: 2
+          eaveHeightM: 7.0
+          totalHeightM: 10.0
+          script: conflation/oregon-clackamas-lane-yamhill/83002180.py
+          review: conflation/oregon-clackamas-lane-yamhill/83002180-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/83002180-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/83002180-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 3.5
+            materials: 3.5
+            footprintFit: 2.5
+          gaps: *id003
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  79b05433-276b-4368-ad6e-26e171b818c2:
+    gersId: 79b05433-276b-4368-ad6e-26e171b818c2
+    nrhpRefs: &id004
+    - '87000334'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint 79b05433 316m2/23.7x25.1m vs house+garage 64x30ft (178m2 max) merges porch/garage/adjacent
+      mass, historic lobe not delineated; footprint-fit 2/5, held pending split/rematch.
+    heldRefs: *id004
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/79b05433-276b-4368-ad6e-26e171b818c2.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/79b05433-276b-4368-ad6e-26e171b818c2.gltf
+    bytes: 21584
+    sha256: 85a508cf8a62dbfb0fb6308234c8d8b0e745f68b465a1a33c49b1b449050855a
+    web: []
+    metadata:
+      gersId: 79b05433-276b-4368-ad6e-26e171b818c2
+      nrhp:
+        ref: '87000334'
+        point:
+        - -123.07967107899998
+        - 45.221048489000054
+        polygon: null
+        name: Carter-Goodrich House
+        resourceType: building
+        address: 521 Church St.
+        city: Dayton
+        county: Yamhill
+        state: OREGON
+        certDate: 1987-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87000334'
+        name: Carter-Goodrich House
+        nrhpRef: '87000334'
+        buildingId: 79b05433-276b-4368-ad6e-26e171b818c2
+        eaveHeightM: 3.6
+        totalHeightM: 6.8
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 4.467629909515381
+        city: Dayton
+        county: Yamhill
+        address: 521 Church St.
+        confidence: medium
+        provisional: false
+        lon: -123.079912
+        lat: 45.221101
+        heightSource: overture-height
+        path: models/oregon/by-gers/79b05433-276b-4368-ad6e-26e171b818c2/model.gltf
+        bytes: 87438
+        triangles: 564
+        nrhpRefs:
+        - '87000334'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87000334.py
+          review: pipeline/manual-review/87000334-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 79b05433-276b-4368-ad6e-26e171b818c2
+        nrhpRef: '87000334'
+        matchScore: 77.8
+        runnerUpScore: 29.7
+        evidence: 1st+attic Bungalow rectangular shiplap, gable roof brackets wide eaves shed dormers, 1/1 sash grouped, leaded
+          front window, wraparound porch fluted metal columns, rear garage addition, house+garage 64x30ft; photo front + site
+          plan
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w824038450@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000334
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
+          cache: conflation/oregon/cache/87000334-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
+          cache: conflation/oregon/cache/87000334-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000334
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000334-render1.png
+        - pipeline/manual-review/87000334-render2.png
+        - pipeline/manual-review/87000334-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point 6.4 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.8
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'HELD confirmed: 316m2/24x25m footprint vs house+garage 64x30ft (178m2 max) in Section 7, and the render
+            is an elongated merged mass unlike the compact bungalow photo. Shed dormers modelled as the plural in the text;
+            still held for rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/87000334-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87000334.py
+        review: pipeline/manual-review/87000334-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000334-render1.png
+        - pipeline/manual-review/87000334-render2.png
+        - pipeline/manual-review/87000334-render3.png
+        eaveHeightM: 3.6
+        totalHeightM: 6.8
+        bytes: 87438
+        triangles: 564
+        held: true
+        heldReason: HELD footprint 316m2/24x25m vs house+garage 64x30ft (178m2 max); polygon merges porch/garage/adjacent
+          mass or is wrong, needs rematch/split
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
+          cache: conflation/oregon/cache/87000334-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
+          cache: conflation/oregon/cache/87000334-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000334
+        evidence: 1st+attic Bungalow rectangular shiplap, gable roof brackets wide eaves shed dormers, 1/1 sash grouped, leaded
+          front window, wraparound porch fluted metal columns, rear garage addition, house+garage 64x30ft; photo front + site
+          plan
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'HELD confirmed: 316m2/24x25m footprint vs house+garage 64x30ft (178m2 max) in Section 7, and the render
+            is an elongated merged mass unlike the compact bungalow photo. Shed dormers modelled as the plural in the text;
+            still held for rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/87000334-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '87000334'
+      held: true
+      heldReason: HELD footprint 316m2/24x25m vs house+garage 64x30ft (178m2 max); polygon merges porch/garage/adjacent mass
+        or is wrong, needs rematch/split
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+          model.'
+        finding: 'HELD confirmed: 316m2/24x25m footprint vs house+garage 64x30ft (178m2 max) in Section 7, and the render
+          is an elongated merged mass unlike the compact bungalow photo. Shed dormers modelled as the plural in the text;
+          still held for rematch/split.'
+        verdict: held
+        render: pipeline/manual-review/87000334-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/87000334-candidates.png
+        chosenGers: 79b05433-276b-4368-ad6e-26e171b818c2
+        previousGers: 79b05433-276b-4368-ad6e-26e171b818c2
+        distanceM: 6.4
+        areaM2: 315.9
+        widthM: 23.7
+        depthM: 25.1
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w824038450@1
+          update_time: '2020-07-08T05:17:36.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9448000192642212
+        nearAddresses:
+        - number: '521'
+          street: Church Street
+          distM: 0.8
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe:
+        - Current 79b05433 exact 521 Church St 0.8m point 6.4m, but 316m2 complex polygon vs 178m2 house+garage max, house
+          lobe not unambiguously delineated
+        - 874f5904 59.9m2 rejected too small/other
+        evidence:
+          summary: Bungalow shiplap gable brackets shed dormers grouped sash leaded window wrap porch rear garage house+garage
+            64x30ft
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000334.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000334.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/87000334
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000334-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000334-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/yamhill/models-by-gers/79b05433-276b-4368-ad6e-26e171b818c2.gltf
+          bytes: 21584
+          sha256: 85a508cf8a62dbfb0fb6308234c8d8b0e745f68b465a1a33c49b1b449050855a
+          iterations: 2
+          eaveHeightM: 3.6
+          totalHeightM: 6.8
+          script: conflation/oregon-clackamas-lane-yamhill/87000334.py
+          review: conflation/oregon-clackamas-lane-yamhill/87000334-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000334-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000334-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3
+            footprintFit: 2
+          gaps:
+          - HELD footprint-fit 2/5 merged porch/garage/adjacent
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  b8b16bb9-26c6-4c09-9528-859d21f71ba2:
+    gersId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
+    nrhpRefs: &id005
+    - '87000335'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint b8b16bb9 1675m2 merged Dayton block shared with neighbouring listings vs 60x70ft
+      building (390m2); modelled at text dims for judge but footprint-fit 1.5/5, held pending block split/rematch.
+    heldRefs: *id005
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2.gltf
+    bytes: 30018
+    sha256: 1de01b005af3787d0db4780844f9d2892c8d24011827cea9184e61eb6664b30b
+    web: []
+    metadata:
+      gersId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
+      nrhp:
+        ref: '87000402'
+        point:
+        - -123.07572167699999
+        - 45.22033104800005
+        polygon: null
+        name: Oregon Mutual Merchant Fire Insurance Association Office
+        resourceType: building
+        address: 308 Ferry St.
+        city: Dayton
+        county: Yamhill
+        state: OREGON
+        certDate: 1987-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87000335'
+        name: Commercial Club--Stuckey, S. C., Building
+        nrhpRef: '87000335'
+        buildingId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
+        eaveHeightM: 7.6
+        totalHeightM: 8.4
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 6.647799491882324
+        city: Dayton
+        county: Yamhill
+        address: 308 Ferry St.
+        confidence: high
+        provisional: false
+        lon: -123.0757602
+        lat: 45.220399
+        heightSource: overture-height
+        path: models/oregon/by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2/model.gltf
+        bytes: 451588
+        triangles: 3098
+        nrhpRefs:
+        - '87000335'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87000335.py
+          review: pipeline/manual-review/87000335-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b8b16bb9-26c6-4c09-9528-859d21f71ba2
+        nrhpRef: '87000402'
+        matchScore: 100.0
+        runnerUpScore: 24.4
+        evidence: 2st brick Commercial Club-Stuckey 60x70ft common bond rowlock/soldier cornice title blocks 1911, stringcourse,
+          4-bay 2nd 1/1 sash transoms, 3-bay 1st two storefronts flanking central arched entry; photo front + plat map
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w824039437@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000335
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
+          cache: conflation/oregon/cache/87000335-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
+          cache: conflation/oregon/cache/87000335-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000335
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000335-render1.png
+        - pipeline/manual-review/87000335-render2.png
+        - pipeline/manual-review/87000335-render3.png
+        footprintMismatch: footprint-oversize-merged-dayton-block
+        matchEvidence:
+        - NRHP point 7.5 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.4
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm
+            set to the documented four-bay second storey and awning reduced; still held for split/rematch.'
+          verdict: held
+          render: pipeline/manual-review/87000335-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87000335.py
+        review: pipeline/manual-review/87000335-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000335-render1.png
+        - pipeline/manual-review/87000335-render2.png
+        - pipeline/manual-review/87000335-render3.png
+        eaveHeightM: 7.6
+        totalHeightM: 8.4
+        bytes: 451588
+        triangles: 3098
+        held: true
+        heldReason: HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2)
+          building; needs split/rematch
+        footprintMismatch: footprint-oversize-merged-dayton-block
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
+          cache: conflation/oregon/cache/87000335-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
+          cache: conflation/oregon/cache/87000335-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000335
+        evidence: 2st brick Commercial Club-Stuckey 60x70ft common bond rowlock/soldier cornice title blocks 1911, stringcourse,
+          4-bay 2nd 1/1 sash transoms, 3-bay 1st two storefronts flanking central arched entry; photo front + plat map
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm
+            set to the documented four-bay second storey and awning reduced; still held for split/rematch.'
+          verdict: held
+          render: pipeline/manual-review/87000335-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '87000335'
+      held: true
+      heldReason: HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2) building;
+        needs split/rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+          model.'
+        finding: 'HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm
+          set to the documented four-bay second storey and awning reduced; still held for split/rematch.'
+        verdict: held
+        render: pipeline/manual-review/87000335-render3.png
+        iterations: 3
+      sharedFootprintRefs:
+      - ref: '87000402'
+        name: Oregon Mutual Merchant Fire Insurance Association Office
+        note: same merged GERS footprint; its earlier held model in this packet was superseded by 87000386 held model; needs
+          split/rematch
+      - ref: '87000335'
+        note: same merged GERS footprint, not modelled here
+      - ref: '87000363'
+        note: same merged GERS footprint, not modelled here
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/87000335-candidates.png
+        chosenGers: b8b16bb9-26c6-4c09-9528-859d21f71ba2
+        previousGers: b8b16bb9-26c6-4c09-9528-859d21f71ba2
+        distanceM: 0.0
+        areaM2: 1674.7
+        widthM: 64.2
+        depthM: 53.6
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w824039437@1
+          update_time: '2020-07-08T05:20:12.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9900000095367432
+        nearAddresses:
+        - number: '310'
+          street: Ferry Street
+          distM: 0.0
+          inside: true
+        - number: '308'
+          street: Ferry Street
+          distM: 0.0
+          inside: true
+        - number: '306'
+          street: Ferry Street
+          distM: 0.0
+          inside: true
+        - number: '304'
+          street: Ferry Street
+          distM: 0.0
+          inside: true
+        - number: '302'
+          street: Ferry Street
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: The Barlow Room
+          categories: null
+          addresses:
+          - freeform: 306 Ferry St
+            locality: Dayton
+            postcode: '97114'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Lupitas Tacos
+          categories: null
+          addresses:
+          - freeform: 312 Ferry St
+            locality: Dayton
+            postcode: '97114'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: lonestar BBQ
+          categories: null
+          addresses:
+          - freeform: 312 Ferry St
+            locality: Dayton
+            postcode: '97114'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Camino
+          categories: null
+          addresses:
+          - freeform: 312 Ferry St
+            locality: Dayton
+            postcode: '97114'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Mamma Italia Ristorante
+          categories: null
+          addresses:
+          - freeform: 306 Ferry St
+            locality: Dayton
+            postcode: '97114'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        rejectionReassignmentLobe:
+        - Current b8b16bb9 contains 306/308/310 Ferry St point inside but 1675m2/64x53m merged Dayton block shared neighbouring
+          listings vs 390m2 building, no delineated 60x70ft lobe
+        - Neighbouring Alder St polygons rejected other block buildings
+        evidence:
+          summary: 2st brick Commercial Club-Stuckey 60x70ft cornice stringcourse 4-bay upper sash 3-bay storefronts arched
+            entry
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/87000335
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000335-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000335-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/yamhill/models-by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2.gltf
+          bytes: 30018
+          sha256: 1de01b005af3787d0db4780844f9d2892c8d24011827cea9184e61eb6664b30b
+          iterations: 2
+          eaveHeightM: 7.6
+          totalHeightM: 8.4
+          script: conflation/oregon-clackamas-lane-yamhill/87000335.py
+          review: conflation/oregon-clackamas-lane-yamhill/87000335-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000335-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000335-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 1.5
+          gaps:
+          - HELD footprint-fit 1.5/5 shared merged block
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  9c27efbc-2ff9-427e-8c2d-5f0d40835cb3:
+    gersId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
+    nrhpRefs: &id006
+    - '87000408'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture ML footprint 9c27efbc 179m2 vs 25x34ft L-plan house (79m2) merges additions/outbuildings;
+      footprint-fit 1.5/5, held pending split/redraw.
+    heldRefs: *id006
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3.gltf
+    bytes: 29298
+    sha256: f997983f3ea2caa2afc083167e1a960d364f5a36b7e163fc6595dbebb1f633d3
+    web: []
+    metadata:
+      gersId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
+      nrhp:
+        ref: '87000408'
+        point:
+        - -123.07304891299998
+        - 45.221863057000064
+        polygon: null
+        name: Stuart, Dr., House
+        resourceType: building
+        address: 103 Ferry St.
+        city: Dayton
+        county: Yamhill
+        state: OREGON
+        certDate: 1987-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87000408'
+        name: Stuart, Dr., House
+        nrhpRef: '87000408'
+        buildingId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
+        eaveHeightM: 6.0
+        totalHeightM: 8.6
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Dayton
+        county: Yamhill
+        address: 103 Ferry St.
+        confidence: medium
+        provisional: false
+        lon: -123.0731612
+        lat: 45.2216848
+        heightSource: overture-height
+        path: models/oregon/by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3/model.gltf
+        bytes: 92344
+        triangles: 604
+        nrhpRefs:
+        - '87000408'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87000408.py
+          review: pipeline/manual-review/87000408-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
+        nrhpRef: '87000408'
+        matchScore: 53.0
+        runnerUpScore: 45.6
+        evidence:
+        - L-plan 2st shiplap, gable roof boxed eaves, 1/1 sash, shed-roof front porch chamfered posts, 25x34ft; photo gable
+          front
+        - Queue footprint 179m2 height 5.110066890716553 floors None score 53.0 front edge 2 (E)
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000408
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
+          cache: conflation/oregon/cache/87000408-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
+          cache: conflation/oregon/cache/87000408-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000408
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
+          rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000408-render1.png
+        - pipeline/manual-review/87000408-render2.png
+        - pipeline/manual-review/87000408-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - NRHP point 11.5 m from footprint
+        - exact address 6.0 m from footprint
+        queueScore: 53.0
+        confidence: medium
+        independentReview: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87000408.py
+        review: pipeline/manual-review/87000408-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000408-render1.png
+        - pipeline/manual-review/87000408-render2.png
+        - pipeline/manual-review/87000408-render3.png
+        eaveHeightM: 6.0
+        totalHeightM: 8.6
+        bytes: 92344
+        triangles: 604
+        held: true
+        heldReason: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
+          rematch
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
+          cache: conflation/oregon/cache/87000408-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
+          cache: conflation/oregon/cache/87000408-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000408
+        evidence:
+        - L-plan 2st shiplap, gable roof boxed eaves, 1/1 sash, shed-roof front porch chamfered posts, 25x34ft; photo gable
+          front
+        - Queue footprint 179m2 height 5.110066890716553 floors None score 53.0 front edge 2 (E)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
+          rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front
+      nrhpRefs:
+      - '87000408'
+      held: true
+      heldReason: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs
+        rematch
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 25
+        fix: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front
+        demotedByReviewer: false
+        render3: pipeline/manual-review/87000408-render3.png
+        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/87000408-Text.pdf), nomination photos viewed
+          (87000408-Photos.pdf), render2 compared, render3 saved
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/87000408-candidates.png
+        chosenGers: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
+        previousGers: 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3
+        distanceM: 11.5
+        areaM2: 178.6
+        widthM: 19.1
+        depthM: 17.9
+        name: null
+        sources:
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9706000089645386
+        nearAddresses:
+        - number: '103'
+          street: Ferry Street
+          distM: 6.0
+          inside: false
+        - number: '104'
+          street: Ferry Street
+          distM: 14.8
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe:
+        - Current 9c27efbc ML irregular 179m2 vs 79m2 L-plan house, exact 103 Ferry St 6m outside; merges additions/outbuildings
+          no delineated lobe
+        - 1df2abeb/eb61596f exact-address-near rejected neighbours larger
+        evidence:
+          summary: L-plan 2st shiplap gable boxed eaves 1/1 sash shed porch chamfered posts 25x34ft
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/87000408
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000408-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000408-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/yamhill/models-by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3.gltf
+          bytes: 29298
+          sha256: f997983f3ea2caa2afc083167e1a960d364f5a36b7e163fc6595dbebb1f633d3
+          iterations: 2
+          eaveHeightM: 6.0
+          totalHeightM: 8.6
+          script: conflation/oregon-clackamas-lane-yamhill/87000408.py
+          review: conflation/oregon-clackamas-lane-yamhill/87000408-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000408-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000408-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3.5
+            footprintFit: 1.5
+          gaps:
+          - HELD footprint-fit 1.5/5 ML oversize merged
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  e9de7ae2-7cde-48f4-af5f-996bfaa2c59b:
+    gersId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+    nrhpRefs:
+    - '100002598'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b.gltf
+    bytes: 18026
+    sha256: b1a6e5a5bc519e2d61ebf74114c69e1a03ab660ea8f7c8a6598f422e736ef4fd
+    web:
+    - ref: '100002598'
+      name: Wennerberg, John B., Barn
+      city: Carlton
+      county: Yamhill
+      address: 501 S Park St.
+      lon: -123.17823595827426
+      lat: 45.29099906718065
+      gers: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+      manual: true
+      assumptive: true
+      eave: 5.4
+      total: 11.0
+      bytes: 18026
+      path: models/oregon/yamhill/models-by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b.gltf
+      iterations: 2
+      gaps: &id008
+      - West strip not modelled; shared polygon split needed
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
+      matchEvidence: &id007
+      - Current e9de7ae2 point inside; main east block 17.4x17.1m delineated vs 16.5x15.8m barn, west strip rejected former
+        outbuilding/breezeway merged mass
+      - 540357db 503 S Park rejected neighbouring house
+      independentReview: false
+    metadata:
+      gersId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+      nrhp:
+        ref: '100002598'
+        point:
+        - -123.17821699999996
+        - 45.29102800000004
+        polygon: null
+        name: Wennerberg, John B., Barn
+        resourceType: building
+        address: 501 S Park St.
+        city: Carlton
+        county: Yamhill
+        state: OREGON
+        certDate: 2018-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100002598'
+        name: Wennerberg, John B., Barn
+        nrhpRef: '100002598'
+        buildingId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+        eaveHeightM: 5.4
+        totalHeightM: 11.0
+        heightNote: Eave/total from nomination stories/dimensions + photos, checked vs Overture height 4.774007320404053;
+          see evidence
+        city: Carlton
+        county: Yamhill
+        address: 501 S Park St.
+        confidence: medium
+        provisional: false
+        lon: -123.1782533
+        lat: 45.2909945
+        heightSource: overture-height
+        path: models/oregon/by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b/model.gltf
+        bytes: 69308
+        triangles: 444
+        nrhpRefs:
+        - '100002598'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100002598.py
+          review: pipeline/manual-review/100002598-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+        nrhpRef: '100002598'
+        matchScore: 55.0
+        runnerUpScore: 28.2
+        evidence:
+        - 'Sec7+embedded photos: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower
+          fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level; photos red steep barn rusty
+          metal roof'
+        - Queue footprint 387m2 GERS e9de7ae2-7cde-48f4-af5f-996bfaa2c59b front az 181deg
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w824700928@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
+          it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
+          cache: conflation/oregon/cache/100002598-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
+          cache: conflation/oregon/cache/100002598-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
+        gaps:
+        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
+        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
+        - Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100002598-render1.png
+        - pipeline/manual-review/100002598-render2.png
+        - pipeline/manual-review/100002598-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 24)
+          reviewerSession: 1f668b62-ca1a-471b-bacd-fc69712a9683
+          sculptorSession: unknown/not in handoff
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded-photo exterior pages located in Text
+            PDF where separate Photos PDF absent/stub; substitute SHPO nomination for 100011838) and render2, fixed largest
+            discrepancy in the bespoke script, regenerated, rendered render3. No procedural/generator model, no photo textures.
+          finding: doors on long side vs end-opening Dutch barn; added gable-end sliding/hayloft door panels on front gable
+            reading, boxed eave band. Held merged outbuilding/breezeway confirmed
+          verdict: held
+          render: pipeline/manual-review/100002598-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/100002598.py
+        review: pipeline/manual-review/100002598-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100002598-render1.png
+        - pipeline/manual-review/100002598-render2.png
+        - pipeline/manual-review/100002598-render3.png
+        eaveHeightM: 5.4
+        totalHeightM: 11.0
+        bytes: 69308
+        triangles: 444
+        held: true
+        heldReason: Footprint 387m2 vs 54x52ft barn (261m2); merges former outbuilding/breezeway mass, needs rematch
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
+          cache: conflation/oregon/cache/100002598-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
+          cache: conflation/oregon/cache/100002598-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100002598
+        evidence:
+        - 'Sec7+embedded photos: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower
+          fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level; photos red steep barn rusty
+          metal roof'
+        - Queue footprint 387m2 GERS e9de7ae2-7cde-48f4-af5f-996bfaa2c59b front az 181deg
+        gaps:
+        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
+        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
+        - Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
+          it; no generic generator, no photo textures
+      nrhpRefs:
+      - '100002598'
+      held: true
+      heldReason: Footprint 387m2 vs 54x52ft barn (261m2); merges former outbuilding/breezeway mass, needs rematch
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/100002598-candidates.png
+        chosenGers: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+        previousGers: e9de7ae2-7cde-48f4-af5f-996bfaa2c59b
+        distanceM: 0.0
+        areaM2: 387.0
+        widthM: 26.5
+        depthM: 17.3
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w824700928@1
+          update_time: '2020-07-09T22:39:43.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9952999949455261
+        nearAddresses:
+        - number: '503'
+          street: South Park Street
+          distM: 17.9
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe: *id007
+        evidence:
+          summary: Barn c1895 54x52ft steep metal gable red drop siding fieldstone foundation sliding/hayloft doors (embedded
+            photos)
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002598.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002598.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/100002598
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/100002598-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/100002598-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/yamhill/models-by-gers/e9de7ae2-7cde-48f4-af5f-996bfaa2c59b.gltf
+          bytes: 18026
+          sha256: b1a6e5a5bc519e2d61ebf74114c69e1a03ab660ea8f7c8a6598f422e736ef4fd
+          iterations: 2
+          eaveHeightM: 5.4
+          totalHeightM: 11.0
+          script: conflation/oregon-clackamas-lane-yamhill/100002598.py
+          review: conflation/oregon-clackamas-lane-yamhill/100002598-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/100002598-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/100002598-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 3.5
+            materials: 3.5
+            footprintFit: 3
+          gaps: *id008
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  afeaa9cc-799f-4de0-9c18-d487d44d3f68:
+    gersId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
+    nrhpRefs: &id009
+    - '87000333'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture ML footprint afeaa9cc 207m2 vs 26x32ft T-plan house (77m2) merges adjacent mass; exact address
+      identity but footprint-fit 1.5/5, held pending split/redraw.
+    heldRefs: *id009
+    staleHeldReason: null
+    county: Yamhill
+    countySlug: yamhill
+    alsoInCounties: []
+    modelFile: models-by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68.gltf
+    modelPath: models/oregon/yamhill/models-by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68.gltf
+    bytes: 22083
+    sha256: 48cc2d099bb72678549920e2736ee30d0618944066f7f5c78bdf8a283574fb98
+    web: []
+    metadata:
+      gersId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
+      nrhp:
+        ref: '87000333'
+        point:
+        - -123.07355631099995
+        - 45.22024244700003
+        polygon: null
+        name: Cain House
+        resourceType: building
+        address: 208 Alder St.
+        city: Dayton
+        county: Yamhill
+        state: OREGON
+        certDate: 1987-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87000333'
+        name: Cain House
+        nrhpRef: '87000333'
+        buildingId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
+        eaveHeightM: 3.4
+        totalHeightM: 5.6
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Dayton
+        county: Yamhill
+        address: 208 Alder St.
+        confidence: medium
+        provisional: false
+        lon: -123.0739913
+        lat: 45.2201952
+        heightSource: overture-height
+        path: models/oregon/by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68/model.gltf
+        bytes: 60410
+        triangles: 382
+        nrhpRefs:
+        - '87000333'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87000333.py
+          review: pipeline/manual-review/87000333-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: afeaa9cc-799f-4de0-9c18-d487d44d3f68
+        nrhpRef: '87000333'
+        matchScore: 70.8
+        runnerUpScore: 53.4
+        evidence:
+        - 'Sec7: T-plan 1st 26x32ft, tongue-groove siding, gable wood shingles boxed eaves, hip-roof front porch 4 turned
+          posts, 3 bays; photo small cottage porch'
+        - Queue footprint 207m2 height 4.70179557800293 score 70.8 front edge 1 (az 318)
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000333
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
+          cache: conflation/oregon/cache/87000333-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
+          cache: conflation/oregon/cache/87000333-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000333
+        gaps:
+        - Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs
+          rematch; modelled on footprint as held packet, excluded from publishable
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000333-render1.png
+        - pipeline/manual-review/87000333-render2.png
+        - pipeline/manual-review/87000333-render3.png
+        footprintMismatch: footprint-oversize
+        matchEvidence:
+        - NRHP point 26.4 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 70.8
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: 'held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front
+            porch elevation, porch widened'
+          verdict: held
+          render: pipeline/manual-review/87000333-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87000333.py
+        review: pipeline/manual-review/87000333-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000333-render1.png
+        - pipeline/manual-review/87000333-render2.png
+        - pipeline/manual-review/87000333-render3.png
+        eaveHeightM: 3.4
+        totalHeightM: 5.6
+        bytes: 60410
+        triangles: 382
+        held: true
+        heldReason: Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent
+          mass, needs rematch
+        footprintMismatch: footprint-oversize
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
+          cache: conflation/oregon/cache/87000333-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
+          cache: conflation/oregon/cache/87000333-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000333
+        evidence:
+        - 'Sec7: T-plan 1st 26x32ft, tongue-groove siding, gable wood shingles boxed eaves, hip-roof front porch 4 turned
+          posts, 3 bays; photo small cottage porch'
+        - Queue footprint 207m2 height 4.70179557800293 score 70.8 front edge 1 (az 318)
+        gaps:
+        - Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs
+          rematch; modelled on footprint as held packet, excluded from publishable
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: 'held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front
+            porch elevation, porch widened'
+          verdict: held
+          render: pipeline/manual-review/87000333-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '87000333'
+      held: true
+      heldReason: Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass,
+        needs rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+          bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator model.
+        finding: 'held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front
+          porch elevation, porch widened'
+        verdict: held
+        render: pipeline/manual-review/87000333-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/87000333-candidates.png
+        chosenGers: afeaa9cc-799f-4de0-9c18-d487d44d3f68
+        previousGers: afeaa9cc-799f-4de0-9c18-d487d44d3f68
+        distanceM: 26.4
+        areaM2: 206.8
+        widthM: 19.3
+        depthM: 22.1
+        name: null
+        sources:
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9613000154495239
+        nearAddresses:
+        - number: '208'
+          street: Alder Street
+          distM: 0.0
+          inside: true
+        - number: '210'
+          street: Alder Street
+          distM: 12.1
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe:
+        - Current afeaa9cc ML 207m2 contains exact 208 Alder St but vs 77m2 cottage merges adjacent mass, no delineated T-plan
+          lobe; NRHP point 26.4m
+        - 7ee7a9c8/12f4d3fb exact-address-near rejected neighbours similar oversize
+        evidence:
+          summary: T-plan 1st 26x32ft tongue-groove gable boxed eaves hip porch 4 turned posts 3 bays
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/87000333
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000333-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/87000333-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/yamhill/models-by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68.gltf
+          bytes: 22083
+          sha256: 48cc2d099bb72678549920e2736ee30d0618944066f7f5c78bdf8a283574fb98
+          iterations: 2
+          eaveHeightM: 3.4
+          totalHeightM: 5.6
+          script: conflation/oregon-clackamas-lane-yamhill/87000333.py
+          review: conflation/oregon-clackamas-lane-yamhill/87000333-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000333-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/87000333-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3
+            materials: 3.5
+            footprintFit: 1.5
+          gaps:
+          - HELD footprint-fit 1.5/5 ML oversize merged
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+overtureLatest: 2026-12-16.0
+pipelineChurnOregonCly20261228:
+  date: '2026-12-28'
+  refs:
+  - '87000344'
+  - '83002180'
+  - '87000334'
+  - '87000335'
+  - '87000408'
+  - '100002598'
+  - '87000333'
+  expansionM: 1000
+  phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json

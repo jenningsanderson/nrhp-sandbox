@@ -4,10 +4,10 @@ county: Lane
 countySlug: lane
 counts:
   entries: 77
-  finished: 62
-  held: 15
+  finished: 69
+  held: 8
   queued: 0
-  publishableRefs: 62
+  publishableRefs: 69
 models:
   05422a50-12ee-4dfe-9000-066698eff10c:
     gersId: 05422a50-12ee-4dfe-9000-066698eff10c
@@ -2364,168 +2364,6 @@ models:
       - '91001567'
       held: false
       heldReason: null
-  24cc7692-cef7-4584-b7bf-b1e4d56cd1b2:
-    gersId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
-    nrhpRefs:
-    - '91001558'
-    status: held
-    publishable: false
-    held: true
-    heldReason: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch
-    heldRefs:
-    - '91001558'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2.gltf
-    modelPath: models/oregon/lane/models-by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2.gltf
-    bytes: 94927
-    sha256: 838111246d129e976ff92f4cde9f9bd1b2eabb7c4e0d4d0368e92c87d4f38737
-    web: []
-    metadata:
-      gersId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
-      nrhp:
-        ref: '91001558'
-        point:
-        - -123.05365388299998
-        - 43.80520230800005
-        polygon: null
-        name: Cochran--Rice Farm Complex
-        resourceType: building
-        address: 993 N. Lane St.
-        city: Cottage Grove
-        county: Lane
-        state: OREGON
-        certDate: 1991-10-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 3
-        isNationalHistoricLandmark: false
-      model:
-        slug: '91001558'
-        name: Cochran--Rice Farm Complex
-        nrhpRef: '91001558'
-        buildingId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
-        eaveHeightM: 3.9
-        totalHeightM: 6.2
-        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
-        city: Cottage Grove
-        county: Lane
-        address: 993 N. Lane St.
-        confidence: medium
-        provisional: false
-        lon: -123.0531597
-        lat: 43.8049142
-        heightSource: overture-height
-        path: models/oregon/by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2/model.gltf
-        bytes: 94927
-        triangles: 616
-        nrhpRefs:
-        - '91001558'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/91001558.py
-          review: pipeline/manual-review/91001558-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
-        nrhpRef: '91001558'
-        matchScore: 65.5
-        runnerUpScore: 43.9
-        evidence:
-        - 'Sec7: house c.1910 1.5st Bungalow 30x46ft, wood shingle siding, pavilion hip/gable roof E-W, projecting front/rear
-          porches, raised concrete foundation; complex also barn/shed; photo Dr Pierce barn distant'
-        - Queue footprint 183m2 height 5.0191144943237305 score 65.5 front azimuth ~28
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w1105499539@1
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
-          cache: conflation/oregon/cache/91001558-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
-          cache: conflation/oregon/cache/91001558-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
-        gaps:
-        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
-          palette from nomination material/photo tone where B/W
-        - 'HELD: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/91001558-render1.png
-        - pipeline/manual-review/91001558-render2.png
-        - pipeline/manual-review/91001558-render3.png
-        footprintMismatch: footprint-oversize
-        matchEvidence:
-        - NRHP point 41.5 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 65.5
-        confidence: medium
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/91001558.py
-        review: pipeline/manual-review/91001558-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/91001558-render1.png
-        - pipeline/manual-review/91001558-render2.png
-        - pipeline/manual-review/91001558-render3.png
-        eaveHeightM: 3.9
-        totalHeightM: 6.2
-        bytes: 94927
-        triangles: 616
-        held: true
-        heldReason: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch
-        footprintMismatch: footprint-oversize
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
-          cache: conflation/oregon/cache/91001558-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
-          cache: conflation/oregon/cache/91001558-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
-        evidence:
-        - 'Sec7: house c.1910 1.5st Bungalow 30x46ft, wood shingle siding, pavilion hip/gable roof E-W, projecting front/rear
-          porches, raised concrete foundation; complex also barn/shed; photo Dr Pierce barn distant'
-        - Queue footprint 183m2 height 5.0191144943237305 score 65.5 front azimuth ~28
-        gaps:
-        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
-          palette from nomination material/photo tone where B/W
-        - 'HELD: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-      nrhpRefs:
-      - '91001558'
-      held: true
-      heldReason: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 22)
-        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos for 11000295/100002647/14000961/15000052;
-          substitute SHPO description, no nomination photo, for 100006186) and render2, fixed largest discrepancy in the bespoke
-          script, regenerated, rendered render3. No procedural/generator model.
-        finding: held confirmed (oversize footprint merges farm-complex mass); raised concrete foundation and projecting front
-          porch posts per Sec7 added, barn not modelled as house; held flag retained
-        verdict: held
-        render: pipeline/manual-review/91001558-render3.png
-        iterations: 3
   2a227080-84b0-4d37-b983-25f117e184d1:
     gersId: 2a227080-84b0-4d37-b983-25f117e184d1
     nrhpRefs:
@@ -2923,387 +2761,6 @@ models:
         verdict: publishable
         demotedFromPublishable: false
         heldReason: null
-  3071015b-2e36-4da7-a180-ce5013f64b71:
-    gersId: 3071015b-2e36-4da7-a180-ce5013f64b71
-    nrhpRefs:
-    - '98000206'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
-    heldRefs:
-    - '98000206'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/3071015b-2e36-4da7-a180-ce5013f64b71.gltf
-    modelPath: models/oregon/lane/models-by-gers/3071015b-2e36-4da7-a180-ce5013f64b71.gltf
-    bytes: 79919
-    sha256: 75f7bcc5faa37809112cb17693db9b8183548892a0f9bca3b4fb9238f6c1ccd6
-    web: []
-    metadata:
-      gersId: 3071015b-2e36-4da7-a180-ce5013f64b71
-      nrhp:
-        ref: '98000206'
-        point:
-        - -123.07055444899999
-        - 43.79871028100007
-        polygon: null
-        name: Shinn, Horace J. and Ann S., Cottage
-        resourceType: building
-        address: 1308 Ash Ave.
-        city: Cottage Grove
-        county: Lane
-        state: OREGON
-        certDate: 1998-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '98000206'
-        name: Shinn, Horace J. and Ann S., Cottage
-        nrhpRef: '98000206'
-        buildingId: 3071015b-2e36-4da7-a180-ce5013f64b71
-        eaveHeightM: 3.9
-        totalHeightM: 10.7
-        heightNote: Queue 4.51m below turret/ridge in photos
-        city: Cottage Grove
-        county: Lane
-        address: 1308 Ash Ave.
-        confidence: high
-        provisional: false
-        lon: -123.0706174
-        lat: 43.7987014
-        heightSource: overture-height
-        path: models/oregon/by-gers/3071015b-2e36-4da7-a180-ce5013f64b71/model.gltf
-        bytes: 79919
-        triangles: 512
-        nrhpRefs:
-        - '98000206'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/98000206.py
-          review: pipeline/manual-review/98000206-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 3071015b-2e36-4da7-a180-ce5013f64b71
-        nrhpRef: '98000206'
-        matchScore: 140.0
-        runnerUpScore: 37.3
-        evidence: 'Sec7+photos: Queen Anne 1.5-story hip-roof cottage, octagonal SE turret with conical bellcast tent roof+finial,
-          cutaway wrap-around veranda S+E on Tuscan columns, cant bays east, steep south gable dormer, patterned-shingle frieze,
-          rustic siding.'
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w908355824@3
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
-          cache: conflation/oregon/cache/98000206-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
-          cache: conflation/oregon/cache/98000206-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
-        gaps: 'HELD: L footprint 308m2/19.6x25m merges cottage with rear/north volume (new garage zone in text), oversize
-          vs 1.5-story cottage; veranda cutaway approximated.'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/98000206-render1.png
-        - pipeline/manual-review/98000206-render2.png
-        - pipeline/manual-review/98000206-render3.png
-        footprintMismatch: footprint merged/oversize vs nomination cottage
-        matchEvidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
-        queueScore: 140.0
-        confidence: high
-        independentReview:
-          reviewer: separate reviewer agent (did not sculpt tranche 8)
-          iterations: 3
-          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
-            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
-            discrepancy in pipeline/manual/98000206.py, regenerated model.gltf and render3, re-checked render3.
-          fixes:
-          - HELD confirmed (308m2 L footprint merges cottage+rear volume, oversize vs 1.5-storey cottage); turret conical
-            cap strengthened for the held record only
-          verdict: held
-          heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
-          renders:
-          - pipeline/manual-review/98000206-render1.png
-          - pipeline/manual-review/98000206-render2.png
-          - pipeline/manual-review/98000206-render3.png
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/98000206.py
-        review: pipeline/manual-review/98000206-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/98000206-render1.png
-        - pipeline/manual-review/98000206-render2.png
-        - pipeline/manual-review/98000206-render3.png
-        eaveHeightM: 3.9
-        totalHeightM: 10.7
-        bytes: 79919
-        triangles: 512
-        held: true
-        heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
-        footprintMismatch: footprint merged/oversize vs nomination cottage
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
-          cache: conflation/oregon/cache/98000206-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
-          cache: conflation/oregon/cache/98000206-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
-        evidence: 'Sec7+photos: Queen Anne 1.5-story hip-roof cottage, octagonal SE turret with conical bellcast tent roof+finial,
-          cutaway wrap-around veranda S+E on Tuscan columns, cant bays east, steep south gable dormer, patterned-shingle frieze,
-          rustic siding.'
-        gaps: 'HELD: L footprint 308m2/19.6x25m merges cottage with rear/north volume (new garage zone in text), oversize
-          vs 1.5-story cottage; veranda cutaway approximated.'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate reviewer agent (did not sculpt tranche 8)
-          iterations: 3
-          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
-            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
-            discrepancy in pipeline/manual/98000206.py, regenerated model.gltf and render3, re-checked render3.
-          fixes:
-          - HELD confirmed (308m2 L footprint merges cottage+rear volume, oversize vs 1.5-storey cottage); turret conical
-            cap strengthened for the held record only
-          verdict: held
-          heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
-          renders:
-          - pipeline/manual-review/98000206-render1.png
-          - pipeline/manual-review/98000206-render2.png
-          - pipeline/manual-review/98000206-render3.png
-      nrhpRefs:
-      - '98000206'
-      held: true
-      heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
-      independentReview:
-        reviewer: separate reviewer agent (did not sculpt tranche 8)
-        iterations: 3
-        method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
-          not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
-          discrepancy in pipeline/manual/98000206.py, regenerated model.gltf and render3, re-checked render3.
-        fixes:
-        - HELD confirmed (308m2 L footprint merges cottage+rear volume, oversize vs 1.5-storey cottage); turret conical cap
-          strengthened for the held record only
-        verdict: held
-        heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
-        renders:
-        - pipeline/manual-review/98000206-render1.png
-        - pipeline/manual-review/98000206-render2.png
-        - pipeline/manual-review/98000206-render3.png
-      iterations: 3
-  3227ba9f-3b87-40a1-a92e-6604ac83ecc6:
-    gersId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
-    nrhpRefs:
-    - '06000662'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 230m2/22.0x13.4m elongated merged polygon vs basically square-plan 1.5st house with detached
-      garage in Section 7; needs rematch/split
-    heldRefs:
-    - '06000662'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6.gltf
-    modelPath: models/oregon/lane/models-by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6.gltf
-    bytes: 74341
-    sha256: eadde26235fac981c997b75c74a8616ebf2255c7950d2b5df2a15a429b0e7cfd
-    web: []
-    metadata:
-      gersId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
-      nrhp:
-        ref: '06000662'
-        point:
-        - -123.09716531899994
-        - 44.04082099900006
-        polygon: null
-        name: Marx--Schaefers House
-        resourceType: building
-        address: 1718 Lincoln St.
-        city: Eugene
-        county: Lane
-        state: OREGON
-        certDate: 2006-08-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '06000662'
-        name: Marx--Schaefers House
-        nrhpRef: '06000662'
-        buildingId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
-        eaveHeightM: 3.9
-        totalHeightM: 7.0
-        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 5.392296314239502
-        city: Eugene
-        county: Lane
-        address: 1718 Lincoln St.
-        confidence: medium
-        provisional: false
-        lon: -123.0973761
-        lat: 44.0409098
-        heightSource: overture-height
-        path: models/oregon/by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6/model.gltf
-        bytes: 74341
-        triangles: 473
-        nrhpRefs:
-        - '06000662'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/06000662.py
-          review: pipeline/manual-review/06000662-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
-        nrhpRef: '06000662'
-        matchScore: 77.6
-        runnerUpScore: 51.9
-        evidence: 1.5st Craftsman square plan weatherboard, side-facing gable composition roof wide bargeboards eave brackets,
-          large east gable dormer 6 casements, east entry porch south half grouped square posts gable roof solid railing,
-          north porch similar, 6/1 sash, brick chimneys east/north; colour photos east/north/west, dormer/porch detail
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w915682550@2
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
-          cache: conflation/oregon/cache/06000662-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
-          cache: conflation/oregon/cache/06000662-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        iterations: 3
-        renders:
-        - pipeline/manual-review/06000662-render1.png
-        - pipeline/manual-review/06000662-render2.png
-        - pipeline/manual-review/06000662-render3.png
-        footprintMismatch: footprint-oversize-merged-garage
-        matchEvidence:
-        - NRHP point 6.8 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 77.6
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing
-            garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent)
-            with the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.'
-          verdict: held
-          render: pipeline/manual-review/06000662-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/06000662.py
-        review: pipeline/manual-review/06000662-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/06000662-render1.png
-        - pipeline/manual-review/06000662-render2.png
-        - pipeline/manual-review/06000662-render3.png
-        eaveHeightM: 3.9
-        totalHeightM: 7.0
-        bytes: 74341
-        triangles: 473
-        held: true
-        heldReason: HELD footprint 230m2/22.0x13.4m elongated merged polygon vs basically square-plan 1.5st house with detached
-          garage in Section 7; needs rematch/split
-        footprintMismatch: footprint-oversize-merged-garage
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
-          cache: conflation/oregon/cache/06000662-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
-          cache: conflation/oregon/cache/06000662-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
-        evidence: 1.5st Craftsman square plan weatherboard, side-facing gable composition roof wide bargeboards eave brackets,
-          large east gable dormer 6 casements, east entry porch south half grouped square posts gable roof solid railing,
-          north porch similar, 6/1 sash, brick chimneys east/north; colour photos east/north/west, dormer/porch detail
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing
-            garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent)
-            with the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.'
-          verdict: held
-          render: pipeline/manual-review/06000662-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '06000662'
-      held: true
-      heldReason: HELD footprint 230m2/22.0x13.4m elongated merged polygon vs basically square-plan 1.5st house with detached
-        garage in Section 7; needs rematch/split
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-          model.'
-        finding: 'DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing
-          garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent) with
-          the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.'
-        verdict: held
-        render: pipeline/manual-review/06000662-render3.png
-        iterations: 3
   32ce56fd-bc6d-41af-87a8-73d822a46a15:
     gersId: 32ce56fd-bc6d-41af-87a8-73d822a46a15
     nrhpRefs:
@@ -4248,197 +3705,6 @@ models:
         verdict: publishable
         demotedFromPublishable: false
         heldReason: null
-  40a0a9f3-ab2c-4759-8663-95666dd42445:
-    gersId: 40a0a9f3-ab2c-4759-8663-95666dd42445
-    nrhpRefs:
-    - '83002159'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-    heldRefs:
-    - '83002159'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
-    modelPath: models/oregon/lane/models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
-    bytes: 130682
-    sha256: e53700ea9e4352e16ddd84b65cde3f939896f7ffc44607fd5c42def63ef8f953
-    web: []
-    metadata:
-      gersId: 40a0a9f3-ab2c-4759-8663-95666dd42445
-      nrhp:
-        ref: '83002159'
-        point:
-        - -123.01430286199997
-        - 44.05155719000004
-        polygon: null
-        name: Springfield General Hospital
-        resourceType: building
-        address: 846 F St.
-        city: Springfield
-        county: Lane
-        state: OREGON
-        certDate: 1983-09-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '83002159'
-        name: Springfield General Hospital
-        nrhpRef: '83002159'
-        buildingId: 40a0a9f3-ab2c-4759-8663-95666dd42445
-        eaveHeightM: 7.6
-        totalHeightM: 10.2
-        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
-        city: Springfield
-        county: Lane
-        address: 846 F St.
-        confidence: high
-        provisional: false
-        lon: -123.0143658
-        lat: 44.0516473
-        heightSource: overture-height
-        path: models/oregon/by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445/model.gltf
-        bytes: 130682
-        triangles: 870
-        nrhpRefs:
-        - '83002159'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/83002159.py
-          review: pipeline/manual-review/83002159-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 40a0a9f3-ab2c-4759-8663-95666dd42445
-        nrhpRef: '83002159'
-        matchScore: 140.0
-        runnerUpScore: 51.6
-        evidence: 'Sec7+photos: 2-story shiplap 38x56ft, gable ridge follows long axis, small cross-axial gables centred in
-          side elevations, full-width two-story south veranda solid railings on posts, overhanging eaves exposed rafters +
-          triangular gable brackets.'
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w1104537571@5
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
-          cache: conflation/oregon/cache/83002159-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
-          cache: conflation/oregon/cache/83002159-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
-        gaps: 'HELD: footprint 318m2 13.8x24.5m vs nomination 38x56ft (~198m2); merged veranda/rear addition oversize.'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/83002159-render1.png
-        - pipeline/manual-review/83002159-render2.png
-        - pipeline/manual-review/83002159-render3.png
-        footprintMismatch: footprint oversize
-        matchEvidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
-        queueScore: 140.0
-        confidence: high
-        independentReview:
-          reviewer: separate reviewer agent (did not sculpt tranche 8)
-          iterations: 3
-          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
-            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
-            discrepancy in pipeline/manual/83002159.py, regenerated model.gltf and render3, re-checked render3.
-          fixes:
-          - HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails
-            added for the held record only
-          verdict: held
-          heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-          renders:
-          - pipeline/manual-review/83002159-render1.png
-          - pipeline/manual-review/83002159-render2.png
-          - pipeline/manual-review/83002159-render3.png
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/83002159.py
-        review: pipeline/manual-review/83002159-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/83002159-render1.png
-        - pipeline/manual-review/83002159-render2.png
-        - pipeline/manual-review/83002159-render3.png
-        eaveHeightM: 7.6
-        totalHeightM: 10.2
-        bytes: 130682
-        triangles: 870
-        held: true
-        heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-        footprintMismatch: footprint oversize
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
-          cache: conflation/oregon/cache/83002159-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
-          cache: conflation/oregon/cache/83002159-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
-        evidence: 'Sec7+photos: 2-story shiplap 38x56ft, gable ridge follows long axis, small cross-axial gables centred in
-          side elevations, full-width two-story south veranda solid railings on posts, overhanging eaves exposed rafters +
-          triangular gable brackets.'
-        gaps: 'HELD: footprint 318m2 13.8x24.5m vs nomination 38x56ft (~198m2); merged veranda/rear addition oversize.'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate reviewer agent (did not sculpt tranche 8)
-          iterations: 3
-          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
-            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
-            discrepancy in pipeline/manual/83002159.py, regenerated model.gltf and render3, re-checked render3.
-          fixes:
-          - HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails
-            added for the held record only
-          verdict: held
-          heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-          renders:
-          - pipeline/manual-review/83002159-render1.png
-          - pipeline/manual-review/83002159-render2.png
-          - pipeline/manual-review/83002159-render3.png
-      nrhpRefs:
-      - '83002159'
-      held: true
-      heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-      independentReview:
-        reviewer: separate reviewer agent (did not sculpt tranche 8)
-        iterations: 3
-        method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
-          not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
-          discrepancy in pipeline/manual/83002159.py, regenerated model.gltf and render3, re-checked render3.
-        fixes:
-        - HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails
-          added for the held record only
-        verdict: held
-        heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-        renders:
-        - pipeline/manual-review/83002159-render1.png
-        - pipeline/manual-review/83002159-render2.png
-        - pipeline/manual-review/83002159-render3.png
-      iterations: 3
   42314f41-3fdc-4d1d-a767-773360f23c21:
     gersId: 42314f41-3fdc-4d1d-a767-773360f23c21
     nrhpRefs:
@@ -4789,180 +4055,6 @@ models:
       - '07001507'
       held: false
       heldReason: null
-  44c94e07-102d-45e5-989c-0e1c4c0e56ba:
-    gersId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
-    nrhpRefs:
-    - '83002158'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
-      volume, rematch/split needed
-    heldRefs:
-    - '83002158'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba.gltf
-    modelPath: models/oregon/lane/models-by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba.gltf
-    bytes: 164667
-    sha256: 009d63450d1dee2564e49c1d95630647d471ffa27afa8ea7ce1b5ba4006e114e
-    web: []
-    metadata:
-      gersId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
-      nrhp:
-        ref: '83002158'
-        point:
-        - -123.09094646399996
-        - 44.04702049600007
-        polygon: null
-        name: Alpha Tau Omega Fraternity House (Old)
-        resourceType: building
-        address: 1143 Oak St.
-        city: Eugene
-        county: Lane
-        state: OREGON
-        certDate: 1983-09-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '83002158'
-        name: Alpha Tau Omega Fraternity House (Old)
-        nrhpRef: '83002158'
-        buildingId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
-        eaveHeightM: 7.2
-        totalHeightM: 11.8
-        heightNote: Eave/total from nomination stories/form/photo checked vs Overture height; see evidence
-        city: Eugene
-        county: Lane
-        address: 1143 Oak St.
-        confidence: medium
-        provisional: false
-        lon: -123.0908688
-        lat: 44.0472244
-        heightSource: overture-height
-        path: models/oregon/by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba/model.gltf
-        bytes: 164667
-        triangles: 1094
-        nrhpRefs:
-        - '83002158'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/83002158.py
-          review: pipeline/manual-review/83002158-REVIEW.md
-        heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
-          volume, rematch/split needed
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
-        nrhpRef: '83002158'
-        matchScore: 79.1
-        runnerUpScore: 45.7
-        evidence:
-        - 2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers
-          each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away
-        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w1079522648@3
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
-          cache: conflation/oregon/cache/83002158-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
-          cache: conflation/oregon/cache/83002158-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
-        gaps:
-        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
-          rhythm inferred
-        - Colours from nomination materials; B&W photos do not document paint colour
-        iterations: 3
-        renders:
-        - pipeline/manual-review/83002158-render1.png
-        - pipeline/manual-review/83002158-render2.png
-        - pipeline/manual-review/83002158-render3.png
-        footprintMismatch: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges
-          porch/neighbouring volume, rematch/split needed
-        matchEvidence:
-        - NRHP point 16.7 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.25
-        queueScore: 79.1
-        confidence: medium
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/83002158.py
-        review: pipeline/manual-review/83002158-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/83002158-render1.png
-        - pipeline/manual-review/83002158-render2.png
-        - pipeline/manual-review/83002158-render3.png
-        eaveHeightM: 7.2
-        totalHeightM: 11.8
-        bytes: 164667
-        triangles: 1094
-        held: true
-        heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
-          volume, rematch/split needed
-        footprintMismatch: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges
-          porch/neighbouring volume, rematch/split needed
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
-          cache: conflation/oregon/cache/83002158-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
-          cache: conflation/oregon/cache/83002158-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
-        evidence:
-        - 2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers
-          each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away
-        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
-        gaps:
-        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
-          rhythm inferred
-        - Colours from nomination materials; B&W photos do not document paint colour
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate agent (did not sculpt this tranche)
-          tranche: 14
-          state: oregon
-          section7Reread: true
-          photosViewed: nomination Photos PDF
-          substituteViewed: false
-          render2Compared: true
-          render3: pipeline/manual-review/83002158-render3.png
-          fix: 'HELD confirmed: encircling porch/deck enlarged per Sec7/photos; footprint contradiction stands'
-          verdict: held
-          demotedFromPublishable: false
-          heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges
-            porch/neighbouring volume, rematch/split needed
-      nrhpRefs:
-      - '83002158'
-      held: true
-      heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
-        volume, rematch/split needed
   456d4b10-f6a4-40c7-a3f4-4fcbba404426:
     gersId: 456d4b10-f6a4-40c7-a3f4-4fcbba404426
     nrhpRefs:
@@ -6489,196 +5581,6 @@ models:
       - '99000943'
       held: true
       heldReason: Single footprint merges five-house Chase Gardens grouping; needs split into individual buildings
-  51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa:
-    gersId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
-    nrhpRefs:
-    - '79002088'
-    status: held
-    publishable: false
-    held: true
-    heldReason: HELD footprint 194m2 vs 1,162sqft (108m2) ground floor in Section 7 (16x20ft + 15x40ft T-form); polygon merges
-      adjacent mass, needs rematch/split
-    heldRefs:
-    - '79002088'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa.gltf
-    modelPath: models/oregon/lane/models-by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa.gltf
-    bytes: 113344
-    sha256: 2c85ccd7763e1ac393dc1458a5b1a189e036f9a1a9e6dca830343450f3d87b63
-    web: []
-    metadata:
-      gersId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
-      nrhp:
-        ref: '79002088'
-        point:
-        - -123.04301720199999
-        - 44.053800988000035
-        polygon: null
-        name: Campbell, Robert E., House
-        resourceType: building
-        address: 890 Aspen Dr.
-        city: Springfield
-        county: Lane
-        state: OREGON
-        certDate: 1979-11-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '79002088'
-        name: Campbell, Robert E., House
-        nrhpRef: '79002088'
-        buildingId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
-        eaveHeightM: 4.6
-        totalHeightM: 8.4
-        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 6.180795192718506
-        city: Springfield
-        county: Lane
-        address: 890 Aspen Dr.
-        confidence: medium
-        provisional: false
-        lon: -123.0429098
-        lat: 44.0536279
-        heightSource: overture-height
-        path: models/oregon/by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa/model.gltf
-        bytes: 113344
-        triangles: 738
-        nrhpRefs:
-        - '79002088'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/79002088.py
-          review: pipeline/manual-review/79002088-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
-        nrhpRef: '79002088'
-        matchScore: 77.5
-        runnerUpScore: 40.0
-        evidence: 1.5st Gothic Revival T-form shiplap plank, main front gable east 16x20ft central entry porch deck, lancet
-          glazed door pointed arch transom over entry, north wing 15x40ft recessed porch jigsaw honeysuckle, 4/4 sash, 2 brick
-          chimneys main ornate cast-tile hearts/stars; photos east front, chimney detail, west/south, lancet detail (footprint
-          larger than 1162sqft ground floor incl porches - caveat)
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w1106226340@3
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
-          cache: conflation/oregon/cache/79002088-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
-          cache: conflation/oregon/cache/79002088-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        iterations: 3
-        renders:
-        - pipeline/manual-review/79002088-render1.png
-        - pipeline/manual-review/79002088-render2.png
-        - pipeline/manual-review/79002088-render3.png
-        footprintMismatch: footprint-oversize-merged
-        matchEvidence:
-        - NRHP point 7.3 m from footprint
-        - exact Overture address inside/on footprint
-        queueScore: 77.5
-        confidence: medium
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'DEMOTED to held: Section 7 ground floor is 1,162sqft (108m2; 16x20ft front + 15x40ft wing), but the footprint
-            is 194m2 (1.8x) spanning 12.7x20.4m, merging adjacent/deck mass; render2 is oversize against the compact Gothic
-            T-form photo. Needs rematch/split.'
-          verdict: held
-          render: pipeline/manual-review/79002088-render3.png
-          iterations: 3
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/79002088.py
-        review: pipeline/manual-review/79002088-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/79002088-render1.png
-        - pipeline/manual-review/79002088-render2.png
-        - pipeline/manual-review/79002088-render3.png
-        eaveHeightM: 4.6
-        totalHeightM: 8.4
-        bytes: 113344
-        triangles: 738
-        held: true
-        heldReason: HELD footprint 194m2 vs 1,162sqft (108m2) ground floor in Section 7 (16x20ft + 15x40ft T-form); polygon
-          merges adjacent mass, needs rematch/split
-        footprintMismatch: footprint-oversize-merged
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
-          cache: conflation/oregon/cache/79002088-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
-          cache: conflation/oregon/cache/79002088-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
-        evidence: 1.5st Gothic Revival T-form shiplap plank, main front gable east 16x20ft central entry porch deck, lancet
-          glazed door pointed arch transom over entry, north wing 15x40ft recessed porch jigsaw honeysuckle, 4/4 sash, 2 brick
-          chimneys main ornate cast-tile hearts/stars; photos east front, chimney detail, west/south, lancet detail (footprint
-          larger than 1162sqft ground floor incl porches - caveat)
-        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
-          buildings not in matched footprint noted where applicable
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview:
-          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-            model.'
-          finding: 'DEMOTED to held: Section 7 ground floor is 1,162sqft (108m2; 16x20ft front + 15x40ft wing), but the footprint
-            is 194m2 (1.8x) spanning 12.7x20.4m, merging adjacent/deck mass; render2 is oversize against the compact Gothic
-            T-form photo. Needs rematch/split.'
-          verdict: held
-          render: pipeline/manual-review/79002088-render3.png
-          iterations: 3
-      nrhpRefs:
-      - '79002088'
-      held: true
-      heldReason: HELD footprint 194m2 vs 1,162sqft (108m2) ground floor in Section 7 (16x20ft + 15x40ft T-form); polygon
-        merges adjacent mass, needs rematch/split
-      independentReview:
-        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
-        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
-          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
-          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
-          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
-          model.'
-        finding: 'DEMOTED to held: Section 7 ground floor is 1,162sqft (108m2; 16x20ft front + 15x40ft wing), but the footprint
-          is 194m2 (1.8x) spanning 12.7x20.4m, merging adjacent/deck mass; render2 is oversize against the compact Gothic
-          T-form photo. Needs rematch/split.'
-        verdict: held
-        render: pipeline/manual-review/79002088-render3.png
-        iterations: 3
   53d3e209-efa8-464e-83f8-d1abe70dbfe8:
     gersId: 53d3e209-efa8-464e-83f8-d1abe70dbfe8
     nrhpRefs:
@@ -6852,167 +5754,6 @@ models:
       - '91001560'
       held: false
       heldReason: null
-  60701f1f-35ca-458b-bad1-4e372eb62723:
-    gersId: 60701f1f-35ca-458b-bad1-4e372eb62723
-    nrhpRefs:
-    - '79002087'
-    status: held
-    publishable: false
-    held: true
-    heldReason: 'Merged footprint: station south strip plus adjacent northern building/complex in one polygon; needs split
-      before publishing'
-    heldRefs:
-    - '79002087'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/60701f1f-35ca-458b-bad1-4e372eb62723.gltf
-    modelPath: models/oregon/lane/models-by-gers/60701f1f-35ca-458b-bad1-4e372eb62723.gltf
-    bytes: 184260
-    sha256: bbf7e2d96d933a6fe11617a8493e612222ace325c808847313e7e717ea41806a
-    web: []
-    metadata:
-      gersId: 60701f1f-35ca-458b-bad1-4e372eb62723
-      nrhp:
-        ref: '79002087'
-        point:
-        - -123.09220628099996
-        - 44.05449238500006
-        polygon: null
-        name: Oregon Electric Railway Passenger Station
-        resourceType: building
-        address: 27 E. 5th St.
-        city: Eugene
-        county: Lane
-        state: OREGON
-        certDate: 1979-03-
-        status: Listed
-        extant: Unknown
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: false
-      model:
-        slug: '79002087'
-        name: Oregon Electric Railway Passenger Station
-        nrhpRef: '79002087'
-        buildingId: 60701f1f-35ca-458b-bad1-4e372eb62723
-        eaveHeightM: 7.6
-        totalHeightM: 8.55
-        heightNote: Central 25ft (7.6m) from text; Overture 6.44m is merged-complex average
-        city: Eugene
-        county: Lane
-        address: 27 E. 5th St.
-        confidence: high
-        provisional: false
-        lon: -123.0922243
-        lat: 44.0546512
-        heightSource: overture-height
-        path: models/oregon/by-gers/60701f1f-35ca-458b-bad1-4e372eb62723/model.gltf
-        bytes: 184260
-        triangles: 1238
-        nrhpRefs:
-        - '79002087'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/79002087.py
-          review: pipeline/manual-review/79002087-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 60701f1f-35ca-458b-bad1-4e372eb62723
-        nrhpRef: '79002087'
-        matchScore: 103.6
-        runnerUpScore: 24.9
-        evidence:
-        - 'Text: 1914 Georgian Revival red brick, central 58x36ft 25ft high 3 arched lights N+S, wings 41x30ft, copper marquee
-          S entries, stone lintels/voussoirs/bas-reliefs, belt course, balustrade over cornice, hipped roofs'
-        - 'Photos viewed: tall central block, 3 Palladian arches+marquee, lower wings, white balustrade, patterned brick,
-          stone base'
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w411531872@5
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
-          cache: conflation/oregon/cache/79002087-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
-          cache: conflation/oregon/cache/79002087-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
-        gaps:
-        - 'HELD: footprint 56.4x32.9m merged with adjacent building north of station (text canopy connection); only station
-          S strip (43.3m, matches 140ft text) modelled, northern complex omitted'
-        - Balustrade rendered as parapet band+posts; brick pattern not modelled
-        iterations: 3
-        renders:
-        - pipeline/manual-review/79002087-render1.png
-        - pipeline/manual-review/79002087-render2.png
-        - pipeline/manual-review/79002087-render3.png
-        footprintMismatch: footprint 56.4x32.9m vs station 140x36ft (42.7x11.0m)
-        matchEvidence:
-        - NRHP point 1.1 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.60
-        queueScore: 103.6
-        confidence: high
-        independentReview: true
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/79002087.py
-        review: pipeline/manual-review/79002087-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/79002087-render1.png
-        - pipeline/manual-review/79002087-render2.png
-        - pipeline/manual-review/79002087-render3.png
-        eaveHeightM: 7.6
-        totalHeightM: 8.55
-        bytes: 184260
-        triangles: 1238
-        held: true
-        heldReason: 'Merged footprint: station south strip plus adjacent northern building/complex in one polygon; needs split
-          before publishing'
-        footprintMismatch: footprint 56.4x32.9m vs station 140x36ft (42.7x11.0m)
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
-          cache: conflation/oregon/cache/79002087-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
-          cache: conflation/oregon/cache/79002087-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
-        evidence:
-        - 'Text: 1914 Georgian Revival red brick, central 58x36ft 25ft high 3 arched lights N+S, wings 41x30ft, copper marquee
-          S entries, stone lintels/voussoirs/bas-reliefs, belt course, balustrade over cornice, hipped roofs'
-        - 'Photos viewed: tall central block, 3 Palladian arches+marquee, lower wings, white balustrade, patterned brick,
-          stone base'
-        gaps:
-        - 'HELD: footprint 56.4x32.9m merged with adjacent building north of station (text canopy connection); only station
-          S strip (43.3m, matches 140ft text) modelled, northern complex omitted'
-        - Balustrade rendered as parapet band+posts; brick pattern not modelled
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
-        independentReview: true
-      nrhpRefs:
-      - '79002087'
-      held: true
-      heldReason: 'Merged footprint: station south strip plus adjacent northern building/complex in one polygon; needs split
-        before publishing'
-      independentReview: true
   637b8976-752b-4ceb-b407-263cbece3058:
     gersId: 637b8976-752b-4ceb-b407-263cbece3058
     nrhpRefs:
@@ -9550,249 +8291,6 @@ models:
       - '88001036'
       held: false
       heldReason: null
-  9edd8339-ccb2-4241-a01b-77e80563aee3:
-    gersId: 9edd8339-ccb2-4241-a01b-77e80563aee3
-    nrhpRefs:
-    - '72001083'
-    - '72001082'
-    status: held
-    publishable: false
-    held: true
-    heldReason: duplicate GERS packet with 72001082 (Deady and Villard Halls combined listing) and merged/oversize footprint
-      (78.7x44.6m vs nomination 115x69ft; University Theatre joined west) - not publishable as sited, needs rematch/split
-    heldRefs:
-    - '72001083'
-    - '72001082'
-    staleHeldReason: null
-    county: Lane
-    countySlug: lane
-    alsoInCounties: []
-    modelFile: models-by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3.gltf
-    modelPath: models/oregon/lane/models-by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3.gltf
-    bytes: 201537
-    sha256: 091f90113078d75ae8e064d6d60b69c49f76d1da575bc4e9f51814d711d8cacc
-    web: []
-    metadata:
-      gersId: 9edd8339-ccb2-4241-a01b-77e80563aee3
-      nrhp:
-        ref: '72001083'
-        point:
-        - -123.07632682599996
-        - 44.047157533000075
-        polygon: null
-        name: Villard Hall
-        resourceType: building
-        address: University of Oregon
-        city: Eugene
-        county: Lane
-        state: OREGON
-        certDate: 1972-04-
-        status: Listed
-        extant: 'True'
-        boundaryType: Arbitrary point
-        contributingBuildings: 1
-        isNationalHistoricLandmark: true
-        alsoListedAs:
-        - ref: '72001082'
-          name: Deady and Villard Halls, University of Oregon
-          note: same GERS packet; duplicate listing, modelled once
-      model:
-        slug: '72001083'
-        name: Villard Hall
-        nrhpRef: '72001083'
-        buildingId: 9edd8339-ccb2-4241-a01b-77e80563aee3
-        eaveHeightM: 11.0
-        totalHeightM: 17.4
-        heightNote: Overture heightM 8.93 below two-stories+basement+mansard text/photo form; eave 11, tower caps 16.6
-        city: Eugene
-        county: Lane
-        address: University of Oregon
-        confidence: high
-        provisional: false
-        lon: -123.0767808
-        lat: 44.0471371
-        heightSource: overture-height
-        path: models/oregon/by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3/model.gltf
-        bytes: 201537
-        triangles: 1358
-        nrhpRefs:
-        - '72001083'
-        - '72001082'
-        held: true
-        applied:
-          manual: true
-          method: manual-bespoke-sculpted
-          script: pipeline/manual/72001083.py
-          review: pipeline/manual-review/72001083-REVIEW.md
-      provenance:
-        overtureRelease: 2026-11-18.0
-        gersId: 9edd8339-ccb2-4241-a01b-77e80563aee3
-        nrhpRef: '72001083'
-        matchScore: 95.0
-        runnerUpScore: 23.4
-        evidence:
-        - 'Text: brick/concrete finish 115x69ft, two stories above basement, long faces E/W, corner towers w/ sharp mansard
-          troncs, pseudo-rustication, arched 1st windows, 7 E/W 2nd windows 1-3-1 w/ central salient over door+porches, 3
-          N/S, modillion cornice; University Theatre joined to west face'
-        - 'Photos viewed: east facade pale mansard corner towers, rusticated walls, arched/tall windows; Deady+Villard photos
-          (72001082) show both halls as separate buildings'
-        - 'Duplicate: 72001082 and 72001083 share GERS 9edd8339-ccb2-4241-a01b-77e80563aee3, same footprint geometry - modelled
-          once, both refs in metadata'
-        sources:
-        - OpenStreetMap
-        - Microsoft ML Buildings
-        osmRecordIds:
-        - w155170347@11
-        heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
-          generator, no photo textures
-        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
-        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
-        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
-          cache: conflation/oregon/cache/72001083-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
-          cache: conflation/oregon/cache/72001083-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
-        - kind: nominationText
-          ref: '72001082'
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001082.pdf
-          cache: conflation/oregon/cache/72001082-Text.pdf
-        - kind: nominationPhotos
-          ref: '72001082'
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001082.pdf
-          cache: conflation/oregon/cache/72001082-Photos.pdf
-        gaps:
-        - 'HELD duplicate + merged footprint: 78.7x44.6m/2740m2 vs nomination 35x21m; theatre/additions merged, historic block
-          placed at east envelope only'
-        - 'Render1: mansard read as hip, tower caps squat - mansard steepened/inset, caps raised, porch enlarged'
-        iterations: 3
-        renders:
-        - pipeline/manual-review/72001083-render1.png
-        - pipeline/manual-review/72001083-render2.png
-        - pipeline/manual-review/72001083-render3.png
-        - pipeline/manual-review/72001082-render1.png
-        - pipeline/manual-review/72001082-render2.png
-        - pipeline/manual-review/72001082-render3.png
-        footprintMismatch: Footprint merged/oversize + duplicate GERS; see heldReason
-        matchEvidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
-        queueScore: 95.0
-        confidence: high
-        independentReview:
-          reviewer: independent review (did not sculpt original)
-          date: '2026-12-27'
-          sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
-            photos in Text PDF)
-          comparedRender: render2 vs photos
-          largestDefect: 'Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone
-            walls; Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not
-            in footprint'
-          fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls;
-            HELD unchanged (duplicate GERS + merged footprint)
-          render3:
-          - pipeline/manual-review/72001083-render3.png
-          - pipeline/manual-review/72001082-render3.png
-          verdict: HELD (duplicate GERS + merged footprint; stays held)
-          held: true
-      state: oregon
-      bestModel:
-        kind: manual
-        path: model.gltf
-        script: pipeline/manual/72001083.py
-        review: pipeline/manual-review/72001083-REVIEW.md
-        iterations: 3
-        renders:
-        - pipeline/manual-review/72001083-render1.png
-        - pipeline/manual-review/72001083-render2.png
-        - pipeline/manual-review/72001083-render3.png
-        - pipeline/manual-review/72001082-render1.png
-        - pipeline/manual-review/72001082-render2.png
-        - pipeline/manual-review/72001082-render3.png
-        eaveHeightM: 11.0
-        totalHeightM: 17.4
-        bytes: 201537
-        triangles: 1358
-        held: true
-        heldReason: duplicate GERS packet with 72001082 (Deady and Villard Halls combined listing) and merged/oversize footprint
-          (78.7x44.6m vs nomination 115x69ft; University Theatre joined west) - not publishable as sited, needs rematch/split
-        footprintMismatch: Footprint merged/oversize + duplicate GERS; see heldReason
-        materials:
-        - kind: nominationText
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
-          cache: conflation/oregon/cache/72001083-Text.pdf
-        - kind: nominationPhotos
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
-          cache: conflation/oregon/cache/72001083-Photos.pdf
-        - kind: nrhpAsset
-          url: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
-        - kind: nominationText
-          ref: '72001082'
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001082.pdf
-          cache: conflation/oregon/cache/72001082-Text.pdf
-        - kind: nominationPhotos
-          ref: '72001082'
-          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001082.pdf
-          cache: conflation/oregon/cache/72001082-Photos.pdf
-        evidence:
-        - 'Text: brick/concrete finish 115x69ft, two stories above basement, long faces E/W, corner towers w/ sharp mansard
-          troncs, pseudo-rustication, arched 1st windows, 7 E/W 2nd windows 1-3-1 w/ central salient over door+porches, 3
-          N/S, modillion cornice; University Theatre joined to west face'
-        - 'Photos viewed: east facade pale mansard corner towers, rusticated walls, arched/tall windows; Deady+Villard photos
-          (72001082) show both halls as separate buildings'
-        - 'Duplicate: 72001082 and 72001083 share GERS 9edd8339-ccb2-4241-a01b-77e80563aee3, same footprint geometry - modelled
-          once, both refs in metadata'
-        gaps:
-        - 'HELD duplicate + merged footprint: 78.7x44.6m/2740m2 vs nomination 35x21m; theatre/additions merged, historic block
-          placed at east envelope only'
-        - 'Render1: mansard read as hip, tower caps squat - mansard steepened/inset, caps raised, porch enlarged'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
-          generator, no photo textures
-        independentReview:
-          reviewer: independent review (did not sculpt original)
-          date: '2026-12-27'
-          sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
-            photos in Text PDF)
-          comparedRender: render2 vs photos
-          largestDefect: 'Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone
-            walls; Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not
-            in footprint'
-          fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls;
-            HELD unchanged (duplicate GERS + merged footprint)
-          render3:
-          - pipeline/manual-review/72001083-render3.png
-          - pipeline/manual-review/72001082-render3.png
-          verdict: HELD (duplicate GERS + merged footprint; stays held)
-          held: true
-      nrhpRefs:
-      - '72001083'
-      - '72001082'
-      held: true
-      heldReason: duplicate GERS packet with 72001082 (Deady and Villard Halls combined listing) and merged/oversize footprint
-        (78.7x44.6m vs nomination 115x69ft; University Theatre joined west) - not publishable as sited, needs rematch/split
-      independentReview:
-        reviewer: independent review (did not sculpt original)
-        date: '2026-12-27'
-        sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
-          photos in Text PDF)
-        comparedRender: render2 vs photos
-        largestDefect: 'Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone
-          walls; Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not in
-          footprint'
-        fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls;
-          HELD unchanged (duplicate GERS + merged footprint)
-        render3:
-        - pipeline/manual-review/72001083-render3.png
-        - pipeline/manual-review/72001082-render3.png
-        verdict: HELD (duplicate GERS + merged footprint; stays held)
-        held: true
   aa30599c-55b8-4627-9000-b18ccc676e46:
     gersId: aa30599c-55b8-4627-9000-b18ccc676e46
     nrhpRefs:
@@ -14373,3 +12871,2416 @@ models:
         finding: rolling-door front read as small windows; large rolling door + eave trim band added
         render: pipeline/manual-review/80003335-render3.png
         verdict: publishable
+  24cc7692-cef7-4584-b7bf-b1e4d56cd1b2:
+    gersId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+    nrhpRefs:
+    - '91001558'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2.gltf
+    modelPath: models/oregon/lane/models-by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2.gltf
+    bytes: 28748
+    sha256: 33c5e9711a5e4effff54aa6bcf6bb9bd86b92980ae9d3b35c8c1ff6f990951cf
+    web:
+    - ref: '91001558'
+      name: Cochran--Rice Farm Complex
+      city: Cottage Grove
+      county: Lane
+      address: 993 N. Lane St.
+      lon: -123.05315787267757
+      lat: 43.80491866738647
+      gers: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+      manual: true
+      assumptive: true
+      eave: 3.9
+      total: 6.2
+      bytes: 28748
+      path: models/oregon/lane/models-by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2.gltf
+      iterations: 2
+      gaps: &id002
+      - Oversize vs house plan labelled; complex barn/shed not modelled (main house only)
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
+      matchEvidence: &id001
+      - Current 24cc7692 contains exact 993 N Lane St, 183m2 vs 128m2 house+porches ~150m2, stepped polygon articulates house+porch
+        mass
+      - 7d0130d3 74.7m2 exact-address-near rejected too small/outbuilding; mini-storage rejected
+      independentReview: false
+    metadata:
+      gersId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+      nrhp:
+        ref: '91001558'
+        point:
+        - -123.05365388299998
+        - 43.80520230800005
+        polygon: null
+        name: Cochran--Rice Farm Complex
+        resourceType: building
+        address: 993 N. Lane St.
+        city: Cottage Grove
+        county: Lane
+        state: OREGON
+        certDate: 1991-10-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 3
+        isNationalHistoricLandmark: false
+      model:
+        slug: '91001558'
+        name: Cochran--Rice Farm Complex
+        nrhpRef: '91001558'
+        buildingId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+        eaveHeightM: 3.9
+        totalHeightM: 6.2
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Cottage Grove
+        county: Lane
+        address: 993 N. Lane St.
+        confidence: medium
+        provisional: false
+        lon: -123.0531597
+        lat: 43.8049142
+        heightSource: overture-height
+        path: models/oregon/by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2/model.gltf
+        bytes: 94927
+        triangles: 616
+        nrhpRefs:
+        - '91001558'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/91001558.py
+          review: pipeline/manual-review/91001558-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+        nrhpRef: '91001558'
+        matchScore: 65.5
+        runnerUpScore: 43.9
+        evidence:
+        - 'Sec7: house c.1910 1.5st Bungalow 30x46ft, wood shingle siding, pavilion hip/gable roof E-W, projecting front/rear
+          porches, raised concrete foundation; complex also barn/shed; photo Dr Pierce barn distant'
+        - Queue footprint 183m2 height 5.0191144943237305 score 65.5 front azimuth ~28
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1105499539@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
+          cache: conflation/oregon/cache/91001558-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
+          cache: conflation/oregon/cache/91001558-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
+        gaps:
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
+          palette from nomination material/photo tone where B/W
+        - 'HELD: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91001558-render1.png
+        - pipeline/manual-review/91001558-render2.png
+        - pipeline/manual-review/91001558-render3.png
+        footprintMismatch: footprint-oversize
+        matchEvidence:
+        - NRHP point 41.5 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 65.5
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/91001558.py
+        review: pipeline/manual-review/91001558-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91001558-render1.png
+        - pipeline/manual-review/91001558-render2.png
+        - pipeline/manual-review/91001558-render3.png
+        eaveHeightM: 3.9
+        totalHeightM: 6.2
+        bytes: 94927
+        triangles: 616
+        held: true
+        heldReason: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch
+        footprintMismatch: footprint-oversize
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
+          cache: conflation/oregon/cache/91001558-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
+          cache: conflation/oregon/cache/91001558-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91001558
+        evidence:
+        - 'Sec7: house c.1910 1.5st Bungalow 30x46ft, wood shingle siding, pavilion hip/gable roof E-W, projecting front/rear
+          porches, raised concrete foundation; complex also barn/shed; photo Dr Pierce barn distant'
+        - Queue footprint 183m2 height 5.0191144943237305 score 65.5 front azimuth ~28
+        gaps:
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
+          palette from nomination material/photo tone where B/W
+        - 'HELD: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+      nrhpRefs:
+      - '91001558'
+      held: true
+      heldReason: Footprint 183m2 vs house 30x46ft=128m2 + porches; oversize/merges complex mass, needs rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 22)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos for 11000295/100002647/14000961/15000052;
+          substitute SHPO description, no nomination photo, for 100006186) and render2, fixed largest discrepancy in the bespoke
+          script, regenerated, rendered render3. No procedural/generator model.
+        finding: held confirmed (oversize footprint merges farm-complex mass); raised concrete foundation and projecting front
+          porch posts per Sec7 added, barn not modelled as house; held flag retained
+        verdict: held
+        render: pipeline/manual-review/91001558-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/91001558-candidates.png
+        chosenGers: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+        previousGers: 24cc7692-cef7-4584-b7bf-b1e4d56cd1b2
+        distanceM: 41.5
+        areaM2: 183.0
+        widthM: 18.9
+        depthM: 17.6
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w1105499539@1
+          update_time: '2022-10-20T11:57:50.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9672999978065491
+        nearAddresses:
+        - number: '993'
+          street: North Lane Street
+          distM: 0.0
+          inside: true
+        - number: '991'
+          street: North Lane Street
+          distM: 23.7
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe: *id001
+        evidence:
+          summary: 1.5st Bungalow house 30x46ft wood shingle pavilion hip/gable projecting porches raised foundation; barn/shed/garage
+            separate
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001558.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001558.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/91001558
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/91001558-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/91001558-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/24cc7692-cef7-4584-b7bf-b1e4d56cd1b2.gltf
+          bytes: 28748
+          sha256: 33c5e9711a5e4effff54aa6bcf6bb9bd86b92980ae9d3b35c8c1ff6f990951cf
+          iterations: 2
+          eaveHeightM: 3.9
+          totalHeightM: 6.2
+          script: conflation/oregon-clackamas-lane-yamhill/91001558.py
+          review: conflation/oregon-clackamas-lane-yamhill/91001558-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/91001558-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/91001558-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 3
+            materials: 3.5
+            footprintFit: 2.5
+          gaps: *id002
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  3071015b-2e36-4da7-a180-ce5013f64b71:
+    gersId: 3071015b-2e36-4da7-a180-ce5013f64b71
+    nrhpRefs:
+    - '98000206'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/3071015b-2e36-4da7-a180-ce5013f64b71.gltf
+    modelPath: models/oregon/lane/models-by-gers/3071015b-2e36-4da7-a180-ce5013f64b71.gltf
+    bytes: 19894
+    sha256: 4e2779f934214f22cbf1d6d1cdc382d5a8fac1653ac389ec012339f7d609b364
+    web:
+    - ref: '98000206'
+      name: Shinn, Horace J. and Ann S., Cottage
+      city: Cottage Grove
+      county: Lane
+      address: 1308 Ash Ave.
+      lon: -123.07064854638494
+      lat: 43.7987413689369
+      gers: 3071015b-2e36-4da7-a180-ce5013f64b71
+      manual: true
+      assumptive: true
+      eave: 3.9
+      total: 7.4
+      bytes: 19894
+      path: models/oregon/lane/models-by-gers/3071015b-2e36-4da7-a180-ce5013f64b71.gltf
+      iterations: 2
+      gaps: &id004
+      - NW merged block not modelled; shared polygon split needed
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
+      matchEvidence: &id003
+      - Current 3071015b named Shinn Cottage contains exact 1308 Ash Ave point inside; L polygon south block 13x15.4m delineated
+        cottage+turret+veranda, NW block rejected rear/garage mass
+      - Birch Ave Dental/South Lane Mental Health named rejected
+      independentReview: false
+    metadata:
+      gersId: 3071015b-2e36-4da7-a180-ce5013f64b71
+      nrhp:
+        ref: '98000206'
+        point:
+        - -123.07055444899999
+        - 43.79871028100007
+        polygon: null
+        name: Shinn, Horace J. and Ann S., Cottage
+        resourceType: building
+        address: 1308 Ash Ave.
+        city: Cottage Grove
+        county: Lane
+        state: OREGON
+        certDate: 1998-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '98000206'
+        name: Shinn, Horace J. and Ann S., Cottage
+        nrhpRef: '98000206'
+        buildingId: 3071015b-2e36-4da7-a180-ce5013f64b71
+        eaveHeightM: 3.9
+        totalHeightM: 10.7
+        heightNote: Queue 4.51m below turret/ridge in photos
+        city: Cottage Grove
+        county: Lane
+        address: 1308 Ash Ave.
+        confidence: high
+        provisional: false
+        lon: -123.0706174
+        lat: 43.7987014
+        heightSource: overture-height
+        path: models/oregon/by-gers/3071015b-2e36-4da7-a180-ce5013f64b71/model.gltf
+        bytes: 79919
+        triangles: 512
+        nrhpRefs:
+        - '98000206'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/98000206.py
+          review: pipeline/manual-review/98000206-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 3071015b-2e36-4da7-a180-ce5013f64b71
+        nrhpRef: '98000206'
+        matchScore: 140.0
+        runnerUpScore: 37.3
+        evidence: 'Sec7+photos: Queen Anne 1.5-story hip-roof cottage, octagonal SE turret with conical bellcast tent roof+finial,
+          cutaway wrap-around veranda S+E on Tuscan columns, cant bays east, steep south gable dormer, patterned-shingle frieze,
+          rustic siding.'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w908355824@3
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
+          cache: conflation/oregon/cache/98000206-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
+          cache: conflation/oregon/cache/98000206-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
+        gaps: 'HELD: L footprint 308m2/19.6x25m merges cottage with rear/north volume (new garage zone in text), oversize
+          vs 1.5-story cottage; veranda cutaway approximated.'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98000206-render1.png
+        - pipeline/manual-review/98000206-render2.png
+        - pipeline/manual-review/98000206-render3.png
+        footprintMismatch: footprint merged/oversize vs nomination cottage
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 140.0
+        confidence: high
+        independentReview:
+          reviewer: separate reviewer agent (did not sculpt tranche 8)
+          iterations: 3
+          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
+            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
+            discrepancy in pipeline/manual/98000206.py, regenerated model.gltf and render3, re-checked render3.
+          fixes:
+          - HELD confirmed (308m2 L footprint merges cottage+rear volume, oversize vs 1.5-storey cottage); turret conical
+            cap strengthened for the held record only
+          verdict: held
+          heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
+          renders:
+          - pipeline/manual-review/98000206-render1.png
+          - pipeline/manual-review/98000206-render2.png
+          - pipeline/manual-review/98000206-render3.png
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/98000206.py
+        review: pipeline/manual-review/98000206-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98000206-render1.png
+        - pipeline/manual-review/98000206-render2.png
+        - pipeline/manual-review/98000206-render3.png
+        eaveHeightM: 3.9
+        totalHeightM: 10.7
+        bytes: 79919
+        triangles: 512
+        held: true
+        heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
+        footprintMismatch: footprint merged/oversize vs nomination cottage
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
+          cache: conflation/oregon/cache/98000206-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
+          cache: conflation/oregon/cache/98000206-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000206
+        evidence: 'Sec7+photos: Queen Anne 1.5-story hip-roof cottage, octagonal SE turret with conical bellcast tent roof+finial,
+          cutaway wrap-around veranda S+E on Tuscan columns, cant bays east, steep south gable dormer, patterned-shingle frieze,
+          rustic siding.'
+        gaps: 'HELD: L footprint 308m2/19.6x25m merges cottage with rear/north volume (new garage zone in text), oversize
+          vs 1.5-story cottage; veranda cutaway approximated.'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate reviewer agent (did not sculpt tranche 8)
+          iterations: 3
+          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
+            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
+            discrepancy in pipeline/manual/98000206.py, regenerated model.gltf and render3, re-checked render3.
+          fixes:
+          - HELD confirmed (308m2 L footprint merges cottage+rear volume, oversize vs 1.5-storey cottage); turret conical
+            cap strengthened for the held record only
+          verdict: held
+          heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
+          renders:
+          - pipeline/manual-review/98000206-render1.png
+          - pipeline/manual-review/98000206-render2.png
+          - pipeline/manual-review/98000206-render3.png
+      nrhpRefs:
+      - '98000206'
+      held: true
+      heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
+      independentReview:
+        reviewer: separate reviewer agent (did not sculpt tranche 8)
+        iterations: 3
+        method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
+          not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
+          discrepancy in pipeline/manual/98000206.py, regenerated model.gltf and render3, re-checked render3.
+        fixes:
+        - HELD confirmed (308m2 L footprint merges cottage+rear volume, oversize vs 1.5-storey cottage); turret conical cap
+          strengthened for the held record only
+        verdict: held
+        heldReason: HELD footprint 308m2 L-shape merged cottage+rear/garage volume oversize
+        renders:
+        - pipeline/manual-review/98000206-render1.png
+        - pipeline/manual-review/98000206-render2.png
+        - pipeline/manual-review/98000206-render3.png
+      iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/98000206-candidates.png
+        chosenGers: 3071015b-2e36-4da7-a180-ce5013f64b71
+        previousGers: 3071015b-2e36-4da7-a180-ce5013f64b71
+        distanceM: 0.0
+        areaM2: 307.9
+        widthM: 19.6
+        depthM: 25.2
+        name: Horace J. and Ann S. Shinn Cottage
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w908355824@3
+          update_time: '2025-05-14T11:12:05.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9865999817848206
+        nearAddresses:
+        - number: '1308'
+          street: Ash Avenue
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Birch Avenue Dental
+          categories: null
+          addresses:
+          - freeform: 1325 Birch Ave
+            locality: Cottage Grove
+            postcode: '97424'
+            region: US-OR
+            country: US
+          distM: 24.9
+          inside: false
+        rejectionReassignmentLobe: *id003
+        evidence:
+          summary: Queen Anne 1.5st hip octagonal SE turret conical cap wrap veranda S+E cant bays E dormer patterned frieze
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000206.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000206.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/98000206
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/98000206-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/98000206-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/3071015b-2e36-4da7-a180-ce5013f64b71.gltf
+          bytes: 19894
+          sha256: 4e2779f934214f22cbf1d6d1cdc382d5a8fac1653ac389ec012339f7d609b364
+          iterations: 2
+          eaveHeightM: 3.9
+          totalHeightM: 7.4
+          script: conflation/oregon-clackamas-lane-yamhill/98000206.py
+          review: conflation/oregon-clackamas-lane-yamhill/98000206-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/98000206-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/98000206-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 4
+            materials: 3.5
+            footprintFit: 3
+          gaps: *id004
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  3227ba9f-3b87-40a1-a92e-6604ac83ecc6:
+    gersId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+    nrhpRefs:
+    - '06000662'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6.gltf
+    modelPath: models/oregon/lane/models-by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6.gltf
+    bytes: 23292
+    sha256: 926cbcd4d7151c34443af9204bb1726159dadb6d87c2740250640e83594f97e7
+    web:
+    - ref: '06000662'
+      name: Marx--Schaefers House
+      city: Eugene
+      county: Lane
+      address: 1718 Lincoln St.
+      lon: -123.09737490238209
+      lat: 44.04090587426033
+      gers: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+      manual: true
+      assumptive: true
+      eave: 3.9
+      total: 7.0
+      bytes: 23292
+      path: models/oregon/lane/models-by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6.gltf
+      iterations: 2
+      gaps: &id006
+      - East strip not modelled; shared polygon split needed
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
+      matchEvidence: &id005
+      - Current 3227ba9f contains exact 1718 Lincoln St; elongated 230m2 polygon west block ~13x13.2m delineated square house,
+        east strip rejected garage/adjacent merged mass
+      - c75e0355 58.8m2 rejected garage-scale; c7384f2f 1744 Lincoln rejected neighbour
+      independentReview: false
+    metadata:
+      gersId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+      nrhp:
+        ref: '06000662'
+        point:
+        - -123.09716531899994
+        - 44.04082099900006
+        polygon: null
+        name: Marx--Schaefers House
+        resourceType: building
+        address: 1718 Lincoln St.
+        city: Eugene
+        county: Lane
+        state: OREGON
+        certDate: 2006-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '06000662'
+        name: Marx--Schaefers House
+        nrhpRef: '06000662'
+        buildingId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+        eaveHeightM: 3.9
+        totalHeightM: 7.0
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 5.392296314239502
+        city: Eugene
+        county: Lane
+        address: 1718 Lincoln St.
+        confidence: medium
+        provisional: false
+        lon: -123.0973761
+        lat: 44.0409098
+        heightSource: overture-height
+        path: models/oregon/by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6/model.gltf
+        bytes: 74341
+        triangles: 473
+        nrhpRefs:
+        - '06000662'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/06000662.py
+          review: pipeline/manual-review/06000662-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+        nrhpRef: '06000662'
+        matchScore: 77.6
+        runnerUpScore: 51.9
+        evidence: 1.5st Craftsman square plan weatherboard, side-facing gable composition roof wide bargeboards eave brackets,
+          large east gable dormer 6 casements, east entry porch south half grouped square posts gable roof solid railing,
+          north porch similar, 6/1 sash, brick chimneys east/north; colour photos east/north/west, dormer/porch detail
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w915682550@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
+          cache: conflation/oregon/cache/06000662-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
+          cache: conflation/oregon/cache/06000662-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/06000662-render1.png
+        - pipeline/manual-review/06000662-render2.png
+        - pipeline/manual-review/06000662-render3.png
+        footprintMismatch: footprint-oversize-merged-garage
+        matchEvidence:
+        - NRHP point 6.8 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.6
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing
+            garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent)
+            with the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/06000662-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/06000662.py
+        review: pipeline/manual-review/06000662-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/06000662-render1.png
+        - pipeline/manual-review/06000662-render2.png
+        - pipeline/manual-review/06000662-render3.png
+        eaveHeightM: 3.9
+        totalHeightM: 7.0
+        bytes: 74341
+        triangles: 473
+        held: true
+        heldReason: HELD footprint 230m2/22.0x13.4m elongated merged polygon vs basically square-plan 1.5st house with detached
+          garage in Section 7; needs rematch/split
+        footprintMismatch: footprint-oversize-merged-garage
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
+          cache: conflation/oregon/cache/06000662-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
+          cache: conflation/oregon/cache/06000662-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
+        evidence: 1.5st Craftsman square plan weatherboard, side-facing gable composition roof wide bargeboards eave brackets,
+          large east gable dormer 6 casements, east entry porch south half grouped square posts gable roof solid railing,
+          north porch similar, 6/1 sash, brick chimneys east/north; colour photos east/north/west, dormer/porch detail
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing
+            garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent)
+            with the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/06000662-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '06000662'
+      held: true
+      heldReason: HELD footprint 230m2/22.0x13.4m elongated merged polygon vs basically square-plan 1.5st house with detached
+        garage in Section 7; needs rematch/split
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+          model.'
+        finding: 'DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing
+          garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent) with
+          the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.'
+        verdict: held
+        render: pipeline/manual-review/06000662-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/06000662-candidates.png
+        chosenGers: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+        previousGers: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
+        distanceM: 6.8
+        areaM2: 230.1
+        widthM: 22.0
+        depthM: 13.5
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w915682550@2
+          update_time: '2023-01-03T00:44:03.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9962000250816345
+        nearAddresses:
+        - number: '1718'
+          street: Lincoln Street
+          distM: 0.0
+          inside: true
+        - number: '340'
+          street: West 17th Avenue
+          distM: 10.6
+          inside: false
+        nearPlaces: []
+        rejectionReassignmentLobe: *id005
+        evidence:
+          summary: 1.5st Craftsman square-plan weatherboard side gable E dormer 6 casements E porch grouped posts 6/1 sash
+            brick chimneys, detached garage
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/06000662
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/06000662-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/06000662-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6.gltf
+          bytes: 23292
+          sha256: 926cbcd4d7151c34443af9204bb1726159dadb6d87c2740250640e83594f97e7
+          iterations: 2
+          eaveHeightM: 3.9
+          totalHeightM: 7.0
+          script: conflation/oregon-clackamas-lane-yamhill/06000662.py
+          review: conflation/oregon-clackamas-lane-yamhill/06000662-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/06000662-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/06000662-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 3
+          gaps: *id006
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  40a0a9f3-ab2c-4759-8663-95666dd42445:
+    gersId: 40a0a9f3-ab2c-4759-8663-95666dd42445
+    nrhpRefs:
+    - '83002159'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
+    modelPath: models/oregon/lane/models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
+    bytes: 29955
+    sha256: 9eb025d7df3943b500f476715761a6297d42e36389070e2e8b415d4af70a51b4
+    web:
+    - ref: '83002159'
+      name: Springfield General Hospital
+      city: Springfield
+      county: Lane
+      address: 846 F St.
+      lon: -123.01436426507163
+      lat: 44.05165087737531
+      gers: 40a0a9f3-ab2c-4759-8663-95666dd42445
+      manual: true
+      assumptive: true
+      eave: 7.6
+      total: 10.2
+      bytes: 29955
+      path: models/oregon/lane/models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
+      iterations: 2
+      gaps: &id008
+      - Oversize/rear addition merged labelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
+      matchEvidence: &id007
+      - Current 40a0a9f3 named Pollard House Apartments contains exact 846 F St x3 + Springfield General Hospital place, point
+        inside; 318m2 vs 198m2+veranda/rear addition, notch articulates rear mass
+      - 51710782/6e1408e6 exact-address-near rejected adjacent apartment masses
+      independentReview: false
+    metadata:
+      gersId: 40a0a9f3-ab2c-4759-8663-95666dd42445
+      nrhp:
+        ref: '83002159'
+        point:
+        - -123.01430286199997
+        - 44.05155719000004
+        polygon: null
+        name: Springfield General Hospital
+        resourceType: building
+        address: 846 F St.
+        city: Springfield
+        county: Lane
+        state: OREGON
+        certDate: 1983-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '83002159'
+        name: Springfield General Hospital
+        nrhpRef: '83002159'
+        buildingId: 40a0a9f3-ab2c-4759-8663-95666dd42445
+        eaveHeightM: 7.6
+        totalHeightM: 10.2
+        heightNote: 'Height source: overture-height. Generic procedural model; roof/windows/material inferred.'
+        city: Springfield
+        county: Lane
+        address: 846 F St.
+        confidence: high
+        provisional: false
+        lon: -123.0143658
+        lat: 44.0516473
+        heightSource: overture-height
+        path: models/oregon/by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445/model.gltf
+        bytes: 130682
+        triangles: 870
+        nrhpRefs:
+        - '83002159'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/83002159.py
+          review: pipeline/manual-review/83002159-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 40a0a9f3-ab2c-4759-8663-95666dd42445
+        nrhpRef: '83002159'
+        matchScore: 140.0
+        runnerUpScore: 51.6
+        evidence: 'Sec7+photos: 2-story shiplap 38x56ft, gable ridge follows long axis, small cross-axial gables centred in
+          side elevations, full-width two-story south veranda solid railings on posts, overhanging eaves exposed rafters +
+          triangular gable brackets.'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1104537571@5
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
+          cache: conflation/oregon/cache/83002159-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
+          cache: conflation/oregon/cache/83002159-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
+        gaps: 'HELD: footprint 318m2 13.8x24.5m vs nomination 38x56ft (~198m2); merged veranda/rear addition oversize.'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/83002159-render1.png
+        - pipeline/manual-review/83002159-render2.png
+        - pipeline/manual-review/83002159-render3.png
+        footprintMismatch: footprint oversize
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 140.0
+        confidence: high
+        independentReview:
+          reviewer: separate reviewer agent (did not sculpt tranche 8)
+          iterations: 3
+          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
+            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
+            discrepancy in pipeline/manual/83002159.py, regenerated model.gltf and render3, re-checked render3.
+          fixes:
+          - HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails
+            added for the held record only
+          verdict: held
+          heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
+          renders:
+          - pipeline/manual-review/83002159-render1.png
+          - pipeline/manual-review/83002159-render2.png
+          - pipeline/manual-review/83002159-render3.png
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/83002159.py
+        review: pipeline/manual-review/83002159-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/83002159-render1.png
+        - pipeline/manual-review/83002159-render2.png
+        - pipeline/manual-review/83002159-render3.png
+        eaveHeightM: 7.6
+        totalHeightM: 10.2
+        bytes: 130682
+        triangles: 870
+        held: true
+        heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
+        footprintMismatch: footprint oversize
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
+          cache: conflation/oregon/cache/83002159-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
+          cache: conflation/oregon/cache/83002159-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002159
+        evidence: 'Sec7+photos: 2-story shiplap 38x56ft, gable ridge follows long axis, small cross-axial gables centred in
+          side elevations, full-width two-story south veranda solid railings on posts, overhanging eaves exposed rafters +
+          triangular gable brackets.'
+        gaps: 'HELD: footprint 318m2 13.8x24.5m vs nomination 38x56ft (~198m2); merged veranda/rear addition oversize.'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate reviewer agent (did not sculpt tranche 8)
+          iterations: 3
+          method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
+            not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
+            discrepancy in pipeline/manual/83002159.py, regenerated model.gltf and render3, re-checked render3.
+          fixes:
+          - HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails
+            added for the held record only
+          verdict: held
+          heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
+          renders:
+          - pipeline/manual-review/83002159-render1.png
+          - pipeline/manual-review/83002159-render2.png
+          - pipeline/manual-review/83002159-render3.png
+      nrhpRefs:
+      - '83002159'
+      held: true
+      heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
+      independentReview:
+        reviewer: separate reviewer agent (did not sculpt tranche 8)
+        iterations: 3
+        method: Re-read nomination Section 7 from conflation/oregon/cache (substitute/text-only labelled where Photos/Text
+          not digitized), viewed nomination photos/substitute and render2, compared form/footprint/dimensions, fixed largest
+          discrepancy in pipeline/manual/83002159.py, regenerated model.gltf and render3, re-checked render3.
+        fixes:
+        - HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails
+          added for the held record only
+        verdict: held
+        heldReason: HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
+        renders:
+        - pipeline/manual-review/83002159-render1.png
+        - pipeline/manual-review/83002159-render2.png
+        - pipeline/manual-review/83002159-render3.png
+      iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/83002159-candidates.png
+        chosenGers: 40a0a9f3-ab2c-4759-8663-95666dd42445
+        previousGers: 40a0a9f3-ab2c-4759-8663-95666dd42445
+        distanceM: 0.0
+        areaM2: 318.5
+        widthM: 13.8
+        depthM: 24.6
+        name: Pollard House Apartments
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w1104537571@5
+          update_time: '2026-08-21T23:22:40.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9948999881744385
+        nearAddresses:
+        - number: '846'
+          street: F Street
+          distM: 0.0
+          inside: true
+        - number: '846'
+          street: F Street
+          distM: 0.0
+          inside: true
+        - number: '846'
+          street: F Street
+          distM: 0.0
+          inside: true
+        - number: '846'
+          street: F Street
+          distM: 0.0
+          inside: true
+        - number: '846'
+          street: F Street
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Springfield General Hospital
+          categories: null
+          addresses:
+          - freeform: 846 F St
+            locality: Springfield
+            postcode: '97477'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        rejectionReassignmentLobe: *id007
+        evidence:
+          summary: 1914 2st shiplap hospital 38x56ft cross gables full-width 2st S veranda brackets
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/83002159
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/83002159-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/83002159-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
+          bytes: 29955
+          sha256: 9eb025d7df3943b500f476715761a6297d42e36389070e2e8b415d4af70a51b4
+          iterations: 2
+          eaveHeightM: 7.6
+          totalHeightM: 10.2
+          script: conflation/oregon-clackamas-lane-yamhill/83002159.py
+          review: conflation/oregon-clackamas-lane-yamhill/83002159-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/83002159-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/83002159-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 3.5
+            materials: 3.5
+            footprintFit: 2.5
+          gaps: *id008
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  44c94e07-102d-45e5-989c-0e1c4c0e56ba:
+    gersId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+    nrhpRefs:
+    - '83002158'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba.gltf
+    modelPath: models/oregon/lane/models-by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba.gltf
+    bytes: 31715
+    sha256: a683143913caddaf1bdd430a7893f7fa7c294e802ad1aa49b5eac7064b4ff448
+    web:
+    - ref: '83002158'
+      name: Alpha Tau Omega Fraternity House (Old)
+      city: Eugene
+      county: Lane
+      address: 1143 Oak St.
+      lon: -123.09086330066981
+      lat: 44.04723615668782
+      gers: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+      manual: true
+      assumptive: true
+      eave: 7.2
+      total: 11.8
+      bytes: 31715
+      path: models/oregon/lane/models-by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba.gltf
+      iterations: 2
+      gaps: &id010
+      - North strip not modelled; point offset labelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
+      matchEvidence: &id009
+      - Current 44c94e07 contains exact 1143 Oak St x3; south block 25.4x11.8m delineated vs 22.9x9.1m house+porch, north
+        strip rejected neighbouring/porch mass; NRHP point 16.7m S labelled
+      - Aurora Building/First Christian Church named rejected
+      independentReview: false
+    metadata:
+      gersId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+      nrhp:
+        ref: '83002158'
+        point:
+        - -123.09094646399996
+        - 44.04702049600007
+        polygon: null
+        name: Alpha Tau Omega Fraternity House (Old)
+        resourceType: building
+        address: 1143 Oak St.
+        city: Eugene
+        county: Lane
+        state: OREGON
+        certDate: 1983-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '83002158'
+        name: Alpha Tau Omega Fraternity House (Old)
+        nrhpRef: '83002158'
+        buildingId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+        eaveHeightM: 7.2
+        totalHeightM: 11.8
+        heightNote: Eave/total from nomination stories/form/photo checked vs Overture height; see evidence
+        city: Eugene
+        county: Lane
+        address: 1143 Oak St.
+        confidence: medium
+        provisional: false
+        lon: -123.0908688
+        lat: 44.0472244
+        heightSource: overture-height
+        path: models/oregon/by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba/model.gltf
+        bytes: 164667
+        triangles: 1094
+        nrhpRefs:
+        - '83002158'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/83002158.py
+          review: pipeline/manual-review/83002158-REVIEW.md
+        heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
+          volume, rematch/split needed
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+        nrhpRef: '83002158'
+        matchScore: 79.1
+        runnerUpScore: 45.7
+        evidence:
+        - 2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers
+          each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1079522648@3
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
+          cache: conflation/oregon/cache/83002158-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
+          cache: conflation/oregon/cache/83002158-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/83002158-render1.png
+        - pipeline/manual-review/83002158-render2.png
+        - pipeline/manual-review/83002158-render3.png
+        footprintMismatch: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges
+          porch/neighbouring volume, rematch/split needed
+        matchEvidence:
+        - NRHP point 16.7 m from footprint
+        - exact Overture address inside/on footprint
+        - name similarity 0.25
+        queueScore: 79.1
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/83002158.py
+        review: pipeline/manual-review/83002158-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/83002158-render1.png
+        - pipeline/manual-review/83002158-render2.png
+        - pipeline/manual-review/83002158-render3.png
+        eaveHeightM: 7.2
+        totalHeightM: 11.8
+        bytes: 164667
+        triangles: 1094
+        held: true
+        heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
+          volume, rematch/split needed
+        footprintMismatch: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges
+          porch/neighbouring volume, rematch/split needed
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
+          cache: conflation/oregon/cache/83002158-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
+          cache: conflation/oregon/cache/83002158-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/83002158
+        evidence:
+        - 2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers
+          each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 14
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF
+          substituteViewed: false
+          render2Compared: true
+          render3: pipeline/manual-review/83002158-render3.png
+          fix: 'HELD confirmed: encircling porch/deck enlarged per Sec7/photos; footprint contradiction stands'
+          verdict: held
+          demotedFromPublishable: false
+          heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges
+            porch/neighbouring volume, rematch/split needed
+      nrhpRefs:
+      - '83002158'
+      held: true
+      heldReason: HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring
+        volume, rematch/split needed
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/83002158-candidates.png
+        chosenGers: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+        previousGers: 44c94e07-102d-45e5-989c-0e1c4c0e56ba
+        distanceM: 16.7
+        areaM2: 353.6
+        widthM: 25.4
+        depthM: 18.9
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w1079522648@3
+          update_time: '2024-02-27T05:14:07.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9261000156402588
+        nearAddresses:
+        - number: '1143'
+          street: Oak Street
+          distM: 0.0
+          inside: true
+        - number: '1143'
+          street: Oak Street
+          distM: 0.0
+          inside: true
+        - number: '1143'
+          street: Oak Street
+          distM: 0.0
+          inside: true
+        - number: '1143'
+          street: Oak Street
+          distM: 0.0
+          inside: true
+        - number: '1143'
+          street: Oak Street
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Pacres Mortgage
+          categories: null
+          addresses:
+          - freeform: 1143 Oak St Ste 3
+            locality: Eugene
+            postcode: 97401-5644
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Edmunson Barnhart Knight, P.c.
+          categories: null
+          addresses:
+          - freeform: 1143 Oak St  Ste 300
+            locality: Eugene
+            postcode: 97401-5646
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Beta Theta Pi Fraternity House, Old
+          categories: null
+          addresses:
+          - freeform: ''
+            locality: Eugene
+            postcode: '97401'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Northwest Retirement Plan Services
+          categories: null
+          addresses:
+          - freeform: 1143 Oak St
+            locality: Eugene
+            postcode: 97401-3518
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Radiant Community Arts
+          categories: null
+          addresses:
+          - freeform: 110 E 11th Ave
+            locality: Eugene
+            postcode: 97401-3537
+            region: US-OR
+            country: US
+          distM: 20.7
+          inside: false
+        rejectionReassignmentLobe: *id009
+        evidence:
+          summary: 2.5st Craftsman concrete block 30x75ft E-W hip bell-cast dormers faces W Oak wraparound porch
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002158.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002158.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/83002158
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/83002158-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/83002158-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/44c94e07-102d-45e5-989c-0e1c4c0e56ba.gltf
+          bytes: 31715
+          sha256: a683143913caddaf1bdd430a7893f7fa7c294e802ad1aa49b5eac7064b4ff448
+          iterations: 2
+          eaveHeightM: 7.2
+          totalHeightM: 11.8
+          script: conflation/oregon-clackamas-lane-yamhill/83002158.py
+          review: conflation/oregon-clackamas-lane-yamhill/83002158-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/83002158-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/83002158-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3
+            features: 3
+            materials: 3
+            footprintFit: 2.5
+          gaps: *id010
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa:
+    gersId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+    nrhpRefs:
+    - '79002088'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa.gltf
+    modelPath: models/oregon/lane/models-by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa.gltf
+    bytes: 57555
+    sha256: 5e5eb00dde053ca1381c2593b2dbe882b81d54d05175a2b8460fd1c54090194b
+    web:
+    - ref: '79002088'
+      name: Campbell, Robert E., House
+      city: Springfield
+      county: Lane
+      address: 890 Aspen Dr.
+      lon: -123.0429172829176
+      lat: 44.053643692741495
+      gers: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+      manual: true
+      assumptive: true
+      eave: 4.6
+      total: 8.4
+      bytes: 57555
+      path: models/oregon/lane/models-by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa.gltf
+      iterations: 2
+      gaps: &id012
+      - Polygon oversize ~194m2 vs T plan+porches; fit borderline 2.5
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
+      matchEvidence: &id011
+      - Current 51b021f9 contains exact 890 Aspen St, T-stepped polygon articulates main+wing vs 108m2 ground floor+porches,
+        oversize labelled
+      - Nearest neighbours 17m+ rejected other houses
+      independentReview: false
+    metadata:
+      gersId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+      nrhp:
+        ref: '79002088'
+        point:
+        - -123.04301720199999
+        - 44.053800988000035
+        polygon: null
+        name: Campbell, Robert E., House
+        resourceType: building
+        address: 890 Aspen Dr.
+        city: Springfield
+        county: Lane
+        state: OREGON
+        certDate: 1979-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '79002088'
+        name: Campbell, Robert E., House
+        nrhpRef: '79002088'
+        buildingId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+        eaveHeightM: 4.6
+        totalHeightM: 8.4
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 6.180795192718506
+        city: Springfield
+        county: Lane
+        address: 890 Aspen Dr.
+        confidence: medium
+        provisional: false
+        lon: -123.0429098
+        lat: 44.0536279
+        heightSource: overture-height
+        path: models/oregon/by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa/model.gltf
+        bytes: 113344
+        triangles: 738
+        nrhpRefs:
+        - '79002088'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/79002088.py
+          review: pipeline/manual-review/79002088-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+        nrhpRef: '79002088'
+        matchScore: 77.5
+        runnerUpScore: 40.0
+        evidence: 1.5st Gothic Revival T-form shiplap plank, main front gable east 16x20ft central entry porch deck, lancet
+          glazed door pointed arch transom over entry, north wing 15x40ft recessed porch jigsaw honeysuckle, 4/4 sash, 2 brick
+          chimneys main ornate cast-tile hearts/stars; photos east front, chimney detail, west/south, lancet detail (footprint
+          larger than 1162sqft ground floor incl porches - caveat)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1106226340@3
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
+          cache: conflation/oregon/cache/79002088-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
+          cache: conflation/oregon/cache/79002088-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/79002088-render1.png
+        - pipeline/manual-review/79002088-render2.png
+        - pipeline/manual-review/79002088-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point 7.3 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.5
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'DEMOTED to held: Section 7 ground floor is 1,162sqft (108m2; 16x20ft front + 15x40ft wing), but the footprint
+            is 194m2 (1.8x) spanning 12.7x20.4m, merging adjacent/deck mass; render2 is oversize against the compact Gothic
+            T-form photo. Needs rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/79002088-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/79002088.py
+        review: pipeline/manual-review/79002088-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/79002088-render1.png
+        - pipeline/manual-review/79002088-render2.png
+        - pipeline/manual-review/79002088-render3.png
+        eaveHeightM: 4.6
+        totalHeightM: 8.4
+        bytes: 113344
+        triangles: 738
+        held: true
+        heldReason: HELD footprint 194m2 vs 1,162sqft (108m2) ground floor in Section 7 (16x20ft + 15x40ft T-form); polygon
+          merges adjacent mass, needs rematch/split
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
+          cache: conflation/oregon/cache/79002088-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
+          cache: conflation/oregon/cache/79002088-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002088
+        evidence: 1.5st Gothic Revival T-form shiplap plank, main front gable east 16x20ft central entry porch deck, lancet
+          glazed door pointed arch transom over entry, north wing 15x40ft recessed porch jigsaw honeysuckle, 4/4 sash, 2 brick
+          chimneys main ornate cast-tile hearts/stars; photos east front, chimney detail, west/south, lancet detail (footprint
+          larger than 1162sqft ground floor incl porches - caveat)
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'DEMOTED to held: Section 7 ground floor is 1,162sqft (108m2; 16x20ft front + 15x40ft wing), but the footprint
+            is 194m2 (1.8x) spanning 12.7x20.4m, merging adjacent/deck mass; render2 is oversize against the compact Gothic
+            T-form photo. Needs rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/79002088-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '79002088'
+      held: true
+      heldReason: HELD footprint 194m2 vs 1,162sqft (108m2) ground floor in Section 7 (16x20ft + 15x40ft T-form); polygon
+        merges adjacent mass, needs rematch/split
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+          model.'
+        finding: 'DEMOTED to held: Section 7 ground floor is 1,162sqft (108m2; 16x20ft front + 15x40ft wing), but the footprint
+          is 194m2 (1.8x) spanning 12.7x20.4m, merging adjacent/deck mass; render2 is oversize against the compact Gothic
+          T-form photo. Needs rematch/split.'
+        verdict: held
+        render: pipeline/manual-review/79002088-render3.png
+        iterations: 3
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/79002088-candidates.png
+        chosenGers: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+        previousGers: 51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa
+        distanceM: 7.3
+        areaM2: 193.9
+        widthM: 12.7
+        depthM: 20.5
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w1106226340@3
+          update_time: '2024-06-28T02:21:24.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.961899995803833
+        nearAddresses:
+        - number: '890'
+          street: Aspen Street
+          distM: 0.0
+          inside: true
+        nearPlaces: []
+        rejectionReassignmentLobe: *id011
+        evidence:
+          summary: Gothic Revival T-form shiplap main 16x20ft E gable lancet entry porch N wing 15x40ft 4/4 sash ornate brick
+            chimneys
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002088.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002088.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/79002088
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/79002088-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/79002088-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa.gltf
+          bytes: 57555
+          sha256: 5e5eb00dde053ca1381c2593b2dbe882b81d54d05175a2b8460fd1c54090194b
+          iterations: 2
+          eaveHeightM: 4.6
+          totalHeightM: 8.4
+          script: conflation/oregon-clackamas-lane-yamhill/79002088.py
+          review: conflation/oregon-clackamas-lane-yamhill/79002088-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/79002088-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/79002088-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3
+            openingsBays: 3
+            features: 3.5
+            materials: 3.5
+            footprintFit: 2.5
+          gaps: *id012
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  60701f1f-35ca-458b-bad1-4e372eb62723:
+    gersId: 60701f1f-35ca-458b-bad1-4e372eb62723
+    nrhpRefs:
+    - '79002087'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/60701f1f-35ca-458b-bad1-4e372eb62723.gltf
+    modelPath: models/oregon/lane/models-by-gers/60701f1f-35ca-458b-bad1-4e372eb62723.gltf
+    bytes: 63330
+    sha256: d57c859bc7abba9faa4786d57341194ab629f5b37f535cc340c9002c99991f9e
+    web:
+    - ref: '79002087'
+      name: Oregon Electric Railway Passenger Station
+      city: Eugene
+      county: Lane
+      address: 27 E. 5th St.
+      lon: -123.0922352559201
+      lat: 44.05465558047262
+      gers: 60701f1f-35ca-458b-bad1-4e372eb62723
+      manual: true
+      assumptive: true
+      eave: 5.2
+      total: 7.6
+      bytes: 63330
+      path: models/oregon/lane/models-by-gers/60701f1f-35ca-458b-bad1-4e372eb62723.gltf
+      iterations: 2
+      gaps: &id014
+      - North complex not modelled; shared polygon split needed
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
+      matchEvidence: &id013
+      - Current 60701f1f contains exact 27 E 5th Ave + Oregon Electric Station place; south strip 43.3x10.7m delineated station
+        (text 140ft total) vs north adjacent complex rejected merged mass
+      - Eugene Depot/Amtrak named rejected other station
+      independentReview: false
+    metadata:
+      gersId: 60701f1f-35ca-458b-bad1-4e372eb62723
+      nrhp:
+        ref: '79002087'
+        point:
+        - -123.09220628099996
+        - 44.05449238500006
+        polygon: null
+        name: Oregon Electric Railway Passenger Station
+        resourceType: building
+        address: 27 E. 5th St.
+        city: Eugene
+        county: Lane
+        state: OREGON
+        certDate: 1979-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '79002087'
+        name: Oregon Electric Railway Passenger Station
+        nrhpRef: '79002087'
+        buildingId: 60701f1f-35ca-458b-bad1-4e372eb62723
+        eaveHeightM: 7.6
+        totalHeightM: 8.55
+        heightNote: Central 25ft (7.6m) from text; Overture 6.44m is merged-complex average
+        city: Eugene
+        county: Lane
+        address: 27 E. 5th St.
+        confidence: high
+        provisional: false
+        lon: -123.0922243
+        lat: 44.0546512
+        heightSource: overture-height
+        path: models/oregon/by-gers/60701f1f-35ca-458b-bad1-4e372eb62723/model.gltf
+        bytes: 184260
+        triangles: 1238
+        nrhpRefs:
+        - '79002087'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/79002087.py
+          review: pipeline/manual-review/79002087-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 60701f1f-35ca-458b-bad1-4e372eb62723
+        nrhpRef: '79002087'
+        matchScore: 103.6
+        runnerUpScore: 24.9
+        evidence:
+        - 'Text: 1914 Georgian Revival red brick, central 58x36ft 25ft high 3 arched lights N+S, wings 41x30ft, copper marquee
+          S entries, stone lintels/voussoirs/bas-reliefs, belt course, balustrade over cornice, hipped roofs'
+        - 'Photos viewed: tall central block, 3 Palladian arches+marquee, lower wings, white balustrade, patterned brick,
+          stone base'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w411531872@5
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
+          cache: conflation/oregon/cache/79002087-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
+          cache: conflation/oregon/cache/79002087-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
+        gaps:
+        - 'HELD: footprint 56.4x32.9m merged with adjacent building north of station (text canopy connection); only station
+          S strip (43.3m, matches 140ft text) modelled, northern complex omitted'
+        - Balustrade rendered as parapet band+posts; brick pattern not modelled
+        iterations: 3
+        renders:
+        - pipeline/manual-review/79002087-render1.png
+        - pipeline/manual-review/79002087-render2.png
+        - pipeline/manual-review/79002087-render3.png
+        footprintMismatch: footprint 56.4x32.9m vs station 140x36ft (42.7x11.0m)
+        matchEvidence:
+        - NRHP point 1.1 m from footprint
+        - exact Overture address inside/on footprint
+        - name similarity 0.60
+        queueScore: 103.6
+        confidence: high
+        independentReview: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/79002087.py
+        review: pipeline/manual-review/79002087-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/79002087-render1.png
+        - pipeline/manual-review/79002087-render2.png
+        - pipeline/manual-review/79002087-render3.png
+        eaveHeightM: 7.6
+        totalHeightM: 8.55
+        bytes: 184260
+        triangles: 1238
+        held: true
+        heldReason: 'Merged footprint: station south strip plus adjacent northern building/complex in one polygon; needs split
+          before publishing'
+        footprintMismatch: footprint 56.4x32.9m vs station 140x36ft (42.7x11.0m)
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
+          cache: conflation/oregon/cache/79002087-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
+          cache: conflation/oregon/cache/79002087-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
+        evidence:
+        - 'Text: 1914 Georgian Revival red brick, central 58x36ft 25ft high 3 arched lights N+S, wings 41x30ft, copper marquee
+          S entries, stone lintels/voussoirs/bas-reliefs, belt course, balustrade over cornice, hipped roofs'
+        - 'Photos viewed: tall central block, 3 Palladian arches+marquee, lower wings, white balustrade, patterned brick,
+          stone base'
+        gaps:
+        - 'HELD: footprint 56.4x32.9m merged with adjacent building north of station (text canopy connection); only station
+          S strip (43.3m, matches 140ft text) modelled, northern complex omitted'
+        - Balustrade rendered as parapet band+posts; brick pattern not modelled
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+      nrhpRefs:
+      - '79002087'
+      held: true
+      heldReason: 'Merged footprint: station south strip plus adjacent northern building/complex in one polygon; needs split
+        before publishing'
+      independentReview: true
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/79002087-candidates.png
+        chosenGers: 60701f1f-35ca-458b-bad1-4e372eb62723
+        previousGers: 60701f1f-35ca-458b-bad1-4e372eb62723
+        distanceM: 1.1
+        areaM2: 1442.4
+        widthM: 56.4
+        depthM: 33.1
+        name: null
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w411531872@5
+          update_time: '2023-05-13T00:27:13.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9832000136375427
+        nearAddresses:
+        - number: '27'
+          street: East 5th Avenue
+          distM: 0.0
+          inside: true
+        - number: '453'
+          street: Willamette Street
+          distM: 10.5
+          inside: false
+        nearPlaces:
+        - name: Oregon Electric Station
+          categories: null
+          addresses:
+          - freeform: 27 E 5th Ave
+            locality: Eugene
+            postcode: '97401'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: The Old Spaghetti Factory
+          categories: null
+          addresses:
+          - freeform: 27 E 5th Ave
+            locality: Eugene
+            postcode: '97401'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Jacob Kainalu Inc
+          categories: null
+          addresses:
+          - freeform: 453 Willamette St
+            locality: Eugene
+            postcode: 97401-2613
+            region: US-OR
+            country: US
+          distM: 9.0
+          inside: false
+        - name: Jackalope Lounge
+          categories: null
+          addresses:
+          - freeform: 453 Willamette St
+            locality: Eugene
+            postcode: '97401'
+            region: US-OR
+            country: US
+          distM: 12.3
+          inside: false
+        - name: Red Agave
+          categories: null
+          addresses:
+          - freeform: 454 Willamette St
+            locality: Eugene
+            postcode: 97401-2643
+            region: US-OR
+            country: US
+          distM: 14.9
+          inside: false
+        rejectionReassignmentLobe: *id013
+        evidence:
+          summary: Oregon Electric Station central 58x36ft 3 arches wings 41x30ft marquee balustrade hip roofs brick Georgian
+            Revival
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/79002087
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/79002087-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/79002087-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: finished
+          file: models/oregon/lane/models-by-gers/60701f1f-35ca-458b-bad1-4e372eb62723.gltf
+          bytes: 63330
+          sha256: d57c859bc7abba9faa4786d57341194ab629f5b37f535cc340c9002c99991f9e
+          iterations: 2
+          eaveHeightM: 5.2
+          totalHeightM: 7.6
+          script: conflation/oregon-clackamas-lane-yamhill/79002087.py
+          review: conflation/oregon-clackamas-lane-yamhill/79002087-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/79002087-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/79002087-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3.5
+            footprintFit: 3.5
+          gaps: *id014
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+  9edd8339-ccb2-4241-a01b-77e80563aee3:
+    gersId: 9edd8339-ccb2-4241-a01b-77e80563aee3
+    nrhpRefs: &id015
+    - '72001083'
+    - '72001082'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Latest Overture footprint 9edd8339 2740m2 merges Villard Hall (115x69ft) with University Theatre west, duplicate
+      GERS for 72001083/72001082 combined listing; east block not delineated to Villard depth, footprint-fit 2/5, held pending
+      split/rematch.
+    heldRefs: *id015
+    staleHeldReason: null
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    modelFile: models-by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3.gltf
+    modelPath: models/oregon/lane/models-by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3.gltf
+    bytes: 121102
+    sha256: 1015620d77842ac913680d7cda3ef83074738fb5ccff2766d007690ca5122e73
+    web: []
+    metadata:
+      gersId: 9edd8339-ccb2-4241-a01b-77e80563aee3
+      nrhp:
+        ref: '72001083'
+        point:
+        - -123.07632682599996
+        - 44.047157533000075
+        polygon: null
+        name: Villard Hall
+        resourceType: building
+        address: University of Oregon
+        city: Eugene
+        county: Lane
+        state: OREGON
+        certDate: 1972-04-
+        status: Listed
+        extant: 'True'
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: true
+        alsoListedAs:
+        - ref: '72001082'
+          name: Deady and Villard Halls, University of Oregon
+          note: same GERS packet; duplicate listing, modelled once
+      model:
+        slug: '72001083'
+        name: Villard Hall
+        nrhpRef: '72001083'
+        buildingId: 9edd8339-ccb2-4241-a01b-77e80563aee3
+        eaveHeightM: 11.0
+        totalHeightM: 17.4
+        heightNote: Overture heightM 8.93 below two-stories+basement+mansard text/photo form; eave 11, tower caps 16.6
+        city: Eugene
+        county: Lane
+        address: University of Oregon
+        confidence: high
+        provisional: false
+        lon: -123.0767808
+        lat: 44.0471371
+        heightSource: overture-height
+        path: models/oregon/by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3/model.gltf
+        bytes: 201537
+        triangles: 1358
+        nrhpRefs:
+        - '72001083'
+        - '72001082'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/72001083.py
+          review: pipeline/manual-review/72001083-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9edd8339-ccb2-4241-a01b-77e80563aee3
+        nrhpRef: '72001083'
+        matchScore: 95.0
+        runnerUpScore: 23.4
+        evidence:
+        - 'Text: brick/concrete finish 115x69ft, two stories above basement, long faces E/W, corner towers w/ sharp mansard
+          troncs, pseudo-rustication, arched 1st windows, 7 E/W 2nd windows 1-3-1 w/ central salient over door+porches, 3
+          N/S, modillion cornice; University Theatre joined to west face'
+        - 'Photos viewed: east facade pale mansard corner towers, rusticated walls, arched/tall windows; Deady+Villard photos
+          (72001082) show both halls as separate buildings'
+        - 'Duplicate: 72001082 and 72001083 share GERS 9edd8339-ccb2-4241-a01b-77e80563aee3, same footprint geometry - modelled
+          once, both refs in metadata'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w155170347@11
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
+          cache: conflation/oregon/cache/72001083-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
+          cache: conflation/oregon/cache/72001083-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
+        - kind: nominationText
+          ref: '72001082'
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001082.pdf
+          cache: conflation/oregon/cache/72001082-Text.pdf
+        - kind: nominationPhotos
+          ref: '72001082'
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001082.pdf
+          cache: conflation/oregon/cache/72001082-Photos.pdf
+        gaps:
+        - 'HELD duplicate + merged footprint: 78.7x44.6m/2740m2 vs nomination 35x21m; theatre/additions merged, historic block
+          placed at east envelope only'
+        - 'Render1: mansard read as hip, tower caps squat - mansard steepened/inset, caps raised, porch enlarged'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/72001083-render1.png
+        - pipeline/manual-review/72001083-render2.png
+        - pipeline/manual-review/72001083-render3.png
+        - pipeline/manual-review/72001082-render1.png
+        - pipeline/manual-review/72001082-render2.png
+        - pipeline/manual-review/72001082-render3.png
+        footprintMismatch: Footprint merged/oversize + duplicate GERS; see heldReason
+        matchEvidence:
+        - NRHP point inside footprint
+        - name similarity 1.00
+        queueScore: 95.0
+        confidence: high
+        independentReview:
+          reviewer: independent review (did not sculpt original)
+          date: '2026-12-27'
+          sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
+            photos in Text PDF)
+          comparedRender: render2 vs photos
+          largestDefect: 'Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone
+            walls; Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not
+            in footprint'
+          fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls;
+            HELD unchanged (duplicate GERS + merged footprint)
+          render3:
+          - pipeline/manual-review/72001083-render3.png
+          - pipeline/manual-review/72001082-render3.png
+          verdict: HELD (duplicate GERS + merged footprint; stays held)
+          held: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/72001083.py
+        review: pipeline/manual-review/72001083-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/72001083-render1.png
+        - pipeline/manual-review/72001083-render2.png
+        - pipeline/manual-review/72001083-render3.png
+        - pipeline/manual-review/72001082-render1.png
+        - pipeline/manual-review/72001082-render2.png
+        - pipeline/manual-review/72001082-render3.png
+        eaveHeightM: 11.0
+        totalHeightM: 17.4
+        bytes: 201537
+        triangles: 1358
+        held: true
+        heldReason: duplicate GERS packet with 72001082 (Deady and Villard Halls combined listing) and merged/oversize footprint
+          (78.7x44.6m vs nomination 115x69ft; University Theatre joined west) - not publishable as sited, needs rematch/split
+        footprintMismatch: Footprint merged/oversize + duplicate GERS; see heldReason
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
+          cache: conflation/oregon/cache/72001083-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
+          cache: conflation/oregon/cache/72001083-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
+        - kind: nominationText
+          ref: '72001082'
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001082.pdf
+          cache: conflation/oregon/cache/72001082-Text.pdf
+        - kind: nominationPhotos
+          ref: '72001082'
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001082.pdf
+          cache: conflation/oregon/cache/72001082-Photos.pdf
+        evidence:
+        - 'Text: brick/concrete finish 115x69ft, two stories above basement, long faces E/W, corner towers w/ sharp mansard
+          troncs, pseudo-rustication, arched 1st windows, 7 E/W 2nd windows 1-3-1 w/ central salient over door+porches, 3
+          N/S, modillion cornice; University Theatre joined to west face'
+        - 'Photos viewed: east facade pale mansard corner towers, rusticated walls, arched/tall windows; Deady+Villard photos
+          (72001082) show both halls as separate buildings'
+        - 'Duplicate: 72001082 and 72001083 share GERS 9edd8339-ccb2-4241-a01b-77e80563aee3, same footprint geometry - modelled
+          once, both refs in metadata'
+        gaps:
+        - 'HELD duplicate + merged footprint: 78.7x44.6m/2740m2 vs nomination 35x21m; theatre/additions merged, historic block
+          placed at east envelope only'
+        - 'Render1: mansard read as hip, tower caps squat - mansard steepened/inset, caps raised, porch enlarged'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        independentReview:
+          reviewer: independent review (did not sculpt original)
+          date: '2026-12-27'
+          sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
+            photos in Text PDF)
+          comparedRender: render2 vs photos
+          largestDefect: 'Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone
+            walls; Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not
+            in footprint'
+          fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls;
+            HELD unchanged (duplicate GERS + merged footprint)
+          render3:
+          - pipeline/manual-review/72001083-render3.png
+          - pipeline/manual-review/72001082-render3.png
+          verdict: HELD (duplicate GERS + merged footprint; stays held)
+          held: true
+      nrhpRefs:
+      - '72001083'
+      - '72001082'
+      held: true
+      heldReason: duplicate GERS packet with 72001082 (Deady and Villard Halls combined listing) and merged/oversize footprint
+        (78.7x44.6m vs nomination 115x69ft; University Theatre joined west) - not publishable as sited, needs rematch/split
+      independentReview:
+        reviewer: independent review (did not sculpt original)
+        date: '2026-12-27'
+        sources: conflation/oregon/cache nomination Text read + Photos viewed (100010118 substitute sources labelled; 16000088
+          photos in Text PDF)
+        comparedRender: render2 vs photos
+        largestDefect: 'Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone
+          walls; Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not in
+          footprint'
+        fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls;
+          HELD unchanged (duplicate GERS + merged footprint)
+        render3:
+        - pipeline/manual-review/72001083-render3.png
+        - pipeline/manual-review/72001082-render3.png
+        verdict: HELD (duplicate GERS + merged footprint; stays held)
+        held: true
+      rematch20261228:
+        overtureRelease: 2026-12-16.0
+        envelope: NRHP point +1km
+        crs: WGS84; metric EPSG:32610
+        phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
+        candidateMap: conflation/oregon-clackamas-lane-yamhill/pages/72001083-candidates.png
+        chosenGers: 9edd8339-ccb2-4241-a01b-77e80563aee3
+        previousGers: 9edd8339-ccb2-4241-a01b-77e80563aee3
+        distanceM: 0.0
+        areaM2: 2740.2
+        widthM: 78.8
+        depthM: 44.8
+        name: Villard Hall
+        sources:
+        - dataset: OpenStreetMap
+          license: ODbL-1.0
+          record_id: w155170347@11
+          update_time: '2026-08-21T23:22:40.000Z'
+        - dataset: Microsoft ML Buildings
+          license: ODbL-1.0
+          confidence: 0.9915000200271606
+        nearAddresses:
+        - number: '1109'
+          street: Old Campus Lane
+          distM: 0.0
+          inside: true
+        nearPlaces:
+        - name: Robinson Theater
+          categories: null
+          addresses:
+          - freeform: University of Oregon
+            locality: Eugene
+            postcode: '97403'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: UO Department of Theatre Arts
+          categories: null
+          addresses:
+          - freeform: 1231 University of Oregon
+            locality: Eugene
+            postcode: 97403-1205
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Villard Hall
+          categories: null
+          addresses:
+          - freeform: Of Oregon
+            locality: Eugene
+            postcode: '97401'
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Dads' Gates
+          categories: null
+          addresses:
+          - freeform: null
+            locality: Eugene
+            postcode: null
+            region: US-OR
+            country: US
+          distM: 0.0
+          inside: true
+        - name: Sacred Heart Medical Center Heliport
+          categories: null
+          addresses:
+          - freeform: null
+            locality: Eugene
+            postcode: null
+            region: US-OR
+            country: US
+          distM: 7.5
+          inside: false
+        rejectionReassignmentLobe:
+        - Current 9edd8339 named Villard Hall contains Villard/Robinson Theater places point inside, but 2740m2/78.8x44.8m
+          merges Villard+University Theatre W; east block depth ~41m vs Villard 21m, no delineated 115x69ft lobe
+        - University Hall b576f140 rejected Deady/other hall; duplicate refs 72001083+72001082 combined listing retained
+        evidence:
+          summary: Villard Hall 115x69ft brick/concrete corner pale mansard towers arched windows 1-3-1 salient cornice; Deady
+            Hall separate
+          materialsLinks:
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
+          - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
+          - https://npgallery.nps.gov/AssetDetail/NRIS/72001083
+          cache:
+          - conflation/oregon-clackamas-lane-yamhill/cache/72001083-Text.pdf
+          - conflation/oregon-clackamas-lane-yamhill/cache/72001083-Photos.pdf
+          readViewed: Nomination text read (pdftotext Section 7/description) + photo sheets viewed 2026-12-28; 14000180/100002598
+            photos embedded in Text PDF (Photos PDF not digitized/stub) labelled
+        model:
+          status: held
+          file: models/oregon/lane/models-by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3.gltf
+          bytes: 121102
+          sha256: 1015620d77842ac913680d7cda3ef83074738fb5ccff2766d007690ca5122e73
+          iterations: 2
+          eaveHeightM: 9.0
+          totalHeightM: 13.5
+          script: conflation/oregon-clackamas-lane-yamhill/72001083.py
+          review: conflation/oregon-clackamas-lane-yamhill/72001083-REVIEW.md
+          renders:
+          - conflation/oregon-clackamas-lane-yamhill/renders/72001083-render1.png
+          - conflation/oregon-clackamas-lane-yamhill/renders/72001083-render2.png
+          reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+          scores:
+            massingRoof: 3.5
+            openingsBays: 3.5
+            features: 3.5
+            materials: 3
+            footprintFit: 2
+          gaps:
+          - HELD footprint-fit 2/5 duplicate/shared merged theatre
+        provenance: 'Oregon held rematch 2026-12-28 first feasible lobe/merged/address/duplicate tranche: per-target +1km
+          latest Overture via STAC (buildings/addresses/places), candidate rejection/reassignment/delineated-lobe, PDFs read/viewed,
+          bespoke re-sculpt render1+judge fix+render2 same-agent labelled, footprint-fit >=2.5 publish else held; no manifest/push'
+overtureLatest: 2026-12-16.0
+pipelineChurnOregonCly20261228:
+  date: '2026-12-28'
+  refs:
+  - '91001558'
+  - '98000206'
+  - '06000662'
+  - '83002159'
+  - '83002158'
+  - '79002088'
+  - '79002087'
+  - '72001083'
+  expansionM: 1000
+  phase1: conflation/oregon-clackamas-lane-yamhill/phase1.json
