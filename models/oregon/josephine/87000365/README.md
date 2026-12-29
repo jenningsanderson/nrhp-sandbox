@@ -1,0 +1,55 @@
+---
+nrhp_ref: '87000365'
+nrhp_refs_all:
+- '87000365'
+name: Lundburg, George H., House
+state: oregon
+county: Josephine
+county_slug: josephine
+city: Grants Pass
+address: 404 N.W. A St.
+gers_id: af0375c3-611a-44a6-afa1-e1a74f6dc698
+status: finished
+publishable: true
+held_reason: null
+lon: -123.3283016
+lat: 42.4451208
+eave_height_m: 6.6
+total_height_m: 9.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000365.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000365.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000365
+  review: pipeline/manual-review/87000365-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review
+    pass; depth limit prevented child reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/87000365.py
+model_file: models/oregon/josephine/models-by-gers/af0375c3-611a-44a6-afa1-e1a74f6dc698.gltf
+index: models/oregon/josephine/index.yaml
+---
+
+# 87000365 — Lundburg, George H., House
+
+404 N.W. A St., Grants Pass, Josephine County, Oregon.
+
+Status **finished**. GERS `af0375c3-611a-44a6-afa1-e1a74f6dc698`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000365.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

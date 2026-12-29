@@ -1,0 +1,56 @@
+---
+nrhp_ref: '11000769'
+nrhp_refs_all:
+- '11000769'
+name: Andrus, Jerry, House
+state: oregon
+county: Linn
+county_slug: linn
+city: Albany
+address: 1638 1st Ave E.
+gers_id: 0b640e0d-eec8-49ee-8cd5-56892104f963
+status: finished
+publishable: true
+held_reason: null
+lon: -123.0992677
+lat: 44.6378315
+eave_height_m: 4.6
+total_height_m: 8.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000769.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000769.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000769
+  review: pipeline/manual-review/11000769-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: low
+  provisional: true
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: 'Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+    independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/11000769.py
+model_file: models/oregon/linn/models-by-gers/0b640e0d-eec8-49ee-8cd5-56892104f963.gltf
+index: models/oregon/linn/index.yaml
+---
+
+# 11000769 — Andrus, Jerry, House
+
+1638 1st Ave E., Albany, Linn County, Oregon.
+
+Status **finished**. GERS `0b640e0d-eec8-49ee-8cd5-56892104f963`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/11000769.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+- Colours inferred where nomination photos are B&W
+
+## Judge / review summary
+
+Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)

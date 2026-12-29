@@ -1,0 +1,55 @@
+---
+nrhp_ref: '79002043'
+nrhp_refs_all:
+- '79002043'
+name: Cross, Harvey, House
+state: oregon
+county: Clackamas
+county_slug: clackamas
+city: Oregon City
+address: 809 Washington St.
+gers_id: 9581caa0-c79d-44c5-9fa6-47e683982335
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6042635
+lat: 45.3575037
+eave_height_m: 7.6
+total_height_m: 10.8
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002043.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002043.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002043
+  review: pipeline/manual-review/79002043-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/79002043.py
+model_file: models/oregon/clackamas/models-by-gers/9581caa0-c79d-44c5-9fa6-47e683982335.gltf
+index: models/oregon/clackamas/index.yaml
+---
+
+# 79002043 — Cross, Harvey, House
+
+809 Washington St., Oregon City, Clackamas County, Oregon.
+
+Status **finished**. GERS `9581caa0-c79d-44c5-9fa6-47e683982335`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002043.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Veranda balusters as rails
+- Render1->2 iteration in REVIEW.md
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

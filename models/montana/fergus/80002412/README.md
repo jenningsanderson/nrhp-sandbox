@@ -1,0 +1,61 @@
+---
+nrhp_ref: '80002412'
+nrhp_refs_all:
+- '80002412'
+name: Culver Studio
+state: montana
+county: Fergus
+county_slug: fergus
+city: Lewistown
+address: 212 5th Ave.
+gers_id: f6576a7b-257d-48bd-be4e-52b044282e6a
+status: finished
+publishable: true
+held_reason: null
+lon: -109.42937231499997
+lat: 47.063471578000076
+eave_height_m: 7.3
+total_height_m: 8.07
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002412.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002412.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002412
+  review: pipeline/manual-review/80002412-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: Footprint 19.8 x 9.8m (195 m2, ML+OSM), 22.2m from NRHP point but road-name match
+    5th Ave; size plausible for studio+rear quarters merged. Height mismatch flagged above.
+  gaps_count: 4
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/80002412.py
+model_file: models/montana/fergus/models-by-gers/f6576a7b-257d-48bd-be4e-52b044282e6a.gltf
+index: models/montana/fergus/index.yaml
+---
+
+# 80002412 — Culver Studio
+
+212 5th Ave., Lewistown, Fergus County, Montana.
+
+Status **finished**. GERS `f6576a7b-257d-48bd-be4e-52b044282e6a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002412.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 19.8 x 9.8m (195 m2, ML+OSM), 22.2m from NRHP point but road-name match 5th Ave; size plausible for studio+rear quarters merged. Height mismatch flagged above.
+
+## Gaps
+
+- Rear interconnected wooden living quarters not separable in footprint - excluded
+- Daylight printing hoods, transom covers, sign lettering not modeled (sign field only)
+- Camera-room / stair placement inferred from Photos p.1; exact bays unverified
+- Brick colour estimated from B/W photos (text: brick, sandstone trim)
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

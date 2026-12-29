@@ -1,0 +1,59 @@
+---
+nrhp_ref: '91000047'
+nrhp_refs_all:
+- '91000047'
+name: Ashland Depot Hotel, South Wing
+state: oregon
+county: Jackson
+county_slug: jackson
+city: Ashland
+address: 624 A St.
+gers_id: 061fe9b0-1dc7-4349-8cc9-27b5821af937
+status: finished
+publishable: true
+held_reason: null
+lon: -122.7056033
+lat: 42.197756
+eave_height_m: 4.5
+total_height_m: 6.9
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000047.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000047.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000047
+  review: pipeline/manual-review/91000047-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: Footprint 29.3x14m = roof outline incl 6ft eaves; wall rect 25.7x10.3m matches 85'5x33'7
+    text dims
+  gaps_count: 2
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/91000047.py
+model_file: models/oregon/jackson/models-by-gers/061fe9b0-1dc7-4349-8cc9-27b5821af937.gltf
+index: models/oregon/jackson/index.yaml
+---
+
+# 91000047 — Ashland Depot Hotel, South Wing
+
+624 A St., Ashland, Jackson County, Oregon.
+
+Status **finished**. GERS `061fe9b0-1dc7-4349-8cc9-27b5821af937`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000047.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 29.3x14m = roof outline incl 6ft eaves; wall rect 25.7x10.3m matches 85'5x33'7 text dims
+
+## Gaps
+
+- Render1 fix: hip ridge raised 7.0->7.8m for photo roof pitch; stickwork rectangles below sills and transom lights simplified to trim/brackets
+- Footprint includes eaves; walls inset to nomination dimensions inside footprint envelope
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

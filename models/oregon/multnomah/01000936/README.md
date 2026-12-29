@@ -1,0 +1,56 @@
+---
+nrhp_ref: 01000936
+nrhp_refs_all:
+- 01000936
+name: Meier and Frank Delivery Depot
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 1417 NW Everett
+gers_id: e3192cad-5c62-4e25-a444-647d284268ac
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6857783
+lat: 45.5253946
+eave_height_m: 17.2
+total_height_m: 20.75
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000936.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000936.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000936
+  review: pipeline/manual-review/01000936-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: 'Review verdicts: Verdict: publishable. | Verdict: **publishable**. independentReview:
+    recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/01000936.py
+model_file: models/oregon/multnomah/models-by-gers/e3192cad-5c62-4e25-a444-647d284268ac.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 01000936 — Meier and Frank Delivery Depot
+
+1417 NW Everett, Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `e3192cad-5c62-4e25-a444-647d284268ac`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01000936.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Penthouse/tank-room exact positions not documented in text/photos - placed center/SE, labelled inference
+- Bronze lettering represented as band, not lettered; sash muntin grid simplified
+- Render1 viewed: massing/bay rhythm/base match photo; canopy+entrance faint, penthouse oversize - canopy lightened/thickened, penthouse reduced for render2
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable. | Verdict: **publishable**. independentReview: recorded (separate agent)

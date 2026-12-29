@@ -1,0 +1,49 @@
+---
+nrhp_ref: '90001204'
+nrhp_refs_all:
+- '90001204'
+name: Taylor, Ray E., House
+state: montana
+county: Flathead
+county_slug: flathead
+city: Whitefish
+address: 900 S. Baker Ave.
+gers_id: 5c31398a-7451-4915-a3b5-13d1d0d79e2b
+status: finished
+publishable: true
+held_reason: null
+lon: -114.33925046799999
+lat: 48.40262467000008
+eave_height_m: 5.7
+total_height_m: 10.52
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001204.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001204.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001204
+  review: pipeline/manual-review/90001204-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: null
+  gaps_count: 0
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/90001204.py
+model_file: models/montana/flathead/models-by-gers/5c31398a-7451-4915-a3b5-13d1d0d79e2b.gltf
+index: models/montana/flathead/index.yaml
+---
+
+# 90001204 — Taylor, Ray E., House
+
+900 S. Baker Ave., Whitefish, Flathead County, Montana.
+
+Status **finished**. GERS `5c31398a-7451-4915-a3b5-13d1d0d79e2b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90001204.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

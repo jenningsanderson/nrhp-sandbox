@@ -1,0 +1,63 @@
+---
+nrhp_ref: '80002418'
+nrhp_refs_all:
+- '80002418'
+name: Sacajawea Hotel
+state: montana
+county: Gallatin
+county_slug: gallatin
+city: Three Forks
+address: 5 Main St.
+gers_id: c1b9c595-1dcb-43cb-9d2f-fb5d148186c9
+status: finished
+publishable: true
+held_reason: null
+lon: -111.551989
+lat: 45.8953618
+eave_height_m: 7.39
+total_height_m: 10.59
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002418.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002418.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002418
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 2
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/80002418.py
+model_file: models/montana/gallatin/models-by-gers/c1b9c595-1dcb-43cb-9d2f-fb5d148186c9.gltf
+index: models/montana/gallatin/index.yaml
+---
+
+# 80002418 — Sacajawea Hotel
+
+5 Main St., Three Forks, Gallatin County, Montana.
+
+Status **finished**. GERS `c1b9c595-1dcb-43cb-9d2f-fb5d148186c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002418.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Evidence (from index.yaml)
+
+- combination formed a "U" shaped plan
+- integrated into a 2 1/2 story main lobby building
+- gable roofed buildings and lapped wood siding with a wrap-around porch veranda
+- palladian windows on the gable ends of the main building
+- veranda is supported by groups of paired doric columns spaced approximately fourteen feet apart
+- columns frame the centralized front entrance which has a gabled pediment
+
+## Gaps
+
+- Text veranda compass ("east and north sides") conflicts with photo captions (Main St west p.1, Ash St south p.5) and address points; captions followed, veranda on west front with end returns.
+- Main west wall inset 2.6m so veranda sits within footprint outline; if OSM outline is wall-only, veranda depth is inside the true wall line. North portico projects ~2m beyond footprint north edge.
+- Wing/kitchen heights and courtyard fenestration are photo/text estimates; lobby interiors pp.11,13,15 not modeled. HOTEL sign blank panel, no lettering; screened veranda section simplified.
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

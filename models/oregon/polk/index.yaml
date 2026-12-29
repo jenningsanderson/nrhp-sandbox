@@ -1,0 +1,3942 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Polk
+countySlug: polk
+counts:
+  entries: 22
+  finished: 16
+  held: 6
+  queued: 0
+  publishableRefs: 16
+models:
+  091dcf7b-836b-4337-b700-dfd34b8a175a:
+    gersId: 091dcf7b-836b-4337-b700-dfd34b8a175a
+    nrhpRefs:
+    - 02001638
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/091dcf7b-836b-4337-b700-dfd34b8a175a.gltf
+    modelPath: models/oregon/polk/models-by-gers/091dcf7b-836b-4337-b700-dfd34b8a175a.gltf
+    bytes: 115553
+    sha256: 6765ba8f08c6f96a26c09ac90cf32c617123318a1b41426efaa9f2d36b32aa6c
+    web:
+    - ref: 02001638
+      name: Beulah Methodist Episcopal Church
+      city: Falls City
+      county: Polk
+      address: 242 North Main
+      lon: -123.4316773
+      lat: 44.866185
+      gers: 091dcf7b-836b-4337-b700-dfd34b8a175a
+      confidence: high
+      provisional: false
+      bytes: 115553
+      path: models/oregon/polk/models-by-gers/091dcf7b-836b-4337-b700-dfd34b8a175a.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - 'Render1 fix: tower enlarged/protruding with taller spire (was swallowed by nave roof), floating chimney relocated
+        onto addition roof, addition ridge lowered; diamond tracery and louver slats simplified; addition porch posts simplified'
+      - Nave/addition split estimated inside merged footprint (see mismatch)
+      footprintMismatch: Footprint 23.8x18.7m merged nave+west addition and wider than described nave; nave composed as eastern
+        9.8m strip + west addition inside envelope, tower SE
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001638.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001638.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001638
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: 091dcf7b-836b-4337-b700-dfd34b8a175a
+      nrhp:
+        ref: 02001638
+        point:
+        - -123.43159238299995
+        - 44.86621870000005
+        polygon: null
+        name: Beulah Methodist Episcopal Church
+        resourceType: building
+        address: 242 North Main
+        city: Falls City
+        county: Polk
+        state: OREGON
+        certDate: 2002-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 02001638
+        name: Beulah Methodist Episcopal Church
+        nrhpRef: 02001638
+        buildingId: 091dcf7b-836b-4337-b700-dfd34b8a175a
+        eaveHeightM: 5.2
+        totalHeightM: 13.9
+        bytes: 115553
+        triangles: 756
+        path: models/oregon/by-gers/091dcf7b-836b-4337-b700-dfd34b8a175a/model.gltf
+        city: Falls City
+        county: Polk
+        address: 242 North Main
+        lon: -123.4316773
+        lat: 44.866185
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/02001638.py
+          review: pipeline/manual-review/02001638-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 091dcf7b-836b-4337-b700-dfd34b8a175a
+        nrhpRef: 02001638
+        matchScore: 100.0
+        runnerUpScore: 26.1
+        evidence:
+        - 'Text: Gothic Revival drop-siding nave, gable roof, diamond gable windows, pointed-arch sash, SE louvered bell tower
+          flared hip+finial, 1912 west hipped addition+porch, brick chimney'
+        - 'Photos viewed: white nave, steep dark gable, tall louvered spire tower at front corner, lower west addition'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1153931014@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration (2 renders); Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02001638
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001638.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001638.pdf
+        match:
+          score: 100.0
+          runnerUpScore: 26.1
+          confidence: high
+          distanceM: 0.0
+          areaM2: 286
+          heightM: 4.588621616363525
+          floors: null
+          evidence:
+          - NRHP point inside footprint
+          - exact Overture address inside/on footprint
+        gaps:
+        - 'Render1 fix: tower enlarged/protruding with taller spire (was swallowed by nave roof), floating chimney relocated
+          onto addition roof, addition ridge lowered; diamond tracery and louver slats simplified; addition porch posts simplified'
+        - Nave/addition split estimated inside merged footprint (see mismatch)
+        footprintMismatch: Footprint 23.8x18.7m merged nave+west addition and wider than described nave; nave composed as
+          eastern 9.8m strip + west addition inside envelope, tower SE
+        iterations: 3
+        renders:
+        - pipeline/manual-review/02001638-render1.png
+        - pipeline/manual-review/02001638-render2.png
+        - pipeline/manual-review/02001638-render3.png
+        independentReview:
+          reviewerDidNotSculpt: true
+          verdict: FIXED publishable
+          note: West addition was 13x8m overlapping nave/outside footprint lobe; resized to 8.0x7.8m matching NW footprint
+            lobe, tower slimmed 4.2->3.2m with louver slats and taller spire (13.9m), chimney slimmed, east windows 4->3.
+            Footprint 286m2 merged nave+addition — stands as composition, nave/addition split estimated.
+          cacheText: conflation/oregon/cache/02001638-Text.pdf
+          cachePhotos: conflation/oregon/cache/02001638-Photos.pdf
+          renderCompared: render2 vs photo pages, fixed largest, rerun arg3, render3 viewed
+        held: false
+      state: oregon
+      bestModel:
+        kind: manual
+        path: models/oregon/by-gers/091dcf7b-836b-4337-b700-dfd34b8a175a/model.gltf
+        script: pipeline/manual/02001638.py
+        review: pipeline/manual-review/02001638-REVIEW.md
+        iterations: 3
+        eaveHeightM: 5.2
+        totalHeightM: 13.9
+        bytes: 115553
+        triangles: 756
+        held: false
+        note: Manual bespoke model rooted in Overture footprint; see review for evidence, gaps and footprint mismatch notes.
+  0eb520d0-def9-4e09-b34f-d96180388e10:
+    gersId: 0eb520d0-def9-4e09-b34f-d96180388e10
+    nrhpRefs:
+    - '90000373'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/0eb520d0-def9-4e09-b34f-d96180388e10.gltf
+    modelPath: models/oregon/polk/models-by-gers/0eb520d0-def9-4e09-b34f-d96180388e10.gltf
+    bytes: 133109
+    sha256: 68292753a0b4e154c564a5150448d13681812886f620ae4ab9889dddf45990df
+    web:
+    - ref: '90000373'
+      name: Domes, Walter J., House
+      city: Rickreall
+      county: Polk
+      address: 8240 Pacific Hwy. W.
+      lon: -123.2066241
+      lat: 45.0539396
+      gers: 0eb520d0-def9-4e09-b34f-d96180388e10
+      confidence: medium
+      provisional: false
+      bytes: 133109
+      path: models/oregon/polk/models-by-gers/0eb520d0-def9-4e09-b34f-d96180388e10.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000373.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000373.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000373
+      matchEvidence:
+      - NRHP point inside footprint
+    metadata:
+      gersId: 0eb520d0-def9-4e09-b34f-d96180388e10
+      nrhp:
+        ref: '90000373'
+        point:
+        - -123.206564104
+        - 45.053997965000065
+        polygon: null
+        name: Domes, Walter J., House
+        resourceType: building
+        address: 8240 Pacific Hwy. W.
+        city: Rickreall
+        county: Polk
+        state: OREGON
+        certDate: 1990-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000373'
+        name: Domes, Walter J., House
+        nrhpRef: '90000373'
+        buildingId: 0eb520d0-def9-4e09-b34f-d96180388e10
+        eaveHeightM: 6.8
+        totalHeightM: 9.8
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Rickreall
+        county: Polk
+        address: 8240 Pacific Hwy. W.
+        confidence: medium
+        provisional: false
+        lon: -123.2066241
+        lat: 45.0539396
+        heightSource: overture-height
+        path: models/oregon/by-gers/0eb520d0-def9-4e09-b34f-d96180388e10/model.gltf
+        bytes: 133109
+        triangles: 881
+        nrhpRefs:
+        - '90000373'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/90000373.py
+          review: pipeline/manual-review/90000373-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0eb520d0-def9-4e09-b34f-d96180388e10
+        nrhpRef: '90000373'
+        matchScore: 55.0
+        runnerUpScore: 0.0
+        evidence:
+        - 'Sec7: 1919 Craftsman 2.5st+basement square plan truncated hip, dormers all 4 elevations, large rounded wraparound
+          porch N+W balustrade elephantine columns brick bases half-round pediments, porte cochere N, white w/ blue+burgundy
+          trim (orig gray/white), front W; photos to verify porch/dormers'
+        - Queue footprint 213m2 height 7.101170539855957 floors None score 55.0 front azimuth 270 (nomination/photo)
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000373
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000373.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000373.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000373.pdf
+          cache: conflation/oregon/cache/90000373-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000373.pdf
+          cache: conflation/oregon/cache/90000373-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000373
+        gaps:
+        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
+        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000373-render1.png
+        - pipeline/manual-review/90000373-render2.png
+        - pipeline/manual-review/90000373-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
+            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
+            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: rounded wraparound porch, porte cochere, half-round pediments and dormers on all elevations missing; added
+            porch/porte-cochere block, pediment and dormers; length-weighted front-edge selection (tiny segments skipped)
+            and render3 principal-front azimuth (render2 generally showed rear/side)
+          verdict: publishable
+          render: pipeline/manual-review/90000373-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/90000373.py
+        review: pipeline/manual-review/90000373-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000373-render1.png
+        - pipeline/manual-review/90000373-render2.png
+        - pipeline/manual-review/90000373-render3.png
+        eaveHeightM: 6.8
+        totalHeightM: 9.8
+        bytes: 133109
+        triangles: 881
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000373.pdf
+          cache: conflation/oregon/cache/90000373-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000373.pdf
+          cache: conflation/oregon/cache/90000373-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000373
+        evidence:
+        - 'Sec7: 1919 Craftsman 2.5st+basement square plan truncated hip, dormers all 4 elevations, large rounded wraparound
+          porch N+W balustrade elephantine columns brick bases half-round pediments, porte cochere N, white w/ blue+burgundy
+          trim (orig gray/white), front W; photos to verify porch/dormers'
+        - Queue footprint 213m2 height 7.101170539855957 floors None score 55.0 front azimuth 270 (nomination/photo)
+        gaps:
+        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
+        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute/embedded labelled), render-vs-photo
+          iteration x3 incl. separate independent review; Overture footprint/GERS roots it; no generic generator, no photo
+          textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
+            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
+            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: rounded wraparound porch, porte cochere, half-round pediments and dormers on all elevations missing; added
+            porch/porte-cochere block, pediment and dormers; length-weighted front-edge selection (tiny segments skipped)
+            and render3 principal-front azimuth (render2 generally showed rear/side)
+          verdict: publishable
+          render: pipeline/manual-review/90000373-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '90000373'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub; substitute
+          photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3 principal front
+          elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+        finding: rounded wraparound porch, porte cochere, half-round pediments and dormers on all elevations missing; added
+          porch/porte-cochere block, pediment and dormers; length-weighted front-edge selection (tiny segments skipped) and
+          render3 principal-front azimuth (render2 generally showed rear/side)
+        verdict: publishable
+        render: pipeline/manual-review/90000373-render3.png
+        iterations: 3
+  1535d1c2-50d5-43ea-b417-3a044f33d7d4:
+    gersId: 1535d1c2-50d5-43ea-b417-3a044f33d7d4
+    nrhpRefs:
+    - '80003379'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 251 m2 vs nomination 126x103 ft (~1205 m2); partial match needs rematch
+    heldRefs:
+    - '80003379'
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/1535d1c2-50d5-43ea-b417-3a044f33d7d4.gltf
+    modelPath: models/oregon/polk/models-by-gers/1535d1c2-50d5-43ea-b417-3a044f33d7d4.gltf
+    bytes: 85059
+    sha256: 26dc45b1ecfb7bec47c500fa49a6ec2e2a8495a356f141591e0af3a300445dba
+    web: []
+    metadata:
+      gersId: 1535d1c2-50d5-43ea-b417-3a044f33d7d4
+      nrhp:
+        ref: '80003379'
+        point:
+        - -123.32027299499998
+        - 44.925413407000065
+        polygon: null
+        name: Dallas Tannery
+        resourceType: building
+        address: 505 SW Levens St.
+        city: Dallas
+        county: Polk
+        state: OREGON
+        certDate: 1980-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '80003379'
+        name: Dallas Tannery
+        nrhpRef: '80003379'
+        buildingId: 1535d1c2-50d5-43ea-b417-3a044f33d7d4
+        eaveHeightM: 7.2
+        totalHeightM: 13.9
+        heightNote: Eave 7.2m monitor 13.9m; Overture 3.85m
+        city: Dallas
+        county: Polk
+        address: 505 SW Levens St.
+        confidence: high
+        provisional: false
+        lon: -123.3202292
+        lat: 44.9254615
+        heightSource: overture-height
+        path: models/oregon/by-gers/1535d1c2-50d5-43ea-b417-3a044f33d7d4/model.gltf
+        bytes: 85059
+        triangles: 560
+        nrhpRefs:
+        - '80003379'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/80003379.py
+          review: pipeline/manual-review/80003379-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 1535d1c2-50d5-43ea-b417-3a044f33d7d4
+        nrhpRef: '80003379'
+        matchScore: 100.0
+        runnerUpScore: 47.6
+        evidence:
+        - 'Text Sec.7 + photos: red shiplap tannery steep corrugated gable monitor clerestory shed office false front'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1047343818@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80003379
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003379.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003379.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003379.pdf
+          cache: conflation/oregon/cache/80003379-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003379.pdf
+          cache: conflation/oregon/cache/80003379-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/80003379
+        gaps:
+        - 'HELD: footprint 251m2 vs text 126x103ft (~1205m2); partial/one-volume match, outbuildings excluded'
+        - Render1->2 iteration in REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/80003379-render1.png
+        - pipeline/manual-review/80003379-render2.png
+        - pipeline/manual-review/80003379-render3.png
+        footprintMismatch: 251 vs ~1205 m2
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/80003379.py
+        review: pipeline/manual-review/80003379-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/80003379-render1.png
+        - pipeline/manual-review/80003379-render2.png
+        - pipeline/manual-review/80003379-render3.png
+        eaveHeightM: 7.2
+        totalHeightM: 13.9
+        bytes: 85059
+        triangles: 560
+        held: true
+        heldReason: Footprint 251 m2 vs nomination 126x103 ft (~1205 m2); partial match needs rematch
+        footprintMismatch: 251 vs ~1205 m2
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003379.pdf
+          cache: conflation/oregon/cache/80003379-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003379.pdf
+          cache: conflation/oregon/cache/80003379-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/80003379
+        evidence:
+        - 'Text Sec.7 + photos: red shiplap tannery steep corrugated gable monitor clerestory shed office false front'
+        gaps:
+        - 'HELD: footprint 251m2 vs text 126x103ft (~1205m2); partial/one-volume match, outbuildings excluded'
+        - Render1->2 iteration in REVIEW.md
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      nrhpRefs:
+      - '80003379'
+      held: true
+      heldReason: Footprint 251 m2 vs nomination 126x103 ft (~1205 m2); partial match needs rematch
+  4c1f039d-c6c3-4620-957e-0ab00556600a:
+    gersId: 4c1f039d-c6c3-4620-957e-0ab00556600a
+    nrhpRefs:
+    - '86003182'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/4c1f039d-c6c3-4620-957e-0ab00556600a.gltf
+    modelPath: models/oregon/polk/models-by-gers/4c1f039d-c6c3-4620-957e-0ab00556600a.gltf
+    bytes: 258856
+    sha256: d143a4b1db7e176fc0ef2225eb2f5f7b73b2f15a7852ad9945696c99138268f1
+    web:
+    - ref: '86003182'
+      name: Independence National Bank
+      city: Independence
+      county: Polk
+      address: 302 S. Main St.
+      lon: -123.1847641
+      lat: 44.8509327
+      gers: 4c1f039d-c6c3-4620-957e-0ab00556600a
+      confidence: high
+      provisional: false
+      bytes: 258856
+      path: models/oregon/polk/models-by-gers/4c1f039d-c6c3-4620-957e-0ab00556600a.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+        rhythm inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003182.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003182.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003182
+      matchEvidence:
+      - NRHP point 2.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.25
+      independentReview: true
+      independentReviewSeparateAgent: true
+    metadata:
+      gersId: 4c1f039d-c6c3-4620-957e-0ab00556600a
+      nrhp:
+        ref: '86003182'
+        point:
+        - -123.18470398599999
+        - 44.85086034600005
+        polygon: null
+        name: Independence National Bank
+        resourceType: building
+        address: 302 S. Main St.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1986-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86003182'
+        name: Independence National Bank
+        nrhpRef: '86003182'
+        buildingId: 4c1f039d-c6c3-4620-957e-0ab00556600a
+        eaveHeightM: 8.2
+        totalHeightM: 13.5
+        heightNote: Eave/total from nomination stories/form checked vs Overture height; see evidence
+        city: Independence
+        county: Polk
+        address: 302 S. Main St.
+        confidence: high
+        provisional: false
+        lon: -123.1847641
+        lat: 44.8509327
+        heightSource: overture-height
+        path: models/oregon/by-gers/4c1f039d-c6c3-4620-957e-0ab00556600a/model.gltf
+        bytes: 258856
+        triangles: 1760
+        nrhpRefs:
+        - '86003182'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86003182.py
+          review: pipeline/manual-review/86003182-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 4c1f039d-c6c3-4620-957e-0ab00556600a
+        nrhpRef: '86003182'
+        matchScore: 84.1
+        runnerUpScore: 28.8
+        evidence:
+        - Independence National Bank 1891 High Victorian Italianate 2st 23x100ft stucco brick,diagonal NE corner entrance
+          pyramidal tower pressed-tin diamond,flat roof decorated parapet N/E,segmental-arch entry Ionic cols balcony round
+          window BANK frieze,photo NE corner
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 0
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107620634@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003182
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003182.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003182.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003182.pdf
+          cache: conflation/oregon/cache/86003182-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003182.pdf
+          cache: conflation/oregon/cache/86003182-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86003182
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86003182-render1.png
+        - pipeline/manual-review/86003182-render2.png
+        - pipeline/manual-review/86003182-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 2.6 m from footprint
+        - exact Overture address inside/on footprint
+        - name similarity 0.25
+        queueScore: 84.1
+        confidence: high
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/86003182.py
+        review: pipeline/manual-review/86003182-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86003182-render1.png
+        - pipeline/manual-review/86003182-render2.png
+        - pipeline/manual-review/86003182-render3.png
+        eaveHeightM: 8.2
+        totalHeightM: 13.5
+        bytes: 258856
+        triangles: 1760
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003182.pdf
+          cache: conflation/oregon/cache/86003182-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003182.pdf
+          cache: conflation/oregon/cache/86003182-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86003182
+        evidence:
+        - Independence National Bank 1891 High Victorian Italianate 2st 23x100ft stucco brick,diagonal NE corner entrance
+          pyramidal tower pressed-tin diamond,flat roof decorated parapet N/E,segmental-arch entry Ionic cols balcony round
+          window BANK frieze,photo NE corner
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 0
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 10
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF (embedded nomination photos where Photos PDF is stub)
+          render2Compared: true
+          render3: pipeline/manual-review/86003182-render3.png
+          fix: tower cap steeper/taller per diagonal corner photo, parapet band strengthened
+          verdict: publishable
+          demotedFromPublishable: false
+          heldReason: null
+      nrhpRefs:
+      - '86003182'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt this tranche)
+        tranche: 10
+        state: oregon
+        section7Reread: true
+        photosViewed: nomination Photos PDF (embedded nomination photos where Photos PDF is stub)
+        render2Compared: true
+        render3: pipeline/manual-review/86003182-render3.png
+        fix: tower cap steeper/taller per diagonal corner photo, parapet band strengthened
+        verdict: publishable
+        demotedFromPublishable: false
+        heldReason: null
+  63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd:
+    gersId: 63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd
+    nrhpRefs:
+    - '90000841'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd.gltf
+    modelPath: models/oregon/polk/models-by-gers/63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd.gltf
+    bytes: 101301
+    sha256: 8dcee166aaa244ad04a18a35a99bacaa3faa0ba3e2cb1725e90c2d631efe6019
+    web:
+    - ref: '90000841'
+      name: West Salem City Hall, Old
+      city: Salem
+      county: Polk
+      address: 1320 Edgewater St. NW.
+      lon: -123.0603815
+      lat: 44.9395321
+      gers: 63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd
+      confidence: high
+      provisional: false
+      bytes: 101301
+      path: models/oregon/polk/models-by-gers/63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000841.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000841.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000841
+      matchEvidence:
+      - NRHP point 2.9 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      independentReview: true
+      independentReviewSeparateAgent: true
+    metadata:
+      gersId: 63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd
+      nrhp:
+        ref: '90000841'
+        point:
+        - -123.06026980799999
+        - 44.93948388700005
+        polygon: null
+        name: West Salem City Hall, Old
+        resourceType: building
+        address: 1320 Edgewater St. NW.
+        city: Salem
+        county: Polk
+        state: OREGON
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000841'
+        name: West Salem City Hall, Old
+        nrhpRef: '90000841'
+        buildingId: 63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd
+        eaveHeightM: 7.2
+        totalHeightM: 7.9
+        heightNote: Overture height adopted/checked vs nomination stories; see evidence
+        city: Salem
+        county: Polk
+        address: 1320 Edgewater St. NW.
+        confidence: high
+        provisional: false
+        lon: -123.0603815
+        lat: 44.9395321
+        heightSource: overture-height
+        path: models/oregon/by-gers/63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd/model.gltf
+        bytes: 101301
+        triangles: 666
+        nrhpRefs:
+        - '90000841'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/90000841.py
+          review: pipeline/manual-review/90000841-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 63bb41fe-ab25-4bda-b1aa-e6f3d5d400cd
+        nrhpRef: '90000841'
+        matchScore: 119.0
+        runnerUpScore: 22.0
+        evidence:
+        - 'Nomination: 2st+basement red brick 28x78ft PWA city hall, parapet hiding low asphalt roof, front pilasters 5 symmetrical
+          bays cast-concrete caps, north main entrance; photos north front + north/west'
+        - Queue footprint 221m2 height 6.224597454071045 floors 2 score 119.0 front edge 3
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1103991390@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000841
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000841.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000841.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000841.pdf
+          cache: conflation/oregon/cache/90000841-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000841.pdf
+          cache: conflation/oregon/cache/90000841-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000841
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000841-render1.png
+        - pipeline/manual-review/90000841-render2.png
+        - pipeline/manual-review/90000841-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 2.9 m from footprint
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 119.0
+        confidence: high
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the
+            roof seated just below it (ear-clipped to the actual footprint).
+          verdict: publishable
+          render: pipeline/manual-review/90000841-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/90000841.py
+        review: pipeline/manual-review/90000841-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000841-render1.png
+        - pipeline/manual-review/90000841-render2.png
+        - pipeline/manual-review/90000841-render3.png
+        eaveHeightM: 7.2
+        totalHeightM: 7.9
+        bytes: 101301
+        triangles: 666
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000841.pdf
+          cache: conflation/oregon/cache/90000841-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000841.pdf
+          cache: conflation/oregon/cache/90000841-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000841
+        evidence:
+        - 'Nomination: 2st+basement red brick 28x78ft PWA city hall, parapet hiding low asphalt roof, front pilasters 5 symmetrical
+          bays cast-concrete caps, north main entrance; photos north front + north/west'
+        - Queue footprint 221m2 height 6.224597454071045 floors 2 score 119.0 front edge 3
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the
+            roof seated just below it (ear-clipped to the actual footprint).
+          verdict: publishable
+          render: pipeline/manual-review/90000841-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '90000841'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+          No procedural/generator model.
+        finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the roof
+          seated just below it (ear-clipped to the actual footprint).
+        verdict: publishable
+        render: pipeline/manual-review/90000841-render3.png
+        iterations: 3
+  6a039e47-1c6b-473a-a1e0-d61a45e56251:
+    gersId: 6a039e47-1c6b-473a-a1e0-d61a45e56251
+    nrhpRefs:
+    - '81000521'
+    status: held
+    publishable: false
+    held: true
+    heldReason: HELD footprint 233m2/26.4x12.8m (87x42ft) vs 29x58ft (156m2) ground plan in Section 7; polygon merges detached
+      well-house/adjacent mass, needs rematch/split
+    heldRefs:
+    - '81000521'
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/6a039e47-1c6b-473a-a1e0-d61a45e56251.gltf
+    modelPath: models/oregon/polk/models-by-gers/6a039e47-1c6b-473a-a1e0-d61a45e56251.gltf
+    bytes: 133560
+    sha256: f1a8e65e265f98a342457005a919689a70d55b18c1be1bb766fe57df3c12e584
+    web: []
+    metadata:
+      gersId: 6a039e47-1c6b-473a-a1e0-d61a45e56251
+      nrhp:
+        ref: '81000521'
+        point:
+        - -123.15249955899998
+        - 44.77970028400006
+        polygon: null
+        name: Wells, George A., Jr., House
+        resourceType: building
+        address: 10635 Buena Vista Rd.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1981-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '81000521'
+        name: Wells, George A., Jr., House
+        nrhpRef: '81000521'
+        buildingId: 6a039e47-1c6b-473a-a1e0-d61a45e56251
+        eaveHeightM: 6.8
+        totalHeightM: 10.0
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 4.449817180633545
+        city: Independence
+        county: Polk
+        address: 10635 Buena Vista Rd.
+        confidence: medium
+        provisional: false
+        lon: -123.1525189
+        lat: 44.7797951
+        heightSource: overture-height
+        path: models/oregon/by-gers/6a039e47-1c6b-473a-a1e0-d61a45e56251/model.gltf
+        bytes: 133560
+        triangles: 884
+        nrhpRefs:
+        - '81000521'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/81000521.py
+          review: pipeline/manual-review/81000521-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 6a039e47-1c6b-473a-a1e0-d61a45e56251
+        nrhpRef: '81000521'
+        matchScore: 77.6
+        runnerUpScore: 21.6
+        evidence: 2.5st Queen Anne farmhouse T-plan 29x58ft +1.5st rear wing, gold body white trim shiplap, cross-axial gables
+          pedimented ends, polygonal north wing, Eastlake veranda east+north turned posts spindle cornice/jigsaw railing,
+          1/1 elongated sash, central brick stove chimney flared top, asbestos shingle roof; photos east front, north wing,
+          veranda
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000521
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000521.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000521.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000521.pdf
+          cache: conflation/oregon/cache/81000521-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000521.pdf
+          cache: conflation/oregon/cache/81000521-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000521
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/81000521-render1.png
+        - pipeline/manual-review/81000521-render2.png
+        - pipeline/manual-review/81000521-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point 6.9 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.6
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'DEMOTED to held: Section 7 ground plan is 29x58ft (156m2) T-plan plus veranda/rear wing, but the footprint
+            is 233m2 spanning 26.4x12.8m (87x42ft), merging the detached well-house/adjacent mass; render2 is an elongated
+            two-storey bar. Needs rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/81000521-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/81000521.py
+        review: pipeline/manual-review/81000521-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/81000521-render1.png
+        - pipeline/manual-review/81000521-render2.png
+        - pipeline/manual-review/81000521-render3.png
+        eaveHeightM: 6.8
+        totalHeightM: 10.0
+        bytes: 133560
+        triangles: 884
+        held: true
+        heldReason: HELD footprint 233m2/26.4x12.8m (87x42ft) vs 29x58ft (156m2) ground plan in Section 7; polygon merges
+          detached well-house/adjacent mass, needs rematch/split
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000521.pdf
+          cache: conflation/oregon/cache/81000521-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000521.pdf
+          cache: conflation/oregon/cache/81000521-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/81000521
+        evidence: 2.5st Queen Anne farmhouse T-plan 29x58ft +1.5st rear wing, gold body white trim shiplap, cross-axial gables
+          pedimented ends, polygonal north wing, Eastlake veranda east+north turned posts spindle cornice/jigsaw railing,
+          1/1 elongated sash, central brick stove chimney flared top, asbestos shingle roof; photos east front, north wing,
+          veranda
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: 'DEMOTED to held: Section 7 ground plan is 29x58ft (156m2) T-plan plus veranda/rear wing, but the footprint
+            is 233m2 spanning 26.4x12.8m (87x42ft), merging the detached well-house/adjacent mass; render2 is an elongated
+            two-storey bar. Needs rematch/split.'
+          verdict: held
+          render: pipeline/manual-review/81000521-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '81000521'
+      held: true
+      heldReason: HELD footprint 233m2/26.4x12.8m (87x42ft) vs 29x58ft (156m2) ground plan in Section 7; polygon merges detached
+        well-house/adjacent mass, needs rematch/split
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+          model.'
+        finding: 'DEMOTED to held: Section 7 ground plan is 29x58ft (156m2) T-plan plus veranda/rear wing, but the footprint
+          is 233m2 spanning 26.4x12.8m (87x42ft), merging the detached well-house/adjacent mass; render2 is an elongated two-storey
+          bar. Needs rematch/split.'
+        verdict: held
+        render: pipeline/manual-review/81000521-render3.png
+        iterations: 3
+  774fa818-1b24-44b7-8b18-fb72041661d6:
+    gersId: 774fa818-1b24-44b7-8b18-fb72041661d6
+    nrhpRefs:
+    - '100008328'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/774fa818-1b24-44b7-8b18-fb72041661d6.gltf
+    modelPath: models/oregon/polk/models-by-gers/774fa818-1b24-44b7-8b18-fb72041661d6.gltf
+    bytes: 89180
+    sha256: 1f0f65ccb9206abe4873bf2ef22a48acf2678bee0eed5f27fc69bfc355fc6904
+    web:
+    - ref: '100008328'
+      name: Dallas Cinema
+      city: Dallas
+      county: Polk
+      address: 166 SE Mill St.
+      lon: -123.3157023
+      lat: 44.9217399
+      gers: 774fa818-1b24-44b7-8b18-fb72041661d6
+      confidence: high
+      provisional: false
+      bytes: 89180
+      path: models/oregon/polk/models-by-gers/774fa818-1b24-44b7-8b18-fb72041661d6.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Nomination not digitized; marquee lettering omitted, auditorium volume from footprint
+      - Render1->2 iteration in REVIEW.md
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008328.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008328.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008328
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      independentReview: false
+      independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+    metadata:
+      gersId: 774fa818-1b24-44b7-8b18-fb72041661d6
+      nrhp:
+        ref: '100008328'
+        point:
+        - -123.31584199999998
+        - 44.92178800000005
+        polygon: null
+        name: Dallas Cinema
+        resourceType: building
+        address: 166 SE Mill St.
+        city: Dallas
+        county: Polk
+        state: OREGON
+        certDate: 2022-10-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100008328'
+        name: Dallas Cinema
+        nrhpRef: '100008328'
+        buildingId: 774fa818-1b24-44b7-8b18-fb72041661d6
+        eaveHeightM: 8.6
+        totalHeightM: 9.3
+        heightNote: 2-part block parapet 9.3m; queue height null
+        city: Dallas
+        county: Polk
+        address: 166 SE Mill St.
+        confidence: high
+        provisional: false
+        lon: -123.3157023
+        lat: 44.9217399
+        heightSource: area-default
+        path: models/oregon/by-gers/774fa818-1b24-44b7-8b18-fb72041661d6/model.gltf
+        bytes: 89180
+        triangles: 578
+        nrhpRefs:
+        - '100008328'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100008328.py
+          review: pipeline/manual-review/100008328-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 774fa818-1b24-44b7-8b18-fb72041661d6
+        nrhpRef: '100008328'
+        matchScore: 140.0
+        runnerUpScore: 45.8
+        evidence:
+        - 'SUBSTITUTE Oregon Heritage: two-part commercial block, 1948 Art Moderne conversion, neon marquee/box office'
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w1047348402@1
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100008328
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008328.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008328.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008328.pdf
+          cache: conflation/oregon/cache/100008328-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008328.pdf
+          cache: conflation/oregon/cache/100008328-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100008328
+        gaps:
+        - Nomination not digitized; marquee lettering omitted, auditorium volume from footprint
+        - Render1->2 iteration in REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100008328-render1.png
+        - pipeline/manual-review/100008328-render2.png
+        - pipeline/manual-review/100008328-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 140.0
+        confidence: high
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/100008328.py
+        review: pipeline/manual-review/100008328-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100008328-render1.png
+        - pipeline/manual-review/100008328-render2.png
+        - pipeline/manual-review/100008328-render3.png
+        eaveHeightM: 8.6
+        totalHeightM: 9.3
+        bytes: 89180
+        triangles: 578
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008328.pdf
+          cache: conflation/oregon/cache/100008328-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008328.pdf
+          cache: conflation/oregon/cache/100008328-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100008328
+        evidence:
+        - 'SUBSTITUTE Oregon Heritage: two-part commercial block, 1948 Art Moderne conversion, neon marquee/box office'
+        gaps:
+        - Nomination not digitized; marquee lettering omitted, auditorium volume from footprint
+        - Render1->2 iteration in REVIEW.md
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      nrhpRefs:
+      - '100008328'
+      held: false
+      heldReason: null
+  78872f56-f5b2-4dce-9e07-384f3f9ac0df:
+    gersId: 78872f56-f5b2-4dce-9e07-384f3f9ac0df
+    nrhpRefs:
+    - '12001092'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/78872f56-f5b2-4dce-9e07-384f3f9ac0df.gltf
+    modelPath: models/oregon/polk/models-by-gers/78872f56-f5b2-4dce-9e07-384f3f9ac0df.gltf
+    bytes: 89188
+    sha256: 622b228501253b51a46116b8a8ddfe346b4edeae4662d47b1d17188172a2f768
+    web:
+    - ref: '12001092'
+      name: Grand Ronde Rail Depot
+      city: Grand Ronde
+      county: Polk
+      address: 8615 Grand Ronde Rd.
+      lon: -123.6107412
+      lat: 45.0600185
+      gers: 78872f56-f5b2-4dce-9e07-384f3f9ac0df
+      confidence: high
+      provisional: false
+      bytes: 89188
+      path: models/oregon/polk/models-by-gers/78872f56-f5b2-4dce-9e07-384f3f9ac0df.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Knee braces as posts; platform not modeled
+      footprintMismatch: Footprint 17.7x9.1m/163m2 larger than 52x20ft building; canopy/platform included, masses inset
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001092.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001092.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001092
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: 78872f56-f5b2-4dce-9e07-384f3f9ac0df
+      nrhp:
+        ref: '12001092'
+        name: Grand Ronde Rail Depot
+        city: Grand Ronde
+        county: Polk
+        address: 8615 Grand Ronde Rd.
+        contributingBuildings: 1
+      model:
+        slug: '12001092'
+        name: Grand Ronde Rail Depot
+        nrhpRef: '12001092'
+        buildingId: 78872f56-f5b2-4dce-9e07-384f3f9ac0df
+        eaveHeightM: 6.1
+        totalHeightM: 9.4
+        bytes: 89188
+        triangles: 582
+        path: models/oregon/by-gers/78872f56-f5b2-4dce-9e07-384f3f9ac0df/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/12001092.py
+          review: pipeline/manual-review/12001092-REVIEW.md
+        held: false
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration (2) + independent review
+          iteration 3 (reviewer did not sculpt; cached nomination text read, photo pages + render2 viewed, largest discrepancies
+          fixed, rerun render3); Overture footprint/GERS roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001092.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001092.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/12001092
+        match:
+          confidence: high
+          score: 100.0
+          distanceM: 0.0
+          areaM2: 163
+          heightM: 3.2863388061523438
+          floors: null
+          evidence:
+          - NRHP point inside footprint
+          - exact Overture address inside/on footprint
+        evidence:
+        - 'Text: 2-story primary + 1.5-story W wing, Craftsman deep eaves/brackets, gable+intersecting S gable, hip canopy
+          S/E/N, 2-story S bay, 6/1 windows'
+        - 'Photos viewed (in Text PDF; Photos URL placeholder): S facade bay/canopy, N facade, eave brackets, blue-grey siding'
+        gaps:
+        - Knee braces as posts; platform not modeled
+        footprintMismatch: Footprint 17.7x9.1m/163m2 larger than 52x20ft building; canopy/platform included, masses inset
+        iterations: 3
+        renders:
+        - pipeline/manual-review/12001092-render1.png
+        - pipeline/manual-review/12001092-render2.png
+        - pipeline/manual-review/12001092-render3.png
+        independentReview:
+          iteration: 3
+          reviewerDidNotSculpt: true
+          sources: conflation/oregon/cache nomination Text+Photos (substitute Portland nomination for 100007456; Text-PDF
+            photos for 12001092/14000879 whose Photos PDFs are placeholders), render2 viewed
+          fixes: 'Viewpoint AZ45->18 to match south+east photo 5; canopy posts S+E, pent roof over bay first floor, bay corner
+            boards, eave knee-brace hints; main entry door west of bay (text: three south doors, two on west wing).'
+          remainingGaps: Knee braces are posts/blocks, not sawn brackets; platform not modeled; canopy overhangs footprint
+            N/E edges (footprint includes canopy/platform, masses inset).
+          status: publishable
+          held: false
+  95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4:
+    gersId: 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4
+    nrhpRefs:
+    - '86003177'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4.gltf
+    modelPath: models/oregon/polk/models-by-gers/95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4.gltf
+    bytes: 138719
+    sha256: a783f2a6a13ee4d64f9d97f2230f48af289a25d9b3eb4eda48bf5c6cf9663bfe
+    web:
+    - ref: '86003177'
+      name: Wheeler, J. A., House
+      city: Independence
+      county: Polk
+      address: 386 Monmouth St.
+      lon: -123.1886794
+      lat: 44.8513758
+      gers: 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4
+      confidence: medium
+      provisional: false
+      bytes: 138719
+      path: models/oregon/polk/models-by-gers/95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4.gltf
+      manual: true
+      iterations: 3
+      gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
+        secondary buildings not in matched footprint noted in evidence where applicable
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003177.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003177.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003177
+      matchEvidence:
+      - NRHP point 3.1 m from footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4
+      nrhp:
+        ref: '86003177'
+        point:
+        - -123.18850224599998
+        - 44.85139428200006
+        polygon: null
+        name: Wheeler, J. A., House
+        resourceType: building
+        address: 386 Monmouth St.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1986-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86003177'
+        name: Wheeler, J. A., House
+        nrhpRef: '86003177'
+        buildingId: 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 3.402059555053711
+        city: Independence
+        county: Polk
+        address: 386 Monmouth St.
+        confidence: medium
+        provisional: false
+        lon: -123.1886794
+        lat: 44.8513758
+        heightSource: overture-height
+        path: models/oregon/by-gers/95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4/model.gltf
+        bytes: 138719
+        triangles: 920
+        nrhpRefs:
+        - '86003177'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86003177.py
+          review: pipeline/manual-review/86003177-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4
+        nrhpRef: '86003177'
+        matchScore: 78.9
+        runnerUpScore: 49.1
+        evidence: 2st vernacular/Italianate balloon frame, south front, intersecting gable boxed cornice, 2st polygonal front
+          bay, two corner porches, lap siding; SW tower lost 1962 not modelled; photo south
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107623170@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003177
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003177.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003177.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003177.pdf
+          cache: conflation/oregon/cache/86003177-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003177.pdf
+          cache: conflation/oregon/cache/86003177-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86003177
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
+          secondary buildings not in matched footprint noted in evidence where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86003177-render1.png
+        - pipeline/manual-review/86003177-render2.png
+        - pipeline/manual-review/86003177-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 3.1 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 78.9
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/86003177.py
+        review: pipeline/manual-review/86003177-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86003177-render1.png
+        - pipeline/manual-review/86003177-render2.png
+        - pipeline/manual-review/86003177-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        bytes: 138719
+        triangles: 920
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003177.pdf
+          cache: conflation/oregon/cache/86003177-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003177.pdf
+          cache: conflation/oregon/cache/86003177-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86003177
+        evidence: 2st vernacular/Italianate balloon frame, south front, intersecting gable boxed cornice, 2st polygonal front
+          bay, two corner porches, lap siding; SW tower lost 1962 not modelled; photo south
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble
+          secondary buildings not in matched footprint noted in evidence where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+      nrhpRefs:
+      - '86003177'
+      held: false
+      heldReason: null
+  96949c26-de37-4047-b5fa-82848fccc399:
+    gersId: 96949c26-de37-4047-b5fa-82848fccc399
+    nrhpRefs:
+    - '100002097'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'footprint-merged-or-wrong: 165m2/10.0x16.5m (33x54ft) vs nomination school 39.5x27.5ft (~101m2); rectangle
+      1.63x stated plan, no porch/bay protrusion accounts for it'
+    heldRefs:
+    - '100002097'
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/96949c26-de37-4047-b5fa-82848fccc399.gltf
+    modelPath: models/oregon/polk/models-by-gers/96949c26-de37-4047-b5fa-82848fccc399.gltf
+    bytes: 65551
+    sha256: 0c08adef3fdfa7d9e9fd068baa8454c9e6f7d703fdd033c2868da7128f012417
+    web: []
+    metadata:
+      gersId: 96949c26-de37-4047-b5fa-82848fccc399
+      nrhp:
+        ref: '100002097'
+        point:
+        - -123.09729699999997
+        - 45.05432900000005
+        polygon: null
+        name: Spring Valley School
+        resourceType: building
+        address: 8295 Spring Valley Rd. NW
+        city: Zena
+        county: Polk
+        state: OREGON
+        certDate: 2018-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100002097'
+        name: Spring Valley School
+        nrhpRef: '100002097'
+        buildingId: 96949c26-de37-4047-b5fa-82848fccc399
+        eaveHeightM: 3.9
+        totalHeightM: 9.4
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Zena
+        county: Polk
+        address: 8295 Spring Valley Rd. NW
+        confidence: low
+        provisional: true
+        lon: -123.0987176
+        lat: 45.0539686
+        heightSource: class-default
+        path: models/oregon/by-gers/96949c26-de37-4047-b5fa-82848fccc399/model.gltf
+        bytes: 65551
+        triangles: 412
+        nrhpRefs:
+        - '100002097'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100002097.py
+          review: pipeline/manual-review/100002097-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 96949c26-de37-4047-b5fa-82848fccc399
+        nrhpRef: '100002097'
+        matchScore: 45.0
+        runnerUpScore: 16.4
+        evidence:
+        - 1-story wood-frame school 39.5x27.5ft, shiplap, gable composite roof, north front porch two levels, square louvered
+          belfry north, brick chimney south, tall side windows; embedded photos in Text PDF
+        - Queue footprint 165m2 height None floors None score 45.0 front edge 0 (18deg)
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w313902788@1
+        heightSource: class-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100002097
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002097.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002097.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002097.pdf
+          cache: conflation/oregon/cache/100002097-Text.pdf
+          note: photos embedded in Text PDF; Photos PDF is placeholder/not-digitized
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002097.pdf
+          cache: conflation/oregon/cache/100002097-Photos.pdf
+          note: placeholder/not digitized
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100002097
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100002097-render1.png
+        - pipeline/manual-review/100002097-render2.png
+        - pipeline/manual-review/100002097-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - exact Overture address inside/on footprint
+        queueScore: 45.0
+        confidence: low
+        independentReview: 'DEMOTED publishable->held: footprint 10.0x16.5m vs Sec7 39.5x27.5ft; belfry total corrected to
+          9.4m, azimuth to north front (embedded photos)'
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/100002097.py
+        review: pipeline/manual-review/100002097-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100002097-render1.png
+        - pipeline/manual-review/100002097-render2.png
+        - pipeline/manual-review/100002097-render3.png
+        eaveHeightM: 3.9
+        totalHeightM: 9.4
+        bytes: 65551
+        triangles: 412
+        held: true
+        heldReason: 'footprint-merged-or-wrong: 165m2/10.0x16.5m (33x54ft) vs nomination school 39.5x27.5ft (~101m2); rectangle
+          1.63x stated plan, no porch/bay protrusion accounts for it'
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002097.pdf
+          cache: conflation/oregon/cache/100002097-Text.pdf
+          note: photos embedded in Text PDF; Photos PDF is placeholder/not-digitized
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002097.pdf
+          cache: conflation/oregon/cache/100002097-Photos.pdf
+          note: placeholder/not digitized
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100002097
+        evidence:
+        - 1-story wood-frame school 39.5x27.5ft, shiplap, gable composite roof, north front porch two levels, square louvered
+          belfry north, brick chimney south, tall side windows; embedded photos in Text PDF
+        - Queue footprint 165m2 height None floors None score 45.0 front edge 0 (18deg)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: 'DEMOTED publishable->held: footprint 10.0x16.5m vs Sec7 39.5x27.5ft; belfry total corrected to
+          9.4m, azimuth to north front (embedded photos)'
+      nrhpRefs:
+      - '100002097'
+      held: true
+      heldReason: 'footprint-merged-or-wrong: 165m2/10.0x16.5m (33x54ft) vs nomination school 39.5x27.5ft (~101m2); rectangle
+        1.63x stated plan, no porch/bay protrusion accounts for it'
+      independentReview: 'DEMOTED publishable->held: footprint 10.0x16.5m vs Sec7 39.5x27.5ft; belfry total corrected to 9.4m,
+        azimuth to north front (embedded photos)'
+  9819fe9f-b486-4307-b131-56787a9aab6a:
+    gersId: 9819fe9f-b486-4307-b131-56787a9aab6a
+    nrhpRefs:
+    - '100007458'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/9819fe9f-b486-4307-b131-56787a9aab6a.gltf
+    modelPath: models/oregon/polk/models-by-gers/9819fe9f-b486-4307-b131-56787a9aab6a.gltf
+    bytes: 73025
+    sha256: 3954e61ebc9c974a22379fa586c003e2c8c6730f3afc41d88e1f7a58420feb4f
+    web:
+    - ref: '100007458'
+      name: Burford-Stanley House
+      city: Monmouth
+      county: Polk
+      address: 342 Monmouth Ave. South
+      lon: -123.237829
+      lat: 44.845894
+      gers: 9819fe9f-b486-4307-b131-56787a9aab6a
+      confidence: high
+      provisional: false
+      bytes: 73025
+      path: models/oregon/polk/models-by-gers/9819fe9f-b486-4307-b131-56787a9aab6a.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Nomination photos not digitized at NPS; SHPO text used, porch posts simplified
+      - Render1->2 iteration in REVIEW.md
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007458.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007458.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007458
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      independentReview: false
+      independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+    metadata:
+      gersId: 9819fe9f-b486-4307-b131-56787a9aab6a
+      nrhp:
+        ref: '100007458'
+        point:
+        - -123.23776999999995
+        - 44.84590900000006
+        polygon: null
+        name: Burford-Stanley House
+        resourceType: building
+        address: 342 Monmouth Ave. South
+        city: Monmouth
+        county: Polk
+        state: OREGON
+        certDate: 2022-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100007458'
+        name: Burford-Stanley House
+        nrhpRef: '100007458'
+        buildingId: 9819fe9f-b486-4307-b131-56787a9aab6a
+        eaveHeightM: 6.2
+        totalHeightM: 9.0
+        heightNote: Main eave 6.2m ridge 8m; Overture 5.85m
+        city: Monmouth
+        county: Polk
+        address: 342 Monmouth Ave. South
+        confidence: high
+        provisional: false
+        lon: -123.237829
+        lat: 44.845894
+        heightSource: overture-height
+        path: models/oregon/by-gers/9819fe9f-b486-4307-b131-56787a9aab6a/model.gltf
+        bytes: 73025
+        triangles: 466
+        nrhpRefs:
+        - '100007458'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100007458.py
+          review: pipeline/manual-review/100007458-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9819fe9f-b486-4307-b131-56787a9aab6a
+        nrhpRef: '100007458'
+        matchScore: 100.0
+        runnerUpScore: 57.5
+        evidence:
+        - 'SUBSTITUTE Oregon SHPO nomination text read: 1857 2st side-gable east front, hip porch, rear kitchen wing, shiplap,
+          symmetrical sash'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107588714@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007458
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007458.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007458.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007458.pdf
+          cache: conflation/oregon/cache/100007458-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007458.pdf
+          cache: conflation/oregon/cache/100007458-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100007458
+        gaps:
+        - Nomination photos not digitized at NPS; SHPO text used, porch posts simplified
+        - Render1->2 iteration in REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100007458-render1.png
+        - pipeline/manual-review/100007458-render2.png
+        - pipeline/manual-review/100007458-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/100007458.py
+        review: pipeline/manual-review/100007458-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100007458-render1.png
+        - pipeline/manual-review/100007458-render2.png
+        - pipeline/manual-review/100007458-render3.png
+        eaveHeightM: 6.2
+        totalHeightM: 9.0
+        bytes: 73025
+        triangles: 466
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007458.pdf
+          cache: conflation/oregon/cache/100007458-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007458.pdf
+          cache: conflation/oregon/cache/100007458-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100007458
+        evidence:
+        - 'SUBSTITUTE Oregon SHPO nomination text read: 1857 2st side-gable east front, hip porch, rear kitchen wing, shiplap,
+          symmetrical sash'
+        gaps:
+        - Nomination photos not digitized at NPS; SHPO text used, porch posts simplified
+        - Render1->2 iteration in REVIEW.md
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
+          reviewer children.
+      nrhpRefs:
+      - '100007458'
+      held: false
+      heldReason: null
+  9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8:
+    gersId: 9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8
+    nrhpRefs:
+    - '88001040'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8.gltf
+    modelPath: models/oregon/polk/models-by-gers/9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8.gltf
+    bytes: 122650
+    sha256: 711d8df771b48a4449ac375baddc20fdc100bd4fca3c260d6fcf4bfd8834e2b7
+    web:
+    - ref: '88001040'
+      name: Eldridge, Kersey C., House
+      city: Independence
+      county: Polk
+      address: 675 Monmouth St.
+      lon: -123.1932331
+      lat: 44.8508828
+      gers: 9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8
+      confidence: medium
+      provisional: false
+      bytes: 122650
+      path: models/oregon/polk/models-by-gers/9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001040.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001040.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001040
+      matchEvidence:
+      - NRHP point 7.7 m from footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: 9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8
+      nrhp:
+        ref: '88001040'
+        point:
+        - -123.193183439
+        - 44.851026389000026
+        polygon: null
+        name: Eldridge, Kersey C., House
+        resourceType: building
+        address: 675 Monmouth St.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1988-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '88001040'
+        name: Eldridge, Kersey C., House
+        nrhpRef: '88001040'
+        buildingId: 9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        heightNote: Nomination stories/form checked vs Overture height; see evidence
+        city: Independence
+        county: Polk
+        address: 675 Monmouth St.
+        confidence: medium
+        provisional: false
+        lon: -123.1932331
+        lat: 44.8508828
+        heightSource: overture-height
+        path: models/oregon/by-gers/9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8/model.gltf
+        bytes: 122650
+        triangles: 814
+        nrhpRefs:
+        - '88001040'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/88001040.py
+          review: pipeline/manual-review/88001040-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8
+        nrhpRef: '88001040'
+        matchScore: 77.3
+        runnerUpScore: 42.4
+        evidence:
+        - Craftsman 1914, large 2st frame, daylight basement concrete, hip roof multiple projecting gables deep eaves brackets
+          exposed rafters composition shingles, lap siding 1st/shingles 2nd beltcourse, projecting gabled porch facade offset
+          east on brick pedestals triple columns, brick exterior chimney right of porch, porte cochere west hip roof, 6/1
+          sash flower boxes. Photos north front twin gables+porch+chimney
+        - Queue footprint 241m2 height 4.527928352355957 floors None score 77.3 front edge 5 extents 14.5x12.2m
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107620906@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/88001040
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001040.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001040.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001040.pdf
+          cache: conflation/oregon/cache/88001040-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001040.pdf
+          cache: conflation/oregon/cache/88001040-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/88001040
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/88001040-render1.png
+        - pipeline/manual-review/88001040-render2.png
+        - pipeline/manual-review/88001040-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 7.7 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.3
+        confidence: medium
+        independentReview: front porch read as a floating slab and projecting front gable was a roof box; rebuilt porch on
+          brick-pedestal columns and added the front gablet
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/88001040.py
+        review: pipeline/manual-review/88001040-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/88001040-render1.png
+        - pipeline/manual-review/88001040-render2.png
+        - pipeline/manual-review/88001040-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        bytes: 122650
+        triangles: 814
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001040.pdf
+          cache: conflation/oregon/cache/88001040-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001040.pdf
+          cache: conflation/oregon/cache/88001040-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/88001040
+        evidence:
+        - Craftsman 1914, large 2st frame, daylight basement concrete, hip roof multiple projecting gables deep eaves brackets
+          exposed rafters composition shingles, lap siding 1st/shingles 2nd beltcourse, projecting gabled porch facade offset
+          east on brick pedestals triple columns, brick exterior chimney right of porch, porte cochere west hip roof, 6/1
+          sash flower boxes. Photos north front twin gables+porch+chimney
+        - Queue footprint 241m2 height 4.527928352355957 floors None score 77.3 front edge 5 extents 14.5x12.2m
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: front porch read as a floating slab and projecting front gable was a roof box; rebuilt porch on
+          brick-pedestal columns and added the front gablet
+      nrhpRefs:
+      - '88001040'
+      held: false
+      heldReason: null
+  ab928223-e816-4e30-b24b-285c6a102c2c:
+    gersId: ab928223-e816-4e30-b24b-285c6a102c2c
+    nrhpRefs:
+    - '85000371'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/ab928223-e816-4e30-b24b-285c6a102c2c.gltf
+    modelPath: models/oregon/polk/models-by-gers/ab928223-e816-4e30-b24b-285c6a102c2c.gltf
+    bytes: 64165
+    sha256: 360235e8f7eda861f108d3b6e82fe2d1f32c84f1ef9651d485e048603bc0ca3f
+    web:
+    - ref: '85000371'
+      name: Davidson, Dr. John E. and Mary D., House
+      city: Independence
+      county: Polk
+      address: 887 Monmouth St.
+      lon: -123.1962449
+      lat: 44.8508662
+      gers: ab928223-e816-4e30-b24b-285c6a102c2c
+      confidence: medium
+      provisional: false
+      bytes: 64165
+      path: models/oregon/polk/models-by-gers/ab928223-e816-4e30-b24b-285c6a102c2c.gltf
+      manual: true
+      iterations: 3
+      gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+        buildings not in matched footprint noted where applicable
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000371.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000371.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000371
+      matchEvidence:
+      - NRHP point 7.0 m from footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: ab928223-e816-4e30-b24b-285c6a102c2c
+      nrhp:
+        ref: '85000371'
+        point:
+        - -123.19609348799997
+        - 44.85084139600008
+        polygon: null
+        name: Davidson, Dr. John E. and Mary D., House
+        resourceType: building
+        address: 887 Monmouth St.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '85000371'
+        name: Davidson, Dr. John E. and Mary D., House
+        nrhpRef: '85000371'
+        buildingId: ab928223-e816-4e30-b24b-285c6a102c2c
+        eaveHeightM: 4.4
+        totalHeightM: 8.2
+        heightNote: eave/total from nomination stories/form + photo, checked vs queue height 4.810701847076416
+        city: Independence
+        county: Polk
+        address: 887 Monmouth St.
+        confidence: medium
+        provisional: false
+        lon: -123.1962449
+        lat: 44.8508662
+        heightSource: overture-height
+        path: models/oregon/by-gers/ab928223-e816-4e30-b24b-285c6a102c2c/model.gltf
+        bytes: 64165
+        triangles: 402
+        nrhpRefs:
+        - '85000371'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/85000371.py
+          review: pipeline/manual-review/85000371-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: ab928223-e816-4e30-b24b-285c6a102c2c
+        nrhpRef: '85000371'
+        matchScore: 77.5
+        runnerUpScore: 48.8
+        evidence: 1.5st Gothic Revival T-plan front 16x40ft parallel street sharp 45deg roof central gable 3 bays + west 1st
+          bay, Eastlake front porch c1890 turned posts brackets wrapping NE, rear wing flanking porches south band additions,
+          stove chimneys; photos north front, porch detail, NE corner, east, rear
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107621249@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85000371
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000371.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000371.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000371.pdf
+          cache: conflation/oregon/cache/85000371-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000371.pdf
+          cache: conflation/oregon/cache/85000371-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85000371
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85000371-render1.png
+        - pipeline/manual-review/85000371-render2.png
+        - pipeline/manual-review/85000371-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 7.0 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 77.5
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: central front gable punctuating the long front under-read; narrowed/deepened it to the photo proportion
+            over the Eastlake wraparound porch.
+          verdict: publishable
+          render: pipeline/manual-review/85000371-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/85000371.py
+        review: pipeline/manual-review/85000371-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85000371-render1.png
+        - pipeline/manual-review/85000371-render2.png
+        - pipeline/manual-review/85000371-render3.png
+        eaveHeightM: 4.4
+        totalHeightM: 8.2
+        bytes: 64165
+        triangles: 402
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000371.pdf
+          cache: conflation/oregon/cache/85000371-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000371.pdf
+          cache: conflation/oregon/cache/85000371-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85000371
+        evidence: 1.5st Gothic Revival T-plan front 16x40ft parallel street sharp 45deg roof central gable 3 bays + west 1st
+          bay, Eastlake front porch c1890 turned posts brackets wrapping NE, rear wing flanking porches south band additions,
+          stove chimneys; photos north front, porch detail, NE corner, east, rear
+        gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary
+          buildings not in matched footprint noted where applicable
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+          method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+            not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+            viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+            rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+            model.'
+          finding: central front gable punctuating the long front under-read; narrowed/deepened it to the photo proportion
+            over the Eastlake wraparound porch.
+          verdict: publishable
+          render: pipeline/manual-review/85000371-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '85000371'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 16)
+        method: 'Re-read Section 7 nomination text from cache conflation/oregon/cache/<ref>-Text.pdf (100005322: NPS nomination
+          not digitized, substitute City of Bend/Cascade Business News sources as labelled by sculptor, no nomination photo),
+          viewed nomination photos (first photo pages) and render2, fixed largest discrepancies in the bespoke script, regenerated,
+          rendered and viewed render3. Overture footprint/GERS roots the model; nomination canonical for form. No procedural/generator
+          model.'
+        finding: central front gable punctuating the long front under-read; narrowed/deepened it to the photo proportion over
+          the Eastlake wraparound porch.
+        verdict: publishable
+        render: pipeline/manual-review/85000371-render3.png
+        iterations: 3
+  b19f6742-a4b4-4a14-b141-1025493b52a2:
+    gersId: b19f6742-a4b4-4a14-b141-1025493b52a2
+    nrhpRefs:
+    - '89000054'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/b19f6742-a4b4-4a14-b141-1025493b52a2.gltf
+    modelPath: models/oregon/polk/models-by-gers/b19f6742-a4b4-4a14-b141-1025493b52a2.gltf
+    bytes: 117404
+    sha256: 1a2b55c8088f2b408dd0fd96cbca635591214f3f8bb7c7b87caf7dfaefdd1c79
+    web:
+    - ref: '89000054'
+      name: Sherman, Eleanor, House
+      city: Monmouth
+      county: Polk
+      address: 175 N. Craven St.
+      lon: -123.2264846
+      lat: 44.8493298
+      gers: b19f6742-a4b4-4a14-b141-1025493b52a2
+      confidence: medium
+      provisional: false
+      bytes: 117404
+      path: models/oregon/polk/models-by-gers/b19f6742-a4b4-4a14-b141-1025493b52a2.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000054.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000054.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000054
+      matchEvidence:
+      - NRHP point inside footprint
+    metadata:
+      gersId: b19f6742-a4b4-4a14-b141-1025493b52a2
+      nrhp:
+        ref: '89000054'
+        point:
+        - -123.22645980099998
+        - 44.84934497800003
+        polygon: null
+        name: Sherman, Eleanor, House
+        resourceType: building
+        address: 175 N. Craven St.
+        city: Monmouth
+        county: Polk
+        state: OREGON
+        certDate: 1989-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '89000054'
+        name: Sherman, Eleanor, House
+        nrhpRef: '89000054'
+        buildingId: b19f6742-a4b4-4a14-b141-1025493b52a2
+        eaveHeightM: 6.4
+        totalHeightM: 9.8
+        heightNote: Eave/total from nomination stories/dimensions + photos, checked vs Overture height 6.004386901855469;
+          see evidence
+        city: Monmouth
+        county: Polk
+        address: 175 N. Craven St.
+        confidence: medium
+        provisional: false
+        lon: -123.2264846
+        lat: 44.8493298
+        heightSource: overture-height
+        path: models/oregon/by-gers/b19f6742-a4b4-4a14-b141-1025493b52a2/model.gltf
+        bytes: 117404
+        triangles: 772
+        nrhpRefs:
+        - '89000054'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/89000054.py
+          review: pipeline/manual-review/89000054-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b19f6742-a4b4-4a14-b141-1025493b52a2
+        nrhpRef: '89000054'
+        matchScore: 55.0
+        runnerUpScore: 30.7
+        evidence:
+        - 'Sec7+photos: Queen Anne/Eastlake 2st hip core gabled pavilions W/N/E beveled ground, kitchen ell south, north wrap
+          veranda diagonal gables spindle frieze, drop siding tall 1/1 sash, brick chimney; historic west photo'
+        - Queue footprint 174m2 GERS b19f6742-a4b4-4a14-b141-1025493b52a2 front az 272deg
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107589693@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
+          it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89000054
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000054.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000054.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000054.pdf
+          cache: conflation/oregon/cache/89000054-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000054.pdf
+          cache: conflation/oregon/cache/89000054-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/89000054
+        gaps:
+        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
+        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000054-render1.png
+        - pipeline/manual-review/89000054-render2.png
+        - pipeline/manual-review/89000054-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 24)
+          reviewerSession: 1f668b62-ca1a-471b-bacd-fc69712a9683
+          sculptorSession: unknown/not in handoff
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded-photo exterior pages located in Text
+            PDF where separate Photos PDF absent/stub; substitute SHPO nomination for 100011838) and render2, fixed largest
+            discrepancy in the bespoke script, regenerated, rendered render3. No procedural/generator model, no photo textures.
+          finding: single dormer + porch pediment obscured gabled pavilions/diagonal veranda gables; removed dormer, added
+            pavilion gable panels
+          verdict: publishable
+          render: pipeline/manual-review/89000054-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/89000054.py
+        review: pipeline/manual-review/89000054-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000054-render1.png
+        - pipeline/manual-review/89000054-render2.png
+        - pipeline/manual-review/89000054-render3.png
+        eaveHeightM: 6.4
+        totalHeightM: 9.8
+        bytes: 117404
+        triangles: 772
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000054.pdf
+          cache: conflation/oregon/cache/89000054-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000054.pdf
+          cache: conflation/oregon/cache/89000054-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/89000054
+        evidence:
+        - 'Sec7+photos: Queen Anne/Eastlake 2st hip core gabled pavilions W/N/E beveled ground, kitchen ell south, north wrap
+          veranda diagonal gables spindle frieze, drop siding tall 1/1 sash, brick chimney; historic west photo'
+        - Queue footprint 174m2 GERS b19f6742-a4b4-4a14-b141-1025493b52a2 front az 272deg
+        gaps:
+        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
+        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
+          it; no generic generator, no photo textures
+      nrhpRefs:
+      - '89000054'
+      held: false
+      heldReason: null
+  c3b62fc5-55b6-4dee-acc2-982da48236b3:
+    gersId: c3b62fc5-55b6-4dee-acc2-982da48236b3
+    nrhpRefs:
+    - '85001336'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/c3b62fc5-55b6-4dee-acc2-982da48236b3.gltf
+    modelPath: models/oregon/polk/models-by-gers/c3b62fc5-55b6-4dee-acc2-982da48236b3.gltf
+    bytes: 134090
+    sha256: 256b2b3cc202479ff822e8fda23710cf8590e853be71530e64be7b727d8eeb2f
+    web:
+    - ref: '85001336'
+      name: Graves-Fisher-Strong House
+      city: Monmouth
+      county: Polk
+      address: 391 E. Jackson St.
+      lon: -123.2320528
+      lat: 44.8493704
+      gers: c3b62fc5-55b6-4dee-acc2-982da48236b3
+      confidence: low
+      provisional: true
+      bytes: 134090
+      path: models/oregon/polk/models-by-gers/c3b62fc5-55b6-4dee-acc2-982da48236b3.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      - Colours inferred where nomination photos are B&W
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001336.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001336.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001336
+      matchEvidence:
+      - NRHP point 1.3 m from footprint
+      independentReview: true
+    metadata:
+      gersId: c3b62fc5-55b6-4dee-acc2-982da48236b3
+      nrhp:
+        ref: '85001336'
+        point:
+        - -123.23202838299994
+        - 44.84946885100004
+        polygon: null
+        name: Graves-Fisher-Strong House
+        resourceType: building
+        address: 391 E. Jackson St.
+        city: Monmouth
+        county: Polk
+        state: OREGON
+        certDate: 1985-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '85001336'
+        name: Graves-Fisher-Strong House
+        nrhpRef: '85001336'
+        buildingId: c3b62fc5-55b6-4dee-acc2-982da48236b3
+        eaveHeightM: 6.0
+        totalHeightM: 9.6
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Monmouth
+        county: Polk
+        address: 391 E. Jackson St.
+        confidence: low
+        provisional: true
+        lon: -123.2320528
+        lat: 44.8493704
+        heightSource: overture-height
+        path: models/oregon/by-gers/c3b62fc5-55b6-4dee-acc2-982da48236b3/model.gltf
+        bytes: 134090
+        triangles: 882
+        nrhpRefs:
+        - '85001336'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/85001336.py
+          review: pipeline/manual-review/85001336-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: c3b62fc5-55b6-4dee-acc2-982da48236b3
+        nrhpRef: '85001336'
+        matchScore: 34.6
+        runnerUpScore: 29.0
+        evidence:
+        - Stick/Eastlake 2st+attic, variegated siding, cross gables sunbursts, porches bays, 3 chimneys semi-flared; aerial
+          photo cross-gable roofs
+        - Queue footprint 197m2 height 4.667654991149902 floors None score 34.6 front edge 1
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107587329@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85001336
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001336.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001336.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001336.pdf
+          cache: conflation/oregon/cache/85001336-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001336.pdf
+          cache: conflation/oregon/cache/85001336-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85001336
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85001336-render1.png
+        - pipeline/manual-review/85001336-render2.png
+        - pipeline/manual-review/85001336-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 1.3 m from footprint
+        queueScore: 34.6
+        confidence: low
+        independentReview: bay glass slab split per story; third chimney (Sec7 three chimneys), sunburst gable accent
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/85001336.py
+        review: pipeline/manual-review/85001336-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85001336-render1.png
+        - pipeline/manual-review/85001336-render2.png
+        - pipeline/manual-review/85001336-render3.png
+        eaveHeightM: 6.0
+        totalHeightM: 9.6
+        bytes: 134090
+        triangles: 882
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001336.pdf
+          cache: conflation/oregon/cache/85001336-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001336.pdf
+          cache: conflation/oregon/cache/85001336-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85001336
+        evidence:
+        - Stick/Eastlake 2st+attic, variegated siding, cross gables sunbursts, porches bays, 3 chimneys semi-flared; aerial
+          photo cross-gable roofs
+        - Queue footprint 197m2 height 4.667654991149902 floors None score 34.6 front edge 1
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: bay glass slab split per story; third chimney (Sec7 three chimneys), sunburst gable accent
+      nrhpRefs:
+      - '85001336'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: bay glass slab split per story; third chimney (Sec7 three chimneys), sunburst gable accent
+        render: pipeline/manual-review/85001336-render3.png
+  d202de00-2b4f-42ce-8f85-32432b773f94:
+    gersId: d202de00-2b4f-42ce-8f85-32432b773f94
+    nrhpRefs:
+    - '98000952'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 3998m2/59x93m merges 2st 9-bay Wilson Building with whole adjoining block; modelled on footprint,
+      needs rematch
+    heldRefs:
+    - '98000952'
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/d202de00-2b4f-42ce-8f85-32432b773f94.gltf
+    modelPath: models/oregon/polk/models-by-gers/d202de00-2b4f-42ce-8f85-32432b773f94.gltf
+    bytes: 438620
+    sha256: a1245ec74ba915748ff6c5044b6fcfd7fdf32927f2b93914ed1e8bb46cc75621
+    web: []
+    metadata:
+      gersId: d202de00-2b4f-42ce-8f85-32432b773f94
+      nrhp:
+        ref: '98000952'
+        point:
+        - -123.31695203099997
+        - 44.92060657800005
+        polygon: null
+        name: Wilson, A.K., Building
+        resourceType: building
+        address: 887 Main St.
+        city: Dallas
+        county: Polk
+        state: OREGON
+        certDate: 1998-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '98000952'
+        name: Wilson, A.K., Building
+        nrhpRef: '98000952'
+        buildingId: d202de00-2b4f-42ce-8f85-32432b773f94
+        eaveHeightM: 8.2
+        totalHeightM: 9.0
+        heightNote: Overture height adopted/checked vs nomination stories; see evidence
+        city: Dallas
+        county: Polk
+        address: 887 Main St.
+        confidence: high
+        provisional: false
+        lon: -123.3171628
+        lat: 44.9210465
+        heightSource: overture-height
+        path: models/oregon/by-gers/d202de00-2b4f-42ce-8f85-32432b773f94/model.gltf
+        bytes: 438620
+        triangles: 3014
+        nrhpRefs:
+        - '98000952'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/98000952.py
+          review: pipeline/manual-review/98000952-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: d202de00-2b4f-42ce-8f85-32432b773f94
+        nrhpRef: '98000952'
+        matchScore: 100.0
+        runnerUpScore: 26.1
+        evidence:
+        - 'Nomination: 2st brick east facade 9 bays pilasters, 2 storefronts, sill band, recessed panels, cast-iron bracketed
+          cornice, flat parapet roof, south Court St 6 bays segmental arches; photos SE + east elevation'
+        - Queue footprint 3998m2 height 6.173234939575195 floors None score 100.0 front edge 20
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1047343594@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000952
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000952.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000952.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000952.pdf
+          cache: conflation/oregon/cache/98000952-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000952.pdf
+          cache: conflation/oregon/cache/98000952-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000952
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98000952-render1.png
+        - pipeline/manual-review/98000952-render2.png
+        - pipeline/manual-review/98000952-render3.png
+        footprintMismatch: footprint-merged-block
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the
+            roof seated just below it (ear-clipped to the actual footprint).
+          verdict: held
+          render: pipeline/manual-review/98000952-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/98000952.py
+        review: pipeline/manual-review/98000952-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98000952-render1.png
+        - pipeline/manual-review/98000952-render2.png
+        - pipeline/manual-review/98000952-render3.png
+        eaveHeightM: 8.2
+        totalHeightM: 9.0
+        bytes: 438620
+        triangles: 3014
+        held: true
+        heldReason: Footprint 3998m2/59x93m merges 2st 9-bay Wilson Building with whole adjoining block; modelled on footprint,
+          needs rematch
+        footprintMismatch: footprint-merged-block
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000952.pdf
+          cache: conflation/oregon/cache/98000952-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000952.pdf
+          cache: conflation/oregon/cache/98000952-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000952
+        evidence:
+        - 'Nomination: 2st brick east facade 9 bays pilasters, 2 storefronts, sill band, recessed panels, cast-iron bracketed
+          cornice, flat parapet roof, south Court St 6 bays segmental arches; photos SE + east elevation'
+        - Queue footprint 3998m2 height 6.173234939575195 floors None score 100.0 front edge 20
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the
+            roof seated just below it (ear-clipped to the actual footprint).
+          verdict: held
+          render: pipeline/manual-review/98000952-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '98000952'
+      held: true
+      heldReason: Footprint 3998m2/59x93m merges 2st 9-bay Wilson Building with whole adjoining block; modelled on footprint,
+        needs rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+          No procedural/generator model.
+        finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the roof
+          seated just below it (ear-clipped to the actual footprint).
+        verdict: held
+        render: pipeline/manual-review/98000952-render3.png
+        iterations: 3
+  e8294d35-dbf1-41ea-bec6-1a9176dd9c32:
+    gersId: e8294d35-dbf1-41ea-bec6-1a9176dd9c32
+    nrhpRefs:
+    - '74001717'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/e8294d35-dbf1-41ea-bec6-1a9176dd9c32.gltf
+    modelPath: models/oregon/polk/models-by-gers/e8294d35-dbf1-41ea-bec6-1a9176dd9c32.gltf
+    bytes: 93541
+    sha256: 10b09db8cd770e33a9210e3c419f2dbfa30412bab6b2e91afc4c766358cd330c
+    web:
+    - ref: '74001717'
+      name: Spring Valley Presbyterian Church
+      city: Zena
+      county: Polk
+      address: SE of McCoy
+      lon: -123.1285203
+      lat: 45.0127368
+      gers: e8294d35-dbf1-41ea-bec6-1a9176dd9c32
+      confidence: low
+      provisional: true
+      bytes: 93541
+      path: models/oregon/polk/models-by-gers/e8294d35-dbf1-41ea-bec6-1a9176dd9c32.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      - Colours inferred where nomination photos are B&W
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001717.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001717.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001717
+      matchEvidence:
+      - name similarity 1.00
+      independentReview: true
+    metadata:
+      gersId: e8294d35-dbf1-41ea-bec6-1a9176dd9c32
+      nrhp:
+        ref: '74001717'
+        point:
+        - -123.12849634199995
+        - 45.013333791000036
+        polygon: null
+        name: Spring Valley Presbyterian Church
+        resourceType: building
+        address: SE of McCoy
+        city: Zena
+        county: Polk
+        state: OREGON
+        certDate: 1974-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '74001717'
+        name: Spring Valley Presbyterian Church
+        nrhpRef: '74001717'
+        buildingId: e8294d35-dbf1-41ea-bec6-1a9176dd9c32
+        eaveHeightM: 4.2
+        totalHeightM: 10.4
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Zena
+        county: Polk
+        address: SE of McCoy
+        confidence: low
+        provisional: true
+        lon: -123.1285203
+        lat: 45.0127368
+        heightSource: area-default
+        path: models/oregon/by-gers/e8294d35-dbf1-41ea-bec6-1a9176dd9c32/model.gltf
+        bytes: 93541
+        triangles: 612
+        nrhpRefs:
+        - '74001717'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/74001717.py
+          review: pipeline/manual-review/74001717-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: e8294d35-dbf1-41ea-bec6-1a9176dd9c32
+        nrhpRef: '74001717'
+        matchScore: 40.0
+        runnerUpScore: 0.0
+        evidence:
+        - Vernacular Classic Revival church rectangular, gable roof central belfry inset from facade, hewn sills on stones,
+          weatherboard, lancet side windows; photo NE
+        - Queue footprint 175m2 height None floors None score 40.0 front edge 3 (88deg)
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w1433908904@1
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/74001717
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001717.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001717.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001717.pdf
+          cache: conflation/oregon/cache/74001717-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001717.pdf
+          cache: conflation/oregon/cache/74001717-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/74001717
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/74001717-render1.png
+        - pipeline/manual-review/74001717-render2.png
+        - pipeline/manual-review/74001717-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - name similarity 1.00
+        queueScore: 40.0
+        confidence: low
+        independentReview: glass belvedere slab replaced by square louvered belfry inset from facade (photo), total to belfry
+          cap, azimuth to east gable front
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/74001717.py
+        review: pipeline/manual-review/74001717-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/74001717-render1.png
+        - pipeline/manual-review/74001717-render2.png
+        - pipeline/manual-review/74001717-render3.png
+        eaveHeightM: 4.2
+        totalHeightM: 10.4
+        bytes: 93541
+        triangles: 612
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001717.pdf
+          cache: conflation/oregon/cache/74001717-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001717.pdf
+          cache: conflation/oregon/cache/74001717-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/74001717
+        evidence:
+        - Vernacular Classic Revival church rectangular, gable roof central belfry inset from facade, hewn sills on stones,
+          weatherboard, lancet side windows; photo NE
+        - Queue footprint 175m2 height None floors None score 40.0 front edge 3 (88deg)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: glass belvedere slab replaced by square louvered belfry inset from facade (photo), total to belfry
+          cap, azimuth to east gable front
+      nrhpRefs:
+      - '74001717'
+      held: false
+      heldReason: null
+      independentReview: glass belvedere slab replaced by square louvered belfry inset from facade (photo), total to belfry
+        cap, azimuth to east gable front
+  e958d961-8da3-4ab4-bc07-5a9cdecc29b0:
+    gersId: e958d961-8da3-4ab4-bc07-5a9cdecc29b0
+    nrhpRefs:
+    - '99000356'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/e958d961-8da3-4ab4-bc07-5a9cdecc29b0.gltf
+    modelPath: models/oregon/polk/models-by-gers/e958d961-8da3-4ab4-bc07-5a9cdecc29b0.gltf
+    bytes: 150134
+    sha256: 0ea61cd2ba7df9d809ae2f8a915e8f9bc7205354ce5bebf47649c1b4933c9441
+    web:
+    - ref: '99000356'
+      name: Harritt, Jesse and Julia, House
+      city: Salem
+      county: Polk
+      address: 2280 Wallace Rd. NW
+      lon: -123.0577624
+      lat: 44.9667415
+      gers: e958d961-8da3-4ab4-bc07-5a9cdecc29b0
+      confidence: medium
+      provisional: false
+      bytes: 150134
+      path: models/oregon/polk/models-by-gers/e958d961-8da3-4ab4-bc07-5a9cdecc29b0.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000356.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000356.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000356
+      matchEvidence:
+      - NRHP point 27.2 m from footprint
+      - exact Overture address inside/on footprint
+    metadata:
+      gersId: e958d961-8da3-4ab4-bc07-5a9cdecc29b0
+      nrhp:
+        ref: '99000356'
+        point:
+        - -123.05814261899997
+        - 44.96694106100006
+        polygon: null
+        name: Harritt, Jesse and Julia, House
+        resourceType: building
+        address: 2280 Wallace Rd. NW
+        city: Salem
+        county: Polk
+        state: OREGON
+        certDate: 1999-04-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 3
+        isNationalHistoricLandmark: false
+      model:
+        slug: '99000356'
+        name: Harritt, Jesse and Julia, House
+        nrhpRef: '99000356'
+        buildingId: e958d961-8da3-4ab4-bc07-5a9cdecc29b0
+        eaveHeightM: 6.6
+        totalHeightM: 9.0
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Salem
+        county: Polk
+        address: 2280 Wallace Rd. NW
+        confidence: medium
+        provisional: false
+        lon: -123.0577624
+        lat: 44.9667415
+        heightSource: overture-height
+        path: models/oregon/by-gers/e958d961-8da3-4ab4-bc07-5a9cdecc29b0/model.gltf
+        bytes: 150134
+        triangles: 999
+        nrhpRefs:
+        - '99000356'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/99000356.py
+          review: pipeline/manual-review/99000356-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: e958d961-8da3-4ab4-bc07-5a9cdecc29b0
+        nrhpRef: '99000356'
+        matchScore: 70.5
+        runnerUpScore: 31.9
+        evidence:
+        - 'Sec7: c1858 Classical Revival 2st frame horizontal siding, low-pitch pedimented gables, 6/6 sash, portico balustrade
+          square columns, 1st rear/north additions; photo white portico house'
+        - Queue footprint 297m2 height 7.151385307312012 score 70.5 front edge 4 (az 243)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1104197181@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/99000356
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000356.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000356.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000356.pdf
+          cache: conflation/oregon/cache/99000356-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000356.pdf
+          cache: conflation/oregon/cache/99000356-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/99000356
+        gaps:
+        - Secondary elevations/additions simplified to footprint walls + principal roof mass; fine ornament (brackets, patterned
+          shingles, signage) as bands/blocks, not literal
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/99000356-render1.png
+        - pipeline/manual-review/99000356-render2.png
+        - pipeline/manual-review/99000356-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 27.2 m from footprint
+        - exact Overture address inside/on footprint
+        queueScore: 70.5
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: render2 showed rear elevation, portico with balustrade/square columns invisible; azimuth corrected to principal
+            front, columns widened to portico scale
+          verdict: publishable
+          render: pipeline/manual-review/99000356-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/99000356.py
+        review: pipeline/manual-review/99000356-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/99000356-render1.png
+        - pipeline/manual-review/99000356-render2.png
+        - pipeline/manual-review/99000356-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 9.0
+        bytes: 150134
+        triangles: 999
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000356.pdf
+          cache: conflation/oregon/cache/99000356-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000356.pdf
+          cache: conflation/oregon/cache/99000356-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/99000356
+        evidence:
+        - 'Sec7: c1858 Classical Revival 2st frame horizontal siding, low-pitch pedimented gables, 6/6 sash, portico balustrade
+          square columns, 1st rear/north additions; photo white portico house'
+        - Queue footprint 297m2 height 7.151385307312012 score 70.5 front edge 4 (az 243)
+        gaps:
+        - Secondary elevations/additions simplified to footprint walls + principal roof mass; fine ornament (brackets, patterned
+          shingles, signage) as bands/blocks, not literal
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: render2 showed rear elevation, portico with balustrade/square columns invisible; azimuth corrected to principal
+            front, columns widened to portico scale
+          verdict: publishable
+          render: pipeline/manual-review/99000356-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '99000356'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+          bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator model.
+        finding: render2 showed rear elevation, portico with balustrade/square columns invisible; azimuth corrected to principal
+          front, columns widened to portico scale
+        verdict: publishable
+        render: pipeline/manual-review/99000356-render3.png
+        iterations: 3
+  ec0fb0b0-30ff-4633-b644-1f01ed58a51e:
+    gersId: ec0fb0b0-30ff-4633-b644-1f01ed58a51e
+    nrhpRefs:
+    - '87000040'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/ec0fb0b0-30ff-4633-b644-1f01ed58a51e.gltf
+    modelPath: models/oregon/polk/models-by-gers/ec0fb0b0-30ff-4633-b644-1f01ed58a51e.gltf
+    bytes: 103930
+    sha256: be3b71decd78f4b54d929d59a740f1bf6233ac780c96808b1b7d529f17982cf0
+    web:
+    - ref: '87000040'
+      name: Saint Patrick's Roman Catholic Church
+      city: Independence
+      county: Polk
+      address: 330 Monmouth St.
+      lon: -123.1878429
+      lat: 44.8513502
+      gers: ec0fb0b0-30ff-4633-b644-1f01ed58a51e
+      confidence: high
+      provisional: false
+      bytes: 103930
+      path: models/oregon/polk/models-by-gers/ec0fb0b0-30ff-4633-b644-1f01ed58a51e.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Overture heightM 3.47 contradicted by photos/text (original steeple 50ft); heights estimated from photo proportions
+      - Transept/quarters roof intersections simplified where they merge into nave roof
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000040.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000040.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000040
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: ec0fb0b0-30ff-4633-b644-1f01ed58a51e
+      nrhp:
+        ref: '87000040'
+        point:
+        - -123.18774264599995
+        - 44.85130550900004
+        polygon: null
+        name: Saint Patrick's Roman Catholic Church
+        resourceType: building
+        address: 330 Monmouth St.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1987-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87000040'
+        name: Saint Patrick's Roman Catholic Church
+        nrhpRef: '87000040'
+        buildingId: ec0fb0b0-30ff-4633-b644-1f01ed58a51e
+        eaveHeightM: 5.0
+        totalHeightM: 15.45
+        heightNote: Overture 3.47m rejected as roof-mean; eave 5.0/total 14.55 from text+photo proportions
+        city: Independence
+        county: Polk
+        address: 330 Monmouth St.
+        confidence: high
+        provisional: false
+        lon: -123.1878429
+        lat: 44.8513502
+        heightSource: overture-height
+        path: models/oregon/by-gers/ec0fb0b0-30ff-4633-b644-1f01ed58a51e/model.gltf
+        bytes: 103930
+        triangles: 674
+        nrhpRefs:
+        - '87000040'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87000040.py
+          review: pipeline/manual-review/87000040-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: ec0fb0b0-30ff-4633-b644-1f01ed58a51e
+        nrhpRef: '87000040'
+        matchScore: 100.0
+        runnerUpScore: 43.5
+        evidence:
+        - 'Text: 1874/1910 Georgian remodel; shiplap wood frame; elongated E-W nave + gabled transept + west bungalow quarters;
+          composition gable roofs; 3 arched Cathedral-glass bays/side, 1/transept end; square 4-section east tower, octagonal
+          belfry, bell dome, Latin cross; brick chimneys; south porch turned posts'
+        - 'Nomination photos viewed (8pp): white siding, steep dark roof, dominant east tower, arched nave windows, lower
+          quarters west'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107622935@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 incl. independent review; Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87000040
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000040.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000040.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000040.pdf
+          cache: conflation/oregon/cache/87000040-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000040.pdf
+          cache: conflation/oregon/cache/87000040-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000040
+        gaps:
+        - Overture heightM 3.47 contradicted by photos/text (original steeple 50ft); heights estimated from photo proportions
+        - Transept/quarters roof intersections simplified where they merge into nave roof
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000040-render1.png
+        - pipeline/manual-review/87000040-render2.png
+        - pipeline/manual-review/87000040-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87000040.py
+        review: pipeline/manual-review/87000040-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87000040-render1.png
+        - pipeline/manual-review/87000040-render2.png
+        - pipeline/manual-review/87000040-render3.png
+        eaveHeightM: 5.0
+        totalHeightM: 15.45
+        bytes: 103930
+        triangles: 674
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000040.pdf
+          cache: conflation/oregon/cache/87000040-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000040.pdf
+          cache: conflation/oregon/cache/87000040-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87000040
+        evidence:
+        - 'Text: 1874/1910 Georgian remodel; shiplap wood frame; elongated E-W nave + gabled transept + west bungalow quarters;
+          composition gable roofs; 3 arched Cathedral-glass bays/side, 1/transept end; square 4-section east tower, octagonal
+          belfry, bell dome, Latin cross; brick chimneys; south porch turned posts'
+        - 'Nomination photos viewed (8pp): white siding, steep dark roof, dominant east tower, arched nave windows, lower
+          quarters west'
+        gaps:
+        - Overture heightM 3.47 contradicted by photos/text (original steeple 50ft); heights estimated from photo proportions
+        - Transept/quarters roof intersections simplified where they merge into nave roof
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 incl. independent review; Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        independentReview: true
+      nrhpRefs:
+      - '87000040'
+      held: false
+      heldReason: null
+      independentReview: true
+  ec992995-a98a-4799-aef2-a951f931f7e1:
+    gersId: ec992995-a98a-4799-aef2-a951f931f7e1
+    nrhpRefs:
+    - '98000210'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/ec992995-a98a-4799-aef2-a951f931f7e1.gltf
+    modelPath: models/oregon/polk/models-by-gers/ec992995-a98a-4799-aef2-a951f931f7e1.gltf
+    bytes: 72636
+    sha256: 3c5b1119e210edecae04dc17b996c57ebb8af9ebcc8d5037184076a4f299274c
+    web:
+    - ref: '98000210'
+      name: Craven, Joseph and Priscilla, House
+      city: Monmouth
+      county: Polk
+      address: 858 E. Main St.
+      lon: -123.2261091
+      lat: 44.8487643
+      gers: ec992995-a98a-4799-aef2-a951f931f7e1
+      confidence: low
+      provisional: true
+      bytes: 72636
+      path: models/oregon/polk/models-by-gers/ec992995-a98a-4799-aef2-a951f931f7e1.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      - Colours inferred where nomination photos are B&W
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000210
+      matchEvidence:
+      - NRHP point 2.3 m from footprint
+      independentReview: true
+    metadata:
+      gersId: ec992995-a98a-4799-aef2-a951f931f7e1
+      nrhp:
+        ref: '98000210'
+        point:
+        - -123.22620424599995
+        - 44.84871533200004
+        polygon: null
+        name: Craven, Joseph and Priscilla, House
+        resourceType: building
+        address: 858 E. Main St.
+        city: Monmouth
+        county: Polk
+        state: OREGON
+        certDate: 1998-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '98000210'
+        name: Craven, Joseph and Priscilla, House
+        nrhpRef: '98000210'
+        buildingId: ec992995-a98a-4799-aef2-a951f931f7e1
+        eaveHeightM: 4.2
+        totalHeightM: 8.6
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Monmouth
+        county: Polk
+        address: 858 E. Main St.
+        confidence: low
+        provisional: true
+        lon: -123.2261091
+        lat: 44.8487643
+        heightSource: overture-height
+        path: models/oregon/by-gers/ec992995-a98a-4799-aef2-a951f931f7e1/model.gltf
+        bytes: 72636
+        triangles: 461
+        nrhpRefs:
+        - '98000210'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/98000210.py
+          review: pipeline/manual-review/98000210-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: ec992995-a98a-4799-aef2-a951f931f7e1
+        nrhpRef: '98000210'
+        matchScore: 34.2
+        runnerUpScore: 29.4
+        evidence:
+        - Vernacular Gothic 1.5st cross-gabled balloon frame 33x44ft, steep roof central brick chimney, weatherboard 4/4 elongated
+          sash; photo cross gables
+        - Queue footprint 155m2 height 4.386232852935791 floors None score 34.2 front edge 1
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107589731@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000210
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000210.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000210.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000210.pdf
+          cache: conflation/oregon/cache/98000210-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000210.pdf
+          cache: conflation/oregon/cache/98000210-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000210
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98000210-render1.png
+        - pipeline/manual-review/98000210-render2.png
+        - pipeline/manual-review/98000210-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 2.3 m from footprint
+        queueScore: 34.2
+        confidence: low
+        independentReview: front bay glass slab removed (cross-gabled front, no bay in photo), porch kept, azimuth 3/4
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/98000210.py
+        review: pipeline/manual-review/98000210-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98000210-render1.png
+        - pipeline/manual-review/98000210-render2.png
+        - pipeline/manual-review/98000210-render3.png
+        eaveHeightM: 4.2
+        totalHeightM: 8.6
+        bytes: 72636
+        triangles: 461
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000210.pdf
+          cache: conflation/oregon/cache/98000210-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000210.pdf
+          cache: conflation/oregon/cache/98000210-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/98000210
+        evidence:
+        - Vernacular Gothic 1.5st cross-gabled balloon frame 33x44ft, steep roof central brick chimney, weatherboard 4/4 elongated
+          sash; photo cross gables
+        - Queue footprint 155m2 height 4.386232852935791 floors None score 34.2 front edge 1
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: front bay glass slab removed (cross-gabled front, no bay in photo), porch kept, azimuth 3/4
+      nrhpRefs:
+      - '98000210'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: front bay glass slab removed (cross-gabled front, no bay in photo), porch kept, azimuth 3/4
+        render: pipeline/manual-review/98000210-render3.png
+  f28a593d-1d26-411d-b3af-8355f1d73ebb:
+    gersId: f28a593d-1d26-411d-b3af-8355f1d73ebb
+    nrhpRefs:
+    - '86003179'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch
+    heldRefs:
+    - '86003179'
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/f28a593d-1d26-411d-b3af-8355f1d73ebb.gltf
+    modelPath: models/oregon/polk/models-by-gers/f28a593d-1d26-411d-b3af-8355f1d73ebb.gltf
+    bytes: 154595
+    sha256: 066c0a5f3f02ad507add3402f72cf4a8f54177c4e6a8a2d70d7215ec918efcc1
+    web: []
+    metadata:
+      gersId: f28a593d-1d26-411d-b3af-8355f1d73ebb
+      nrhp:
+        ref: '86003179'
+        point:
+        - -123.23316240999998
+        - 44.84825125400005
+        polygon: null
+        name: Polk County Bank
+        resourceType: building
+        address: 295 E. Main St.
+        city: Monmouth
+        county: Polk
+        state: OREGON
+        certDate: 1986-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86003179'
+        name: Polk County Bank
+        nrhpRef: '86003179'
+        buildingId: f28a593d-1d26-411d-b3af-8355f1d73ebb
+        eaveHeightM: 5.2
+        totalHeightM: 6.0
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Monmouth
+        county: Polk
+        address: 295 E. Main St.
+        confidence: low
+        provisional: true
+        lon: -123.2333535
+        lat: 44.8483325
+        heightSource: overture-height
+        path: models/oregon/by-gers/f28a593d-1d26-411d-b3af-8355f1d73ebb/model.gltf
+        bytes: 154595
+        triangles: 1036
+        nrhpRefs:
+        - '86003179'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86003179.py
+          review: pipeline/manual-review/86003179-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f28a593d-1d26-411d-b3af-8355f1d73ebb
+        nrhpRef: '86003179'
+        matchScore: 34.3
+        runnerUpScore: 33.8
+        evidence:
+        - Queen Anne brick bank 1st 22x100ft, polygonal domed corner tower, Diocletian round-arch entrance, tall sash stone
+          lintels; photo domed tower corner
+        - Queue footprint 670m2 height 5.8281941413879395 floors None score 34.3 front edge 3
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1107588488@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003179
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003179.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003179.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003179.pdf
+          cache: conflation/oregon/cache/86003179-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003179.pdf
+          cache: conflation/oregon/cache/86003179-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86003179
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86003179-render1.png
+        - pipeline/manual-review/86003179-render2.png
+        - pipeline/manual-review/86003179-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - NRHP point 1.9 m from footprint
+        queueScore: 34.3
+        confidence: low
+        independentReview: held confirmed; corner dome turret moved from floating interior point to front corner, bay glass
+          slab removed, azimuth to front
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/86003179.py
+        review: pipeline/manual-review/86003179-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86003179-render1.png
+        - pipeline/manual-review/86003179-render2.png
+        - pipeline/manual-review/86003179-render3.png
+        eaveHeightM: 5.2
+        totalHeightM: 6.0
+        bytes: 154595
+        triangles: 1036
+        held: true
+        heldReason: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003179.pdf
+          cache: conflation/oregon/cache/86003179-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003179.pdf
+          cache: conflation/oregon/cache/86003179-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86003179
+        evidence:
+        - Queen Anne brick bank 1st 22x100ft, polygonal domed corner tower, Diocletian round-arch entrance, tall sash stone
+          lintels; photo domed tower corner
+        - Queue footprint 670m2 height 5.8281941413879395 floors None score 34.3 front edge 3
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: held confirmed; corner dome turret moved from floating interior point to front corner, bay glass
+          slab removed, azimuth to front
+      nrhpRefs:
+      - '86003179'
+      held: true
+      heldReason: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: held confirmed; corner dome turret moved from floating interior point to front corner, bay glass slab removed,
+          azimuth to front
+        render: pipeline/manual-review/86003179-render3.png
+  fd83ceb7-4c92-49e8-8112-b56645df890d:
+    gersId: fd83ceb7-4c92-49e8-8112-b56645df890d
+    nrhpRefs:
+    - '88000092'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch
+    heldRefs:
+    - '88000092'
+    staleHeldReason: null
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    modelFile: models-by-gers/fd83ceb7-4c92-49e8-8112-b56645df890d.gltf
+    modelPath: models/oregon/polk/models-by-gers/fd83ceb7-4c92-49e8-8112-b56645df890d.gltf
+    bytes: 296432
+    sha256: 36da3935c0f16f3120ad8295ce9bc4ab6f00d0c7552d5548ead73c0e4aad3ad3
+    web: []
+    metadata:
+      gersId: fd83ceb7-4c92-49e8-8112-b56645df890d
+      nrhp:
+        ref: '88000092'
+        point:
+        - -123.18723033199996
+        - 44.84941589600004
+        polygon: null
+        name: Cooper, James S. and Jennie M., House
+        resourceType: building
+        address: 487 S. Third St.
+        city: Independence
+        county: Polk
+        state: OREGON
+        certDate: 1988-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '88000092'
+        name: Cooper, James S. and Jennie M., House
+        nrhpRef: '88000092'
+        buildingId: fd83ceb7-4c92-49e8-8112-b56645df890d
+        eaveHeightM: 4.4
+        totalHeightM: 9.2
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Independence
+        county: Polk
+        address: 487 S. Third St.
+        confidence: low
+        provisional: true
+        lon: -123.1871462
+        lat: 44.8497086
+        heightSource: overture-height
+        path: models/oregon/by-gers/fd83ceb7-4c92-49e8-8112-b56645df890d/model.gltf
+        bytes: 296432
+        triangles: 2009
+        nrhpRefs:
+        - '88000092'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/88000092.py
+          review: pipeline/manual-review/88000092-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: fd83ceb7-4c92-49e8-8112-b56645df890d
+        nrhpRef: '88000092'
+        matchScore: 34.1
+        runnerUpScore: 29.5
+        evidence:
+        - Gothic Revival 1.5st wood weatherboard T-plan, tall sharp gable central facade gable, wood shingle diamond band
+          finials, porches; photo steep central gable lancet
+        - Queue footprint 1778m2 height 5.5317158699035645 floors None score 34.1 front edge 7
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w788235441@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/88000092
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000092.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000092.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000092.pdf
+          cache: conflation/oregon/cache/88000092-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000092.pdf
+          cache: conflation/oregon/cache/88000092-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/88000092
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/88000092-render1.png
+        - pipeline/manual-review/88000092-render2.png
+        - pipeline/manual-review/88000092-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - NRHP point 2.7 m from footprint
+        queueScore: 34.1
+        confidence: low
+        independentReview: held confirmed; azimuth to west Gothic front 3/4
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/88000092.py
+        review: pipeline/manual-review/88000092-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/88000092-render1.png
+        - pipeline/manual-review/88000092-render2.png
+        - pipeline/manual-review/88000092-render3.png
+        eaveHeightM: 4.4
+        totalHeightM: 9.2
+        bytes: 296432
+        triangles: 2009
+        held: true
+        heldReason: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000092.pdf
+          cache: conflation/oregon/cache/88000092-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000092.pdf
+          cache: conflation/oregon/cache/88000092-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/88000092
+        evidence:
+        - Gothic Revival 1.5st wood weatherboard T-plan, tall sharp gable central facade gable, wood shingle diamond band
+          finials, porches; photo steep central gable lancet
+        - Queue footprint 1778m2 height 5.5317158699035645 floors None score 34.1 front edge 7
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: held confirmed; azimuth to west Gothic front 3/4
+      nrhpRefs:
+      - '88000092'
+      held: true
+      heldReason: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: held confirmed; azimuth to west Gothic front 3/4
+        render: pipeline/manual-review/88000092-render3.png

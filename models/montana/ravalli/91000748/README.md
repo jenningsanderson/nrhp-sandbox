@@ -1,0 +1,60 @@
+---
+nrhp_ref: '91000748'
+nrhp_refs_all:
+- '91000748'
+name: Lancaster House
+state: montana
+county: Ravalli
+county_slug: ravalli
+city: Stevensville
+address: 407 Third St.
+gers_id: 5e4fff55-4bd5-4e95-b900-f10c4013e5c0
+status: finished
+publishable: true
+held_reason: null
+lon: -114.08877654399998
+lat: 46.50904798400006
+eave_height_m: 3.25
+total_height_m: 5.9
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000748.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000748.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000748
+  review: pipeline/manual-review/91000748-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: Footprint 11.3x13.7m/95m2 L-plan matches text; Overture h4.80 below truncated-pyramid
+    ridge 5.9 (ML height likely eave-ish).
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/91000748.py
+model_file: models/montana/ravalli/models-by-gers/5e4fff55-4bd5-4e95-b900-f10c4013e5c0.gltf
+index: models/montana/ravalli/index.yaml
+---
+
+# 91000748 — Lancaster House
+
+407 Third St., Stevensville, Ravalli County, Montana.
+
+Status **finished**. GERS `5e4fff55-4bd5-4e95-b900-f10c4013e5c0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000748.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 11.3x13.7m/95m2 L-plan matches text; Overture h4.80 below truncated-pyramid ridge 5.9 (ML height likely eave-ish).
+
+## Gaps
+
+- Leaded headers/diamond door light not modeled at this scale
+- South extension hip intersection with main pyramid simplified (intersecting truncated pyramids)
+- Block ashlar texture is flat color
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

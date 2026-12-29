@@ -1,0 +1,2436 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Madison
+countySlug: madison
+counts:
+  entries: 9
+  finished: 7
+  held: 2
+  queued: 0
+  publishableRefs: 7
+models:
+  0201efa5-d48f-4488-9b5f-489ce544e9c5:
+    gersId: 0201efa5-d48f-4488-9b5f-489ce544e9c5
+    nrhpRefs:
+    - '86002933'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/0201efa5-d48f-4488-9b5f-489ce544e9c5.gltf
+    modelPath: models/montana/madison/models-by-gers/0201efa5-d48f-4488-9b5f-489ce544e9c5.gltf
+    bytes: 101251
+    sha256: c3897648baf5bf54db9b97f26dd9fb4a1e7afc452aba2d1f81c36c93223fd36f
+    web:
+    - ref: '86002933'
+      name: O'Brien, William, House
+      city: Sheridan
+      county: Madison
+      address: 114 E. Poppleton
+      lon: -112.19519489499999
+      lat: 45.45444501500003
+      gers: 0201efa5-d48f-4488-9b5f-489ce544e9c5
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 6.35
+      total: 8.2
+      bytes: 101251
+      triangles: 660
+      path: models/montana/madison/models-by-gers/0201efa5-d48f-4488-9b5f-489ce544e9c5.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002933.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002933.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002933
+      matchEvidence:
+      - 6.6m
+      - road match east poppleton street
+      - address number 113~114
+      independentReview: true
+    metadata:
+      gersId: 0201efa5-d48f-4488-9b5f-489ce544e9c5
+      nrhp:
+        ref: '86002933'
+        name: O'Brien, William, House
+        address: 114 E. Poppleton
+        city: Sheridan
+        county: Madison
+        state: MONTANA
+        contributingBuildings: 2
+      match:
+        gers: 0201efa5-d48f-4488-9b5f-489ce544e9c5
+        distanceM: 6.6
+        evidence:
+        - 6.6m
+        - road match east poppleton street
+        - address number 113~114
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        overtureHeightM: 5.273522853851318
+        overtureAreaM2: 80
+        tier: B
+        score: 31.5
+        rule: Jennings 2026-12-24 threshold reduction (accepted-next-batch.json)
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/86002933.py
+        iterations: 3
+        gaps:
+        - Contributing NW garage outside footprint, omitted
+        - Segmental arches/brackets simplified to trim panels
+        footprintMismatch: Footprint 80m2 rect; composed front block+rear wing+bay inside envelope
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002933.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002933.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002933
+          evidence:
+          - 'Text: Italianate brick hip, 2st square front + 1st hip rear wing, south 3-bay entry east bay, hip entry porch
+            square posts, segmental-arch 1/1 sash stone lintels, west angled bay, rear extension+enclosed porch, east projection,
+            corbeled chimney, rubblestone foundation, standing-seam metal roof'
+          - 'Photos SW/S/W/NE/SE viewed: red brick, light metal hips, west bay, entry porch, rear wing'
+          photoPages: Photos PDF pp.1,3,5,7,9 (SW,S,W,NE,SE)
+          textCache: conflation/batch2/cache/86002933-Text.pdf
+          photosCache: conflation/batch2/cache/86002933-Photos.pdf
+        bytes: 101251
+        triangles: 660
+        eaveHeightM: 6.35
+        totalHeightM: 8.2
+        heightSource: 2st front + hip from text/photos; Overture height 5.27m approx eave, ridge estimated from photos
+        review: pipeline/manual-review/86002933-REVIEW.md
+        renders:
+        - pipeline/manual-review/86002933-render1.png
+        - pipeline/manual-review/86002933-render2.png
+        - pipeline/manual-review/86002933-render3.png
+        method: 'Manually sculpted bespoke script from nomination text read + photos viewed; Overture footprint-rooted via
+          _batch2_builder; render-vs-photo iterated. '
+        independentReview:
+          date: '2026-12-27'
+          reviewer: independent (did not sculpt)
+          verdict: fixed
+          render: pipeline/manual-review/86002933-render3.png
+          footprintCheck: 80m2 rect; front square-ish + rear wing compressed inside envelope, address/road fit, not clearly
+            wrong
+          changes:
+          - Fascia box top removed (read as cream pediment under hip)
+          - Front block deepened toward square per text; entry porch realigned to eastern bay (was offset)
+          - Sash narrowed/tall, segmental arches slimmed, brick muted
+          gaps:
+          - Footprint 80m2 compresses front+rear wing; rear wing depth understated inside envelope
+      model:
+        slug: '86002933'
+        name: O'Brien, William, House
+        nrhpRef: '86002933'
+        buildingId: 0201efa5-d48f-4488-9b5f-489ce544e9c5
+        eaveHeightM: 6.35
+        totalHeightM: 8.2
+        heightSource: 2st front + hip from text/photos; Overture height 5.27m approx eave, ridge estimated from photos
+        city: Sheridan
+        county: Madison
+        address: 114 E. Poppleton
+        lon: -112.19519489499999
+        lat: 45.45444501500003
+        bytes: 101251
+        triangles: 660
+      provenance:
+        gersId: 0201efa5-d48f-4488-9b5f-489ce544e9c5
+        nrhpRef: '86002933'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002933.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002933.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002933
+          evidence:
+          - 'Text: Italianate brick hip, 2st square front + 1st hip rear wing, south 3-bay entry east bay, hip entry porch
+            square posts, segmental-arch 1/1 sash stone lintels, west angled bay, rear extension+enclosed porch, east projection,
+            corbeled chimney, rubblestone foundation, standing-seam metal roof'
+          - 'Photos SW/S/W/NE/SE viewed: red brick, light metal hips, west bay, entry porch, rear wing'
+          photoPages: Photos PDF pp.1,3,5,7,9 (SW,S,W,NE,SE)
+          textCache: conflation/batch2/cache/86002933-Text.pdf
+          photosCache: conflation/batch2/cache/86002933-Photos.pdf
+        heightSource: 2st front + hip from text/photos; Overture height 5.27m approx eave, ridge estimated from photos
+      evidence:
+      - 'Text: Italianate brick hip, 2st square front + 1st hip rear wing, south 3-bay entry east bay, hip entry porch square
+        posts, segmental-arch 1/1 sash stone lintels, west angled bay, rear extension+enclosed porch, east projection, corbeled
+        chimney, rubblestone foundation, standing-seam metal roof'
+      - 'Photos SW/S/W/NE/SE viewed: red brick, light metal hips, west bay, entry porch, rear wing'
+      gaps:
+      - Contributing NW garage outside footprint, omitted
+      - Segmental arches/brackets simplified to trim panels
+      - Footprint 80m2 compresses front+rear wing; rear wing depth understated inside envelope
+      footprintMismatch: Footprint 80m2 rect; composed front block+rear wing+bay inside envelope
+      iterations: 3
+      independentReview:
+        date: '2026-12-27'
+        reviewer: independent (did not sculpt)
+        verdict: fixed
+        render: pipeline/manual-review/86002933-render3.png
+        footprintCheck: 80m2 rect; front square-ish + rear wing compressed inside envelope, address/road fit, not clearly
+          wrong
+        changes:
+        - Fascia box top removed (read as cream pediment under hip)
+        - Front block deepened toward square per text; entry porch realigned to eastern bay (was offset)
+        - Sash narrowed/tall, segmental arches slimmed, brick muted
+        gaps:
+        - Footprint 80m2 compresses front+rear wing; rear wing depth understated inside envelope
+  1ea34d5c-e23e-411f-9dcf-07ccaef46271:
+    gersId: 1ea34d5c-e23e-411f-9dcf-07ccaef46271
+    nrhpRefs:
+    - '76001124'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Tier B sculpt: footprint 29m2 vs described 50x20ft (93m2) log roadhouse; fragment/wrong, held pending rematch.'
+    heldRefs:
+    - '76001124'
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/1ea34d5c-e23e-411f-9dcf-07ccaef46271.gltf
+    modelPath: models/montana/madison/models-by-gers/1ea34d5c-e23e-411f-9dcf-07ccaef46271.gltf
+    bytes: 114489
+    sha256: 14d8d701a87c3f8cc15a8c4773ed6b906e4b2ac3bc6761f8325c896ce048ad7f
+    web: []
+    metadata:
+      gersId: 1ea34d5c-e23e-411f-9dcf-07ccaef46271
+      nrhp:
+        ref: '76001124'
+        name: Robbers Roost
+        city: Alder
+        county: Madison
+        address: 5 mi. N of Alder at MT 387A
+        contributingBuildings: 1
+      model:
+        slug: '76001124'
+        name: Robbers Roost
+        nrhpRef: '76001124'
+        buildingId: 1ea34d5c-e23e-411f-9dcf-07ccaef46271
+        eaveHeightM: 5.6
+        totalHeightM: 7.95
+        bytes: 114489
+        triangles: 752
+        path: models/montana/by-gers/1ea34d5c-e23e-411f-9dcf-07ccaef46271/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/76001124.py
+          review: pipeline/manual-review/76001124-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001124.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001124.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/76001124
+        match:
+          tier: B
+          distanceM: 3.4
+          areaM2: 29
+          heightM: null
+          evidence:
+          - 3.4m from footprint
+        evidence:
+        - 'Text: 2-story square-hewn log, approx 50x20ft, porch+2nd-story balcony across front facing SW, barroom/dance hall'
+        - 'Photos viewed: long log facade with full-width porch and balcony, gable roof, end chimney'
+        gaps:
+        - Footprint fragment (see mismatch) - held unchanged; log notching simplified, chinking as light stripes; balcony
+          door/window rhythm inferred from photo; front orientation SW per text vs axis-rooted model
+        footprintMismatch: 'Footprint 7.0x4.2m/29m2 vs nomination approx 50x20ft/93m2: clearly a fragment or wrong building.
+          Model at nomination scale axis-rooted; held pending rematch.'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/76001124-render1.png
+        - pipeline/manual-review/76001124-render2.png
+        - pipeline/manual-review/76001124-render3.png
+        independentReview: '2026-12-27 independent review (did not sculpt): cache text read, 4 photo pages + render2 viewed;
+          porch/balcony read as dangling posts under flat slabs, chinking invisible, chimney oversize grey. Fixed balcony
+          deck/floor, sloped roof over balcony, balustrade+balusters, light chinking stripes, slim brick end chimney, AZ to
+          front/end photo corner; render3 viewed. Held unchanged: 29m2 footprint vs 50x20ft building.'
+        held: true
+        heldReason: 'Tier B sculpt: footprint 29m2 vs described 50x20ft (93m2) log roadhouse; fragment/wrong, held pending
+          rematch.'
+      held: true
+      heldReason: 'Tier B sculpt: footprint 29m2 vs described 50x20ft (93m2) log roadhouse; fragment/wrong, held pending rematch.'
+  2bbbaea5-3096-4338-b4b3-7f9932e199f8:
+    gersId: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
+    nrhpRefs:
+    - '02000103'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/2bbbaea5-3096-4338-b4b3-7f9932e199f8.gltf
+    modelPath: models/montana/madison/models-by-gers/2bbbaea5-3096-4338-b4b3-7f9932e199f8.gltf
+    bytes: 50264
+    sha256: 2dc4284946d2b8b36ab0804f7307071a6f723a8b9cccdc9306a2489325613b59
+    web:
+    - ref: '02000103'
+      name: Byam, Dr. Don L., House
+      city: Nevada City
+      county: Madison
+      address: Main St.
+      lon: -111.968478001
+      lat: 45.30734748000003
+      gers: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 5.55
+      total: 8.55
+      bytes: 50264
+      triangles: 306
+      path: models/montana/madison/models-by-gers/2bbbaea5-3096-4338-b4b3-7f9932e199f8.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000103.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000103.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000103
+      matchEvidence:
+      - 2.0m from footprint
+      independentReview: true
+    metadata:
+      gersId: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
+      nrhp:
+        ref: '02000103'
+        name: Byam, Dr. Don L., House
+        address: Main St.
+        city: Nevada City
+        county: Madison
+        state: MONTANA
+        contributingBuildings: 2
+      match:
+        gers: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
+        distanceM: 2.0
+        evidence:
+        - 2.0m from footprint
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        overtureHeightM: 3.0183660984039307
+        overtureAreaM2: 69
+        tier: B
+        score: 34.0
+        rule: Jennings 2026-12-24 threshold reduction (accepted-next-batch.json)
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/02000103.py
+        iterations: 3
+        gaps:
+        - 14x20ft shed addition and George Ives jail are outside the matched footprint and omitted (labeled, not invented
+          inside it)
+        - 6-over-6 lights simplified to panels; muslin/wallpaper interior not modeled
+        footprintMismatch: Footprint 69m2 rect matches documented 18x40ft main block; addition/jail not in footprint
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000103.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000103.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000103
+          evidence:
+          - 'Text: 2st frame 18x40ft, 1870s gable front, board-and-batten sides, wood shingle gable perpendicular to street,
+            6/6 windows (front 1 up, 2+door offset right down), brick chimneys front+rear gable peaks, 14x20 shed addition
+            left rear, rear Ives jail cabin'
+          - 'Photos SW/SE/NE viewed: dark weathered vertical boards, steep gable, peak chimneys, boardwalk'
+          photoPages: Photos PDF pp.1,3,5 house SW/SE/NE; pp.7,9,11 jail (not modeled, outside footprint)
+          textCache: conflation/batch2/cache/02000103-Text.pdf
+          photosCache: conflation/batch2/cache/02000103-Photos.pdf
+        bytes: 50264
+        triangles: 306
+        eaveHeightM: 5.55
+        totalHeightM: 8.55
+        heightSource: 2 stories + steep gable from text/photos; Overture height 3.02m is main-block underestimate, not used
+        review: pipeline/manual-review/02000103-REVIEW.md
+        renders:
+        - pipeline/manual-review/02000103-render1.png
+        - pipeline/manual-review/02000103-render2.png
+        - pipeline/manual-review/02000103-render3.png
+        method: 'Manually sculpted bespoke script from nomination text read + photos viewed; Overture footprint-rooted via
+          _batch2_builder; render-vs-photo iterated. '
+        independentReview:
+          date: '2026-12-27'
+          reviewer: independent (did not sculpt)
+          verdict: fixed
+          render: pipeline/manual-review/02000103-render3.png
+          footprintCheck: 69m2 rect matches documented 18x40ft main block; publishable for main block only
+          changes:
+          - Removed invented upper side windows; sides near-blank per SE/NE photos
+          - Rear door removed (belongs to omitted shed addition); chimneys slimmed, ridge lowered
+          gaps:
+          - 14x20ft shed addition + Ives jail outside footprint remain omitted - largest known omission, labeled
+      model:
+        slug: '02000103'
+        name: Byam, Dr. Don L., House
+        nrhpRef: '02000103'
+        buildingId: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
+        eaveHeightM: 5.55
+        totalHeightM: 8.55
+        heightSource: 2 stories + steep gable from text/photos; Overture height 3.02m is main-block underestimate, not used
+        city: Nevada City
+        county: Madison
+        address: Main St.
+        lon: -111.968478001
+        lat: 45.30734748000003
+        bytes: 50264
+        triangles: 306
+      provenance:
+        gersId: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
+        nrhpRef: '02000103'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000103.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000103.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000103
+          evidence:
+          - 'Text: 2st frame 18x40ft, 1870s gable front, board-and-batten sides, wood shingle gable perpendicular to street,
+            6/6 windows (front 1 up, 2+door offset right down), brick chimneys front+rear gable peaks, 14x20 shed addition
+            left rear, rear Ives jail cabin'
+          - 'Photos SW/SE/NE viewed: dark weathered vertical boards, steep gable, peak chimneys, boardwalk'
+          photoPages: Photos PDF pp.1,3,5 house SW/SE/NE; pp.7,9,11 jail (not modeled, outside footprint)
+          textCache: conflation/batch2/cache/02000103-Text.pdf
+          photosCache: conflation/batch2/cache/02000103-Photos.pdf
+        heightSource: 2 stories + steep gable from text/photos; Overture height 3.02m is main-block underestimate, not used
+      evidence:
+      - 'Text: 2st frame 18x40ft, 1870s gable front, board-and-batten sides, wood shingle gable perpendicular to street, 6/6
+        windows (front 1 up, 2+door offset right down), brick chimneys front+rear gable peaks, 14x20 shed addition left rear,
+        rear Ives jail cabin'
+      - 'Photos SW/SE/NE viewed: dark weathered vertical boards, steep gable, peak chimneys, boardwalk'
+      gaps:
+      - 14x20ft shed addition and George Ives jail are outside the matched footprint and omitted (labeled, not invented inside
+        it)
+      - 6-over-6 lights simplified to panels; muslin/wallpaper interior not modeled
+      - 14x20ft shed addition + Ives jail outside footprint remain omitted - largest known omission, labeled
+      footprintMismatch: Footprint 69m2 rect matches documented 18x40ft main block; addition/jail not in footprint
+      iterations: 3
+      independentReview:
+        date: '2026-12-27'
+        reviewer: independent (did not sculpt)
+        verdict: fixed
+        render: pipeline/manual-review/02000103-render3.png
+        footprintCheck: 69m2 rect matches documented 18x40ft main block; publishable for main block only
+        changes:
+        - Removed invented upper side windows; sides near-blank per SE/NE photos
+        - Rear door removed (belongs to omitted shed addition); chimneys slimmed, ridge lowered
+        gaps:
+        - 14x20ft shed addition + Ives jail outside footprint remain omitted - largest known omission, labeled
+  4532be32-6bd9-4c41-ac13-f45660d4b4e3:
+    gersId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+    nrhpRefs:
+    - '86003672'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/4532be32-6bd9-4c41-ac13-f45660d4b4e3.gltf
+    modelPath: models/montana/madison/models-by-gers/4532be32-6bd9-4c41-ac13-f45660d4b4e3.gltf
+    bytes: 114744
+    sha256: 379d5dc249b6f21da33bbcb5cc775c98292552a31eca0e6fca7594cc5b3d8e1f
+    web:
+    - ref: '86003672'
+      name: Christ Episcopal Church and Rectory
+      city: Sheridan
+      county: Madison
+      address: SW jct. of Poppleton and Main Sts.
+      lon: -112.1967739
+      lat: 45.4535035
+      gers: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+      confidence: low
+      provisional: true
+      eave: 5.29
+      total: 11.9
+      heightSource: overture-height
+      bytes: 114744
+      triangles: 742
+      path: models/montana/madison/models-by-gers/4532be32-6bd9-4c41-ac13-f45660d4b4e3.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT PARTIAL/MERGED: ML polygon = church east block + noncontributing parish hall west lobe merged (text 20ft
+        gaps absent); rectory separate footprint ~20m west excluded, coordinator needs separate GERS/model.'
+      - Heights photo-ratio; ML 5.29m merged mean superseded. Bell position, parish plan, shingle pattern inferred/simplified.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003672.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003672.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003672
+        evidence:
+        - The one story gable roofed church was built in 1896 with local granite stone
+        - rectangular-shaped building with two gable projections facing east toward Main St
+        - steep gable roof with a tall corbeled brick chimney on the east pitch
+        - An open bell tower with a slotted balustrade and hipped roof was added in May 1901
+        - Tripled stained glass, lancet windows are located between the two projecting gables
+        - main, south gable end features tripled, leaded glass windows and a large circular stained glass window above
+        - north elevation features three tall, narrow, gothic style stained glass windows in the upper gable
+        - West of the church is the two story, gambrel roofed rectory
+        - small, one story c.1960 parish hall, which does not contribute
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''granite'', ''roofForm'': ''gambrel'',
+        ''stories'': 1.0, ''feature:tower'': True}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+      nrhp:
+        ref: '86003672'
+        point:
+        - -112.19671218199994
+        - 45.45361901000007
+        polygon: null
+        name: Christ Episcopal Church and Rectory
+        resourceType: building
+        address: SW jct. of Poppleton and Main Sts.
+        city: Sheridan
+        county: Madison
+        state: MONTANA
+        certDate: 1987-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86003672'
+        name: Christ Episcopal Church and Rectory
+        nrhpRef: '86003672'
+        buildingId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+        eaveHeightM: 5.29
+        totalHeightM: 11.9
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''granite'', ''roofForm'': ''gambrel'',
+          ''stories'': 1.0, ''feature:tower'': True}. Footprint/height Overture; unseen elevations inferred.'
+        city: Sheridan
+        county: Madison
+        address: SW jct. of Poppleton and Main Sts.
+        confidence: low
+        provisional: true
+        lon: -112.1967739
+        lat: 45.4535035
+        heightSource: overture-height
+        path: models/montana/86003672.gltf
+        bytes: 114744
+        triangles: 742
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Christ Episcopal Church and Rectory
+          photo:
+            additions: null
+            bays: null
+            disagree: rectory described in text is not visible in this photo; only the church is shown
+            notes: Side elevation in snow; granite stone walls, paired doors under projecting gables; usable for church only,
+              not rectory
+            porch: null
+            roof: steep gable roof (snow-covered) with two projecting front gables; tall stone chimney right of center
+            tower: small open bell tower/cupola with hipped/pyramidal roof and visible bell at left end of ridge
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86003672.py
+          review: public/data/nrhp-enrich/manual-review/86003672-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+          nrhpRef: '86003672'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003672
+          materials:
+            ref: '86003672'
+            name: Christ Episcopal Church and Rectory
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/86003672.py
+            model: public/models/montana/86003672.gltf
+            bytes: 114744
+            triangles: 742
+            eaveHeightM: 4.0
+            ridgeHeightM: 8.6
+            totalHeightM: 11.9
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/86003672-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/86003672-render1.png
+            - public/data/nrhp-enrich/manual-review/86003672-render2.png
+            - public/data/nrhp-enrich/manual-review/86003672-render2-north.png
+            - public/data/nrhp-enrich/manual-review/86003672-photo-vs-render.png
+            gaps:
+            - 'FOOTPRINT PARTIAL/MERGED: ML polygon = church east block + noncontributing parish hall west lobe merged (text
+              20ft gaps absent); rectory separate footprint ~20m west excluded, coordinator needs separate GERS/model.'
+            - Heights photo-ratio; ML 5.29m merged mean superseded. Bell position, parish plan, shingle pattern inferred/simplified.
+            materials:
+              nrhpRef: '86003672'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003672.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003672.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003672
+              textCache: .cache-nrhp-text/86003672.txt
+              photosCache: .cache-nrhp-photos/86003672.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              - 11
+              - 13
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              - 12
+              - 14
+              evidenceQuotes:
+              - The one story gable roofed church was built in 1896 with local granite stone
+              - rectangular-shaped building with two gable projections facing east toward Main St
+              - steep gable roof with a tall corbeled brick chimney on the east pitch
+              - An open bell tower with a slotted balustrade and hipped roof was added in May 1901
+              - Tripled stained glass, lancet windows are located between the two projecting gables
+              - main, south gable end features tripled, leaded glass windows and a large circular stained glass window above
+              - north elevation features three tall, narrow, gothic style stained glass windows in the upper gable
+              - West of the church is the two story, gambrel roofed rectory
+              - small, one story c.1960 parish hall, which does not contribute
+              overtureRelease: 2026-11-18.0
+              gersId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/86003672.py
+              sharedPrimitives: pipeline/manual/manual_lib.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/86003672-render1.png
+              - public/data/nrhp-enrich/manual-review/86003672-render2.png
+              - public/data/nrhp-enrich/manual-review/86003672-render2-north.png
+              - public/data/nrhp-enrich/manual-review/86003672-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/86003672-REVIEW.md
+              modelPath: public/models/montana/86003672.gltf
+              noPhotoTextures: true
+              noGenericGenerator: true
+              fetchNote: Cache-first; no NPS fetch in this batch (text + photos already cached).
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+        nrhpRef: '86003672'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003672
+        materials:
+          ref: '86003672'
+          name: Christ Episcopal Church and Rectory
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/86003672.py
+          model: public/models/montana/86003672.gltf
+          bytes: 114744
+          triangles: 742
+          eaveHeightM: 4.0
+          ridgeHeightM: 8.6
+          totalHeightM: 11.9
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/86003672-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/86003672-render1.png
+          - public/data/nrhp-enrich/manual-review/86003672-render2.png
+          - public/data/nrhp-enrich/manual-review/86003672-render2-north.png
+          - public/data/nrhp-enrich/manual-review/86003672-photo-vs-render.png
+          gaps:
+          - 'FOOTPRINT PARTIAL/MERGED: ML polygon = church east block + noncontributing parish hall west lobe merged (text
+            20ft gaps absent); rectory separate footprint ~20m west excluded, coordinator needs separate GERS/model.'
+          - Heights photo-ratio; ML 5.29m merged mean superseded. Bell position, parish plan, shingle pattern inferred/simplified.
+          materials:
+            nrhpRef: '86003672'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003672.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003672.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86003672
+            textCache: .cache-nrhp-text/86003672.txt
+            photosCache: .cache-nrhp-photos/86003672.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            - 11
+            - 13
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            - 12
+            - 14
+            evidenceQuotes:
+            - The one story gable roofed church was built in 1896 with local granite stone
+            - rectangular-shaped building with two gable projections facing east toward Main St
+            - steep gable roof with a tall corbeled brick chimney on the east pitch
+            - An open bell tower with a slotted balustrade and hipped roof was added in May 1901
+            - Tripled stained glass, lancet windows are located between the two projecting gables
+            - main, south gable end features tripled, leaded glass windows and a large circular stained glass window above
+            - north elevation features three tall, narrow, gothic style stained glass windows in the upper gable
+            - West of the church is the two story, gambrel roofed rectory
+            - small, one story c.1960 parish hall, which does not contribute
+            overtureRelease: 2026-11-18.0
+            gersId: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/86003672.py
+            sharedPrimitives: pipeline/manual/manual_lib.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/86003672-render1.png
+            - public/data/nrhp-enrich/manual-review/86003672-render2.png
+            - public/data/nrhp-enrich/manual-review/86003672-render2-north.png
+            - public/data/nrhp-enrich/manual-review/86003672-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/86003672-REVIEW.md
+            modelPath: public/models/montana/86003672.gltf
+            noPhotoTextures: true
+            noGenericGenerator: true
+            fetchNote: Cache-first; no NPS fetch in this batch (text + photos already cached).
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Christ Episcopal Church and Rectory
+        stories:
+          value: 1 (church); 2 (rectory)
+          evidence: The one story gable roofed church... West of the church is the two story, gambrel roofed rectory
+        primaryMaterial:
+          value: granite stone
+          evidence: built in 1896 with local granite stone... rectory, completed in early 1906 also of granite stone
+        roofForm:
+          value: steep gable (church); gambrel (rectory)
+          evidence: church has a steep gable roof... rectory, a two story stone and frame house with four intersecting gambrel
+            roofs
+        style: null
+        features:
+        - value: open bell tower with hipped roof
+          evidence: An open bell tower with a slotted balustrade and hipped roof was added in May 1901
+        - value: stained-glass lancet windows
+          evidence: Tripled stained glass, lancet windows are located between the two projecting gables
+        - value: cedar-shingle gable ends
+          evidence: The gable end is sheathed with bands of square butt and hexagonal-shaped cedar shingles
+        - value: three-sided bay (rectory)
+          evidence: The east wall features a three-sided bay with a cottage window
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/86003672.py
+        review: public/data/nrhp-enrich/manual-review/86003672-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Christ Episcopal Church and Rectory
+        photo:
+          additions: null
+          bays: null
+          disagree: rectory described in text is not visible in this photo; only the church is shown
+          notes: Side elevation in snow; granite stone walls, paired doors under projecting gables; usable for church only,
+            not rectory
+          porch: null
+          roof: steep gable roof (snow-covered) with two projecting front gables; tall stone chimney right of center
+          tower: small open bell tower/cupola with hipped/pyramidal roof and visible bell at left end of ridge
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 114744
+        triangles: 742
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT PARTIAL/MERGED: ML polygon = church east block + noncontributing parish hall west lobe merged (text 20ft
+          gaps absent); rectory separate footprint ~20m west excluded, coordinator needs separate GERS/model.'
+        - Heights photo-ratio; ML 5.29m merged mean superseded. Bell position, parish plan, shingle pattern inferred/simplified.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003672.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003672.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003672
+          evidence:
+          - The one story gable roofed church was built in 1896 with local granite stone
+          - rectangular-shaped building with two gable projections facing east toward Main St
+          - steep gable roof with a tall corbeled brick chimney on the east pitch
+          - An open bell tower with a slotted balustrade and hipped roof was added in May 1901
+          - Tripled stained glass, lancet windows are located between the two projecting gables
+          - main, south gable end features tripled, leaded glass windows and a large circular stained glass window above
+          - north elevation features three tall, narrow, gothic style stained glass windows in the upper gable
+          - West of the church is the two story, gambrel roofed rectory
+          - small, one story c.1960 parish hall, which does not contribute
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/86003672.py
+  5d01b323-0235-49ae-94a4-2835e9bee1eb:
+    gersId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+    nrhpRefs:
+    - '94000138'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/5d01b323-0235-49ae-94a4-2835e9bee1eb.gltf
+    modelPath: models/montana/madison/models-by-gers/5d01b323-0235-49ae-94a4-2835e9bee1eb.gltf
+    bytes: 178787
+    sha256: f5214354587cb4ea16400bd36795c33094a211f3a640c271d8ed9211be4c5da1
+    web:
+    - ref: '94000138'
+      name: Rossiter, H. D., Building
+      city: Sheridan
+      county: Madison
+      address: 115 S. Main St.
+      lon: -112.1967245
+      lat: 45.4558385
+      gers: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+      confidence: medium
+      provisional: false
+      eave: 3.18
+      total: 8.45
+      heightSource: overture-height
+      bytes: 178787
+      triangles: 1181
+      path: models/montana/madison/models-by-gers/5d01b323-0235-49ae-94a4-2835e9bee1eb.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Sign lettering not reproduced (blank sign panels + blank round disc) per no-lettering rule.
+      - Historic depth 36m estimated from photo south-side proportion; exact original rear wall location not in text.
+      - South/north small high windows inferred (photo south wall mostly blank); interior balcony/tin ceiling not modeled.
+      - Heights by photo proportion vs 13.7m facade; Overture height 3.18m rejected (storefront/awning height only).
+      footprintMismatch: 'MAJOR: GERS footprint 49.1x13.7m merges historic store with east frame abutment and 1979 rear warehouse.
+        Modeled historic store only, 13.7m wide x 36m deep from west facade; rear ~13m of polygon left empty. Do not scale
+        model to full polygon.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000138.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000138.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000138
+        evidence:
+        - masonry commercial store building constructed of red brick in 1897
+        - large rectangular mass, one story in height with an elaborately pedimented and corbelled cornice
+        - primary facade faces to the west
+        - central recessed entry with large flanking display windows
+        - storefront features cast iron columns with Ionic capitals
+        - parapet is heavily ornamented with towering gable-capped pilasters, a central pediment, corbelled brickwork, and
+          dentil courses
+        - solid, flat awning has been added to the storefront, probably during the 1960s
+        - On the north and south sides of the building, the parapet steps down toward the rear
+        - south facade presents a flat masonry plane to the street, interrupted only by pilasters which mark the steps of
+          the roofline
+        - sole opening toward the rear houses a secondary entrance
+        - In 1979, a new warehouse was also added to the back of the store
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''stories'':
+        1.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+      nrhp:
+        ref: '94000138'
+        point:
+        - -112.19688382499999
+        - 45.45568753600003
+        polygon: null
+        name: Rossiter, H. D., Building
+        resourceType: building
+        address: 115 S. Main St.
+        city: Sheridan
+        county: Madison
+        state: MONTANA
+        certDate: 1994-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '94000138'
+        name: Rossiter, H. D., Building
+        nrhpRef: '94000138'
+        buildingId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+        eaveHeightM: 3.18
+        totalHeightM: 8.45
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'',
+          ''stories'': 1.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        city: Sheridan
+        county: Madison
+        address: 115 S. Main St.
+        confidence: medium
+        provisional: false
+        lon: -112.1967245
+        lat: 45.4558385
+        heightSource: overture-height
+        path: models/montana/94000138.gltf
+        bytes: 178787
+        triangles: 1181
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Rossiter, H. D., Building
+          photo:
+            additions: full-width flat canopy/awning over storefront on posts, shading cast-iron columns; signs 'DENNY'S GUN
+              SHOP', 'JENSEN'S FAMILY MARKET', 'DRY GOODS GROCERIES'
+            bays: 3
+            disagree: null
+            notes: Straight-on front view; one-story red brick Western Commercial, three storefront bays, corbelled parapet
+              and central pediment confirm text
+            porch: null
+            roof: flat roof behind heavily ornamented brick parapet with central pediment and gable-capped pilasters
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/94000138.py
+          review: public/data/nrhp-enrich/manual-review/94000138-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+          nrhpRef: '94000138'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000138
+          materials:
+            ref: '94000138'
+            name: Rossiter, H. D., Building
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/94000138.py
+            model: public/models/montana/94000138.gltf
+            bytes: 178787
+            triangles: 1181
+            eaveHeightM: 7.5
+            totalHeightM: 8.45
+            iterations: 2
+            gaps:
+            - Sign lettering not reproduced (blank sign panels + blank round disc) per no-lettering rule.
+            - Historic depth 36m estimated from photo south-side proportion; exact original rear wall location not in text.
+            - South/north small high windows inferred (photo south wall mostly blank); interior balcony/tin ceiling not modeled.
+            - Heights by photo proportion vs 13.7m facade; Overture height 3.18m rejected (storefront/awning height only).
+            review: public/data/nrhp-enrich/manual-review/94000138-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/94000138-render1.png
+            - public/data/nrhp-enrich/manual-review/94000138-render2.png
+            - public/data/nrhp-enrich/manual-review/94000138-render2-south.png
+            - public/data/nrhp-enrich/manual-review/94000138-photo-vs-render.png
+            footprintMismatch: 'MAJOR: GERS footprint 49.1x13.7m merges historic store with east frame abutment and 1979 rear
+              warehouse. Modeled historic store only, 13.7m wide x 36m deep from west facade; rear ~13m of polygon left empty.
+              Do not scale model to full polygon.'
+            materials:
+              nrhpRef: '94000138'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000138.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000138.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000138
+              textCache: .cache-nrhp-text/94000138.txt
+              photosCache: .cache-nrhp-photos/94000138.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - masonry commercial store building constructed of red brick in 1897
+              - large rectangular mass, one story in height with an elaborately pedimented and corbelled cornice
+              - primary facade faces to the west
+              - central recessed entry with large flanking display windows
+              - storefront features cast iron columns with Ionic capitals
+              - parapet is heavily ornamented with towering gable-capped pilasters, a central pediment, corbelled brickwork,
+                and dentil courses
+              - solid, flat awning has been added to the storefront, probably during the 1960s
+              - On the north and south sides of the building, the parapet steps down toward the rear
+              - south facade presents a flat masonry plane to the street, interrupted only by pilasters which mark the steps
+                of the roofline
+              - sole opening toward the rear houses a secondary entrance
+              - In 1979, a new warehouse was also added to the back of the store
+              gersId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+              overtureRelease: 2026-11-18.0
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/94000138.py
+              reviewPath: public/data/nrhp-enrich/manual-review/94000138-REVIEW.md
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/94000138-render1.png
+              - public/data/nrhp-enrich/manual-review/94000138-render2.png
+              - public/data/nrhp-enrich/manual-review/94000138-render2-south.png
+              - public/data/nrhp-enrich/manual-review/94000138-photo-vs-render.png
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+        nrhpRef: '94000138'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000138
+        materials:
+          ref: '94000138'
+          name: Rossiter, H. D., Building
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/94000138.py
+          model: public/models/montana/94000138.gltf
+          bytes: 178787
+          triangles: 1181
+          eaveHeightM: 7.5
+          totalHeightM: 8.45
+          iterations: 2
+          gaps:
+          - Sign lettering not reproduced (blank sign panels + blank round disc) per no-lettering rule.
+          - Historic depth 36m estimated from photo south-side proportion; exact original rear wall location not in text.
+          - South/north small high windows inferred (photo south wall mostly blank); interior balcony/tin ceiling not modeled.
+          - Heights by photo proportion vs 13.7m facade; Overture height 3.18m rejected (storefront/awning height only).
+          review: public/data/nrhp-enrich/manual-review/94000138-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/94000138-render1.png
+          - public/data/nrhp-enrich/manual-review/94000138-render2.png
+          - public/data/nrhp-enrich/manual-review/94000138-render2-south.png
+          - public/data/nrhp-enrich/manual-review/94000138-photo-vs-render.png
+          footprintMismatch: 'MAJOR: GERS footprint 49.1x13.7m merges historic store with east frame abutment and 1979 rear
+            warehouse. Modeled historic store only, 13.7m wide x 36m deep from west facade; rear ~13m of polygon left empty.
+            Do not scale model to full polygon.'
+          materials:
+            nrhpRef: '94000138'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000138.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000138.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000138
+            textCache: .cache-nrhp-text/94000138.txt
+            photosCache: .cache-nrhp-photos/94000138.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - masonry commercial store building constructed of red brick in 1897
+            - large rectangular mass, one story in height with an elaborately pedimented and corbelled cornice
+            - primary facade faces to the west
+            - central recessed entry with large flanking display windows
+            - storefront features cast iron columns with Ionic capitals
+            - parapet is heavily ornamented with towering gable-capped pilasters, a central pediment, corbelled brickwork,
+              and dentil courses
+            - solid, flat awning has been added to the storefront, probably during the 1960s
+            - On the north and south sides of the building, the parapet steps down toward the rear
+            - south facade presents a flat masonry plane to the street, interrupted only by pilasters which mark the steps
+              of the roofline
+            - sole opening toward the rear houses a secondary entrance
+            - In 1979, a new warehouse was also added to the back of the store
+            gersId: 5d01b323-0235-49ae-94a4-2835e9bee1eb
+            overtureRelease: 2026-11-18.0
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/94000138.py
+            reviewPath: public/data/nrhp-enrich/manual-review/94000138-REVIEW.md
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/94000138-render1.png
+            - public/data/nrhp-enrich/manual-review/94000138-render2.png
+            - public/data/nrhp-enrich/manual-review/94000138-render2-south.png
+            - public/data/nrhp-enrich/manual-review/94000138-photo-vs-render.png
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Rossiter, H. D., Building
+        stories:
+          value: 1
+          evidence: one story in height
+        primaryMaterial:
+          value: red brick
+          evidence: masonry commercial store building constructed of red brick
+        roofForm: null
+        style:
+          value: Western Commercial
+          evidence: reflects a popular Western Commercial form
+        features:
+        - value: cast-iron storefront columns
+          evidence: storefront features cast iron columns with Ionic capitals
+        - value: ornamented brick parapet
+          evidence: parapet is heavily ornamented with towering gable-capped pilasters
+        - value: central pediment
+          evidence: central pediment, corbelled brickwork, and dentil courses
+        color:
+          value: red
+          evidence: constructed of red brick
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/94000138.py
+        review: public/data/nrhp-enrich/manual-review/94000138-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Rossiter, H. D., Building
+        photo:
+          additions: full-width flat canopy/awning over storefront on posts, shading cast-iron columns; signs 'DENNY'S GUN
+            SHOP', 'JENSEN'S FAMILY MARKET', 'DRY GOODS GROCERIES'
+          bays: 3
+          disagree: null
+          notes: Straight-on front view; one-story red brick Western Commercial, three storefront bays, corbelled parapet
+            and central pediment confirm text
+          porch: null
+          roof: flat roof behind heavily ornamented brick parapet with central pediment and gable-capped pilasters
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 178787
+        triangles: 1181
+        iterations: 2
+        gaps:
+        - Sign lettering not reproduced (blank sign panels + blank round disc) per no-lettering rule.
+        - Historic depth 36m estimated from photo south-side proportion; exact original rear wall location not in text.
+        - South/north small high windows inferred (photo south wall mostly blank); interior balcony/tin ceiling not modeled.
+        - Heights by photo proportion vs 13.7m facade; Overture height 3.18m rejected (storefront/awning height only).
+        footprintMismatch: 'MAJOR: GERS footprint 49.1x13.7m merges historic store with east frame abutment and 1979 rear
+          warehouse. Modeled historic store only, 13.7m wide x 36m deep from west facade; rear ~13m of polygon left empty.
+          Do not scale model to full polygon.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000138.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000138.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000138
+          evidence:
+          - masonry commercial store building constructed of red brick in 1897
+          - large rectangular mass, one story in height with an elaborately pedimented and corbelled cornice
+          - primary facade faces to the west
+          - central recessed entry with large flanking display windows
+          - storefront features cast iron columns with Ionic capitals
+          - parapet is heavily ornamented with towering gable-capped pilasters, a central pediment, corbelled brickwork, and
+            dentil courses
+          - solid, flat awning has been added to the storefront, probably during the 1960s
+          - On the north and south sides of the building, the parapet steps down toward the rear
+          - south facade presents a flat masonry plane to the street, interrupted only by pilasters which mark the steps of
+            the roofline
+          - sole opening toward the rear houses a secondary entrance
+          - In 1979, a new warehouse was also added to the back of the store
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/94000138.py
+  b40f7f62-438e-48f5-8640-9b62a5719dbb:
+    gersId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+    nrhpRefs:
+    - '02000104'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/b40f7f62-438e-48f5-8640-9b62a5719dbb.gltf
+    modelPath: models/montana/madison/models-by-gers/b40f7f62-438e-48f5-8640-9b62a5719dbb.gltf
+    bytes: 200255
+    sha256: 961b2dcfad0fb0cd3e79ff1fc711259fcece49fcbfaf077bbeedc6f186b208b7
+    web:
+    - ref: '02000104'
+      name: Finney House
+      city: Nevada City
+      county: Madison
+      address: Jct. of Main and California Sts.
+      lon: -111.9690016
+      lat: 45.3077343
+      gers: b40f7f62-438e-48f5-8640-9b62a5719dbb
+      confidence: medium
+      provisional: false
+      eave: 5.26
+      total: 6.0
+      heightSource: overture-height
+      bytes: 200255
+      triangles: 1333
+      path: models/montana/madison/models-by-gers/b40f7f62-438e-48f5-8640-9b62a5719dbb.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT MISMATCH (major): Overture/Microsoft-ML polygon is a 6.78x9.24m rotated rectangle, too short for the three
+        documented masses in line (~13.3m); front mass rooted on footprint SW end, center cabin and stone cellar built proud
+        beyond the NE footprint edge. Do not treat ML polygon as full plan.'
+      - 'Heights by text dimensions + photo proportion: front ridge 6.0m (manifest generic 6.68m and ML 5.26m both set aside),
+        center ridge 3.65m, cellar ridge 3.0m.'
+      - Front facade has no direct photo in pp.1-8 (porch/siding/door arrangement from Section 7 text); side window counts
+        from pp.1,5 only.
+      - Log chinking, dovetail notching and vergeboards simplified (corner log-end stubs, clapboard texture); stone cellar
+        uses roof material (single wall material in writer).
+      - Contributing outbuildings (summer kitchen, Cabin 1/2, sheds, privy, well) are separate resources and not modeled.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000104.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000104.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000104
+        evidence:
+        - 'composed of three masses: at front, a one and a half-story gableroofed log portion; at center, a one-story log
+          cabin with a low-pitched roof; and at the rear, a stone root cellar'
+        - measuring roughly 16'xl8', it was built of hewn logs with dovetail notching
+        - low-pitched board roof is supported by three log purlins
+        - log walls are chinked with mortar and rise about two feet above the first floor ceiling
+        - eaves of the gable are trimmed with simple decorative vergeboards
+        - simple shed porch with 4x4 posts and a rail of 1/4 x l l/2 square balusters spans the front of the house
+        - porch shelters a central doorway flanked with two windows. A window centered above the porch illuminates the second
+          floor
+        - front only is clad with beveled siding
+        - stone root cellar attached at the rear of the kitchen measures about 11 'x!2'
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+        ''stories'': 1.5, ''feature:porch'': True, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+      nrhp:
+        ref: '02000104'
+        point:
+        - -111.96899431299994
+        - 45.30770316100006
+        polygon: null
+        name: Finney House
+        resourceType: building
+        address: Jct. of Main and California Sts.
+        city: Nevada City
+        county: Madison
+        state: MONTANA
+        certDate: 2002-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 7
+        isNationalHistoricLandmark: false
+      model:
+        slug: '02000104'
+        name: Finney House
+        nrhpRef: '02000104'
+        buildingId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+        eaveHeightM: 5.26
+        totalHeightM: 6.0
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+          ''stories'': 1.5, ''feature:porch'': True, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+        city: Nevada City
+        county: Madison
+        address: Jct. of Main and California Sts.
+        confidence: medium
+        provisional: false
+        lon: -111.9690016
+        lat: 45.3077343
+        heightSource: overture-height
+        path: models/montana/02000104.gltf
+        bytes: 200255
+        triangles: 1333
+        photoSynthesis:
+          name: Finney House
+          photo:
+            bays: 2
+            porch: shed porch front (side in photo)
+            tower: null
+            roof: steep gable confirm
+          evidence: Photos PDF p.1
+          textSynthesis:
+            name: Finney House
+            stories:
+              value: 1.5
+              evidence: one and a half-story gableroofed log portion
+            primaryMaterial:
+              value: hewn logs, dovetail notching
+              evidence: built of hewn logs with dovetail notching
+            roofForm:
+              value: gable (front); low-pitched board roof (center cabin)
+              evidence: one and a half-story gableroofed log portion
+            style: null
+            features:
+            - value: dovetail-notched log corners
+              evidence: hewn logs with dovetail notched corners
+            - value: shed porch across front
+              evidence: simple shed porch ... spans the front of the house
+            - value: decorative vergeboards
+              evidence: eaves of the gable are trimmed with simple decorative vergeboards
+            - value: beveled siding on front only
+              evidence: front only is clad with beveled siding
+            - value: stone root cellar at rear
+              evidence: at the rear, a stone root cellar
+            color:
+              value: whitewashed interior log walls
+              evidence: In the kitchen, the log walls are whitewashed
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/02000104.py
+          review: public/data/nrhp-enrich/manual-review/02000104-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+          nrhpRef: '02000104'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000104
+          materials:
+            ref: '02000104'
+            name: Finney House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/02000104.py
+            model: public/models/montana/02000104.gltf
+            bytes: 200255
+            triangles: 1333
+            eaveHeightM: 3.45
+            totalHeightM: 6.0
+            iterations: 2
+            gaps:
+            - 'FOOTPRINT MISMATCH (major): Overture/Microsoft-ML polygon is a 6.78x9.24m rotated rectangle, too short for
+              the three documented masses in line (~13.3m); front mass rooted on footprint SW end, center cabin and stone
+              cellar built proud beyond the NE footprint edge. Do not treat ML polygon as full plan.'
+            - 'Heights by text dimensions + photo proportion: front ridge 6.0m (manifest generic 6.68m and ML 5.26m both set
+              aside), center ridge 3.65m, cellar ridge 3.0m.'
+            - Front facade has no direct photo in pp.1-8 (porch/siding/door arrangement from Section 7 text); side window
+              counts from pp.1,5 only.
+            - Log chinking, dovetail notching and vergeboards simplified (corner log-end stubs, clapboard texture); stone
+              cellar uses roof material (single wall material in writer).
+            - Contributing outbuildings (summer kitchen, Cabin 1/2, sheds, privy, well) are separate resources and not modeled.
+            review: public/data/nrhp-enrich/manual-review/02000104-REVIEW.md
+            materials:
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000104.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000104.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000104
+              cachedText: .cache-nrhp-text/02000104.txt
+              cachedPhotosPdf: .cache-nrhp-photos/02000104.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              evidenceQuotes:
+              - 'composed of three masses: at front, a one and a half-story gableroofed log portion; at center, a one-story
+                log cabin with a low-pitched roof; and at the rear, a stone root cellar'
+              - measuring roughly 16'xl8', it was built of hewn logs with dovetail notching
+              - low-pitched board roof is supported by three log purlins
+              - log walls are chinked with mortar and rise about two feet above the first floor ceiling
+              - eaves of the gable are trimmed with simple decorative vergeboards
+              - simple shed porch with 4x4 posts and a rail of 1/4 x l l/2 square balusters spans the front of the house
+              - porch shelters a central doorway flanked with two windows. A window centered above the porch illuminates the
+                second floor
+              - front only is clad with beveled siding
+              - stone root cellar attached at the rear of the kitchen measures about 11 'x!2'
+              overtureRelease: 2026-11-18.0
+              gersId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/02000104-render1.png
+              - public/data/nrhp-enrich/manual-review/02000104-render1-rear.png
+              - public/data/nrhp-enrich/manual-review/02000104-render2.png
+              - public/data/nrhp-enrich/manual-review/02000104-render2-rear.png
+              scriptPath: pipeline/manual/02000104.py
+              githubNote: model+metadata/text only; NO images (renders local review evidence)
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+        nrhpRef: '02000104'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000104
+        materials:
+          ref: '02000104'
+          name: Finney House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/02000104.py
+          model: public/models/montana/02000104.gltf
+          bytes: 200255
+          triangles: 1333
+          eaveHeightM: 3.45
+          totalHeightM: 6.0
+          iterations: 2
+          gaps:
+          - 'FOOTPRINT MISMATCH (major): Overture/Microsoft-ML polygon is a 6.78x9.24m rotated rectangle, too short for the
+            three documented masses in line (~13.3m); front mass rooted on footprint SW end, center cabin and stone cellar
+            built proud beyond the NE footprint edge. Do not treat ML polygon as full plan.'
+          - 'Heights by text dimensions + photo proportion: front ridge 6.0m (manifest generic 6.68m and ML 5.26m both set
+            aside), center ridge 3.65m, cellar ridge 3.0m.'
+          - Front facade has no direct photo in pp.1-8 (porch/siding/door arrangement from Section 7 text); side window counts
+            from pp.1,5 only.
+          - Log chinking, dovetail notching and vergeboards simplified (corner log-end stubs, clapboard texture); stone cellar
+            uses roof material (single wall material in writer).
+          - Contributing outbuildings (summer kitchen, Cabin 1/2, sheds, privy, well) are separate resources and not modeled.
+          review: public/data/nrhp-enrich/manual-review/02000104-REVIEW.md
+          materials:
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000104.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000104.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/02000104
+            cachedText: .cache-nrhp-text/02000104.txt
+            cachedPhotosPdf: .cache-nrhp-photos/02000104.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            evidenceQuotes:
+            - 'composed of three masses: at front, a one and a half-story gableroofed log portion; at center, a one-story
+              log cabin with a low-pitched roof; and at the rear, a stone root cellar'
+            - measuring roughly 16'xl8', it was built of hewn logs with dovetail notching
+            - low-pitched board roof is supported by three log purlins
+            - log walls are chinked with mortar and rise about two feet above the first floor ceiling
+            - eaves of the gable are trimmed with simple decorative vergeboards
+            - simple shed porch with 4x4 posts and a rail of 1/4 x l l/2 square balusters spans the front of the house
+            - porch shelters a central doorway flanked with two windows. A window centered above the porch illuminates the
+              second floor
+            - front only is clad with beveled siding
+            - stone root cellar attached at the rear of the kitchen measures about 11 'x!2'
+            overtureRelease: 2026-11-18.0
+            gersId: b40f7f62-438e-48f5-8640-9b62a5719dbb
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/02000104-render1.png
+            - public/data/nrhp-enrich/manual-review/02000104-render1-rear.png
+            - public/data/nrhp-enrich/manual-review/02000104-render2.png
+            - public/data/nrhp-enrich/manual-review/02000104-render2-rear.png
+            scriptPath: pipeline/manual/02000104.py
+            githubNote: model+metadata/text only; NO images (renders local review evidence)
+      state: montana
+      synthesis:
+        name: Finney House
+        stories:
+          value: 1.5
+          evidence: one and a half-story gableroofed log portion
+        primaryMaterial:
+          value: hewn logs, dovetail notching
+          evidence: built of hewn logs with dovetail notching
+        roofForm:
+          value: gable (front); low-pitched board roof (center cabin)
+          evidence: one and a half-story gableroofed log portion
+        style: null
+        features:
+        - value: dovetail-notched log corners
+          evidence: hewn logs with dovetail notched corners
+        - value: shed porch across front
+          evidence: simple shed porch ... spans the front of the house
+        - value: decorative vergeboards
+          evidence: eaves of the gable are trimmed with simple decorative vergeboards
+        - value: beveled siding on front only
+          evidence: front only is clad with beveled siding
+        - value: stone root cellar at rear
+          evidence: at the rear, a stone root cellar
+        color:
+          value: whitewashed interior log walls
+          evidence: In the kitchen, the log walls are whitewashed
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/02000104.py
+        review: public/data/nrhp-enrich/manual-review/02000104-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        name: Finney House
+        photo:
+          bays: 2
+          porch: shed porch front (side in photo)
+          tower: null
+          roof: steep gable confirm
+        evidence: Photos PDF p.1
+        textSynthesis:
+          name: Finney House
+          stories:
+            value: 1.5
+            evidence: one and a half-story gableroofed log portion
+          primaryMaterial:
+            value: hewn logs, dovetail notching
+            evidence: built of hewn logs with dovetail notching
+          roofForm:
+            value: gable (front); low-pitched board roof (center cabin)
+            evidence: one and a half-story gableroofed log portion
+          style: null
+          features:
+          - value: dovetail-notched log corners
+            evidence: hewn logs with dovetail notched corners
+          - value: shed porch across front
+            evidence: simple shed porch ... spans the front of the house
+          - value: decorative vergeboards
+            evidence: eaves of the gable are trimmed with simple decorative vergeboards
+          - value: beveled siding on front only
+            evidence: front only is clad with beveled siding
+          - value: stone root cellar at rear
+            evidence: at the rear, a stone root cellar
+          color:
+            value: whitewashed interior log walls
+            evidence: In the kitchen, the log walls are whitewashed
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 200255
+        triangles: 1333
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT MISMATCH (major): Overture/Microsoft-ML polygon is a 6.78x9.24m rotated rectangle, too short for the
+          three documented masses in line (~13.3m); front mass rooted on footprint SW end, center cabin and stone cellar built
+          proud beyond the NE footprint edge. Do not treat ML polygon as full plan.'
+        - 'Heights by text dimensions + photo proportion: front ridge 6.0m (manifest generic 6.68m and ML 5.26m both set aside),
+          center ridge 3.65m, cellar ridge 3.0m.'
+        - Front facade has no direct photo in pp.1-8 (porch/siding/door arrangement from Section 7 text); side window counts
+          from pp.1,5 only.
+        - Log chinking, dovetail notching and vergeboards simplified (corner log-end stubs, clapboard texture); stone cellar
+          uses roof material (single wall material in writer).
+        - Contributing outbuildings (summer kitchen, Cabin 1/2, sheds, privy, well) are separate resources and not modeled.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000104.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000104.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000104
+          evidence:
+          - 'composed of three masses: at front, a one and a half-story gableroofed log portion; at center, a one-story log
+            cabin with a low-pitched roof; and at the rear, a stone root cellar'
+          - measuring roughly 16'xl8', it was built of hewn logs with dovetail notching
+          - low-pitched board roof is supported by three log purlins
+          - log walls are chinked with mortar and rise about two feet above the first floor ceiling
+          - eaves of the gable are trimmed with simple decorative vergeboards
+          - simple shed porch with 4x4 posts and a rail of 1/4 x l l/2 square balusters spans the front of the house
+          - porch shelters a central doorway flanked with two windows. A window centered above the porch illuminates the second
+            floor
+          - front only is clad with beveled siding
+          - stone root cellar attached at the rear of the kitchen measures about 11 'x!2'
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/02000104.py
+  becc98d9-4833-446c-b2ee-eca12b0113e0:
+    gersId: becc98d9-4833-446c-b2ee-eca12b0113e0
+    nrhpRefs:
+    - '15000150'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/becc98d9-4833-446c-b2ee-eca12b0113e0.gltf
+    modelPath: models/montana/madison/models-by-gers/becc98d9-4833-446c-b2ee-eca12b0113e0.gltf
+    bytes: 412169
+    sha256: 1dc17156ab76411a21b6457798d06527cd730ce66204d9a6096c542ae051cecc
+    web:
+    - ref: '15000150'
+      name: Doncaster Round Barn
+      city: Twin Bridges
+      county: Madison
+      address: Riverside Dr.
+      lon: -112.3137452
+      lat: 45.570137
+      gers: becc98d9-4833-446c-b2ee-eca12b0113e0
+      confidence: medium
+      provisional: false
+      eave: 5.0
+      total: 14.6
+      heightSource: area-default
+      bytes: 412169
+      triangles: 2804
+      path: models/montana/madison/models-by-gers/becc98d9-4833-446c-b2ee-eca12b0113e0.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Photos PDF not digitized (placeholder); used Text-PDF embedded photos pp.52-61
+      - Tier heights photo-proportioned (ground eave 3.6m, total 14.6m incl. windmill base); manifest area-default 5.0m rejected
+        for 3 storeys
+      - Scroll-sawn lintels/modillions approximated as white trim; diagonal stickwork/X-bracing simplified
+      - Third-tier diameter follows text 29.6ft though photos suggest slightly larger
+      footprintMismatch: Overture ML footprint is a 23.8x27.6m rectangle vs nominated 29.1m-diameter circle; evidence circle
+        centred on footprint centroid, east vestibule toward Riverside Dr. Model overhangs rectangle at cardinal points.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000150.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000150.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000150
+        evidence:
+        - three-story round wood frame barn
+        - measures approximately 95.5 feet in diameter on the ground level, 73.8 feet on the second level, and 29.6 feet on
+          the third
+        - conical upper level roof
+        - second story multi-shed roof
+        - gable roof vestibules facing east and west
+        - Four windows occur on the top level, eight on the second level, and 20 windows and 20 doors on the ground level
+        - 12-foot tall decorative base that once supported a windmill
+        - Two iron smokestacks flank the east vestibule
+        photoPages:
+        - 52
+        - 53
+        - 54
+        - 55
+        - 56
+        - 57
+        - 58
+        - 59
+        - 60
+        - 61
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''conical-note'',
+        ''stories'': 3.0}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: becc98d9-4833-446c-b2ee-eca12b0113e0
+      nrhp:
+        ref: '15000150'
+        point:
+        - -112.31366698199997
+        - 45.57011852100004
+        polygon: null
+        name: Doncaster Round Barn
+        resourceType: building
+        address: Riverside Dr.
+        city: Twin Bridges
+        county: Madison
+        state: MONTANA
+        certDate: 2015-04-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '15000150'
+        name: Doncaster Round Barn
+        nrhpRef: '15000150'
+        buildingId: becc98d9-4833-446c-b2ee-eca12b0113e0
+        eaveHeightM: 5.0
+        totalHeightM: 14.6
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''conical-note'',
+          ''stories'': 3.0}. Footprint/height Overture; unseen elevations inferred.'
+        city: Twin Bridges
+        county: Madison
+        address: Riverside Dr.
+        confidence: medium
+        provisional: false
+        lon: -112.3137452
+        lat: 45.570137
+        heightSource: area-default
+        path: models/montana/15000150.gltf
+        bytes: 412169
+        triangles: 2804
+        photoSynthesis: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/15000150.py
+          review: public/data/nrhp-enrich/manual-review/15000150-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 3.0
+          impliedHeightM: 9.6
+          eaveHeightM: 5.0
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: becc98d9-4833-446c-b2ee-eca12b0113e0
+          nrhpRef: '15000150'
+          heightSource: area-default
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/15000150
+          materials:
+            ref: '15000150'
+            name: Doncaster Round Barn
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/15000150.py
+            model: public/models/montana/15000150.gltf
+            bytes: 412169
+            triangles: 2804
+            eaveHeightM: 3.6
+            totalHeightM: 14.6
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/15000150-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/15000150-render1.png
+            - public/data/nrhp-enrich/manual-review/15000150-render1-east.png
+            - public/data/nrhp-enrich/manual-review/15000150-render2.png
+            - public/data/nrhp-enrich/manual-review/15000150-render2-east.png
+            - public/data/nrhp-enrich/manual-review/15000150-photo-vs-render.png
+            gaps:
+            - Photos PDF not digitized (placeholder); used Text-PDF embedded photos pp.52-61
+            - Tier heights photo-proportioned (ground eave 3.6m, total 14.6m incl. windmill base); manifest area-default 5.0m
+              rejected for 3 storeys
+            - Scroll-sawn lintels/modillions approximated as white trim; diagonal stickwork/X-bracing simplified
+            - Third-tier diameter follows text 29.6ft though photos suggest slightly larger
+            footprintMismatch: Overture ML footprint is a 23.8x27.6m rectangle vs nominated 29.1m-diameter circle; evidence
+              circle centred on footprint centroid, east vestibule toward Riverside Dr. Model overhangs rectangle at cardinal
+              points.
+            materials:
+              nrhpRef: '15000150'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000150.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000150.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/15000150
+              textCache: .cache-nrhp-text/15000150.txt
+              textPdfCache: .cache-nrhp-text/15000150.pdf
+              photosCache: .cache-nrhp-photos/15000150.pdf
+              photoPagesViewed:
+              - 52
+              - 53
+              - 54
+              - 55
+              - 56
+              - 57
+              - 58
+              - 59
+              - 60
+              - 61
+              photoSourceNote: Photos PDF is NPS not-digitized placeholder (1p); nomination photos embedded in Text PDF pp.52-61
+                viewed
+              evidenceQuotes:
+              - three-story round wood frame barn
+              - measures approximately 95.5 feet in diameter on the ground level, 73.8 feet on the second level, and 29.6
+                feet on the third
+              - conical upper level roof
+              - second story multi-shed roof
+              - gable roof vestibules facing east and west
+              - Four windows occur on the top level, eight on the second level, and 20 windows and 20 doors on the ground
+                level
+              - 12-foot tall decorative base that once supported a windmill
+              - Two iron smokestacks flank the east vestibule
+              overtureRelease: 2026-11-18.0
+              gersId: becc98d9-4833-446c-b2ee-eca12b0113e0
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/15000150.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/15000150-render1.png
+              - public/data/nrhp-enrich/manual-review/15000150-render1-east.png
+              - public/data/nrhp-enrich/manual-review/15000150-render2.png
+              - public/data/nrhp-enrich/manual-review/15000150-render2-east.png
+              - public/data/nrhp-enrich/manual-review/15000150-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/15000150-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: becc98d9-4833-446c-b2ee-eca12b0113e0
+        nrhpRef: '15000150'
+        heightSource: area-default
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/15000150
+        materials:
+          ref: '15000150'
+          name: Doncaster Round Barn
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/15000150.py
+          model: public/models/montana/15000150.gltf
+          bytes: 412169
+          triangles: 2804
+          eaveHeightM: 3.6
+          totalHeightM: 14.6
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/15000150-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/15000150-render1.png
+          - public/data/nrhp-enrich/manual-review/15000150-render1-east.png
+          - public/data/nrhp-enrich/manual-review/15000150-render2.png
+          - public/data/nrhp-enrich/manual-review/15000150-render2-east.png
+          - public/data/nrhp-enrich/manual-review/15000150-photo-vs-render.png
+          gaps:
+          - Photos PDF not digitized (placeholder); used Text-PDF embedded photos pp.52-61
+          - Tier heights photo-proportioned (ground eave 3.6m, total 14.6m incl. windmill base); manifest area-default 5.0m
+            rejected for 3 storeys
+          - Scroll-sawn lintels/modillions approximated as white trim; diagonal stickwork/X-bracing simplified
+          - Third-tier diameter follows text 29.6ft though photos suggest slightly larger
+          footprintMismatch: Overture ML footprint is a 23.8x27.6m rectangle vs nominated 29.1m-diameter circle; evidence
+            circle centred on footprint centroid, east vestibule toward Riverside Dr. Model overhangs rectangle at cardinal
+            points.
+          materials:
+            nrhpRef: '15000150'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000150.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000150.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/15000150
+            textCache: .cache-nrhp-text/15000150.txt
+            textPdfCache: .cache-nrhp-text/15000150.pdf
+            photosCache: .cache-nrhp-photos/15000150.pdf
+            photoPagesViewed:
+            - 52
+            - 53
+            - 54
+            - 55
+            - 56
+            - 57
+            - 58
+            - 59
+            - 60
+            - 61
+            photoSourceNote: Photos PDF is NPS not-digitized placeholder (1p); nomination photos embedded in Text PDF pp.52-61
+              viewed
+            evidenceQuotes:
+            - three-story round wood frame barn
+            - measures approximately 95.5 feet in diameter on the ground level, 73.8 feet on the second level, and 29.6 feet
+              on the third
+            - conical upper level roof
+            - second story multi-shed roof
+            - gable roof vestibules facing east and west
+            - Four windows occur on the top level, eight on the second level, and 20 windows and 20 doors on the ground level
+            - 12-foot tall decorative base that once supported a windmill
+            - Two iron smokestacks flank the east vestibule
+            overtureRelease: 2026-11-18.0
+            gersId: becc98d9-4833-446c-b2ee-eca12b0113e0
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/15000150.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/15000150-render1.png
+            - public/data/nrhp-enrich/manual-review/15000150-render1-east.png
+            - public/data/nrhp-enrich/manual-review/15000150-render2.png
+            - public/data/nrhp-enrich/manual-review/15000150-render2-east.png
+            - public/data/nrhp-enrich/manual-review/15000150-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/15000150-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Doncaster Round Barn
+        stories:
+          value: '3'
+          evidence: barn itself is comprised of three stories featuring a tiered style roof
+        primaryMaterial:
+          value: round wood frame; board-and-batten vestibules
+          evidence: three-story round wood frame barn... walls of the vestibule display... board-and-batten siding
+        roofForm:
+          value: 'tiered: conical top, multi-shed lower levels; gable vestibules'
+          evidence: conical upper level roof... second story multi-shed roof... ground floor story multi-shed roof... gable
+            roofs cover both entries
+        style:
+          value: No Style agricultural
+          evidence: Doncaster Round Barn is a No Style agricultural building
+        features:
+        - value: east/west gable-roof entry vestibules
+          evidence: gable roof vestibules facing east and west
+        - value: decorative windmill base/platform on roof
+          evidence: upper story roof sports a 12-foot tall decorative base that once supported a windmill
+        - value: scroll-sawn window lintels/sills, modillions
+          evidence: Windows... sport decorative lintels and sills comprised of scroll-sawn wood... decorative modillion below
+            the soffit
+        - value: curved/spiral staircase to hay loft
+          evidence: second level... reached on the interior by a curved wood staircase
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/15000150.py
+        review: public/data/nrhp-enrich/manual-review/15000150-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 3.0
+        impliedHeightM: 9.6
+        eaveHeightM: 5.0
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis: null
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 412169
+        triangles: 2804
+        iterations: 2
+        gaps:
+        - Photos PDF not digitized (placeholder); used Text-PDF embedded photos pp.52-61
+        - Tier heights photo-proportioned (ground eave 3.6m, total 14.6m incl. windmill base); manifest area-default 5.0m
+          rejected for 3 storeys
+        - Scroll-sawn lintels/modillions approximated as white trim; diagonal stickwork/X-bracing simplified
+        - Third-tier diameter follows text 29.6ft though photos suggest slightly larger
+        footprintMismatch: Overture ML footprint is a 23.8x27.6m rectangle vs nominated 29.1m-diameter circle; evidence circle
+          centred on footprint centroid, east vestibule toward Riverside Dr. Model overhangs rectangle at cardinal points.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000150.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000150.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000150
+          evidence:
+          - three-story round wood frame barn
+          - measures approximately 95.5 feet in diameter on the ground level, 73.8 feet on the second level, and 29.6 feet
+            on the third
+          - conical upper level roof
+          - second story multi-shed roof
+          - gable roof vestibules facing east and west
+          - Four windows occur on the top level, eight on the second level, and 20 windows and 20 doors on the ground level
+          - 12-foot tall decorative base that once supported a windmill
+          - Two iron smokestacks flank the east vestibule
+          photoPages:
+          - 52
+          - 53
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+          - 60
+          - 61
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/15000150.py
+  unmatched-87001266:
+    gersId: null
+    nrhpRefs:
+    - '87001266'
+    status: held
+    publishable: false
+    held: true
+    heldReason: No footprint within 300m in latest Overture. Held census, no model file.
+    heldRefs:
+    - '87001266'
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '87001266'
+        name: Powder House
+        category: building
+        address: 1/2 mi. SE of Pony on Potosi Rd.
+        city: Pony
+        county: Madison
+        state: Montana
+        lon: -111.87692755819997
+        lat: 45.65634648980007
+        listed: 1987-08-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001266.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001266.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001266
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: null
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - No candidate within 300m in +1km envelope (40 buildings fetched, all farther Pony); small stone square footprint
+          absent. Held census, no model.
+        candidates: []
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -111.88990387066083
+        - 45.64724744296118
+        - -111.86395535645806
+        - 45.66544414204157
+        expansionM: 1000
+      evidence:
+        stories: 1
+        materials: coursed rubble stone
+        roof: gable corrugated metal
+        style: powder house
+        features: square, S riveted steel door, no windows, vent holes
+        quotes:
+        - one story square building with a gable roof
+        - no windows
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001266.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001266.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/87001266
+        cache:
+        - conflation/tierc-t4/cache/87001266-Text.pdf
+        - conflation/tierc-t4/cache/87001266-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/87001266-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; footprint redraw/field verify
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
+          held census, no sculpt (footprint/complex not defensible)'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders: []
+  bd77306d-739c-464c-bf4b-028486eeabd5:
+    gersId: bd77306d-739c-464c-bf4b-028486eeabd5
+    nrhpRefs:
+    - '85003380'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    modelFile: models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+    modelPath: models/montana/madison/models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+    bytes: 81925
+    sha256: bd0ae2a1c246f97441f21b9a1188998cf724314b5d85307e05725948a0168e83
+    web:
+    - ref: '85003380'
+      name: Saint Mary of the Assumption
+      city: Laurin
+      county: Madison
+      address: Off MT 287
+      lon: -112.10805347999997
+      lat: 45.354146842000034
+      gers: bd77306d-739c-464c-bf4b-028486eeabd5
+      manual: true
+      assumptive: true
+      eave: 5.4
+      total: 14.8
+      bytes: 81925
+      path: models/montana/madison/models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+      iterations: 3
+      gaps: &id001
+      - Tower octagon suggested square+spire
+      - Dormers simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003380.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003380.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003380
+    metadata:
+      nrhp:
+        ref: '85003380'
+        name: Saint Mary of the Assumption
+        category: building
+        address: Off MT 287
+        city: Laurin
+        county: Madison
+        state: Montana
+        lon: -112.10805347999997
+        lat: 45.354146842000034
+        listed: 1985-10-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003380.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003380.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85003380
+      match:
+        status: matched
+        gers: bd77306d-739c-464c-bf4b-028486eeabd5
+        tier: C
+        queueScore: null
+        distanceM: 8.7
+        areaM2: 222.4
+        assumptive: true
+        evidence:
+        - 'Queue point ~1km E of Laurin; supplemental +1km at published church coords: bd77306d NAMED Saint Mary of the Assumption
+          Catholic Church accepted'
+        - d797dc84/d51f996f ML splits of same church rejected
+        candidates:
+        - gers: d797dc84-4ff0-47d1-b975-60745659a747
+          distanceM: 0.0
+          areaM2: 137.3
+          widthM: 13.33
+          depthM: 15.35
+          height: 3.7290198802948
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.120771
+                - 45.354137
+              - - -112.120815
+                - 45.354252
+              - - -112.120943
+                - 45.354228
+              - - -112.120899
+                - 45.354113
+              - - -112.120771
+                - 45.354137
+          nearAddresses:
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 7.6
+            inside: false
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          - number: '28'
+            street: Laurin Loop
+            distToFootprintM: 26.2
+            inside: false
+            lonlat:
+            - -112.12075339999996
+            - 45.353896690000056
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 3.0
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: bd77306d-739c-464c-bf4b-028486eeabd5
+          distanceM: 8.7
+          areaM2: 222.4
+          widthM: 22.6
+          depthM: 17.24
+          height: 4.520461082458496
+          name: Saint Mary of the Assumption Catholic Church
+          names:
+            primary: Saint Mary of the Assumption Catholic Church
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1419556023@1
+            update_time: '2025-08-03T04:18:07.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.1206993
+                - 45.3541168
+              - - -112.1208801
+                - 45.3540768
+              - - -112.1208378
+                - 45.3539872
+              - - -112.1206552
+                - 45.3540312
+              - - -112.1206487
+                - 45.3540222
+              - - -112.1205908
+                - 45.3540357
+              - - -112.120606
+                - 45.3540668
+              - - -112.1206023
+                - 45.3540739
+              - - -112.1206023
+                - 45.3540858
+              - - -112.1206092
+                - 45.3541017
+              - - -112.1206221
+                - 45.354113
+              - - -112.1206354
+                - 45.3541191
+              - - -112.1206469
+                - 45.3541443
+              - - -112.1207081
+                - 45.3541307
+              - - -112.1206993
+                - 45.3541168
+          nearAddresses:
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 10.4
+            inside: false
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '28'
+            street: Laurin Loop
+            distToFootprintM: 11.7
+            inside: false
+            lonlat:
+            - -112.12075339999996
+            - 45.353896690000056
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 1.2
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: d51f996f-3762-44f8-b7ed-9eedea266f18
+          distanceM: 11.98
+          areaM2: 75.2
+          widthM: 11.94
+          depthM: 10.69
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.12072
+                - 45.354266
+              - - -112.120684
+                - 45.354203
+              - - -112.120567
+                - 45.354236
+              - - -112.120603
+                - 45.3543
+              - - -112.12072
+                - 45.354266
+          nearAddresses:
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 13.2
+            inside: false
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 14.3
+            inside: false
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 19.8
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: fb51c6a6-7f9e-40e4-b76c-6f2a8f8e075c
+          distanceM: 25.58
+          areaM2: 180.7
+          widthM: 16.72
+          depthM: 15.4
+          height: 4.669264316558838
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.12065
+                - 45.353847
+              - - -112.120687
+                - 45.353957
+              - - -112.120865
+                - 45.353928
+              - - -112.120828
+                - 45.353817
+              - - -112.12065
+                - 45.353847
+          nearAddresses:
+          - number: '28'
+            street: Laurin Loop
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12075339999996
+            - 45.353896690000056
+          - number: '30'
+            street: Laurin Loop
+            distToFootprintM: 13.7
+            inside: false
+            lonlat:
+            - -112.12072309999996
+            - 45.354077389000054
+          - number: '32'
+            street: Laurin Loop
+            distToFootprintM: 27.2
+            inside: false
+            lonlat:
+            - -112.12085359899999
+            - 45.354180960000065
+          - number: '24'
+            street: Laurin Loop
+            distToFootprintM: 29.5
+            inside: false
+            lonlat:
+            - -112.12052039999998
+            - 45.35359775900008
+          nearPlaces:
+          - name: Saint Mary of the Assumption Parish
+            categories: null
+            addresses:
+            - freeform: 23 Laurin Lp Rd
+              locality: Sheridan
+              postcode: '59749'
+              region: US-MT
+              country: US
+            distToFootprintM: 17.6
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: 6821a9ac-f605-4a77-b8da-ff303e875f66
+          distanceM: 56.18
+          areaM2: 129.6
+          widthM: 13.91
+          depthM: 13.55
+          height: 3.4791312217712402
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -112.12099
+                - 45.354766
+              - - -112.120954
+                - 45.354668
+              - - -112.120811
+                - 45.354694
+              - - -112.120846
+                - 45.354791
+              - - -112.12099
+                - 45.354766
+          nearAddresses:
+          - number: '6'
+            street: Stagecoach Nw Lane
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -112.12088770099996
+            - 45.354734661000066
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -112.12099554464348
+        - 45.345022636554766
+        - -112.09511546016836
+        - 45.36326968377083
+        expansionM: 1000
+      evidence:
+        stories: nave+3st tower
+        materials: sandstone granite foundation
+        roof: fish-scale metal gable 4 dormers/side
+        style: Gothic Revival Link & Haire
+        features: cruciform, shouldered bell tower octagonal roof, stained Gothic arches, oak doors
+        quotes:
+        - modified cruciform ecclesiastical Gothic plan
+        - three story, single bell tower with an octagonal roof
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003380.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003380.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/85003380
+        cache:
+        - conflation/tierc-t4/cache/85003380-Text.pdf
+        - conflation/tierc-t4/cache/85003380-Photos.pdf
+        label: null
+        readViewed: Nomination text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28; Mausoleum/Wold
+          photos not digitized, text-only
+      model:
+        status: finished
+        file: models/montana/madison/models-by-gers/bd77306d-739c-464c-bf4b-028486eeabd5.gltf
+        bytes: 81925
+        sha256: bd0ae2a1c246f97441f21b9a1188998cf724314b5d85307e05725948a0168e83
+        iterations: 3
+        eaveHeightM: 5.4
+        totalHeightM: 14.8
+        script: pipeline/manual/85003380.py
+        review: pipeline/manual-review/85003380-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 4
+          openingsBays: 3.5
+          features: 4
+          materials: 4
+          footprintFit: 4
+        gaps: *id001
+      provenance:
+        method: 'Tier C tranche4 S/Central 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment incl supplemental corrected-center +1km envelopes
+          (phase1b/c) where queue point demonstrably erroneous; MANUAL bespoke from nomination text read + photos viewed,
+          rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
+          no photo textures'
+        phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/85003380-render1.png
+        - pipeline/manual-review/85003380-render2.png
+        - pipeline/manual-review/85003380-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCT4:
+  date: '2026-12-28'
+  refs:
+  - '87001266'
+  - '85003380'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t4/phase1.json

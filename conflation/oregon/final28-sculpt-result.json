@@ -1,0 +1,963 @@
+{
+ "tranche": 28,
+ "state": "oregon",
+ "total": 44,
+ "publishable": 34,
+ "held": 10,
+ "publishableRefs": [
+  "11000625",
+  "13000982",
+  "12000877",
+  "86002843",
+  "12000901",
+  "07001505",
+  "78002290",
+  "00001022",
+  "79002059",
+  "85003039",
+  "78002302",
+  "89000087",
+  "80003310",
+  "89000200",
+  "00000511",
+  "74001705",
+  "76001581",
+  "90000286",
+  "75001586",
+  "82003731",
+  "89001861",
+  "90000374",
+  "72001078",
+  "90000831",
+  "96000997",
+  "74001699",
+  "84003083",
+  "78002280",
+  "77001117",
+  "94000806",
+  "100011836",
+  "05001559",
+  "92000082",
+  "86001236"
+ ],
+ "heldRefs": [
+  "80003345",
+  "88001313",
+  "74001722",
+  "12000964",
+  "72001085",
+  "80003337",
+  "08000554",
+  "80003316",
+  "96000125",
+  "90000847"
+ ],
+ "heldReasons": {
+  "80003345": "Footprint 286m2 bbox24x18m vs T-plan wings 22x29ft+22x32ft (~111m2 plus woodshed); merges adjacent mass, needs rematch",
+  "88001313": "Footprint 356m2 bbox31x26m vs main+rear wing ~106m2; merges farm-complex buildings, needs rematch",
+  "74001722": "Footprint 897m2 bbox22x43m vs 20x45ft hall (84m2); merges campus buildings, needs rematch",
+  "12000964": "Footprint 1689m2 bbox73x24m vs 50x80ft block (372m2); merges downtown block, needs rematch",
+  "72001085": "Footprint 498m2 bbox21x30m vs 26x40ft stone house (97m2); merges adjacent mass, needs rematch; text-only",
+  "80003337": "Footprint 1637m2 bbox64x48m vs 40x195ft inn (~725m2); merges adjacent mass, needs rematch",
+  "08000554": "Footprint 363m2 24x15m rectangle vs 28x26ft log house (68m2); merges adjacent mass, needs rematch",
+  "80003316": "Footprint 461m2 33.5x13.7m rectangle vs 24x38ft house (85m2); merges neighbouring mass, needs rematch",
+  "96000125": "Footprint 210m2 strip 6.8x31m vs 97x132ft building (1189m2); fragment only, needs rematch",
+  "90000847": "Footprint 60m2 9.1x6.5m vs butterfly-plan house+garages; fragment (garage portion) only, needs rematch"
+ },
+ "substituteRefs": [
+  "100011836"
+ ],
+ "embeddedPhotoRefs": [
+  "11000625",
+  "13000982",
+  "12000877",
+  "12000901",
+  "12000964"
+ ],
+ "textOnlyRefs": [
+  "72001085"
+ ],
+ "notes": "Manual bespoke sculpt per Jennings directive; nomination Sec7 read + photos viewed (embedded where Photos PDF placeholder); Owyhee Grocery substitute Oregon SHPO nomination SG100011836, Old Stone House text-only; render1->fix->render2 each; held = footprint clearly wrong/merged/fragment vs nomination dims, excluded from manifest by coordinator; sculpt-progress/manifest not updated.",
+ "items": [
+  {
+   "ref": "80003345",
+   "name": "Porter-Brasfield House",
+   "city": "Shedd",
+   "gers": "b000826a-9bb3-4904-84f1-d409d79bdf12",
+   "status": "held",
+   "heldReason": "Footprint 286m2 bbox24x18m vs T-plan wings 22x29ft+22x32ft (~111m2 plus woodshed); merges adjacent mass, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/80003345.py",
+   "packet": "models/oregon/by-gers/b000826a-9bb3-4904-84f1-d409d79bdf12",
+   "review": "pipeline/manual-review/80003345-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/80003345-render1.png",
+    "pipeline/manual-review/80003345-render2.png"
+   ],
+   "gltfBytes": 148090,
+   "sha256": "d15f5745c6969a35b47314f169eabb162536667b86ad988d61b620895c70e414",
+   "eaveM": 6.4,
+   "totalM": 9.6
+  },
+  {
+   "ref": "11000625",
+   "name": "Powers, Ira F., Warehouse and Factory",
+   "city": "Portland",
+   "gers": "850a84b5-dd8f-407e-8453-d18b1f106f05",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/11000625.py",
+   "packet": "models/oregon/by-gers/850a84b5-dd8f-407e-8453-d18b1f106f05",
+   "review": "pipeline/manual-review/11000625-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/11000625-render1.png",
+    "pipeline/manual-review/11000625-render2.png"
+   ],
+   "gltfBytes": 495362,
+   "sha256": "0c84593e61195744ca26b9243117ea09731823bfd30b63e36662ee2b73de778b",
+   "eaveM": 15.5,
+   "totalM": 18.1
+  },
+  {
+   "ref": "13000982",
+   "name": "Rinehart Building",
+   "city": "Portland",
+   "gers": "610e85f1-10ee-4251-970d-d82313955d0c",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/13000982.py",
+   "packet": "models/oregon/by-gers/610e85f1-10ee-4251-970d-d82313955d0c",
+   "review": "pipeline/manual-review/13000982-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/13000982-render1.png",
+    "pipeline/manual-review/13000982-render2.png"
+   ],
+   "gltfBytes": 111705,
+   "sha256": "e07d1921f4f3f805c011de9b9d0dc58d22c5a4c1bcca1bea744f943a64015df1",
+   "eaveM": 7.6,
+   "totalM": 8.9
+  },
+  {
+   "ref": "12000877",
+   "name": "Roehr, Osco C., House",
+   "city": "Lake Oswego",
+   "gers": "c34d6316-9935-4a30-9aae-a5650f0d7762",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/12000877.py",
+   "packet": "models/oregon/by-gers/c34d6316-9935-4a30-9aae-a5650f0d7762",
+   "review": "pipeline/manual-review/12000877-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/12000877-render1.png",
+    "pipeline/manual-review/12000877-render2.png"
+   ],
+   "gltfBytes": 92626,
+   "sha256": "5d844f78dd205ccfb420af3928070d4514cfe5c1fe54d5ede4d5911d046e603c",
+   "eaveM": 4.2,
+   "totalM": 7.8
+  },
+  {
+   "ref": "86002843",
+   "name": "Schuster, Charles L., House",
+   "city": "Corvallis",
+   "gers": "95e82ad7-32a7-4960-ac78-c7e5de2716a7",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/86002843.py",
+   "packet": "models/oregon/by-gers/95e82ad7-32a7-4960-ac78-c7e5de2716a7",
+   "review": "pipeline/manual-review/86002843-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/86002843-render1.png",
+    "pipeline/manual-review/86002843-render2.png"
+   ],
+   "gltfBytes": 94846,
+   "sha256": "631533e12272d4e1019bac13270f760b4c1a869743dbf9ea6600b9eb8893578b",
+   "eaveM": 3.6,
+   "totalM": 5.9
+  },
+  {
+   "ref": "12000901",
+   "name": "Sengstake Building",
+   "city": "Portland",
+   "gers": "5d1de850-70dd-4e50-8cfd-3c78a405e748",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/12000901.py",
+   "packet": "models/oregon/by-gers/5d1de850-70dd-4e50-8cfd-3c78a405e748",
+   "review": "pipeline/manual-review/12000901-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/12000901-render1.png",
+    "pipeline/manual-review/12000901-render2.png"
+   ],
+   "gltfBytes": 176778,
+   "sha256": "650b4185679c9329e9e52b7aa69a48f39bd4242a1dac542f2c15b7b4ce2ab939",
+   "eaveM": 11.0,
+   "totalM": 11.7
+  },
+  {
+   "ref": "07001505",
+   "name": "Shipley--Cook Farmstead",
+   "city": "Lake Oswego",
+   "gers": "b09fbef6-3be5-416c-aa1d-527612f39998",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/07001505.py",
+   "packet": "models/oregon/by-gers/b09fbef6-3be5-416c-aa1d-527612f39998",
+   "review": "pipeline/manual-review/07001505-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/07001505-render1.png",
+    "pipeline/manual-review/07001505-render2.png"
+   ],
+   "gltfBytes": 139735,
+   "sha256": "0c95fd86f2406dd2426b29b16586f9c8dfc7628ff3da2e165c17526756ae653d",
+   "eaveM": 4.4,
+   "totalM": 7.6
+  },
+  {
+   "ref": "88001313",
+   "name": "Smith, Bernard Pitzer, House",
+   "city": "Myrtle Creek",
+   "gers": "6fd00b1a-9ffa-436f-9ff9-ed6cd6bf4780",
+   "status": "held",
+   "heldReason": "Footprint 356m2 bbox31x26m vs main+rear wing ~106m2; merges farm-complex buildings, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/88001313.py",
+   "packet": "models/oregon/by-gers/6fd00b1a-9ffa-436f-9ff9-ed6cd6bf4780",
+   "review": "pipeline/manual-review/88001313-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/88001313-render1.png",
+    "pipeline/manual-review/88001313-render2.png"
+   ],
+   "gltfBytes": 201095,
+   "sha256": "192ad0b44862a7b85da7c563504a93fbd9726346e07accd8d4f9ba303b56b6b9",
+   "eaveM": 6.2,
+   "totalM": 9.0
+  },
+  {
+   "ref": "78002290",
+   "name": "Taverner, George, House",
+   "city": "Ashland",
+   "gers": "d83b33a3-b4db-4730-bf9d-01ffd9bb5cf6",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/78002290.py",
+   "packet": "models/oregon/by-gers/d83b33a3-b4db-4730-bf9d-01ffd9bb5cf6",
+   "review": "pipeline/manual-review/78002290-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/78002290-render1.png",
+    "pipeline/manual-review/78002290-render2.png"
+   ],
+   "gltfBytes": 108177,
+   "sha256": "d50f2fec92633c21fbb496cc18b51e98a88c6ba6e5773cebe9b2bcd112073ed0",
+   "eaveM": 6.4,
+   "totalM": 10.2
+  },
+  {
+   "ref": "00001022",
+   "name": "Tichner, Abraham, House",
+   "city": "Portland",
+   "gers": "7d5af25d-a027-498f-8fde-77fdf95b75ba",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/00001022.py",
+   "packet": "models/oregon/by-gers/7d5af25d-a027-498f-8fde-77fdf95b75ba",
+   "review": "pipeline/manual-review/00001022-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/00001022-render1.png",
+    "pipeline/manual-review/00001022-render2.png"
+   ],
+   "gltfBytes": 130710,
+   "sha256": "f0816a135706a26a94a07177a5392ec0850db662adf03ef2e9b70146f52d2644",
+   "eaveM": 7.0,
+   "totalM": 9.8
+  },
+  {
+   "ref": "74001722",
+   "name": "Tualatin Academy",
+   "city": "Forest Grove",
+   "gers": "d266e9de-3e87-4f60-81da-fe1f073e5e55",
+   "status": "held",
+   "heldReason": "Footprint 897m2 bbox22x43m vs 20x45ft hall (84m2); merges campus buildings, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/74001722.py",
+   "packet": "models/oregon/by-gers/d266e9de-3e87-4f60-81da-fe1f073e5e55",
+   "review": "pipeline/manual-review/74001722-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/74001722-render1.png",
+    "pipeline/manual-review/74001722-render2.png"
+   ],
+   "gltfBytes": 204404,
+   "sha256": "ac5c7c9b2349089e73b70c227ea7e8469853169418b1063fbda14ada85bcf682",
+   "eaveM": 6.6,
+   "totalM": 11.6
+  },
+  {
+   "ref": "79002059",
+   "name": "U.S. Post Office",
+   "city": "Roseburg",
+   "gers": "3efbdfd9-84da-421f-bc2f-d59bec1c5c16",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/79002059.py",
+   "packet": "models/oregon/by-gers/3efbdfd9-84da-421f-bc2f-d59bec1c5c16",
+   "review": "pipeline/manual-review/79002059-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/79002059-render1.png",
+    "pipeline/manual-review/79002059-render2.png"
+   ],
+   "gltfBytes": 163263,
+   "sha256": "81df8206591b5d26726f5063ed8f3f8cbd7af7686659f36f8b7ce351db6f8f83",
+   "eaveM": 8.6,
+   "totalM": 9.6
+  },
+  {
+   "ref": "12000964",
+   "name": "Wallowa County Chieftain Building",
+   "city": "Enterprise",
+   "gers": "cf129209-f052-47b3-ad74-e2eba9048336",
+   "status": "held",
+   "heldReason": "Footprint 1689m2 bbox73x24m vs 50x80ft block (372m2); merges downtown block, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/12000964.py",
+   "packet": "models/oregon/by-gers/cf129209-f052-47b3-ad74-e2eba9048336",
+   "review": "pipeline/manual-review/12000964-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/12000964-render1.png",
+    "pipeline/manual-review/12000964-render2.png"
+   ],
+   "gltfBytes": 119221,
+   "sha256": "b7d3331f22c48b8711cfa269747cdd567458af19d1dd6e3d4bd2b725558866b6",
+   "eaveM": 4.6,
+   "totalM": 5.3
+  },
+  {
+   "ref": "85003039",
+   "name": "Wimer, James, Octagonal Barn",
+   "city": "Lookingglass",
+   "gers": "794ecd5d-c0d0-47a1-8315-bcc054f0f54d",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/85003039.py",
+   "packet": "models/oregon/by-gers/794ecd5d-c0d0-47a1-8315-bcc054f0f54d",
+   "review": "pipeline/manual-review/85003039-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/85003039-render1.png",
+    "pipeline/manual-review/85003039-render2.png"
+   ],
+   "gltfBytes": 68521,
+   "sha256": "da85a7adc20981991efc473aa08ae04937a028ffff76077073813a2e08643503",
+   "eaveM": 6.8,
+   "totalM": 17.5
+  },
+  {
+   "ref": "72001085",
+   "name": "Old Stone House",
+   "city": "Vale",
+   "gers": "c31cf395-c5e6-41b1-8f2a-30acd426d705",
+   "status": "held",
+   "heldReason": "Footprint 498m2 bbox21x30m vs 26x40ft stone house (97m2); merges adjacent mass, needs rematch; text-only",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/72001085.py",
+   "packet": "models/oregon/by-gers/c31cf395-c5e6-41b1-8f2a-30acd426d705",
+   "review": "pipeline/manual-review/72001085-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/72001085-render1.png",
+    "pipeline/manual-review/72001085-render2.png"
+   ],
+   "gltfBytes": 165537,
+   "sha256": "5e8cb784fbf5fdb67184e08c62a8b747394ee938b2cb3ed2828cdf7dc97615ba",
+   "eaveM": 6.6,
+   "totalM": 8.6
+  },
+  {
+   "ref": "78002302",
+   "name": "Reed Opera House and McCornack Block Addition",
+   "city": "Salem",
+   "gers": "9ec17e05-e5be-49bf-9d35-0c13729af53a",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/78002302.py",
+   "packet": "models/oregon/by-gers/9ec17e05-e5be-49bf-9d35-0c13729af53a",
+   "review": "pipeline/manual-review/78002302-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/78002302-render1.png",
+    "pipeline/manual-review/78002302-render2.png"
+   ],
+   "gltfBytes": 327776,
+   "sha256": "5e0ba901fd39b5fd761a53c50212b483a44ad401bf6088ac668eeaba1875e96a",
+   "eaveM": 12.6,
+   "totalM": 13.6
+  },
+  {
+   "ref": "89000087",
+   "name": "Italian Gardeners and Ranchers Association Market Building",
+   "city": "Portland",
+   "gers": "d3efee86-9ff9-4531-8d23-398c84729f33",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/89000087.py",
+   "packet": "models/oregon/by-gers/d3efee86-9ff9-4531-8d23-398c84729f33",
+   "review": "pipeline/manual-review/89000087-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/89000087-render1.png",
+    "pipeline/manual-review/89000087-render2.png"
+   ],
+   "gltfBytes": 317708,
+   "sha256": "1be8c8a2af530a2afa53437d727bfa18df953bbbd71b548db02f8481bd691699",
+   "eaveM": 8.8,
+   "totalM": 9.8
+  },
+  {
+   "ref": "80003310",
+   "name": "Hughes, Patrick, House",
+   "city": "Sixes",
+   "gers": "1422dcea-9d8c-4d7a-aba8-dad011d854d6",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/80003310.py",
+   "packet": "models/oregon/by-gers/1422dcea-9d8c-4d7a-aba8-dad011d854d6",
+   "review": "pipeline/manual-review/80003310-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/80003310-render1.png",
+    "pipeline/manual-review/80003310-render2.png"
+   ],
+   "gltfBytes": 127052,
+   "sha256": "bdba29a9f88a8646d80dd37dba91b215ea3acdfce138b3c2450cea0c056fec70",
+   "eaveM": 6.2,
+   "totalM": 9.4
+  },
+  {
+   "ref": "89000200",
+   "name": "Flatiron Building",
+   "city": "Portland",
+   "gers": "9573005e-1515-400d-ade1-6cd774181d58",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/89000200.py",
+   "packet": "models/oregon/by-gers/9573005e-1515-400d-ade1-6cd774181d58",
+   "review": "pipeline/manual-review/89000200-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/89000200-render1.png",
+    "pipeline/manual-review/89000200-render2.png"
+   ],
+   "gltfBytes": 51203,
+   "sha256": "7e8527c9e4c3c0d5ab752a9946f591ca8ed384e611bad8f503ac36f5d95428f1",
+   "eaveM": 8.2,
+   "totalM": 9.4
+  },
+  {
+   "ref": "00000511",
+   "name": "Mt. Stella Lookout",
+   "city": "Prospect",
+   "gers": "2188c5e4-21c5-4dac-8c7b-5e324bd59179",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/00000511.py",
+   "packet": "models/oregon/by-gers/2188c5e4-21c5-4dac-8c7b-5e324bd59179",
+   "review": "pipeline/manual-review/00000511-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/00000511-render1.png",
+    "pipeline/manual-review/00000511-render2.png"
+   ],
+   "gltfBytes": 38253,
+   "sha256": "559c20ebfec732fbdb1274ee48db3d34ae5f93952355a4c6f0540c29a6f55ae5",
+   "eaveM": 11.8,
+   "totalM": 14.2
+  },
+  {
+   "ref": "74001705",
+   "name": "Vista House",
+   "city": "Crown Point",
+   "gers": "784242e2-2d87-4ad6-8359-e86cb176c35b",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/74001705.py",
+   "packet": "models/oregon/by-gers/784242e2-2d87-4ad6-8359-e86cb176c35b",
+   "review": "pipeline/manual-review/74001705-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/74001705-render1.png",
+    "pipeline/manual-review/74001705-render2.png"
+   ],
+   "gltfBytes": 98094,
+   "sha256": "41fdd31be8f109ca7819cdbb963056cd80d9868b4395310a4ffdde51ed92462b",
+   "eaveM": 9.0,
+   "totalM": 14.2
+  },
+  {
+   "ref": "76001581",
+   "name": "Snowy Butte Flour Mill",
+   "city": "Eagle Point",
+   "gers": "d5958252-6a27-4294-86a8-ed28275f25f3",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/76001581.py",
+   "packet": "models/oregon/by-gers/d5958252-6a27-4294-86a8-ed28275f25f3",
+   "review": "pipeline/manual-review/76001581-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/76001581-render1.png",
+    "pipeline/manual-review/76001581-render2.png"
+   ],
+   "gltfBytes": 30803,
+   "sha256": "3918b651fbfbc81571322e1fdf600f8b05368f8085d193c69dab3300a62a5087",
+   "eaveM": 11.5,
+   "totalM": 15.0
+  },
+  {
+   "ref": "80003337",
+   "name": "Dorchester House",
+   "city": "Lincoln City",
+   "gers": "8f5b2254-1d61-4f2c-b24f-5706ffe9276e",
+   "status": "held",
+   "heldReason": "Footprint 1637m2 bbox64x48m vs 40x195ft inn (~725m2); merges adjacent mass, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/80003337.py",
+   "packet": "models/oregon/by-gers/8f5b2254-1d61-4f2c-b24f-5706ffe9276e",
+   "review": "pipeline/manual-review/80003337-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/80003337-render1.png",
+    "pipeline/manual-review/80003337-render2.png"
+   ],
+   "gltfBytes": 482640,
+   "sha256": "5f5ca9a17f42eda25084623d9a09a36cdd460e614369eade2e1f26b10e495893",
+   "eaveM": 8.6,
+   "totalM": 11.6
+  },
+  {
+   "ref": "90000286",
+   "name": "Mosier, Jefferson, House",
+   "city": "Mosier",
+   "gers": "c3b0148a-3786-4094-b263-a83731315330",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/90000286.py",
+   "packet": "models/oregon/by-gers/c3b0148a-3786-4094-b263-a83731315330",
+   "review": "pipeline/manual-review/90000286-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/90000286-render1.png",
+    "pipeline/manual-review/90000286-render2.png"
+   ],
+   "gltfBytes": 104624,
+   "sha256": "9b969d8d7bfc2cf4427cdae4abe838d2decf1c679835da6557907e22abe48afe",
+   "eaveM": 5.0,
+   "totalM": 9.2
+  },
+  {
+   "ref": "75001586",
+   "name": "Monteith,Thomas and Walter,House",
+   "city": "Albany",
+   "gers": "abe53cc7-fd63-479d-88ff-148c05a54de8",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/75001586.py",
+   "packet": "models/oregon/by-gers/abe53cc7-fd63-479d-88ff-148c05a54de8",
+   "review": "pipeline/manual-review/75001586-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/75001586-render1.png",
+    "pipeline/manual-review/75001586-render2.png"
+   ],
+   "gltfBytes": 107322,
+   "sha256": "49b57b6c67c7fe088cd73ff102c1c3db8bd40b6173a52aa0344d8a8e3188b040",
+   "eaveM": 6.4,
+   "totalM": 9.2
+  },
+  {
+   "ref": "82003731",
+   "name": "Ax Billy Department Store",
+   "city": "Eugene",
+   "gers": "6539530b-dba1-4622-b1e1-403349471c62",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/82003731.py",
+   "packet": "models/oregon/by-gers/6539530b-dba1-4622-b1e1-403349471c62",
+   "review": "pipeline/manual-review/82003731-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/82003731-render1.png",
+    "pipeline/manual-review/82003731-render2.png"
+   ],
+   "gltfBytes": 200440,
+   "sha256": "2df45f2e65d2cd230d4ca0d95cbd7f707d9fb09ac138ceec493c9f61d8b6ece5",
+   "eaveM": 9.2,
+   "totalM": 10.4
+  },
+  {
+   "ref": "89001861",
+   "name": "Klamath Falls City Hall",
+   "city": "Klamath Falls",
+   "gers": "1487ee28-85d8-45d5-ab5c-1492d38a9771",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/89001861.py",
+   "packet": "models/oregon/by-gers/1487ee28-85d8-45d5-ab5c-1492d38a9771",
+   "review": "pipeline/manual-review/89001861-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/89001861-render1.png",
+    "pipeline/manual-review/89001861-render2.png"
+   ],
+   "gltfBytes": 137302,
+   "sha256": "cbeb213fe7a14b526a65cf12d31b1ab5f9638b9583e5636549481cec111b8598",
+   "eaveM": 9.0,
+   "totalM": 10.2
+  },
+  {
+   "ref": "90000374",
+   "name": "Larson, Peter and Maria, House",
+   "city": "Astoria",
+   "gers": "3ae7b300-fe79-4601-a4a8-f6e852df65d8",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/90000374.py",
+   "packet": "models/oregon/by-gers/3ae7b300-fe79-4601-a4a8-f6e852df65d8",
+   "review": "pipeline/manual-review/90000374-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/90000374-render1.png",
+    "pipeline/manual-review/90000374-render2.png"
+   ],
+   "gltfBytes": 104565,
+   "sha256": "79bac6d70bde773e4e758bc211ee50c8808ff4947680cb5b53bf33ed2b31e72d",
+   "eaveM": 6.2,
+   "totalM": 9.0
+  },
+  {
+   "ref": "72001078",
+   "name": "Philomath College",
+   "city": "Philomath",
+   "gers": "8289af05-00d9-44cf-92ce-596b11215b06",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/72001078.py",
+   "packet": "models/oregon/by-gers/8289af05-00d9-44cf-92ce-596b11215b06",
+   "review": "pipeline/manual-review/72001078-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/72001078-render1.png",
+    "pipeline/manual-review/72001078-render2.png"
+   ],
+   "gltfBytes": 172911,
+   "sha256": "5e9017547f1bb4f8d171273cc5d7ad7453f057ec6bf31428cc9ae695b255af03",
+   "eaveM": 8.0,
+   "totalM": 12.4
+  },
+  {
+   "ref": "08000554",
+   "name": "Doriot--Rider Log House",
+   "city": "Tigard",
+   "gers": "1b5b08a8-9425-40d4-ba23-216e6d846de3",
+   "status": "held",
+   "heldReason": "Footprint 363m2 24x15m rectangle vs 28x26ft log house (68m2); merges adjacent mass, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/08000554.py",
+   "packet": "models/oregon/by-gers/1b5b08a8-9425-40d4-ba23-216e6d846de3",
+   "review": "pipeline/manual-review/08000554-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/08000554-render1.png",
+    "pipeline/manual-review/08000554-render2.png"
+   ],
+   "gltfBytes": 119139,
+   "sha256": "013910044fbb09db866b6c2dfaa0cd0c3f94678cad526bb30e3da736a744fb72",
+   "eaveM": 4.2,
+   "totalM": 7.8
+  },
+  {
+   "ref": "90000831",
+   "name": "Bates, John M. and Elizabeth, House No. 3",
+   "city": "Lake Oswego",
+   "gers": "0fd6ba98-a8c3-4ca2-b25f-8201dd2833e5",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/90000831.py",
+   "packet": "models/oregon/by-gers/0fd6ba98-a8c3-4ca2-b25f-8201dd2833e5",
+   "review": "pipeline/manual-review/90000831-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/90000831-render1.png",
+    "pipeline/manual-review/90000831-render2.png"
+   ],
+   "gltfBytes": 86593,
+   "sha256": "441fc853a6aa7e94232de9d71eb1b85b57471af04e4cedf19c7e87b9e8c398e2",
+   "eaveM": 3.4,
+   "totalM": 5.2
+  },
+  {
+   "ref": "96000997",
+   "name": "Auto Rest Garage",
+   "city": "Portland",
+   "gers": "36efc27d-9179-43cb-8b33-14896c3fab53",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/96000997.py",
+   "packet": "models/oregon/by-gers/36efc27d-9179-43cb-8b33-14896c3fab53",
+   "review": "pipeline/manual-review/96000997-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/96000997-render1.png",
+    "pipeline/manual-review/96000997-render2.png"
+   ],
+   "gltfBytes": 129849,
+   "sha256": "daec3133191a11ac32b403a116a412a59981a79728366e08b4d60c917d98a130",
+   "eaveM": 7.6,
+   "totalM": 8.6
+  },
+  {
+   "ref": "74001699",
+   "name": "Conser, Jacob, House",
+   "city": "Jefferson",
+   "gers": "128ba6e0-fc41-409c-8a06-f0f17421859d",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/74001699.py",
+   "packet": "models/oregon/by-gers/128ba6e0-fc41-409c-8a06-f0f17421859d",
+   "review": "pipeline/manual-review/74001699-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/74001699-render1.png",
+    "pipeline/manual-review/74001699-render2.png"
+   ],
+   "gltfBytes": 147361,
+   "sha256": "d6fb654a353108a295ab3ac75e0152edda691fdb1a131a1035f4831c9689990e",
+   "eaveM": 4.6,
+   "totalM": 7.6
+  },
+  {
+   "ref": "84003083",
+   "name": "Jewish Shelter Home",
+   "city": "Portland",
+   "gers": "212b2f47-d4d7-4334-b7d9-7a766cf2eb11",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/84003083.py",
+   "packet": "models/oregon/by-gers/212b2f47-d4d7-4334-b7d9-7a766cf2eb11",
+   "review": "pipeline/manual-review/84003083-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/84003083-render1.png",
+    "pipeline/manual-review/84003083-render2.png"
+   ],
+   "gltfBytes": 113375,
+   "sha256": "0b23c45f8409a8bad63c4f2ffe3b9e325a25f825b454da5f3bff11defc64f4e9",
+   "eaveM": 6.8,
+   "totalM": 9.8
+  },
+  {
+   "ref": "78002280",
+   "name": "Straight, Hiram A., House",
+   "city": "Park Place",
+   "gers": "86ba9139-ca22-49d7-a53c-6d6d142dff27",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/78002280.py",
+   "packet": "models/oregon/by-gers/86ba9139-ca22-49d7-a53c-6d6d142dff27",
+   "review": "pipeline/manual-review/78002280-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/78002280-render1.png",
+    "pipeline/manual-review/78002280-render2.png"
+   ],
+   "gltfBytes": 83579,
+   "sha256": "dfe970cc9da6f1d0a96c7d99bbb45eaaf358d93435c57c847100e0a05a2f4099",
+   "eaveM": 6.0,
+   "totalM": 9.0
+  },
+  {
+   "ref": "80003316",
+   "name": "Campbell, Richard Posey, House",
+   "city": "Ashland",
+   "gers": "057de844-4259-46d6-8d37-7079cfa4b765",
+   "status": "held",
+   "heldReason": "Footprint 461m2 33.5x13.7m rectangle vs 24x38ft house (85m2); merges neighbouring mass, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/80003316.py",
+   "packet": "models/oregon/by-gers/057de844-4259-46d6-8d37-7079cfa4b765",
+   "review": "pipeline/manual-review/80003316-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/80003316-render1.png",
+    "pipeline/manual-review/80003316-render2.png"
+   ],
+   "gltfBytes": 152736,
+   "sha256": "9a23aa82e760825998550ed0400608e3781a1bdde31dca2a9b6a853ef7d578e2",
+   "eaveM": 5.4,
+   "totalM": 9.6
+  },
+  {
+   "ref": "77001117",
+   "name": "Imbrie Farm",
+   "city": "Hillsboro",
+   "gers": "81fd5d7e-70fd-448b-b844-65f3fa3209c4",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/77001117.py",
+   "packet": "models/oregon/by-gers/81fd5d7e-70fd-448b-b844-65f3fa3209c4",
+   "review": "pipeline/manual-review/77001117-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/77001117-render1.png",
+    "pipeline/manual-review/77001117-render2.png"
+   ],
+   "gltfBytes": 87890,
+   "sha256": "20f2550300d9d3607c0996b7679bc3623355dc8ce67d0fba4a86356e3d10e6fd",
+   "eaveM": 7.2,
+   "totalM": 10.9
+  },
+  {
+   "ref": "94000806",
+   "name": "Moore, John and Helen, House",
+   "city": "Moro",
+   "gers": "85db6e82-83d9-4c49-b79f-17bc213d0bfa",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/94000806.py",
+   "packet": "models/oregon/by-gers/85db6e82-83d9-4c49-b79f-17bc213d0bfa",
+   "review": "pipeline/manual-review/94000806-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/94000806-render1.png",
+    "pipeline/manual-review/94000806-render2.png"
+   ],
+   "gltfBytes": 106193,
+   "sha256": "7e7420ac056069b81a39d2fd5a5ce345b4c63252252cd76f7f286acd14c5e7eb",
+   "eaveM": 6.6,
+   "totalM": 8.8
+  },
+  {
+   "ref": "100011836",
+   "name": "Owyhee Grocery",
+   "city": "Nyssa",
+   "gers": "4e95758b-1eb9-4689-a7a9-e0c95c65f97f",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/100011836.py",
+   "packet": "models/oregon/by-gers/4e95758b-1eb9-4689-a7a9-e0c95c65f97f",
+   "review": "pipeline/manual-review/100011836-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/100011836-render1.png",
+    "pipeline/manual-review/100011836-render2.png"
+   ],
+   "gltfBytes": 96408,
+   "sha256": "933001b33c685ac65e3e0a051cb6596d6c81c87ede2be08dd957428e59699150",
+   "eaveM": 3.8,
+   "totalM": 6.4
+  },
+  {
+   "ref": "96000125",
+   "name": "Portland Van and Storage Building",
+   "city": "Portland",
+   "gers": "ebe40521-b412-42f9-93e2-059517b6976c",
+   "status": "held",
+   "heldReason": "Footprint 210m2 strip 6.8x31m vs 97x132ft building (1189m2); fragment only, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/96000125.py",
+   "packet": "models/oregon/by-gers/ebe40521-b412-42f9-93e2-059517b6976c",
+   "review": "pipeline/manual-review/96000125-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/96000125-render1.png",
+    "pipeline/manual-review/96000125-render2.png"
+   ],
+   "gltfBytes": 271864,
+   "sha256": "0149b7b1b1a9868acb4434d4417a48b04ff28ba9770cb0b8c469e006375701ac",
+   "eaveM": 17.5,
+   "totalM": 18.6
+  },
+  {
+   "ref": "05001559",
+   "name": "Ruby, Alfred C. and Nettie, House",
+   "city": "Portland",
+   "gers": "81e202c9-9ad2-456b-a93b-dca305781b30",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/05001559.py",
+   "packet": "models/oregon/by-gers/81e202c9-9ad2-456b-a93b-dca305781b30",
+   "review": "pipeline/manual-review/05001559-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/05001559-render1.png",
+    "pipeline/manual-review/05001559-render2.png"
+   ],
+   "gltfBytes": 147552,
+   "sha256": "28379a4fe1018e6db31ff2034b05c67f3207acba3af996aee6cc34644a63bc93",
+   "eaveM": 6.8,
+   "totalM": 10.6
+  },
+  {
+   "ref": "92000082",
+   "name": "Weinstein, Clara and Samuel B., House",
+   "city": "Lake Oswego",
+   "gers": "e0526d53-11ec-438c-8931-169406acc76d",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/92000082.py",
+   "packet": "models/oregon/by-gers/e0526d53-11ec-438c-8931-169406acc76d",
+   "review": "pipeline/manual-review/92000082-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/92000082-render1.png",
+    "pipeline/manual-review/92000082-render2.png"
+   ],
+   "gltfBytes": 107055,
+   "sha256": "9c17491651282e346dfc2e10160e6e8b82939c8b5e1f5fb08d243a86108d7097",
+   "eaveM": 4.8,
+   "totalM": 9.1
+  },
+  {
+   "ref": "86001236",
+   "name": "Bartlett, Robert Rensselaer, House",
+   "city": "Astoria",
+   "gers": "0c8702e3-cd15-48c6-8a53-9831307c0271",
+   "status": "publishable",
+   "heldReason": null,
+   "mismatch": null,
+   "script": "pipeline/manual/86001236.py",
+   "packet": "models/oregon/by-gers/0c8702e3-cd15-48c6-8a53-9831307c0271",
+   "review": "pipeline/manual-review/86001236-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/86001236-render1.png",
+    "pipeline/manual-review/86001236-render2.png"
+   ],
+   "gltfBytes": 113866,
+   "sha256": "ddd23f43d40e55677e0351fbe09798be087efdb957b28cef4880d444f474ecaa",
+   "eaveM": 4.0,
+   "totalM": 7.2
+  },
+  {
+   "ref": "90000847",
+   "name": "Bates, John M. and Elizabeth, House No. 2",
+   "city": "Lake Oswego",
+   "gers": "d188dd2b-9433-4aed-905e-8243e66890ab",
+   "status": "held",
+   "heldReason": "Footprint 60m2 9.1x6.5m vs butterfly-plan house+garages; fragment (garage portion) only, needs rematch",
+   "mismatch": "footprint-mismatch",
+   "script": "pipeline/manual/90000847.py",
+   "packet": "models/oregon/by-gers/d188dd2b-9433-4aed-905e-8243e66890ab",
+   "review": "pipeline/manual-review/90000847-REVIEW.md",
+   "renders": [
+    "pipeline/manual-review/90000847-render1.png",
+    "pipeline/manual-review/90000847-render2.png"
+   ],
+   "gltfBytes": 37665,
+   "sha256": "dcbe0d620ee7460b6968160e0ef44ecfc6a2a700fc5d1506b302d9b51233b9c3",
+   "eaveM": 3.4,
+   "totalM": 5.4
+  }
+ ]
+}

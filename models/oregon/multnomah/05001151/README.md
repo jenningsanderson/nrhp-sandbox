@@ -1,0 +1,54 @@
+---
+nrhp_ref: '05001151'
+nrhp_refs_all:
+- '05001151'
+name: Portland Garden Club
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 1132 SW Vista Ave.
+gers_id: e132c134-e7d6-439e-90d0-2bd2e03417a1
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6979059
+lat: 45.5200649
+eave_height_m: 4.2
+total_height_m: 6.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001151.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001151.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001151
+  review: pipeline/manual-review/05001151-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/05001151.py
+model_file: models/oregon/multnomah/models-by-gers/e132c134-e7d6-439e-90d0-2bd2e03417a1.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 05001151 — Portland Garden Club
+
+1132 SW Vista Ave., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `e132c134-e7d6-439e-90d0-2bd2e03417a1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001151.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReview: recorded (separate agent)

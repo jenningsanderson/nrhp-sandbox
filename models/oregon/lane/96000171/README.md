@@ -1,0 +1,56 @@
+---
+nrhp_ref: '96000171'
+nrhp_refs_all:
+- '96000171'
+name: Dorris, Benjamin Franklin, House
+state: oregon
+county: Lane
+county_slug: lane
+city: Eugene
+address: 707 E. 17th Ave.
+gers_id: e43d2608-9e1a-409d-9970-6d8519a38d5b
+status: finished
+publishable: true
+held_reason: null
+lon: -123.0818785
+lat: 44.0413565
+eave_height_m: 6.8
+total_height_m: 10.8
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000171.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000171.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000171
+  review: pipeline/manual-review/96000171-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read
+    from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded
+    (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/96000171.py
+model_file: models/oregon/lane/models-by-gers/e43d2608-9e1a-409d-9970-6d8519a38d5b.gltf
+index: models/oregon/lane/index.yaml
+---
+
+# 96000171 — Dorris, Benjamin Franklin, House
+
+707 E. 17th Ave., Eugene, Lane County, Oregon.
+
+Status **finished**. GERS `e43d2608-9e1a-409d-9970-6d8519a38d5b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000171.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred
+- Colours from nomination materials; B&W photos do not document paint colour
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)

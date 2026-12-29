@@ -1,0 +1,61 @@
+---
+nrhp_ref: '91000377'
+nrhp_refs_all:
+- '91000377'
+name: Kopriva, Francis, House
+state: montana
+county: Big Horn
+county_slug: big_horn
+city: Hardin
+address: 416 Crawford Ave.
+gers_id: b51305c3-3919-4525-858a-b8dd101392db
+status: finished
+publishable: true
+held_reason: null
+lon: -107.61214222999996
+lat: 45.73278005100008
+eave_height_m: 4.15
+total_height_m: 7.38
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000377.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000377.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000377
+  review: pipeline/manual-review/91000377-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-tierB-threshold
+  provisional: true
+  footprint_mismatch: Footprint 14.2x9.0m rectangle long E-W consistent with east-front house
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to
+    conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script
+    pipeline/manual/91000377.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+    independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/91000377.py
+model_file: models/montana/big_horn/models-by-gers/b51305c3-3919-4525-858a-b8dd101392db.gltf
+index: models/montana/big_horn/index.yaml
+---
+
+# 91000377 — Kopriva, Francis, House
+
+416 Crawford Ave., Hardin, Big Horn County, Montana.
+
+Status **finished**. GERS `b51305c3-3919-4525-858a-b8dd101392db`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000377.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 14.2x9.0m rectangle long E-W consistent with east-front house
+
+## Gaps
+
+- Siding/shingle texture suggested by color bands only
+- Porch extends east beyond footprint; rear balcony in photo not in text, not modeled
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/91000377.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)

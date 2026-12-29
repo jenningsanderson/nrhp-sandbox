@@ -1,0 +1,490 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Morrow
+countySlug: morrow
+counts:
+  entries: 3
+  finished: 2
+  held: 1
+  queued: 0
+  publishableRefs: 2
+models:
+  72dc4a2e-0147-44ee-a9e4-cc741b625bcd:
+    gersId: 72dc4a2e-0147-44ee-a9e4-cc741b625bcd
+    nrhpRefs:
+    - '82001511'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint oversize/merged (1913m2 vs 726m2 text dimensions); rematch to true 62x126ft building before publish
+    heldRefs:
+    - '82001511'
+    staleHeldReason: null
+    county: Morrow
+    countySlug: morrow
+    alsoInCounties: []
+    modelFile: models-by-gers/72dc4a2e-0147-44ee-a9e4-cc741b625bcd.gltf
+    modelPath: models/oregon/morrow/models-by-gers/72dc4a2e-0147-44ee-a9e4-cc741b625bcd.gltf
+    bytes: 179210
+    sha256: 4397995f733e69cc7588a5adc6a9501bf835be76bbe5dcb396224aada73b395c
+    web: []
+    metadata:
+      gersId: 72dc4a2e-0147-44ee-a9e4-cc741b625bcd
+      nrhp:
+        ref: '82001511'
+        name: Heppner Hotel
+        city: Heppner
+        county: Morrow
+        address: 124 N. Main St.
+        contributingBuildings: 1
+      model:
+        slug: '82001511'
+        name: Heppner Hotel
+        nrhpRef: '82001511'
+        buildingId: 72dc4a2e-0147-44ee-a9e4-cc741b625bcd
+        eaveHeightM: 10.6
+        totalHeightM: 12.0
+        bytes: 179210
+        triangles: 1208
+        path: models/oregon/by-gers/72dc4a2e-0147-44ee-a9e4-cc741b625bcd/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/82001511.py
+          review: pipeline/manual-review/82001511-REVIEW.md
+        held: true
+        heldReason: Footprint oversize/merged (1913m2 vs 726m2 text dimensions); rematch to true 62x126ft building before
+          publish
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration (2) + independent review
+          iteration 3 (reviewer did not sculpt; cached nomination text read, photo pages + render2 viewed, largest discrepancies
+          fixed, rerun render3); Overture footprint/GERS roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001511.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001511.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82001511
+        match:
+          confidence: high
+          score: 107.5
+          distanceM: 35.8
+          areaM2: 1913
+          heightM: null
+          floors: null
+          evidence:
+          - NRHP point 35.8 m from footprint
+          - exact Overture address inside/on footprint
+          - name similarity 1.00
+        evidence:
+        - 'Text: 3-story Mediterranean stucco, 62x126ft, W 3-bay entrance+marquee, N 8 bays, entablature, tile eave, panelled
+          parapet'
+        - 'Photo viewed: N elevation cream stucco, ground bays, tile eave band, parapet'
+        gaps:
+        - U-shaped upper lightwell not cut; S/E clay-tile unfinished walls same stucco color
+        footprintMismatch: 'HELD: footprint 1913m2 42x47m vs text 62x126ft=726m2; merged/oversize polygon, model at true size
+          on NW frontages'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/82001511-render1.png
+        - pipeline/manual-review/82001511-render2.png
+        - pipeline/manual-review/82001511-render3.png
+        held: true
+        heldReason: Footprint oversize/merged (1913m2 vs 726m2 text dimensions); rematch to true 62x126ft building before
+          publish
+        independentReview:
+          iteration: 3
+          reviewerDidNotSculpt: true
+          sources: conflation/oregon/cache nomination Text+Photos (substitute Portland nomination for 100007456; Text-PDF
+            photos for 12001092/14000879 whose Photos PDFs are placeholders), render2 viewed
+          fixes: Roof raised to parapet (was deep dark trench); tile eave slimmed; centre W entrance door narrowed from full-bay
+            brown slab; fire escapes N+W and N ground awnings (photos 7,11,12). HELD stays.
+          remainingGaps: 'HELD stays: footprint 1913m2 merged/oversize vs text 62x126ft=726m2; rematch to true building before
+            publish. U-shaped upper lightwell not cut.'
+          status: HELD
+          held: true
+      held: true
+      heldReason: Footprint oversize/merged (1913m2 vs 726m2 text dimensions); rematch to true 62x126ft building before publish
+  8afeddac-8689-4608-bac0-5c2753a1b23c:
+    gersId: 8afeddac-8689-4608-bac0-5c2753a1b23c
+    nrhpRefs:
+    - '85000366'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Morrow
+    countySlug: morrow
+    alsoInCounties: []
+    modelFile: models-by-gers/8afeddac-8689-4608-bac0-5c2753a1b23c.gltf
+    modelPath: models/oregon/morrow/models-by-gers/8afeddac-8689-4608-bac0-5c2753a1b23c.gltf
+    bytes: 375919
+    sha256: 54f46e7ecfd633ae57589a4f341136314b183dd1c5cf74eebcfefc2ecd6041eb
+    web:
+    - ref: '85000366'
+      name: Morrow County Courthouse
+      city: Heppner
+      county: Morrow
+      address: 100 Court St.
+      lon: -119.5503162
+      lat: 45.3534712
+      gers: 8afeddac-8689-4608-bac0-5c2753a1b23c
+      confidence: medium
+      provisional: false
+      bytes: 375919
+      path: models/oregon/morrow/models-by-gers/8afeddac-8689-4608-bac0-5c2753a1b23c.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+        rhythm inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000366.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000366.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000366
+      matchEvidence:
+      - NRHP point 10.0 m from footprint
+      - name similarity 1.00
+      independentReview: true
+    metadata:
+      gersId: 8afeddac-8689-4608-bac0-5c2753a1b23c
+      nrhp:
+        ref: '85000366'
+        point:
+        - -119.55005578299995
+        - 45.35340262400007
+        polygon: null
+        name: Morrow County Courthouse
+        resourceType: building
+        address: 100 Court St.
+        city: Heppner
+        county: Morrow
+        state: OREGON
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '85000366'
+        name: Morrow County Courthouse
+        nrhpRef: '85000366'
+        buildingId: 8afeddac-8689-4608-bac0-5c2753a1b23c
+        eaveHeightM: 9.5
+        totalHeightM: 21.6
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Heppner
+        county: Morrow
+        address: 100 Court St.
+        confidence: medium
+        provisional: false
+        lon: -119.5503162
+        lat: 45.3534712
+        heightSource: overture-height
+        path: models/oregon/by-gers/8afeddac-8689-4608-bac0-5c2753a1b23c/model.gltf
+        bytes: 375919
+        triangles: 2567
+        nrhpRefs:
+        - '85000366'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/85000366.py
+          review: pipeline/manual-review/85000366-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 8afeddac-8689-4608-bac0-5c2753a1b23c
+        nrhpRef: '85000366'
+        matchScore: 71.5
+        runnerUpScore: 23.5
+        evidence:
+        - 2st dark basalt courthouse 82x51ft,light sandstone trim/quoins,hip roof,W entrance pavilion,domed clock cupola 71ft
+          total,5 bays,1st NE annex in footprint
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1423874629@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85000366
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000366.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000366.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000366.pdf
+          cache: conflation/oregon/cache/85000366-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000366.pdf
+          cache: conflation/oregon/cache/85000366-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85000366
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85000366-render1.png
+        - pipeline/manual-review/85000366-render2.png
+        - pipeline/manual-review/85000366-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 10.0 m from footprint
+        - name similarity 1.00
+        queueScore: 71.5
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/85000366.py
+        review: pipeline/manual-review/85000366-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85000366-render1.png
+        - pipeline/manual-review/85000366-render2.png
+        - pipeline/manual-review/85000366-render3.png
+        eaveHeightM: 9.5
+        totalHeightM: 21.6
+        bytes: 375919
+        triangles: 2567
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000366.pdf
+          cache: conflation/oregon/cache/85000366-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000366.pdf
+          cache: conflation/oregon/cache/85000366-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85000366
+        evidence:
+        - 2st dark basalt courthouse 82x51ft,light sandstone trim/quoins,hip roof,W entrance pavilion,domed clock cupola 71ft
+          total,5 bays,1st NE annex in footprint
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 12
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF
+          render2Compared: true
+          render3: pipeline/manual-review/85000366-render3.png
+          fix: domed clock cupola narrowed with clock band and entrance pavilion pediment strengthened per elevation/Sec7
+            (71ft total)
+          verdict: publishable
+          demotedFromPublishable: false
+          heldReason: null
+      nrhpRefs:
+      - '85000366'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt this tranche)
+        tranche: 12
+        state: oregon
+        section7Reread: true
+        photosViewed: nomination Photos PDF
+        render2Compared: true
+        render3: pipeline/manual-review/85000366-render3.png
+        fix: domed clock cupola narrowed with clock band and entrance pavilion pediment strengthened per elevation/Sec7 (71ft
+          total)
+        verdict: publishable
+        demotedFromPublishable: false
+        heldReason: null
+  a64f93a8-74ce-4397-a5f2-070c4e472b4b:
+    gersId: a64f93a8-74ce-4397-a5f2-070c4e472b4b
+    nrhpRefs:
+    - '90000840'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Morrow
+    countySlug: morrow
+    alsoInCounties: []
+    modelFile: models-by-gers/a64f93a8-74ce-4397-a5f2-070c4e472b4b.gltf
+    modelPath: models/oregon/morrow/models-by-gers/a64f93a8-74ce-4397-a5f2-070c4e472b4b.gltf
+    bytes: 208193
+    sha256: 735c1769b7673ae637f5b9f6331b1f406c9740ca759d43df6ca17a144b1dfc20
+    web:
+    - ref: '90000840'
+      name: Gilliam and Bisbee Building
+      city: Heppner
+      county: Morrow
+      address: SE corner of Main and May Sts.
+      lon: -119.5531852
+      lat: 45.3532716
+      gers: a64f93a8-74ce-4397-a5f2-070c4e472b4b
+      confidence: medium
+      provisional: false
+      bytes: 208193
+      path: models/oregon/morrow/models-by-gers/a64f93a8-74ce-4397-a5f2-070c4e472b4b.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000840.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000840.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000840
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.40
+    metadata:
+      gersId: a64f93a8-74ce-4397-a5f2-070c4e472b4b
+      nrhp:
+        ref: '90000840'
+        point:
+        - -119.55323614199995
+        - 45.35315163100006
+        polygon: null
+        name: Gilliam and Bisbee Building
+        resourceType: building
+        address: SE corner of Main and May Sts.
+        city: Heppner
+        county: Morrow
+        state: OREGON
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000840'
+        name: Gilliam and Bisbee Building
+        nrhpRef: '90000840'
+        buildingId: a64f93a8-74ce-4397-a5f2-070c4e472b4b
+        eaveHeightM: 7.6
+        totalHeightM: 8.4
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Heppner
+        county: Morrow
+        address: SE corner of Main and May Sts.
+        confidence: medium
+        provisional: false
+        lon: -119.5531852
+        lat: 45.3532716
+        heightSource: overture-height
+        path: models/oregon/by-gers/a64f93a8-74ce-4397-a5f2-070c4e472b4b/model.gltf
+        bytes: 208193
+        triangles: 1408
+        nrhpRefs:
+        - '90000840'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/90000840.py
+          review: pipeline/manual-review/90000840-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: a64f93a8-74ce-4397-a5f2-070c4e472b4b
+        nrhpRef: '90000840'
+        matchScore: 63.0
+        runnerUpScore: 22.0
+        evidence:
+        - 'Sec7: 2st commercial brick/stucco, flat roof, pilasters faux chimney caps, corbel courses, storefront, corner public
+          facades; photo ornate 2st store block pilasters'
+        - Queue footprint 1091m2 height 5.315884590148926 score 63.0 front azimuth ~2
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w922050862@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000840
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000840.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000840.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000840.pdf
+          cache: conflation/oregon/cache/90000840-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000840.pdf
+          cache: conflation/oregon/cache/90000840-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000840
+        gaps:
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
+          palette from nomination material/photo tone where B/W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000840-render1.png
+        - pipeline/manual-review/90000840-render2.png
+        - pipeline/manual-review/90000840-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - name similarity 0.40
+        queueScore: 63.0
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/90000840.py
+        review: pipeline/manual-review/90000840-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/90000840-render1.png
+        - pipeline/manual-review/90000840-render2.png
+        - pipeline/manual-review/90000840-render3.png
+        eaveHeightM: 7.6
+        totalHeightM: 8.4
+        bytes: 208193
+        triangles: 1408
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000840.pdf
+          cache: conflation/oregon/cache/90000840-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000840.pdf
+          cache: conflation/oregon/cache/90000840-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/90000840
+        evidence:
+        - 'Sec7: 2st commercial brick/stucco, flat roof, pilasters faux chimney caps, corbel courses, storefront, corner public
+          facades; photo ornate 2st store block pilasters'
+        - Queue footprint 1091m2 height 5.315884590148926 score 63.0 front azimuth ~2
+        gaps:
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
+          palette from nomination material/photo tone where B/W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+      nrhpRefs:
+      - '90000840'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 22)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos for 11000295/100002647/14000961/15000052;
+          substitute SHPO description, no nomination photo, for 100006186) and render2, fixed largest discrepancy in the bespoke
+          script, regenerated, rendered render3. No procedural/generator model.
+        finding: pilasters with faux chimney caps and corbel courses (Sec7/photo) read as small teeth; tall pilaster caps,
+          corbel bands and storefront transom added, cresting retained as caps
+        verdict: publishable
+        render: pipeline/manual-review/90000840-render3.png
+        iterations: 3

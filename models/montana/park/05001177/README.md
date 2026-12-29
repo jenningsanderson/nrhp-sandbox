@@ -1,0 +1,62 @@
+---
+nrhp_ref: '05001177'
+nrhp_refs_all:
+- '05001177'
+name: Hepburn, John, Place
+state: montana
+county: Park
+county_slug: park
+city: Emigrant
+address: 626 E. River Rd.
+gers_id: 012d5230-449c-4a2f-bc68-035c49d10472
+status: finished
+publishable: true
+held_reason: null
+lon: -110.83217773499996
+lat: 45.294409606000045
+eave_height_m: 3.1
+total_height_m: 5.55
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001177.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001177.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001177
+  review: pipeline/manual-review/05001177-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-tierB-threshold
+  provisional: true
+  footprint_mismatch: Footprint 10.3x5.9m rotated rectangle plausible for residence within 5-building
+    complex; other contributing buildings not in this polygon
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to
+    conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script
+    pipeline/manual/05001177.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+    independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/05001177.py
+model_file: models/montana/park/models-by-gers/012d5230-449c-4a2f-bc68-035c49d10472.gltf
+index: models/montana/park/index.yaml
+---
+
+# 05001177 — Hepburn, John, Place
+
+626 E. River Rd., Emigrant, Park County, Montana.
+
+Status **finished**. GERS `012d5230-449c-4a2f-bc68-035c49d10472`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001177.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 10.3x5.9m rotated rectangle plausible for residence within 5-building complex; other contributing buildings not in this polygon
+
+## Gaps
+
+- Complex of 11 features; footprint assumed residence only, windmill/garages/sheds/trailer not modeled (separate footprints)
+- T-plan compressed into rotated rectangle footprint; porch extends beyond footprint SE edge
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/05001177.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)

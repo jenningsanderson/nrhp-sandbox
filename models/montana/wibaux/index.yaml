@@ -1,0 +1,752 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Wibaux
+countySlug: wibaux
+counts:
+  entries: 2
+  finished: 1
+  held: 1
+  queued: 0
+  publishableRefs: 1
+models:
+  431ce6d7-159c-4257-9632-197c50771b6e:
+    gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+    nrhpRefs:
+    - '90000356'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Wibaux
+    countySlug: wibaux
+    alsoInCounties: []
+    modelFile: models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
+    modelPath: models/montana/wibaux/models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
+    bytes: 136310
+    sha256: 1af43f5b7416ff0ddea3c46ee65ec735d91428748c0916a03d43dea76500d54d
+    web:
+    - ref: '90000356'
+      name: St. Peter's Catholic Church
+      city: Wibaux
+      county: Wibaux
+      address: W. Orgain Ave.
+      lon: -104.1916446
+      lat: 46.9874488
+      gers: 431ce6d7-159c-4257-9632-197c50771b6e
+      confidence: medium
+      provisional: false
+      eave: 3.47
+      total: 14.0
+      heightSource: overture-height
+      bytes: 136310
+      triangles: 891
+      path: models/montana/wibaux/models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+      - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+      - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+      footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
+        entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+        evidence:
+        - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board siding
+        - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+        - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+        - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+        - Side windows are arched, wood frame double-hung
+        - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three circular
+          lights
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+        ''feature:tower'': True, ''feature:tower-spire'': True}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+      nrhp:
+        ref: '90000356'
+        point:
+        - -104.19163586199994
+        - 46.987342709000075
+        polygon: null
+        name: St. Peter's Catholic Church
+        resourceType: building
+        address: W. Orgain Ave.
+        city: Wibaux
+        county: Wibaux
+        state: MONTANA
+        certDate: 1990-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '90000356'
+        name: St. Peter's Catholic Church
+        nrhpRef: '90000356'
+        buildingId: 431ce6d7-159c-4257-9632-197c50771b6e
+        eaveHeightM: 3.47
+        totalHeightM: 14.0
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
+          ''feature:tower'': True, ''feature:tower-spire'': True}. Footprint/height Overture; unseen elevations inferred.'
+        city: Wibaux
+        county: Wibaux
+        address: W. Orgain Ave.
+        confidence: medium
+        provisional: false
+        lon: -104.1916446
+        lat: 46.9874488
+        heightSource: overture-height
+        path: models/montana/90000356.gltf
+        bytes: 136310
+        triangles: 891
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: St. Peter's Catholic Church
+          photo:
+            additions: shed-roof side addition visible along nave; dense vegetation obscures side windows
+            bays: null
+            disagree: null
+            notes: Front/side view; Gothic Revival wood-frame church, steeple dominant, side bays not countable
+            porch: small shed-roof entry porch at base of steeple
+            roof: steep gable roof over nave
+            tower: front projecting octagonal steeple with pyramidal spire and cross
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/90000356.py
+          review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+          nrhpRef: '90000356'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+          materials:
+            ref: '90000356'
+            name: St. Peter's Catholic Church
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/90000356.py
+            model: public/models/montana/90000356.gltf
+            bytes: 136310
+            triangles: 891
+            eaveHeightM: 4.6
+            totalHeightM: 14.0
+            iterations: 2
+            gaps:
+            - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+            - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+            - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+            review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/90000356-render1.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+            footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for
+              projecting entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation
+              interpreted.'
+            materials:
+              nrhpRef: '90000356'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+              textCache: .cache-nrhp-text/90000356.txt
+              photosCache: .cache-nrhp-photos/90000356.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              captionPagesViewed: []
+              evidenceQuotes:
+              - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board
+                siding
+              - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+              - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+              - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+              - Side windows are arched, wood frame double-hung
+              - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three
+                circular lights
+              overtureRelease: 2026-11-18.0
+              gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/90000356.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/90000356-render1.png
+              - public/data/nrhp-enrich/manual-review/90000356-render2.png
+              - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+        nrhpRef: '90000356'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+        materials:
+          ref: '90000356'
+          name: St. Peter's Catholic Church
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/90000356.py
+          model: public/models/montana/90000356.gltf
+          bytes: 136310
+          triangles: 891
+          eaveHeightM: 4.6
+          totalHeightM: 14.0
+          iterations: 2
+          gaps:
+          - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+          - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+          - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+          review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/90000356-render1.png
+          - public/data/nrhp-enrich/manual-review/90000356-render2.png
+          - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+          footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
+            entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
+          materials:
+            nrhpRef: '90000356'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+            textCache: .cache-nrhp-text/90000356.txt
+            photosCache: .cache-nrhp-photos/90000356.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            captionPagesViewed: []
+            evidenceQuotes:
+            - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board
+              siding
+            - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+            - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+            - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+            - Side windows are arched, wood frame double-hung
+            - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three
+              circular lights
+            overtureRelease: 2026-11-18.0
+            gersId: 431ce6d7-159c-4257-9632-197c50771b6e
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/90000356.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/90000356-render1.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2.png
+            - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: St. Peter's Catholic Church
+        stories: null
+        primaryMaterial:
+          value: scoria over wood frame
+          evidence: wood frame church, scoria over beveled board siding
+        roofForm:
+          value: gable
+          evidence: front projecting centered steeple, gable roof
+        style:
+          value: Gothic Revival
+          evidence: Architectural Classification Gothic Revival
+        features:
+        - value: octagonal steeple
+          evidence: octagonal steeple with octagonal pyramidal roof
+        - value: shed-roof side additions
+          evidence: Shed roof side additions constructed in 1938
+        - value: arched side windows
+          evidence: Side windows are arched, wood frame double-hung
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/90000356.py
+        review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: St. Peter's Catholic Church
+        photo:
+          additions: shed-roof side addition visible along nave; dense vegetation obscures side windows
+          bays: null
+          disagree: null
+          notes: Front/side view; Gothic Revival wood-frame church, steeple dominant, side bays not countable
+          porch: small shed-roof entry porch at base of steeple
+          roof: steep gable roof over nave
+          tower: front projecting octagonal steeple with pyramidal spire and cross
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 136310
+        triangles: 891
+        iterations: 2
+        gaps:
+        - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
+        - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
+        - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
+        footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
+          entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000356.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000356.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000356
+          evidence:
+          - rectangular, wood frame church with front projecting centered steeple, gable roof, scoria over beveled board siding
+          - projecting, central entryway supports an octagonal steeple with octagonal pyramidal roof, topped by a cruxifix
+          - arched window inset with narrow, paired, wood frame, double-hung windows and circular light
+          - Shed roof side additions constructed in 1938 run between the entryway and the side of the church
+          - Side windows are arched, wood frame double-hung
+          - rear of the church has a wood frame stained glass window with ribbon windows above, in which are located three
+            circular lights
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/90000356.py
+  unmatched-71000483:
+    gersId: null
+    nrhpRefs:
+    - '71000483'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0: nearest e662dbc6 thin 6.5x22m/101m2 vs 25x75ft/174m2
+      house (likely split/outbuilding), museum polygon 6cb7cb47 is 1837m2 site-scale merged, Pierre Wibaux House place point
+      has no footprint. Held unmatched census entry, no model file.'
+    heldRefs:
+    - '71000483'
+    staleHeldReason: null
+    county: Wibaux
+    countySlug: wibaux
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web: []
+    metadata:
+      nrhp:
+        ref: '71000483'
+        name: Wibaux, Pierre, House
+        category: building
+        address: Orgain Ave.
+        city: Wibaux
+        county: Wibaux
+        state: Montana
+        lon: -104.18549149299997
+        lat: 46.986678219000055
+        listed: 1971-09-
+        description: null
+        contributingBuildings: 1
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000483.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000483.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/71000483
+      match:
+        status: unmatched
+        gers: null
+        tier: C
+        queueScore: 26.7
+        distanceM: null
+        areaM2: null
+        assumptive: true
+        evidence:
+        - 'Nearest e662dbc6 (55.4m, 100.6m2, thin 6.5x22m) rejected as defensible root: length fits 75ft but width/area ~58%
+          of 25x75ft house, likely ML longitudinal split or outbuilding; da3e2152 (68.8m, 110m2) NW also partial'
+        - '6cb7cb47 (75.1m, 1836.6m2, named Pierre Wibaux County Museum, contains 112 Orgain Avenue East) rejected as footprint:
+          site-scale merged museum polygon, cannot root house form without fabrication'
+        - Place 'Pierre Wibaux House' point 37.5m E of NRHP point sits in area with no building footprint in latest Overture;
+          held unmatched census entry, no model file, not forced onto thin split or museum polygon
+        candidates:
+        - gers: e662dbc6-10bc-4a14-84ac-7c9abeeb905f
+          distanceM: 55.37
+          areaM2: 100.6
+          widthM: 6.48
+          depthM: 22.02
+          height: 2.8055057525634766
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.1862622
+                - 46.9867857
+              - - -104.1862023
+                - 46.9867786
+              - - -104.1861534
+                - 46.9869704
+              - - -104.1862132
+                - 46.9869775
+              - - -104.1862622
+                - 46.9867857
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: da3e2152-9601-46f8-a326-ea306d8c8725
+          distanceM: 68.76
+          areaM2: 109.8
+          widthM: 12.77
+          depthM: 10.25
+          height: 3.9301071166992188
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w788750170@1
+            update_time: '2020-04-07T05:58:01.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.1862223
+                - 46.9870986
+              - - -104.1863765
+                - 46.9871178
+              - - -104.1863982
+                - 46.9870368
+              - - -104.186244
+                - 46.9870176
+              - - -104.1862223
+                - 46.9870986
+          nearAddresses: []
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 6cb7cb47-f24d-42af-ad2c-64db02bebb46
+          distanceM: 75.09
+          areaM2: 1836.6
+          widthM: 47.22
+          depthM: 50.14
+          height: null
+          name: Pierre Wibaux County Museum
+          names:
+            primary: Pierre Wibaux County Museum
+            common: null
+            rules: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w646639021@4
+            update_time: '2024-05-10T12:54:48.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.1869866
+                - 46.9868448
+              - - -104.18713
+                - 46.9864445
+              - - -104.1867328
+                - 46.9863782
+              - - -104.1866468
+                - 46.9863878
+              - - -104.1865748
+                - 46.9864623
+              - - -104.1864687
+                - 46.9867584
+              - - -104.1869866
+                - 46.9868448
+          nearAddresses:
+          - number: '112'
+            street: Orgain Avenue East
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -104.18694925099999
+            - 46.98674568100006
+          nearPlaces:
+          - name: Wibaux Commercial Historic District
+            categories: null
+            addresses:
+            - freeform: null
+              locality: Wibaux
+              postcode: null
+              region: US-MT
+              country: US
+            distToFootprintM: 28.9
+            inside: false
+          alreadyInIndexCounty: null
+        - gers: 8da7fd4d-4ac8-42cc-b534-80e146f67875
+          distanceM: 123.26
+          areaM2: 92.5
+          widthM: 12.65
+          depthM: 9.64
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w686314616@1
+            update_time: '2019-04-27T16:57:18.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.1869476
+                - 46.9861994
+              - - -104.187095
+                - 46.9862238
+              - - -104.1871198
+                - 46.9861541
+              - - -104.1869725
+                - 46.9861297
+              - - -104.1869476
+                - 46.9861994
+          nearAddresses:
+          - number: '113'
+            street: 1st Avenue Southeast
+            distToFootprintM: 9.1
+            inside: false
+            lonlat:
+            - -104.18720832099996
+            - 46.986099541000044
+          - number: '113'
+            street: 1st Avenue Southeast
+            distToFootprintM: 10.6
+            inside: false
+            lonlat:
+            - -104.18721231399996
+            - 46.98608290100003
+          - number: '111'
+            street: 1st Avenue Southeast
+            distToFootprintM: 12.7
+            inside: false
+            lonlat:
+            - -104.18725889899997
+            - 46.98609127200007
+          - number: '109'
+            street: 1st Avenue Southeast
+            distToFootprintM: 22.0
+            inside: false
+            lonlat:
+            - -104.18740145699996
+            - 46.98611396200005
+          nearPlaces: []
+          alreadyInIndexCounty: null
+        - gers: 203b15a2-5d7b-492f-8e4f-d85df9829b24
+          distanceM: 125.78
+          areaM2: 586.1
+          widthM: 40.59
+          depthM: 20.08
+          height: 4.348992824554443
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w686314605@1
+            update_time: '2019-04-27T16:57:17.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -104.1871157
+                - 46.9868714
+              - - -104.1876135
+                - 46.9869476
+              - - -104.1876568
+                - 46.9868158
+              - - -104.1874966
+                - 46.9867913
+              - - -104.187159
+                - 46.9867396
+              - - -104.1871157
+                - 46.9868714
+          nearAddresses:
+          - number: '100'
+            street: Wibaux Street South
+            distToFootprintM: 0.0
+            inside: true
+            lonlat:
+            - -104.18753441099994
+            - 46.98689480200005
+          - number: '104'
+            street: Wibaux Street South
+            distToFootprintM: 5.8
+            inside: false
+            lonlat:
+            - -104.18758044199996
+            - 46.98675108400005
+          - number: '106'
+            street: Wibaux Street South
+            distToFootprintM: 13.5
+            inside: false
+            lonlat:
+            - -104.18760239899996
+            - 46.98668353800008
+          - number: '112'
+            street: Orgain Avenue East
+            distToFootprintM: 15.5
+            inside: false
+            lonlat:
+            - -104.18694925099999
+            - 46.98674568100006
+          - number: '101'
+            street: Wibaux Street South
+            distToFootprintM: 21.7
+            inside: false
+            lonlat:
+            - -104.18788827599997
+            - 46.98699673300007
+          - number: '110'
+            street: Wibaux Street South
+            distToFootprintM: 22.0
+            inside: false
+            lonlat:
+            - -104.18763113899996
+            - 46.986609721000036
+          nearPlaces:
+          - name: Shamrock Club
+            categories: null
+            addresses:
+            - freeform: 100 N Wibaux St
+              locality: Wibaux
+              postcode: '59353'
+              region: US-MT
+              country: US
+            distToFootprintM: 0.0
+            inside: true
+          - name: The Rainbow Club
+            categories: null
+            addresses:
+            - freeform: 109 Wibaux St S
+              locality: Wibaux
+              postcode: '59353'
+              region: US-MT
+              country: US
+            distToFootprintM: 16.4
+            inside: false
+          - name: Vaqueros Restaurant Casino & Cantina
+            categories: null
+            addresses:
+            - freeform: 106 Wibaux St S
+              locality: Wibaux
+              postcode: '59353'
+              region: US-MT
+              country: US
+            distToFootprintM: 19.1
+            inside: false
+          - name: Montana Trading Post
+            categories: null
+            addresses:
+            - freeform: 101 Wibaux St S
+              locality: Wibaux
+              postcode: '59353'
+              region: US-MT
+              country: US
+            distToFootprintM: 19.1
+            inside: false
+          - name: Healing Hub Collective
+            categories: null
+            addresses:
+            - freeform: 101 Wibaux St S
+              locality: Wibaux
+              postcode: 59353-9709
+              region: US-MT
+              country: US
+            distToFootprintM: 20.6
+            inside: false
+          - name: Gem
+            categories: null
+            addresses:
+            - freeform: 101 Wibaux St N
+              locality: Wibaux
+              postcode: '59353'
+              region: US-MT
+              country: US
+            distToFootprintM: 24.0
+            inside: false
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -104.1996874403824
+        - 46.9769618389356
+        - -104.17129125617376
+        - 46.99639356962963
+        expansionM: 1000
+      evidence:
+        stories: 1.5
+        materials: wood frame, asphalt shingle roof, 2 ridge chimneys
+        roof: gable with verandah, faces west after 1903 move
+        style: Victorian era house 25x75ft
+        features: 25x75ft rectangular plan (7.6x22.9m, 174m2), verandah, moved/swung 1903 to face west
+        quotes:
+        - wood frame one and one-half story structure approximately 25 x 75 feet in rectangular plan
+        - now faces west
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000483.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000483.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/71000483
+        cache:
+        - conflation/montana-tierc-batchc/cache/71000483-Text.pdf
+        - conflation/montana-tierc-batchc/cache/71000483-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: held
+        file: null
+        bytes: null
+        sha256: null
+        iterations: 0
+        eaveHeightM: null
+        totalHeightM: null
+        script: null
+        review: pipeline/manual-review/71000483-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 0
+          openingsBays: 0
+          features: 0
+          materials: 0
+          footprintFit: 1
+        gaps:
+        - Held unmatched; needs footprint split/redraw or field/OSM verification of house vs museum grounds
+      provenance:
+        method: 'Tier C batch C 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection; held
+          unmatched, no sculpt (footprint not defensible)'
+        phase1: conflation/montana-tierc-batchc/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders: []
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCBatchC:
+  date: '2026-12-28'
+  refs:
+  - '71000483'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/montana-tierc-batchc/phase1.json

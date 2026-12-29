@@ -1,0 +1,55 @@
+---
+nrhp_ref: '79001415'
+nrhp_refs_all:
+- '79001415'
+name: Krohne Island House
+state: montana
+county: Park
+county_slug: park
+city: Livingston
+address: Krohne Island
+gers_id: 137096e0-c8a8-4493-913c-e715e3b14842
+status: finished
+publishable: true
+held_reason: null
+lon: -110.54243772099994
+lat: 45.67067633200003
+eave_height_m: 3.55
+total_height_m: 6.9
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001415.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001415.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001415
+  review: pipeline/manual-review/79001415-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: null
+  provisional: null
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/79001415.py
+model_file: models/montana/park/models-by-gers/137096e0-c8a8-4493-913c-e715e3b14842.gltf
+index: models/montana/park/index.yaml
+---
+
+# 79001415 — Krohne Island House
+
+Krohne Island, Livingston, Park County, Montana.
+
+Status **finished**. GERS `137096e0-c8a8-4493-913c-e715e3b14842`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001415.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Front orientation inferred from photo looking east
+- Screened porch/bay simplified; flat-deck balustrade rails only
+- Ashlar coursing as bands, no stone texture
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/79001415-REVIEW.md`._

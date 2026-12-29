@@ -1,0 +1,158 @@
+---
+nrhp_ref: '91001566'
+nrhp_refs_all:
+- '91001566'
+name: Gamma Phi Beta Sorority House
+state: oregon
+county: Lane
+county_slug: lane
+city: Eugene
+address: 1021 Hilyard St.
+gers_id: f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053
+status: finished
+publishable: true
+held_reason: null
+lon: -123.081746
+lat: 44.0486864
+eave_height_m: 7.4
+total_height_m: 12.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001566.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001566.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001566
+  review: pipeline/manual-review/91001566-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/91001566.py
+model_file: models/oregon/lane/models-by-gers/f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053.gltf
+index: models/oregon/lane/index.yaml
+---
+
+# 91001566 — Gamma Phi Beta Sorority House
+
+1021 Hilyard St., Eugene, Lane County, Oregon.
+
+Status **finished**. GERS `f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001566.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- T
+- o
+- w
+- e
+- r
+-  
+- o
+- c
+- t
+- a
+- g
+- o
+- n
+-  
+- a
+- p
+- p
+- r
+- o
+- x
+- i
+- m
+- a
+- t
+- e
+- d
+-  
+- s
+- q
+- u
+- a
+- r
+- e
+- ;
+-  
+- q
+- u
+- e
+- u
+- e
+-  
+- h
+- e
+- i
+- g
+- h
+- t
+-  
+- 6
+- .
+- 3
+- m
+-  
+- t
+- o
+- o
+-  
+- l
+- o
+- w
+-  
+- f
+- o
+- r
+-  
+- 2
+- .
+- 5
+-  
+- s
+- t
+- o
+- r
+- i
+- e
+- s
+- +
+- t
+- o
+- w
+- e
+- r
+- ,
+-  
+- m
+- o
+- d
+- e
+- l
+- l
+- e
+- d
+-  
+- f
+- r
+- o
+- m
+-  
+- p
+- h
+- o
+- t
+- o
+- s
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

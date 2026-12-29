@@ -1,0 +1,194 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Wheeler
+countySlug: wheeler
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  f07c0f62-2d1a-4d24-b955-ee887afbe943:
+    gersId: f07c0f62-2d1a-4d24-b955-ee887afbe943
+    nrhpRefs:
+    - '13000312'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Wheeler
+    countySlug: wheeler
+    alsoInCounties: []
+    modelFile: models-by-gers/f07c0f62-2d1a-4d24-b955-ee887afbe943.gltf
+    modelPath: models/oregon/wheeler/models-by-gers/f07c0f62-2d1a-4d24-b955-ee887afbe943.gltf
+    bytes: 211226
+    sha256: d7d6269ddef423c021add1d14dc9897e70821649abd92af2eeca794fd2ef3a74
+    web:
+    - ref: '13000312'
+      name: Fossil Public School
+      city: Fossil
+      county: Wheeler
+      address: 404 Main St.
+      lon: -120.2124679
+      lat: 45.0001762
+      gers: f07c0f62-2d1a-4d24-b955-ee887afbe943
+      confidence: medium
+      provisional: true
+      bytes: 211226
+      path: models/oregon/wheeler/models-by-gers/f07c0f62-2d1a-4d24-b955-ee887afbe943.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000312.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000312.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000312
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+    metadata:
+      gersId: f07c0f62-2d1a-4d24-b955-ee887afbe943
+      nrhp:
+        ref: '13000312'
+        point:
+        - -120.21361380499997
+        - 45.002002290000064
+        polygon: null
+        name: Fossil Public School
+        resourceType: building
+        address: 404 Main St.
+        city: Fossil
+        county: Wheeler
+        state: OREGON
+        certDate: 2013-05-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '13000312'
+        name: Fossil Public School
+        nrhpRef: '13000312'
+        buildingId: f07c0f62-2d1a-4d24-b955-ee887afbe943
+        eaveHeightM: 7.2
+        totalHeightM: 10.8
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Fossil
+        county: Wheeler
+        address: 404 Main St.
+        confidence: medium
+        provisional: true
+        lon: -120.2124679
+        lat: 45.0001762
+        heightSource: overture-height
+        path: models/oregon/by-gers/f07c0f62-2d1a-4d24-b955-ee887afbe943/model.gltf
+        bytes: 211226
+        triangles: 1418
+        nrhpRefs:
+        - '13000312'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/13000312.py
+          review: pipeline/manual-review/13000312-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: f07c0f62-2d1a-4d24-b955-ee887afbe943
+        nrhpRef: '13000312'
+        matchScore: 65.0
+        runnerUpScore: 27.2
+        evidence:
+        - 2st Classical Revival Fossil school 1924, stucco/sandstone, about 141x57ft, shallow west projecting bays, metal
+          hip roof, cupola and brick chimney; embedded photo side/front
+        - Queue footprint 838m2 height 7.995823860168457 floors None score 65.0 front edge 3 (W)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w556284558@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/13000312
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000312.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000312.pdf
+        materials:
+        - kind: nominationTextEmbeddedPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000312.pdf
+          cache: conflation/oregon/cache/13000312-Text.pdf
+          note: Photos PDF is placeholder; exterior photo embedded in Text PDF and viewed
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/13000312
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/13000312-render1.png
+        - pipeline/manual-review/13000312-render2.png
+        - pipeline/manual-review/13000312-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - exact Overture address inside/on footprint
+        - name similarity 0.50
+        queueScore: 65.0
+        confidence: medium
+        independentReview: cupola enlarged/raised above hip peak, tall portico columns replaced by arched entry bay (embedded
+          exterior photo), stucco white + brown metal roof
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/13000312.py
+        review: pipeline/manual-review/13000312-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/13000312-render1.png
+        - pipeline/manual-review/13000312-render2.png
+        - pipeline/manual-review/13000312-render3.png
+        eaveHeightM: 7.2
+        totalHeightM: 10.8
+        bytes: 211226
+        triangles: 1418
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationTextEmbeddedPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000312.pdf
+          cache: conflation/oregon/cache/13000312-Text.pdf
+          note: Photos PDF is placeholder; exterior photo embedded in Text PDF and viewed
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/13000312
+        evidence:
+        - 2st Classical Revival Fossil school 1924, stucco/sandstone, about 141x57ft, shallow west projecting bays, metal
+          hip roof, cupola and brick chimney; embedded photo side/front
+        - Queue footprint 838m2 height 7.995823860168457 floors None score 65.0 front edge 3 (W)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: cupola enlarged/raised above hip peak, tall portico columns replaced by arched entry bay (embedded
+          exterior photo), stucco white + brown metal roof
+      nrhpRefs:
+      - '13000312'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 25
+        fix: cupola enlarged/raised above hip peak, tall portico columns replaced by arched entry bay (embedded exterior photo),
+          stucco white + brown metal roof
+        demotedByReviewer: false
+        render3: pipeline/manual-review/13000312-render3.png
+        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/13000312-Text.pdf), nomination photos viewed
+          (13000312-Photos.pdf, embedded exterior photos in Text PDF), render2 compared, render3 saved

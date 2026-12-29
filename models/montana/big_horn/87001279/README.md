@@ -1,0 +1,54 @@
+---
+nrhp_ref: '87001279'
+nrhp_refs_all:
+- '87001279'
+name: Sharp's, Jay, Store
+state: montana
+county: Big Horn
+county_slug: big_horn
+city: Lodge Grass
+address: 18 Helen St.
+gers_id: da120811-1781-4a6a-947d-72cfd07ff899
+status: finished
+publishable: true
+held_reason: null
+lon: -107.3651794
+lat: 45.314781
+eave_height_m: 5.0
+total_height_m: 5.8
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001279.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001279.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001279
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 2
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/87001279.py
+model_file: models/montana/big_horn/models-by-gers/da120811-1781-4a6a-947d-72cfd07ff899.gltf
+index: models/montana/big_horn/index.yaml
+---
+
+# 87001279 — Sharp's, Jay, Store
+
+18 Helen St., Lodge Grass, Big Horn County, Montana.
+
+Status **finished**. GERS `da120811-1781-4a6a-947d-72cfd07ff899`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001279.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Footprint ML ~24.8x10.1m rotated 9.8deg sculpted in local u (west-rear->east-front)/v frame; rear volume split/stepped per photos, exact rear/north-addition extents inferred.
+- Heights by photo ratio only (no Overture height): false front 5.8m, main flat roof 4.35m, south addition ~3.5m, rear ~3.1m, chimney 6.2m.
+- Round signs on false front and cafe sign omitted; one rooftop vent kept (modern, photo). South windows boarded per text though 1981 photo p.1 shows them open/white-trimmed.
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

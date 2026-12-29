@@ -1,0 +1,49 @@
+---
+nrhp_ref: '81000494'
+nrhp_refs_all:
+- '81000494'
+name: West Side Feed and Sale Stable
+state: oregon
+county: Jackson
+county_slug: jackson
+city: Medford
+address: 29 S. Grape St.
+gers_id: a4268b6d-ef3a-4287-a7a2-972b172c4f41
+status: finished
+publishable: true
+held_reason: null
+lon: -122.8744522
+lat: 42.3246627
+eave_height_m: 8.4
+total_height_m: 9.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000494.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000494.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000494
+  review: pipeline/manual-review/81000494-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: medium
+  provisional: true
+  footprint_mismatch: null
+  gaps_count: 0
+  judge_summary: 'Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable'
+sculpt: sculpt.py
+source_script: pipeline/manual/81000494.py
+model_file: models/oregon/jackson/models-by-gers/a4268b6d-ef3a-4287-a7a2-972b172c4f41.gltf
+index: models/oregon/jackson/index.yaml
+---
+
+# 81000494 — West Side Feed and Sale Stable
+
+29 S. Grape St., Medford, Jackson County, Oregon.
+
+Status **finished**. GERS `a4268b6d-ef3a-4287-a7a2-972b172c4f41`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000494.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Judge / review summary
+
+Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable

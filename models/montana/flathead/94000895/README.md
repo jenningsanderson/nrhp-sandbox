@@ -1,0 +1,70 @@
+---
+nrhp_ref: '94000895'
+nrhp_refs_all:
+- '94000895'
+name: Kalispell--American Laundry
+state: montana
+county: Flathead
+county_slug: flathead
+city: Kalispell
+address: 121 First Ave. E.
+gers_id: dd7bc128-c103-44b1-9cd9-aa361f274178
+status: finished
+publishable: true
+held_reason: null
+lon: -114.3113291
+lat: 48.1975937
+eave_height_m: 9.0
+total_height_m: 5.88
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000895.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000895.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000895
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 2
+  confidence: high
+  provisional: false
+  footprint_mismatch: 'MAJOR: footprint 43m long with stepped south lobe merging east/south neighbours.
+    West front edge 15.3m is true facade (photo proportion); sculpted 15.3x28m rectangle east from west
+    front, merged remainder excluded. Depth inferred, flagged in gaps.'
+  gaps_count: 4
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/94000895.py
+model_file: models/montana/flathead/models-by-gers/dd7bc128-c103-44b1-9cd9-aa361f274178.gltf
+index: models/montana/flathead/index.yaml
+---
+
+# 94000895 — Kalispell--American Laundry
+
+121 First Ave. E., Kalispell, Flathead County, Montana.
+
+Status **finished**. GERS `dd7bc128-c103-44b1-9cd9-aa361f274178`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000895.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Evidence (from index.yaml)
+
+- The one-story orange brick commercial building has a stepped, parapeted roof with concrete and metal coping
+- red brick trim (primarily soldier rows in a belt above the awning and below the windows on the front elevation)
+- a metal awning supported by wooden brackets
+- terra cotta signboard above the front entrance
+- The multi-paned windows are fixed units with transoms and are arranged in groups of two and three
+- The original front double doors have been replaced with a single door with sidelights
+
+## Footprint mismatch
+
+MAJOR: footprint 43m long with stepped south lobe merging east/south neighbours. West front edge 15.3m is true facade (photo proportion); sculpted 15.3x28m rectangle east from west front, merged remainder excluded. Depth inferred, flagged in gaps.
+
+## Gaps
+
+- Depth 28m inferred from front/central/rear plan + side photo proportion; no dimension in text.
+- Parapet 4.9m/stepped 5.88m by door proportion; manifest 9.0m class-default rejected for one story.
+- North/south side window placement inferred; south painted wall from photo p.3.
+- Signboard blank (no lettering); 1927 rear addition removed per text, not modeled.
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

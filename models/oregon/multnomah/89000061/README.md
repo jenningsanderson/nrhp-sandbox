@@ -1,0 +1,55 @@
+---
+nrhp_ref: '89000061'
+nrhp_refs_all:
+- '89000061'
+name: Marshall--Wells Company Warehouse No. 2
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 1420 N.W. Lovejoy St.
+gers_id: 07f82018-80ea-4008-afd5-d76e0780fdd7
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6859324
+lat: 45.5296708
+eave_height_m: 22.6
+total_height_m: 24.0
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000061.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000061.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000061
+  review: pipeline/manual-review/89000061-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review
+    pass; depth limit prevented child reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/89000061.py
+model_file: models/oregon/multnomah/models-by-gers/07f82018-80ea-4008-afd5-d76e0780fdd7.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 89000061 — Marshall--Wells Company Warehouse No. 2
+
+1420 N.W. Lovejoy St., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `07f82018-80ea-4008-afd5-d76e0780fdd7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000061.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

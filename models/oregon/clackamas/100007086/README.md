@@ -1,0 +1,136 @@
+---
+nrhp_ref: '100007086'
+nrhp_refs_all:
+- '100007086'
+name: Historic City Hall
+state: oregon
+county: Clackamas
+county_slug: clackamas
+city: West Linn
+address: 22825 Willamette Dr.
+gers_id: 7d783f88-5bb9-4d42-8259-eb85e91f03b1
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6109132
+lat: 45.360048
+eave_height_m: 8.6
+total_height_m: 9.5
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007086.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007086.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007086
+  review: pipeline/manual-review/100007086-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/100007086.py
+model_file: models/oregon/clackamas/models-by-gers/7d783f88-5bb9-4d42-8259-eb85e91f03b1.gltf
+index: models/oregon/clackamas/index.yaml
+---
+
+# 100007086 — Historic City Hall
+
+22825 Willamette Dr., West Linn, Clackamas County, Oregon.
+
+Status **finished**. GERS `7d783f88-5bb9-4d42-8259-eb85e91f03b1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007086.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- F
+- r
+- o
+- n
+- t
+-  
+- e
+- d
+- g
+- e
+-  
+- a
+- s
+- s
+- i
+- g
+- n
+- m
+- e
+- n
+- t
+-  
+- f
+- r
+- o
+- m
+-  
+- r
+- o
+- t
+- a
+- t
+- e
+- d
+-  
+- f
+- o
+- o
+- t
+- p
+- r
+- i
+- n
+- t
+-  
+- a
+- p
+- p
+- r
+- o
+- x
+- ;
+-  
+- r
+- e
+- a
+- r
+-  
+- a
+- d
+- d
+- i
+- t
+- i
+- o
+- n
+-  
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+-  
+- a
+- p
+- p
+- r
+- o
+- x
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

@@ -1,0 +1,54 @@
+---
+nrhp_ref: '83002174'
+nrhp_refs_all:
+- '83002174'
+name: Mizpah Presbytarian Church of East Portland
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 2456 SE Tamarack Ave.
+gers_id: 5d26378d-5039-411b-899a-735a32ebb5c4
+status: finished
+publishable: true
+held_reason: null
+lon: -122.646732
+lat: 45.5052659
+eave_height_m: 7.1
+total_height_m: 13.85
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002174.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002174.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002174
+  review: pipeline/manual-review/83002174-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/83002174.py
+model_file: models/oregon/multnomah/models-by-gers/5d26378d-5039-411b-899a-735a32ebb5c4.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 83002174 — Mizpah Presbytarian Church of East Portland
+
+2456 SE Tamarack Ave., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `5d26378d-5039-411b-899a-735a32ebb5c4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002174.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Overture heightM 11.4 vs text tower 44ft=13.4m adopted for tower; nave ridge estimated
+- Trefoil tracery/kingpost trusses simplified to trim gables+arched stained panels; footprint E addition slab approximated over E end
+
+## Judge / review summary
+
+Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)

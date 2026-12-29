@@ -1,0 +1,55 @@
+---
+nrhp_ref: '96000620'
+nrhp_refs_all:
+- '96000620'
+name: Lueddemann, Max and Ollie, House
+state: oregon
+county: Jefferson
+county_slug: jefferson
+city: Madras
+address: 96 SE 9th St.
+gers_id: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
+status: finished
+publishable: true
+held_reason: null
+lon: -121.125743
+lat: 44.634866
+eave_height_m: 3.4
+total_height_m: 5.8
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000620.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000620.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000620
+  review: pipeline/manual-review/96000620-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review
+    pass; depth limit prevented child reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/96000620.py
+model_file: models/oregon/jefferson/models-by-gers/7b071e48-1bf1-46bd-a609-622b55c2b7f9.gltf
+index: models/oregon/jefferson/index.yaml
+---
+
+# 96000620 — Lueddemann, Max and Ollie, House
+
+96 SE 9th St., Madras, Jefferson County, Oregon.
+
+Status **finished**. GERS `7b071e48-1bf1-46bd-a609-622b55c2b7f9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000620.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

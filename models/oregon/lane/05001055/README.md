@@ -1,0 +1,55 @@
+---
+nrhp_ref: '05001055'
+nrhp_refs_all:
+- '05001055'
+name: McCracken Brothers Motor Freight Building
+state: oregon
+county: Lane
+county_slug: lane
+city: Eugene
+address: 375 W. 4th St.
+gers_id: 3afbfc81-1104-4b68-87eb-5e8faec1ea79
+status: finished
+publishable: true
+held_reason: null
+lon: -123.0983436
+lat: 44.055831
+eave_height_m: 6.4
+total_height_m: 7.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001055.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001055.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001055
+  review: pipeline/manual-review/05001055-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review
+    pass; depth limit prevented child reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/05001055.py
+model_file: models/oregon/lane/models-by-gers/3afbfc81-1104-4b68-87eb-5e8faec1ea79.gltf
+index: models/oregon/lane/index.yaml
+---
+
+# 05001055 — McCracken Brothers Motor Freight Building
+
+375 W. 4th St., Eugene, Lane County, Oregon.
+
+Status **finished**. GERS `3afbfc81-1104-4b68-87eb-5e8faec1ea79`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001055.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

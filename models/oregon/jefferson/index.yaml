@@ -1,0 +1,963 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Jefferson
+countySlug: jefferson
+counts:
+  entries: 5
+  finished: 4
+  held: 1
+  queued: 0
+  publishableRefs: 4
+models:
+  7807dea0-4495-45ab-9bb9-b34cf5931eef:
+    gersId: 7807dea0-4495-45ab-9bb9-b34cf5931eef
+    nrhpRefs:
+    - '03000070'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 319m2 19x16.7m rectangle vs nomination 34x56.5ft (10.4x17.2m,179m2); ~1.8x oversize width, needs
+      rematch
+    heldRefs:
+    - '03000070'
+    staleHeldReason: null
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    modelFile: models-by-gers/7807dea0-4495-45ab-9bb9-b34cf5931eef.gltf
+    modelPath: models/oregon/jefferson/models-by-gers/7807dea0-4495-45ab-9bb9-b34cf5931eef.gltf
+    bytes: 62769
+    sha256: ad5ea3c4b51a660ebbae9370ff99030068f6e41a0318599126d569c38ef228d4
+    web: []
+    metadata:
+      gersId: 7807dea0-4495-45ab-9bb9-b34cf5931eef
+      nrhp:
+        ref: '03000070'
+        point:
+        - -121.65414553799997
+        - 44.44973959400005
+        polygon: null
+        name: Camp Sherman Community Hall
+        resourceType: building
+        address: 13025 SW Camp Sherman Rd.
+        city: Camp Sherman
+        county: Jefferson
+        state: OREGON
+        certDate: 2003-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '03000070'
+        name: Camp Sherman Community Hall
+        nrhpRef: '03000070'
+        buildingId: 7807dea0-4495-45ab-9bb9-b34cf5931eef
+        eaveHeightM: 3.6
+        totalHeightM: 5.8
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Camp Sherman
+        county: Jefferson
+        address: 13025 SW Camp Sherman Rd.
+        confidence: medium
+        provisional: false
+        lon: -121.6542503
+        lat: 44.4498018
+        heightSource: overture-height
+        path: models/oregon/by-gers/7807dea0-4495-45ab-9bb9-b34cf5931eef/model.gltf
+        bytes: 62769
+        triangles: 398
+        nrhpRefs:
+        - '03000070'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/03000070.py
+          review: pipeline/manual-review/03000070-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 7807dea0-4495-45ab-9bb9-b34cf5931eef
+        nrhpRef: '03000070'
+        matchScore: 55.0
+        runnerUpScore: 0.0
+        evidence:
+        - 'Sec7: 1949 Craftsman/Western Stick 1.5st 34x56.5ft low-pitch gable, dark-brown stained wood shingle siding, green
+          standing-seam metal roof (orig shake), small W front porch double doors, large divided-light windows, tuff-stone
+          chimney N side; photos dark hall in pines, W entry'
+        - Queue footprint 319m2 height 4.85791540145874 floors None score 55.0 front azimuth 270 (nomination/photo)
+        sources:
+        - Microsoft ML Buildings
+        osmRecordIds: []
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/03000070
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000070.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000070.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000070.pdf
+          cache: conflation/oregon/cache/03000070-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000070.pdf
+          cache: conflation/oregon/cache/03000070-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/03000070
+        gaps:
+        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
+        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/03000070-render1.png
+        - pipeline/manual-review/03000070-render2.png
+        - pipeline/manual-review/03000070-render3.png
+        footprintMismatch: footprint-oversize
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
+            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
+            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: fan roof read as hip and W porch invisible; true low gable overlay, small covered entry porch with double
+            doors, tuff chimney emphasized; held confirmed; length-weighted front-edge selection (tiny segments skipped) and
+            render3 principal-front azimuth (render2 generally showed rear/side)
+          verdict: held
+          render: pipeline/manual-review/03000070-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/03000070.py
+        review: pipeline/manual-review/03000070-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/03000070-render1.png
+        - pipeline/manual-review/03000070-render2.png
+        - pipeline/manual-review/03000070-render3.png
+        eaveHeightM: 3.6
+        totalHeightM: 5.8
+        bytes: 62769
+        triangles: 398
+        held: true
+        heldReason: Footprint 319m2 19x16.7m rectangle vs nomination 34x56.5ft (10.4x17.2m,179m2); ~1.8x oversize width, needs
+          rematch
+        footprintMismatch: footprint-oversize
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000070.pdf
+          cache: conflation/oregon/cache/03000070-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000070.pdf
+          cache: conflation/oregon/cache/03000070-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/03000070
+        evidence:
+        - 'Sec7: 1949 Craftsman/Western Stick 1.5st 34x56.5ft low-pitch gable, dark-brown stained wood shingle siding, green
+          standing-seam metal roof (orig shake), small W front porch double doors, large divided-light windows, tuff-stone
+          chimney N side; photos dark hall in pines, W entry'
+        - Queue footprint 319m2 height 4.85791540145874 floors None score 55.0 front azimuth 270 (nomination/photo)
+        gaps:
+        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
+        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute/embedded labelled), render-vs-photo
+          iteration x3 incl. separate independent review; Overture footprint/GERS roots it; no generic generator, no photo
+          textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
+            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
+            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: fan roof read as hip and W porch invisible; true low gable overlay, small covered entry porch with double
+            doors, tuff chimney emphasized; held confirmed; length-weighted front-edge selection (tiny segments skipped) and
+            render3 principal-front azimuth (render2 generally showed rear/side)
+          verdict: held
+          render: pipeline/manual-review/03000070-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '03000070'
+      held: true
+      heldReason: Footprint 319m2 19x16.7m rectangle vs nomination 34x56.5ft (10.4x17.2m,179m2); ~1.8x oversize width, needs
+        rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub; substitute
+          photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3 principal front
+          elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+        finding: fan roof read as hip and W porch invisible; true low gable overlay, small covered entry porch with double
+          doors, tuff chimney emphasized; held confirmed; length-weighted front-edge selection (tiny segments skipped) and
+          render3 principal-front azimuth (render2 generally showed rear/side)
+        verdict: held
+        render: pipeline/manual-review/03000070-render3.png
+        iterations: 3
+  7b071e48-1bf1-46bd-a609-622b55c2b7f9:
+    gersId: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
+    nrhpRefs:
+    - '96000620'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    modelFile: models-by-gers/7b071e48-1bf1-46bd-a609-622b55c2b7f9.gltf
+    modelPath: models/oregon/jefferson/models-by-gers/7b071e48-1bf1-46bd-a609-622b55c2b7f9.gltf
+    bytes: 51705
+    sha256: 0dfec80f76bc8836987ccc89c8656c4aca1677db1503643e1704b153bd47a945
+    web:
+    - ref: '96000620'
+      name: Lueddemann, Max and Ollie, House
+      city: Madras
+      county: Jefferson
+      address: 96 SE 9th St.
+      lon: -121.125743
+      lat: 44.634866
+      gers: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
+      confidence: high
+      provisional: false
+      bytes: 51705
+      path: models/oregon/jefferson/models-by-gers/7b071e48-1bf1-46bd-a609-622b55c2b7f9.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000620.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000620.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000620
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      independentReview: false
+      independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+    metadata:
+      gersId: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
+      nrhp:
+        ref: '96000620'
+        point:
+        - -121.12575816499998
+        - 44.63485514800004
+        polygon: null
+        name: Lueddemann, Max and Ollie, House
+        resourceType: building
+        address: 96 SE 9th St.
+        city: Madras
+        county: Jefferson
+        state: OREGON
+        certDate: 1996-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96000620'
+        name: Lueddemann, Max and Ollie, House
+        nrhpRef: '96000620'
+        buildingId: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
+        eaveHeightM: 3.4
+        totalHeightM: 5.8
+        heightNote: Overture height adopted/checked vs nomination stories; see evidence
+        city: Madras
+        county: Jefferson
+        address: 96 SE 9th St.
+        confidence: high
+        provisional: false
+        lon: -121.125743
+        lat: 44.634866
+        heightSource: overture-height
+        path: models/oregon/by-gers/7b071e48-1bf1-46bd-a609-622b55c2b7f9/model.gltf
+        bytes: 51705
+        triangles: 316
+        nrhpRefs:
+        - '96000620'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96000620.py
+          review: pipeline/manual-review/96000620-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
+        nrhpRef: '96000620'
+        matchScore: 100.0
+        runnerUpScore: 50.7
+        evidence:
+        - Nomination+photos Craftsman bungalow stucco gable hip porch east 3 bay south gable chimneys brackets
+        - Queue footprint 171m2 height 4.552097797393799 floors None score 100.0 front edge 3
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w791623035@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96000620
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000620.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000620.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000620.pdf
+          cache: conflation/oregon/cache/96000620-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000620.pdf
+          cache: conflation/oregon/cache/96000620-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/96000620
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 2
+        renders:
+        - pipeline/manual-review/96000620-render1.png
+        - pipeline/manual-review/96000620-render2.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/96000620.py
+        review: pipeline/manual-review/96000620-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/96000620-render1.png
+        - pipeline/manual-review/96000620-render2.png
+        - pipeline/manual-review/96000620-render3.png
+        eaveHeightM: 3.4
+        totalHeightM: 5.8
+        bytes: 51705
+        triangles: 316
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000620.pdf
+          cache: conflation/oregon/cache/96000620-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000620.pdf
+          cache: conflation/oregon/cache/96000620-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/96000620
+        evidence:
+        - Nomination+photos Craftsman bungalow stucco gable hip porch east 3 bay south gable chimneys brackets
+        - Queue footprint 171m2 height 4.552097797393799 floors None score 100.0 front edge 3
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+      nrhpRefs:
+      - '96000620'
+      held: false
+      heldReason: null
+  845b3c4d-ca69-4c32-b281-7c1027eee106:
+    gersId: 845b3c4d-ca69-4c32-b281-7c1027eee106
+    nrhpRefs:
+    - '15000614'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    modelFile: models-by-gers/845b3c4d-ca69-4c32-b281-7c1027eee106.gltf
+    modelPath: models/oregon/jefferson/models-by-gers/845b3c4d-ca69-4c32-b281-7c1027eee106.gltf
+    bytes: 180158
+    sha256: 4c8bb85af0b3c55340f86677ac7fef8ed7857c55c4ea49d55858055757571350
+    web:
+    - ref: '15000614'
+      name: Jefferson County Courthouse
+      city: Madras
+      county: Jefferson
+      address: 34 SE. D St.
+      lon: -121.1288718
+      lat: 44.6337708
+      gers: 845b3c4d-ca69-4c32-b281-7c1027eee106
+      confidence: high
+      provisional: false
+      bytes: 180158
+      path: models/oregon/jefferson/models-by-gers/845b3c4d-ca69-4c32-b281-7c1027eee106.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Jailhouse omitted (outside footprint, labelled); sign lettering not modeled; diamond glazing simplified to transom
+        panels
+      - Height estimated from 2 stories+raised basement+parapet in photos; Overture 6.65m contradicted
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000614.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000614.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000614
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      independentReview: true
+    metadata:
+      gersId: 845b3c4d-ca69-4c32-b281-7c1027eee106
+      nrhp:
+        ref: '15000614'
+        point:
+        - -121.12884899999995
+        - 44.63385100000005
+        polygon: null
+        name: Jefferson County Courthouse
+        resourceType: building
+        address: 34 SE. D St.
+        city: Madras
+        county: Jefferson
+        state: OREGON
+        certDate: 2015-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '15000614'
+        name: Jefferson County Courthouse
+        nrhpRef: '15000614'
+        buildingId: 845b3c4d-ca69-4c32-b281-7c1027eee106
+        eaveHeightM: 8.85
+        totalHeightM: 9.75
+        heightNote: 2 stories + raised basement + stepped parapet from text/photos ~9.75m; Overture heightM 6.65 rejected
+          as underestimate
+        city: Madras
+        county: Jefferson
+        address: 34 SE. D St.
+        confidence: high
+        provisional: false
+        lon: -121.1288718
+        lat: 44.6337708
+        heightSource: overture-height
+        path: models/oregon/by-gers/845b3c4d-ca69-4c32-b281-7c1027eee106/model.gltf
+        bytes: 180158
+        triangles: 1196
+        nrhpRefs:
+        - '15000614'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/15000614.py
+          review: pipeline/manual-review/15000614-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 845b3c4d-ca69-4c32-b281-7c1027eee106
+        nrhpRef: '15000614'
+        matchScore: 100.0
+        runnerUpScore: 62.9
+        evidence:
+        - 'Text: 1917 Classical Revival 2-story red brick 42x62ft, raised concrete basement, quoins, dentil cornice, stepped
+          parapet+sign panels, recessed arched entry, paired sash/diamond transoms/tripartite center, N vault addition'
+        - 'Embedded Text-PDF color photos viewed: red brick/red coping, S paired windows, side sash rhythm, rear concrete
+          vault w/ red shed roof; Photos PDF not digitized, SHPO substitute labelled'
+        - 'Complex flagged: contributing 1918 jailhouse separate 40ft N, outside footprint - courthouse only modelled'
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w438300860@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/15000614
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000614.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000614.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000614.pdf
+          cache: conflation/oregon/cache/15000614-Text.pdf
+          note: Section 7 read; embedded color photos pp.31-36 viewed
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000614.pdf
+          cache: conflation/oregon/cache/15000614-Photos.pdf
+          note: 'NOT digitized: 1-page placeholder; not photo-reviewed from this file'
+        - kind: substitute
+          url: https://heritagedata.prd.state.or.us/historic/index.cfm?do=v.dsp_printRecord&resultDisplay=37974
+          note: Oregon SHPO historic site record (labelled substitute)
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/15000614
+        gaps:
+        - Jailhouse omitted (outside footprint, labelled); sign lettering not modeled; diamond glazing simplified to transom
+          panels
+        - Height estimated from 2 stories+raised basement+parapet in photos; Overture 6.65m contradicted
+        iterations: 3
+        renders:
+        - pipeline/manual-review/15000614-render1.png
+        - pipeline/manual-review/15000614-render2.png
+        - pipeline/manual-review/15000614-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        queueScore: 100.0
+        confidence: high
+        independentReview: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/15000614.py
+        review: pipeline/manual-review/15000614-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/15000614-render1.png
+        - pipeline/manual-review/15000614-render2.png
+        - pipeline/manual-review/15000614-render3.png
+        eaveHeightM: 8.85
+        totalHeightM: 9.75
+        bytes: 180158
+        triangles: 1196
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000614.pdf
+          cache: conflation/oregon/cache/15000614-Text.pdf
+          note: Section 7 read; embedded color photos pp.31-36 viewed
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000614.pdf
+          cache: conflation/oregon/cache/15000614-Photos.pdf
+          note: 'NOT digitized: 1-page placeholder; not photo-reviewed from this file'
+        - kind: substitute
+          url: https://heritagedata.prd.state.or.us/historic/index.cfm?do=v.dsp_printRecord&resultDisplay=37974
+          note: Oregon SHPO historic site record (labelled substitute)
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/15000614
+        evidence:
+        - 'Text: 1917 Classical Revival 2-story red brick 42x62ft, raised concrete basement, quoins, dentil cornice, stepped
+          parapet+sign panels, recessed arched entry, paired sash/diamond transoms/tripartite center, N vault addition'
+        - 'Embedded Text-PDF color photos viewed: red brick/red coping, S paired windows, side sash rhythm, rear concrete
+          vault w/ red shed roof; Photos PDF not digitized, SHPO substitute labelled'
+        - 'Complex flagged: contributing 1918 jailhouse separate 40ft N, outside footprint - courthouse only modelled'
+        gaps:
+        - Jailhouse omitted (outside footprint, labelled); sign lettering not modeled; diamond glazing simplified to transom
+          panels
+        - Height estimated from 2 stories+raised basement+parapet in photos; Overture 6.65m contradicted
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        independentReview: true
+      nrhpRefs:
+      - '15000614'
+      held: false
+      heldReason: null
+      independentReview: true
+  a918b34b-761e-4a80-9cdd-1496a5815291:
+    gersId: a918b34b-761e-4a80-9cdd-1496a5815291
+    nrhpRefs:
+    - '86000285'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    modelFile: models-by-gers/a918b34b-761e-4a80-9cdd-1496a5815291.gltf
+    modelPath: models/oregon/jefferson/models-by-gers/a918b34b-761e-4a80-9cdd-1496a5815291.gltf
+    bytes: 88033
+    sha256: 01bd297c211774bc1b70f18c5d4144426bb5af1c03b43b6c86ad82f0decdf527
+    web:
+    - ref: '86000285'
+      name: Oregon Trunk Passenger and Freight Station
+      city: Metolius
+      county: Jefferson
+      address: Washington St. at the foot of Sixth St.
+      lon: -121.1788002
+      lat: 44.5874173
+      gers: a918b34b-761e-4a80-9cdd-1496a5815291
+      confidence: medium
+      provisional: false
+      bytes: 88033
+      path: models/oregon/jefferson/models-by-gers/a918b34b-761e-4a80-9cdd-1496a5815291.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+        rhythm inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000285.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000285.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000285
+      matchEvidence:
+      - NRHP point inside footprint
+      independentReview: true
+    metadata:
+      gersId: a918b34b-761e-4a80-9cdd-1496a5815291
+      nrhp:
+        ref: '86000285'
+        point:
+        - -121.17868071699996
+        - 44.58745771100007
+        polygon: null
+        name: Oregon Trunk Passenger and Freight Station
+        resourceType: building
+        address: Washington St. at the foot of Sixth St.
+        city: Metolius
+        county: Jefferson
+        state: OREGON
+        certDate: 1986-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '86000285'
+        name: Oregon Trunk Passenger and Freight Station
+        nrhpRef: '86000285'
+        buildingId: a918b34b-761e-4a80-9cdd-1496a5815291
+        eaveHeightM: 4.6
+        totalHeightM: 9.2
+        heightNote: Eave/total from nomination stories/form checked vs Overture height; see evidence
+        city: Metolius
+        county: Jefferson
+        address: Washington St. at the foot of Sixth St.
+        confidence: medium
+        provisional: false
+        lon: -121.1788002
+        lat: 44.5874173
+        heightSource: area-default
+        path: models/oregon/by-gers/a918b34b-761e-4a80-9cdd-1496a5815291/model.gltf
+        bytes: 88033
+        triangles: 562
+        nrhpRefs:
+        - '86000285'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/86000285.py
+          review: pipeline/manual-review/86000285-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: a918b34b-761e-4a80-9cdd-1496a5815291
+        nrhpRef: '86000285'
+        matchScore: 55.0
+        runnerUpScore: 22.4
+        evidence:
+        - 1st wood frame 30x115ft shiplap+vertical base,shingle hipped roof broad eaves,2 brick chimneys,sliding freight doors
+          S,4/4 windows,shallow telegraph bay W,photo long elevations
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w774719084@1
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/86000285
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000285.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000285.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000285.pdf
+          cache: conflation/oregon/cache/86000285-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000285.pdf
+          cache: conflation/oregon/cache/86000285-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86000285
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86000285-render1.png
+        - pipeline/manual-review/86000285-render2.png
+        - pipeline/manual-review/86000285-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          fix: hip roof steepened (EAVE 4.2->4.6, TOTAL 7.6->9.2) and non-historic porch canopy removed; string-course band
+            added
+          demoted: false
+          promoted: false
+          render3: pipeline/manual-review/86000285-render3.png
+          reviewer: separate agent (did not sculpt)
+          section7ReRead: true
+          photoViewed: true
+          substituteViewed: false
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/86000285.py
+        review: pipeline/manual-review/86000285-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/86000285-render1.png
+        - pipeline/manual-review/86000285-render2.png
+        - pipeline/manual-review/86000285-render3.png
+        eaveHeightM: 4.6
+        totalHeightM: 9.2
+        bytes: 88033
+        triangles: 562
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000285.pdf
+          cache: conflation/oregon/cache/86000285-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000285.pdf
+          cache: conflation/oregon/cache/86000285-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/86000285
+        evidence:
+        - 1st wood frame 30x115ft shiplap+vertical base,shingle hipped roof broad eaves,2 brick chimneys,sliding freight doors
+          S,4/4 windows,shallow telegraph bay W,photo long elevations
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent review); Overture footprint/GERS roots it; no generic
+          generator, no photo textures
+        independentReview:
+          fix: hip roof steepened (EAVE 4.2->4.6, TOTAL 7.6->9.2) and non-historic porch canopy removed; string-course band
+            added
+          demoted: false
+          promoted: false
+          render3: pipeline/manual-review/86000285-render3.png
+          reviewer: separate agent (did not sculpt)
+          section7ReRead: true
+          photoViewed: true
+          substituteViewed: false
+      nrhpRefs:
+      - '86000285'
+      held: false
+      heldReason: null
+      independentReview:
+        fix: hip roof steepened (EAVE 4.2->4.6, TOTAL 7.6->9.2) and non-historic porch canopy removed; string-course band
+          added
+        demoted: false
+        promoted: false
+        render3: pipeline/manual-review/86000285-render3.png
+        reviewer: separate agent (did not sculpt)
+        section7ReRead: true
+        photoViewed: true
+        substituteViewed: false
+      iterations: 3
+  b15a412c-40e2-4be5-803a-8dd8aef805bb:
+    gersId: b15a412c-40e2-4be5-803a-8dd8aef805bb
+    nrhpRefs:
+    - '15000331'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    modelFile: models-by-gers/b15a412c-40e2-4be5-803a-8dd8aef805bb.gltf
+    modelPath: models/oregon/jefferson/models-by-gers/b15a412c-40e2-4be5-803a-8dd8aef805bb.gltf
+    bytes: 87039
+    sha256: a35a6cd5b4112e755057fd01c14ef314d4c3a4e2cf16ae946241da7284717f83
+    web:
+    - ref: '15000331'
+      name: Madras Army Air Field North Hanger
+      city: Madras
+      county: Jefferson
+      address: 2028 NW. Berg Dr.
+      lon: -121.1492744
+      lat: 44.6657381
+      gers: b15a412c-40e2-4be5-803a-8dd8aef805bb
+      confidence: medium
+      provisional: false
+      bytes: 87039
+      path: models/oregon/jefferson/models-by-gers/b15a412c-40e2-4be5-803a-8dd8aef805bb.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000331.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000331.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000331
+      matchEvidence:
+      - NRHP point inside footprint
+    metadata:
+      gersId: b15a412c-40e2-4be5-803a-8dd8aef805bb
+      nrhp:
+        ref: '15000331'
+        point:
+        - -121.14923399999998
+        - 44.665733000000046
+        polygon: null
+        name: Madras Army Air Field North Hanger
+        resourceType: building
+        address: 2028 NW. Berg Dr.
+        city: Madras
+        county: Jefferson
+        state: OREGON
+        certDate: 2015-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '15000331'
+        name: Madras Army Air Field North Hanger
+        nrhpRef: '15000331'
+        buildingId: b15a412c-40e2-4be5-803a-8dd8aef805bb
+        eaveHeightM: 6.4
+        totalHeightM: 10.8
+        heightNote: Eave/total from nomination stories/dimensions + photos, checked vs Overture height None; see evidence
+        city: Madras
+        county: Jefferson
+        address: 2028 NW. Berg Dr.
+        confidence: medium
+        provisional: false
+        lon: -121.1492744
+        lat: 44.6657381
+        heightSource: class-default
+        path: models/oregon/by-gers/b15a412c-40e2-4be5-803a-8dd8aef805bb/model.gltf
+        bytes: 87039
+        triangles: 578
+        nrhpRefs:
+        - '15000331'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/15000331.py
+          review: pipeline/manual-review/15000331-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b15a412c-40e2-4be5-803a-8dd8aef805bb
+        nrhpRef: '15000331'
+        matchScore: 55.0
+        runnerUpScore: 45.0
+        evidence:
+        - 'Sec7+embedded photos: 1943 B-17 hangar wood frame asbestos siding, bowstring arched standing-seam roof, west two
+          sets five telescoping glazed doors corner pier pockets, N/S vertical window bands, rear projection; photos pale
+          arched hangar glazed west doors'
+        - Queue footprint 1246m2 GERS b15a412c-40e2-4be5-803a-8dd8aef805bb front az 270deg
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w668291925@3
+        heightSource: class-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
+          it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/15000331
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000331.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000331.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000331.pdf
+          cache: conflation/oregon/cache/15000331-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000331.pdf
+          cache: conflation/oregon/cache/15000331-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/15000331
+        gaps:
+        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
+        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
+        - Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed
+        iterations: 3
+        renders:
+        - pipeline/manual-review/15000331-render1.png
+        - pipeline/manual-review/15000331-render2.png
+        - pipeline/manual-review/15000331-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 24)
+          reviewerSession: 1f668b62-ca1a-471b-bacd-fc69712a9683
+          sculptorSession: unknown/not in handoff
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded-photo exterior pages located in Text
+            PDF where separate Photos PDF absent/stub; substitute SHPO nomination for 100011838) and render2, fixed largest
+            discrepancy in the bespoke script, regenerated, rendered render3. No procedural/generator model, no photo textures.
+          finding: chimney on bowstring hangar not evidenced; removed, added corner door-pocket piers + telescoping-door mullions
+            on west glazed front (photo)
+          verdict: publishable
+          render: pipeline/manual-review/15000331-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/15000331.py
+        review: pipeline/manual-review/15000331-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/15000331-render1.png
+        - pipeline/manual-review/15000331-render2.png
+        - pipeline/manual-review/15000331-render3.png
+        eaveHeightM: 6.4
+        totalHeightM: 10.8
+        bytes: 87039
+        triangles: 578
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000331.pdf
+          cache: conflation/oregon/cache/15000331-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000331.pdf
+          cache: conflation/oregon/cache/15000331-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/15000331
+        evidence:
+        - 'Sec7+embedded photos: 1943 B-17 hangar wood frame asbestos siding, bowstring arched standing-seam roof, west two
+          sets five telescoping glazed doors corner pier pockets, N/S vertical window bands, rear projection; photos pale
+          arched hangar glazed west doors'
+        - Queue footprint 1246m2 GERS b15a412c-40e2-4be5-803a-8dd8aef805bb front az 270deg
+        gaps:
+        - Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade
+        - Render iteration x3 in REVIEW (incl. independent review); fine ornament as bands/blocks, no photo textures
+        - Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. separate independent review); Overture footprint/GERS roots
+          it; no generic generator, no photo textures
+      nrhpRefs:
+      - '15000331'
+      held: false
+      heldReason: null

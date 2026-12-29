@@ -1,0 +1,55 @@
+---
+nrhp_ref: '96000661'
+nrhp_refs_all:
+- '96000661'
+name: Wurtz Homestead
+state: montana
+county: Flathead
+county_slug: flathead
+city: Polebridge
+address: N. Fork Rd., 2 mi. N of Ford, Flathead National Forest
+gers_id: b20d158f-c8fc-41eb-b346-81ab8009bea2
+status: finished
+publishable: true
+held_reason: null
+lon: -114.38943935174997
+lat: 48.89898608800004
+eave_height_m: 3.3
+total_height_m: 6.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000661.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000661.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000661
+  review: pipeline/manual-review/96000661-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: null
+  provisional: null
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/96000661.py
+model_file: models/montana/flathead/models-by-gers/b20d158f-c8fc-41eb-b346-81ab8009bea2.gltf
+index: models/montana/flathead/index.yaml
+---
+
+# 96000661 — Wurtz Homestead
+
+N. Fork Rd., 2 mi. N of Ford, Flathead National Forest, Polebridge, Flathead County, Montana.
+
+Status **finished**. GERS `b20d158f-c8fc-41eb-b346-81ab8009bea2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000661.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Square ML footprint vs rectangular house+porches; fit 2.5
+- 1917 cabin, root cellar, garage, sauna not modeled
+- Colours from B/W photos
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/96000661-REVIEW.md`._

@@ -1,0 +1,49 @@
+---
+nrhp_ref: '86000290'
+nrhp_refs_all:
+- '86000290'
+name: Clark-Norton House
+state: oregon
+county: Josephine
+county_slug: josephine
+city: Grants Pass
+address: 127 N.W. D St.
+gers_id: fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f
+status: finished
+publishable: true
+held_reason: null
+lon: -123.3265477
+lat: 42.4414903
+eave_height_m: 4.6
+total_height_m: 5.1
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000290.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000290.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000290
+  review: pipeline/manual-review/86000290-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 0
+  judge_summary: 'Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable'
+sculpt: sculpt.py
+source_script: pipeline/manual/86000290.py
+model_file: models/oregon/josephine/models-by-gers/fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f.gltf
+index: models/oregon/josephine/index.yaml
+---
+
+# 86000290 — Clark-Norton House
+
+127 N.W. D St., Grants Pass, Josephine County, Oregon.
+
+Status **finished**. GERS `fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000290.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Judge / review summary
+
+Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable

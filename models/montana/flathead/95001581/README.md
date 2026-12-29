@@ -1,0 +1,64 @@
+---
+nrhp_ref: '95001581'
+nrhp_refs_all:
+- '95001581'
+name: West Entrance Station
+state: montana
+county: Flathead
+county_slug: flathead
+city: West Glacier
+address: Going-to-the-Sun Rd., near West Glacier, Glacier NP
+gers_id: cf0ac32a-bfb8-47f8-9294-265bcb86f37d
+status: finished
+publishable: true
+held_reason: null
+lon: -113.987652
+lat: 48.5064094
+eave_height_m: 3.2
+total_height_m: 5.05
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001581.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001581.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001581
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 2
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 4
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/95001581.py
+model_file: models/montana/flathead/models-by-gers/cf0ac32a-bfb8-47f8-9294-265bcb86f37d.gltf
+index: models/montana/flathead/index.yaml
+---
+
+# 95001581 — West Entrance Station
+
+Going-to-the-Sun Rd., near West Glacier, Glacier NP, West Glacier, Flathead County, Montana.
+
+Status **finished**. GERS `cf0ac32a-bfb8-47f8-9294-265bcb86f37d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95001581.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Evidence (from index.yaml)
+
+- single-story wood-frame building largely faced with native, regular-coursed, weather-faced ashlar
+- The log-frame gable roof extends 16 feet to either side to shelter vehicle bays located on each end of the building
+- Pairs of large (13" diam.) log posts support these roof extensions
+- central stone-faced chimney and exposed purlin and rafter ends
+- The two additions are sided with board and batten
+- 'West Entrance' signs are located above both one-light windows within the central component
+
+## Gaps
+
+- Oval planting beds, flagpole and road island are landscape, excluded
+- Interior photos pp.7,9,11 viewed, not modeled
+- Sign boards modeled without lettering
+- Roof ridge height photo-estimated; eave 3.2m from manifest overture-floors
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

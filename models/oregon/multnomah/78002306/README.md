@@ -1,0 +1,54 @@
+---
+nrhp_ref: '78002306'
+nrhp_refs_all:
+- '78002306'
+name: Bank of California Building
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 330 SW 6th Ave.
+gers_id: ed50c5a2-11b2-4b6b-8f72-1b3bab8802d5
+status: finished
+publishable: true
+held_reason: null
+lon: -122.677197
+lat: 45.5212185
+eave_height_m: 13.15
+total_height_m: 15.7
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002306.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002306.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002306
+  review: pipeline/manual-review/78002306-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/78002306.py
+model_file: models/oregon/multnomah/models-by-gers/ed50c5a2-11b2-4b6b-8f72-1b3bab8802d5.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 78002306 — Bank of California Building
+
+330 SW 6th Ave., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `ed50c5a2-11b2-4b6b-8f72-1b3bab8802d5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002306.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Render1: east blind panels bled through, brackets dotty, roof too red - blank party wall, larger brackets, muted/lowered tile hip. South arch count 3 from corner photo (text specifies west 5 only); east blind arches inferred from text party/blind-arch description
+- Overture heightM 20.8/floors2 inconsistent with text dimensions+photos - not adopted
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

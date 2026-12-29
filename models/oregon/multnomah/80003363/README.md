@@ -1,0 +1,118 @@
+---
+nrhp_ref: '80003363'
+nrhp_refs_all:
+- '80003363'
+name: Dekum, The
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 519 SW 3rd St.
+gers_id: 0c5dd042-4204-4cb8-9b90-e5106f7010c0
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6752704
+lat: 45.5194755
+eave_height_m: 36.5
+total_height_m: 38.3
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003363.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003363.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003363
+  review: pipeline/manual-review/80003363-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/80003363.py
+model_file: models/oregon/multnomah/models-by-gers/0c5dd042-4204-4cb8-9b90-e5106f7010c0.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 80003363 — Dekum, The
+
+519 SW 3rd St., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `0c5dd042-4204-4cb8-9b90-e5106f7010c0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003363.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- L
+- i
+- g
+- h
+- t
+-  
+- w
+- e
+- l
+- l
+- /
+- s
+- k
+- y
+- l
+- i
+- g
+- h
+- t
+-  
+- i
+- n
+- t
+- e
+- r
+- i
+- o
+- r
+-  
+- n
+- o
+- t
+-  
+- m
+- o
+- d
+- e
+- l
+- l
+- e
+- d
+- ;
+-  
+- b
+- a
+- y
+-  
+- c
+- o
+- u
+- n
+- t
+-  
+- f
+- r
+- o
+- m
+-  
+- p
+- h
+- o
+- t
+- o
+- s
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

@@ -1,0 +1,49 @@
+---
+nrhp_ref: '98001338'
+nrhp_refs_all:
+- '98001338'
+name: Scherlie, Anna, Homestead Shack
+state: montana
+county: Blaine
+county_slug: blaine
+city: Turner
+address: MT 241, S. of the Canadian border
+gers_id: bc78a238-abf5-44d0-9988-7381b303d4cd
+status: finished
+publishable: true
+held_reason: null
+lon: -108.39111144699996
+lat: 48.85022240400008
+eave_height_m: 2.75
+total_height_m: 4.55
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001338.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001338.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001338
+  review: pipeline/manual-review/98001338-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: null
+  gaps_count: 0
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/98001338.py
+model_file: models/montana/blaine/models-by-gers/bc78a238-abf5-44d0-9988-7381b303d4cd.gltf
+index: models/montana/blaine/index.yaml
+---
+
+# 98001338 — Scherlie, Anna, Homestead Shack
+
+MT 241, S. of the Canadian border, Turner, Blaine County, Montana.
+
+Status **finished**. GERS `bc78a238-abf5-44d0-9988-7381b303d4cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98001338.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

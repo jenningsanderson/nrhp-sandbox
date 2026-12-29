@@ -1,0 +1,49 @@
+---
+nrhp_ref: '05000256'
+nrhp_refs_all:
+- '05000256'
+name: Three Valleys State Bank
+state: montana
+county: Gallatin
+county_slug: gallatin
+city: Three Forks
+address: 202 Main St.
+gers_id: cd74df4f-b1a5-4027-beff-220ea6376b55
+status: finished
+publishable: true
+held_reason: null
+lon: -111.55264657199996
+lat: 45.89297925500006
+eave_height_m: 7.1
+total_height_m: 8.3
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000256.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000256.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000256
+  review: pipeline/manual-review/05000256-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: null
+  gaps_count: 0
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/05000256.py
+model_file: models/montana/gallatin/models-by-gers/cd74df4f-b1a5-4027-beff-220ea6376b55.gltf
+index: models/montana/gallatin/index.yaml
+---
+
+# 05000256 — Three Valleys State Bank
+
+202 Main St., Three Forks, Gallatin County, Montana.
+
+Status **finished**. GERS `cd74df4f-b1a5-4027-beff-220ea6376b55`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000256.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

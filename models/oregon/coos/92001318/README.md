@@ -1,0 +1,55 @@
+---
+nrhp_ref: '92001318'
+nrhp_refs_all:
+- '92001318'
+name: Coquille City Hall
+state: oregon
+county: Coos
+county_slug: coos
+city: Coquille
+address: 99 E. Second St.
+gers_id: ef12cdef-6ffb-4541-a152-d506d81f684d
+status: finished
+publishable: true
+held_reason: null
+lon: -124.1882932
+lat: 43.1757087
+eave_height_m: 9.4
+total_height_m: 9.7
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001318.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001318.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001318
+  review: pipeline/manual-review/92001318-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/92001318.py
+model_file: models/oregon/coos/models-by-gers/ef12cdef-6ffb-4541-a152-d506d81f684d.gltf
+index: models/oregon/coos/index.yaml
+---
+
+# 92001318 — Coquille City Hall
+
+99 E. Second St., Coquille, Coos County, Oregon.
+
+Status **finished**. GERS `ef12cdef-6ffb-4541-a152-d506d81f684d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001318.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- City Hall lettering omitted
+- Render1->2 iteration in REVIEW.md
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

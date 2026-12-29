@@ -1,0 +1,220 @@
+{
+  "group": "B",
+  "county": "Lewis and Clark",
+  "state": "montana",
+  "overtureReleaseLatest": "2026-12-16.0",
+  "friction": "Cached candidates/footprints are from older extract (helena-procedural-buildings .cache-nrhp-match/overture-montana.json; OSM source version 2026-11-01, Microsoft ML 2026-08-11) and queue geometry, not latest 2026-12-16.0. manual_lib.footprint() cache path does not exist in restructured tree, so scripts embed ring coordinates. Index/manifest not edited per task.",
+  "results": [
+    {
+      "ref": "84002489",
+      "name": "Methodist-Episcopal Church of Marysville",
+      "decision": "matched-assumptive-reassigned",
+      "status": "publishable",
+      "score": 58,
+      "assumptive": true,
+      "queueCandidate": {
+        "gers": "c9da4429-ce98-4ccf-bc30-046e3856d753",
+        "distanceM": 21.4,
+        "verdict": "rejected: 7.6x4.3m/33m2 cabin west of Grand St, ~90m north of 3rd St, too small for nave+vestibule"
+      },
+      "gers": "8c0bdb19-1569-4511-9ba3-05b0feeb8fd4",
+      "evidence": [
+        "13.5x7.5m/101m2 footprint long axis ~E-W at SE corner Grand & 3rd",
+        "NRHP marker at Grand/3rd intersection",
+        "3rd St address fits, west entry faces Grand",
+        "size/orientation match Section 7 + photos"
+      ],
+      "iterations": 2,
+      "model": {
+        "file": "models/montana/lewis_and_clark/models-by-gers/8c0bdb19-1569-4511-9ba3-05b0feeb8fd4.gltf",
+        "bytes": 77633,
+        "sha256": "53a94add26b9bf3ada9402013472378f173400daae79119f6364d654551ba455"
+      },
+      "script": "pipeline/manual/84002489.py",
+      "review": "pipeline/manual-review/84002489-REVIEW.md",
+      "renders": [
+        "pipeline/manual-review/84002489-render1.png",
+        "pipeline/manual-review/84002489-render2.png"
+      ],
+      "gaps": [
+        "footprint identity inferred, needs field/satellite confirmation before index promotion",
+        "heights photo-estimated, no Overture height"
+      ],
+      "materials": {
+        "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002489.pdf",
+        "photos": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002489.pdf",
+        "asset": "https://npgallery.nps.gov/AssetDetail/NRIS/84002489",
+        "fetched": "2026-12-28 cache-miss sequential NPS fetch, Section 7 read, photos viewed"
+      }
+    },
+    {
+      "ref": "97001381",
+      "name": "Wolf Creek Hotel",
+      "decision": "matched-reassigned",
+      "status": "publishable",
+      "score": 82,
+      "assumptive": false,
+      "queueCandidate": {
+        "gers": "323a63aa-7c86-4b27-8a05-3145f194724f",
+        "distanceM": 14.3,
+        "verdict": "rejected as main block: narrow irregular 107m2 h3.15 east neighbour"
+      },
+      "gers": "0b214590-7535-441b-af40-70573b0a6e71",
+      "alsoModelledGers": "38a5c899-592a-404e-a93d-cf884d938257 (attached log house, same file)",
+      "evidence": [
+        "227m2 h5.98 main block, front south to Main St",
+        "300 Main St address point at SW corner",
+        "NRHP marker coordinate ~15m from centre",
+        "attached log house immediately west per Section 7/photos"
+      ],
+      "iterations": 2,
+      "model": {
+        "file": "models/montana/lewis_and_clark/models-by-gers/0b214590-7535-441b-af40-70573b0a6e71.gltf",
+        "bytes": 179134,
+        "sha256": "c4b6bf3239dafc76fb1acc220db61d20ee3d738b896845a60b5869f4cab25d26"
+      },
+      "script": "pipeline/manual/97001381.py",
+      "review": "pipeline/manual-review/97001381-REVIEW.md",
+      "renders": [
+        "pipeline/manual-review/97001381-render1.png",
+        "pipeline/manual-review/97001381-render2.png"
+      ],
+      "gaps": [
+        "ice house/shed outbuildings not modelled",
+        "east shed porch simplified",
+        "rear bay rhythm inferred"
+      ],
+      "materials": {
+        "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001381.pdf",
+        "photos": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001381.pdf",
+        "asset": "https://npgallery.nps.gov/AssetDetail/NRIS/97001381",
+        "fetched": "2026-12-28 cache-miss sequential NPS fetch, Section 7 read, photos viewed"
+      }
+    },
+    {
+      "ref": "83003993",
+      "name": "Gilman State Bank",
+      "decision": "unmatched-held",
+      "status": "held",
+      "score": 17.2,
+      "assumptive": false,
+      "queueCandidate": {
+        "gers": "dc11dee5-b24b-4780-8856-ec124fe0f20c",
+        "distanceM": 49.8,
+        "verdict": "rejected: 5.4x6.6m h1.64 ruin/shed"
+      },
+      "gers": null,
+      "evidence": [
+        "nomination 30x60ft corner Main & Center",
+        "6ad7c497 size-matches but ~490m south of Gilman Main Street",
+        "Waymarking GPS 47.513917,-112.360300 on OSM Gilman Main Street, no cached footprint within 198m",
+        "NRHP point ~490m south of Main St site"
+      ],
+      "iterations": 2,
+      "model": {
+        "file": "conflation/lewis-clark-test/held/83003993.gltf",
+        "bytes": 143796,
+        "sha256": "f497d3e74bbfed0dab5e6589016174b4e78806d5f53a125d438da348ea15dc92"
+      },
+      "script": "pipeline/manual/83003993.py",
+      "review": "pipeline/manual-review/83003993-REVIEW.md",
+      "renders": [
+        "pipeline/manual-review/83003993-render1.png",
+        "pipeline/manual-review/83003993-render2.png"
+      ],
+      "gaps": [
+        "no footprint to root in; needs latest-Overture/satellite check at Main St site, possible OSM addition",
+        "photo captions west vs Section 7 east for long facade",
+        "sign text as band only"
+      ],
+      "materials": {
+        "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003993.pdf",
+        "photos": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003993.pdf",
+        "asset": "https://npgallery.nps.gov/AssetDetail/NRIS/83003993",
+        "fetched": "2026-12-28 cache-miss sequential NPS fetch, Section 7 read, photos viewed"
+      }
+    },
+    {
+      "ref": "95000380",
+      "name": "Power, C. B., Bungalow",
+      "decision": "unmatched-held",
+      "status": "held",
+      "score": 20.0,
+      "assumptive": false,
+      "queueCandidate": {
+        "gers": "649cbaa2-6f7f-42a4-a835-ee4ab5008706",
+        "distanceM": 228.7,
+        "verdict": "rejected/unidentifiable: 67m2, one of only 2 footprints within 350m of circumscribed-polygon point, cannot distinguish main bungalow vs library/garage in 5-building complex"
+      },
+      "gers": null,
+      "evidence": [
+        "5 contributing buildings in complex",
+        "only 2 cached footprints within 350m",
+        "main house in photos larger than candidates"
+      ],
+      "iterations": 2,
+      "model": {
+        "file": "conflation/lewis-clark-test/held/95000380.gltf",
+        "bytes": 146610,
+        "sha256": "d06c88cb29a6826c71c08eade78e6c25d2a884c0cdeaf211ab52dff451cd0750"
+      },
+      "script": "pipeline/manual/95000380.py",
+      "review": "pipeline/manual-review/95000380-REVIEW.md",
+      "renders": [
+        "pipeline/manual-review/95000380-render1.png",
+        "pipeline/manual-review/95000380-render2.png"
+      ],
+      "gaps": [
+        "other 4 contributing buildings not modelled",
+        "plan/heights estimated, no dims in nomination",
+        "needs latest-Overture/satellite complex identification"
+      ],
+      "materials": {
+        "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000380.pdf",
+        "photos": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000380.pdf",
+        "asset": "https://npgallery.nps.gov/AssetDetail/NRIS/95000380",
+        "fetched": "2026-12-28 cache-miss sequential NPS fetch, Section 7 read, photos viewed"
+      }
+    },
+    {
+      "ref": "02001686",
+      "name": "Regan, Thomas P., Cabin",
+      "decision": "unmatched-held",
+      "status": "held",
+      "score": null,
+      "assumptive": false,
+      "queueCandidate": {
+        "gers": "57a78c2f-f2c4-42e0-90c3-209da71ff22b",
+        "distanceM": 2661.2,
+        "verdict": "rejected: 2.66km away"
+      },
+      "gers": null,
+      "evidence": [
+        "no cached Overture footprint within 350m",
+        "remote Walker Gulch/McDonald Pass forest cabin absent from ML/OSM extract"
+      ],
+      "iterations": 2,
+      "model": {
+        "file": "conflation/lewis-clark-test/held/02001686.gltf",
+        "bytes": 54924,
+        "sha256": "00b973b65db9f57f0cb7ee4ea6685d3b7ffdb871a242cf686ad46bcaaa41d48c"
+      },
+      "script": "pipeline/manual/02001686.py",
+      "review": "pipeline/manual-review/02001686-REVIEW.md",
+      "renders": [
+        "pipeline/manual-review/02001686-render1.png",
+        "pipeline/manual-review/02001686-render2.png"
+      ],
+      "gaps": [
+        "no footprint; dims estimated",
+        "needs OSM building addition / latest-Overture check"
+      ],
+      "materials": {
+        "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001686.pdf",
+        "photos": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001686.pdf",
+        "asset": "https://npgallery.nps.gov/AssetDetail/NRIS/02001686",
+        "fetched": "2026-12-28 cache-miss sequential NPS fetch, Section 7 read, photos viewed"
+      }
+    }
+  ]
+}

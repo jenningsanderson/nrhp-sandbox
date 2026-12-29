@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+# --- migrated layout: repo-root-relative paths (models/<state>/<county>/<ref>/sculpt.py) ---
+import sys as _sys
+from pathlib import Path as _Path
+_REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/sculpt_lib.py').exists())
+for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
+    if str(_p) not in _sys.path:
+        _sys.path.insert(0, str(_p))
+# 70000362 Canyon Creek Laboratory -- MANUAL bespoke, Tier C t3 WEST (recheck of thin screen).
+# Evidence: text thin ('brick structure school, converted to laboratory', 1894 school,
+# 1921-28 Parker lab) + photos: 1-story brick, raised stone basement, low hip roof wide
+# eaves, long rectangle ~2.7:1, 5 windows long side, door near end with steps.
+# Match f4973c5b (36m,309m2,28.6x10.6m=2.7:1, 82 Ricketts Rd at edge) reassigned over
+# 8a21c867 Hamilton Players/Playhouse (513m2,28x19,100 Ricketts) rejected theatre-scale.
+# Assumptive: no lab name/address point on footprint; proportions+nearest+Ricketts converge.
+import sys,math
+sys.path.insert(0, str(_REPO / 'pipeline/manual'))
+from _tierc_t3_builder import B,finish,ROOT
+from _big_horn_helpers import band,panels
+REF='70000362'; GERS='f4973c5b-cb7e-4753-aeac-a1a27dc37354'
+b=B(REF,wall=(0.58,0.36,0.28),roof=(0.38,0.34,0.30),trim=(0.85,0.80,0.72),accent=(0.50,0.32,0.25))
+b.colors['glass']=(0.20,0.26,0.30); b.colors['door']=(0.35,0.25,0.18); b.colors['stone']=(0.55,0.52,0.48)
+b.walls(3.9); band(b,0,0.95,'stone',0.08)   # raised stone basement
+b.gable_roof(3.9,6.3,hip=True); band(b,3.75,3.95,'trim',0.18)  # JUDGE r1 hip raised + eave fascia (render1 read flat)              # low hip, wide eaves in photo
+panels(b,1,6,1.6,3.1,w=0.95,door_at=5)      # long side windows + end door
+panels(b,3,5,1.6,3.1,w=0.95)
+panels(b,0,2,1.6,3.1,w=0.95); panels(b,2,2,1.6,3.1,w=0.95)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f'models/montana/ravalli/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=120)

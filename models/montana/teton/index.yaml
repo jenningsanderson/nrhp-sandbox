@@ -1,0 +1,424 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Teton
+countySlug: teton
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  19e78779-de10-47a7-91a8-61d85542d142:
+    gersId: 19e78779-de10-47a7-91a8-61d85542d142
+    nrhpRefs:
+    - 06001093
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Teton
+    countySlug: teton
+    alsoInCounties: []
+    modelFile: models-by-gers/19e78779-de10-47a7-91a8-61d85542d142.gltf
+    modelPath: models/montana/teton/models-by-gers/19e78779-de10-47a7-91a8-61d85542d142.gltf
+    bytes: 676190
+    sha256: 37c559ebb85d7c058877282027c71855bd723be5a7a16418b7b93ac60861f614
+    web:
+    - ref: 06001093
+      name: Teton County Courthouse
+      city: Choteau
+      county: Teton
+      address: 1 Main Ave. S
+      lon: -112.1821926
+      lat: 47.810674
+      gers: 19e78779-de10-47a7-91a8-61d85542d142
+      confidence: high
+      provisional: false
+      eave: 5.0
+      total: 17.7
+      heightSource: area-default
+      bytes: 676190
+      triangles: 4648
+      path: models/montana/teton/models-by-gers/19e78779-de10-47a7-91a8-61d85542d142.gltf
+      manual: true
+      iterations: 3
+      gaps: See REVIEW.md gaps section
+      footprintMismatch: 'Moderate: OSM footprint is simplified rotated main rectangle 17.7x25.7m with no wing notches; central
+        E/W wings project ~2.3m beyond it per text/photos. South additions anchored inside OSM addition polygon. Tower/porch
+        project north of front face as photographed.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001093.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001093.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+        evidence:
+        - two-and-a-half story, Italian Renaissance Revival style building
+        - ashlar sandstone walls are constructed in regular courses, with a stone water table
+        - walls below the water table are slightly battered
+        - hipped roof with three half-hipped roof dormers
+        - octagonal cupola vent and a large interior brick chimney
+        - front facade is dominated by a square tower that rises three stories above the flat roof of the front entrance porch
+        - third floor of the tower is an open-air gallery with square stone pillars on the corners
+        - four round wood columns painted white
+        - Triple window openings on the building's basement, first and second levels, frame the porch and tower
+        - central projecting wing that extends from the basement to the top of the first floor
+        - 1915/1941 concrete addition sits on a high foundation and has a flat roof
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+        - 17
+        - 19
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''sandstone'', ''roofForm'': ''pitched'',
+        ''stories'': 2.5, ''feature:tower'': True, ''feature:tower-square'': True, ''feature:porch'': True}. Footprint/height
+        Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 19e78779-de10-47a7-91a8-61d85542d142
+      nrhp:
+        ref: 06001093
+        point:
+        - -112.18222463299998
+        - 47.810738564000076
+        polygon: null
+        name: Teton County Courthouse
+        resourceType: building
+        address: 1 Main Ave. S
+        city: Choteau
+        county: Teton
+        state: MONTANA
+        certDate: 2006-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 06001093
+        name: Teton County Courthouse
+        nrhpRef: 06001093
+        buildingId: 19e78779-de10-47a7-91a8-61d85542d142
+        eaveHeightM: 5.0
+        totalHeightM: 17.7
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''sandstone'', ''roofForm'': ''pitched'',
+          ''stories'': 2.5, ''feature:tower'': True, ''feature:tower-square'': True, ''feature:porch'': True}. Footprint/height
+          Overture; unseen elevations inferred.'
+        city: Choteau
+        county: Teton
+        address: 1 Main Ave. S
+        confidence: high
+        provisional: false
+        lon: -112.1821926
+        lat: 47.810674
+        heightSource: area-default
+        path: models/montana/06001093.gltf
+        bytes: 676190
+        triangles: 4648
+        photoSynthesis:
+          name: Teton County Courthouse
+          photo:
+            bays: null
+            porch: entrance porch at base of central tower, barely readable at distance
+            tower: square central front tower with pyramidal roof/octagonal cupola
+            roof: hipped roof, largely hidden by trees
+            additions: side wings extend behind evergreen trees, not readable
+            disagree: half-hipped dormers and wing bays in text cannot be verified - distant view, wings fully obscured by
+              evergreens; only tower massing is usable
+            usable: true
+            notes: Very distant straight-on view across intersection; snow patches, road signs foreground; usable for tower/central
+              massing only
+          evidence: Photos PDF p.1
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/06001093.py
+          review: public/data/nrhp-enrich/manual-review/06001093-REVIEW.md
+        conflicts:
+        - type: stories-vs-height
+          stories: 2.5
+          impliedHeightM: 8.0
+          eaveHeightM: 5.0
+          note: Overture height kept; NRHP stories kept for window rows; review.
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 19e78779-de10-47a7-91a8-61d85542d142
+          nrhpRef: 06001093
+          heightSource: area-default
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+          materials:
+            ref: 06001093
+            name: Teton County Courthouse
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/06001093.py
+            model: public/models/montana/06001093.gltf
+            bytes: 676190
+            triangles: 4648
+            eaveHeightM: 9.2
+            totalHeightM: 17.7
+            iterations: 3
+            review: public/data/nrhp-enrich/manual-review/06001093-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/06001093-render1.png
+            - public/data/nrhp-enrich/manual-review/06001093-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/06001093-render2.png
+            - public/data/nrhp-enrich/manual-review/06001093-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/06001093-render2-se.png
+            - public/data/nrhp-enrich/manual-review/06001093-render3.png
+            - public/data/nrhp-enrich/manual-review/06001093-render3-se.png
+            - public/data/nrhp-enrich/manual-review/06001093-photo-vs-render.png
+            gaps: See REVIEW.md gaps section
+            materials:
+              nrhpRef: 06001093
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001093.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001093.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+              textCache: .cache-nrhp-text/06001093.txt
+              photosCache: .cache-nrhp-photos/06001093.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              - 11
+              - 13
+              - 15
+              - 17
+              - 19
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              - 12
+              - 14
+              - 16
+              - 18
+              - 20
+              evidenceQuotes:
+              - two-and-a-half story, Italian Renaissance Revival style building
+              - ashlar sandstone walls are constructed in regular courses, with a stone water table
+              - walls below the water table are slightly battered
+              - hipped roof with three half-hipped roof dormers
+              - octagonal cupola vent and a large interior brick chimney
+              - front facade is dominated by a square tower that rises three stories above the flat roof of the front entrance
+                porch
+              - third floor of the tower is an open-air gallery with square stone pillars on the corners
+              - four round wood columns painted white
+              - Triple window openings on the building's basement, first and second levels, frame the porch and tower
+              - central projecting wing that extends from the basement to the top of the first floor
+              - 1915/1941 concrete addition sits on a high foundation and has a flat roof
+              overtureRelease: 2026-11-18.0
+              gersId: 19e78779-de10-47a7-91a8-61d85542d142
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/06001093.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/06001093-render1.png
+              - public/data/nrhp-enrich/manual-review/06001093-render1-ne.png
+              - public/data/nrhp-enrich/manual-review/06001093-render2.png
+              - public/data/nrhp-enrich/manual-review/06001093-render2-ne.png
+              - public/data/nrhp-enrich/manual-review/06001093-render2-se.png
+              - public/data/nrhp-enrich/manual-review/06001093-render3.png
+              - public/data/nrhp-enrich/manual-review/06001093-render3-se.png
+              - public/data/nrhp-enrich/manual-review/06001093-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/06001093-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Moderate: OSM footprint is simplified rotated main rectangle 17.7x25.7m with no wing notches;
+              central E/W wings project ~2.3m beyond it per text/photos. South additions anchored inside OSM addition polygon.
+              Tower/porch project north of front face as photographed.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 19e78779-de10-47a7-91a8-61d85542d142
+        nrhpRef: 06001093
+        heightSource: area-default
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+        materials:
+          ref: 06001093
+          name: Teton County Courthouse
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/06001093.py
+          model: public/models/montana/06001093.gltf
+          bytes: 676190
+          triangles: 4648
+          eaveHeightM: 9.2
+          totalHeightM: 17.7
+          iterations: 3
+          review: public/data/nrhp-enrich/manual-review/06001093-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/06001093-render1.png
+          - public/data/nrhp-enrich/manual-review/06001093-render1-ne.png
+          - public/data/nrhp-enrich/manual-review/06001093-render2.png
+          - public/data/nrhp-enrich/manual-review/06001093-render2-ne.png
+          - public/data/nrhp-enrich/manual-review/06001093-render2-se.png
+          - public/data/nrhp-enrich/manual-review/06001093-render3.png
+          - public/data/nrhp-enrich/manual-review/06001093-render3-se.png
+          - public/data/nrhp-enrich/manual-review/06001093-photo-vs-render.png
+          gaps: See REVIEW.md gaps section
+          materials:
+            nrhpRef: 06001093
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001093.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001093.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+            textCache: .cache-nrhp-text/06001093.txt
+            photosCache: .cache-nrhp-photos/06001093.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            - 11
+            - 13
+            - 15
+            - 17
+            - 19
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            - 12
+            - 14
+            - 16
+            - 18
+            - 20
+            evidenceQuotes:
+            - two-and-a-half story, Italian Renaissance Revival style building
+            - ashlar sandstone walls are constructed in regular courses, with a stone water table
+            - walls below the water table are slightly battered
+            - hipped roof with three half-hipped roof dormers
+            - octagonal cupola vent and a large interior brick chimney
+            - front facade is dominated by a square tower that rises three stories above the flat roof of the front entrance
+              porch
+            - third floor of the tower is an open-air gallery with square stone pillars on the corners
+            - four round wood columns painted white
+            - Triple window openings on the building's basement, first and second levels, frame the porch and tower
+            - central projecting wing that extends from the basement to the top of the first floor
+            - 1915/1941 concrete addition sits on a high foundation and has a flat roof
+            overtureRelease: 2026-11-18.0
+            gersId: 19e78779-de10-47a7-91a8-61d85542d142
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/06001093.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/06001093-render1.png
+            - public/data/nrhp-enrich/manual-review/06001093-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/06001093-render2.png
+            - public/data/nrhp-enrich/manual-review/06001093-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/06001093-render2-se.png
+            - public/data/nrhp-enrich/manual-review/06001093-render3.png
+            - public/data/nrhp-enrich/manual-review/06001093-render3-se.png
+            - public/data/nrhp-enrich/manual-review/06001093-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/06001093-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Moderate: OSM footprint is simplified rotated main rectangle 17.7x25.7m with no wing notches;
+            central E/W wings project ~2.3m beyond it per text/photos. South additions anchored inside OSM addition polygon.
+            Tower/porch project north of front face as photographed.'
+      state: montana
+      synthesis:
+        name: Teton County Courthouse
+        stories:
+          value: 2.5
+          evidence: two-and-a-half story, Italian Renaissance Revival building
+        primaryMaterial:
+          value: sandstone
+          evidence: constructed of sandstone quarried at Rattlesnake Butte
+        roofForm:
+          value: hipped
+          evidence: courthouse has a hipped roof
+        style:
+          value: Italian Renaissance Revival
+          evidence: Italian Renaissance Revival style building
+        features:
+        - value: square front tower
+          evidence: facade dominated by a square tower
+        - value: half-hipped dormers
+          evidence: hipped roof with three half-hipped dormers
+        - value: octagonal cupola
+          evidence: prominent features include an octagonal cupola vent
+        - value: entrance porch
+          evidence: entrance porch below the tower
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/06001093.py
+        review: public/data/nrhp-enrich/manual-review/06001093-REVIEW.md
+      conflicts:
+      - type: stories-vs-height
+        stories: 2.5
+        impliedHeightM: 8.0
+        eaveHeightM: 5.0
+        note: Overture height kept; NRHP stories kept for window rows; review.
+      photoSynthesis:
+        name: Teton County Courthouse
+        photo:
+          bays: null
+          porch: entrance porch at base of central tower, barely readable at distance
+          tower: square central front tower with pyramidal roof/octagonal cupola
+          roof: hipped roof, largely hidden by trees
+          additions: side wings extend behind evergreen trees, not readable
+          disagree: half-hipped dormers and wing bays in text cannot be verified - distant view, wings fully obscured by evergreens;
+            only tower massing is usable
+          usable: true
+          notes: Very distant straight-on view across intersection; snow patches, road signs foreground; usable for tower/central
+            massing only
+        evidence: Photos PDF p.1
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 676190
+        triangles: 4648
+        iterations: 3
+        gaps: See REVIEW.md gaps section
+        footprintMismatch: 'Moderate: OSM footprint is simplified rotated main rectangle 17.7x25.7m with no wing notches;
+          central E/W wings project ~2.3m beyond it per text/photos. South additions anchored inside OSM addition polygon.
+          Tower/porch project north of front face as photographed.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001093.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001093.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+          evidence:
+          - two-and-a-half story, Italian Renaissance Revival style building
+          - ashlar sandstone walls are constructed in regular courses, with a stone water table
+          - walls below the water table are slightly battered
+          - hipped roof with three half-hipped roof dormers
+          - octagonal cupola vent and a large interior brick chimney
+          - front facade is dominated by a square tower that rises three stories above the flat roof of the front entrance
+            porch
+          - third floor of the tower is an open-air gallery with square stone pillars on the corners
+          - four round wood columns painted white
+          - Triple window openings on the building's basement, first and second levels, frame the porch and tower
+          - central projecting wing that extends from the basement to the top of the first floor
+          - 1915/1941 concrete addition sits on a high foundation and has a flat roof
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 15
+          - 17
+          - 19
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/06001093.py

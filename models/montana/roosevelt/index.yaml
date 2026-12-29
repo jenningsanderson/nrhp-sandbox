@@ -1,0 +1,91 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Roosevelt
+countySlug: roosevelt
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  publishableRefs: 0
+models:
+  6aad549b-bafa-40f2-b61a-6745188627fb:
+    gersId: 6aad549b-bafa-40f2-b61a-6745188627fb
+    nrhpRefs:
+    - '94000864'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Tier B sculpt: footprint 658m2 vs 12x16ft station+canopy; wrong/merged, held pending rematch.'
+    heldRefs:
+    - '94000864'
+    staleHeldReason: null
+    county: Roosevelt
+    countySlug: roosevelt
+    alsoInCounties: []
+    modelFile: models-by-gers/6aad549b-bafa-40f2-b61a-6745188627fb.gltf
+    modelPath: models/montana/roosevelt/models-by-gers/6aad549b-bafa-40f2-b61a-6745188627fb.gltf
+    bytes: 57742
+    sha256: 11a500bd6a2b2edda54f445c26ebd08a974ea1083b239b536a28a7f95d90fdb0
+    web: []
+    metadata:
+      gersId: 6aad549b-bafa-40f2-b61a-6745188627fb
+      nrhp:
+        ref: '94000864'
+        name: Hale's Filling Station and Grocery
+        city: Bainville
+        county: Roosevelt
+        address: Lanark Townsite
+        contributingBuildings: 2
+      model:
+        slug: '94000864'
+        name: Hale's Filling Station and Grocery
+        nrhpRef: '94000864'
+        buildingId: 6aad549b-bafa-40f2-b61a-6745188627fb
+        eaveHeightM: 3.0
+        totalHeightM: 5.05
+        bytes: 57742
+        triangles: 352
+        path: models/montana/by-gers/6aad549b-bafa-40f2-b61a-6745188627fb/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/94000864.py
+          review: pipeline/manual-review/94000864-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000864.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000864.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000864
+        match:
+          tier: B
+          distanceM: 0
+          areaM2: 658
+          heightM: 4.161342620849609
+          evidence:
+          - 0m from footprint
+        evidence:
+        - 'Text: brick domestic-style station, 12x16ft enclosure, perpendicular gable canopy on two brick box columns over
+          pump island, return eave, metal roof, centre door flanked 3x3 windows (one boarded), rear door+chimney, clapboard
+          privy SE, faces north'
+        - 'Photos viewed: small brick station, big gable canopy on brick piers, privy beside, boarded window'
+        gaps:
+        - Footprint wrong/merged (see mismatch) - held unchanged; pump island/pumps not documented in text, not modelled;
+          front-gable shingle pattern as plain accent triangle
+        footprintMismatch: 'Footprint 658m2 vs 12x16ft enclosure+canopy (~35m2): clearly wrong/merged. Model at evidence scale
+          north-facing; held pending rematch.'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/94000864-render1.png
+        - pipeline/manual-review/94000864-render2.png
+        - pipeline/manual-review/94000864-render3.png
+        independentReview: '2026-12-27 independent review (did not sculpt): cache text read, 10 photo pages + render2 viewed;
+          front windows tall slabs vs documented 3x3ft square, brick saturated red, chimney oversize, privy flat roof/hidden,
+          return eave missing. Fixed square windows+boarded planks+door light, pale brick+coursing, return eave/shingled gable,
+          slim capped chimney, sloped privy roof, AZ to NE front; render3 viewed. Held unchanged: 658m2 footprint vs 12x16ft
+          station.'
+        held: true
+        heldReason: 'Tier B sculpt: footprint 658m2 vs 12x16ft station+canopy; wrong/merged, held pending rematch.'
+      held: true
+      heldReason: 'Tier B sculpt: footprint 658m2 vs 12x16ft station+canopy; wrong/merged, held pending rematch.'

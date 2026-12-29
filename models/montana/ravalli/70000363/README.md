@@ -1,0 +1,55 @@
+---
+nrhp_ref: '70000363'
+nrhp_refs_all:
+- '70000363'
+name: Fort Owen
+state: montana
+county: Ravalli
+county_slug: ravalli
+city: Stevensville
+address: About 0.5 mi. NW of Stevensville
+gers_id: 8d815eeb-565f-4633-8eb0-bcac10ce50dd
+status: finished
+publishable: true
+held_reason: null
+lon: -114.09661813999998
+lat: 46.51947065200005
+eave_height_m: 3.3
+total_height_m: 3.65
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000363.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000363.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000363
+  review: pipeline/manual-review/70000363-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: null
+  provisional: null
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/70000363.py
+model_file: models/montana/ravalli/models-by-gers/8d815eeb-565f-4633-8eb0-bcac10ce50dd.gltf
+index: models/montana/ravalli/index.yaml
+---
+
+# 70000363 — Fort Owen
+
+About 0.5 mi. NW of Stevensville, Stevensville, Ravalli County, Montana.
+
+Status **finished**. GERS `8d815eeb-565f-4633-8eb0-bcac10ce50dd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/70000363.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Assumptive east-wing identification; reconstructed walls/bastions not modeled
+- Roof form approximated low flat/parapet from photos
+- Adobe colour from text/photos B/W
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/70000363-REVIEW.md`._

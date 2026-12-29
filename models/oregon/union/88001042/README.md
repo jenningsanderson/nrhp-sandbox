@@ -1,0 +1,55 @@
+---
+nrhp_ref: '88001042'
+nrhp_refs_all:
+- '88001042'
+name: La Grande Neighborhood Club
+state: oregon
+county: Union
+county_slug: union
+city: La Grande
+address: 1108 N Ave.
+gers_id: 1d317a33-cdee-4391-ae74-2722c73406ec
+status: finished
+publishable: true
+held_reason: null
+lon: -118.094701
+lat: 45.3236098
+eave_height_m: 3.8
+total_height_m: 6.8
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001042.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001042.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001042
+  review: pipeline/manual-review/88001042-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review
+    pass; depth limit prevented child reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/88001042.py
+model_file: models/oregon/union/models-by-gers/1d317a33-cdee-4391-ae74-2722c73406ec.gltf
+index: models/oregon/union/index.yaml
+---
+
+# 88001042 — La Grande Neighborhood Club
+
+1108 N Ave., La Grande, Union County, Oregon.
+
+Status **finished**. GERS `1d317a33-cdee-4391-ae74-2722c73406ec`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001042.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

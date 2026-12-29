@@ -1,0 +1,55 @@
+---
+nrhp_ref: '91000380'
+nrhp_refs_all:
+- '91000380'
+name: Sullivan, James J., House
+state: montana
+county: Big Horn
+county_slug: big_horn
+city: Hardin
+address: 220 W. Third St.
+gers_id: ba3a2eb3-eeb2-415a-941b-2b11e08275e3
+status: finished
+publishable: true
+held_reason: null
+lon: -107.60961892099999
+lat: 45.73103749000006
+eave_height_m: 3.45
+total_height_m: 6.85
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000380.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000380.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000380
+  review: pipeline/manual-review/91000380-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 4
+  confidence: null
+  provisional: null
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/91000380.py
+model_file: models/montana/big_horn/models-by-gers/ba3a2eb3-eeb2-415a-941b-2b11e08275e3.gltf
+index: models/montana/big_horn/index.yaml
+---
+
+# 91000380 — Sullivan, James J., House
+
+220 W. Third St., Hardin, Big Horn County, Montana.
+
+Status **finished**. GERS `ba3a2eb3-eeb2-415a-941b-2b11e08275e3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000380.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Porch gable merges into main roof slope
+- Trellises/landscaping not modeled
+- Rear gambrel basement entry simplified
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/91000380-REVIEW.md`._

@@ -1,0 +1,61 @@
+---
+nrhp_ref: '86002780'
+nrhp_refs_all:
+- '86002780'
+name: Hoyt House
+state: montana
+county: Sanders
+county_slug: sanders
+city: Thompson Falls
+address: 204 Gallatin St.
+gers_id: 39ef2e39-f054-4810-ab1a-738b1e4e2c84
+status: finished
+publishable: true
+held_reason: null
+lon: -115.35083418399995
+lat: 47.59773995900008
+eave_height_m: 3.85
+total_height_m: 6.9
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002780.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002780.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002780
+  review: pipeline/manual-review/86002780-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: 'Footprint 13.5x17.2m/170m2 likely includes porch; indep review: porch columns/rail
+    at polygon west edge under hip, front openings inset 1.9m behind them, no projection beyond polygon.
+    Overture h5.74 vs hip ridge 6.9.'
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/86002780.py
+model_file: models/montana/sanders/models-by-gers/39ef2e39-f054-4810-ab1a-738b1e4e2c84.gltf
+index: models/montana/sanders/index.yaml
+---
+
+# 86002780 — Hoyt House
+
+204 Gallatin St., Thompson Falls, Sanders County, Montana.
+
+Status **finished**. GERS `39ef2e39-f054-4810-ab1a-738b1e4e2c84`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002780.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 13.5x17.2m/170m2 likely includes porch; indep review: porch columns/rail at polygon west edge under hip, front openings inset 1.9m behind them, no projection beyond polygon. Overture h5.74 vs hip ridge 6.9.
+
+## Gaps
+
+- Garage NW excluded
+- Leaded/diamond glass + lattice simplified (solid porch rail + posts)
+- Dormer caps are slabs, not true hip dormer roofs
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

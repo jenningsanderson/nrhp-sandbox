@@ -1,0 +1,157 @@
+---
+nrhp_ref: '100012726'
+nrhp_refs_all:
+- '100012726'
+name: Devers, Arthur H., House
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 1125 NW 21st Avenue
+gers_id: 6d067847-139c-4282-8224-ce6082c4fad5
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6948814
+lat: 45.5310018
+eave_height_m: 6.2
+total_height_m: 9.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012726.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012726.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012726
+  review: pipeline/manual-review/100012726-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/100012726.py
+model_file: models/oregon/multnomah/models-by-gers/6d067847-139c-4282-8224-ce6082c4fad5.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 100012726 — Devers, Arthur H., House
+
+1125 NW 21st Avenue, Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `6d067847-139c-4282-8224-ce6082c4fad5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100012726.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- N
+- o
+-  
+- n
+- o
+- m
+- i
+- n
+- a
+- t
+- i
+- o
+- n
+-  
+- p
+- h
+- o
+- t
+- o
+- s
+-  
+- a
+- v
+- a
+- i
+- l
+- a
+- b
+- l
+- e
+- ;
+-  
+- c
+- o
+- l
+- o
+- u
+- r
+- s
+- /
+- g
+- a
+- b
+- l
+- e
+-  
+- p
+- r
+- o
+- p
+- o
+- r
+- t
+- i
+- o
+- n
+- s
+-  
+- i
+- n
+- f
+- e
+- r
+- r
+- e
+- d
+-  
+- f
+- r
+- o
+- m
+-  
+- r
+- e
+- c
+- o
+- r
+- d
+-  
+- t
+- e
+- x
+- t
+- ,
+-  
+- l
+- a
+- b
+- e
+- l
+- l
+- e
+- d
+-  
+- t
+- e
+- x
+- t
+- -
+- o
+- n
+- l
+- y
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

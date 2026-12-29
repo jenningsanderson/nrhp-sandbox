@@ -1,0 +1,59 @@
+---
+nrhp_ref: '82003719'
+nrhp_refs_all:
+- '82003719'
+name: Benton Hotel
+state: oregon
+county: Benton
+county_slug: benton
+city: Corvallis
+address: 408 SW Monroe
+gers_id: 81239a3a-5c19-4f01-b035-69cec0aca8fb
+status: finished
+publishable: true
+held_reason: null
+lon: -123.2624273
+lat: 44.5644597
+eave_height_m: 23.0
+total_height_m: 26.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003719.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003719.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003719
+  review: pipeline/manual-review/82003719-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: Footprint ~30.8m square/921m2 matches 101ft; upper L composed inside it, lower2
+    use full footprint
+  gaps_count: 2
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/82003719.py
+model_file: models/oregon/benton/models-by-gers/81239a3a-5c19-4f01-b035-69cec0aca8fb.gltf
+index: models/oregon/benton/index.yaml
+---
+
+# 82003719 — Benton Hotel
+
+408 SW Monroe, Corvallis, Benton County, Oregon.
+
+Status **finished**. GERS `81239a3a-5c19-4f01-b035-69cec0aca8fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003719.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint ~30.8m square/921m2 matches 101ft; upper L composed inside it, lower2 use full footprint
+
+## Gaps
+
+- Render1 checked: L-notch/cornice/fire escape read correctly, no geometry change; painted foliate/medallion spandrels and sign not modeled; arcade pilasters suggested by panel rhythm
+- Upper L notch placed SW (rear) per street-facade symmetry; exact notch dims estimated
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

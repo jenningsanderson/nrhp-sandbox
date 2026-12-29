@@ -1,0 +1,54 @@
+---
+nrhp_ref: 01000921
+nrhp_refs_all:
+- 01000921
+name: Torgrimson Place
+state: montana
+county: Stillwater
+county_slug: stillwater
+city: Fishtail
+address: West Rosebud Rd.
+gers_id: 3c17fb29-52c3-484c-b25c-cca07736ceea
+status: finished
+publishable: true
+held_reason: null
+lon: -109.54841020699996
+lat: 45.39422499300008
+eave_height_m: 3.2
+total_height_m: 5.6
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000921.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000921.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000921
+  review: pipeline/manual-review/01000921-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: null
+  provisional: null
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/01000921.py
+model_file: models/montana/stillwater/models-by-gers/3c17fb29-52c3-484c-b25c-cca07736ceea.gltf
+index: models/montana/stillwater/index.yaml
+---
+
+# 01000921 — Torgrimson Place
+
+West Rosebud Rd., Fishtail, Stillwater County, Montana.
+
+Status **finished**. GERS `3c17fb29-52c3-484c-b25c-cca07736ceea`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01000921.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Complex ag buildings not modeled
+- Log courses suggested
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/01000921-REVIEW.md`._

@@ -1,0 +1,60 @@
+---
+nrhp_ref: '92001789'
+nrhp_refs_all:
+- '92001789'
+name: Blewett, John, House
+state: montana
+county: Carbon
+county_slug: carbon
+city: Fromberg
+address: 2411 E. River St.
+gers_id: 29c8237a-17d4-4a8f-8452-33eb5528b4ae
+status: finished
+publishable: true
+held_reason: null
+lon: -108.90217184799997
+lat: 45.391562503000046
+eave_height_m: 6.3
+total_height_m: 9.6
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001789.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001789.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001789
+  review: pipeline/manual-review/92001789-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 4
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: Footprint plan fits house; Overture height 4.11m inconsistent with 2-story brick
+    block in photos, overridden (see heightSource).
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/92001789.py
+model_file: models/montana/carbon/models-by-gers/29c8237a-17d4-4a8f-8452-33eb5528b4ae.gltf
+index: models/montana/carbon/index.yaml
+---
+
+# 92001789 — Blewett, John, House
+
+2411 E. River St., Fromberg, Carbon County, Montana.
+
+Status **finished**. GERS `29c8237a-17d4-4a8f-8452-33eb5528b4ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001789.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint plan fits house; Overture height 4.11m inconsistent with 2-story brick block in photos, overridden (see heightSource).
+
+## Gaps
+
+- Combination gable/hip roof approximated: main hip + E/W cross-gables; south offset gable and exposed rafter/purlin tails not modelled
+- 1950s porch infill glazing shown as plain glass band (mullions omitted); removed balcony not restored (1988 state modelled)
+- SE enclosed inset porch not separately massed; brick colour from B/W photos
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

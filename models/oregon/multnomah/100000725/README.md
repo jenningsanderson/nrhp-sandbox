@@ -1,0 +1,242 @@
+---
+nrhp_ref: '100000725'
+nrhp_refs_all:
+- '100000725'
+name: Harris, Dr. Homer H., House
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 4116 SW. Tualatin Ave.
+gers_id: 84c27ab7-0347-4dec-b7ac-8f0c4ddc95e8
+status: finished
+publishable: true
+held_reason: null
+lon: -122.7003588
+lat: 45.4941355
+eave_height_m: 4.6
+total_height_m: 6.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000725.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000725.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000725
+  review: pipeline/manual-review/100000725-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: '{''type'': ''dimension-variance'', ''textFootprintFt'': ''130x60'', ''queueDimsM'':
+    ''21.7x9.8'', ''distanceM'': 29.7}'
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/100000725.py
+model_file: models/oregon/multnomah/models-by-gers/84c27ab7-0347-4dec-b7ac-8f0c4ddc95e8.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 100000725 — Harris, Dr. Homer H., House
+
+4116 SW. Tualatin Ave., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `84c27ab7-0347-4dec-b7ac-8f0c4ddc95e8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100000725.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+{'type': 'dimension-variance', 'textFootprintFt': '130x60', 'queueDimsM': '21.7x9.8', 'distanceM': 29.7}
+
+## Gaps
+
+- T
+- e
+- x
+- t
+-  
+- f
+- o
+- o
+- t
+- p
+- r
+- i
+- n
+- t
+-  
+- 1
+- 3
+- 0
+- x
+- 6
+- 0
+- f
+- t
+-  
+- v
+- s
+-  
+- q
+- u
+- e
+- u
+- e
+-  
+- 2
+- 1
+- .
+- 7
+- x
+- 9
+- .
+- 8
+- m
+- /
+- 2
+- 1
+- 2
+- m
+- 2
+-  
+- d
+- i
+- s
+- c
+- r
+- e
+- p
+- a
+- n
+- c
+- y
+-  
+- (
+- d
+- e
+- c
+- k
+- s
+- /
+- l
+- o
+- t
+-  
+- i
+- n
+-  
+- t
+- e
+- x
+- t
+-  
+- f
+- i
+- g
+- u
+- r
+- e
+- )
+- ;
+-  
+- N
+- R
+- H
+- P
+-  
+- p
+- o
+- i
+- n
+- t
+-  
+- 2
+- 9
+- .
+- 7
+- m
+-  
+- a
+- w
+- a
+- y
+- ;
+-  
+- f
+- o
+- o
+- t
+- p
+- r
+- i
+- n
+- t
+-  
+- a
+- r
+- e
+- a
+-  
+- m
+- a
+- t
+- c
+- h
+- e
+- s
+-  
+- h
+- o
+- u
+- s
+- e
+-  
+- f
+- l
+- o
+- o
+- r
+-  
+- a
+- r
+- e
+- a
+- ,
+-  
+- p
+- u
+- b
+- l
+- i
+- s
+- h
+- a
+- b
+- l
+- e
+-  
+- w
+- i
+- t
+- h
+-  
+- m
+- i
+- s
+- m
+- a
+- t
+- c
+- h
+-  
+- n
+- o
+- t
+- e
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

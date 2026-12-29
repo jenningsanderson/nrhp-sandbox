@@ -1,0 +1,32 @@
+# --- migrated layout: repo-root-relative paths (models/<state>/<county>/<ref>/sculpt.py) ---
+import sys as _sys
+from pathlib import Path as _Path
+_REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/sculpt_lib.py').exists())
+for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
+    if str(_p) not in _sys.path:
+        _sys.path.insert(0, str(_p))
+import sys,math
+from pathlib import Path
+sys.path.insert(0,str((_REPO / 'pipeline/manual')))
+from _oregon_builder import B,record
+from _t10_helpers import *
+from _oregon_finish import finish
+REF='75001580'; AZ=270
+# Bespoke manual sculpt tranche12 — nomination Section 7 read + photos viewed (substitute labelled where not digitized); form/features chosen for this building only.
+# 1st rectangular 20x24ft frame church,shiplap,3 double-hung 9-light windows N+S,blind E,W double-door entrance,added vestibule,photo S
+b=B(REF,wall=(0.92, 0.9, 0.85),roof=(0.32, 0.28, 0.24),trim=(0.93, 0.9, 0.84),accent=(0.25, 0.28, 0.3))
+EAVE=3.9; TOTAL=5.9; FRONT=front_edge(b,AZ)
+_cands=[]
+for _i,(_a,_c) in enumerate(b.edges()):
+ _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
+ if _d<60: _cands.append((_L,_i))
+if _cands: FRONT=max(_cands)[1]
+b.walls(EAVE,mat='wall')
+b.gable_roof(EAVE,TOTAL,mat='roof')
+openings(b,FRONT,1,EAVE,spacing=3.2,w=1.0,arch=False,storefront=False,win_h=1.5)
+porch_front(b,FRONT,0.36,1.4,2.8,2)
+# Independent review (separate agent, did not sculpt): DEMOTED held: footprint 9x12m/98m2 rectangle vs 20x24ft (45m2) church+later vestibule; roof pitch lowered (TOTAL 6.6->5.9) and tall 9/6 window band added per S photo/Sec7
+panels(b,FRONT,8,0.9,3.4,w=1.4,arch=True)
+porch_front(b,FRONT,0.42,1.7,2.9,2)
+# Iteration2 fixes vs render1/photo: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, landmark feature raised/enlarged
+finish(b,EAVE,TOTAL,['1st rectangular 20x24ft frame church,shiplap,3 double-hung 9-light windows N+S,blind E,W double-door entrance,added vestibule,photo S','Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270'],['Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred','Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=True,held_reason='HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize rectangle - rematch',mismatch='HELD independent review: footprint 9x12m/98m2 contradicts 20x24ft church plus vestibule in Sec7; oversize rectangle - rematch',az=(AZ-100)%360,height_note='Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence')

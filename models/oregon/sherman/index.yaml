@@ -1,0 +1,201 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Sherman
+countySlug: sherman
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  publishableRefs: 1
+models:
+  85db6e82-83d9-4c49-b79f-17bc213d0bfa:
+    gersId: 85db6e82-83d9-4c49-b79f-17bc213d0bfa
+    nrhpRefs:
+    - '94000806'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Sherman
+    countySlug: sherman
+    alsoInCounties: []
+    modelFile: models-by-gers/85db6e82-83d9-4c49-b79f-17bc213d0bfa.gltf
+    modelPath: models/oregon/sherman/models-by-gers/85db6e82-83d9-4c49-b79f-17bc213d0bfa.gltf
+    bytes: 106193
+    sha256: 7421ef23d3397cb423a080a7869bd2d98068a31e68434442928aac84e96da392
+    web:
+    - ref: '94000806'
+      name: Moore, John and Helen, House
+      city: Moro
+      county: Sherman
+      address: 66432 US 97
+      lon: -120.7545362
+      lat: 45.4456612
+      gers: 85db6e82-83d9-4c49-b79f-17bc213d0bfa
+      confidence: low
+      provisional: true
+      bytes: 106193
+      path: models/oregon/sherman/models-by-gers/85db6e82-83d9-4c49-b79f-17bc213d0bfa.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      - Colours inferred where nomination photos are B&W
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000806.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000806.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000806
+      matchEvidence:
+      - NRHP point 0.6 m from footprint
+      independentReview: true
+    metadata:
+      gersId: 85db6e82-83d9-4c49-b79f-17bc213d0bfa
+      nrhp:
+        ref: '94000806'
+        point:
+        - -120.75447061999995
+        - 45.44571148500006
+        polygon: null
+        name: Moore, John and Helen, House
+        resourceType: building
+        address: 66432 US 97
+        city: Moro
+        county: Sherman
+        state: OREGON
+        certDate: 1994-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '94000806'
+        name: Moore, John and Helen, House
+        nrhpRef: '94000806'
+        buildingId: 85db6e82-83d9-4c49-b79f-17bc213d0bfa
+        eaveHeightM: 6.6
+        totalHeightM: 8.8
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Moro
+        county: Sherman
+        address: 66432 US 97
+        confidence: low
+        provisional: true
+        lon: -120.7545362
+        lat: 45.4456612
+        heightSource: overture-height
+        path: models/oregon/by-gers/85db6e82-83d9-4c49-b79f-17bc213d0bfa/model.gltf
+        bytes: 106193
+        triangles: 700
+        nrhpRefs:
+        - '94000806'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/94000806.py
+          review: pipeline/manual-review/94000806-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 85db6e82-83d9-4c49-b79f-17bc213d0bfa
+        nrhpRef: '94000806'
+        matchScore: 34.8
+        runnerUpScore: 25.7
+        evidence:
+        - 1882 Moore Italianate 2-story+1-story east ell 55x27ft, shiplap, low-pitch hip bracketed eaves, double bay window
+          west front tall 4/4 both stories, small hip entrance porch square posts; photos north front/west
+        - Queue footprint 193m2 height 5.3640594482421875 floors None score 34.8 front edge 0 (N)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1254388195@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000806
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000806.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000806.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000806.pdf
+          cache: conflation/oregon/cache/94000806-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000806.pdf
+          cache: conflation/oregon/cache/94000806-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/94000806
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        iterations: 3
+        renders:
+        - pipeline/manual-review/94000806-render1.png
+        - pipeline/manual-review/94000806-render2.png
+        - pipeline/manual-review/94000806-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 0.6 m from footprint
+        queueScore: 34.8
+        confidence: low
+        independentReview: azimuth to north front; double bay moved to western side of front, porch narrowed/offset to east
+          ell + entry porches
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/94000806.py
+        review: pipeline/manual-review/94000806-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/94000806-render1.png
+        - pipeline/manual-review/94000806-render2.png
+        - pipeline/manual-review/94000806-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 8.8
+        bytes: 106193
+        triangles: 700
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000806.pdf
+          cache: conflation/oregon/cache/94000806-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000806.pdf
+          cache: conflation/oregon/cache/94000806-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/94000806
+        evidence:
+        - 1882 Moore Italianate 2-story+1-story east ell 55x27ft, shiplap, low-pitch hip bracketed eaves, double bay window
+          west front tall 4/4 both stories, small hip entrance porch square posts; photos north front/west
+        - Queue footprint 193m2 height 5.3640594482421875 floors None score 34.8 front edge 0 (N)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: azimuth to north front; double bay moved to western side of front, porch narrowed/offset to east
+          ell + entry porches
+      nrhpRefs:
+      - '94000806'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 28
+        fix: azimuth to north front; double bay moved to western side of front, porch narrowed/offset to east ell + entry
+          porches
+        demotedByReviewer: false
+        render3: pipeline/manual-review/94000806-render3.png
+        sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/94000806-Text.pdf), nomination photos viewed
+          (94000806-Photos.pdf), render2 compared, render3 saved
+      footprintMismatch: null

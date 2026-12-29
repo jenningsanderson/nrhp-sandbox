@@ -1,0 +1,63 @@
+---
+nrhp_ref: '80004592'
+nrhp_refs_all:
+- '80004592'
+name: Gladstone Hotel
+state: montana
+county: McCone
+county_slug: mccone
+city: Circle
+address: 101 Main St.
+gers_id: 0b4a0523-d035-438d-94fb-a34514cd604f
+status: finished
+publishable: true
+held_reason: null
+lon: -105.58652107899997
+lat: 47.416804298000045
+eave_height_m: 7.25
+total_height_m: 8.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004592.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004592.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004592
+  review: pipeline/manual-review/80004592-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-tierB-threshold
+  provisional: true
+  footprint_mismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon merges
+    main+addition (no step); composed within envelope, address/road evidence supports match
+  gaps_count: 3
+  judge_summary: 'Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to
+    conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script
+    pipeline/manual/80004592.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+    independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/80004592.py
+model_file: models/montana/mccone/models-by-gers/0b4a0523-d035-438d-94fb-a34514cd604f.gltf
+index: models/montana/mccone/index.yaml
+---
+
+# 80004592 — Gladstone Hotel
+
+101 Main St., Circle, McCone County, Montana.
+
+Status **finished**. GERS `0b4a0523-d035-438d-94fb-a34514cd604f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80004592.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon merges main+addition (no step); composed within envelope, address/road evidence supports match
+
+## Gaps
+
+- Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not reconciled)
+- HOTEL sign/lettering not modeled
+- South front altered panels simplified
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/80004592.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)

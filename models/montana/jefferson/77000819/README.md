@@ -1,0 +1,60 @@
+---
+nrhp_ref: '77000819'
+nrhp_refs_all:
+- '77000819'
+name: Child, W. C., Ranch
+state: montana
+county: Jefferson
+county_slug: jefferson
+city: East Helena
+address: S of East Helena on SR 518
+gers_id: ac67d3c9-d6ca-46a4-b1e6-2682474693b3
+status: finished
+publishable: true
+held_reason: null
+lon: -111.91257421399996
+lat: 46.567981118000034
+eave_height_m: null
+total_height_m: null
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000819.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000819.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000819
+  review: pipeline/manual-review/77000819-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: 'SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs matches
+    text 230ft north + 70ft east stone walls. Parent should not present this as the octagonal house.'
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/77000819.py
+model_file: models/montana/jefferson/models-by-gers/ac67d3c9-d6ca-46a4-b1e6-2682474693b3.gltf
+index: models/montana/jefferson/index.yaml
+---
+
+# 77000819 — Child, W. C., Ranch
+
+S of East Helena on SR 518, East Helena, Jefferson County, Montana.
+
+Status **finished**. GERS `ac67d3c9-d6ca-46a4-b1e6-2682474693b3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77000819.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs matches text 230ft north + 70ft east stone walls. Parent should not present this as the octagonal house.
+
+## Gaps
+
+- COMPLEX: octagonal house/barn/cook house/granary/ice house NOT modelled - matched footprint is L-shaped shed only
+- Lean-to roof slope approximated by vertex heights; inner openings undocumented in nomination, kept sparse
+- No Overture height; 8ft stone wall from text, lean-to top estimated
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

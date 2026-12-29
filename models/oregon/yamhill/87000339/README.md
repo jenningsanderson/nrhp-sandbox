@@ -1,0 +1,62 @@
+---
+nrhp_ref: '87000339'
+nrhp_refs_all:
+- '87000339'
+name: Dayton High School
+state: oregon
+county: Yamhill
+county_slug: yamhill
+city: Dayton
+address: 801 Ferry St.
+gers_id: 7e9a8eb1-7304-47a5-81cc-876b138fe7c3
+status: finished
+publishable: true
+held_reason: null
+lon: -123.0843581
+lat: 45.2164536
+eave_height_m: 5.1
+total_height_m: 8.8
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000339.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000339.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000339
+  review: pipeline/manual-review/87000339-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: footprint includes additions/gym beyond historic core; SE historic front identified
+    by text facing + photo
+  gaps_count: 3
+  judge_summary: 'Review verdicts: Verdict: PUBLISHABLE with mismatch label. | Verdict: PUBLISHABLE with
+    footprintMismatch label (whole complex incl. additions/gym; not held - name/address/footprint are
+    the school, historic SE front identified). independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/87000339.py
+model_file: models/oregon/yamhill/models-by-gers/7e9a8eb1-7304-47a5-81cc-876b138fe7c3.gltf
+index: models/oregon/yamhill/index.yaml
+---
+
+# 87000339 — Dayton High School
+
+801 Ferry St., Dayton, Yamhill County, Oregon.
+
+Status **finished**. GERS `7e9a8eb1-7304-47a5-81cc-876b138fe7c3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000339.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+footprint includes additions/gym beyond historic core; SE historic front identified by text facing + photo
+
+## Gaps
+
+- Footprint is whole current complex incl. non-historic additions/gym (3235m2); historic SE front + pavilion modelled in detail, rear/addition massing at uniform 1-story eave - gym volume not distinguished in queue data
+- Overture heightM 5.44 approx eave+parapet, consistent; pavilion 8.8m + gable ridge 7.3m from photo proportion/text gable roof, ridge orientation inferred parallel to SE front
+- Lettering not modelled (no textures)
+
+## Judge / review summary
+
+Review verdicts: Verdict: PUBLISHABLE with mismatch label. | Verdict: PUBLISHABLE with footprintMismatch label (whole complex incl. additions/gym; not held - name/address/footprint are the school, historic SE front identified). independentReview: recorded (separate agent)

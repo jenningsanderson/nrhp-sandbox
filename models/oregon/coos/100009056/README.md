@@ -1,0 +1,56 @@
+---
+nrhp_ref: '100009056'
+nrhp_refs_all:
+- '100009056'
+name: Liberty Theatre
+state: oregon
+county: Coos
+county_slug: coos
+city: North Bend
+address: 2100 Sherman Ave.
+gers_id: 02f16447-d75f-4f25-a134-27d538a4dadf
+status: finished
+publishable: true
+held_reason: null
+lon: -124.2243863
+lat: 43.404987
+eave_height_m: 11.05
+total_height_m: 14.05
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009056.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009056.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009056
+  review: pipeline/manual-review/100009056-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: 'Review verdicts: Verdict: **PUBLISHABLE (substitute sources)** (held=false) | Verdict:
+    **PUBLISHABLE_SUBSTITUTE_SOURCES** (held=false) independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/100009056.py
+model_file: models/oregon/coos/models-by-gers/02f16447-d75f-4f25-a134-27d538a4dadf.gltf
+index: models/oregon/coos/index.yaml
+---
+
+# 100009056 — Liberty Theatre
+
+2100 Sherman Ave., North Bend, Coos County, Oregon.
+
+Status **finished**. GERS `02f16447-d75f-4f25-a134-27d538a4dadf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100009056.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Nomination text/photos NOT read/viewed (not digitized) - bay counts from substitute photos only; west annex massing/height inferred from footprint; marquee is historic (1924/47) form, current reader-board/signage not modelled; lettering not modelled
+- Render1: north side dominated, east Moorish facade compressed; render2 NE azimuth, domes enlarged, fan roof replaced with block slabs
+- Independent review: Substitute-only; west annex height/roof inferred; LIBERTY lettering and blade sign omitted; dome top now 14.05m, flagpoles to ~20m excluded from total.
+
+## Judge / review summary
+
+Review verdicts: Verdict: **PUBLISHABLE (substitute sources)** (held=false) | Verdict: **PUBLISHABLE_SUBSTITUTE_SOURCES** (held=false) independentReview: recorded (separate agent)

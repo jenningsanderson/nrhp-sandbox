@@ -1,0 +1,60 @@
+---
+nrhp_ref: '10000520'
+nrhp_refs_all:
+- '10000520'
+name: Reed and Bowles Trading Post
+state: montana
+county: Fergus
+county_slug: fergus
+city: Lewistown
+address: Joyland Rd
+gers_id: 74f0bff0-e801-4daf-a503-c78b2520a82f
+status: finished
+publishable: true
+held_reason: null
+lon: -109.45689169999997
+lat: 47.08781963200005
+eave_height_m: 2.6
+total_height_m: 3.65
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000520.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000520.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000520
+  review: pipeline/manual-review/10000520-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: Footprint 10.5 x 8.1m (84 m2, ML), 3.2m from NRHP point; plausible for two-section
+    cabin. No nomination plan dimensions given.
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/10000520.py
+model_file: models/montana/fergus/models-by-gers/74f0bff0-e801-4daf-a503-c78b2520a82f.gltf
+index: models/montana/fergus/index.yaml
+---
+
+# 10000520 — Reed and Bowles Trading Post
+
+Joyland Rd, Lewistown, Fergus County, Montana.
+
+Status **finished**. GERS `74f0bff0-e801-4daf-a503-c78b2520a82f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/10000520.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 10.5 x 8.1m (84 m2, ML), 3.2m from NRHP point; plausible for two-section cabin. No nomination plan dimensions given.
+
+## Gaps
+
+- Photos PDF not digitized ('has not yet been digitized'); substitute photos embedded in nomination Text PDF pp.29-38 viewed and cited
+- Stockade/other post cabins long gone - cabin only, per nomination
+- Z-bracing, adze marks, dirt floor not modeled; log colour estimated (B/W)
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

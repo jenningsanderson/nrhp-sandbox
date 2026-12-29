@@ -1,0 +1,55 @@
+---
+nrhp_ref: '100005321'
+nrhp_refs_all:
+- '100005321'
+name: Buena Vista Social Clubhouse
+state: oregon
+county: Clackamas
+county_slug: clackamas
+city: Oregon City
+address: 1601 Jackson St.
+gers_id: 9a40e3bb-7dc9-4e1c-9f9a-3bd6cdf7ad91
+status: finished
+publishable: true
+held_reason: null
+lon: -122.5932435
+lat: 45.3605844
+eave_height_m: 4.4
+total_height_m: 8.0
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005321.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005321.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005321
+  review: pipeline/manual-review/100005321-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/100005321.py
+model_file: models/oregon/clackamas/models-by-gers/9a40e3bb-7dc9-4e1c-9f9a-3bd6cdf7ad91.gltf
+index: models/oregon/clackamas/index.yaml
+---
+
+# 100005321 — Buena Vista Social Clubhouse
+
+1601 Jackson St., Oregon City, Clackamas County, Oregon.
+
+Status **finished**. GERS `9a40e3bb-7dc9-4e1c-9f9a-3bd6cdf7ad91`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100005321.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Porch/opening layout inferred from folk clubhouse form, not verified in nomination photos; label retained
+- Render1->2 iteration in REVIEW.md
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

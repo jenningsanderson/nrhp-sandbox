@@ -1,0 +1,128 @@
+---
+nrhp_ref: '91000064'
+nrhp_refs_all:
+- '91000064'
+name: Glenn, Hugh, House
+state: oregon
+county: Wasco
+county_slug: wasco
+city: The Dalles
+address: 100 W. Ninth St.
+gers_id: f7d53745-b6fc-4824-a5bc-291b85c33132
+status: finished
+publishable: true
+held_reason: null
+lon: -121.1889415
+lat: 45.5978048
+eave_height_m: 5.8
+total_height_m: 9.6
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000064.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000064.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000064
+  review: pipeline/manual-review/91000064-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/91000064.py
+model_file: models/oregon/wasco/models-by-gers/f7d53745-b6fc-4824-a5bc-291b85c33132.gltf
+index: models/oregon/wasco/index.yaml
+---
+
+# 91000064 — Glenn, Hugh, House
+
+100 W. Ninth St., The Dalles, Wasco County, Oregon.
+
+Status **finished**. GERS `f7d53745-b6fc-4824-a5bc-291b85c33132`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000064.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- F
+- o
+- o
+- t
+- p
+- r
+- i
+- n
+- t
+-  
+- r
+- o
+- t
+- a
+- t
+- e
+- d
+- /
+- l
+- a
+- r
+- g
+- e
+- r
+-  
+- i
+- n
+- c
+- l
+- .
+-  
+- p
+- o
+- r
+- c
+- h
+- e
+- s
+- ;
+-  
+- t
+- u
+- r
+- r
+- e
+- t
+-  
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+-  
+- a
+- p
+- p
+- r
+- o
+- x
+-  
+- f
+- r
+- o
+- m
+-  
+- p
+- h
+- o
+- t
+- o
+- s
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

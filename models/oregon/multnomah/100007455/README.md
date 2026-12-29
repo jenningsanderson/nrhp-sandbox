@@ -1,0 +1,117 @@
+---
+nrhp_ref: '100007455'
+nrhp_refs_all:
+- '100007455'
+name: Dean’s Beauty Salon and Barber Shop
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 213-215 NE Hancock St.
+gers_id: a5631b3b-056f-4895-a5e5-70e11aa9446f
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6633319
+lat: 45.5366346
+eave_height_m: 3.7
+total_height_m: 3.95
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007455.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007455.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007455
+  review: pipeline/manual-review/100007455-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/100007455.py
+model_file: models/oregon/multnomah/models-by-gers/a5631b3b-056f-4895-a5e5-70e11aa9446f.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 100007455 — Dean’s Beauty Salon and Barber Shop
+
+213-215 NE Hancock St., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `a5631b3b-056f-4895-a5e5-70e11aa9446f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007455.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- E
+- a
+- s
+- t
+-  
+- s
+- l
+- o
+- p
+- e
+- d
+-  
+- g
+- l
+- a
+- z
+- i
+- n
+- g
+-  
+- m
+- o
+- d
+- e
+- l
+- l
+- e
+- d
+-  
+- v
+- e
+- r
+- t
+- i
+- c
+- a
+- l
+- ;
+-  
+- t
+- r
+- a
+- n
+- s
+- o
+- m
+-  
+- A
+- C
+-  
+- u
+- n
+- i
+- t
+- s
+-  
+- o
+- m
+- i
+- t
+- t
+- e
+- d
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

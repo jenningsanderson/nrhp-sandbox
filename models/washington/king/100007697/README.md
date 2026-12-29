@@ -1,0 +1,57 @@
+---
+nrhp_ref: '100007697'
+nrhp_refs_all:
+- '100007697'
+name: Arreguin, Alfredo & Susan Lytle, House and Studio
+state: washington
+county: King
+county_slug: king
+city: Seattle
+address: 2412 NE 80th St.
+gers_id: b4771f30-ec51-4ca8-a28c-111f402b8786
+status: finished
+publishable: true
+held_reason: null
+lon: -122.3012936
+lat: 47.6868192
+eave_height_m: 3.7
+total_height_m: 8.02
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007697.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007697.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007697
+  review: pipeline/manual-review/100007697-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 2
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: 'Review verdicts: Verdict: FINISHED (sculptor critical self-judge; independent review
+    not claimed) judgeSelfCheck: features=3.5, footprint=4.5, massing=3.5, materials=3.5, openings=2.5
+    reviewNote: Sculptor critical self-check; independent review not claimed (separate pass).'
+sculpt: sculpt.py
+source_script: pipeline/manual/100007697.py
+model_file: models/washington/king/models-by-gers/b4771f30-ec51-4ca8-a28c-111f402b8786.gltf
+index: models/washington/king/index.yaml
+---
+
+# 100007697 — Arreguin, Alfredo & Susan Lytle, House and Studio
+
+2412 NE 80th St., Seattle, King County, Washington.
+
+Status **finished**. GERS `b4771f30-ec51-4ca8-a28c-111f402b8786`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007697.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Substitute source only; no nomination photos viewed
+- Fenestration/door position inferred
+- Cross-gable orientation inferred
+
+## Judge / review summary
+
+Review verdicts: Verdict: FINISHED (sculptor critical self-judge; independent review not claimed) judgeSelfCheck: features=3.5, footprint=4.5, massing=3.5, materials=3.5, openings=2.5 reviewNote: Sculptor critical self-check; independent review not claimed (separate pass).

@@ -1,0 +1,141 @@
+---
+nrhp_ref: '93001565'
+nrhp_refs_all:
+- '93001565'
+name: Haycox, Ernest, Estate
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 4700 SW. Humphrey Blvd.
+gers_id: 14985cab-af80-4566-b790-43cb78d72c63
+status: finished
+publishable: true
+held_reason: null
+lon: -122.7250232
+lat: 45.5048164
+eave_height_m: 5.4
+total_height_m: 9.6
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001565.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001565.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001565
+  review: pipeline/manual-review/93001565-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/93001565.py
+model_file: models/oregon/multnomah/models-by-gers/14985cab-af80-4566-b790-43cb78d72c63.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 93001565 — Haycox, Ernest, Estate
+
+4700 SW. Humphrey Blvd., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `14985cab-af80-4566-b790-43cb78d72c63`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001565.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- L
+- o
+- n
+- g
+-  
+- f
+- o
+- o
+- t
+- p
+- r
+- i
+- n
+- t
+-  
+- i
+- n
+- c
+- l
+- u
+- d
+- e
+- s
+-  
+- w
+- i
+- n
+- g
+- s
+- ;
+-  
+- c
+- e
+- n
+- t
+- r
+- e
+-  
+- b
+- l
+- o
+- c
+- k
+-  
+- r
+- o
+- o
+- t
+- e
+- d
+-  
+- a
+- t
+-  
+- c
+- e
+- n
+- t
+- r
+- o
+- i
+- d
+- ,
+-  
+- w
+- i
+- n
+- g
+-  
+- h
+- e
+- i
+- g
+- h
+- t
+- s
+-  
+- s
+- i
+- m
+- p
+- l
+- i
+- f
+- i
+- e
+- d
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

@@ -1,0 +1,148 @@
+---
+nrhp_ref: '100001773'
+nrhp_refs_all:
+- '100001773'
+name: Foster-Simmons House
+state: oregon
+county: Lane
+county_slug: lane
+city: Eugene
+address: 417 E. 13th Ave.
+gers_id: fcd1e9c6-cd45-4282-b7b0-0e8f3d26c3b6
+status: finished
+publishable: true
+held_reason: null
+lon: -123.0864621
+lat: 44.0456935
+eave_height_m: 6.4
+total_height_m: 9.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001773.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001773.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001773
+  review: pipeline/manual-review/100001773-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/100001773.py
+model_file: models/oregon/lane/models-by-gers/fcd1e9c6-cd45-4282-b7b0-0e8f3d26c3b6.gltf
+index: models/oregon/lane/index.yaml
+---
+
+# 100001773 — Foster-Simmons House
+
+417 E. 13th Ave., Eugene, Lane County, Oregon.
+
+Status **finished**. GERS `fcd1e9c6-cd45-4282-b7b0-0e8f3d26c3b6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100001773.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- N
+- o
+- m
+- i
+- n
+- a
+- t
+- i
+- o
+- n
+-  
+- p
+- h
+- o
+- t
+- o
+- s
+-  
+- n
+- o
+- t
+-  
+- d
+- i
+- g
+- i
+- t
+- i
+- z
+- e
+- d
+-  
+- i
+- n
+-  
+- T
+- e
+- x
+- t
+-  
+- P
+- D
+- F
+- ;
+-  
+- l
+- a
+- b
+- e
+- l
+- l
+- e
+- d
+-  
+- f
+- i
+- g
+- u
+- r
+- e
+- /
+- p
+- l
+- a
+- n
+- -
+- r
+- e
+- v
+- i
+- e
+- w
+- e
+- d
+- ,
+-  
+- n
+- o
+- t
+-  
+- f
+- u
+- l
+- l
+-  
+- p
+- h
+- o
+- t
+- o
+-  
+- s
+- e
+- t
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

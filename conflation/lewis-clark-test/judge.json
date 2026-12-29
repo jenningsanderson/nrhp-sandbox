@@ -1,0 +1,262 @@
+{
+ "judge": "separate critical judge (did not sculpt originals), 2026-12-28",
+ "scale": "0-5 per axis; publishable requires footprintFit>=2.5 and no nomination-dimension contradiction; assumptive flagged, not index-promoted without confirmation",
+ "indexManifestEdited": false,
+ "friction": "Group A/B candidates cached (2026-11-18 queue / older extract), not re-verified vs Overture 2026-12-16.0; Group B nomination PDFs not cached locally, judged from REVIEW evidence + renders + scripts. Arsenal judge render is render4 (render3 already existed).",
+ "results": [
+  {
+   "ref": "88000434",
+   "name": "Algeria Shrine Temple",
+   "initialScores": {
+    "massingRoof": 3,
+    "openingsBays": 2.5,
+    "features": 3,
+    "materials": 2.5,
+    "footprintFit": 4,
+    "mean": 3.0
+   },
+   "largestDiscrepancy": "Moorish arch recess inverted (red flat + pale blind arches vs photo light interior/dark tracery); barrel vault same colour as flat roof, invisible; tower windows missing",
+   "judgeFix": "recess to light stone, blind arches dark-outlined, vault distinct mid-tone (re-toned after pale-dome read), stacked tower windows, diamond grid, balcony rail; pipeline/manual/88000434.py",
+   "iterations": "sculptor 2 + judge render3 (2 passes)",
+   "judgeRender": "pipeline/manual-review/88000434-render3.png",
+   "finalScores": {
+    "massingRoof": 3.5,
+    "openingsBays": 3.5,
+    "features": 4,
+    "materials": 3.5,
+    "footprintFit": 4,
+    "mean": 3.7
+   },
+   "finalStatus": "publishable",
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/0e68ba88-65ff-4ab0-a54a-5c3d34eb55f6.gltf",
+    "bytes": 285493,
+    "sha256": "88b56573ba21a41b925e804829eb5d6a72f0c68fea2d2ed0e564b2cf00de0915"
+   },
+   "remainingGaps": [
+    "diamond brick still simplified",
+    "north circular windows square-ish",
+    "unseen elevations sparse"
+   ]
+  },
+  {
+   "ref": "02000048",
+   "name": "Montana State Arsenal, Armory and Drill Hall",
+   "initialScores": {
+    "massingRoof": 3.5,
+    "openingsBays": 3,
+    "features": 3.5,
+    "materials": 4,
+    "footprintFit": 3.5,
+    "mean": 3.5
+   },
+   "largestDiscrepancy": "front windows on entry-bay edge sat behind pilasters/doors; signage omitted; entry reads off-centre in stepped ML footprint",
+   "judgeFix": "removed entry-bay (edge 10) panels, kept 3 east flank bays (edge 11), signage band (lettering not fabricated) + flagpole; pipeline/manual/02000048.py",
+   "iterations": "sculptor 3 + judge render4 (2 passes; render3 pre-existed)",
+   "judgeRender": "pipeline/manual-review/02000048-render4.png",
+   "finalScores": {
+    "massingRoof": 3.5,
+    "openingsBays": 3.5,
+    "features": 4,
+    "materials": 4,
+    "footprintFit": 3.5,
+    "mean": 3.7
+   },
+   "finalStatus": "publishable",
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/16e71681-e607-4dd2-8514-3d012f5ef647.gltf",
+    "bytes": 229141,
+    "sha256": "70d8a7347e06a75d26344f8b72d7b7e2b9472957306c45749c5abb6723a91a13"
+   },
+   "remainingGaps": [
+    "footprint front asymmetry vs symmetric 7-bay facade",
+    "glazing simplified",
+    "signage as band only"
+   ]
+  },
+  {
+   "ref": "80004273",
+   "name": "Silver Creek School",
+   "initialScores": {
+    "massingRoof": 2,
+    "openingsBays": 2.5,
+    "features": 2.5,
+    "materials": 3.5,
+    "footprintFit": 1.5,
+    "mean": 2.4
+   },
+   "largestDiscrepancy": "merged footprint 16.8x10.2 m/171 m2 cannot contain original 50x42 ft (15.2x12.8 m/195 m2) alone plus 1920s addition; modelled main 7.4 m wide vs 12.8 m nominal, long-narrow barn vs near-square school; vestibule/diamond underscaled, 4 south windows vs 3 in photo",
+   "judgeFix": "form fixes applied (vestibule widened, diamond enlarged, 3 south windows) then DEMOTED: script now writes held model with held=true/overtureBuildingId=null; publishable GERS file removed",
+   "iterations": "sculptor 2 + judge render3",
+   "judgeRender": "pipeline/manual-review/80004273-render3.png",
+   "finalScores": {
+    "massingRoof": 2.5,
+    "openingsBays": 3,
+    "features": 3,
+    "materials": 3.5,
+    "footprintFit": 1.5,
+    "mean": 2.7
+   },
+   "finalStatus": "held-demoted",
+   "model": {
+    "file": "conflation/lewis-clark-test/held/80004273.gltf",
+    "bytes": 40459,
+    "sha256": "717267b5844727411713bbfbdfb54182f16d5020d9e8d17037c830411a72092a"
+   },
+   "heldReason": "merged footprint contradicts nomination dimensions; needs latest-Overture/satellite footprint split before any GERS assignment"
+  },
+  {
+   "ref": "86003674",
+   "name": "Lincoln Community Hall",
+   "initialScores": {
+    "massingRoof": 3.5,
+    "openingsBays": 3,
+    "features": 3.5,
+    "materials": 3.5,
+    "footprintFit": 1,
+    "mean": 2.9
+   },
+   "largestDiscrepancy": "candidate polygon has no octagon; 24-ft-side octagon is 17.7 m across flats, leaving <3.7 m of 21.3 m polygon depth for south vestibule + 1920 rear addition; modelled octagon south wall y=-8.8 overhangs polygon y=-5.2 west of vestibule notch",
+   "judgeFix": "white vestibule door frame added, then DEMOTED: script writes held model held=true/overtureBuildingId=null; publishable GERS file removed. Shrinking octagon to fit polygon would contradict nomination, so not done",
+   "iterations": "sculptor 2 + judge render3",
+   "judgeRender": "pipeline/manual-review/86003674-render3.png",
+   "finalScores": {
+    "massingRoof": 3.5,
+    "openingsBays": 3.5,
+    "features": 3.5,
+    "materials": 3.5,
+    "footprintFit": 1,
+    "mean": 3.0
+   },
+   "finalStatus": "held-demoted",
+   "model": {
+    "file": "conflation/lewis-clark-test/held/86003674.gltf",
+    "bytes": 68533,
+    "sha256": "90d2e51ebd0298ccf8bf9aa3a732e2d32aea07116d73c6dfb35786f1b8799265"
+   },
+   "heldReason": "footprint polygon cannot contain octagon+vestibule+rear addition; needs footprint split/rematch in latest Overture"
+  },
+  {
+   "ref": "84002489",
+   "name": "Methodist-Episcopal Church of Marysville",
+   "initialScores": {
+    "massingRoof": 4,
+    "openingsBays": 4,
+    "features": 4,
+    "materials": 3,
+    "footprintFit": 2.5,
+    "mean": 3.5
+   },
+   "largestDiscrepancy": "footprint reassignment assumptive (queue candidate 33 m2 cabin impossible; chosen 101 m2 at Grand/3rd, ~105 m from NRHP point); render near-black, belfry louvers read glazed",
+   "judgeFix": "weathered gray-brown lightened, louver slats, larger ball finial, east board-and-batten battens; pipeline/manual/84002489.py. Footprint kept publishable-ASSUMPTIVE per address/marker/size/orientation convergence, explicitly not index-promotable without field/satellite confirmation",
+   "iterations": "sculptor 2 + judge render3",
+   "judgeRender": "pipeline/manual-review/84002489-render3.png",
+   "finalScores": {
+    "massingRoof": 4,
+    "openingsBays": 4,
+    "features": 4.5,
+    "materials": 3.5,
+    "footprintFit": 2.5,
+    "mean": 3.7
+   },
+   "finalStatus": "publishable-assumptive",
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/8c0bdb19-1569-4511-9ba3-05b0feeb8fd4.gltf",
+    "bytes": 88828,
+    "sha256": "797c757525ee22ac05e7e5b6926225d8d07a75a47398c17ac95e4dbefc1fd10c"
+   },
+   "remainingGaps": [
+    "footprint identity inferred, confirm before index promotion",
+    "heights photo-estimated"
+   ]
+  },
+  {
+   "ref": "97001381",
+   "name": "Wolf Creek Hotel",
+   "initialScores": {
+    "massingRoof": 4,
+    "openingsBays": 4,
+    "features": 3.5,
+    "materials": 2.5,
+    "footprintFit": 4,
+    "mean": 3.6
+   },
+   "largestDiscrepancy": "attached log house rendered as white/gray clapboard like main block; east T-111 shed porch indistinguishable",
+   "judgeFix": "log house to brown drop-siding material + horizontal courses + matching gable, east shed porch distinct material; pipeline/manual/97001381.py",
+   "iterations": "sculptor 2 + judge render3",
+   "judgeRender": "pipeline/manual-review/97001381-render3.png",
+   "finalScores": {
+    "massingRoof": 4,
+    "openingsBays": 4,
+    "features": 4,
+    "materials": 3.5,
+    "footprintFit": 4,
+    "mean": 3.9
+   },
+   "finalStatus": "publishable",
+   "model": {
+    "file": "models/montana/lewis_and_clark/models-by-gers/0b214590-7535-441b-af40-70573b0a6e71.gltf",
+    "bytes": 180283,
+    "sha256": "c515841c16c37b71a58c8c300109d99cd4d6a5b687c186b875a526bdbf15b9c0"
+   },
+   "remainingGaps": [
+    "ice house/shed outbuildings not modelled",
+    "rear bay rhythm inferred",
+    "log-house depth from ML footprint"
+   ]
+  }
+ ],
+ "heldConfirmed": [
+  {
+   "ref": "70000357",
+   "name": "Former Montana Executive Mansion",
+   "finalStatus": "held-confirmed",
+   "model": {
+    "file": "conflation/lewis-clark-test/held/70000357.gltf",
+    "bytes": 144632,
+    "sha256": "44b65cc0d1bb07229a1af1945006018b632067c3c35d739ab4025f3f4c1c6efe"
+   },
+   "reason": "candidate 95eeca2a already finished as Kluge House 70000358 and 65 m2 cannot be 3-story 20-room mansion; evidence-form model only, held=true/overtureBuildingId=null verified in glTF extras; needs rematch to true mansion footprint"
+  },
+  {
+   "ref": "83003993",
+   "name": "Gilman State Bank",
+   "finalStatus": "held-confirmed",
+   "model": {
+    "file": "conflation/lewis-clark-test/held/83003993.gltf",
+    "bytes": 143796,
+    "sha256": "f497d3e74bbfed0dab5e6589016174b4e78806d5f53a125d438da348ea15dc92"
+   },
+   "reason": "queue candidate 5.4x6.6 m ruin/shed rejected; size-matching footprint ~490 m south of Gilman Main St site, no cached footprint within 198 m of Main St GPS; held model at nomination 30x60 ft dims, not sited. Note glTF extras overtureBuildingId='' (empty, not null)"
+  },
+  {
+   "ref": "95000380",
+   "name": "Power, C. B., Bungalow",
+   "finalStatus": "held-confirmed",
+   "model": {
+    "file": "conflation/lewis-clark-test/held/95000380.gltf",
+    "bytes": 146610,
+    "sha256": "d06c88cb29a6826c71c08eade78e6c25d2a884c0cdeaf211ab52dff451cd0750"
+   },
+   "reason": "5-building complex, only 2 cached footprints within 350 m, neither identifiable as main bungalow vs library/garage; main-house-only held model, other 4 buildings unmodelled. Note extras overtureBuildingId=''"
+  },
+  {
+   "ref": "02001686",
+   "name": "Regan, Thomas P., Cabin",
+   "finalStatus": "held-confirmed",
+   "model": {
+    "file": "conflation/lewis-clark-test/held/02001686.gltf",
+    "bytes": 54924,
+    "sha256": "00b973b65db9f57f0cb7ee4ea6685d3b7ffdb871a242cf686ad46bcaaa41d48c"
+   },
+   "reason": "no cached Overture footprint within 350 m, queue candidate 2.66 km away; remote forest cabin absent from extract; held evidence-form model. Note extras overtureBuildingId=''"
+  }
+ ],
+ "summary": {
+  "publishable": 3,
+  "publishableAssumptive": 1,
+  "heldDemoted": 2,
+  "heldConfirmed": 4,
+  "total": 10
+ }
+}

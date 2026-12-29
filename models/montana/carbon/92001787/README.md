@@ -1,0 +1,63 @@
+---
+nrhp_ref: '92001787'
+nrhp_refs_all:
+- '92001787'
+name: Brooder, Frank, House
+state: montana
+county: Carbon
+county_slug: carbon
+city: Fromberg
+address: 303 North St.
+gers_id: 8310cff2-ceaf-44fa-9db8-e20a56061a82
+status: finished
+publishable: true
+held_reason: null
+lon: -108.9109451
+lat: 45.3941925
+eave_height_m: 4.63
+total_height_m: 10.55
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001787.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001787.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001787
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 2
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 3
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/92001787.py
+model_file: models/montana/carbon/models-by-gers/8310cff2-ceaf-44fa-9db8-e20a56061a82.gltf
+index: models/montana/carbon/index.yaml
+---
+
+# 92001787 — Brooder, Frank, House
+
+303 North St., Fromberg, Carbon County, Montana.
+
+Status **finished**. GERS `8310cff2-ceaf-44fa-9db8-e20a56061a82`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001787.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Evidence (from index.yaml)
+
+- 2.5 story Colonial Revival house is square in plan, has a hipped roof, and a full-width front porch
+- brick, laid in English bond; rests on a brick foundation
+- corbeled brick chimneys are located at either end of the ridge
+- gable resting on a three-sided pavilion is centered on the front facade
+- Palladian window is located in the broken cornice of the pavilion's gable
+- full-width front porch is enclosed with bands of fixed windows and plywood infill
+
+## Gaps
+
+- FOOTPRINT MISMATCH: ML footprint east bump merges pavilion+enclosed porch and omits north bay and west porch; bay/porch sculpted proud of footprint per text/photos.
+- Enclosed (1950s) porch state sculpted, not 1909 open porch; removed south dormer not modeled; segmental arches simplified to flat lintels.
+- Non-contributing garage separate, omitted; cottage windows behind enclosed porch obscured.
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

@@ -1,0 +1,132 @@
+---
+nrhp_ref: 06000097
+nrhp_refs_all:
+- 06000097
+name: Enterprise Planing Mill
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 50 SE Yamhill St.
+gers_id: 51ca6b1d-704a-421c-87a4-9071394b3525
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6655282
+lat: 45.5156461
+eave_height_m: 7.8
+total_height_m: 8.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000097.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000097.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000097
+  review: pipeline/manual-review/06000097-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/06000097.py
+model_file: models/oregon/multnomah/models-by-gers/51ca6b1d-704a-421c-87a4-9071394b3525.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 06000097 — Enterprise Planing Mill
+
+50 SE Yamhill St., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `51ca6b1d-704a-421c-87a4-9071394b3525`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06000097.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- 1
+- 9
+- 8
+- 8
+-  
+- e
+- a
+- s
+- t
+-  
+- a
+- d
+- d
+- i
+- t
+- i
+- o
+- n
+-  
+- e
+- x
+- c
+- l
+- u
+- d
+- e
+- d
+- /
+- l
+- a
+- b
+- e
+- l
+- l
+- e
+- d
+-  
+- i
+- n
+-  
+- g
+- a
+- p
+- s
+- ;
+-  
+- f
+- o
+- o
+- t
+- p
+- r
+- i
+- n
+- t
+-  
+- r
+- e
+- c
+- t
+- a
+- n
+- g
+- u
+- l
+- a
+- r
+-  
+- m
+- a
+- i
+- n
+-  
+- b
+- l
+- o
+- c
+- k
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

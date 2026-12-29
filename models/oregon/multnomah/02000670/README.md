@@ -1,0 +1,54 @@
+---
+nrhp_ref: '02000670'
+nrhp_refs_all:
+- '02000670'
+name: Portland Railway, Light and Power Sellwood Division Carbarn Office and Clubhouse
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 8825 SE. 11th Ave.
+gers_id: c04e73a3-78a5-4633-94ed-3c22454143ee
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6552991
+lat: 45.4589091
+eave_height_m: 7.6
+total_height_m: 8.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000670.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000670.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000670
+  review: pipeline/manual-review/02000670-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: publishable independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/02000670.py
+model_file: models/oregon/multnomah/models-by-gers/c04e73a3-78a5-4633-94ed-3c22454143ee.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 02000670 — Portland Railway, Light and Power Sellwood Division Carbarn Office and Clubhouse
+
+8825 SE. 11th Ave., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `c04e73a3-78a5-4633-94ed-3c22454143ee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000670.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+- Render iteration in REVIEW
+
+## Judge / review summary
+
+Review verdicts: Verdict: publishable independentReview: recorded (separate agent)

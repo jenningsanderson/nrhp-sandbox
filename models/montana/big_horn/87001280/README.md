@@ -1,0 +1,54 @@
+---
+nrhp_ref: '87001280'
+nrhp_refs_all:
+- '87001280'
+name: Stevens, Dominic, House
+state: montana
+county: Big Horn
+county_slug: big_horn
+city: Lodge Grass
+address: 10 W. Hester Ave.
+gers_id: 7e84ab0e-ec31-4d5d-ba66-22dafa413891
+status: finished
+publishable: true
+held_reason: null
+lon: -107.36828422599996
+lat: 45.31367589200005
+eave_height_m: 3.5
+total_height_m: 7.6
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001280.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001280.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001280
+  review: pipeline/manual-review/87001280-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-tierB-threshold
+  provisional: true
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/87001280.py
+model_file: models/montana/big_horn/models-by-gers/7e84ab0e-ec31-4d5d-ba66-22dafa413891.gltf
+index: models/montana/big_horn/index.yaml
+---
+
+# 87001280 — Stevens, Dominic, House
+
+10 W. Hester Ave., Lodge Grass, Big Horn County, Montana.
+
+Status **finished**. GERS `7e84ab0e-ec31-4d5d-ba66-22dafa413891`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001280.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Jerkinhead approximated as hipped gable; porch hip as slab
+- Block rustication via coursing bands
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

@@ -1,0 +1,56 @@
+---
+nrhp_ref: '93001511'
+nrhp_refs_all:
+- '93001511'
+name: Mt. Hood Hotel Annex
+state: oregon
+county: Hood River
+county_slug: hood_river
+city: Hood River
+address: 102--108 Oak St.
+gers_id: 0ea072eb-650e-479a-b52f-49f21b8caf09
+status: finished
+publishable: true
+held_reason: null
+lon: -121.5115362
+lat: 45.7090447
+eave_height_m: 10.6
+total_height_m: 13.0
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001511.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001511.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001511
+  review: pipeline/manual-review/93001511-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: Publishable, held=false preserved. Footprint 30.2x30.0m matches
+    text 100x100ft; S storefronts/transoms, parapet stucco panels, deep cornice vs Photos pp.19/23 checked
+    independently. independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/93001511.py
+model_file: models/oregon/hood_river/models-by-gers/0ea072eb-650e-479a-b52f-49f21b8caf09.gltf
+index: models/oregon/hood_river/index.yaml
+---
+
+# 93001511 — Mt. Hood Hotel Annex
+
+102--108 Oak St., Hood River, Hood River County, Oregon.
+
+Status **finished**. GERS `0ea072eb-650e-479a-b52f-49f21b8caf09`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001511.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Flat-ground model cannot show slope (2 stories S vs 3+basement N); courtyard modelled as roof mass, skylights simplified; sign omitted
+- Independent review render2->3: Chimney was at cx+12.5 (x=10.9), outside east footprint edge x=9.8 and detached in render2; moved inside east parapet (x=8.2). Courtyard changed from raised mass to dark recessed 14x40ft well panel flush with roof + skylights. Remaining: Slope storey difference, sign, courtyard depth still simplified (labelled).
+
+## Judge / review summary
+
+Review verdicts: Verdict: Publishable, held=false preserved. Footprint 30.2x30.0m matches text 100x100ft; S storefronts/transoms, parapet stucco panels, deep cornice vs Photos pp.19/23 checked independently. independentReview: recorded (separate agent)

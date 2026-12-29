@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "maplibre-gl": "^4.7.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  },
+  "name": "helena-procedural-buildings",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "data": "python3 pipeline/build_data.py",
+    "dev": "vite --host 0.0.0.0",
+    "preview": "vite preview --host 0.0.0.0",
+    "models": "python3 pipeline/build_nrhp_models.py && python3 pipeline/build_capitol_temporal.py && python3 pipeline/render_model_preview.py",
+    "match-nrhp": "python3 pipeline/match_nrhp_states.py oregon montana",
+    "osm-candidates": "python3 pipeline/build_osm_change_candidates.py",
+    "validate-osm": "python3 pipeline/validate_osm_nrhp_ids.py",
+    "tagged-elsewhere": "python3 pipeline/build_tagged_elsewhere.py"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

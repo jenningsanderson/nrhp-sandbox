@@ -1,0 +1,56 @@
+---
+nrhp_ref: '95000690'
+nrhp_refs_all:
+- '95000690'
+name: Hill Hotel
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 2255--2261 Burnside St.
+gers_id: f79a181d-03f6-4c9e-8828-6f2b341bf4f4
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6975696
+lat: 45.523631
+eave_height_m: 17
+total_height_m: 18.5
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000690.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000690.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000690
+  review: pipeline/manual-review/95000690-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: medium
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: Publishable manual model (sculptor review; independent review
+    is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate
+    agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/95000690.py
+model_file: models/oregon/multnomah/models-by-gers/f79a181d-03f6-4c9e-8828-6f2b341bf4f4.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 95000690 — Hill Hotel
+
+2255--2261 Burnside St., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `f79a181d-03f6-4c9e-8828-6f2b341bf4f4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95000690.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred
+- Colours from nomination materials; B&W photos do not document paint colour
+
+## Judge / review summary
+
+Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)

@@ -1,0 +1,92 @@
+---
+nrhp_ref: 06001093
+nrhp_refs_all:
+- 06001093
+name: Teton County Courthouse
+state: montana
+county: Teton
+county_slug: teton
+city: Choteau
+address: 1 Main Ave. S
+gers_id: 19e78779-de10-47a7-91a8-61d85542d142
+status: finished
+publishable: true
+held_reason: null
+lon: -112.1821926
+lat: 47.810674
+eave_height_m: 5.0
+total_height_m: 17.7
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001093.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001093.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001093
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: 'Moderate: OSM footprint is simplified rotated main rectangle 17.7x25.7m with no
+    wing notches; central E/W wings project ~2.3m beyond it per text/photos. South additions anchored
+    inside OSM addition polygon. Tower/porch project north of front face as photographed.'
+  gaps_count: null
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/06001093.py
+model_file: models/montana/teton/models-by-gers/19e78779-de10-47a7-91a8-61d85542d142.gltf
+index: models/montana/teton/index.yaml
+---
+
+# 06001093 — Teton County Courthouse
+
+1 Main Ave. S, Choteau, Teton County, Montana.
+
+Status **finished**. GERS `19e78779-de10-47a7-91a8-61d85542d142`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06001093.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Evidence (from index.yaml)
+
+- two-and-a-half story, Italian Renaissance Revival style building
+- ashlar sandstone walls are constructed in regular courses, with a stone water table
+- walls below the water table are slightly battered
+- hipped roof with three half-hipped roof dormers
+- octagonal cupola vent and a large interior brick chimney
+- front facade is dominated by a square tower that rises three stories above the flat roof of the front entrance porch
+
+## Footprint mismatch
+
+Moderate: OSM footprint is simplified rotated main rectangle 17.7x25.7m with no wing notches; central E/W wings project ~2.3m beyond it per text/photos. South additions anchored inside OSM addition polygon. Tower/porch project north of front face as photographed.
+
+## Gaps
+
+- S
+- e
+- e
+-  
+- R
+- E
+- V
+- I
+- E
+- W
+- .
+- m
+- d
+-  
+- g
+- a
+- p
+- s
+-  
+- s
+- e
+- c
+- t
+- i
+- o
+- n
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

@@ -1,0 +1,60 @@
+---
+nrhp_ref: '77000114'
+nrhp_refs_all:
+- '77000114'
+name: Ewing-Snell Ranch
+state: montana
+county: Carbon
+county_slug: carbon
+city: Dryhead
+address: S of Dryhead
+gers_id: bad26195-d872-4182-b69d-5f73a71fbfeb
+status: finished
+publishable: true
+held_reason: null
+lon: -108.26428872599996
+lat: 45.08388645200006
+eave_height_m: null
+total_height_m: 3.265615701675415
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000114.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000114.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000114
+  review: pipeline/manual-review/77000114-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 4
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: Footprint 10.1x9.9m L-ish polygon followed; house L-plan reads weakly in ML polygon,
+    flagged.
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/77000114.py
+model_file: models/montana/carbon/models-by-gers/bad26195-d872-4182-b69d-5f73a71fbfeb.gltf
+index: models/montana/carbon/index.yaml
+---
+
+# 77000114 — Ewing-Snell Ranch
+
+S of Dryhead, Dryhead, Carbon County, Montana.
+
+Status **finished**. GERS `bad26195-d872-4182-b69d-5f73a71fbfeb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77000114.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 10.1x9.9m L-ish polygon followed; house L-plan reads weakly in ML polygon, flagged.
+
+## Gaps
+
+- Complex of 2+ contributing buildings: only matched ranch house modelled, shop/chicken house/sheds excluded
+- Hip+front-gable junction simplified; porch roof is slab, posts plain
+- Log chinking texture not modelled; colours inferred (B&W photos)
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

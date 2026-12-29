@@ -1,0 +1,54 @@
+---
+nrhp_ref: '73001575'
+nrhp_refs_all:
+- '73001575'
+name: Kam Wah Chung Company Building
+state: oregon
+county: Grant
+county_slug: grant
+city: John Day
+address: Canton St., John Day City Park
+gers_id: bf60c903-db79-4a04-a8a0-8b5a0a79e810
+status: finished
+publishable: true
+held_reason: null
+lon: -118.9568984
+lat: 44.4186591
+eave_height_m: 4.95
+total_height_m: 7.0
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001575.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001575.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001575
+  review: pipeline/manual-review/73001575-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/73001575.py
+model_file: models/oregon/grant/models-by-gers/bf60c903-db79-4a04-a8a0-8b5a0a79e810.gltf
+index: models/oregon/grant/index.yaml
+---
+
+# 73001575 — Kam Wah Chung Company Building
+
+Canton St., John Day City Park, John Day, Grant County, Oregon.
+
+Status **finished**. GERS `bf60c903-db79-4a04-a8a0-8b5a0a79e810`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/73001575.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Upper-story offset approximated; balcony/stair simplified
+- Render1: wood upper storey overpowered stone base vs photo - upper volume shrunk, roof lowered
+
+## Judge / review summary
+
+Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)

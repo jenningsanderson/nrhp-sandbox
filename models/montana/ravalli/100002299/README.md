@@ -1,0 +1,60 @@
+---
+nrhp_ref: '100002299'
+nrhp_refs_all:
+- '100002299'
+name: St. Mary Peak Lookout
+state: montana
+county: Ravalli
+county_slug: ravalli
+city: Stevensville
+address: St. Mary Peak, Stevensville Ranger Dist., Bitterroot NF
+gers_id: 2575627f-97ee-4334-a8af-ddfecfcaf1d9
+status: finished
+publishable: true
+held_reason: null
+lon: -114.24392999999998
+lat: 46.51175000000006
+eave_height_m: 4.99
+total_height_m: 7.14
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002299.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002299.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002299
+  review: pipeline/manual-review/100002299-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-threshold
+  provisional: true
+  footprint_mismatch: Footprint 6.7x5.5m/37m2 = cab+catwalk extent (cab itself 4.27m sq per text); Overture
+    h13.0 rejected - total modeled ~6.5m (8ft base+cab+roof).
+  gaps_count: 3
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/100002299.py
+model_file: models/montana/ravalli/models-by-gers/2575627f-97ee-4334-a8af-ddfecfcaf1d9.gltf
+index: models/montana/ravalli/index.yaml
+---
+
+# 100002299 — St. Mary Peak Lookout
+
+St. Mary Peak, Stevensville Ranger Dist., Bitterroot NF, Stevensville, Ravalli County, Montana.
+
+Status **finished**. GERS `2575627f-97ee-4334-a8af-ddfecfcaf1d9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100002299.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 6.7x5.5m/37m2 = cab+catwalk extent (cab itself 4.27m sq per text); Overture h13.0 rejected - total modeled ~6.5m (8ft base+cab+roof).
+
+## Gaps
+
+- Photos PDF not digitized - substitute embedded nomination photos Text pp25-26 viewed, cited
+- Guy wires + radio antenna omitted (thin lines)
+- Stone base is flat color, no rubble texture; stair stringers simplified to treads
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

@@ -1,0 +1,61 @@
+---
+nrhp_ref: '07001261'
+nrhp_refs_all:
+- '07001261'
+name: Pearson Mortuary
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 301 NE Knott St.
+gers_id: e870f667-9fbe-4f41-822a-970ec7e1b3b9
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6629390699109
+lat: 45.542113733406254
+eave_height_m: 4.6
+total_height_m: 7.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001261.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001261.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001261
+  review: pipeline/manual-review/07001261-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: assumptive-delineated-lobe
+  provisional: true
+  footprint_mismatch: merged-oversize-delineated-lobe
+  gaps_count: 2
+  judge_summary: 'Review verdicts: Verdict: HELD — Footprint 609m2 merges single-story mortuary with detached
+    contributing garage at NE corner into one mass; modelled on footprint, needs split/rematch | Verdict:
+    Held for rematch after independent review. independentReviewNote: same-agent critical judge render1-3
+    (depth 2/2, cannot spawn separate reviewer); NOT independent review'
+sculpt: sculpt.py
+source_script: pipeline/manual/07001261.py
+model_file: models/oregon/multnomah/models-by-gers/e870f667-9fbe-4f41-822a-970ec7e1b3b9.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 07001261 — Pearson Mortuary
+
+301 NE Knott St., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `e870f667-9fbe-4f41-822a-970ec7e1b3b9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07001261.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+merged-oversize-delineated-lobe
+
+## Gaps
+
+- Main/garage/addition lobes modelled at separate heights in one shared polygon
+- Balustrade railing simplified
+
+## Judge / review summary
+
+Review verdicts: Verdict: HELD — Footprint 609m2 merges single-story mortuary with detached contributing garage at NE corner into one mass; modelled on footprint, needs split/rematch | Verdict: Held for rematch after independent review. independentReviewNote: same-agent critical judge render1-3 (depth 2/2, cannot spawn separate reviewer); NOT independent review

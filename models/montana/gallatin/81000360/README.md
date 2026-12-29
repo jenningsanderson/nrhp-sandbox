@@ -1,0 +1,54 @@
+---
+nrhp_ref: '81000360'
+nrhp_refs_all:
+- '81000360'
+name: Dry Creek School
+state: montana
+county: Gallatin
+county_slug: gallatin
+city: Manhattan
+address: E of Manhattan
+gers_id: c8abf2d5-f5b5-4761-8182-891cabc2731c
+status: finished
+publishable: true
+held_reason: null
+lon: -111.21792395
+lat: 45.87487225
+eave_height_m: 3.7
+total_height_m: 6.4
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000360.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000360.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000360
+  review: pipeline/manual-review/81000360-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: null
+  provisional: null
+  footprint_mismatch: null
+  gaps_count: 2
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/81000360.py
+model_file: models/montana/gallatin/models-by-gers/c8abf2d5-f5b5-4761-8182-891cabc2731c.gltf
+index: models/montana/gallatin/index.yaml
+---
+
+# 81000360 — Dry Creek School
+
+E of Manhattan, Manhattan, Gallatin County, Montana.
+
+Status **finished**. GERS `c8abf2d5-f5b5-4761-8182-891cabc2731c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000360.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- Queue point 549m W of school; identity convergence strong
+- Open cupola posts simplified
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/81000360-REVIEW.md`._

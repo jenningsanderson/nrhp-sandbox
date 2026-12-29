@@ -1,0 +1,64 @@
+# --- migrated layout: repo-root-relative paths (models/<state>/<county>/<ref>/sculpt.py) ---
+import sys as _sys
+from pathlib import Path as _Path
+_REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/sculpt_lib.py').exists())
+for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
+    if str(_p) not in _sys.path:
+        _sys.path.insert(0, str(_p))
+import sys
+from pathlib import Path
+sys.path.insert(0, str((_REPO / 'pipeline/manual')))
+from _batch2_builder import B
+from _t4_helpers import F, finish
+# Joseph Fisher House, Stevensville. Text: wood frame 1st pyramidal cottage,
+# square massing pyramidal roof basically symmetrical, narrow clapboard
+# corner boards, concrete foundation, asphalt shingles, exposed rafters
+# overhanging eaves, beadboard frieze band, 3 dormers (front gabled, 2 shed)
+# wood-shingle sided, pedimented window heads, east front deeply recessed
+# central porch entry in north porch wall, window each side + 3 bands in
+# recess, gabled dormer above porch, north central 2/2 flanked fixed,
+# south 2 symmetrical 1/1 + shed dormer, west small central hip projection,
+# SW enclosed porch lower hip band windows. Photo E/S: mid-dark walls,
+# light trim, pyramidal roof, E gable dormer, S shed dormer.
+# Footprint 10.4x13.9/89m2 notched E = recessed porch; walls as-is.
+b = B("91000739", wall=(0.58,0.50,0.44), roof=(0.34,0.31,0.29),
+      trim=(0.90,0.88,0.82), accent=(0.40,0.32,0.27))
+f = F(b, -12)  # u east-ish (front +u); v north-ish
+f.walls(-0.3, 0, 9.2, 9.2, 0.45, mat="stone")  # indep: square massing per text/photo
+f.walls(-1.05, 0, 7.7, 9.2, 3.35, 0.4)  # indep z-render: recess carved, not solid east wall
+for _dv in (-3.35, 3.35): f.walls(3.55, _dv, 1.5, 2.5, 3.35, 0.4)  # east wings flanking recess
+f.walls(-0.3, 0, 9.38, 9.38, 3.38, 3.02, mat="trim")  # beadboard frieze band
+f.hip(-0.3, 0, 9.2, 9.2, 3.35, 6.30, over=0.70, ridge_frac=0.08)  # indep: true pyramidal over square plan
+# east recessed porch: dark inset, posts, entry north wall, band windows
+f.box("accent", 2.82, 0.4, 0.05, 3.05, 0.18, 4.3)  # recess back wall
+f.panels(2.82, 0.4, 0.18, 4.3, "+u", 3, 1.15, 2.6, w=0.70)
+f.panels(3.55, 2.1, 1.5, 0.18, "-v", 1, 0.05, 2.55, w=0.92, door_at=0)  # entry in north porch wall
+for dv in (-1.55, 2.35):
+    f.box("trim", 4.55, dv, 0, 3.1, 0.24, 0.24)  # porch posts at east face
+
+f.panels(-0.3, 0, 9.2, 9.2, "+u", 2, 1.1, 2.7, w=0.85, arch=True, ts=[0.14, 0.86])
+# north: central 2/2 flanked fixed; south: 2 symmetrical 1/1
+f.panels(-0.3, 0, 9.2, 9.2, "+v", 3, 1.1, 2.7, w=0.85, arch=True, ts=[0.28, 0.5, 0.72])
+f.panels(-0.3, 0, 9.2, 9.2, "-v", 2, 1.1, 2.7, w=0.85, arch=True, ts=[0.32, 0.68])
+# west hip projection + SW enclosed porch band windows
+f.walls(-5.25, 0.6, 1.05, 3.0, 2.95)
+f.hip(-5.25, 0.6, 1.05, 3.0, 2.95, 3.75, over=0.32, ridge_frac=0.3)
+f.panels(-5.25, 0.6, 1.05, 3.0, "-u", 1, 1.05, 2.6, w=0.85)
+f.walls(-4.55, -4.15, 2.9, 2.1, 2.8)
+f.hip(-4.55, -4.15, 2.9, 2.1, 2.8, 3.65, over=0.35, ridge_frac=0.4)
+f.panels(-4.55, -4.15, 2.9, 2.1, "-v", 3, 1.55, 2.55, w=0.66)
+f.panels(-4.55, -4.15, 2.9, 2.1, "-u", 1, 0.05, 2.45, w=0.9, door_at=0)
+# dormers: east gabled above porch, south+north shed, shingle sided
+f.dormer(3.35, 0.4, "+u", 3.65, w=1.30, hgt=1.30)  # indep: dormer scale
+f.dormer(-0.3, -3.65, "-v", 3.65, w=1.55, hgt=1.20, shed=True)
+f.dormer(-0.3, 3.65, "+v", 3.65, w=1.55, hgt=1.20, shed=True)
+finish(b, eave=3.35, total=6.30,
+  height_source="1st + pyramidal roof/dormers from text/photo; Overture height 2.37m is eave underestimate",
+  quotes=["Text: 1st pyramidal cottage square, clapboard corner boards, overhanging eaves exposed rafters beadboard frieze, dormers front gabled + 2 shed shingle-sided, east recessed porch entry north wall, north 2/2 flanked fixed, south 2 symmetrical, west hip projection, SW enclosed porch band windows",
+          "Photo E/S viewed: mid-dark walls light trim, pyramidal roof, east gable dormer, south shed dormer, recessed porch"],
+  gaps=["Wall hue inferred from B&W photo value only (warm gray-brown), labeled",
+        "Pedimented heads/exposed rafters simplified; rear garage noncontributing omitted"],
+  mismatch="Footprint 89m2 notched east = recessed porch form; pyramidal roof over local envelope",
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/91000739-render3.png', 'footprintCheck': '89m2 notched footprint fits square cottage + recessed porch; publishable', 'changes': ['Square 9.2x9.2 massing + true pyramidal roof (was elongated footprint extrusion)', 'East porch genuinely recessed with side cheeks/posts (was protruding glass box)', 'Dormers scaled down, pedimented heads added'], 'gaps': ['Wall hue still inferred from B&W value']},
+  held=False,
+  photo_pages="Photos PDF p.1 east+south (p.2 caption)")

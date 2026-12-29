@@ -1,0 +1,1810 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Blaine
+countySlug: blaine
+counts:
+  entries: 6
+  finished: 6
+  held: 0
+  queued: 0
+  publishableRefs: 6
+models:
+  16ede446-4105-410c-810f-92010263de76:
+    gersId: 16ede446-4105-410c-810f-92010263de76
+    nrhpRefs:
+    - '94000867'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    modelFile: models-by-gers/16ede446-4105-410c-810f-92010263de76.gltf
+    modelPath: models/montana/blaine/models-by-gers/16ede446-4105-410c-810f-92010263de76.gltf
+    bytes: 132517
+    sha256: feec47bbdb1d8fde2c6aeb1d6e2d1153241728fc2a60e1ae22e620b81ed7e595
+    web:
+    - ref: '94000867'
+      name: Young Brothers Chevrolet Garage
+      city: Chinook
+      county: Blaine
+      address: 201 Pennsylvania St.
+      lon: -109.2327197
+      lat: 48.5936909
+      gers: 16ede446-4105-410c-810f-92010263de76
+      confidence: high
+      provisional: false
+      eave: 5.07
+      total: 8.3
+      heightSource: overture-height
+      bytes: 132517
+      triangles: 878
+      path: models/montana/blaine/models-by-gers/16ede446-4105-410c-810f-92010263de76.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Parapet/vault heights by photo proportion (side eave 4.6, vault crown 6.85, parapet 7.6, caps 8.3); Overture 5.07
+        treated as vault-mid
+      - 1935 rear addition roof sag not modeled; vault run continuous
+      - 1953/1978/early-1980s metal rear additions (L complex) not modeled
+      - Awning lettering omitted by design (striped awnings only); pole sign in photo not modeled
+      - South wall single window position approximate (text gives no bay)
+      footprintMismatch: 'MAJOR: ML footprint is the whole merged L complex (~48x55m) including 1953+ metal rear additions
+        extending south. Historic main block only modeled (59x140ft = 18.0x42.7m), occupying the north strip along the footprint
+        east facade edge (19m) and north edge (42m), which fit the nominated dimensions; southern/rear footprint area left
+        empty.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000867.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000867.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000867
+        evidence:
+        - large (59' x 140') rectangular long-span, arched roof, stucco building with a relatively ornate, Mission style facade
+        - Four pilasters extend above the roof line, the center two topped by decorative caps
+        - Large symmetrical fixed showroom windows with smaller transom lights above
+        - Relief horizontal banding graces the facade above both doors and windows and along the upper edge of the curvilinear
+          gable
+        - Along the north wall concrete pilasters are spaced at twelve-foot intervals
+        - The south side of the building is similar to the north except there is only one window
+        photoPages:
+        - 1
+        - 3
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''other-note'',
+        ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 16ede446-4105-410c-810f-92010263de76
+      nrhp:
+        ref: '94000867'
+        point:
+        - -109.23226429599998
+        - 48.593865780000044
+        polygon: null
+        name: Young Brothers Chevrolet Garage
+        resourceType: building
+        address: 201 Pennsylvania St.
+        city: Chinook
+        county: Blaine
+        state: MONTANA
+        certDate: 1994-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '94000867'
+        name: Young Brothers Chevrolet Garage
+        nrhpRef: '94000867'
+        buildingId: 16ede446-4105-410c-810f-92010263de76
+        eaveHeightM: 5.07
+        totalHeightM: 8.3
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''other-note'',
+          ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        city: Chinook
+        county: Blaine
+        address: 201 Pennsylvania St.
+        confidence: high
+        provisional: false
+        lon: -109.2327197
+        lat: 48.5936909
+        heightSource: overture-height
+        path: models/montana/94000867.gltf
+        bytes: 132517
+        triangles: 878
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Young Brothers Chevrolet Garage
+          photo:
+            additions: lower side wing at right; striped awnings and signage over both showroom windows
+            bays: 3
+            disagree: null
+            notes: Front/corner view; stucco Mission facade, central garage door flanked by large showroom windows, curvilinear
+              central parapet gable with relief banding; arched roof itself not visible behind parapet
+            porch: null
+            roof: arched roof concealed behind Mission parapet; low side roof visible at right
+            tower: pair of pyramidal-capped pilasters flanking central parapet gable
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/94000867.py
+          review: public/data/nrhp-enrich/manual-review/94000867-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 16ede446-4105-410c-810f-92010263de76
+          nrhpRef: '94000867'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000867
+          materials:
+            ref: '94000867'
+            name: Young Brothers Chevrolet Garage
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/94000867.py
+            model: public/models/montana/94000867.gltf
+            bytes: 132517
+            triangles: 878
+            eaveHeightM: 4.6
+            totalHeightM: 8.3
+            iterations: 3
+            gaps:
+            - Parapet/vault heights by photo proportion (side eave 4.6, vault crown 6.85, parapet 7.6, caps 8.3); Overture
+              5.07 treated as vault-mid
+            - 1935 rear addition roof sag not modeled; vault run continuous
+            - 1953/1978/early-1980s metal rear additions (L complex) not modeled
+            - Awning lettering omitted by design (striped awnings only); pole sign in photo not modeled
+            - South wall single window position approximate (text gives no bay)
+            review: public/data/nrhp-enrich/manual-review/94000867-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/94000867-render1.png
+            - public/data/nrhp-enrich/manual-review/94000867-render2.png
+            - public/data/nrhp-enrich/manual-review/94000867-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/94000867-photo-vs-render.png
+            footprintMismatch: 'MAJOR: ML footprint is the whole merged L complex (~48x55m) including 1953+ metal rear additions
+              extending south. Historic main block only modeled (59x140ft = 18.0x42.7m), occupying the north strip along the
+              footprint east facade edge (19m) and north edge (42m), which fit the nominated dimensions; southern/rear footprint
+              area left empty.'
+            materials:
+              nrhpRef: '94000867'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000867.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000867.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000867
+              textCache: .cache-nrhp-text/94000867.txt
+              photosCache: .cache-nrhp-photos/94000867.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              captionPagesViewed:
+              - 2
+              - 4
+              evidenceQuotes:
+              - large (59' x 140') rectangular long-span, arched roof, stucco building with a relatively ornate, Mission style
+                facade
+              - Four pilasters extend above the roof line, the center two topped by decorative caps
+              - Large symmetrical fixed showroom windows with smaller transom lights above
+              - Relief horizontal banding graces the facade above both doors and windows and along the upper edge of the curvilinear
+                gable
+              - Along the north wall concrete pilasters are spaced at twelve-foot intervals
+              - The south side of the building is similar to the north except there is only one window
+              gersId: 16ede446-4105-410c-810f-92010263de76
+              overtureRelease: 2026-11-18.0
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/94000867.py
+              reviewPath: public/data/nrhp-enrich/manual-review/94000867-REVIEW.md
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/94000867-render1.png
+              - public/data/nrhp-enrich/manual-review/94000867-render2.png
+              - public/data/nrhp-enrich/manual-review/94000867-render2-ne.png
+              - public/data/nrhp-enrich/manual-review/94000867-photo-vs-render.png
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 16ede446-4105-410c-810f-92010263de76
+        nrhpRef: '94000867'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000867
+        materials:
+          ref: '94000867'
+          name: Young Brothers Chevrolet Garage
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/94000867.py
+          model: public/models/montana/94000867.gltf
+          bytes: 132517
+          triangles: 878
+          eaveHeightM: 4.6
+          totalHeightM: 8.3
+          iterations: 3
+          gaps:
+          - Parapet/vault heights by photo proportion (side eave 4.6, vault crown 6.85, parapet 7.6, caps 8.3); Overture 5.07
+            treated as vault-mid
+          - 1935 rear addition roof sag not modeled; vault run continuous
+          - 1953/1978/early-1980s metal rear additions (L complex) not modeled
+          - Awning lettering omitted by design (striped awnings only); pole sign in photo not modeled
+          - South wall single window position approximate (text gives no bay)
+          review: public/data/nrhp-enrich/manual-review/94000867-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/94000867-render1.png
+          - public/data/nrhp-enrich/manual-review/94000867-render2.png
+          - public/data/nrhp-enrich/manual-review/94000867-render2-ne.png
+          - public/data/nrhp-enrich/manual-review/94000867-photo-vs-render.png
+          footprintMismatch: 'MAJOR: ML footprint is the whole merged L complex (~48x55m) including 1953+ metal rear additions
+            extending south. Historic main block only modeled (59x140ft = 18.0x42.7m), occupying the north strip along the
+            footprint east facade edge (19m) and north edge (42m), which fit the nominated dimensions; southern/rear footprint
+            area left empty.'
+          materials:
+            nrhpRef: '94000867'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000867.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000867.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000867
+            textCache: .cache-nrhp-text/94000867.txt
+            photosCache: .cache-nrhp-photos/94000867.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            captionPagesViewed:
+            - 2
+            - 4
+            evidenceQuotes:
+            - large (59' x 140') rectangular long-span, arched roof, stucco building with a relatively ornate, Mission style
+              facade
+            - Four pilasters extend above the roof line, the center two topped by decorative caps
+            - Large symmetrical fixed showroom windows with smaller transom lights above
+            - Relief horizontal banding graces the facade above both doors and windows and along the upper edge of the curvilinear
+              gable
+            - Along the north wall concrete pilasters are spaced at twelve-foot intervals
+            - The south side of the building is similar to the north except there is only one window
+            gersId: 16ede446-4105-410c-810f-92010263de76
+            overtureRelease: 2026-11-18.0
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/94000867.py
+            reviewPath: public/data/nrhp-enrich/manual-review/94000867-REVIEW.md
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/94000867-render1.png
+            - public/data/nrhp-enrich/manual-review/94000867-render2.png
+            - public/data/nrhp-enrich/manual-review/94000867-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/94000867-photo-vs-render.png
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Young Brothers Chevrolet Garage
+        stories: null
+        primaryMaterial:
+          value: stucco
+          evidence: arched roof, stucco building, Mission facade
+        roofForm:
+          value: arched
+          evidence: rectangular long-span, arched roof
+        style:
+          value: Mission
+          evidence: relatively ornate Mission style facade
+        features:
+        - value: pilasters with caps
+          evidence: four pilasters above roof, decorative caps
+        - value: curvilinear gable
+          evidence: relief banding along curvilinear gable
+        - value: showroom windows
+          evidence: large symmetrical fixed showroom windows
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/94000867.py
+        review: public/data/nrhp-enrich/manual-review/94000867-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Young Brothers Chevrolet Garage
+        photo:
+          additions: lower side wing at right; striped awnings and signage over both showroom windows
+          bays: 3
+          disagree: null
+          notes: Front/corner view; stucco Mission facade, central garage door flanked by large showroom windows, curvilinear
+            central parapet gable with relief banding; arched roof itself not visible behind parapet
+          porch: null
+          roof: arched roof concealed behind Mission parapet; low side roof visible at right
+          tower: pair of pyramidal-capped pilasters flanking central parapet gable
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 132517
+        triangles: 878
+        iterations: 3
+        gaps:
+        - Parapet/vault heights by photo proportion (side eave 4.6, vault crown 6.85, parapet 7.6, caps 8.3); Overture 5.07
+          treated as vault-mid
+        - 1935 rear addition roof sag not modeled; vault run continuous
+        - 1953/1978/early-1980s metal rear additions (L complex) not modeled
+        - Awning lettering omitted by design (striped awnings only); pole sign in photo not modeled
+        - South wall single window position approximate (text gives no bay)
+        footprintMismatch: 'MAJOR: ML footprint is the whole merged L complex (~48x55m) including 1953+ metal rear additions
+          extending south. Historic main block only modeled (59x140ft = 18.0x42.7m), occupying the north strip along the footprint
+          east facade edge (19m) and north edge (42m), which fit the nominated dimensions; southern/rear footprint area left
+          empty.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000867.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000867.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000867
+          evidence:
+          - large (59' x 140') rectangular long-span, arched roof, stucco building with a relatively ornate, Mission style
+            facade
+          - Four pilasters extend above the roof line, the center two topped by decorative caps
+          - Large symmetrical fixed showroom windows with smaller transom lights above
+          - Relief horizontal banding graces the facade above both doors and windows and along the upper edge of the curvilinear
+            gable
+          - Along the north wall concrete pilasters are spaced at twelve-foot intervals
+          - The south side of the building is similar to the north except there is only one window
+          photoPages:
+          - 1
+          - 3
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/94000867.py
+  19923fd9-e1f1-41fd-8632-b2a1020bd13d:
+    gersId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+    nrhpRefs:
+    - '80002399'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    modelFile: models-by-gers/19923fd9-e1f1-41fd-8632-b2a1020bd13d.gltf
+    modelPath: models/montana/blaine/models-by-gers/19923fd9-e1f1-41fd-8632-b2a1020bd13d.gltf
+    bytes: 339392
+    sha256: b32c409bb88c5258250dc6be946a72738bfa43d740acb2505d66a73e4c8ca889
+    web:
+    - ref: '80002399'
+      name: Lohman Block
+      city: Chinook
+      county: Blaine
+      address: 239-225 Indiana St.
+      lon: -109.2310453
+      lat: 48.593158
+      gers: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+      confidence: high
+      provisional: false
+      eave: 8.49
+      total: 8.53
+      heightSource: overture-height
+      bytes: 339392
+      triangles: 2300
+      path: models/montana/blaine/models-by-gers/19923fd9-e1f1-41fd-8632-b2a1020bd13d.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Name/date lettering (A.S. LOHMAN-1900/1910) represented as panels, no text geometry
+      - Text says two window balconies, photo caption p.4 says three balconies; modeled three oriel balconies per photos pp.3,9,13
+      - Ground-floor storefront arrangement generalized from altered fronts in photos; exact tenant bays not surveyed
+      - North/west fenestration inferred regular arched bays; rear access projection simplified from footprint bump + p.11
+      - One-storey wing width 12.8m derived from ground-floor area arithmetic, not directly dimensioned
+      footprintMismatch: ML footprint is the 118x90ft two-storey main block only (east 35.6m, south 27.0m) and omits the documented/photographed
+        one-storey SW wing extending ~50ft (15.2m) west along Third St; wing modeled from nomination text + Photos pp.7,11
+        and extends beyond the GERS polygon. West bump in polygon modeled as rear enclosed porch/balcony access projection.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002399.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002399.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002399
+        evidence:
+        - two-storey commercial building of brick masonry construction, with a partial basement and a built-up composition
+          roof
+        - The front of the building, which faces Indiana Street, is 118 feet long
+        - The south-facing side of the building runs 140 feet along Third Street, but the rear 50 feet is only one storey
+          high
+        - Two window balconies, containing three double-hung windows framed by cathedral arches distinguish the second storey
+          of the east-facing wall
+        - Ten double-hung windows framed by brick arches connect the south wall with the front of the building
+        - Five strips of horizontal metal trim, which continues around to the front, dramatically unify the line of windows
+          on the south wall
+        - a two-foot high parapet runs along the entire length of the two storey east and south walls, giving the walls a
+          total heigth of twenty-eight feet
+        - The northern portion of the Lohman Block ... was built in 1900. It measures 56' X 90'
+        - The two-storey addition ... measures 62' x 90'
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''flat'',
+        ''stories'': 2.0}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+      nrhp:
+        ref: '80002399'
+        point:
+        - -109.23093229799997
+        - 48.59317052800003
+        polygon: null
+        name: Lohman Block
+        resourceType: building
+        address: 239-225 Indiana St.
+        city: Chinook
+        county: Blaine
+        state: MONTANA
+        certDate: 1980-03-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '80002399'
+        name: Lohman Block
+        nrhpRef: '80002399'
+        buildingId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+        eaveHeightM: 8.49
+        totalHeightM: 8.53
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''flat'',
+          ''stories'': 2.0}. Footprint/height Overture; unseen elevations inferred.'
+        city: Chinook
+        county: Blaine
+        address: 239-225 Indiana St.
+        confidence: high
+        provisional: false
+        lon: -109.2310453
+        lat: 48.593158
+        heightSource: overture-height
+        path: models/montana/80002399.gltf
+        bytes: 339392
+        triangles: 2300
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Lohman Block
+          photo:
+            additions: null
+            bays: null
+            disagree: text mentions cathedral-arch window balconies; photo crop shows round arches with no balconies visible
+            notes: 'Close detail crop of upper facade only: sign ''A.S. LOHMAN-1900'' over four round-arched windows (at least
+              4 bays, total unknown). No massing, ground floor, or roof information.'
+            porch: null
+            roof: roof not visible; only cornice/parapet bands in frame
+            tower: null
+            usable: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/80002399.py
+          review: public/data/nrhp-enrich/manual-review/80002399-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+          nrhpRef: '80002399'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002399
+          materials:
+            ref: '80002399'
+            name: Lohman Block
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/80002399.py
+            model: public/models/montana/80002399.gltf
+            bytes: 339392
+            triangles: 2300
+            eaveHeightM: 7.95
+            totalHeightM: 8.53
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/80002399-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/80002399-render1.png
+            - public/data/nrhp-enrich/manual-review/80002399-render2.png
+            - public/data/nrhp-enrich/manual-review/80002399-render2-south.png
+            - public/data/nrhp-enrich/manual-review/80002399-photo-vs-render.png
+            gaps:
+            - Name/date lettering (A.S. LOHMAN-1900/1910) represented as panels, no text geometry
+            - Text says two window balconies, photo caption p.4 says three balconies; modeled three oriel balconies per photos
+              pp.3,9,13
+            - Ground-floor storefront arrangement generalized from altered fronts in photos; exact tenant bays not surveyed
+            - North/west fenestration inferred regular arched bays; rear access projection simplified from footprint bump
+              + p.11
+            - One-storey wing width 12.8m derived from ground-floor area arithmetic, not directly dimensioned
+            materials:
+              nrhpRef: '80002399'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002399.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002399.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002399
+              textCache: .cache-nrhp-text/80002399.txt
+              photosCache: .cache-nrhp-photos/80002399.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              - 11
+              - 13
+              - 15
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              - 12
+              - 14
+              - 16
+              evidenceQuotes:
+              - two-storey commercial building of brick masonry construction, with a partial basement and a built-up composition
+                roof
+              - The front of the building, which faces Indiana Street, is 118 feet long
+              - The south-facing side of the building runs 140 feet along Third Street, but the rear 50 feet is only one storey
+                high
+              - Two window balconies, containing three double-hung windows framed by cathedral arches distinguish the second
+                storey of the east-facing wall
+              - Ten double-hung windows framed by brick arches connect the south wall with the front of the building
+              - Five strips of horizontal metal trim, which continues around to the front, dramatically unify the line of
+                windows on the south wall
+              - a two-foot high parapet runs along the entire length of the two storey east and south walls, giving the walls
+                a total heigth of twenty-eight feet
+              - The northern portion of the Lohman Block ... was built in 1900. It measures 56' X 90'
+              - The two-storey addition ... measures 62' x 90'
+              overtureRelease: 2026-11-18.0
+              gersId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/80002399.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/80002399-render1.png
+              - public/data/nrhp-enrich/manual-review/80002399-render2.png
+              - public/data/nrhp-enrich/manual-review/80002399-render2-south.png
+              - public/data/nrhp-enrich/manual-review/80002399-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/80002399-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: ML footprint is the 118x90ft two-storey main block only (east 35.6m, south 27.0m) and omits
+              the documented/photographed one-storey SW wing extending ~50ft (15.2m) west along Third St; wing modeled from
+              nomination text + Photos pp.7,11 and extends beyond the GERS polygon. West bump in polygon modeled as rear enclosed
+              porch/balcony access projection.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+        nrhpRef: '80002399'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002399
+        materials:
+          ref: '80002399'
+          name: Lohman Block
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/80002399.py
+          model: public/models/montana/80002399.gltf
+          bytes: 339392
+          triangles: 2300
+          eaveHeightM: 7.95
+          totalHeightM: 8.53
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/80002399-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/80002399-render1.png
+          - public/data/nrhp-enrich/manual-review/80002399-render2.png
+          - public/data/nrhp-enrich/manual-review/80002399-render2-south.png
+          - public/data/nrhp-enrich/manual-review/80002399-photo-vs-render.png
+          gaps:
+          - Name/date lettering (A.S. LOHMAN-1900/1910) represented as panels, no text geometry
+          - Text says two window balconies, photo caption p.4 says three balconies; modeled three oriel balconies per photos
+            pp.3,9,13
+          - Ground-floor storefront arrangement generalized from altered fronts in photos; exact tenant bays not surveyed
+          - North/west fenestration inferred regular arched bays; rear access projection simplified from footprint bump +
+            p.11
+          - One-storey wing width 12.8m derived from ground-floor area arithmetic, not directly dimensioned
+          materials:
+            nrhpRef: '80002399'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002399.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002399.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002399
+            textCache: .cache-nrhp-text/80002399.txt
+            photosCache: .cache-nrhp-photos/80002399.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            - 11
+            - 13
+            - 15
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            - 12
+            - 14
+            - 16
+            evidenceQuotes:
+            - two-storey commercial building of brick masonry construction, with a partial basement and a built-up composition
+              roof
+            - The front of the building, which faces Indiana Street, is 118 feet long
+            - The south-facing side of the building runs 140 feet along Third Street, but the rear 50 feet is only one storey
+              high
+            - Two window balconies, containing three double-hung windows framed by cathedral arches distinguish the second
+              storey of the east-facing wall
+            - Ten double-hung windows framed by brick arches connect the south wall with the front of the building
+            - Five strips of horizontal metal trim, which continues around to the front, dramatically unify the line of windows
+              on the south wall
+            - a two-foot high parapet runs along the entire length of the two storey east and south walls, giving the walls
+              a total heigth of twenty-eight feet
+            - The northern portion of the Lohman Block ... was built in 1900. It measures 56' X 90'
+            - The two-storey addition ... measures 62' x 90'
+            overtureRelease: 2026-11-18.0
+            gersId: 19923fd9-e1f1-41fd-8632-b2a1020bd13d
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/80002399.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/80002399-render1.png
+            - public/data/nrhp-enrich/manual-review/80002399-render2.png
+            - public/data/nrhp-enrich/manual-review/80002399-render2-south.png
+            - public/data/nrhp-enrich/manual-review/80002399-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/80002399-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: ML footprint is the 118x90ft two-storey main block only (east 35.6m, south 27.0m) and omits the
+            documented/photographed one-storey SW wing extending ~50ft (15.2m) west along Third St; wing modeled from nomination
+            text + Photos pp.7,11 and extends beyond the GERS polygon. West bump in polygon modeled as rear enclosed porch/balcony
+            access projection.
+      state: montana
+      synthesis:
+        name: Lohman Block
+        stories:
+          value: 2
+          evidence: two-storey commercial building of brick masonry
+        primaryMaterial:
+          value: brick masonry
+          evidence: two-storey commercial building of brick masonry construction
+        roofForm:
+          value: flat (built-up composition)
+          evidence: partial basement and built-up composition roof; parapet blocks roof
+        style: null
+        features:
+        - value: cathedral-arch window balconies
+          evidence: window balconies, three double-hung windows framed by cathedral arches
+        - value: two-foot parapet
+          evidence: two-foot high parapet runs along east and south walls
+        - value: horizontal metal trim strips
+          evidence: Five strips horizontal metal trim unify windows
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/80002399.py
+        review: public/data/nrhp-enrich/manual-review/80002399-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Lohman Block
+        photo:
+          additions: null
+          bays: null
+          disagree: text mentions cathedral-arch window balconies; photo crop shows round arches with no balconies visible
+          notes: 'Close detail crop of upper facade only: sign ''A.S. LOHMAN-1900'' over four round-arched windows (at least
+            4 bays, total unknown). No massing, ground floor, or roof information.'
+          porch: null
+          roof: roof not visible; only cornice/parapet bands in frame
+          tower: null
+          usable: false
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 339392
+        triangles: 2300
+        iterations: 2
+        gaps:
+        - Name/date lettering (A.S. LOHMAN-1900/1910) represented as panels, no text geometry
+        - Text says two window balconies, photo caption p.4 says three balconies; modeled three oriel balconies per photos
+          pp.3,9,13
+        - Ground-floor storefront arrangement generalized from altered fronts in photos; exact tenant bays not surveyed
+        - North/west fenestration inferred regular arched bays; rear access projection simplified from footprint bump + p.11
+        - One-storey wing width 12.8m derived from ground-floor area arithmetic, not directly dimensioned
+        footprintMismatch: ML footprint is the 118x90ft two-storey main block only (east 35.6m, south 27.0m) and omits the
+          documented/photographed one-storey SW wing extending ~50ft (15.2m) west along Third St; wing modeled from nomination
+          text + Photos pp.7,11 and extends beyond the GERS polygon. West bump in polygon modeled as rear enclosed porch/balcony
+          access projection.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002399.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002399.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002399
+          evidence:
+          - two-storey commercial building of brick masonry construction, with a partial basement and a built-up composition
+            roof
+          - The front of the building, which faces Indiana Street, is 118 feet long
+          - The south-facing side of the building runs 140 feet along Third Street, but the rear 50 feet is only one storey
+            high
+          - Two window balconies, containing three double-hung windows framed by cathedral arches distinguish the second storey
+            of the east-facing wall
+          - Ten double-hung windows framed by brick arches connect the south wall with the front of the building
+          - Five strips of horizontal metal trim, which continues around to the front, dramatically unify the line of windows
+            on the south wall
+          - a two-foot high parapet runs along the entire length of the two storey east and south walls, giving the walls
+            a total heigth of twenty-eight feet
+          - The northern portion of the Lohman Block ... was built in 1900. It measures 56' X 90'
+          - The two-storey addition ... measures 62' x 90'
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 15
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/80002399.py
+  875e29d8-ff0c-4876-8ae4-cfbaeb1a9393:
+    gersId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+    nrhpRefs:
+    - '100005403'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    modelFile: models-by-gers/875e29d8-ff0c-4876-8ae4-cfbaeb1a9393.gltf
+    modelPath: models/montana/blaine/models-by-gers/875e29d8-ff0c-4876-8ae4-cfbaeb1a9393.gltf
+    bytes: 116065
+    sha256: 3bbee139ce9dabde97733821a3018df1c22cdf921a4b9b5ae2f5e74064fbaca9
+    web:
+    - ref: '100005403'
+      name: St. Paul’s Mission Church
+      city: Hays
+      county: Blaine
+      address: 1 Mission Dr.
+      lon: -108.6734483
+      lat: 47.9766897
+      gers: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+      confidence: medium
+      provisional: false
+      eave: 5.29
+      total: 13.85
+      heightSource: overture-height
+      bytes: 116065
+      triangles: 752
+      path: models/montana/blaine/models-by-gers/875e29d8-ff0c-4876-8ae4-cfbaeb1a9393.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - NPS Text/Photos PDFs are 'Unknown Asset' placeholders; nomination text not read - sculpted from 1984/1988 Montana's
+        Historic Landscapes photos + footprint, labelled
+      - Heights photo-proportioned (eave 5.6 near Overture ML 5.29; ridge 9.2; tower cap 12.7; cross 13.85)
+      - North nave windows and east gable window inferred (unseen); NR style Mission/Spanish Revival vs Gothic read in photos
+        - modelled as photographed
+      - Small north shed addition from front photo; its date/contributing status unknown
+      footprintMismatch: 'Minor: Overture footprint ~24x11m fits nave+tower; irregular west end read as tower/steps/shed,
+        straight east end as rear gable; tower protrudes ~1.7m west of nave front within footprint notch.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005403.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005403.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005403
+        evidence:
+        - simple yet direct beauty of the stone St. Paul's Mission. Built in 1898, this Gothic style building replaced earlier
+          log buildings used by the Jesuits (Montana's Historic Landscapes)
+        - St. Paul's Mission Church, 1 Mission Dr., Hays vicinity, SG100005403 (NPS pending list)
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+      nrhp:
+        ref: '100005403'
+        point:
+        - -108.67343999999997
+        - 47.976690000000076
+        polygon: null
+        name: St. Paul’s Mission Church
+        resourceType: building
+        address: 1 Mission Dr.
+        city: Hays
+        county: Blaine
+        state: MONTANA
+        certDate: 2020-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100005403'
+        name: St. Paul’s Mission Church
+        nrhpRef: '100005403'
+        buildingId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+        eaveHeightM: 5.29
+        totalHeightM: 13.85
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Hays
+        county: Blaine
+        address: 1 Mission Dr.
+        confidence: medium
+        provisional: false
+        lon: -108.6734483
+        lat: 47.9766897
+        heightSource: overture-height
+        path: models/montana/100005403.gltf
+        bytes: 116065
+        triangles: 752
+        photoSynthesis: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100005403.py
+          review: public/data/nrhp-enrich/manual-review/100005403-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+          nrhpRef: '100005403'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005403
+          materials:
+            ref: '100005403'
+            name: St. Paul’s Mission Church
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/100005403.py
+            model: public/models/montana/100005403.gltf
+            bytes: 116065
+            triangles: 752
+            eaveHeightM: 5.6
+            totalHeightM: 13.85
+            iterations: 3
+            review: public/data/nrhp-enrich/manual-review/100005403-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100005403-render1.png
+            - public/data/nrhp-enrich/manual-review/100005403-render2.png
+            - public/data/nrhp-enrich/manual-review/100005403-render2-west.png
+            - public/data/nrhp-enrich/manual-review/100005403-render3-west.png
+            gaps:
+            - NPS Text/Photos PDFs are 'Unknown Asset' placeholders; nomination text not read - sculpted from 1984/1988 Montana's
+              Historic Landscapes photos + footprint, labelled
+            - Heights photo-proportioned (eave 5.6 near Overture ML 5.29; ridge 9.2; tower cap 12.7; cross 13.85)
+            - North nave windows and east gable window inferred (unseen); NR style Mission/Spanish Revival vs Gothic read
+              in photos - modelled as photographed
+            - Small north shed addition from front photo; its date/contributing status unknown
+            materials:
+              nrhpRef: '100005403'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005403.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005403.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005403
+              textCache: .cache-nrhp-text/100005403.txt
+              photosCache: .cache-nrhp-photos/100005403.pdf
+              photoPagesViewed: []
+              photoStatus: Photos PDF Unknown Asset placeholder; Montana's Historic Landscapes 1984 snow + summer front photos
+                viewed instead.
+              evidenceQuotes:
+              - simple yet direct beauty of the stone St. Paul's Mission. Built in 1898, this Gothic style building replaced
+                earlier log buildings used by the Jesuits (Montana's Historic Landscapes)
+              - St. Paul's Mission Church, 1 Mission Dr., Hays vicinity, SG100005403 (NPS pending list)
+              overtureRelease: 2026-11-18.0
+              gersId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/100005403.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100005403-render1.png
+              - public/data/nrhp-enrich/manual-review/100005403-render2.png
+              - public/data/nrhp-enrich/manual-review/100005403-render2-west.png
+              - public/data/nrhp-enrich/manual-review/100005403-render3-west.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100005403-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Minor: Overture footprint ~24x11m fits nave+tower; irregular west end read as tower/steps/shed,
+              straight east end as rear gable; tower protrudes ~1.7m west of nave front within footprint notch.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+        nrhpRef: '100005403'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005403
+        materials:
+          ref: '100005403'
+          name: St. Paul’s Mission Church
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/100005403.py
+          model: public/models/montana/100005403.gltf
+          bytes: 116065
+          triangles: 752
+          eaveHeightM: 5.6
+          totalHeightM: 13.85
+          iterations: 3
+          review: public/data/nrhp-enrich/manual-review/100005403-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100005403-render1.png
+          - public/data/nrhp-enrich/manual-review/100005403-render2.png
+          - public/data/nrhp-enrich/manual-review/100005403-render2-west.png
+          - public/data/nrhp-enrich/manual-review/100005403-render3-west.png
+          gaps:
+          - NPS Text/Photos PDFs are 'Unknown Asset' placeholders; nomination text not read - sculpted from 1984/1988 Montana's
+            Historic Landscapes photos + footprint, labelled
+          - Heights photo-proportioned (eave 5.6 near Overture ML 5.29; ridge 9.2; tower cap 12.7; cross 13.85)
+          - North nave windows and east gable window inferred (unseen); NR style Mission/Spanish Revival vs Gothic read in
+            photos - modelled as photographed
+          - Small north shed addition from front photo; its date/contributing status unknown
+          materials:
+            nrhpRef: '100005403'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005403.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005403.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100005403
+            textCache: .cache-nrhp-text/100005403.txt
+            photosCache: .cache-nrhp-photos/100005403.pdf
+            photoPagesViewed: []
+            photoStatus: Photos PDF Unknown Asset placeholder; Montana's Historic Landscapes 1984 snow + summer front photos
+              viewed instead.
+            evidenceQuotes:
+            - simple yet direct beauty of the stone St. Paul's Mission. Built in 1898, this Gothic style building replaced
+              earlier log buildings used by the Jesuits (Montana's Historic Landscapes)
+            - St. Paul's Mission Church, 1 Mission Dr., Hays vicinity, SG100005403 (NPS pending list)
+            overtureRelease: 2026-11-18.0
+            gersId: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/100005403.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100005403-render1.png
+            - public/data/nrhp-enrich/manual-review/100005403-render2.png
+            - public/data/nrhp-enrich/manual-review/100005403-render2-west.png
+            - public/data/nrhp-enrich/manual-review/100005403-render3-west.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100005403-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Minor: Overture footprint ~24x11m fits nave+tower; irregular west end read as tower/steps/shed,
+            straight east end as rear gable; tower protrudes ~1.7m west of nave front within footprint notch.'
+      state: montana
+      synthesis:
+        name: St. Paul’s Mission Church
+        stories: null
+        primaryMaterial: null
+        roofForm: null
+        style: null
+        features: []
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/100005403.py
+        review: public/data/nrhp-enrich/manual-review/100005403-REVIEW.md
+      conflicts: []
+      photoSynthesis: null
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 116065
+        triangles: 752
+        iterations: 3
+        gaps:
+        - NPS Text/Photos PDFs are 'Unknown Asset' placeholders; nomination text not read - sculpted from 1984/1988 Montana's
+          Historic Landscapes photos + footprint, labelled
+        - Heights photo-proportioned (eave 5.6 near Overture ML 5.29; ridge 9.2; tower cap 12.7; cross 13.85)
+        - North nave windows and east gable window inferred (unseen); NR style Mission/Spanish Revival vs Gothic read in photos
+          - modelled as photographed
+        - Small north shed addition from front photo; its date/contributing status unknown
+        footprintMismatch: 'Minor: Overture footprint ~24x11m fits nave+tower; irregular west end read as tower/steps/shed,
+          straight east end as rear gable; tower protrudes ~1.7m west of nave front within footprint notch.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005403.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005403.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005403
+          evidence:
+          - simple yet direct beauty of the stone St. Paul's Mission. Built in 1898, this Gothic style building replaced earlier
+            log buildings used by the Jesuits (Montana's Historic Landscapes)
+          - St. Paul's Mission Church, 1 Mission Dr., Hays vicinity, SG100005403 (NPS pending list)
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/100005403.py
+  9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e:
+    gersId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+    nrhpRefs:
+    - 00000148
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    modelFile: models-by-gers/9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e.gltf
+    modelPath: models/montana/blaine/models-by-gers/9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e.gltf
+    bytes: 97660
+    sha256: f76eb92ffab0b34a9143b178a504797f9e535e3a96a574e81cc196944086d998
+    web:
+    - ref: 00000148
+      name: Lodgepole Community Hall
+      city: Lodgepole
+      county: Blaine
+      address: Fort Belknap Indian Community
+      lon: -108.5329594
+      lat: 48.0343469
+      gers: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+      confidence: medium
+      provisional: false
+      eave: 4.55
+      total: 8.43
+      heightSource: overture-height
+      bytes: 97660
+      triangles: 617
+      path: models/montana/blaine/models-by-gers/9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e.gltf
+      manual: true
+      iterations: 5
+      gaps: See REVIEW.md gaps section
+      footprintMismatch: 'Minor: Microsoft ML footprint cross plan is square-stepped; canted walls (text+photos) restored
+        inside same 21.4x24.0m bbox, so cant faces cut inside ML corners. Vestibule projects beyond south face as photographed.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000148.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000148.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000148
+        evidence:
+        - one-story building is basically rectangular in form with wings to the front and back
+        - multi-sided shape is created by canting the walls where the wings join the main body
+        - walls are constructed of square notched logs
+        - exterior of the hall was covered with a fiberboard siding ca. 1960s
+        - moderately pitched gable roof rises over the central rectangle
+        - Lower gable roofs extend over the wings
+        - Small, triangular shaped pent roofs cover the canted corners
+        - roofs are covered with wood shingles and the rafter tails are exposed
+        - tall brick chimney rises from the building's rear wing
+        - small, corrugated metal vestibule covers the paired front doors
+        - Rectangular, wood four-light windows are spaced around the building, just below the eaves
+        - expansive dance floor has an 18 foot high ceiling
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+        - 9
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''feature:chimney'': True, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+      nrhp:
+        ref: 00000148
+        point:
+        - -108.53309709499996
+        - 48.034342206000076
+        polygon: null
+        name: Lodgepole Community Hall
+        resourceType: building
+        address: Fort Belknap Indian Community
+        city: Lodgepole
+        county: Blaine
+        state: MONTANA
+        certDate: 2000-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: 00000148
+        name: Lodgepole Community Hall
+        nrhpRef: 00000148
+        buildingId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+        eaveHeightM: 4.55
+        totalHeightM: 8.43
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''feature:chimney'': True, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+        city: Lodgepole
+        county: Blaine
+        address: Fort Belknap Indian Community
+        confidence: medium
+        provisional: false
+        lon: -108.5329594
+        lat: 48.0343469
+        heightSource: overture-height
+        path: models/montana/00000148.gltf
+        bytes: 97660
+        triangles: 617
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Lodgepole Community Hall
+          photo:
+            additions: lower one-story wings extending both left and right, canted corner walls between center and wings
+            bays: 2
+            disagree: central roof reads hipped at both ends in photo vs text 'gable roof over central rectangle' - may be
+              pent roofs over canted corners merging visually, verify
+            notes: Rear/side elevation view; horizontal log/siding walls, 2 central windows, small windows in wings, chimneys
+              at both ends of central mass; dilapidated, openings dark/boarded
+            porch: null
+            roof: moderately pitched central roof with sloped/hipped-looking ends; lower roofs over side wings
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/00000148.py
+          review: public/data/nrhp-enrich/manual-review/00000148-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+          nrhpRef: 00000148
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00000148
+          materials:
+            ref: 00000148
+            name: Lodgepole Community Hall
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/00000148.py
+            model: public/models/montana/00000148.gltf
+            bytes: 97660
+            triangles: 617
+            eaveHeightM: 4.55
+            ridgeHeightM: 7.05
+            totalHeightM: 8.43
+            iterations: 5
+            review: public/data/nrhp-enrich/manual-review/00000148-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/00000148-render1.png
+            - public/data/nrhp-enrich/manual-review/00000148-render2.png
+            - public/data/nrhp-enrich/manual-review/00000148-render3.png
+            - public/data/nrhp-enrich/manual-review/00000148-render4.png
+            - public/data/nrhp-enrich/manual-review/00000148-render5.png
+            - public/data/nrhp-enrich/manual-review/00000148-render5-north.png
+            - public/data/nrhp-enrich/manual-review/00000148-photo-vs-render.png
+            gaps: See REVIEW.md gaps section
+            materials:
+              nrhpRef: 00000148
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000148.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000148.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00000148
+              textCache: .cache-nrhp-text/00000148.txt
+              photosCache: .cache-nrhp-photos/00000148.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              - 8
+              - 10
+              evidenceQuotes:
+              - one-story building is basically rectangular in form with wings to the front and back
+              - multi-sided shape is created by canting the walls where the wings join the main body
+              - walls are constructed of square notched logs
+              - exterior of the hall was covered with a fiberboard siding ca. 1960s
+              - moderately pitched gable roof rises over the central rectangle
+              - Lower gable roofs extend over the wings
+              - Small, triangular shaped pent roofs cover the canted corners
+              - roofs are covered with wood shingles and the rafter tails are exposed
+              - tall brick chimney rises from the building's rear wing
+              - small, corrugated metal vestibule covers the paired front doors
+              - Rectangular, wood four-light windows are spaced around the building, just below the eaves
+              - expansive dance floor has an 18 foot high ceiling
+              overtureRelease: 2026-11-18.0
+              gersId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/00000148.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/00000148-render1.png
+              - public/data/nrhp-enrich/manual-review/00000148-render2.png
+              - public/data/nrhp-enrich/manual-review/00000148-render3.png
+              - public/data/nrhp-enrich/manual-review/00000148-render4.png
+              - public/data/nrhp-enrich/manual-review/00000148-render5.png
+              - public/data/nrhp-enrich/manual-review/00000148-render5-north.png
+              - public/data/nrhp-enrich/manual-review/00000148-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/00000148-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Minor: Microsoft ML footprint cross plan is square-stepped; canted walls (text+photos) restored
+              inside same 21.4x24.0m bbox, so cant faces cut inside ML corners. Vestibule projects beyond south face as photographed.'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+        nrhpRef: 00000148
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00000148
+        materials:
+          ref: 00000148
+          name: Lodgepole Community Hall
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/00000148.py
+          model: public/models/montana/00000148.gltf
+          bytes: 97660
+          triangles: 617
+          eaveHeightM: 4.55
+          ridgeHeightM: 7.05
+          totalHeightM: 8.43
+          iterations: 5
+          review: public/data/nrhp-enrich/manual-review/00000148-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/00000148-render1.png
+          - public/data/nrhp-enrich/manual-review/00000148-render2.png
+          - public/data/nrhp-enrich/manual-review/00000148-render3.png
+          - public/data/nrhp-enrich/manual-review/00000148-render4.png
+          - public/data/nrhp-enrich/manual-review/00000148-render5.png
+          - public/data/nrhp-enrich/manual-review/00000148-render5-north.png
+          - public/data/nrhp-enrich/manual-review/00000148-photo-vs-render.png
+          gaps: See REVIEW.md gaps section
+          materials:
+            nrhpRef: 00000148
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000148.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000148.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/00000148
+            textCache: .cache-nrhp-text/00000148.txt
+            photosCache: .cache-nrhp-photos/00000148.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            - 8
+            - 10
+            evidenceQuotes:
+            - one-story building is basically rectangular in form with wings to the front and back
+            - multi-sided shape is created by canting the walls where the wings join the main body
+            - walls are constructed of square notched logs
+            - exterior of the hall was covered with a fiberboard siding ca. 1960s
+            - moderately pitched gable roof rises over the central rectangle
+            - Lower gable roofs extend over the wings
+            - Small, triangular shaped pent roofs cover the canted corners
+            - roofs are covered with wood shingles and the rafter tails are exposed
+            - tall brick chimney rises from the building's rear wing
+            - small, corrugated metal vestibule covers the paired front doors
+            - Rectangular, wood four-light windows are spaced around the building, just below the eaves
+            - expansive dance floor has an 18 foot high ceiling
+            overtureRelease: 2026-11-18.0
+            gersId: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/00000148.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/00000148-render1.png
+            - public/data/nrhp-enrich/manual-review/00000148-render2.png
+            - public/data/nrhp-enrich/manual-review/00000148-render3.png
+            - public/data/nrhp-enrich/manual-review/00000148-render4.png
+            - public/data/nrhp-enrich/manual-review/00000148-render5.png
+            - public/data/nrhp-enrich/manual-review/00000148-render5-north.png
+            - public/data/nrhp-enrich/manual-review/00000148-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/00000148-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Minor: Microsoft ML footprint cross plan is square-stepped; canted walls (text+photos) restored
+            inside same 21.4x24.0m bbox, so cant faces cut inside ML corners. Vestibule projects beyond south face as photographed.'
+      state: montana
+      synthesis:
+        name: Lodgepole Community Hall
+        stories:
+          value: 1
+          evidence: one-story building basically rectangular with wings
+        primaryMaterial:
+          value: logs
+          evidence: walls constructed of square notched logs
+        roofForm:
+          value: gable
+          evidence: moderately pitched gable roof over central rectangle
+        style:
+          value: traditional multi-sided log dance hall adaptation
+          evidence: 1930s adaptation of traditional multi-sided log dance halls
+        features:
+        - value: canted walls
+          evidence: multi-sided shape created by canting walls
+        - value: pent roofs on canted corners
+          evidence: Small triangular pent roofs cover canted corners
+        - value: exposed rafter tails
+          evidence: roofs covered wood shingles, rafter tails exposed
+        - value: tall brick chimney
+          evidence: tall brick chimney rises from rear wing
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/00000148.py
+        review: public/data/nrhp-enrich/manual-review/00000148-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Lodgepole Community Hall
+        photo:
+          additions: lower one-story wings extending both left and right, canted corner walls between center and wings
+          bays: 2
+          disagree: central roof reads hipped at both ends in photo vs text 'gable roof over central rectangle' - may be pent
+            roofs over canted corners merging visually, verify
+          notes: Rear/side elevation view; horizontal log/siding walls, 2 central windows, small windows in wings, chimneys
+            at both ends of central mass; dilapidated, openings dark/boarded
+          porch: null
+          roof: moderately pitched central roof with sloped/hipped-looking ends; lower roofs over side wings
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 97660
+        triangles: 617
+        iterations: 5
+        gaps: See REVIEW.md gaps section
+        footprintMismatch: 'Minor: Microsoft ML footprint cross plan is square-stepped; canted walls (text+photos) restored
+          inside same 21.4x24.0m bbox, so cant faces cut inside ML corners. Vestibule projects beyond south face as photographed.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000148.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000148.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000148
+          evidence:
+          - one-story building is basically rectangular in form with wings to the front and back
+          - multi-sided shape is created by canting the walls where the wings join the main body
+          - walls are constructed of square notched logs
+          - exterior of the hall was covered with a fiberboard siding ca. 1960s
+          - moderately pitched gable roof rises over the central rectangle
+          - Lower gable roofs extend over the wings
+          - Small, triangular shaped pent roofs cover the canted corners
+          - roofs are covered with wood shingles and the rafter tails are exposed
+          - tall brick chimney rises from the building's rear wing
+          - small, corrugated metal vestibule covers the paired front doors
+          - Rectangular, wood four-light windows are spaced around the building, just below the eaves
+          - expansive dance floor has an 18 foot high ceiling
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+          - 9
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/00000148.py
+  b19ee2a5-e721-435b-b817-5170631efb33:
+    gersId: b19ee2a5-e721-435b-b817-5170631efb33
+    nrhpRefs:
+    - '94000862'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    modelFile: models-by-gers/b19ee2a5-e721-435b-b817-5170631efb33.gltf
+    modelPath: models/montana/blaine/models-by-gers/b19ee2a5-e721-435b-b817-5170631efb33.gltf
+    bytes: 72593
+    sha256: bb78f78a70761a02a3c888b45dab30ced85d2e90c241afb2272e45fbcc895ec9
+    web:
+    - ref: '94000862'
+      name: Dave's Texaco
+      city: Chinook
+      county: Blaine
+      address: 237 Pennsylvania St.
+      lon: -109.2325538
+      lat: 48.5931807
+      gers: b19ee2a5-e721-435b-b817-5170631efb33
+      confidence: medium
+      provisional: false
+      eave: 3.36
+      total: 6.99
+      heightSource: overture-height
+      bytes: 72593
+      triangles: 465
+      path: models/montana/blaine/models-by-gers/b19ee2a5-e721-435b-b817-5170631efb33.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'FOOTPRINT MISMATCH FLAGGED: Microsoft ML polygon is a roof union (canopy/office arm + cottage/service arm offset
+        in diagonal frame) with a step at u7.23 v-3.3..-0.47 that was not built; massing hand-zoned inside union, office/cottage/service
+        extents inferred.'
+      - 'Heights: canopy eave 3.55m vs Overture ML 3.36m; ridges/chimney by photo pitch, no text dimensions except service
+        bay 20x27ft (built 6.1x8.2m).'
+      - Sign lettering not modeled (photo reads EXXON, historic Texaco); blank panel only. A-frame hoist, tanker, neighbouring
+        shed excluded.
+      - Brick chimney rendered in roof material (4-material palette); interior/nook detail not modeled.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000862.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000862.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000862
+        evidence: []
+        photoPages: []
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''color'': ''white'',
+        ''roofForm'': ''flat'', ''feature:chimney'': True, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture;
+        unseen elevations inferred.'
+    metadata:
+      gersId: b19ee2a5-e721-435b-b817-5170631efb33
+      nrhp:
+        ref: '94000862'
+        point:
+        - -109.23228784699995
+        - 48.593191363000074
+        polygon: null
+        name: Dave's Texaco
+        resourceType: building
+        address: 237 Pennsylvania St.
+        city: Chinook
+        county: Blaine
+        state: MONTANA
+        certDate: 1994-08-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '94000862'
+        name: Dave's Texaco
+        nrhpRef: '94000862'
+        buildingId: b19ee2a5-e721-435b-b817-5170631efb33
+        eaveHeightM: 3.36
+        totalHeightM: 6.99
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''color'': ''white'',
+          ''roofForm'': ''flat'', ''feature:chimney'': True, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height
+          Overture; unseen elevations inferred.'
+        city: Chinook
+        county: Blaine
+        address: 237 Pennsylvania St.
+        confidence: medium
+        provisional: false
+        lon: -109.2325538
+        lat: 48.5931807
+        heightSource: overture-height
+        path: models/montana/94000862.gltf
+        bytes: 72593
+        triangles: 465
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Dave's Texaco
+          photo:
+            additions: flat-roof service bay attached at left
+            bays: 2
+            disagree: canopy gable is signed EXXON, not Texaco, in photo (later rebranding); cottage office facade with plate-glass
+              windows flanking door is hidden behind canopy and not readable
+            notes: 'Street-corner view: gabled canopy at right over pump island with two pumps, open service bay at left;
+              metal shed at far left and tanker at right are not subject'
+            porch: perpendicular gabled canopy on boxed piers sheltering pump island and office front
+            roof: front-facing gable canopy roof confirmed; flat roof on service bay at left
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/94000862.py
+          review: public/data/nrhp-enrich/manual-review/94000862-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: b19ee2a5-e721-435b-b817-5170631efb33
+          nrhpRef: '94000862'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000862
+          materials:
+            ref: '94000862'
+            name: Dave's Texaco
+            gersId: b19ee2a5-e721-435b-b817-5170631efb33
+            modelPath: public/models/montana/94000862.gltf
+            scriptPath: pipeline/manual/94000862.py
+            reviewPath: public/data/nrhp-enrich/manual-review/94000862-REVIEW.md
+            bytes: 72593
+            triangles: 465
+            eaveHeightM: 3.55
+            ridgeHeightM: 5.75
+            totalHeightM: 6.99
+            iterations: 2
+            gaps:
+            - 'FOOTPRINT MISMATCH FLAGGED: Microsoft ML polygon is a roof union (canopy/office arm + cottage/service arm offset
+              in diagonal frame) with a step at u7.23 v-3.3..-0.47 that was not built; massing hand-zoned inside union, office/cottage/service
+              extents inferred.'
+            - 'Heights: canopy eave 3.55m vs Overture ML 3.36m; ridges/chimney by photo pitch, no text dimensions except service
+              bay 20x27ft (built 6.1x8.2m).'
+            - Sign lettering not modeled (photo reads EXXON, historic Texaco); blank panel only. A-frame hoist, tanker, neighbouring
+              shed excluded.
+            - Brick chimney rendered in roof material (4-material palette); interior/nook detail not modeled.
+            buildingMaterials: white stucco, dark green trim, T-lock asphalt roof over wood shingles, concrete foundation,
+              small brick chimney
+            materialsRecord:
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000862
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000862.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000862.pdf
+              cachedText: .cache-nrhp-text/94000862.txt (Section 7 read)
+              cachedPhotos: .cache-nrhp-photos/94000862.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              - 9
+              evidenceQuotes:
+              - small gable roof cottage, positioned diagonally to the corner
+              - long perpendicular gabled canopy covers the front office and extends over the driveway to the pump island
+                where it is supported by two boxed piers
+              - flat-topped caps piercing the roof for each of the four piers
+              - central walk-in door with transom light above is flanked by two large plateglass, wood-framed windows
+              - exterior is stucco, painted white with dark green trim
+              - flat roof 20' x 27' service bay was attached to the southwest side
+              - Two large windows along the southwest side of the service area have been boarded over
+              overtureRelease: 2026-11-18.0
+              gersId: b19ee2a5-e721-435b-b817-5170631efb33
+              footprintSource: .cache-nrhp-match/overture-montana.json + public/models/montana/manifest.json
+              scriptPath: pipeline/manual/94000862.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/94000862-render1.png
+              - public/data/nrhp-enrich/manual-review/94000862-render2.png
+              - public/data/nrhp-enrich/manual-review/94000862-render2-ne.png
+              method: MANUAL bespoke modeling from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop;
+                Overture footprint/GERS roots it. No generic generator, no photo textures. Cache-first, no NPS fetch.
+              githubNote: Publish model+metadata/text only, NO images (renders stay local).
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: b19ee2a5-e721-435b-b817-5170631efb33
+        nrhpRef: '94000862'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000862
+        materials:
+          ref: '94000862'
+          name: Dave's Texaco
+          gersId: b19ee2a5-e721-435b-b817-5170631efb33
+          modelPath: public/models/montana/94000862.gltf
+          scriptPath: pipeline/manual/94000862.py
+          reviewPath: public/data/nrhp-enrich/manual-review/94000862-REVIEW.md
+          bytes: 72593
+          triangles: 465
+          eaveHeightM: 3.55
+          ridgeHeightM: 5.75
+          totalHeightM: 6.99
+          iterations: 2
+          gaps:
+          - 'FOOTPRINT MISMATCH FLAGGED: Microsoft ML polygon is a roof union (canopy/office arm + cottage/service arm offset
+            in diagonal frame) with a step at u7.23 v-3.3..-0.47 that was not built; massing hand-zoned inside union, office/cottage/service
+            extents inferred.'
+          - 'Heights: canopy eave 3.55m vs Overture ML 3.36m; ridges/chimney by photo pitch, no text dimensions except service
+            bay 20x27ft (built 6.1x8.2m).'
+          - Sign lettering not modeled (photo reads EXXON, historic Texaco); blank panel only. A-frame hoist, tanker, neighbouring
+            shed excluded.
+          - Brick chimney rendered in roof material (4-material palette); interior/nook detail not modeled.
+          buildingMaterials: white stucco, dark green trim, T-lock asphalt roof over wood shingles, concrete foundation, small
+            brick chimney
+          materialsRecord:
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/94000862
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000862.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000862.pdf
+            cachedText: .cache-nrhp-text/94000862.txt (Section 7 read)
+            cachedPhotos: .cache-nrhp-photos/94000862.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            - 9
+            evidenceQuotes:
+            - small gable roof cottage, positioned diagonally to the corner
+            - long perpendicular gabled canopy covers the front office and extends over the driveway to the pump island where
+              it is supported by two boxed piers
+            - flat-topped caps piercing the roof for each of the four piers
+            - central walk-in door with transom light above is flanked by two large plateglass, wood-framed windows
+            - exterior is stucco, painted white with dark green trim
+            - flat roof 20' x 27' service bay was attached to the southwest side
+            - Two large windows along the southwest side of the service area have been boarded over
+            overtureRelease: 2026-11-18.0
+            gersId: b19ee2a5-e721-435b-b817-5170631efb33
+            footprintSource: .cache-nrhp-match/overture-montana.json + public/models/montana/manifest.json
+            scriptPath: pipeline/manual/94000862.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/94000862-render1.png
+            - public/data/nrhp-enrich/manual-review/94000862-render2.png
+            - public/data/nrhp-enrich/manual-review/94000862-render2-ne.png
+            method: MANUAL bespoke modeling from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop;
+              Overture footprint/GERS roots it. No generic generator, no photo textures. Cache-first, no NPS fetch.
+            githubNote: Publish model+metadata/text only, NO images (renders stay local).
+      state: montana
+      synthesis:
+        name: Dave's Texaco
+        stories: null
+        primaryMaterial:
+          value: stucco
+          evidence: The exterior is stucco, painted white with dark green trim
+        roofForm:
+          value: gable cottage + perpendicular gabled canopy; flat-roof service bay
+          evidence: small gable roof cottage... long perpendicular gabled canopy covers the front office... flat roof service
+            bay was attached
+        style:
+          value: domestic/cottage filling-station design
+          evidence: classic example of 1920s-early 1930s domestic filling station design... finest examples of the domestic
+            or cottage style design
+        features:
+        - value: canopy on boxed piers over pump island
+          evidence: gabled canopy... extends over the driveway to the pump island where it is supported by two boxed piers
+        - value: flat-topped pier caps piercing roof
+          evidence: flat-topped caps piercing the roof for each of the four piers
+        - value: plate-glass windows flanking door
+          evidence: central walk-in door with transom light above is flanked by two large plateglass, wood-framed windows
+        - value: small brick chimney
+          evidence: A small brick chimney rises above the rear portion of the structure
+        color:
+          value: white stucco, dark green trim; red/green/white Texaco colors
+          evidence: exterior is stucco, painted white with dark green trim... traditional red, green, and white colors
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/94000862.py
+        review: public/data/nrhp-enrich/manual-review/94000862-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Dave's Texaco
+        photo:
+          additions: flat-roof service bay attached at left
+          bays: 2
+          disagree: canopy gable is signed EXXON, not Texaco, in photo (later rebranding); cottage office facade with plate-glass
+            windows flanking door is hidden behind canopy and not readable
+          notes: 'Street-corner view: gabled canopy at right over pump island with two pumps, open service bay at left; metal
+            shed at far left and tanker at right are not subject'
+          porch: perpendicular gabled canopy on boxed piers sheltering pump island and office front
+          roof: front-facing gable canopy roof confirmed; flat roof on service bay at left
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 72593
+        triangles: 465
+        iterations: 2
+        gaps:
+        - 'FOOTPRINT MISMATCH FLAGGED: Microsoft ML polygon is a roof union (canopy/office arm + cottage/service arm offset
+          in diagonal frame) with a step at u7.23 v-3.3..-0.47 that was not built; massing hand-zoned inside union, office/cottage/service
+          extents inferred.'
+        - 'Heights: canopy eave 3.55m vs Overture ML 3.36m; ridges/chimney by photo pitch, no text dimensions except service
+          bay 20x27ft (built 6.1x8.2m).'
+        - Sign lettering not modeled (photo reads EXXON, historic Texaco); blank panel only. A-frame hoist, tanker, neighbouring
+          shed excluded.
+        - Brick chimney rendered in roof material (4-material palette); interior/nook detail not modeled.
+        footprintMismatch: null
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000862.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000862.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000862
+          evidence: []
+          photoPages: []
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/94000862.py
+  bc78a238-abf5-44d0-9988-7381b303d4cd:
+    gersId: bc78a238-abf5-44d0-9988-7381b303d4cd
+    nrhpRefs:
+    - '98001338'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    modelFile: models-by-gers/bc78a238-abf5-44d0-9988-7381b303d4cd.gltf
+    modelPath: models/montana/blaine/models-by-gers/bc78a238-abf5-44d0-9988-7381b303d4cd.gltf
+    bytes: 36450
+    sha256: 95d6268035b1b29c09e2ead9173b3b12d5c7afb4a95dc2a2c15537ac16d5031f
+    web:
+    - ref: '98001338'
+      name: Scherlie, Anna, Homestead Shack
+      city: Turner
+      county: Blaine
+      address: MT 241, S. of the Canadian border
+      lon: -108.39111144699996
+      lat: 48.85022240400008
+      gers: bc78a238-abf5-44d0-9988-7381b303d4cd
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 36450
+      triangles: null
+      path: models/montana/blaine/models-by-gers/bc78a238-abf5-44d0-9988-7381b303d4cd.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001338.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001338.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001338
+      matchEvidence:
+      - 5.5m
+      independentReview: true
+    metadata:
+      gersId: bc78a238-abf5-44d0-9988-7381b303d4cd
+      nrhp:
+        ref: '98001338'
+        name: Scherlie, Anna, Homestead Shack
+        city: Turner
+        county: Blaine
+        address: MT 241, S. of the Canadian border
+        contributingBuildings: 3
+      model:
+        slug: '98001338'
+        name: Scherlie, Anna, Homestead Shack
+        nrhpRef: '98001338'
+        buildingId: bc78a238-abf5-44d0-9988-7381b303d4cd
+        eaveHeightM: 2.75
+        totalHeightM: 4.55
+        bytes: 36450
+        triangles: 210
+        path: models/montana/by-gers/bc78a238-abf5-44d0-9988-7381b303d4cd/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/98001338.py
+          review: pipeline/manual-review/98001338-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001338.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001338.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98001338
+        match:
+          tier: A
+          distanceM: 5.5
+          areaM2: 41
+          heightM: null
+          evidence:
+          - 5.5m
+        evidence:
+        - 'Text: 14.5ft square, gable metal roof, clapboard, imitation-brick gable ends, windows E/W/S, stone foundation,
+          4ft shed vestibule, north lean-to with 2 north windows'
+        - 'Photos viewed: house looking west (gable+lean-to) and north (slope+vestibule), bright standing-seam roof, weathered
+          siding'
+        gaps:
+        - 'Complex of 3 contributing buildings+well: only matched shack modeled'
+        - Siding color weathered grey-brown from B&W photo, inferred
+        - 'Independent review fixed: planar gable (was hip-like fan), panel openings, east gable window, corner boards, lean-to
+          door+4-light window'
+        footprintMismatch: 'Footprint 5.3x7.7m vs 4.4m square shack: consistent with shack+lean-to+vestibule envelope; composed
+          within footprint'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/98001338-render1.png
+        - pipeline/manual-review/98001338-render2.png
+        - pipeline/manual-review/98001338-render3.png
+        independentReview: '2026-12-24 independent review: nomination cache text read, photo pages + render2 viewed, largest
+          discrepancies fixed, render3 viewed/iterated'

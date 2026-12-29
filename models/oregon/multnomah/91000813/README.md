@@ -1,0 +1,125 @@
+---
+nrhp_ref: '91000813'
+nrhp_refs_all:
+- '91000813'
+name: Hall, Hazel, House
+state: oregon
+county: Multnomah
+county_slug: multnomah
+city: Portland
+address: 104--106 NW. 22nd Pl.
+gers_id: 272873a8-a621-4f96-b455-198274583a7e
+status: finished
+publishable: true
+held_reason: null
+lon: -122.6971796
+lat: 45.5239803
+eave_height_m: 7.2
+total_height_m: 10.0
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000813.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000813.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000813
+  review: pipeline/manual-review/91000813-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: high
+  provisional: false
+  footprint_mismatch: null
+  gaps_count: null
+  judge_summary: 'independentReviewNote: separate same-agent review pass; depth limit prevented child
+    reviewer'
+sculpt: sculpt.py
+source_script: pipeline/manual/91000813.py
+model_file: models/oregon/multnomah/models-by-gers/272873a8-a621-4f96-b455-198274583a7e.gltf
+index: models/oregon/multnomah/index.yaml
+---
+
+# 91000813 — Hall, Hazel, House
+
+104--106 NW. 22nd Pl., Portland, Multnomah County, Oregon.
+
+Status **finished**. GERS `272873a8-a621-4f96-b455-198274583a7e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000813.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Gaps
+
+- D
+- u
+- p
+- l
+- e
+- x
+-  
+- c
+- o
+- n
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+-  
+- d
+- o
+- o
+- r
+- w
+- a
+- y
+-  
+- n
+- o
+- t
+- e
+- d
+-  
+- i
+- n
+-  
+- t
+- e
+- x
+- t
+- ;
+-  
+- o
+- r
+- i
+- g
+- i
+- n
+- a
+- l
+-  
+- w
+- e
+- s
+- t
+-  
+- d
+- o
+- o
+- r
+- w
+- a
+- y
+-  
+- m
+- o
+- d
+- e
+- l
+- l
+- e
+- d
+- .
+
+## Judge / review summary
+
+independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer

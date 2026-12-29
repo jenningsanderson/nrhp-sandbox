@@ -1,0 +1,931 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Crook
+countySlug: crook
+counts:
+  entries: 5
+  finished: 3
+  held: 2
+  queued: 0
+  publishableRefs: 3
+models:
+  34dec750-5e80-4a46-89b3-27c4016855c1:
+    gersId: 34dec750-5e80-4a46-89b3-27c4016855c1
+    nrhpRefs:
+    - '89000049'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Crook
+    countySlug: crook
+    alsoInCounties: []
+    modelFile: models-by-gers/34dec750-5e80-4a46-89b3-27c4016855c1.gltf
+    modelPath: models/oregon/crook/models-by-gers/34dec750-5e80-4a46-89b3-27c4016855c1.gltf
+    bytes: 88864
+    sha256: 2bb8a54af312d28f81c6e47bd0b75200f00191ba0756f690ef4fae1e8ce146ce
+    web:
+    - ref: '89000049'
+      name: Elliott, Marion Reed, House
+      city: Prineville
+      county: Crook
+      address: 305 W. First St.
+      lon: -120.8498143
+      lat: 44.3013871
+      gers: 34dec750-5e80-4a46-89b3-27c4016855c1
+      confidence: high
+      provisional: false
+      bytes: 88864
+      path: models/oregon/crook/models-by-gers/34dec750-5e80-4a46-89b3-27c4016855c1.gltf
+      manual: true
+      iterations: 3
+      gaps: NRHP point 12m from footprint; footprint dims plausible for house, publishable with note.
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000049.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000049.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000049
+      matchEvidence:
+      - NRHP point 12.0 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      independentReview: false
+      independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+    metadata:
+      gersId: 34dec750-5e80-4a46-89b3-27c4016855c1
+      nrhp:
+        ref: '89000049'
+        point:
+        - -120.84956927799999
+        - 44.30129954300003
+        polygon: null
+        name: Elliott, Marion Reed, House
+        resourceType: building
+        address: 305 W. First St.
+        city: Prineville
+        county: Crook
+        state: OREGON
+        certDate: 1989-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '89000049'
+        name: Elliott, Marion Reed, House
+        nrhpRef: '89000049'
+        buildingId: 34dec750-5e80-4a46-89b3-27c4016855c1
+        eaveHeightM: 6.6
+        totalHeightM: 9.8
+        heightNote: 'Height source: area-default. Generic procedural model; roof/windows/material inferred.'
+        city: Prineville
+        county: Crook
+        address: 305 W. First St.
+        confidence: high
+        provisional: false
+        lon: -120.8498143
+        lat: 44.3013871
+        heightSource: area-default
+        path: models/oregon/by-gers/34dec750-5e80-4a46-89b3-27c4016855c1/model.gltf
+        bytes: 88864
+        triangles: 574
+        nrhpRefs:
+        - '89000049'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/89000049.py
+          review: pipeline/manual-review/89000049-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 34dec750-5e80-4a46-89b3-27c4016855c1
+        nrhpRef: '89000049'
+        matchScore: 115.8
+        runnerUpScore: 42.4
+        evidence: 'Text+photos: 2.5-story Queen Anne/Colonial weatherboard, basalt foundation, cross-axial pedimented gables,
+          south pavilion polygonal bay + wrap veranda Tuscan, tall narrow windows.'
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w602833956@1
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent-review pass, same agent at depth 2/2 - no child
+          reviewers possible); Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89000049
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000049.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000049.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000049.pdf
+          cache: conflation/oregon/cache/89000049-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000049.pdf
+          cache: conflation/oregon/cache/89000049-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/89000049
+        gaps: NRHP point 12m from footprint; footprint dims plausible for house, publishable with note.
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000049-render1.png
+        - pipeline/manual-review/89000049-render2.png
+        - pipeline/manual-review/89000049-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 12.0 m from footprint
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 115.8
+        confidence: high
+        independentReview: 'Separate review pass after iteration 2: re-read evidence, viewed render2 vs nomination photos/notes,
+          fixed floating/misplaced features or demoted held; render3. Reviewer was the same agent (depth 2/2, cannot spawn
+          children), labelled honestly, not child reviewers.'
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/89000049.py
+        review: pipeline/manual-review/89000049-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000049-render1.png
+        - pipeline/manual-review/89000049-render2.png
+        - pipeline/manual-review/89000049-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 9.8
+        bytes: 88864
+        triangles: 574
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000049.pdf
+          cache: conflation/oregon/cache/89000049-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000049.pdf
+          cache: conflation/oregon/cache/89000049-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/89000049
+        evidence: 'Text+photos: 2.5-story Queen Anne/Colonial weatherboard, basalt foundation, cross-axial pedimented gables,
+          south pavilion polygonal bay + wrap veranda Tuscan, tall narrow windows.'
+        gaps: NRHP point 12m from footprint; footprint dims plausible for house, publishable with note.
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x3 (incl. independent-review pass, same agent at depth 2/2 - no child
+          reviewers possible); Overture footprint/GERS roots it; no generic generator, no photo textures
+      nrhpRefs:
+      - '89000049'
+      held: false
+      heldReason: null
+  5a08c62d-2d7c-4c3d-bf59-c4fdc6686022:
+    gersId: 5a08c62d-2d7c-4c3d-bf59-c4fdc6686022
+    nrhpRefs:
+    - '85003035'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 879m2/25x34.7m oversize vs 50x80ft tax lot (372m2) bank+store; merges adjacent mass, needs rematch
+    heldRefs:
+    - '85003035'
+    staleHeldReason: null
+    county: Crook
+    countySlug: crook
+    alsoInCounties: []
+    modelFile: models-by-gers/5a08c62d-2d7c-4c3d-bf59-c4fdc6686022.gltf
+    modelPath: models/oregon/crook/models-by-gers/5a08c62d-2d7c-4c3d-bf59-c4fdc6686022.gltf
+    bytes: 114641
+    sha256: 501ee3e51a63c3c02ab350d338b182a5ab1afb772ec1186410a6ac3b30881f4b
+    web: []
+    metadata:
+      gersId: 5a08c62d-2d7c-4c3d-bf59-c4fdc6686022
+      nrhp:
+        ref: '85003035'
+        point:
+        - -120.84708200799997
+        - 44.30246810300008
+        polygon: null
+        name: Old First National Bank of Prineville, and Foster and Hyde Store
+        resourceType: building
+        address: 247 N. Main St.
+        city: Prineville
+        county: Crook
+        state: OREGON
+        certDate: 1985-12-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '85003035'
+        name: Old First National Bank of Prineville, and Foster and Hyde Store
+        nrhpRef: '85003035'
+        buildingId: 5a08c62d-2d7c-4c3d-bf59-c4fdc6686022
+        eaveHeightM: 6.6
+        totalHeightM: 7.4
+        heightNote: Overture height adopted/checked vs nomination stories; see evidence
+        city: Prineville
+        county: Crook
+        address: 247 N. Main St.
+        confidence: high
+        provisional: false
+        lon: -120.8474174
+        lat: 44.302661
+        heightSource: area-default
+        path: models/oregon/by-gers/5a08c62d-2d7c-4c3d-bf59-c4fdc6686022/model.gltf
+        bytes: 114641
+        triangles: 758
+        nrhpRefs:
+        - '85003035'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/85003035.py
+          review: pipeline/manual-review/85003035-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 5a08c62d-2d7c-4c3d-bf59-c4fdc6686022
+        nrhpRef: '85003035'
+        matchScore: 99.9
+        runnerUpScore: 40.3
+        evidence:
+        - 'Nomination: 1st quarry-faced basalt bank 30x80ft bowed corner entrance, semicircular/elliptical arched bays radiating
+          voussoirs, cast-stone frieze modillion cornice parapet crest, adjoining brick Italianate store; photos north face
+          Third St + west end'
+        - Queue footprint 879m2 height None floors None score 99.9 front edge 0
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w492740958@6
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85003035
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003035.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003035.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003035.pdf
+          cache: conflation/oregon/cache/85003035-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003035.pdf
+          cache: conflation/oregon/cache/85003035-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85003035
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85003035-render1.png
+        - pipeline/manual-review/85003035-render2.png
+        - pipeline/manual-review/85003035-render3.png
+        footprintMismatch: footprint-oversize-merged
+        matchEvidence:
+        - NRHP point 14.6 m from footprint
+        - exact Overture address inside/on footprint
+        - name similarity 0.62
+        queueScore: 99.9
+        confidence: high
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the
+            roof seated just below it (ear-clipped to the actual footprint).
+          verdict: held
+          render: pipeline/manual-review/85003035-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/85003035.py
+        review: pipeline/manual-review/85003035-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/85003035-render1.png
+        - pipeline/manual-review/85003035-render2.png
+        - pipeline/manual-review/85003035-render3.png
+        eaveHeightM: 6.6
+        totalHeightM: 7.4
+        bytes: 114641
+        triangles: 758
+        held: true
+        heldReason: Footprint 879m2/25x34.7m oversize vs 50x80ft tax lot (372m2) bank+store; merges adjacent mass, needs rematch
+        footprintMismatch: footprint-oversize-merged
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003035.pdf
+          cache: conflation/oregon/cache/85003035-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003035.pdf
+          cache: conflation/oregon/cache/85003035-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/85003035
+        evidence:
+        - 'Nomination: 1st quarry-faced basalt bank 30x80ft bowed corner entrance, semicircular/elliptical arched bays radiating
+          voussoirs, cast-stone frieze modillion cornice parapet crest, adjoining brick Italianate store; photos north face
+          Third St + west end'
+        - Queue footprint 879m2 height None floors None score 99.9 front edge 0
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+          method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+            failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+            and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+            No procedural/generator model.
+          finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the
+            roof seated just below it (ear-clipped to the actual footprint).
+          verdict: held
+          render: pipeline/manual-review/85003035-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '85003035'
+      held: true
+      heldReason: Footprint 879m2/25x34.7m oversize vs 50x80ft tax lot (372m2) bank+store; merges adjacent mass, needs rematch
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 9)
+        method: Re-read Section 7 nomination text (substitute SHPO PDF for 100005015; 100005333 substitute not cached/re-fetch
+          failed, flagged), viewed nomination photos (embedded Text-PDF photos for 08001368/09000359/11000329/11000977/14000482/07000759)
+          and render2, fixed largest discrepancies in the bespoke script, regenerated, rendered render3 (z-buffer preview).
+          No procedural/generator model.
+        finding: flat roof was an inset slab at EAVE leaving a hollow parapet; parapet walls now rise to TOTAL with the roof
+          seated just below it (ear-clipped to the actual footprint).
+        verdict: held
+        render: pipeline/manual-review/85003035-render3.png
+        iterations: 3
+  5b3335ca-719b-4e61-9f1a-48bdecdbfad3:
+    gersId: 5b3335ca-719b-4e61-9f1a-48bdecdbfad3
+    nrhpRefs:
+    - 07001159
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Crook
+    countySlug: crook
+    alsoInCounties: []
+    modelFile: models-by-gers/5b3335ca-719b-4e61-9f1a-48bdecdbfad3.gltf
+    modelPath: models/oregon/crook/models-by-gers/5b3335ca-719b-4e61-9f1a-48bdecdbfad3.gltf
+    bytes: 121832
+    sha256: c473d4782a14068bdb48c02429c1c186730231fa37c3f9041b78963e47ccec8e
+    web:
+    - ref: 07001159
+      name: Roba Ranch, The
+      city: Paulina
+      county: Crook
+      address: 66953 Roba Ranch Rd.
+      lon: -120.0016914
+      lat: 44.2269745
+      gers: 5b3335ca-719b-4e61-9f1a-48bdecdbfad3
+      confidence: medium
+      provisional: false
+      bytes: 121832
+      path: models/oregon/crook/models-by-gers/5b3335ca-719b-4e61-9f1a-48bdecdbfad3.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001159.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001159.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001159
+      matchEvidence:
+      - NRHP point 15.6 m from footprint
+      - name similarity 1.00
+    metadata:
+      gersId: 5b3335ca-719b-4e61-9f1a-48bdecdbfad3
+      nrhp:
+        ref: 07001159
+        point:
+        - -120.00150085899998
+        - 44.22716091900003
+        polygon: null
+        name: Roba Ranch, The
+        resourceType: building
+        address: 66953 Roba Ranch Rd.
+        city: Paulina
+        county: Crook
+        state: OREGON
+        certDate: 2007-11-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 4
+        isNationalHistoricLandmark: false
+      model:
+        slug: 07001159
+        name: Roba Ranch, The
+        nrhpRef: 07001159
+        buildingId: 5b3335ca-719b-4e61-9f1a-48bdecdbfad3
+        eaveHeightM: 4.6
+        totalHeightM: 7.8
+        heightNote: Eave/total from nomination stories/form + Overture height check; see evidence
+        city: Paulina
+        county: Crook
+        address: 66953 Roba Ranch Rd.
+        confidence: medium
+        provisional: false
+        lon: -120.0016914
+        lat: 44.2269745
+        heightSource: overture-height
+        path: models/oregon/by-gers/5b3335ca-719b-4e61-9f1a-48bdecdbfad3/model.gltf
+        bytes: 121832
+        triangles: 797
+        nrhpRefs:
+        - 07001159
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/07001159.py
+          review: pipeline/manual-review/07001159-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 5b3335ca-719b-4e61-9f1a-48bdecdbfad3
+        nrhpRef: 07001159
+        matchScore: 69.5
+        runnerUpScore: 32.2
+        evidence:
+        - 'Sec7: 1910 ranch house 1.5st tuff stone Folk Victorian side-gable clipped ends, 6 gable dormers fishscale, full
+          front porch + balcony, 2 brick chimneys, 1950s NE addition; photo stone dormers/balcony'
+        - Queue footprint 190m2 height 2.148557424545288 score 69.5 front edge 7 (az 180)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1120482056@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001159
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001159.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001159.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001159.pdf
+          cache: conflation/oregon/cache/07001159-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001159.pdf
+          cache: conflation/oregon/cache/07001159-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/07001159
+        gaps:
+        - Secondary elevations/additions simplified to footprint walls + principal roof mass; fine ornament (brackets, patterned
+          shingles, signage) as bands/blocks, not literal
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/07001159-render1.png
+        - pipeline/manual-review/07001159-render2.png
+        - pipeline/manual-review/07001159-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 15.6 m from footprint
+        - name similarity 1.00
+        queueScore: 69.5
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: balconies floated as slabs and 3 front dormers/clipped gables were not reading; balconies reduced to single
+            front balcony over porch, porch deepened, azimuth to front
+          verdict: publishable
+          render: pipeline/manual-review/07001159-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/07001159.py
+        review: pipeline/manual-review/07001159-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/07001159-render1.png
+        - pipeline/manual-review/07001159-render2.png
+        - pipeline/manual-review/07001159-render3.png
+        eaveHeightM: 4.6
+        totalHeightM: 7.8
+        bytes: 121832
+        triangles: 797
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001159.pdf
+          cache: conflation/oregon/cache/07001159-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001159.pdf
+          cache: conflation/oregon/cache/07001159-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/07001159
+        evidence:
+        - 'Sec7: 1910 ranch house 1.5st tuff stone Folk Victorian side-gable clipped ends, 6 gable dormers fishscale, full
+          front porch + balcony, 2 brick chimneys, 1950s NE addition; photo stone dormers/balcony'
+        - Queue footprint 190m2 height 2.148557424545288 score 69.5 front edge 7 (az 180)
+        gaps:
+        - Secondary elevations/additions simplified to footprint walls + principal roof mass; fine ornament (brackets, patterned
+          shingles, signage) as bands/blocks, not literal
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+            bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator
+            model.
+          finding: balconies floated as slabs and 3 front dormers/clipped gables were not reading; balconies reduced to single
+            front balcony over porch, porch deepened, azimuth to front
+          verdict: publishable
+          render: pipeline/manual-review/07001159-render3.png
+          iterations: 3
+      nrhpRefs:
+      - 07001159
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 21)
+        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancy in the
+          bespoke script, regenerated, rendered and viewed render3 (principal front elevation). No procedural/generator model.
+        finding: balconies floated as slabs and 3 front dormers/clipped gables were not reading; balconies reduced to single
+          front balcony over porch, porch deepened, azimuth to front
+        verdict: publishable
+        render: pipeline/manual-review/07001159-render3.png
+        iterations: 3
+  ad241baa-685b-43b6-ab2a-e7a9d8be1d3b:
+    gersId: ad241baa-685b-43b6-ab2a-e7a9d8be1d3b
+    nrhpRefs:
+    - '87001523'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+    heldRefs:
+    - '87001523'
+    staleHeldReason: null
+    county: Crook
+    countySlug: crook
+    alsoInCounties: []
+    modelFile: models-by-gers/ad241baa-685b-43b6-ab2a-e7a9d8be1d3b.gltf
+    modelPath: models/oregon/crook/models-by-gers/ad241baa-685b-43b6-ab2a-e7a9d8be1d3b.gltf
+    bytes: 187126
+    sha256: 1dd6259cd53cb95f45376370c3388f2f43f06d30c486896d6ce1dfb32d91bd2e
+    web: []
+    metadata:
+      gersId: ad241baa-685b-43b6-ab2a-e7a9d8be1d3b
+      nrhp:
+        ref: '87001523'
+        point:
+        - -120.84683457099999
+        - 44.300662841000076
+        polygon: null
+        name: Baldwin, Thomas M., House
+        resourceType: building
+        address: 126 W. First St.
+        city: Prineville
+        county: Crook
+        state: OREGON
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '87001523'
+        name: Baldwin, Thomas M., House
+        nrhpRef: '87001523'
+        buildingId: ad241baa-685b-43b6-ab2a-e7a9d8be1d3b
+        eaveHeightM: 7.0
+        totalHeightM: 11.0
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Prineville
+        county: Crook
+        address: 126 W. First St.
+        confidence: medium
+        provisional: true
+        lon: -120.8479926
+        lat: 44.3007456
+        heightSource: area-default
+        path: models/oregon/by-gers/ad241baa-685b-43b6-ab2a-e7a9d8be1d3b/model.gltf
+        bytes: 187126
+        triangles: 1256
+        nrhpRefs:
+        - '87001523'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/87001523.py
+          review: pipeline/manual-review/87001523-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: ad241baa-685b-43b6-ab2a-e7a9d8be1d3b
+        nrhpRef: '87001523'
+        matchScore: 59.6
+        runnerUpScore: 59.4
+        evidence:
+        - 2.5-story wood-frame Colonial Revival/Craftsman, narrow weatherboard, hipped roof dormers each elevation, wrap veranda
+          Tuscan columns, massive brick chimney; photo north front; nomination 41.6x38.6ft vs footprint 366m2
+        - Queue footprint 366m2 height None floors None score 59.6 front edge 0 (0deg)
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w602833952@1
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/87001523
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001523.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001523.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001523.pdf
+          cache: conflation/oregon/cache/87001523-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001523.pdf
+          cache: conflation/oregon/cache/87001523-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87001523
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87001523-render1.png
+        - pipeline/manual-review/87001523-render2.png
+        - pipeline/manual-review/87001523-render3.png
+        footprintMismatch: 'footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+        matchEvidence:
+        - exact address 10.7 m from footprint
+        - name similarity 1.00
+        queueScore: 59.6
+        confidence: medium
+        independentReview: azimuth to north veranda front; second dormer (dormers each elevation), total to chimney 11.0;
+          held confirmed (366m2 vs 41.6x38.6ft)
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/87001523.py
+        review: pipeline/manual-review/87001523-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/87001523-render1.png
+        - pipeline/manual-review/87001523-render2.png
+        - pipeline/manual-review/87001523-render3.png
+        eaveHeightM: 7.0
+        totalHeightM: 11.0
+        bytes: 187126
+        triangles: 1256
+        held: true
+        heldReason: 'footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+        footprintMismatch: 'footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001523.pdf
+          cache: conflation/oregon/cache/87001523-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001523.pdf
+          cache: conflation/oregon/cache/87001523-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/87001523
+        evidence:
+        - 2.5-story wood-frame Colonial Revival/Craftsman, narrow weatherboard, hipped roof dormers each elevation, wrap veranda
+          Tuscan columns, massive brick chimney; photo north front; nomination 41.6x38.6ft vs footprint 366m2
+        - Queue footprint 366m2 height None floors None score 59.6 front edge 0 (0deg)
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: azimuth to north veranda front; second dormer (dormers each elevation), total to chimney 11.0;
+          held confirmed (366m2 vs 41.6x38.6ft)
+      nrhpRefs:
+      - '87001523'
+      held: true
+      heldReason: 'footprint-merged-or-wrong: 366m2/17.5x21.1m vs nomination house 41.6x38.6ft (~150m2)'
+      independentReview: azimuth to north veranda front; second dormer (dormers each elevation), total to chimney 11.0; held
+        confirmed (366m2 vs 41.6x38.6ft)
+  c3529d9a-f3af-4c36-b312-8d49f914c155:
+    gersId: c3529d9a-f3af-4c36-b312-8d49f914c155
+    nrhpRefs:
+    - '91000802'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Crook
+    countySlug: crook
+    alsoInCounties: []
+    modelFile: models-by-gers/c3529d9a-f3af-4c36-b312-8d49f914c155.gltf
+    modelPath: models/oregon/crook/models-by-gers/c3529d9a-f3af-4c36-b312-8d49f914c155.gltf
+    bytes: 230938
+    sha256: f24a21e4bbc74d7998c2005c761fe91235aecc3ac655d217cccb3b04993fc872
+    web:
+    - ref: '91000802'
+      name: Crook County Bank Building
+      city: Prineville
+      county: Crook
+      address: 246 N. Main St.
+      lon: -120.8468507
+      lat: 44.3027758
+      gers: c3529d9a-f3af-4c36-b312-8d49f914c155
+      confidence: high
+      provisional: true
+      bytes: 230938
+      path: models/oregon/crook/models-by-gers/c3529d9a-f3af-4c36-b312-8d49f914c155.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm
+        inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000802.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000802.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000802
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      independentReview: true
+    metadata:
+      gersId: c3529d9a-f3af-4c36-b312-8d49f914c155
+      nrhp:
+        ref: '91000802'
+        point:
+        - -120.85941713699998
+        - 44.30283493300004
+        polygon: null
+        name: Crook County Bank Building
+        resourceType: building
+        address: 246 N. Main St.
+        city: Prineville
+        county: Crook
+        state: OREGON
+        certDate: 1991-06-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '91000802'
+        name: Crook County Bank Building
+        nrhpRef: '91000802'
+        buildingId: c3529d9a-f3af-4c36-b312-8d49f914c155
+        eaveHeightM: 8
+        totalHeightM: 9.5
+        heightNote: Eave/total from nomination stories/form and photos; see evidence
+        city: Prineville
+        county: Crook
+        address: 246 N. Main St.
+        confidence: high
+        provisional: true
+        lon: -120.8468507
+        lat: 44.3027758
+        heightSource: area-default
+        path: models/oregon/by-gers/c3529d9a-f3af-4c36-b312-8d49f914c155/model.gltf
+        bytes: 230938
+        triangles: 1566
+        nrhpRefs:
+        - '91000802'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/91000802.py
+          review: pipeline/manual-review/91000802-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: c3529d9a-f3af-4c36-b312-8d49f914c155
+        nrhpRef: '91000802'
+        matchScore: 85.0
+        runnerUpScore: 27.7
+        evidence:
+        - 1911 2st stone bank 58x30ft, dark basalt rough blocks N/W, brick E/S, tapered buttresses at corners/bays to 2nd-story
+          window tops, stone molding, 3.5ft parapet, flat roof, doors to 3rd/Main; photos viewed
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 315
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w492740961@7
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000802
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000802.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000802.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000802.pdf
+          cache: conflation/oregon/cache/91000802-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000802.pdf
+          cache: conflation/oregon/cache/91000802-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91000802
+        gaps:
+        - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm
+          inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91000802-render1.png
+        - pipeline/manual-review/91000802-render2.png
+        - pipeline/manual-review/91000802-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 85.0
+        confidence: high
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/91000802.py
+        review: pipeline/manual-review/91000802-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91000802-render1.png
+        - pipeline/manual-review/91000802-render2.png
+        - pipeline/manual-review/91000802-render3.png
+        eaveHeightM: 8
+        totalHeightM: 9.5
+        bytes: 230938
+        triangles: 1566
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000802.pdf
+          cache: conflation/oregon/cache/91000802-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000802.pdf
+          cache: conflation/oregon/cache/91000802-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91000802
+        evidence:
+        - 1911 2st stone bank 58x30ft, dark basalt rough blocks N/W, brick E/S, tapered buttresses at corners/bays to 2nd-story
+          window tops, stone molding, 3.5ft parapet, flat roof, doors to 3rd/Main; photos viewed
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 315
+        gaps:
+        - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm
+          inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 11
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF viewed
+          render2Compared: true
+          render3: pipeline/manual-review/91000802-render3.png
+          fix: tapered buttresses added along front bays + parapet band (were tiny corner towers only)
+          verdict: publishable
+          demotedFromPublishable: false
+          heldReason: null
+      nrhpRefs:
+      - '91000802'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt this tranche)
+        tranche: 11
+        state: oregon
+        section7Reread: true
+        photosViewed: nomination Photos PDF viewed
+        render2Compared: true
+        render3: pipeline/manual-review/91000802-render3.png
+        fix: tapered buttresses added along front bays + parapet band (were tiny corner towers only)
+        verdict: publishable
+        demotedFromPublishable: false
+        heldReason: null

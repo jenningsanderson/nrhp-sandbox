@@ -1,0 +1,91 @@
+---
+nrhp_ref: '94000873'
+nrhp_refs_all:
+- '94000873'
+name: Billsborough House
+state: montana
+county: Flathead
+county_slug: flathead
+city: Kalispell
+address: 376 6th Ave. E. N.
+gers_id: a7d4aa1d-88ba-42d8-b66e-ac396e420f7a
+status: finished
+publishable: true
+held_reason: null
+lon: -114.3070687
+lat: 48.205073
+eave_height_m: 6.16
+total_height_m: 7.58
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000873.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000873.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000873
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 4
+  confidence: medium
+  provisional: true
+  footprint_mismatch: 'Minor: footprint rectangle does not show porch recess/south bay; both carved/projected
+    within/at its edges. Height mismatch flagged above.'
+  gaps_count: null
+  judge_summary: null
+sculpt: sculpt.py
+source_script: pipeline/manual/94000873.py
+model_file: models/montana/flathead/models-by-gers/a7d4aa1d-88ba-42d8-b66e-ac396e420f7a.gltf
+index: models/montana/flathead/index.yaml
+---
+
+# 94000873 — Billsborough House
+
+376 6th Ave. E. N., Kalispell, Flathead County, Montana.
+
+Status **finished**. GERS `a7d4aa1d-88ba-42d8-b66e-ac396e420f7a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000873.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Evidence (from index.yaml)
+
+- 1 1/2-story Craftsman-style residence
+- roof covered with wood shingles
+- narrow-reveal clapboard siding with wood shingles in the second floor
+- large gabled front and rear dormers
+- wide bracket-supported eaves, exposed rafter tails
+- projecting window on the south
+
+## Footprint mismatch
+
+Minor: footprint rectangle does not show porch recess/south bay; both carved/projected within/at its edges. Height mismatch flagged above.
+
+## Gaps
+
+- S
+- e
+- e
+-  
+- R
+- E
+- V
+- I
+- E
+- W
+- .
+- m
+- d
+-  
+- g
+- a
+- p
+- s
+-  
+- s
+- e
+- c
+- t
+- i
+- o
+- n
+
+## Judge / review summary
+
+_No judge/review summary recorded in index.yaml._

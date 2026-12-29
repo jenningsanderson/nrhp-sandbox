@@ -1,0 +1,988 @@
+schema: nrhp-county-index/v1
+state: oregon
+county: Tillamook
+countySlug: tillamook
+counts:
+  entries: 5
+  finished: 4
+  held: 1
+  queued: 0
+  publishableRefs: 4
+models:
+  2b1cc180-600e-463f-a9c8-46d4813700c2:
+    gersId: 2b1cc180-600e-463f-a9c8-46d4813700c2
+    nrhpRefs:
+    - '100001276'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Tillamook
+    countySlug: tillamook
+    alsoInCounties: []
+    modelFile: models-by-gers/2b1cc180-600e-463f-a9c8-46d4813700c2.gltf
+    modelPath: models/oregon/tillamook/models-by-gers/2b1cc180-600e-463f-a9c8-46d4813700c2.gltf
+    bytes: 69146
+    sha256: 74fbcac78493e96b0c983809077a09b6855984d23cdecb80b85662f15ab3aa59
+    web:
+    - ref: '100001276'
+      name: Pine Grove Community House
+      city: Manzanita
+      county: Tillamook
+      address: 225 Laneda Ave.
+      lon: -123.936598
+      lat: 45.7186564
+      gers: 2b1cc180-600e-463f-a9c8-46d4813700c2
+      confidence: high
+      provisional: false
+      bytes: 69146
+      path: models/oregon/tillamook/models-by-gers/2b1cc180-600e-463f-a9c8-46d4813700c2.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+      - Render iteration in REVIEW
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001276.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001276.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001276
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      independentReview: true
+      independentReviewSeparateAgent: true
+    metadata:
+      gersId: 2b1cc180-600e-463f-a9c8-46d4813700c2
+      nrhp:
+        ref: '100001276'
+        point:
+        - -123.93659899199997
+        - 45.71865601700006
+        polygon: null
+        name: Pine Grove Community House
+        resourceType: building
+        address: 225 Laneda Ave.
+        city: Manzanita
+        county: Tillamook
+        state: OREGON
+        certDate: 2017-07-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '100001276'
+        name: Pine Grove Community House
+        nrhpRef: '100001276'
+        buildingId: 2b1cc180-600e-463f-a9c8-46d4813700c2
+        eaveHeightM: 3.8
+        totalHeightM: 6.2
+        heightNote: Nomination stories/dimensions checked vs Overture height; eave/total in script
+        city: Manzanita
+        county: Tillamook
+        address: 225 Laneda Ave.
+        confidence: high
+        provisional: false
+        lon: -123.936598
+        lat: 45.7186564
+        heightSource: overture-height
+        path: models/oregon/by-gers/2b1cc180-600e-463f-a9c8-46d4813700c2/model.gltf
+        bytes: 69146
+        triangles: 437
+        nrhpRefs:
+        - '100001276'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/100001276.py
+          review: pipeline/manual-review/100001276-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 2b1cc180-600e-463f-a9c8-46d4813700c2
+        nrhpRef: '100001276'
+        matchScore: 140.0
+        runnerUpScore: 53.8
+        evidence:
+        - 1st Bungalow/Period Revival 48x32ft+NW addition, cedar shingle hip narrow eaves, SE gabled entry porch posts, tall
+          central brick/river-rock chimney S, casements; embedded photos S (Photos PDF not digitized)
+        - Queue footprint 210m2 height 4.574761867523193 floors None score 140.0 front edge 2
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w481134816@2
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100001276
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001276.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001276.pdf
+        materials:
+        - kind: nominationTextEmbeddedPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001276.pdf
+          cache: conflation/oregon/cache/100001276-Text.pdf
+          note: Photos PDF not digitized (placeholder); embedded nomination photos viewed
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100001276
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100001276-render1.png
+        - pipeline/manual-review/100001276-render2.png
+        - pipeline/manual-review/100001276-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - exact Overture address inside/on footprint
+        - name similarity 1.00
+        queueScore: 140.0
+        confidence: high
+        independentReview:
+          reviewer: independent reviewer (separate agent, did not sculpt)
+          date: '2026-12-27'
+          sourcesReRead: nomination Text PDF Section 7 + embedded photos in cache + render2
+          largestDiscrepancyFixed: tall central brick/river-rock chimney + SE gabled entry porch (embedded photos/S7)
+          render: pipeline/manual-review/100001276-render3.png
+          verdict: publishable
+          heldReason: null
+          demotedByReviewer: false
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/100001276.py
+        review: pipeline/manual-review/100001276-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/100001276-render1.png
+        - pipeline/manual-review/100001276-render2.png
+        - pipeline/manual-review/100001276-render3.png
+        eaveHeightM: 3.8
+        totalHeightM: 6.2
+        bytes: 69146
+        triangles: 437
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationTextEmbeddedPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001276.pdf
+          cache: conflation/oregon/cache/100001276-Text.pdf
+          note: Photos PDF not digitized (placeholder); embedded nomination photos viewed
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/100001276
+        evidence:
+        - 1st Bungalow/Period Revival 48x32ft+NW addition, cedar shingle hip narrow eaves, SE gabled entry porch posts, tall
+          central brick/river-rock chimney S, casements; embedded photos S (Photos PDF not digitized)
+        - Queue footprint 210m2 height 4.574761867523193 floors None score 140.0 front edge 2
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: independent reviewer (separate agent, did not sculpt)
+          date: '2026-12-27'
+          sourcesReRead: nomination Text PDF Section 7 + embedded photos in cache + render2
+          largestDiscrepancyFixed: tall central brick/river-rock chimney + SE gabled entry porch (embedded photos/S7)
+          render: pipeline/manual-review/100001276-render3.png
+          verdict: publishable
+          heldReason: null
+          demotedByReviewer: false
+      nrhpRefs:
+      - '100001276'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: independent reviewer (separate agent, did not sculpt)
+        date: '2026-12-27'
+        sourcesReRead: nomination Text PDF Section 7 + embedded photos in cache + render2
+        largestDiscrepancyFixed: tall central brick/river-rock chimney + SE gabled entry porch (embedded photos/S7)
+        render: pipeline/manual-review/100001276-render3.png
+        verdict: publishable
+        heldReason: null
+        demotedByReviewer: false
+  2bc6815a-5502-48e1-b079-80b0003e47c3:
+    gersId: 2bc6815a-5502-48e1-b079-80b0003e47c3
+    nrhpRefs:
+    - '73002341'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Tillamook
+    countySlug: tillamook
+    alsoInCounties: []
+    modelFile: models-by-gers/2bc6815a-5502-48e1-b079-80b0003e47c3.gltf
+    modelPath: models/oregon/tillamook/models-by-gers/2bc6815a-5502-48e1-b079-80b0003e47c3.gltf
+    bytes: 44647
+    sha256: dfd8aa6680256fde8186c82eb4df561a349f4bfd07ca795af6565c6f88b4f810
+    web:
+    - ref: '73002341'
+      name: Cape Meares Lighthouse
+      city: Tillamook
+      county: Tillamook
+      address: Cape Meares, 5 mi. S of Tillamook Bay entrance
+      lon: -123.9783037
+      lat: 45.4864809
+      gers: 2bc6815a-5502-48e1-b079-80b0003e47c3
+      confidence: medium
+      provisional: false
+      bytes: 44647
+      path: models/oregon/tillamook/models-by-gers/2bc6815a-5502-48e1-b079-80b0003e47c3.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+        rhythm inferred
+      - Colours from nomination materials; B&W photos do not document paint colour
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002341.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002341.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73002341
+      matchEvidence:
+      - NRHP point 8.7 m from footprint
+      - name similarity 1.00
+      independentReview: true
+    metadata:
+      gersId: 2bc6815a-5502-48e1-b079-80b0003e47c3
+      nrhp:
+        ref: '73002341'
+        point:
+        - -123.97823981699997
+        - 45.486384790000045
+        polygon: null
+        name: Cape Meares Lighthouse
+        resourceType: building
+        address: Cape Meares, 5 mi. S of Tillamook Bay entrance
+        city: Tillamook
+        county: Tillamook
+        state: OREGON
+        certDate: 1993-04-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '73002341'
+        name: Cape Meares Lighthouse
+        nrhpRef: '73002341'
+        buildingId: 2bc6815a-5502-48e1-b079-80b0003e47c3
+        eaveHeightM: 3.2
+        totalHeightM: 12.4
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Tillamook
+        county: Tillamook
+        address: Cape Meares, 5 mi. S of Tillamook Bay entrance
+        confidence: medium
+        provisional: false
+        lon: -123.9783037
+        lat: 45.4864809
+        heightSource: overture-floors
+        path: models/oregon/by-gers/2bc6815a-5502-48e1-b079-80b0003e47c3/model.gltf
+        bytes: 44647
+        triangles: 278
+        nrhpRefs:
+        - '73002341'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/73002341.py
+          review: pipeline/manual-review/73002341-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 2bc6815a-5502-48e1-b079-80b0003e47c3
+        nrhpRef: '73002341'
+        matchScore: 72.0
+        runnerUpScore: 32.4
+        evidence:
+        - short conical/octagonal lighthouse tower with attached workroom,cast-iron gallery+balustrade,72-pane lantern,conical
+          metal roof,photo tower+workroom; keeper dwellings separate not in footprint
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w661653959@5
+        heightSource: overture-floors
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/73002341
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002341.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002341.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002341.pdf
+          cache: conflation/oregon/cache/73002341-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002341.pdf
+          cache: conflation/oregon/cache/73002341-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/73002341
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/73002341-render1.png
+        - pipeline/manual-review/73002341-render2.png
+        - pipeline/manual-review/73002341-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point 8.7 m from footprint
+        - name similarity 1.00
+        queueScore: 72.0
+        confidence: medium
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/73002341.py
+        review: pipeline/manual-review/73002341-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/73002341-render1.png
+        - pipeline/manual-review/73002341-render2.png
+        - pipeline/manual-review/73002341-render3.png
+        eaveHeightM: 3.2
+        totalHeightM: 12.4
+        bytes: 44647
+        triangles: 278
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002341.pdf
+          cache: conflation/oregon/cache/73002341-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002341.pdf
+          cache: conflation/oregon/cache/73002341-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/73002341
+        evidence:
+        - short conical/octagonal lighthouse tower with attached workroom,cast-iron gallery+balustrade,72-pane lantern,conical
+          metal roof,photo tower+workroom; keeper dwellings separate not in footprint
+        - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270
+        gaps:
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
+          rhythm inferred
+        - Colours from nomination materials; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview:
+          reviewer: separate agent (did not sculpt this tranche)
+          tranche: 12
+          state: oregon
+          section7Reread: true
+          photosViewed: nomination Photos PDF
+          render2Compared: true
+          render3: pipeline/manual-review/73002341-render3.png
+          fix: gallery/balustrade ring raised to lantern base and attached workroom gable added per S photo/Sec7
+          verdict: publishable
+          demotedFromPublishable: false
+          heldReason: null
+      nrhpRefs:
+      - '73002341'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate agent (did not sculpt this tranche)
+        tranche: 12
+        state: oregon
+        section7Reread: true
+        photosViewed: nomination Photos PDF
+        render2Compared: true
+        render3: pipeline/manual-review/73002341-render3.png
+        fix: gallery/balustrade ring raised to lantern base and attached workroom gable added per S photo/Sec7
+        verdict: publishable
+        demotedFromPublishable: false
+        heldReason: null
+  8567c195-0ec1-4ef0-a51f-2877b03472c2:
+    gersId: 8567c195-0ec1-4ef0-a51f-2877b03472c2
+    nrhpRefs:
+    - '91000065'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Footprint 354m2 vs 1307sqft cottage living area; merges decks/terraces or adjacent volume, needs rematch
+    heldRefs:
+    - '91000065'
+    staleHeldReason: null
+    county: Tillamook
+    countySlug: tillamook
+    alsoInCounties: []
+    modelFile: models-by-gers/8567c195-0ec1-4ef0-a51f-2877b03472c2.gltf
+    modelPath: models/oregon/tillamook/models-by-gers/8567c195-0ec1-4ef0-a51f-2877b03472c2.gltf
+    bytes: 87297
+    sha256: 7ee4ddff9a5a2d19323f8fc0c8178c336bc8edecfa48ff06109da5e66d8585c3
+    web: []
+    metadata:
+      gersId: 8567c195-0ec1-4ef0-a51f-2877b03472c2
+      nrhp:
+        ref: '91000065'
+        point:
+        - -123.94274420999994
+        - 45.72845536700004
+        polygon: null
+        name: Isom, Mary Frances, Cottage
+        resourceType: building
+        address: 37465 Beulah Reed Rd., Neahkahnie Beach
+        city: Nehalem
+        county: Tillamook
+        state: OREGON
+        certDate: 1991-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '91000065'
+        name: Isom, Mary Frances, Cottage
+        nrhpRef: '91000065'
+        buildingId: 8567c195-0ec1-4ef0-a51f-2877b03472c2
+        eaveHeightM: 3.6
+        totalHeightM: 6.8
+        heightNote: Eave/total from nomination stories/form + photo, checked vs Overture height
+        city: Nehalem
+        county: Tillamook
+        address: 37465 Beulah Reed Rd., Neahkahnie Beach
+        confidence: low
+        provisional: true
+        lon: -123.9427256
+        lat: 45.7286062
+        heightSource: area-default
+        path: models/oregon/by-gers/8567c195-0ec1-4ef0-a51f-2877b03472c2/model.gltf
+        bytes: 87297
+        triangles: 563
+        nrhpRefs:
+        - '91000065'
+        held: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/91000065.py
+          review: pipeline/manual-review/91000065-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 8567c195-0ec1-4ef0-a51f-2877b03472c2
+        nrhpRef: '91000065'
+        matchScore: 34.6
+        runnerUpScore: 29.0
+        evidence:
+        - Arts&Crafts 1.5st shingled cottage, jerkinhead roof shed dormer, projecting mullioned bay, large hip entry porch,
+          rear gabled wing, stone fireplace; distant coastal photo
+        - Queue footprint 354m2 height None floors None score 34.6 front edge 1
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w1044621132@2
+        heightSource: area-default
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000065
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000065.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000065.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000065.pdf
+          cache: conflation/oregon/cache/91000065-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000065.pdf
+          cache: conflation/oregon/cache/91000065-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91000065
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 354m2 vs 1307sqft cottage living area; merges decks/terraces or adjacent volume, needs rematch'
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91000065-render1.png
+        - pipeline/manual-review/91000065-render2.png
+        - pipeline/manual-review/91000065-render3.png
+        footprintMismatch: footprint-mismatch
+        matchEvidence:
+        - NRHP point 1.2 m from footprint
+        queueScore: 34.6
+        confidence: low
+        independentReview: held confirmed; shed dormer widened, stone chimney emphasised
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/91000065.py
+        review: pipeline/manual-review/91000065-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91000065-render1.png
+        - pipeline/manual-review/91000065-render2.png
+        - pipeline/manual-review/91000065-render3.png
+        eaveHeightM: 3.6
+        totalHeightM: 6.8
+        bytes: 87297
+        triangles: 563
+        held: true
+        heldReason: Footprint 354m2 vs 1307sqft cottage living area; merges decks/terraces or adjacent volume, needs rematch
+        footprintMismatch: footprint-mismatch
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000065.pdf
+          cache: conflation/oregon/cache/91000065-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000065.pdf
+          cache: conflation/oregon/cache/91000065-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91000065
+        evidence:
+        - Arts&Crafts 1.5st shingled cottage, jerkinhead roof shed dormer, projecting mullioned bay, large hip entry porch,
+          rear gabled wing, stone fireplace; distant coastal photo
+        - Queue footprint 354m2 height None floors None score 34.6 front edge 1
+        gaps:
+        - Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain
+        - Render iteration in REVIEW
+        - Colours inferred where nomination photos are B&W
+        - 'HELD: Footprint 354m2 vs 1307sqft cottage living area; merges decks/terraces or adjacent volume, needs rematch'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: held confirmed; shed dormer widened, stone chimney emphasised
+      nrhpRefs:
+      - '91000065'
+      held: true
+      heldReason: Footprint 354m2 vs 1307sqft cottage living area; merges decks/terraces or adjacent volume, needs rematch
+      independentReview:
+        reviewer: separate agent (did not sculpt)
+        tranche: 29
+        fix: held confirmed; shed dormer widened, stone chimney emphasised
+        render: pipeline/manual-review/91000065-render3.png
+  afa52e42-5df8-4b70-84e7-a03738941ad6:
+    gersId: afa52e42-5df8-4b70-84e7-a03738941ad6
+    nrhpRefs:
+    - '91000066'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Tillamook
+    countySlug: tillamook
+    alsoInCounties: []
+    modelFile: models-by-gers/afa52e42-5df8-4b70-84e7-a03738941ad6.gltf
+    modelPath: models/oregon/tillamook/models-by-gers/afa52e42-5df8-4b70-84e7-a03738941ad6.gltf
+    bytes: 72793
+    sha256: e29926e47f9799a3511ab80f44d345613a11f501aa03269f0f8d29dab512670f
+    web:
+    - ref: '91000066'
+      name: Doyle, A. E., Cottage
+      city: Nehalem
+      county: Tillamook
+      address: 37480 2nd St., Neahkahnie Beach
+      lon: -123.9415685
+      lat: 45.7292388
+      gers: afa52e42-5df8-4b70-84e7-a03738941ad6
+      confidence: medium
+      provisional: false
+      bytes: 72793
+      path: models/oregon/tillamook/models-by-gers/afa52e42-5df8-4b70-84e7-a03738941ad6.gltf
+      manual: true
+      iterations: 3
+      gaps: []
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000066.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000066.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000066
+      matchEvidence:
+      - NRHP point inside footprint
+    metadata:
+      gersId: afa52e42-5df8-4b70-84e7-a03738941ad6
+      nrhp:
+        ref: '91000066'
+        point:
+        - -123.94159978399995
+        - 45.72918489600005
+        polygon: null
+        name: Doyle, A. E., Cottage
+        resourceType: building
+        address: 37480 2nd St., Neahkahnie Beach
+        city: Nehalem
+        county: Tillamook
+        state: OREGON
+        certDate: 1991-02-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '91000066'
+        name: Doyle, A. E., Cottage
+        nrhpRef: '91000066'
+        buildingId: afa52e42-5df8-4b70-84e7-a03738941ad6
+        eaveHeightM: 3.6
+        totalHeightM: 6.2
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        city: Nehalem
+        county: Tillamook
+        address: 37480 2nd St., Neahkahnie Beach
+        confidence: medium
+        provisional: false
+        lon: -123.9415685
+        lat: 45.7292388
+        heightSource: overture-height
+        path: models/oregon/by-gers/afa52e42-5df8-4b70-84e7-a03738941ad6/model.gltf
+        bytes: 72793
+        triangles: 468
+        nrhpRefs:
+        - '91000066'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/91000066.py
+          review: pipeline/manual-review/91000066-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: afa52e42-5df8-4b70-84e7-a03738941ad6
+        nrhpRef: '91000066'
+        matchScore: 55.0
+        runnerUpScore: 33.3
+        evidence:
+        - 'Sec7: 1915 Doyle Arts&Crafts cottage rect plan hipped wood-shingle roofs, shingle+weatherboard natural finish,
+          NW covered porch enclosed c1946, projecting bay mullioned windows N, large stone fireplace W, entry porch E, Neptune
+          caryatid NW corner; photos to verify'
+        - Queue footprint 205m2 height 5.5 floors None score 55.0 front azimuth 300 (nomination/photo)
+        sources:
+        - OpenStreetMap
+        - Microsoft ML Buildings
+        osmRecordIds:
+        - w1161562164@1
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000066
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000066.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000066.pdf
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000066.pdf
+          cache: conflation/oregon/cache/91000066-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000066.pdf
+          cache: conflation/oregon/cache/91000066-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91000066
+        gaps:
+        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
+        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91000066-render1.png
+        - pipeline/manual-review/91000066-render2.png
+        - pipeline/manual-review/91000066-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        queueScore: 55.0
+        confidence: medium
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
+            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
+            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: NW covered porch, mullioned bay and large W stone fireplace undersized; enlarged porch/bay and stone chimney;
+            length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally
+            showed rear/side)
+          verdict: publishable
+          render: pipeline/manual-review/91000066-render3.png
+          iterations: 3
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/91000066.py
+        review: pipeline/manual-review/91000066-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/91000066-render1.png
+        - pipeline/manual-review/91000066-render2.png
+        - pipeline/manual-review/91000066-render3.png
+        eaveHeightM: 3.6
+        totalHeightM: 6.2
+        bytes: 72793
+        triangles: 468
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000066.pdf
+          cache: conflation/oregon/cache/91000066-Text.pdf
+        - kind: nominationPhotos
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000066.pdf
+          cache: conflation/oregon/cache/91000066-Photos.pdf
+        - kind: nrhpAsset
+          url: https://npgallery.nps.gov/AssetDetail/NRIS/91000066
+        evidence:
+        - 'Sec7: 1915 Doyle Arts&Crafts cottage rect plan hipped wood-shingle roofs, shingle+weatherboard natural finish,
+          NW covered porch enclosed c1946, projecting bay mullioned windows N, large stone fireplace W, entry porch E, Neptune
+          caryatid NW corner; photos to verify'
+        - Queue footprint 205m2 height 5.5 floors None score 55.0 front azimuth 300 (nomination/photo)
+        gaps:
+        - Unseen elevations inferred from footprint bay rhythm; undocumented inference
+        - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute/embedded labelled), render-vs-photo
+          iteration x3 incl. separate independent review; Overture footprint/GERS roots it; no generic generator, no photo
+          textures
+        independentReview:
+          reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+          method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub;
+            substitute photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3
+            principal front elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: NW covered porch, mullioned bay and large W stone fireplace undersized; enlarged porch/bay and stone chimney;
+            length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally
+            showed rear/side)
+          verdict: publishable
+          render: pipeline/manual-review/91000066-render3.png
+          iterations: 3
+      nrhpRefs:
+      - '91000066'
+      held: false
+      heldReason: null
+      independentReview:
+        reviewer: separate independent reviewer agent (did not sculpt tranche 23)
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text photos where Photos PDF stub; substitute
+          photos for 93000451) and render2, fixed largest discrepancy in bespoke script, regenerated, render3 principal front
+          elevation (render2 azimuth generally showed rear/side). No procedural/generator model.
+        finding: NW covered porch, mullioned bay and large W stone fireplace undersized; enlarged porch/bay and stone chimney;
+          length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally
+          showed rear/side)
+        verdict: publishable
+        render: pipeline/manual-review/91000066-render3.png
+        iterations: 3
+  e2b21f4a-b431-4852-bbb6-90aafb873712:
+    gersId: e2b21f4a-b431-4852-bbb6-90aafb873712
+    nrhpRefs:
+    - '89000201'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Tillamook
+    countySlug: tillamook
+    alsoInCounties: []
+    modelFile: models-by-gers/e2b21f4a-b431-4852-bbb6-90aafb873712.gltf
+    modelPath: models/oregon/tillamook/models-by-gers/e2b21f4a-b431-4852-bbb6-90aafb873712.gltf
+    bytes: 112244
+    sha256: 2ca6ef8d24121c20427c33c7d6477a99c1ce1fb801b58f37d7132f3327304718
+    web:
+    - ref: '89000201'
+      name: US Naval Air Station Dirigible Hangar B
+      city: Tillamook
+      county: Tillamook
+      address: Off US 101 2.5 mi. SE of Tillamook
+      lon: -123.8047976
+      lat: 45.4203621
+      gers: e2b21f4a-b431-4852-bbb6-90aafb873712
+      confidence: high
+      provisional: false
+      bytes: 112244
+      path: models/oregon/tillamook/models-by-gers/e2b21f4a-b431-4852-bbb6-90aafb873712.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Door height 120ft from substitute, not in nomination text read; arch profile estimated
+      - Contributing=2 but footprint Hangar B alone (A burned); ribs simplified from 51; modern rust weathering not modelled
+      footprintMismatch: null
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000201.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000201.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000201
+      matchEvidence:
+      - NRHP point inside footprint
+      - NRHP polygon overlap 1.00
+      - name similarity 0.29
+      independentReview: true
+    metadata:
+      gersId: e2b21f4a-b431-4852-bbb6-90aafb873712
+      nrhp:
+        ref: '89000201'
+        point: null
+        polygon:
+          type: Polygon
+          coordinates:
+          - - - -123.80260695099997
+              - 45.42127793100008
+            - - -123.803718646
+              - 45.42204327800005
+            - - -123.80712387399996
+              - 45.41912183800008
+            - - -123.80608645799998
+              - 45.418308885000044
+            - - -123.80260695099997
+              - 45.42127793100008
+        name: US Naval Air Station Dirigible Hangar B
+        resourceType: building
+        address: Off US 101 2.5 mi. SE of Tillamook
+        city: Tillamook
+        county: Tillamook
+        state: OREGON
+        certDate: 1989-03-
+        status: Listed
+        extant: 'True'
+        boundaryType: Circumscribed polygon
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '89000201'
+        name: US Naval Air Station Dirigible Hangar B
+        nrhpRef: '89000201'
+        buildingId: e2b21f4a-b431-4852-bbb6-90aafb873712
+        eaveHeightM: 36.6
+        totalHeightM: 53.44
+        heightNote: Nomination 175.32ft=53.44m incl monitor adopted (Overture 59.0 and substitute 192ft rejected); door head
+          36.6 from substitute 120ft doors, unverified in nomination
+        city: Tillamook
+        county: Tillamook
+        address: Off US 101 2.5 mi. SE of Tillamook
+        confidence: high
+        provisional: false
+        lon: -123.8047976
+        lat: 45.4203621
+        heightSource: overture-height
+        path: models/oregon/by-gers/e2b21f4a-b431-4852-bbb6-90aafb873712/model.gltf
+        bytes: 112244
+        triangles: 736
+        nrhpRefs:
+        - '89000201'
+        held: false
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/89000201.py
+          review: pipeline/manual-review/89000201-REVIEW.md
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: e2b21f4a-b431-4852-bbb6-90aafb873712
+        nrhpRef: '89000201'
+        matchScore: 105.7
+        runnerUpScore: 0.0
+        evidence:
+        - Nomination Text read (1050x296.5ft, 175.32ft incl monitor, egg shell, 51 arch ribs @20ft, full-length monitor, six
+          doors in end pillars, galvanized sheeting) + Photos viewed (1943 construction views). Sculptor had missed cache.
+        - 'Substitute text: 1072x296ft, 192ft high, 51 catenary wood arch trusses, six 30-ton sliding doors, 120x220ft opening,
+          hollow door-pocket enclosures at ends'
+        - 'Substitute photo viewed: rust-red arched corrugated shell, grey 6-panel end doors, protruding pocket beam+pillars,
+          shallow arch above doors, low white side annex'
+        sources:
+        - OpenStreetMap
+        osmRecordIds:
+        - w34469956@7
+        heightSource: overture-height
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89000201
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000201.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000201.pdf
+        materials:
+        - kind: nominationText
+          cache: conflation/oregon/cache/89000201-Text.pdf
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000201.pdf
+        - kind: nominationPhotos
+          cache: conflation/oregon/cache/89000201-Photos.pdf
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000201.pdf
+        - kind: substituteText
+          label: SAH Archipedia (cache nomination absent; NOT nomination-reviewed)
+          url: https://sah-archipedia.org/buildings/OR-01-057-0011
+        - kind: substituteText
+          label: Tillamook Air Museum specs
+          url: https://www.tillamookair.com/
+        - kind: substitutePhoto
+          label: Exterior end/side photo viewed
+          url: https://dinkumtribe.com/tillamook-air-museum-reasons-to-visit/
+        gaps:
+        - Door height 120ft from substitute, not in nomination text read; arch profile estimated
+        - Contributing=2 but footprint Hangar B alone (A burned); ribs simplified from 51; modern rust weathering not modelled
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000201-render1.png
+        - pipeline/manual-review/89000201-render2.png
+        - pipeline/manual-review/89000201-render3.png
+        footprintMismatch: null
+        matchEvidence:
+        - NRHP point inside footprint
+        - NRHP polygon overlap 1.00
+        - name similarity 0.29
+        queueScore: 105.7
+        confidence: high
+        independentReview: true
+      state: oregon
+      bestModel:
+        kind: manual
+        path: model.gltf
+        script: pipeline/manual/89000201.py
+        review: pipeline/manual-review/89000201-REVIEW.md
+        iterations: 3
+        renders:
+        - pipeline/manual-review/89000201-render1.png
+        - pipeline/manual-review/89000201-render2.png
+        - pipeline/manual-review/89000201-render3.png
+        eaveHeightM: 36.6
+        totalHeightM: 53.44
+        bytes: 112244
+        triangles: 736
+        held: false
+        heldReason: null
+        footprintMismatch: null
+        materials:
+        - kind: nominationText
+          cache: conflation/oregon/cache/89000201-Text.pdf
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000201.pdf
+        - kind: nominationPhotos
+          cache: conflation/oregon/cache/89000201-Photos.pdf
+          url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000201.pdf
+        - kind: substituteText
+          label: SAH Archipedia (cache nomination absent; NOT nomination-reviewed)
+          url: https://sah-archipedia.org/buildings/OR-01-057-0011
+        - kind: substituteText
+          label: Tillamook Air Museum specs
+          url: https://www.tillamookair.com/
+        - kind: substitutePhoto
+          label: Exterior end/side photo viewed
+          url: https://dinkumtribe.com/tillamook-air-museum-reasons-to-visit/
+        evidence:
+        - Nomination Text read (1050x296.5ft, 175.32ft incl monitor, egg shell, 51 arch ribs @20ft, full-length monitor, six
+          doors in end pillars, galvanized sheeting) + Photos viewed (1943 construction views). Sculptor had missed cache.
+        - 'Substitute text: 1072x296ft, 192ft high, 51 catenary wood arch trusses, six 30-ton sliding doors, 120x220ft opening,
+          hollow door-pocket enclosures at ends'
+        - 'Substitute photo viewed: rust-red arched corrugated shell, grey 6-panel end doors, protruding pocket beam+pillars,
+          shallow arch above doors, low white side annex'
+        gaps:
+        - Door height 120ft from substitute, not in nomination text read; arch profile estimated
+        - Contributing=2 but footprint Hangar B alone (A burned); ribs simplified from 51; modern rust weathering not modelled
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
+          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        independentReview: true
+      nrhpRefs:
+      - '89000201'
+      held: false
+      heldReason: null
+      independentReview: true

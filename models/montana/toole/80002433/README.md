@@ -1,0 +1,59 @@
+---
+nrhp_ref: '80002433'
+nrhp_refs_all:
+- '80002433'
+name: Kevin Depot
+state: montana
+county: Toole
+county_slug: toole
+city: Kevin
+address: Central Ave. and 1st St.
+gers_id: 898a92bb-7b63-4b01-ac50-0307c48ee00c
+status: finished
+publishable: true
+held_reason: null
+lon: -111.96760941999997
+lat: 48.745652981000035
+eave_height_m: 3.3
+total_height_m: 6.6
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002433.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002433.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002433
+  review: pipeline/manual-review/80002433-REVIEW.md
+quality:
+  verdict: finished
+  held_reason: null
+  iterations: 3
+  confidence: batch2-tierB-threshold
+  provisional: true
+  footprint_mismatch: 'Footprint 25.1x8.8m rect vs 24x84ft (7.3x25.6m): length matches, width incl. bay
+    zone'
+  gaps_count: 2
+  judge_summary: 'independentReview: recorded (separate agent)'
+sculpt: sculpt.py
+source_script: pipeline/manual/80002433.py
+model_file: models/montana/toole/models-by-gers/898a92bb-7b63-4b01-ac50-0307c48ee00c.gltf
+index: models/montana/toole/index.yaml
+---
+
+# 80002433 — Kevin Depot
+
+Central Ave. and 1st St., Kevin, Toole County, Montana.
+
+Status **finished**. GERS `898a92bb-7b63-4b01-ac50-0307c48ee00c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+
+`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002433.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+
+## Footprint mismatch
+
+Footprint 25.1x8.8m rect vs 24x84ft (7.3x25.6m): length matches, width incl. bay zone
+
+## Gaps
+
+- Bay inset into footprint rect (polygon lacks bay projection)
+- Sign lettering omitted (no textures)
+
+## Judge / review summary
+
+independentReview: recorded (separate agent)

@@ -1,0 +1,2789 @@
+schema: nrhp-county-index/v1
+state: montana
+county: Mineral
+countySlug: mineral
+counts:
+  entries: 10
+  finished: 10
+  held: 0
+  queued: 0
+  publishableRefs: 10
+models:
+  067a5879-72c6-4f30-9614-d8a964930f6b:
+    gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
+    nrhpRefs:
+    - '96001606'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/067a5879-72c6-4f30-9614-d8a964930f6b.gltf
+    modelPath: models/montana/mineral/models-by-gers/067a5879-72c6-4f30-9614-d8a964930f6b.gltf
+    bytes: 98234
+    sha256: 986da3ae030c28d4e7ee29829001ab1f0265f372cf39c934a84c6349e3a25fd1
+    web:
+    - ref: '96001606'
+      name: Wilson House
+      city: Alberton
+      county: Mineral
+      address: 114 Adams St.
+      lon: -114.4721766
+      lat: 47.0012527
+      gers: 067a5879-72c6-4f30-9614-d8a964930f6b
+      confidence: low
+      provisional: true
+      eave: 4.72
+      total: 7.65
+      heightSource: overture-height
+      bytes: 98234
+      triangles: 618
+      path: models/montana/mineral/models-by-gers/067a5879-72c6-4f30-9614-d8a964930f6b.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Photos p.2 caption is NPS BAD PAGE placeholder; only p.1 exterior available
+      - Footprint 18.6m deep with NE projection vs square-massed nomination house; north ell/wing modeled as plain later additions
+      - Dormer centred-east per photo vs central per text
+      - Clapboard colour inferred light from B/W photo; rear fenestration inferred
+      footprintMismatch: 'Major: OSM polygon 10.8m E-W x 18.6m N-S with NE projection, far deeper than square-massed nomination
+        house; detached garage in photo is west and not in footprint. Main house modeled on south 10.8x9.8m, north ell + NE
+        wing as plain lower later additions filling footprint.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001606.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001606.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001606
+        evidence:
+        - 1 1/2 story Craftsman style residence
+        - square massing with a gable roof parallelling the street, a recessed corner porch and a central hipped dormer
+        - porch occupies the southwest corner and is supported by a square corner post and a solid apron
+        - double hung, 1-over-1 windows placed singly on the first floor and paired in the dormer
+        - moderately pitched, gable roof features braced, projecting eaves
+        - single interior brick chimney rises from the building
+        - wood-frame building is clad with clapboard and rests on a concrete foundation
+        photoPages:
+        - 1
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''pitched'',
+        ''stories'': 1.5, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
+      nrhp:
+        ref: '96001606'
+        point:
+        - -114.47147999999999
+        - 47.001710141000046
+        polygon: null
+        name: Wilson House
+        resourceType: building
+        address: 114 Adams St.
+        city: Alberton
+        county: Mineral
+        state: MONTANA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001606'
+        name: Wilson House
+        nrhpRef: '96001606'
+        buildingId: 067a5879-72c6-4f30-9614-d8a964930f6b
+        eaveHeightM: 4.72
+        totalHeightM: 7.65
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''pitched'',
+          ''stories'': 1.5, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        city: Alberton
+        county: Mineral
+        address: 114 Adams St.
+        confidence: low
+        provisional: true
+        lon: -114.4721766
+        lat: 47.0012527
+        heightSource: overture-height
+        path: models/montana/96001606.gltf
+        bytes: 98234
+        triangles: 618
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Wilson House
+          photo:
+            bays: 3
+            porch: recessed corner porch left of center under main roof, square post, solid apron/railing, steps to entry
+            tower: null
+            roof: side-gable roof confirmed; wide hipped dormer centered on front slope with three windows; braced projecting
+              eaves
+            additions: null
+            disagree: null
+            usable: true
+            notes: Front oblique view; door/window in porch recess plus window at right gives 3 front bays; large satellite
+              dish in front yard and detached garage at left are not part of subject
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001606.py
+          review: public/data/nrhp-enrich/manual-review/96001606-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
+          nrhpRef: '96001606'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001606
+          materials:
+            ref: '96001606'
+            name: Wilson House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/96001606.py
+            model: public/models/montana/96001606.gltf
+            bytes: 98234
+            triangles: 618
+            eaveHeightM: 3.7
+            totalHeightM: 7.65
+            iterations: 2
+            gaps:
+            - Photos p.2 caption is NPS BAD PAGE placeholder; only p.1 exterior available
+            - Footprint 18.6m deep with NE projection vs square-massed nomination house; north ell/wing modeled as plain later
+              additions
+            - Dormer centred-east per photo vs central per text
+            - Clapboard colour inferred light from B/W photo; rear fenestration inferred
+            review: public/data/nrhp-enrich/manual-review/96001606-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96001606-render1.png
+            - public/data/nrhp-enrich/manual-review/96001606-render2.png
+            - public/data/nrhp-enrich/manual-review/96001606-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/96001606-photo-vs-render.png
+            footprintMismatch: 'Major: OSM polygon 10.8m E-W x 18.6m N-S with NE projection, far deeper than square-massed
+              nomination house; detached garage in photo is west and not in footprint. Main house modeled on south 10.8x9.8m,
+              north ell + NE wing as plain lower later additions filling footprint.'
+            materials:
+              nrhpRef: '96001606'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001606.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001606.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001606
+              textCache: .cache-nrhp-text/96001606.txt
+              photosCache: .cache-nrhp-photos/96001606.pdf
+              photoPagesViewed:
+              - 1
+              captionPagesViewed: []
+              evidenceQuotes:
+              - 1 1/2 story Craftsman style residence
+              - square massing with a gable roof parallelling the street, a recessed corner porch and a central hipped dormer
+              - porch occupies the southwest corner and is supported by a square corner post and a solid apron
+              - double hung, 1-over-1 windows placed singly on the first floor and paired in the dormer
+              - moderately pitched, gable roof features braced, projecting eaves
+              - single interior brick chimney rises from the building
+              - wood-frame building is clad with clapboard and rests on a concrete foundation
+              gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
+              overtureRelease: 2026-11-18.0
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/96001606.py
+              reviewPath: public/data/nrhp-enrich/manual-review/96001606-REVIEW.md
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96001606-render1.png
+              - public/data/nrhp-enrich/manual-review/96001606-render2.png
+              - public/data/nrhp-enrich/manual-review/96001606-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/96001606-photo-vs-render.png
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
+        nrhpRef: '96001606'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001606
+        materials:
+          ref: '96001606'
+          name: Wilson House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/96001606.py
+          model: public/models/montana/96001606.gltf
+          bytes: 98234
+          triangles: 618
+          eaveHeightM: 3.7
+          totalHeightM: 7.65
+          iterations: 2
+          gaps:
+          - Photos p.2 caption is NPS BAD PAGE placeholder; only p.1 exterior available
+          - Footprint 18.6m deep with NE projection vs square-massed nomination house; north ell/wing modeled as plain later
+            additions
+          - Dormer centred-east per photo vs central per text
+          - Clapboard colour inferred light from B/W photo; rear fenestration inferred
+          review: public/data/nrhp-enrich/manual-review/96001606-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96001606-render1.png
+          - public/data/nrhp-enrich/manual-review/96001606-render2.png
+          - public/data/nrhp-enrich/manual-review/96001606-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/96001606-photo-vs-render.png
+          footprintMismatch: 'Major: OSM polygon 10.8m E-W x 18.6m N-S with NE projection, far deeper than square-massed nomination
+            house; detached garage in photo is west and not in footprint. Main house modeled on south 10.8x9.8m, north ell
+            + NE wing as plain lower later additions filling footprint.'
+          materials:
+            nrhpRef: '96001606'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001606.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001606.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001606
+            textCache: .cache-nrhp-text/96001606.txt
+            photosCache: .cache-nrhp-photos/96001606.pdf
+            photoPagesViewed:
+            - 1
+            captionPagesViewed: []
+            evidenceQuotes:
+            - 1 1/2 story Craftsman style residence
+            - square massing with a gable roof parallelling the street, a recessed corner porch and a central hipped dormer
+            - porch occupies the southwest corner and is supported by a square corner post and a solid apron
+            - double hung, 1-over-1 windows placed singly on the first floor and paired in the dormer
+            - moderately pitched, gable roof features braced, projecting eaves
+            - single interior brick chimney rises from the building
+            - wood-frame building is clad with clapboard and rests on a concrete foundation
+            gersId: 067a5879-72c6-4f30-9614-d8a964930f6b
+            overtureRelease: 2026-11-18.0
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/96001606.py
+            reviewPath: public/data/nrhp-enrich/manual-review/96001606-REVIEW.md
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96001606-render1.png
+            - public/data/nrhp-enrich/manual-review/96001606-render2.png
+            - public/data/nrhp-enrich/manual-review/96001606-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/96001606-photo-vs-render.png
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Wilson House
+        stories:
+          value: 1.5
+          evidence: 1½ story Craftsman residence
+        primaryMaterial:
+          value: wood-frame, clapboard
+          evidence: wood-frame building clad with clapboard
+        roofForm:
+          value: gable
+          evidence: gable roof paralleling street
+        style:
+          value: Craftsman
+          evidence: 1½ story Craftsman style residence
+        features:
+        - value: recessed corner porch
+          evidence: recessed corner porch, square post, solid apron
+        - value: hipped dormer
+          evidence: central hipped dormer; wide hip-roofed dormer
+        - value: braced projecting eaves
+          evidence: moderately pitched roof, braced projecting eaves
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001606.py
+        review: public/data/nrhp-enrich/manual-review/96001606-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Wilson House
+        photo:
+          bays: 3
+          porch: recessed corner porch left of center under main roof, square post, solid apron/railing, steps to entry
+          tower: null
+          roof: side-gable roof confirmed; wide hipped dormer centered on front slope with three windows; braced projecting
+            eaves
+          additions: null
+          disagree: null
+          usable: true
+          notes: Front oblique view; door/window in porch recess plus window at right gives 3 front bays; large satellite
+            dish in front yard and detached garage at left are not part of subject
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 98234
+        triangles: 618
+        iterations: 2
+        gaps:
+        - Photos p.2 caption is NPS BAD PAGE placeholder; only p.1 exterior available
+        - Footprint 18.6m deep with NE projection vs square-massed nomination house; north ell/wing modeled as plain later
+          additions
+        - Dormer centred-east per photo vs central per text
+        - Clapboard colour inferred light from B/W photo; rear fenestration inferred
+        footprintMismatch: 'Major: OSM polygon 10.8m E-W x 18.6m N-S with NE projection, far deeper than square-massed nomination
+          house; detached garage in photo is west and not in footprint. Main house modeled on south 10.8x9.8m, north ell +
+          NE wing as plain lower later additions filling footprint.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001606.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001606.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001606
+          evidence:
+          - 1 1/2 story Craftsman style residence
+          - square massing with a gable roof parallelling the street, a recessed corner porch and a central hipped dormer
+          - porch occupies the southwest corner and is supported by a square corner post and a solid apron
+          - double hung, 1-over-1 windows placed singly on the first floor and paired in the dormer
+          - moderately pitched, gable roof features braced, projecting eaves
+          - single interior brick chimney rises from the building
+          - wood-frame building is clad with clapboard and rests on a concrete foundation
+          photoPages:
+          - 1
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/96001606.py
+  0cbc9038-483b-4c81-b503-a0d76c00ea49:
+    gersId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+    nrhpRefs:
+    - '96001603'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/0cbc9038-483b-4c81-b503-a0d76c00ea49.gltf
+    modelPath: models/montana/mineral/models-by-gers/0cbc9038-483b-4c81-b503-a0d76c00ea49.gltf
+    bytes: 143961
+    sha256: 49e39c6f8867d174baf0a5735b8bb5ebfc074d8fbfe56384c9b2f531771820c9
+    web:
+    - ref: '96001603'
+      name: Railroad Depot
+      city: Alberton
+      county: Mineral
+      address: 701 Railroad St.
+      lon: -114.476281
+      lat: 47.0024021
+      gers: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+      confidence: medium
+      provisional: false
+      eave: 4.37
+      total: 8.03
+      heightSource: overture-height
+      bytes: 143961
+      triangles: 935
+      path: models/montana/mineral/models-by-gers/0cbc9038-483b-4c81-b503-a0d76c00ea49.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Exact window/door spacing along long facades interpreted from oblique photos; counts approximate
+      - Heights by photo proportion (eave 3.8m, ridge 6.9m); no dimensioned elevation in nomination
+      - Door leaf color darkened by overlay; shared trim material is cream, not dark grey
+      footprintMismatch: 'Minor: 39.0x10.7m rotated rectangle fits depot; projecting south bay and north vestibule project
+        beyond footprint rectangle, trackside platform outside footprint.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001603.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001603.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001603
+        evidence:
+        - three entry bays to the north, the central bay being gabled
+        - projecting bay on the south wall beneath the eave extension
+        - clapboard with board and batten in the gable ends
+        - vertical beaded tongue and groove in the lower one-third wall panel
+        - freight door is in the east-south wall and east gable end
+        - decorative knee braces beneath the eaves and three interior brick chimneys
+        - painted light grey with dark grey trim and has bright red-orange on the lower wall panels
+        photoPages:
+        - 1
+        - 3
+        - 5
+        - 7
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''color'': ''red'',
+        ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:chimney'': True}. Footprint/height Overture; unseen elevations
+        inferred.'
+    metadata:
+      gersId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+      nrhp:
+        ref: '96001603'
+        point:
+        - -114.47603693699995
+        - 47.00271072000004
+        polygon: null
+        name: Railroad Depot
+        resourceType: building
+        address: 701 Railroad St.
+        city: Alberton
+        county: Mineral
+        state: MONTANA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001603'
+        name: Railroad Depot
+        nrhpRef: '96001603'
+        buildingId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+        eaveHeightM: 4.37
+        totalHeightM: 8.03
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''color'': ''red'',
+          ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:chimney'': True}. Footprint/height Overture; unseen elevations
+          inferred.'
+        city: Alberton
+        county: Mineral
+        address: 701 Railroad St.
+        confidence: medium
+        provisional: false
+        lon: -114.476281
+        lat: 47.0024021
+        heightSource: overture-height
+        path: models/montana/96001603.gltf
+        bytes: 143961
+        triangles: 935
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Railroad Depot
+          photo:
+            bays: null
+            porch: no separate porch; deep overhanging eave shelters a raised platform along the long trackside facade
+            tower: null
+            roof: long side-gable roof confirmed, board-and-batten gable end at left, knee braces under eaves; two brick chimneys
+              visible
+            additions: null
+            disagree: null
+            usable: true
+            notes: Oblique historic view of long one-story depot; roughly a dozen door/window openings along the long facade
+              but perspective makes an exact bay count unreliable; text's third chimney not visible in this view; building
+              at far left is adjacent, not part of subject
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001603.py
+          review: public/data/nrhp-enrich/manual-review/96001603-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+          nrhpRef: '96001603'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001603
+          materials:
+            ref: '96001603'
+            name: Railroad Depot
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/96001603.py
+            model: public/models/montana/96001603.gltf
+            bytes: 143961
+            triangles: 935
+            eaveHeightM: 3.8
+            totalHeightM: 8.03
+            iterations: 2
+            gaps:
+            - Exact window/door spacing along long facades interpreted from oblique photos; counts approximate
+            - Heights by photo proportion (eave 3.8m, ridge 6.9m); no dimensioned elevation in nomination
+            - Door leaf color darkened by overlay; shared trim material is cream, not dark grey
+            review: public/data/nrhp-enrich/manual-review/96001603-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96001603-render1.png
+            - public/data/nrhp-enrich/manual-review/96001603-render2.png
+            - public/data/nrhp-enrich/manual-review/96001603-render2-south.png
+            - public/data/nrhp-enrich/manual-review/96001603-photo-vs-render.png
+            footprintMismatch: 'Minor: 39.0x10.7m rotated rectangle fits depot; projecting south bay and north vestibule project
+              beyond footprint rectangle, trackside platform outside footprint.'
+            materials:
+              nrhpRef: '96001603'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001603.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001603.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001603
+              textCache: .cache-nrhp-text/96001603.txt
+              photosCache: .cache-nrhp-photos/96001603.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              - 7
+              captionPagesViewed:
+              - 2
+              - 4
+              evidenceQuotes:
+              - three entry bays to the north, the central bay being gabled
+              - projecting bay on the south wall beneath the eave extension
+              - clapboard with board and batten in the gable ends
+              - vertical beaded tongue and groove in the lower one-third wall panel
+              - freight door is in the east-south wall and east gable end
+              - decorative knee braces beneath the eaves and three interior brick chimneys
+              - painted light grey with dark grey trim and has bright red-orange on the lower wall panels
+              overtureRelease: 2026-11-18.0
+              gersId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/96001603.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96001603-render1.png
+              - public/data/nrhp-enrich/manual-review/96001603-render2.png
+              - public/data/nrhp-enrich/manual-review/96001603-render2-south.png
+              - public/data/nrhp-enrich/manual-review/96001603-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/96001603-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+        nrhpRef: '96001603'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001603
+        materials:
+          ref: '96001603'
+          name: Railroad Depot
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/96001603.py
+          model: public/models/montana/96001603.gltf
+          bytes: 143961
+          triangles: 935
+          eaveHeightM: 3.8
+          totalHeightM: 8.03
+          iterations: 2
+          gaps:
+          - Exact window/door spacing along long facades interpreted from oblique photos; counts approximate
+          - Heights by photo proportion (eave 3.8m, ridge 6.9m); no dimensioned elevation in nomination
+          - Door leaf color darkened by overlay; shared trim material is cream, not dark grey
+          review: public/data/nrhp-enrich/manual-review/96001603-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96001603-render1.png
+          - public/data/nrhp-enrich/manual-review/96001603-render2.png
+          - public/data/nrhp-enrich/manual-review/96001603-render2-south.png
+          - public/data/nrhp-enrich/manual-review/96001603-photo-vs-render.png
+          footprintMismatch: 'Minor: 39.0x10.7m rotated rectangle fits depot; projecting south bay and north vestibule project
+            beyond footprint rectangle, trackside platform outside footprint.'
+          materials:
+            nrhpRef: '96001603'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001603.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001603.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001603
+            textCache: .cache-nrhp-text/96001603.txt
+            photosCache: .cache-nrhp-photos/96001603.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            - 7
+            captionPagesViewed:
+            - 2
+            - 4
+            evidenceQuotes:
+            - three entry bays to the north, the central bay being gabled
+            - projecting bay on the south wall beneath the eave extension
+            - clapboard with board and batten in the gable ends
+            - vertical beaded tongue and groove in the lower one-third wall panel
+            - freight door is in the east-south wall and east gable end
+            - decorative knee braces beneath the eaves and three interior brick chimneys
+            - painted light grey with dark grey trim and has bright red-orange on the lower wall panels
+            overtureRelease: 2026-11-18.0
+            gersId: 0cbc9038-483b-4c81-b503-a0d76c00ea49
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/96001603.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96001603-render1.png
+            - public/data/nrhp-enrich/manual-review/96001603-render2.png
+            - public/data/nrhp-enrich/manual-review/96001603-render2-south.png
+            - public/data/nrhp-enrich/manual-review/96001603-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/96001603-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Railroad Depot
+        stories:
+          value: 1
+          evidence: This single-story railroad depot
+        primaryMaterial:
+          value: frame with clapboard
+          evidence: frame construction is finished in clapboard
+        roofForm:
+          value: gable
+          evidence: The gable roof is covered with black asphalt shingles
+        style:
+          value: Craftsman influence
+          evidence: influences of Craftsman style
+        features:
+        - value: board-and-batten gable ends
+          evidence: board and batten in the gable ends
+        - value: knee braces
+          evidence: decorative knee braces beneath the eaves
+        - value: three brick chimneys
+          evidence: three interior brick chimneys
+        color:
+          value: light grey, dark grey trim, red-orange panels
+          evidence: painted light grey with dark grey trim and bright red-orange lower panels
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001603.py
+        review: public/data/nrhp-enrich/manual-review/96001603-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Railroad Depot
+        photo:
+          bays: null
+          porch: no separate porch; deep overhanging eave shelters a raised platform along the long trackside facade
+          tower: null
+          roof: long side-gable roof confirmed, board-and-batten gable end at left, knee braces under eaves; two brick chimneys
+            visible
+          additions: null
+          disagree: null
+          usable: true
+          notes: Oblique historic view of long one-story depot; roughly a dozen door/window openings along the long facade
+            but perspective makes an exact bay count unreliable; text's third chimney not visible in this view; building at
+            far left is adjacent, not part of subject
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 143961
+        triangles: 935
+        iterations: 2
+        gaps:
+        - Exact window/door spacing along long facades interpreted from oblique photos; counts approximate
+        - Heights by photo proportion (eave 3.8m, ridge 6.9m); no dimensioned elevation in nomination
+        - Door leaf color darkened by overlay; shared trim material is cream, not dark grey
+        footprintMismatch: 'Minor: 39.0x10.7m rotated rectangle fits depot; projecting south bay and north vestibule project
+          beyond footprint rectangle, trackside platform outside footprint.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001603.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001603.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001603
+          evidence:
+          - three entry bays to the north, the central bay being gabled
+          - projecting bay on the south wall beneath the eave extension
+          - clapboard with board and batten in the gable ends
+          - vertical beaded tongue and groove in the lower one-third wall panel
+          - freight door is in the east-south wall and east gable end
+          - decorative knee braces beneath the eaves and three interior brick chimneys
+          - painted light grey with dark grey trim and has bright red-orange on the lower wall panels
+          photoPages:
+          - 1
+          - 3
+          - 5
+          - 7
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/96001603.py
+  4da67d00-e04a-4201-8af0-bfac43f9bf81:
+    gersId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+    nrhpRefs:
+    - '96001599'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/4da67d00-e04a-4201-8af0-bfac43f9bf81.gltf
+    modelPath: models/montana/mineral/models-by-gers/4da67d00-e04a-4201-8af0-bfac43f9bf81.gltf
+    bytes: 213620
+    sha256: ba8a0b617c7422e092e59da74473ae2572ac2bf44923dad2f9f21179b913ea6e
+    web:
+    - ref: '96001599'
+      name: Alberton School
+      city: Alberton
+      county: Mineral
+      address: 216 Railroad St.
+      lon: -114.4815208
+      lat: 47.0048823
+      gers: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+      confidence: high
+      provisional: false
+      eave: 6.19
+      total: 12.06
+      heightSource: overture-height
+      bytes: 213620
+      triangles: 1423
+      path: models/montana/mineral/models-by-gers/4da67d00-e04a-4201-8af0-bfac43f9bf81.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - 'Overture ML height 6.19m rejected: daylight basement + 2 tall classroom floors + frieze/parapet = 9.9m parapet, 11.55m
+        pediment, 12.06m chimney by photo proportion'
+      - Rear fenestration inferred (no rear photo); gym junction on SW/rear not modeled
+      - Sign band above entry modeled without lettering; window groups counted from p.1 (5/4/5 front)
+      footprintMismatch: Footprint (63x35.3m in local uv) merges historic school with SW 1957 gymnasium/connector block. Historic
+        school is NE block (32.3m SE front x 23.7m deep, uv u2.3..34.6 v-8.8..14.9); modeled only that block, gym portion
+        left empty. Gym is non-contributing per S7.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001599.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001599.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001599
+        evidence:
+        - 2 1/2-story school building
+        - frame construction with a red brick veneer
+        - rectangular mass is organized into three bays
+        - daylight basement level of poured concrete
+        - large brick chimney in the north end
+        - covered with a flat, built-up roof
+        - central bay slightly projects and houses a recessed front entrance
+        - Six-over-6, double-hung windows are banded in groups of 2, 3, 4 and 5
+        - capped by a stepped and gabled pediment with metal coping
+        - decorative diamond-pattern concrete blocks in frieze
+        - gymnasium of concrete block was added in 1957
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
+        ''flat'', ''stories'': 2.5, ''feature:chimney'': True, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen
+        elevations inferred.'
+    metadata:
+      gersId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+      nrhp:
+        ref: '96001599'
+        point:
+        - -114.48147166099994
+        - 47.00463040900007
+        polygon: null
+        name: Alberton School
+        resourceType: building
+        address: 216 Railroad St.
+        city: Alberton
+        county: Mineral
+        state: MONTANA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001599'
+        name: Alberton School
+        nrhpRef: '96001599'
+        buildingId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+        eaveHeightM: 6.19
+        totalHeightM: 12.06
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'',
+          ''roofForm'': ''flat'', ''stories'': 2.5, ''feature:chimney'': True, ''photoRoof'': ''flat''}. Footprint/height
+          Overture; unseen elevations inferred.'
+        city: Alberton
+        county: Mineral
+        address: 216 Railroad St.
+        confidence: high
+        provisional: false
+        lon: -114.4815208
+        lat: 47.0048823
+        heightSource: overture-height
+        path: models/montana/96001599.gltf
+        bytes: 213620
+        triangles: 1423
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Alberton School
+          photo:
+            additions: small separate building at far right rear, not clearly attached
+            bays: null
+            disagree: null
+            notes: Corner view; grouped classroom windows on both floors of front (left) and side (right, 3 window groups
+              per floor), diamond-pattern frieze blocks, flagpole; parked cars foreground; grouped windows prevent simple
+              bay count
+            porch: none; recessed central entrance with small canopy on front facade
+            roof: flat roof behind stepped/gabled parapet pediment
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001599.py
+          review: public/data/nrhp-enrich/manual-review/96001599-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+          nrhpRef: '96001599'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001599
+          materials:
+            ref: '96001599'
+            name: Alberton School
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/96001599.py
+            model: public/models/montana/96001599.gltf
+            bytes: 213620
+            triangles: 1423
+            eaveHeightM: 9.9
+            totalHeightM: 12.06
+            iterations: 2
+            gaps:
+            - 'Overture ML height 6.19m rejected: daylight basement + 2 tall classroom floors + frieze/parapet = 9.9m parapet,
+              11.55m pediment, 12.06m chimney by photo proportion'
+            - Rear fenestration inferred (no rear photo); gym junction on SW/rear not modeled
+            - Sign band above entry modeled without lettering; window groups counted from p.1 (5/4/5 front)
+            review: public/data/nrhp-enrich/manual-review/96001599-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96001599-render1.png
+            - public/data/nrhp-enrich/manual-review/96001599-render2.png
+            - public/data/nrhp-enrich/manual-review/96001599-render2-front.png
+            - public/data/nrhp-enrich/manual-review/96001599-photo-vs-render.png
+            footprintMismatch: Footprint (63x35.3m in local uv) merges historic school with SW 1957 gymnasium/connector block.
+              Historic school is NE block (32.3m SE front x 23.7m deep, uv u2.3..34.6 v-8.8..14.9); modeled only that block,
+              gym portion left empty. Gym is non-contributing per S7.
+            materials:
+              nrhpRef: '96001599'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001599.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001599.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001599
+              textCache: .cache-nrhp-text/96001599.txt
+              photosCache: .cache-nrhp-photos/96001599.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 4
+              - 6
+              evidenceQuotes:
+              - 2 1/2-story school building
+              - frame construction with a red brick veneer
+              - rectangular mass is organized into three bays
+              - daylight basement level of poured concrete
+              - large brick chimney in the north end
+              - covered with a flat, built-up roof
+              - central bay slightly projects and houses a recessed front entrance
+              - Six-over-6, double-hung windows are banded in groups of 2, 3, 4 and 5
+              - capped by a stepped and gabled pediment with metal coping
+              - decorative diamond-pattern concrete blocks in frieze
+              - gymnasium of concrete block was added in 1957
+              gersId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+              overtureRelease: 2026-11-18.0
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/96001599.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96001599-render1.png
+              - public/data/nrhp-enrich/manual-review/96001599-render2.png
+              - public/data/nrhp-enrich/manual-review/96001599-render2-front.png
+              - public/data/nrhp-enrich/manual-review/96001599-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/96001599-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+        nrhpRef: '96001599'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001599
+        materials:
+          ref: '96001599'
+          name: Alberton School
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/96001599.py
+          model: public/models/montana/96001599.gltf
+          bytes: 213620
+          triangles: 1423
+          eaveHeightM: 9.9
+          totalHeightM: 12.06
+          iterations: 2
+          gaps:
+          - 'Overture ML height 6.19m rejected: daylight basement + 2 tall classroom floors + frieze/parapet = 9.9m parapet,
+            11.55m pediment, 12.06m chimney by photo proportion'
+          - Rear fenestration inferred (no rear photo); gym junction on SW/rear not modeled
+          - Sign band above entry modeled without lettering; window groups counted from p.1 (5/4/5 front)
+          review: public/data/nrhp-enrich/manual-review/96001599-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96001599-render1.png
+          - public/data/nrhp-enrich/manual-review/96001599-render2.png
+          - public/data/nrhp-enrich/manual-review/96001599-render2-front.png
+          - public/data/nrhp-enrich/manual-review/96001599-photo-vs-render.png
+          footprintMismatch: Footprint (63x35.3m in local uv) merges historic school with SW 1957 gymnasium/connector block.
+            Historic school is NE block (32.3m SE front x 23.7m deep, uv u2.3..34.6 v-8.8..14.9); modeled only that block,
+            gym portion left empty. Gym is non-contributing per S7.
+          materials:
+            nrhpRef: '96001599'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001599.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001599.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001599
+            textCache: .cache-nrhp-text/96001599.txt
+            photosCache: .cache-nrhp-photos/96001599.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 4
+            - 6
+            evidenceQuotes:
+            - 2 1/2-story school building
+            - frame construction with a red brick veneer
+            - rectangular mass is organized into three bays
+            - daylight basement level of poured concrete
+            - large brick chimney in the north end
+            - covered with a flat, built-up roof
+            - central bay slightly projects and houses a recessed front entrance
+            - Six-over-6, double-hung windows are banded in groups of 2, 3, 4 and 5
+            - capped by a stepped and gabled pediment with metal coping
+            - decorative diamond-pattern concrete blocks in frieze
+            - gymnasium of concrete block was added in 1957
+            gersId: 4da67d00-e04a-4201-8af0-bfac43f9bf81
+            overtureRelease: 2026-11-18.0
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/96001599.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96001599-render1.png
+            - public/data/nrhp-enrich/manual-review/96001599-render2.png
+            - public/data/nrhp-enrich/manual-review/96001599-render2-front.png
+            - public/data/nrhp-enrich/manual-review/96001599-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/96001599-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Alberton School
+        stories:
+          value: 2.5
+          evidence: 2 1/2-story school building
+        primaryMaterial:
+          value: frame with red brick veneer
+          evidence: frame construction with a red brick veneer
+        roofForm:
+          value: flat built-up
+          evidence: covered with a flat, built-up roof
+        style: null
+        features:
+        - value: stepped gabled pediment
+          evidence: capped by a stepped and gabled pediment
+        - value: diamond-pattern concrete frieze
+          evidence: decorative diamond-pattern concrete blocks in frieze
+        - value: recessed front entrance
+          evidence: central bay houses a recessed front entrance
+        - value: brick chimney
+          evidence: large brick chimney in the north end
+        color:
+          value: red
+          evidence: red brick veneer
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001599.py
+        review: public/data/nrhp-enrich/manual-review/96001599-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Alberton School
+        photo:
+          additions: small separate building at far right rear, not clearly attached
+          bays: null
+          disagree: null
+          notes: Corner view; grouped classroom windows on both floors of front (left) and side (right, 3 window groups per
+            floor), diamond-pattern frieze blocks, flagpole; parked cars foreground; grouped windows prevent simple bay count
+          porch: none; recessed central entrance with small canopy on front facade
+          roof: flat roof behind stepped/gabled parapet pediment
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 213620
+        triangles: 1423
+        iterations: 2
+        gaps:
+        - 'Overture ML height 6.19m rejected: daylight basement + 2 tall classroom floors + frieze/parapet = 9.9m parapet,
+          11.55m pediment, 12.06m chimney by photo proportion'
+        - Rear fenestration inferred (no rear photo); gym junction on SW/rear not modeled
+        - Sign band above entry modeled without lettering; window groups counted from p.1 (5/4/5 front)
+        footprintMismatch: Footprint (63x35.3m in local uv) merges historic school with SW 1957 gymnasium/connector block.
+          Historic school is NE block (32.3m SE front x 23.7m deep, uv u2.3..34.6 v-8.8..14.9); modeled only that block, gym
+          portion left empty. Gym is non-contributing per S7.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001599.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001599.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001599
+          evidence:
+          - 2 1/2-story school building
+          - frame construction with a red brick veneer
+          - rectangular mass is organized into three bays
+          - daylight basement level of poured concrete
+          - large brick chimney in the north end
+          - covered with a flat, built-up roof
+          - central bay slightly projects and houses a recessed front entrance
+          - Six-over-6, double-hung windows are banded in groups of 2, 3, 4 and 5
+          - capped by a stepped and gabled pediment with metal coping
+          - decorative diamond-pattern concrete blocks in frieze
+          - gymnasium of concrete block was added in 1957
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/96001599.py
+  6046420e-d4bb-45be-8b9f-af18988deec9:
+    gersId: 6046420e-d4bb-45be-8b9f-af18988deec9
+    nrhpRefs:
+    - '96001604'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/6046420e-d4bb-45be-8b9f-af18988deec9.gltf
+    modelPath: models/montana/mineral/models-by-gers/6046420e-d4bb-45be-8b9f-af18988deec9.gltf
+    bytes: 173573
+    sha256: 8c80dd578125d6e19910550dfbae3edde11b717746779316425e23f2f3609ea3
+    web:
+    - ref: '96001604'
+      name: Methodist Church of Alberton
+      city: Alberton
+      county: Mineral
+      address: 802 Railroad St.
+      lon: -114.4746011
+      lat: 47.0024141
+      gers: 6046420e-d4bb-45be-8b9f-af18988deec9
+      confidence: high
+      provisional: false
+      eave: 4.16
+      total: 10.4
+      heightSource: overture-height
+      bytes: 173573
+      triangles: 1141
+      path: models/montana/mineral/models-by-gers/6046420e-d4bb-45be-8b9f-af18988deec9.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Belfry height by photo proportion; no measured height in text.
+      - Lean-to/slatted strip along NW side from photo only (not in text); function unknown.
+      - SE side windows assumed mirror of NW (regularly-spaced per text); rear shed fenestration inferred.
+      - Cross size/position from photo; not mentioned in text.
+      footprintMismatch: Footprint 8.9x14.2m used as-is, front NE short end, tower offset to NW side behind front gable per
+        photos (text 'northeast corner' ambiguous). Porch/lean-to/rear shed project beyond footprint. Eave 4.3 near ML 4.16;
+        ridge 7.4 and belfry cap 10.4 by photo - manifest total 8.38 rejected for tower.
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001604.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001604.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001604
+        evidence:
+        - one-story gable-fronted building
+        - central entrance in the gable front and a square tower above the front, northeast corner
+        - entrance is sheltered by a gable overdoor, with posts and solid railing on a concrete stoop
+        - clad with beveled clapboard and illuminated with regularly-spaced double-hung windows with orange translucent glass
+        - foundation is of cinderblock and houses 6-light casement windows
+        - roof is a moderate gable, covered with corrugated metal roofing
+        - projecting eaves which reveal knee bracing to the front, and exposed rafter ends
+        - square belfry is sided with wood shingles and louvered vents. It is capped with a pyramidal roof
+        - At the rear, a one-story shed with vertical wood walls was attached
+        photoPages:
+        - 1
+        - 3
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''feature:tower'': True, ''feature:tower-square'': True, ''photoBays'': 3}. Footprint/height Overture;
+        unseen elevations inferred.'
+    metadata:
+      gersId: 6046420e-d4bb-45be-8b9f-af18988deec9
+      nrhp:
+        ref: '96001604'
+        point:
+        - -114.47485847299998
+        - 47.002594722000026
+        polygon: null
+        name: Methodist Church of Alberton
+        resourceType: building
+        address: 802 Railroad St.
+        city: Alberton
+        county: Mineral
+        state: MONTANA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 1
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001604'
+        name: Methodist Church of Alberton
+        nrhpRef: '96001604'
+        buildingId: 6046420e-d4bb-45be-8b9f-af18988deec9
+        eaveHeightM: 4.16
+        totalHeightM: 10.4
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''feature:tower'': True, ''feature:tower-square'': True, ''photoBays'': 3}. Footprint/height Overture;
+          unseen elevations inferred.'
+        city: Alberton
+        county: Mineral
+        address: 802 Railroad St.
+        confidence: high
+        provisional: false
+        lon: -114.4746011
+        lat: 47.0024141
+        heightSource: overture-height
+        path: models/montana/96001604.gltf
+        bytes: 173573
+        triangles: 1141
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Methodist Church of Alberton
+          photo:
+            additions: low slatted lean-to/enclosed strip along left side elevation at grade
+            bays: 3
+            disagree: null
+            notes: Oblique front/side view; large cross in front gable, tall narrow window each side of door; 4 side windows
+              visible; trees and house at right not part of subject
+            porch: small gabled overdoor porch on posts at centered front entrance, steps and railing
+            roof: moderate gable-front confirmed, projecting eaves with knee braces
+            tower: square belfry behind front gable, louvered vents, pyramidal/shingled cap
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001604.py
+          review: public/data/nrhp-enrich/manual-review/96001604-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 6046420e-d4bb-45be-8b9f-af18988deec9
+          nrhpRef: '96001604'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001604
+          materials:
+            ref: '96001604'
+            name: Methodist Church of Alberton
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/96001604.py
+            model: public/models/montana/96001604.gltf
+            bytes: 173573
+            triangles: 1141
+            eaveHeightM: 4.3
+            totalHeightM: 10.4
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/96001604-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96001604-render1.png
+            - public/data/nrhp-enrich/manual-review/96001604-render1-rear.png
+            - public/data/nrhp-enrich/manual-review/96001604-render2.png
+            - public/data/nrhp-enrich/manual-review/96001604-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/96001604-photo-vs-render.png
+            gaps:
+            - Belfry height by photo proportion; no measured height in text.
+            - Lean-to/slatted strip along NW side from photo only (not in text); function unknown.
+            - SE side windows assumed mirror of NW (regularly-spaced per text); rear shed fenestration inferred.
+            - Cross size/position from photo; not mentioned in text.
+            materials:
+              nrhpRef: '96001604'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001604.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001604.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001604
+              textCache: .cache-nrhp-text/96001604.txt
+              photosCache: .cache-nrhp-photos/96001604.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              captionPagesViewed:
+              - 2
+              - 4
+              evidenceQuotes:
+              - one-story gable-fronted building
+              - central entrance in the gable front and a square tower above the front, northeast corner
+              - entrance is sheltered by a gable overdoor, with posts and solid railing on a concrete stoop
+              - clad with beveled clapboard and illuminated with regularly-spaced double-hung windows with orange translucent
+                glass
+              - foundation is of cinderblock and houses 6-light casement windows
+              - roof is a moderate gable, covered with corrugated metal roofing
+              - projecting eaves which reveal knee bracing to the front, and exposed rafter ends
+              - square belfry is sided with wood shingles and louvered vents. It is capped with a pyramidal roof
+              - At the rear, a one-story shed with vertical wood walls was attached
+              overtureRelease: 2026-11-18.0
+              gersId: 6046420e-d4bb-45be-8b9f-af18988deec9
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/96001604.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96001604-render1.png
+              - public/data/nrhp-enrich/manual-review/96001604-render1-rear.png
+              - public/data/nrhp-enrich/manual-review/96001604-render2.png
+              - public/data/nrhp-enrich/manual-review/96001604-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/96001604-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/96001604-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: Footprint 8.9x14.2m used as-is, front NE short end, tower offset to NW side behind front gable
+              per photos (text 'northeast corner' ambiguous). Porch/lean-to/rear shed project beyond footprint. Eave 4.3 near
+              ML 4.16; ridge 7.4 and belfry cap 10.4 by photo - manifest total 8.38 rejected for tower.
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 6046420e-d4bb-45be-8b9f-af18988deec9
+        nrhpRef: '96001604'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001604
+        materials:
+          ref: '96001604'
+          name: Methodist Church of Alberton
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/96001604.py
+          model: public/models/montana/96001604.gltf
+          bytes: 173573
+          triangles: 1141
+          eaveHeightM: 4.3
+          totalHeightM: 10.4
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/96001604-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96001604-render1.png
+          - public/data/nrhp-enrich/manual-review/96001604-render1-rear.png
+          - public/data/nrhp-enrich/manual-review/96001604-render2.png
+          - public/data/nrhp-enrich/manual-review/96001604-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/96001604-photo-vs-render.png
+          gaps:
+          - Belfry height by photo proportion; no measured height in text.
+          - Lean-to/slatted strip along NW side from photo only (not in text); function unknown.
+          - SE side windows assumed mirror of NW (regularly-spaced per text); rear shed fenestration inferred.
+          - Cross size/position from photo; not mentioned in text.
+          materials:
+            nrhpRef: '96001604'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001604.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001604.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001604
+            textCache: .cache-nrhp-text/96001604.txt
+            photosCache: .cache-nrhp-photos/96001604.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            captionPagesViewed:
+            - 2
+            - 4
+            evidenceQuotes:
+            - one-story gable-fronted building
+            - central entrance in the gable front and a square tower above the front, northeast corner
+            - entrance is sheltered by a gable overdoor, with posts and solid railing on a concrete stoop
+            - clad with beveled clapboard and illuminated with regularly-spaced double-hung windows with orange translucent
+              glass
+            - foundation is of cinderblock and houses 6-light casement windows
+            - roof is a moderate gable, covered with corrugated metal roofing
+            - projecting eaves which reveal knee bracing to the front, and exposed rafter ends
+            - square belfry is sided with wood shingles and louvered vents. It is capped with a pyramidal roof
+            - At the rear, a one-story shed with vertical wood walls was attached
+            overtureRelease: 2026-11-18.0
+            gersId: 6046420e-d4bb-45be-8b9f-af18988deec9
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/96001604.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96001604-render1.png
+            - public/data/nrhp-enrich/manual-review/96001604-render1-rear.png
+            - public/data/nrhp-enrich/manual-review/96001604-render2.png
+            - public/data/nrhp-enrich/manual-review/96001604-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/96001604-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/96001604-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: Footprint 8.9x14.2m used as-is, front NE short end, tower offset to NW side behind front gable
+            per photos (text 'northeast corner' ambiguous). Porch/lean-to/rear shed project beyond footprint. Eave 4.3 near
+            ML 4.16; ridge 7.4 and belfry cap 10.4 by photo - manifest total 8.38 rejected for tower.
+      state: montana
+      synthesis:
+        name: Methodist Church of Alberton
+        stories:
+          value: 1
+          evidence: one-story gable-fronted building
+        primaryMaterial:
+          value: beveled clapboard (wood frame)
+          evidence: clad beveled clapboard; simple wood frame church
+        roofForm:
+          value: moderate gable, gable-front
+          evidence: roof moderate gable corrugated metal; gable-fronted
+        style: null
+        features:
+        - value: square belfry pyramidal roof
+          evidence: square belfry wood shingles louvered vents pyramidal roof
+        - value: knee bracing, exposed rafters
+          evidence: projecting eaves knee bracing exposed rafter ends
+        - value: orange translucent glass
+          evidence: double-hung windows orange translucent glass
+        - value: gable overdoor
+          evidence: entrance sheltered gable overdoor posts railing
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001604.py
+        review: public/data/nrhp-enrich/manual-review/96001604-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Methodist Church of Alberton
+        photo:
+          additions: low slatted lean-to/enclosed strip along left side elevation at grade
+          bays: 3
+          disagree: null
+          notes: Oblique front/side view; large cross in front gable, tall narrow window each side of door; 4 side windows
+            visible; trees and house at right not part of subject
+          porch: small gabled overdoor porch on posts at centered front entrance, steps and railing
+          roof: moderate gable-front confirmed, projecting eaves with knee braces
+          tower: square belfry behind front gable, louvered vents, pyramidal/shingled cap
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 173573
+        triangles: 1141
+        iterations: 2
+        gaps:
+        - Belfry height by photo proportion; no measured height in text.
+        - Lean-to/slatted strip along NW side from photo only (not in text); function unknown.
+        - SE side windows assumed mirror of NW (regularly-spaced per text); rear shed fenestration inferred.
+        - Cross size/position from photo; not mentioned in text.
+        footprintMismatch: Footprint 8.9x14.2m used as-is, front NE short end, tower offset to NW side behind front gable
+          per photos (text 'northeast corner' ambiguous). Porch/lean-to/rear shed project beyond footprint. Eave 4.3 near
+          ML 4.16; ridge 7.4 and belfry cap 10.4 by photo - manifest total 8.38 rejected for tower.
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001604.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001604.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001604
+          evidence:
+          - one-story gable-fronted building
+          - central entrance in the gable front and a square tower above the front, northeast corner
+          - entrance is sheltered by a gable overdoor, with posts and solid railing on a concrete stoop
+          - clad with beveled clapboard and illuminated with regularly-spaced double-hung windows with orange translucent
+            glass
+          - foundation is of cinderblock and houses 6-light casement windows
+          - roof is a moderate gable, covered with corrugated metal roofing
+          - projecting eaves which reveal knee bracing to the front, and exposed rafter ends
+          - square belfry is sided with wood shingles and louvered vents. It is capped with a pyramidal roof
+          - At the rear, a one-story shed with vertical wood walls was attached
+          photoPages:
+          - 1
+          - 3
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/96001604.py
+  72419ff4-adf9-4981-9068-dbae1a14b8df:
+    gersId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+    nrhpRefs:
+    - '96001602'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/72419ff4-adf9-4981-9068-dbae1a14b8df.gltf
+    modelPath: models/montana/mineral/models-by-gers/72419ff4-adf9-4981-9068-dbae1a14b8df.gltf
+    bytes: 155753
+    sha256: 2ccf2658e348d5bdf93ba52a434a058034b0117dee6bf9e6f12658503dbe1f65
+    web:
+    - ref: '96001602'
+      name: Chadwick House
+      city: Alberton
+      county: Mineral
+      address: 320 Railroad St.
+      lon: -114.4801653
+      lat: 47.0039412
+      gers: 72419ff4-adf9-4981-9068-dbae1a14b8df
+      confidence: medium
+      provisional: false
+      eave: 5.14
+      total: 6.38
+      heightSource: overture-height
+      bytes: 155753
+      triangles: 1026
+      path: models/montana/mineral/models-by-gers/72419ff4-adf9-4981-9068-dbae1a14b8df.gltf
+      manual: true
+      iterations: 2
+      gaps: See REVIEW.md gaps section
+      footprintMismatch: 'Photo-caption mismatch flagged and resolved: Photos PDF captioned ''Kern House, Block 3, Lots 18,
+        19 and east 1/2 of 17'' -- same lots as Section 10 and first owner M.F. Kern (Section 8), so photos are this house.
+        Footprint itself fits: main 12.4x10.1m + offset porch projection + rear tab. Rear tab modeled as lower gable continuation;
+        dining bay read as ESE window groups + rear tab (no ESE bay projection in footprint).'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001602.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001602.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001602
+        evidence:
+        - one-story, single family residence built in the Bungalow style
+        - rectangular in plan, with a gable roof facing the street
+        - finished in rusticated concrete block, and rests on a concrete foundation
+        - offset porch covered by the projecting roof gable
+        - porch is supported on square, battered posts resting on concrete block piers and has a solid railing
+        - primary entrance is centered in the front, under the porch, and flanked by large fixed windows with sidelights
+        - fenestration includes 6-over-1, double-hung windows
+        - roof is moderately pitched, eaves are wide and feature exposed rafter ends
+        - 'Two interior chimneys project above the asphalt-shingled roof: one is brick and the other metal'
+        - 3/4 width porch, battered columns, multi-paned Craftsman windows set in pairs and bands, protruding dining room
+          bay window
+        - first ownership of the property was with M.F. Kern
+        - occupies Lots 18, 19 and E1/2 of 17, Block 3 in West Alberton
+        photoPages:
+        - 1
+        - 3
+        - 5
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''concrete'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''feature:porch'': True, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+      nrhp:
+        ref: '96001602'
+        point:
+        - -114.47998575899999
+        - 47.004057713000066
+        polygon: null
+        name: Chadwick House
+        resourceType: building
+        address: 320 Railroad St.
+        city: Alberton
+        county: Mineral
+        state: MONTANA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001602'
+        name: Chadwick House
+        nrhpRef: '96001602'
+        buildingId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+        eaveHeightM: 5.14
+        totalHeightM: 6.38
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''concrete'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''feature:porch'': True, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
+        city: Alberton
+        county: Mineral
+        address: 320 Railroad St.
+        confidence: medium
+        provisional: false
+        lon: -114.4801653
+        lat: 47.0039412
+        heightSource: overture-height
+        path: models/montana/96001602.gltf
+        bytes: 155753
+        triangles: 1026
+        photoSynthesis:
+          evidence: Photos PDF p.1
+          name: Chadwick House
+          photo:
+            additions: protruding bay on side elevation at right-center
+            bays: 2
+            disagree: null
+            notes: Corner street view; rusticated concrete block walls, grouped windows along long side; neighboring houses
+              left and right background not subject
+            porch: offset one-story porch at left front under projecting gable, battered square posts on rusticated block
+              piers
+            roof: gable roof facing street with wide eaves and exposed rafter ends; long slope over side elevation, small
+              chimney
+            tower: null
+            usable: true
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001602.py
+          review: public/data/nrhp-enrich/manual-review/96001602-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+          nrhpRef: '96001602'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001602
+          materials:
+            ref: '96001602'
+            name: Chadwick House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/96001602.py
+            model: public/models/montana/96001602.gltf
+            bytes: 155753
+            triangles: 1026
+            eaveHeightM: 3.25
+            ridgeHeightM: 5.35
+            totalHeightM: 6.38
+            iterations: 2
+            review: public/data/nrhp-enrich/manual-review/96001602-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96001602-render1.png
+            - public/data/nrhp-enrich/manual-review/96001602-render2.png
+            - public/data/nrhp-enrich/manual-review/96001602-photo-vs-render.png
+            gaps: See REVIEW.md gaps section
+            materials:
+              nrhpRef: '96001602'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001602.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001602.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001602
+              textCache: .cache-nrhp-text/96001602.txt
+              photosCache: .cache-nrhp-photos/96001602.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              - 5
+              captionPagesViewed:
+              - 2
+              - 6
+              evidenceQuotes:
+              - one-story, single family residence built in the Bungalow style
+              - rectangular in plan, with a gable roof facing the street
+              - finished in rusticated concrete block, and rests on a concrete foundation
+              - offset porch covered by the projecting roof gable
+              - porch is supported on square, battered posts resting on concrete block piers and has a solid railing
+              - primary entrance is centered in the front, under the porch, and flanked by large fixed windows with sidelights
+              - fenestration includes 6-over-1, double-hung windows
+              - roof is moderately pitched, eaves are wide and feature exposed rafter ends
+              - 'Two interior chimneys project above the asphalt-shingled roof: one is brick and the other metal'
+              - 3/4 width porch, battered columns, multi-paned Craftsman windows set in pairs and bands, protruding dining
+                room bay window
+              - first ownership of the property was with M.F. Kern
+              - occupies Lots 18, 19 and E1/2 of 17, Block 3 in West Alberton
+              overtureRelease: 2026-11-18.0
+              gersId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/96001602.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96001602-render1.png
+              - public/data/nrhp-enrich/manual-review/96001602-render2.png
+              - public/data/nrhp-enrich/manual-review/96001602-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/96001602-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Photo-caption mismatch flagged and resolved: Photos PDF captioned ''Kern House, Block 3, Lots
+              18, 19 and east 1/2 of 17'' -- same lots as Section 10 and first owner M.F. Kern (Section 8), so photos are
+              this house. Footprint itself fits: main 12.4x10.1m + offset porch projection + rear tab. Rear tab modeled as
+              lower gable continuation; dining bay read as ESE window groups + rear tab (no ESE bay projection in footprint).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+        nrhpRef: '96001602'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001602
+        materials:
+          ref: '96001602'
+          name: Chadwick House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/96001602.py
+          model: public/models/montana/96001602.gltf
+          bytes: 155753
+          triangles: 1026
+          eaveHeightM: 3.25
+          ridgeHeightM: 5.35
+          totalHeightM: 6.38
+          iterations: 2
+          review: public/data/nrhp-enrich/manual-review/96001602-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96001602-render1.png
+          - public/data/nrhp-enrich/manual-review/96001602-render2.png
+          - public/data/nrhp-enrich/manual-review/96001602-photo-vs-render.png
+          gaps: See REVIEW.md gaps section
+          materials:
+            nrhpRef: '96001602'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001602.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001602.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001602
+            textCache: .cache-nrhp-text/96001602.txt
+            photosCache: .cache-nrhp-photos/96001602.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            - 5
+            captionPagesViewed:
+            - 2
+            - 6
+            evidenceQuotes:
+            - one-story, single family residence built in the Bungalow style
+            - rectangular in plan, with a gable roof facing the street
+            - finished in rusticated concrete block, and rests on a concrete foundation
+            - offset porch covered by the projecting roof gable
+            - porch is supported on square, battered posts resting on concrete block piers and has a solid railing
+            - primary entrance is centered in the front, under the porch, and flanked by large fixed windows with sidelights
+            - fenestration includes 6-over-1, double-hung windows
+            - roof is moderately pitched, eaves are wide and feature exposed rafter ends
+            - 'Two interior chimneys project above the asphalt-shingled roof: one is brick and the other metal'
+            - 3/4 width porch, battered columns, multi-paned Craftsman windows set in pairs and bands, protruding dining room
+              bay window
+            - first ownership of the property was with M.F. Kern
+            - occupies Lots 18, 19 and E1/2 of 17, Block 3 in West Alberton
+            overtureRelease: 2026-11-18.0
+            gersId: 72419ff4-adf9-4981-9068-dbae1a14b8df
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/96001602.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96001602-render1.png
+            - public/data/nrhp-enrich/manual-review/96001602-render2.png
+            - public/data/nrhp-enrich/manual-review/96001602-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/96001602-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Photo-caption mismatch flagged and resolved: Photos PDF captioned ''Kern House, Block 3, Lots
+            18, 19 and east 1/2 of 17'' -- same lots as Section 10 and first owner M.F. Kern (Section 8), so photos are this
+            house. Footprint itself fits: main 12.4x10.1m + offset porch projection + rear tab. Rear tab modeled as lower
+            gable continuation; dining bay read as ESE window groups + rear tab (no ESE bay projection in footprint).'
+      state: montana
+      synthesis:
+        name: Chadwick House
+        stories:
+          value: 1
+          evidence: one-story, single family residence built in Bungalow style
+        primaryMaterial:
+          value: frame finished in rusticated concrete block
+          evidence: frame construction, finished in rusticated concrete block
+        roofForm:
+          value: gable facing street
+          evidence: rectangular plan, with gable roof facing the street
+        style:
+          value: Craftsman Bungalow
+          evidence: finest example of a Craftsman Bungalow style residence
+        features:
+        - value: offset porch under projecting gable
+          evidence: offset porch covered by projecting roof gable
+        - value: battered porch posts on block piers
+          evidence: porch supported on square, battered posts on concrete block piers
+        - value: wide eaves, exposed rafter ends
+          evidence: eaves are wide and feature exposed rafter ends
+        - value: protruding dining room bay
+          evidence: protruding dining room bay window
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001602.py
+        review: public/data/nrhp-enrich/manual-review/96001602-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        evidence: Photos PDF p.1
+        name: Chadwick House
+        photo:
+          additions: protruding bay on side elevation at right-center
+          bays: 2
+          disagree: null
+          notes: Corner street view; rusticated concrete block walls, grouped windows along long side; neighboring houses
+            left and right background not subject
+          porch: offset one-story porch at left front under projecting gable, battered square posts on rusticated block piers
+          roof: gable roof facing street with wide eaves and exposed rafter ends; long slope over side elevation, small chimney
+          tower: null
+          usable: true
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 155753
+        triangles: 1026
+        iterations: 2
+        gaps: See REVIEW.md gaps section
+        footprintMismatch: 'Photo-caption mismatch flagged and resolved: Photos PDF captioned ''Kern House, Block 3, Lots
+          18, 19 and east 1/2 of 17'' -- same lots as Section 10 and first owner M.F. Kern (Section 8), so photos are this
+          house. Footprint itself fits: main 12.4x10.1m + offset porch projection + rear tab. Rear tab modeled as lower gable
+          continuation; dining bay read as ESE window groups + rear tab (no ESE bay projection in footprint).'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001602.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001602.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001602
+          evidence:
+          - one-story, single family residence built in the Bungalow style
+          - rectangular in plan, with a gable roof facing the street
+          - finished in rusticated concrete block, and rests on a concrete foundation
+          - offset porch covered by the projecting roof gable
+          - porch is supported on square, battered posts resting on concrete block piers and has a solid railing
+          - primary entrance is centered in the front, under the porch, and flanked by large fixed windows with sidelights
+          - fenestration includes 6-over-1, double-hung windows
+          - roof is moderately pitched, eaves are wide and feature exposed rafter ends
+          - 'Two interior chimneys project above the asphalt-shingled roof: one is brick and the other metal'
+          - 3/4 width porch, battered columns, multi-paned Craftsman windows set in pairs and bands, protruding dining room
+            bay window
+          - first ownership of the property was with M.F. Kern
+          - occupies Lots 18, 19 and E1/2 of 17, Block 3 in West Alberton
+          photoPages:
+          - 1
+          - 3
+          - 5
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/96001602.py
+  840fedb8-684a-4b15-bf1b-0986a3533ff1:
+    gersId: 840fedb8-684a-4b15-bf1b-0986a3533ff1
+    nrhpRefs:
+    - '96001600'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/840fedb8-684a-4b15-bf1b-0986a3533ff1.gltf
+    modelPath: models/montana/mineral/models-by-gers/840fedb8-684a-4b15-bf1b-0986a3533ff1.gltf
+    bytes: 24028
+    sha256: f849db34892a5733efe8387b24f0a820329bd3de93b940560fc39eba3ad8226d
+    web:
+    - ref: '96001600'
+      name: Bestwick's Market
+      city: Alberton
+      county: Mineral
+      address: Railroad St., E of jct. with I-90
+      lon: -114.47770293499997
+      lat: 47.00364742600004
+      gers: 840fedb8-684a-4b15-bf1b-0986a3533ff1
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 24028
+      triangles: 124
+      path: models/montana/mineral/models-by-gers/840fedb8-684a-4b15-bf1b-0986a3533ff1.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Overture footprint covers only original 2-story western block; lower eastern false-front additions (photos) absent
+        from polygon, not modeled
+      - shutters/signage not modeled
+      - awning is non-historic per nomination, modeled as seen in photos
+      footprintMismatch: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001600.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001600.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001600
+      matchEvidence:
+      - 13.0m
+      independentReview: true
+    metadata:
+      gersId: 840fedb8-684a-4b15-bf1b-0986a3533ff1
+      nrhp:
+        ref: '96001600'
+        name: Bestwick's Market
+        address: Railroad St., E of jct. with I-90
+        city: Alberton
+        county: Mineral
+        url: https://npgallery.nps.gov/AssetDetail/NRIS/96001600
+      match:
+        distanceM: 13.0
+        evidence:
+        - 13.0m
+        road: railroad avenue
+        sources:
+        - Microsoft ML Buildings
+      bestModel:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001600.py
+        iterations: 3
+        gaps:
+        - Overture footprint covers only original 2-story western block; lower eastern false-front additions (photos) absent
+          from polygon, not modeled
+        - shutters/signage not modeled
+        - awning is non-historic per nomination, modeled as seen in photos
+        footprintMismatch: true
+        independentRender: pipeline/manual-review/96001600-render3.png
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001600.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001600.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001600
+        evidence:
+        - two-story, wooden, falsefront commercial building
+        - finished in clapboard with vertical board corner trim
+        - central, recessed storefront entry flanked by chamfered piers
+        - roof over the original market is gabled
+        - entire building is covered with metal roofing
+        - Two brick interior chimneys are visible
+      form:
+        stories: 2
+        roof: gable behind false-front parapet, metal
+        material: white clapboard wood frame
+      heights:
+        eaveM: 6.3
+        totalM: 7.68
+        overtureHeightM: 4.613855838775635
+        heightSource: nomination stories (Overture 4.61m contradicts 2-story false front)
+      bytes: 24028
+      triangles: 124
+      independentReview:
+        verdict: fixed
+        held: false
+        footprintMismatch: true
+        footprintAssessment: 'Honest/incomplete, not wrong building: 5.9x12.4m polygon is original 2-story western block only;
+          lower eastern false-front additions in photos absent, so model is partial building.'
+        fixes:
+        - ridge lowered 7.9->7.15m below raised false-front cornice (gable triangle poked through parapet in render2)
+        - lighter clapboard/metal roof
+        - brick chimneys colored (were wall-cream)
+        remaining:
+        - eastern additions unmodeled (no polygon)
+        - shutters/signage unmodeled
+  85063c86-5e6e-4e97-9aad-1f891d317a7d:
+    gersId: 85063c86-5e6e-4e97-9aad-1f891d317a7d
+    nrhpRefs:
+    - '96001605'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/85063c86-5e6e-4e97-9aad-1f891d317a7d.gltf
+    modelPath: models/montana/mineral/models-by-gers/85063c86-5e6e-4e97-9aad-1f891d317a7d.gltf
+    bytes: 92495
+    sha256: b465a939cfb76f6cc8cbcb1861c3b7a22542625b6627acd787092c545acd71a3
+    web:
+    - ref: '96001605'
+      name: Thorn House
+      city: Alberton
+      county: Mineral
+      address: 140 2nd St.
+      lon: -114.48250185799998
+      lat: 47.005103064000025
+      gers: 85063c86-5e6e-4e97-9aad-1f891d317a7d
+      confidence: batch2-tierB-threshold
+      provisional: true
+      eave: 3.5
+      total: 6.75
+      bytes: 92495
+      triangles: 588
+      path: models/montana/mineral/models-by-gers/85063c86-5e6e-4e97-9aad-1f891d317a7d.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - Historic open shed at rear is separate contributing building, not in matched footprint, not modelled; rafter tails
+        simplified, transom lights as plain bands; 2 of 6 photo pages unreadable (BAD PAGE); chimney not in text, small stack
+        in photo - inferred
+      footprintMismatch: Footprint 18.3x8.2m rectangle fits porch+house+rear-addition length and gable-front width; front
+        SE per photo caption (view looking northwest).
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001605.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001605.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001605
+      matchEvidence:
+      - 5.1m
+      - road match 2nd street north
+      - address number near 104~140
+      independentReview: true
+    metadata:
+      gersId: 85063c86-5e6e-4e97-9aad-1f891d317a7d
+      nrhp:
+        ref: '96001605'
+        name: Thorn House
+        city: Alberton
+        county: Mineral
+        address: 140 2nd St.
+        contributingBuildings: 2
+      model:
+        slug: '96001605'
+        name: Thorn House
+        nrhpRef: '96001605'
+        buildingId: 85063c86-5e6e-4e97-9aad-1f891d317a7d
+        eaveHeightM: 3.5
+        totalHeightM: 6.75
+        bytes: 92495
+        triangles: 588
+        path: models/montana/by-gers/85063c86-5e6e-4e97-9aad-1f891d317a7d/model.gltf
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001605.py
+          review: pipeline/manual-review/96001605-REVIEW.md
+      provenance:
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001605.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001605.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001605
+        match:
+          tier: B
+          distanceM: 5.1
+          areaM2: 150
+          heightM: 4.948298931121826
+          evidence:
+          - 5.1m
+          - road match 2nd street north
+          - address number near 104~140
+        evidence:
+        - 'Text: 1.5-story Craftsman clapboard, gable-front, full-width hip-roof porch w/ lattice+steps, central door, large
+          fixed windows, gable pair 1/1, shed dormer south, green asphalt roof, exposed rafters, concrete daylight basement,
+          rear T1-11 addition'
+        - 'Photos viewed: white gable-front house, porch across front, long side 4 windows, rear addition; 2 photo pages are
+          BAD PAGE in scan'
+        gaps:
+        - Historic open shed at rear is separate contributing building, not in matched footprint, not modelled; rafter tails
+          simplified, transom lights as plain bands; 2 of 6 photo pages unreadable (BAD PAGE); chimney not in text, small
+          stack in photo - inferred
+        footprintMismatch: Footprint 18.3x8.2m rectangle fits porch+house+rear-addition length and gable-front width; front
+          SE per photo caption (view looking northwest).
+        iterations: 3
+        renders:
+        - pipeline/manual-review/96001605-render1.png
+        - pipeline/manual-review/96001605-render2.png
+        - pipeline/manual-review/96001605-render3.png
+        independentReview: '2026-12-27 independent review (did not sculpt): cache text read, 6 photo pages (2 BAD PAGE) +
+          render2 viewed; render2 side-on hid gable-front/porch, rear addition roof above main eave, dormer flat-topped/boxy,
+          side windows squat. Fixed AZ to SE front, lowered rear addition, shed dormer slope, tall narrow side sash, transom
+          bands, lattice slats, brick chimney; render3 viewed. Publishable unchanged: 18.3x8.2m footprint fits porch+house+addition.'
+  a4082654-87aa-4f66-b25c-523428e43352:
+    gersId: a4082654-87aa-4f66-b25c-523428e43352
+    nrhpRefs:
+    - '79001405'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/a4082654-87aa-4f66-b25c-523428e43352.gltf
+    modelPath: models/montana/mineral/models-by-gers/a4082654-87aa-4f66-b25c-523428e43352.gltf
+    bytes: 27620
+    sha256: f28a8b123f20c17b97ad6ee7fa98c81a97fab7587c0c7fb4d27dfce402545cde
+    web:
+    - ref: '79001405'
+      name: DeBorgia Schoolhouse
+      city: DeBorgia
+      county: Mineral
+      address: Thompson Falls DeBorgia Rd.
+      lon: -115.347820835
+      lat: 47.38038213900006
+      gers: a4082654-87aa-4f66-b25c-523428e43352
+      confidence: batch2-threshold
+      provisional: true
+      eave: null
+      total: null
+      bytes: 27620
+      triangles: 143
+      path: models/montana/mineral/models-by-gers/a4082654-87aa-4f66-b25c-523428e43352.gltf
+      manual: true
+      iterations: 3
+      gaps:
+      - placards NO.7/PUBLIC SCHOOL/1908 above door not modeled
+      - dormer gable approximated with planar slopes
+      - photo shows one small boarded first-floor side window contradicting text 'none on the first'; modeled per photo, conflict
+        labeled
+      footprintMismatch: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001405.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001405.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001405
+      matchEvidence:
+      - 11.9m
+      independentReview: true
+    metadata:
+      gersId: a4082654-87aa-4f66-b25c-523428e43352
+      nrhp:
+        ref: '79001405'
+        name: DeBorgia Schoolhouse
+        address: Thompson Falls DeBorgia Rd.
+        city: DeBorgia
+        county: Mineral
+        url: https://npgallery.nps.gov/AssetDetail/NRIS/79001405
+      match:
+        distanceM: 11.9
+        evidence:
+        - 11.9m
+        road: lodge pole drive
+        sources:
+        - Microsoft ML Buildings
+      bestModel:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/79001405.py
+        iterations: 3
+        gaps:
+        - placards NO.7/PUBLIC SCHOOL/1908 above door not modeled
+        - dormer gable approximated with planar slopes
+        - photo shows one small boarded first-floor side window contradicting text 'none on the first'; modeled per photo,
+          conflict labeled
+        footprintMismatch: false
+        independentRender: pipeline/manual-review/79001405-render3.png
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001405.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001405.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001405
+        evidence:
+        - two-story wood framed building ... sheathed with clapboard siding ... The roof is hipped
+        - front facade has a centered double door with a glass transom
+        - side walls have four windows on the second floor and none on the first
+        - dormer on the front hip that contains a louvred roof vent
+        - standing seam metal roofing
+      form:
+        stories: 2
+        roof: hipped, standing-seam metal, front louvred dormer
+        material: white clapboard wood frame
+      heights:
+        eaveM: 6.7
+        totalM: 9.6
+        overtureHeightM: 3.6705169677734375
+        heightSource: nomination stories/photo (Overture 3.67m contradicts 2 stories)
+      bytes: 27620
+      triangles: 143
+      independentReview:
+        verdict: fixed
+        held: false
+        footprintMismatch: false
+        footprintAssessment: 'No mismatch flag: 10.3x17.1m rectangle, front/side proportions and 2-story hip form consistent
+          with photo; nomination gives no dimensions to contradict it. Distance 11.9m noted.'
+        fixes:
+        - dormer rebuilt tall with gabled cap + front gable triangle + large louver vent (was low flat box sunk in hip)
+        - boarded 1st-floor side window modeled per photo, text conflict labeled (was omitted)
+        - removed invented back door
+        - chimney colored (was white)
+        remaining:
+        - placards unmodeled
+        - back openings undocumented
+  dd57ebf7-b01d-4841-9999-9bd5ca88adf7:
+    gersId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+    nrhpRefs:
+    - '96001601'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/dd57ebf7-b01d-4841-9999-9bd5ca88adf7.gltf
+    modelPath: models/montana/mineral/models-by-gers/dd57ebf7-b01d-4841-9999-9bd5ca88adf7.gltf
+    bytes: 50247
+    sha256: f5c46c9edd74ea3aff68e3aae4600f489b782875048dc4811a5eaf3df64e352c
+    web:
+    - ref: '96001601'
+      name: Brinks House
+      city: Alberton
+      county: Mineral
+      address: 416 Railroad St.
+      lon: -114.479136
+      lat: 47.003618
+      gers: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+      confidence: medium
+      provisional: false
+      eave: 4.06
+      total: 6.4
+      heightSource: overture-height
+      bytes: 50247
+      triangles: 288
+      path: models/montana/mineral/models-by-gers/dd57ebf7-b01d-4841-9999-9bd5ca88adf7.gltf
+      manual: true
+      iterations: 2
+      gaps:
+      - Detached contributing garage (2nd contributing building) not modeled - matched building only
+      - Footprint depth 15.87m is long vs photo foreshortening; main mass modeled 12.5m deep, shed to 15.5m, rear split is
+        interpretation
+      - West/rear fenestration inferred (no clear photo); no chimney in photos, none modeled
+      - Heights by photo proportion; Overture ML 4.06m treated as mean not ridge
+      footprintMismatch: 'Minor-moderate: 8.05x15.87m parallelogram used as outer bounds; depth long relative to photo, main/shed/rear
+        split interpreted. Garage east of house is outside footprint and not modeled.'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001601.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001601.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001601
+        evidence:
+        - 1 1/2-story gabled mass with 1-story shed addition along the full width of the east side
+        - primary entrance is offset under the main gable, a 9-light panelled wooden door and a concrete stoop
+        - large fixed cottage window is placed adjacent to the front door
+        - Bevelled clapboard siding clads the residence
+        - Wooden shingles cover the roof of the main portion
+        - rolled asphalt roofing on the shed-roofed addition
+        - A wooden, shed-roofed garage sits to the east of the residence
+        photoPages:
+        - 1
+        - 3
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''flat'',
+        ''stories'': 1.5, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+    metadata:
+      gersId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+      nrhp:
+        ref: '96001601'
+        point:
+        - -114.47926720799995
+        - 47.003951888000074
+        polygon: null
+        name: Brinks House
+        resourceType: building
+        address: 416 Railroad St.
+        city: Alberton
+        county: Mineral
+        state: MONTANA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        boundaryType: Arbitrary point
+        contributingBuildings: 2
+        isNationalHistoricLandmark: false
+      model:
+        slug: '96001601'
+        name: Brinks House
+        nrhpRef: '96001601'
+        buildingId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+        eaveHeightM: 4.06
+        totalHeightM: 6.4
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''roofForm'': ''flat'',
+          ''stories'': 1.5, ''photoBays'': 2, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        city: Alberton
+        county: Mineral
+        address: 416 Railroad St.
+        confidence: medium
+        provisional: false
+        lon: -114.479136
+        lat: 47.003618
+        heightSource: overture-height
+        path: models/montana/96001601.gltf
+        bytes: 50247
+        triangles: 288
+        photoSynthesis:
+          name: Brinks House
+          evidence: Photos PDF p.1
+          photo:
+            bays: 2
+            porch: no porch; small entry stoop/steps at offset front door
+            tower: null
+            roof: steep front gable on main 1.5-story mass; shed roof over 1-story side addition; near-flat/shed roof on garage
+              at right
+            additions: 1-story shed-roofed side addition at right of main mass with two windows; further right a 1-story horizontal-sided
+              garage/shed with paired doors, attachment to house unclear
+            disagree: null
+            usable: true
+            notes: 'Oblique front/side view: gable-front facade has large paired window left and offset door right, small
+              attic window in gable; clapboard siding; trees/hillside behind, sidewalk foreground'
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: pipeline/manual/96001601.py
+          review: public/data/nrhp-enrich/manual-review/96001601-REVIEW.md
+        conflicts: []
+        provenance:
+          overtureRelease: 2026-11-18.0
+          gersId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+          nrhpRef: '96001601'
+          heightSource: overture-height
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
+          nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001601
+          materials:
+            ref: '96001601'
+            name: Brinks House
+            manual: true
+            method: manual-bespoke
+            script: pipeline/manual/96001601.py
+            model: public/models/montana/96001601.gltf
+            bytes: 50247
+            triangles: 288
+            eaveHeightM: 3.5
+            totalHeightM: 6.4
+            iterations: 2
+            gaps:
+            - Detached contributing garage (2nd contributing building) not modeled - matched building only
+            - Footprint depth 15.87m is long vs photo foreshortening; main mass modeled 12.5m deep, shed to 15.5m, rear split
+              is interpretation
+            - West/rear fenestration inferred (no clear photo); no chimney in photos, none modeled
+            - Heights by photo proportion; Overture ML 4.06m treated as mean not ridge
+            review: public/data/nrhp-enrich/manual-review/96001601-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96001601-render1.png
+            - public/data/nrhp-enrich/manual-review/96001601-render2.png
+            - public/data/nrhp-enrich/manual-review/96001601-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/96001601-photo-vs-render.png
+            footprintMismatch: 'Minor-moderate: 8.05x15.87m parallelogram used as outer bounds; depth long relative to photo,
+              main/shed/rear split interpreted. Garage east of house is outside footprint and not modeled.'
+            materials:
+              nrhpRef: '96001601'
+              npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001601.pdf
+              npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001601.pdf
+              nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001601
+              textCache: .cache-nrhp-text/96001601.txt
+              photosCache: .cache-nrhp-photos/96001601.pdf
+              photoPagesViewed:
+              - 1
+              - 3
+              captionPagesViewed:
+              - 2
+              - 4
+              evidenceQuotes:
+              - 1 1/2-story gabled mass with 1-story shed addition along the full width of the east side
+              - primary entrance is offset under the main gable, a 9-light panelled wooden door and a concrete stoop
+              - large fixed cottage window is placed adjacent to the front door
+              - Bevelled clapboard siding clads the residence
+              - Wooden shingles cover the roof of the main portion
+              - rolled asphalt roofing on the shed-roofed addition
+              - A wooden, shed-roofed garage sits to the east of the residence
+              gersId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+              overtureRelease: 2026-11-18.0
+              footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+              scriptPath: pipeline/manual/96001601.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96001601-render1.png
+              - public/data/nrhp-enrich/manual-review/96001601-render2.png
+              - public/data/nrhp-enrich/manual-review/96001601-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/96001601-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/96001601-REVIEW.md
+              noPhotoTextures: true
+              noGenericGenerator: true
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      provenance:
+        overtureRelease: 2026-11-18.0
+        gersId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+        nrhpRef: '96001601'
+        heightSource: overture-height
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001601
+        materials:
+          ref: '96001601'
+          name: Brinks House
+          manual: true
+          method: manual-bespoke
+          script: pipeline/manual/96001601.py
+          model: public/models/montana/96001601.gltf
+          bytes: 50247
+          triangles: 288
+          eaveHeightM: 3.5
+          totalHeightM: 6.4
+          iterations: 2
+          gaps:
+          - Detached contributing garage (2nd contributing building) not modeled - matched building only
+          - Footprint depth 15.87m is long vs photo foreshortening; main mass modeled 12.5m deep, shed to 15.5m, rear split
+            is interpretation
+          - West/rear fenestration inferred (no clear photo); no chimney in photos, none modeled
+          - Heights by photo proportion; Overture ML 4.06m treated as mean not ridge
+          review: public/data/nrhp-enrich/manual-review/96001601-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96001601-render1.png
+          - public/data/nrhp-enrich/manual-review/96001601-render2.png
+          - public/data/nrhp-enrich/manual-review/96001601-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/96001601-photo-vs-render.png
+          footprintMismatch: 'Minor-moderate: 8.05x15.87m parallelogram used as outer bounds; depth long relative to photo,
+            main/shed/rear split interpreted. Garage east of house is outside footprint and not modeled.'
+          materials:
+            nrhpRef: '96001601'
+            npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001601.pdf
+            npsPhotosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001601.pdf
+            nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96001601
+            textCache: .cache-nrhp-text/96001601.txt
+            photosCache: .cache-nrhp-photos/96001601.pdf
+            photoPagesViewed:
+            - 1
+            - 3
+            captionPagesViewed:
+            - 2
+            - 4
+            evidenceQuotes:
+            - 1 1/2-story gabled mass with 1-story shed addition along the full width of the east side
+            - primary entrance is offset under the main gable, a 9-light panelled wooden door and a concrete stoop
+            - large fixed cottage window is placed adjacent to the front door
+            - Bevelled clapboard siding clads the residence
+            - Wooden shingles cover the roof of the main portion
+            - rolled asphalt roofing on the shed-roofed addition
+            - A wooden, shed-roofed garage sits to the east of the residence
+            gersId: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
+            overtureRelease: 2026-11-18.0
+            footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
+            scriptPath: pipeline/manual/96001601.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96001601-render1.png
+            - public/data/nrhp-enrich/manual-review/96001601-render2.png
+            - public/data/nrhp-enrich/manual-review/96001601-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/96001601-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/96001601-REVIEW.md
+            noPhotoTextures: true
+            noGenericGenerator: true
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+      state: montana
+      synthesis:
+        name: Brinks House
+        stories:
+          value: 1.5
+          evidence: 1 1/2-story gabled mass with 1-story shed addition
+        primaryMaterial:
+          value: wood frame, bevelled clapboard
+          evidence: modest wood-frame residence; Bevelled clapboard siding clads the residence
+        roofForm:
+          value: gabled with shed addition
+          evidence: 1 1/2-story gabled mass with 1-story shed addition
+        style:
+          value: vernacular gable-front
+          evidence: significant example of the vernacular gable-front house form
+        features:
+        - value: irregular plan
+          evidence: house has an irregular plan
+        - value: offset entrance under main gable
+          evidence: primary entrance is offset under the main gable
+        color: null
+      applied:
+        manual: true
+        method: manual-bespoke-sculpted
+        script: pipeline/manual/96001601.py
+        review: public/data/nrhp-enrich/manual-review/96001601-REVIEW.md
+      conflicts: []
+      photoSynthesis:
+        name: Brinks House
+        evidence: Photos PDF p.1
+        photo:
+          bays: 2
+          porch: no porch; small entry stoop/steps at offset front door
+          tower: null
+          roof: steep front gable on main 1.5-story mass; shed roof over 1-story side addition; near-flat/shed roof on garage
+            at right
+          additions: 1-story shed-roofed side addition at right of main mass with two windows; further right a 1-story horizontal-sided
+            garage/shed with paired doors, attachment to house unclear
+          disagree: null
+          usable: true
+          notes: 'Oblique front/side view: gable-front facade has large paired window left and offset door right, small attic
+            window in gable; clapboard siding; trees/hillside behind, sidewalk foreground'
+      bestModel:
+        kind: manual
+        path: model.gltf
+        bytes: 50247
+        triangles: 288
+        iterations: 2
+        gaps:
+        - Detached contributing garage (2nd contributing building) not modeled - matched building only
+        - Footprint depth 15.87m is long vs photo foreshortening; main mass modeled 12.5m deep, shed to 15.5m, rear split
+          is interpretation
+        - West/rear fenestration inferred (no clear photo); no chimney in photos, none modeled
+        - Heights by photo proportion; Overture ML 4.06m treated as mean not ridge
+        footprintMismatch: 'Minor-moderate: 8.05x15.87m parallelogram used as outer bounds; depth long relative to photo,
+          main/shed/rear split interpreted. Garage east of house is outside footprint and not modeled.'
+        materials:
+          text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001601.pdf
+          photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001601.pdf
+          asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001601
+          evidence:
+          - 1 1/2-story gabled mass with 1-story shed addition along the full width of the east side
+          - primary entrance is offset under the main gable, a 9-light panelled wooden door and a concrete stoop
+          - large fixed cottage window is placed adjacent to the front door
+          - Bevelled clapboard siding clads the residence
+          - Wooden shingles cover the roof of the main portion
+          - rolled asphalt roofing on the shed-roofed addition
+          - A wooden, shed-roofed garage sits to the east of the residence
+          photoPages:
+          - 1
+          - 3
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
+        script: pipeline/manual/96001601.py
+  ea16349d-f215-428b-a0e4-2ee1abc7eb04:
+    gersId: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+    nrhpRefs:
+    - '97000253'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    staleHeldReason: null
+    county: Mineral
+    countySlug: mineral
+    alsoInCounties: []
+    modelFile: models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+    modelPath: models/montana/mineral/models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+    bytes: 173869
+    sha256: 36f30963ff52b9c3fad11cb72e4ddaa80fcb2d2b12a09fe0b2aab56c6e118ae8
+    web:
+    - ref: '97000253'
+      name: Superior School
+      city: Superior
+      county: Mineral
+      address: River Rd., approximately .25 mi N of US 10
+      lon: -114.89012167719997
+      lat: 47.19500984560004
+      gers: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+      manual: true
+      assumptive: true
+      eave: 7.6
+      total: 18.0
+      bytes: 173869
+      path: models/montana/mineral/models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+      iterations: 3
+      gaps: &id001
+      - Merged complex footprint; main/gym/1947 zones simplified to single hip mass + tower/dormers
+      - Web lon corrected -114.89012, queue lon retained in metadata
+      - Boiler house not separately modeled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000253.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000253.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000253
+    metadata:
+      nrhp:
+        ref: '97000253'
+        name: Superior School
+        category: building
+        address: River Rd., approximately .25 mi N of US 10
+        city: Superior
+        county: Mineral
+        state: Montana
+        lon: -108.89012167719997
+        lat: 47.19500984560004
+        listed: 1997-03-
+        description: null
+        contributingBuildings: 2
+        nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000253.pdf
+        nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000253.pdf
+        nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000253
+      match:
+        status: matched
+        gers: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+        tier: N
+        queueScore: null
+        distanceM: 7.1
+        areaM2: 2131.2
+        assumptive: true
+        evidence:
+        - 'Queue point lon -108.89012 is digit error (empty envelope, 0 buildings); corrected lon -114.89012 (River Street
+          Superior, lat unchanged) envelope: ea16349d (7m,2131m2 complex, contains 100/150 River Street) accepted, identity
+          certain'
+        - e198e584 (31m,633m2,105 Cedar/116 2nd Ave E) and River St houses W rejected addressed neighbours; footprint is merged
+          main+1925 gym+1947 addition complex, footprint-fit 3/5 labelled, zones simplified
+        candidates:
+        - gers: ea16349d-f215-428b-a0e4-2ee1abc7eb04
+          distanceM: 7.1
+          areaM2: 2131.2
+          widthM: 43.6
+          depthM: 87.3
+          height: 6.116819858551025
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w1482001269@1
+            update_time: '2026-02-22T18:31:02.000Z'
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8904787
+                - 47.1950498
+              - - -114.8905085
+                - 47.1945804
+              - - -114.8903731
+                - 47.1945765
+              - - -114.8903751
+                - 47.1945455
+              - - -114.8900779
+                - 47.1945368
+              - - -114.8900671
+                - 47.1947078
+              - - -114.8902464
+                - 47.1947131
+              - - -114.8902337
+                - 47.1949132
+              - - -114.8902004
+                - 47.1949122
+              - - -114.8902027
+                - 47.1948758
+              - - -114.8901358
+                - 47.1948739
+              - - -114.8901312
+                - 47.1949467
+              - - -114.8902276
+                - 47.1949495
+              - - -114.8902218
+                - 47.1950404
+              - - -114.8902765
+                - 47.195042
+              - - -114.8902721
+                - 47.1951112
+              - - -114.8899925
+                - 47.195103
+              - - -114.8899825
+                - 47.1952613
+              - - -114.8902754
+                - 47.1952698
+              - - -114.8902732
+                - 47.1953044
+              - - -114.8904568
+                - 47.1953098
+              - - -114.890471
+                - 47.195087
+              - - -114.8904079
+                - 47.1950851
+              - - -114.8904102
+                - 47.1950478
+              - - -114.8904787
+                - 47.1950498
+          nearAddresses:
+          - number: '100'
+            street: River Street
+            dist: 0.0
+            inside: true
+          - number: '150'
+            street: River Street
+            dist: 0.0
+            inside: true
+          - number: '150'
+            street: River Street
+            dist: 0.0
+            inside: true
+          - number: '160'
+            street: River Street
+            dist: 0.0
+            inside: true
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: e198e584-9844-41da-8e36-4354e34f4466
+          distanceM: 31.2
+          areaM2: 633.3
+          widthM: 28.0
+          depthM: 27.1
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897441469@1
+            update_time: '2021-01-20T07:34:04.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8896444
+                - 47.1947339
+              - - -114.8899823
+                - 47.1947458
+              - - -114.8899992
+                - 47.1945242
+              - - -114.8896612
+                - 47.1945124
+              - - -114.8896444
+                - 47.1947339
+          nearAddresses:
+          - number: '105'
+            street: Cedar Street
+            dist: 0.0
+            inside: true
+          - number: '116'
+            street: 2nd Avenue East
+            dist: 23.1
+            inside: false
+          - number: '110'
+            street: 2nd Avenue East
+            dist: 23.1
+            inside: false
+          - number: '110'
+            street: 2nd Avenue East
+            dist: 23.1
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: eb3a5b2f-b8cb-4b1f-b1ab-1c765265509f
+          distanceM: 56.8
+          areaM2: 168.5
+          widthM: 17.3
+          depthM: 11.4
+          height: null
+          name: null
+          names: null
+          sources:
+          - dataset: OpenStreetMap
+            license: ODbL-1.0
+            record_id: w897441444@1
+            update_time: '2021-01-20T07:34:04.000Z'
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8891509
+                - 47.1951103
+              - - -114.8893695
+                - 47.1951144
+              - - -114.8893732
+                - 47.1950231
+              - - -114.8891546
+                - 47.195019
+              - - -114.8891509
+                - 47.1951103
+          nearAddresses:
+          - number: '201'
+            street: Riverside Avenue East
+            dist: 4.5
+            inside: false
+          - number: '104'
+            street: Cedar Street
+            dist: 10.8
+            inside: false
+          - number: '203'
+            street: Riverside Avenue East
+            dist: 18.7
+            inside: false
+          - number: '106'
+            street: Cedar Street
+            dist: 24.2
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: 53878e7c-9b40-4afb-b94b-6cc7c907971f
+          distanceM: 61.9
+          areaM2: 119.8
+          widthM: 13.2
+          depthM: 11.1
+          height: 4.2456278800964355
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8893051
+                - 47.1947961
+              - - -114.8893064
+                - 47.1947715
+              - - -114.8891724
+                - 47.1947683
+              - - -114.8891678
+                - 47.1948584
+              - - -114.8893339
+                - 47.1948624
+              - - -114.8893373
+                - 47.1947969
+              - - -114.8893051
+                - 47.1947961
+          nearAddresses:
+          - number: '106'
+            street: Cedar Street
+            dist: 0.0
+            inside: true
+          - number: '104'
+            street: Cedar Street
+            dist: 7.0
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        - gers: 55bb4ff3-755e-4949-bc01-7c6b5ba8bb51
+          distanceM: 62.2
+          areaM2: 127.8
+          widthM: 13.8
+          depthM: 11.0
+          height: 4.561130046844482
+          name: null
+          names: null
+          sources:
+          - dataset: Microsoft ML Buildings
+            license: ODbL-1.0
+          geometry:
+            type: Polygon
+            coordinates:
+            - - - -114.8891322
+                - 47.1949666
+              - - -114.8893036
+                - 47.1949713
+              - - -114.8893087
+                - 47.194883
+              - - -114.8891373
+                - 47.1948784
+              - - -114.8891322
+                - 47.1949666
+          nearAddresses:
+          - number: '104'
+            street: Cedar Street
+            dist: 0.0
+            inside: true
+          - number: '106'
+            street: Cedar Street
+            dist: 8.8
+            inside: false
+          - number: '201'
+            street: Riverside Avenue East
+            dist: 20.3
+            inside: false
+          - number: '203'
+            street: Riverside Avenue East
+            dist: 23.7
+            inside: false
+          nearPlaces: null
+          alreadyInIndexCounty: null
+        overtureRelease: 2026-12-16.0
+        bounds:
+        - -108.90366865378685
+        - 47.18577375176743
+        - -108.87657024936937
+        - 47.2042445570581
+        expansionM: 1000
+      evidence:
+        stories: 2.5
+        materials: brick, concrete daylight basement, stone lintels
+        roof: low hip asphalt, hipped dormers all elevations
+        style: Colonial Revival school 1915
+        features: central west entry/bell tower frame belfry pyramidal roof finial, symmetrical 1/1 segmental arches, 1925
+          gym annex, 1947 classroom addition, boiler house rear
+        quotes:
+        - raised 2.5-story brick building
+        - central entry/bell tower with frame belfry dominates the front facade
+        materialsLinks:
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000253.pdf
+        - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000253.pdf
+        - https://npgallery.nps.gov/AssetDetail/NRIS/97000253
+        cache:
+        - conflation/tierc-t3/cache/97000253-Text.pdf
+        - conflation/tierc-t3/cache/97000253-Photos.pdf
+        label: null
+        readViewed: Section 7/inventory text read (pdftotext) + photo pages viewed (pdftoppm) 2026-12-28
+      model:
+        status: finished
+        file: models/montana/mineral/models-by-gers/ea16349d-f215-428b-a0e4-2ee1abc7eb04.gltf
+        bytes: 173869
+        sha256: 36f30963ff52b9c3fad11cb72e4ddaa80fcb2d2b12a09fe0b2aab56c6e118ae8
+        iterations: 3
+        eaveHeightM: 7.6
+        totalHeightM: 18.0
+        script: pipeline/manual/97000253.py
+        review: pipeline/manual-review/97000253-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
+        scores:
+          massingRoof: 3
+          openingsBays: 3.5
+          features: 3.5
+          materials: 3.5
+          footprintFit: 3
+        gaps: *id001
+      provenance:
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
+          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
+          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
+          generator, no photo textures'
+        phase1: conflation/tierc-t3/phase1.json
+        overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/97000253-render1.png
+        - pipeline/manual-review/97000253-render2.png
+        - pipeline/manual-review/97000253-render3.png
+overtureLatest: 2026-12-16.0
+pipelineChurnTierCT3West:
+  date: '2026-12-28'
+  refs:
+  - '97000253'
+  expansionM: 1000
+  crs: WGS84; metric EPSG:32612
+  phase1: conflation/tierc-t3/phase1.json
+  phase1b: conflation/tierc-t3/phase1b.json
