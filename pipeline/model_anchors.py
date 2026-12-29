@@ -199,7 +199,7 @@ def main():
     print("Civic Center anchor:", civic)
     if not check:
         out = {"schema": "model-anchors/v1",
-               "note": "Sculpt-origin anchor per GERS; verified anchors override county-index web lon/lat in manifest + GeoParquet. Unverified = bounds do not match footprint, keep index anchor, review manually.",
+               "note": "Sculpt-origin anchor per GERS; verified anchors override county-index web lon/lat in GeoParquet. Unverified = bounds do not match footprint, keep index anchor, review manually.",
                "stats": stats, "anchors": anchors}
         with open(OUT, "w") as f:
             json.dump(out, f, separators=(",", ":"))

@@ -20,16 +20,14 @@ is labeled, never smoothed over.
 | Florida | 997 | 0 | 0 | 997 | 0 |
 
 Counts are summed from the `counts:` headers of
-`models/<state>/<county>/index.yaml` and cross-checked against
-`models/<state>/manifest-web.json`. They change whenever a churn batch
+`models/<state>/<county>/index.yaml`. They change whenever a churn batch
 pushes; the county indexes, not this table, are authoritative.
 
 - **Lewis and Clark County, Montana is done** for matched buildings:
   55 entries, 49 finished, 6 held, 0 queued. The held six need
   rematch/footprint work, not sculpting. Five unmatched structures
   (bridges) are out of building scope.
-- **Held** = model exists but is excluded from the manifest and the
-  published parquet, with a machine-readable `heldReason` (wrong/merged/
+- **Held** = model exists but is excluded from the published parquet, with a machine-readable `heldReason` (wrong/merged/
   oversize footprint, demolished, complex unidentifiable, …). Held work is
   rematch/footprint-splitting, not re-sculpting.
 - **Florida is not commissioned** for manual models: 997 queued,
@@ -41,7 +39,6 @@ pushes; the county indexes, not this table, are authoritative.
 ```
 models/<state>/<county_slug>/index.yaml          # source of truth (see models/INDEX_SCHEMA.md)
 models/<state>/<county_slug>/models-by-gers/<GERS_ID>.gltf   # only copy of each model
-models/<state>/manifest-web.json                 # generated, publishable only
 models/model-anchors.json                        # verified sculpt-origin anchors
 models/nrhp_buildings.parquet                    # generated locally; published copy is on S3
 site/                                            # Vite + TypeScript map
@@ -55,9 +52,10 @@ for that county — finished, held, queued, and unmatched records — with
 match evidence, candidates, provenance, materials links, status, bytes,
 and sha256 per entry.
 
-`manifest-web.json` is a generated slim index (publishable refs, model
-path, height, lon/lat) for catalog/search/fallback. It is derived, never
-hand-edited, and no longer how the map loads models.
+There is **no web manifest** (removed 2026-12-28, no backwards
+compatibility, no fallbacks): the published GeoParquet is the only
+catalog — dots, search, extrusion exclusion, and model blobs all come
+from it. Pipeline/churn agents must not regenerate `manifest-web.json`.
 
 ## County pipeline (unit of work is always a county)
 
@@ -96,8 +94,8 @@ the judge loop.
 **Anchors.** Sculpt origin is the footprint ring vertex-mean; the index
 `web` lon/lat must be that origin, **never** the NRHP locator point
 (Civic Center was 57.7 m off that way). `pipeline/model_anchors.py`
-backfills/audits `models/model-anchors.json` (bounds-validated); manifest
-and parquet consumers override with verified anchors. Unverified anchors
+backfills/audits `models/model-anchors.json` (bounds-validated);
+parquet consumers override with verified anchors. Unverified anchors
 (complex/merged/reassigned) keep the index position and stay flagged.
 
 ## Publishing: GeoParquet on S3
@@ -143,8 +141,9 @@ at initialization, caches row-group bbox statistics, then intelligently
 range-requests only the intersecting row groups/columns per viewport,
 with in-flight dedup and row-group/model caching. Blobs are parsed
 directly with `GLTFLoader.parse` (binary blobs must stay binary —
-hyparquet `utf8: false`). The manifest remains catalog/search/fallback
-only. Set `VITE_PARQUET_URL` at build time to point at another endpoint.
+hyparquet `utf8: false`). Catalog/dots/search/extrusion exclusion come
+from the same client's `queryCatalog()` (catalog columns only, no
+blobs). Set `VITE_PARQUET_URL` at build time to point at another endpoint.
 
 ## Workflows: Pages vs S3
 
@@ -152,8 +151,8 @@ Active workflows live in `.github/workflows/` (owner-landed; the Muse
 GitHub App has no Workflows permission, so prepared copies in
 `pipeline/workflows/` are templates, not active):
 
-- **Parquet → S3** runs on pushes to `main` touching `models/**` (plus
-  builder paths / manual dispatch on `main`): builds the manual-only
+- **Parquet → S3** runs **on demand** (manual dispatch on `main`;
+  owner is removing the per-push trigger): builds the manual-only
   parquet and publishes it to `yetigeolabs-nrhp-usw2` via GitHub OIDC
   (`arn:aws:iam::812718984223:role/NRHPGithubPublish`, hardcoded — the
   role ARN is not a secret; the OIDC trust on this repo's `main` branch
@@ -163,7 +162,7 @@ GitHub App has no Workflows permission, so prepared copies in
   GitHub Actions (Pages source must be set to GitHub Actions). Pages
   serves the page; S3 serves the data. An older Pages workflow that
   copied `models/montana/by-gers/` is obsolete since the county refactor
-  and must not be revived — it served a stale 650-model manifest.
+  and must not be revived — it served a stale 650-model catalog.
 - A site/models sync to the S3 bucket root also exists from the publish
   PR; the parquet keys at bucket root must not be deleted by any
   `--delete` sync.
@@ -181,9 +180,8 @@ npm run dev
 npm run typecheck && npm run build
 npm run test:protocol
 
-# County indexes: validate / regenerate manifests
+# County indexes: validate (no manifest generation exists)
 python3 pipeline/county_index.py validate
-python3 pipeline/county_index.py manifest
 
 # Anchors audit/backfill
 python3 pipeline/model_anchors.py
@@ -196,8 +194,9 @@ python3 pipeline/publish_s3.py            # dry-run; --execute uploads with AWS 
 Pipeline work itself is agent-run per `pipeline/SKILL-DRAFT.md` and
 `pipeline/MODEL_PIPELINE.md`: pick a county, run Phase 1 into its
 `index.yaml`, then churn the Phase 2 queue in index order, pushing small
-batches (models first, index/manifest last; each `models/**` push
-triggers the parquet rebuild + S3 publish). No OSM edits without explicit
+batches (models first, county index last). Parquet rebuild + S3
+publish is **on demand** (manual dispatch), not per push — churn pushes
+must not assume or trigger a rebuild. No OSM edits without explicit
 owner say-so; validated OSM change records are prepared, not applied.
 
 ## Invariants

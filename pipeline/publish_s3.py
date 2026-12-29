@@ -13,7 +13,7 @@ Uploads:
   <prefix>/latest.parquet                 copy, Cache-Control public,max-age=300
   <prefix>/latest.json                    {version,url,sha256,bytes,publishedAt} max-age=300
 Then verifies Range GET (206) + parquet footer read from public URL,
-and writes models/parquet-release.json (url/version/sha256) for index/manifest header.
+and writes models/parquet-release.json (url/version/sha256) for the release record.
 """
 import argparse, datetime, hashlib, json, os, pathlib, shutil, subprocess, sys, urllib.request
 
@@ -92,7 +92,7 @@ def main():
         print("Footer full read skipped (pyarrow/fsspec):", e)
     out = ROOT / "models" / "parquet-release.json"
     out.write_text(json.dumps(meta, indent=2) + "\n")
-    print("Wrote", out, "- commit this so index/manifest header records release.")
+    print("Wrote", out, "- commit this so the release is recorded.")
 
 if __name__ == "__main__":
     main()

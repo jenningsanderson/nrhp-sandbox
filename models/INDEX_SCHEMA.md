@@ -35,7 +35,7 @@ models:            # keyed by GERS ID
     modelPath: models/oregon/marion/models-by-gers/<GERS_ID>.gltf|null
     bytes: int|null
     sha256: hex|null
-    web: [...]               # slim manifest entries (publishable refs)
+    web: [...]               # legacy per-ref web metadata (lon/lat/name); not a catalog
     metadata: {...}          # full original packet metadata, verbatim:
                              # nrhp, model, provenance/materials, match
                              # evidence, synthesis, review, gaps
@@ -44,9 +44,9 @@ models:            # keyed by GERS ID
 ## Status semantics (pipeline: finished vs not)
 
 - `finished` — manual model exists, independently reviewed, publishable.
-  In `manifest-web.json` (generated, never hand-edited).
+  Published in the GeoParquet (the only catalog).
 - `held` — model file exists but must NOT publish as sited (wrong/merged/
-  oversize footprint). `heldReason` required. Excluded from manifest.
+  oversize footprint). `heldReason` required. Excluded from publication.
 - `queued` — matched, no manual model yet (`modelFile: null`).
   Florida is currently all queued. Next pipeline work reads every
   `models/*/*/index.yaml`, takes `status != finished`, and queues by
@@ -61,6 +61,5 @@ at entry level win over `metadata.held`.
 
 ```
 python3 pipeline/county_index.py validate   # YAML, files, hashes, counts
-python3 pipeline/county_index.py manifest   # regenerate manifest-web.json
-python3 pipeline/county_index.py refactor   # legacy by-gers -> county tree
+# No web manifest exists or is generated: GeoParquet is the only catalog.
 ```

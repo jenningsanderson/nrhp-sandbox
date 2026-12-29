@@ -108,6 +108,17 @@ export class GeoParquetClient {
     return p.then(rows => ({ rows, fetched: true }));
   }
 
+  /** Whole catalog: every row group, catalog columns only (no blobs).
+   *  This is the map's only catalog source -- dots, search and extrusion
+   *  exclusion all derive from it. Footer still read once; row groups
+   *  cached and reused by viewport queries. */
+  async queryCatalog(): Promise<NrhpRow[]> {
+    const metadata = await this.init();
+    const parts = await Promise.all(metadata.row_groups.map((_, gi) =>
+      this.fetchRowGroup(gi, CATALOG_COLUMNS).then(r => r.rows)));
+    return parts.flat().filter(r => r.publishable !== false);
+  }
+
   async queryViewport(viewport: Bbox, { withModels = true, limit = 0, center }: { withModels?: boolean; limit?: number; center?: { lon: number; lat: number } } = {}):
       Promise<{ rows: NrhpRow[]; stats: QueryStats }> {
     const metadata = await this.init();

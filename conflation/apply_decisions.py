@@ -10,10 +10,9 @@ Effects (idempotent; --dry-run to preview):
   - appends/merges decisions into conflation/match-decisions.json (canonical log,
     latest decision per nrhp_ref wins)
   - for accepts: creates a queued entry in models/montana/<county>/index.yaml (see models/INDEX_SCHEMA.md)
-    (bestModel: none, manualNeeded: true) if absent, and adds/updates a
-    manifest-web.json entry flagged matchSource=manual-review, manual=false
-    so the sculpt queue can pick it up
-  - for rejects of questionable matches: flags manifest entry reviewRejected
+    (bestModel: none, manualNeeded: true) if absent; the county index
+    queued entry is the sculpt queue (no web manifest exists)
+  - for rejects of questionable matches: recorded in the decision log
   - prints summary incl. manual sculpt queue (accepted, no manual model yet)
 
 Usage: python3 conflation/apply_decisions.py decisions-export.json [--dry-run]
@@ -44,9 +43,6 @@ def main():
     log["decisions"] = sorted(by_ref.values(), key=lambda d: d["nrhp_ref"])
     log["updated"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
 
-    mw_path = ROOT/"models/montana/manifest-web.json"
-    mw = load(mw_path, {"models":[]}); models = mw.get("models", mw)
-    by_ref_m = {m.get("ref") or m.get("nrhpRef"): m for m in models}
     sculpt, created, rejected = [], [], []
     for d in log["decisions"]:
         ref, item = d["nrhp_ref"], queue.get(d["nrhp_ref"], {})
@@ -79,22 +75,11 @@ def main():
                                           "nrhpAsset": item.get("nrhpUrl")}}}
                     idx_path.parent.mkdir(parents=True, exist_ok=True)
                     yaml.safe_dump(index, open(idx_path,"w"), sort_keys=False, allow_unicode=True)
-            if ref not in by_ref_m:
-                entry = {"ref": ref, "name": item.get("name"), "city": item.get("city"),
-                         "lon": item.get("lon"), "lat": item.get("lat"), "gersId": gers,
-                         "manual": False, "manualNeeded": True, "matchSource": "manual-review",
-                         "modelPath": None}
-                models.append(entry); by_ref_m[ref] = entry
-            if not by_ref_m[ref].get("manual"):
-                sculpt.append(ref)
+            sculpt.append(ref)
         elif d["decision"] == "reject":
             rejected.append(ref)
-            if ref in by_ref_m:
-                by_ref_m[ref]["reviewRejected"] = True
     if not args.dry_run:
         json.dump(log, open(log_path,"w"), indent=1)
-        if isinstance(mw, dict): mw["models"] = models
-        json.dump(mw, open(mw_path,"w"))
     print(json.dumps({"decisions":len(log["decisions"]),
         "accepts":sum(1 for d in log["decisions"] if d["decision"]=="accept"),
         "rejects":len(rejected),"countyIndexEntriesCreated":created,

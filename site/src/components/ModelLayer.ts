@@ -3,7 +3,7 @@
 import maplibregl from 'maplibre-gl';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import type { ManifestModel } from '../types';
+import type { NrhpModel } from '../types';
 import type { GeoParquetClient, NrhpRow } from '../geoparquet/client';
 import { modelsFromRows } from '../geoparquet/catalog.ts';
 
@@ -14,22 +14,22 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
   rows = new Map<string, NrhpRow>();          // gers -> parquet row (blob)
   parquetOk: boolean | null = null;
   lastStats: unknown = null;
-  models: ManifestModel[] = [];
+  models: NrhpModel[] = [];
   private lastViewport: string | null = null;
   private requestId = 0;
   private wantedRefs = new Set<string>();
-  private loaded = new Map<string, { scene: THREE.Group; model: ManifestModel; lastUsed: number }>();
-  private loading = new Set<string>(); private queue: ManifestModel[] = [];
+  private loaded = new Map<string, { scene: THREE.Group; model: NrhpModel; lastUsed: number }>();
+  private loading = new Set<string>(); private queue: NrhpModel[] = [];
   private active = 0; private loader = new GLTFLoader();
   private renderer?: THREE.WebGLRenderer; private scene?: THREE.Scene;
   private camera = new THREE.Camera();
   private map: maplibregl.Map;
   private client: GeoParquetClient;
   private onStatus: (s: string) => void;
-  private onModels: (models: ManifestModel[], loadedGers: string[]) => void;
+  private onModels: (models: NrhpModel[], loadedGers: string[]) => void;
   constructor(map: maplibregl.Map, client: GeoParquetClient,
               onStatus: (s: string) => void,
-              onModels: (models: ManifestModel[], loadedGers: string[]) => void) {
+              onModels: (models: NrhpModel[], loadedGers: string[]) => void) {
     this.map = map; this.client = client; this.onStatus = onStatus; this.onModels = onModels;
   }
 
@@ -66,7 +66,7 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
     }
   }
   private place(obj: THREE.Group) {
-    const m = obj.userData.model as ManifestModel;
+    const m = obj.userData.model as NrhpModel;
     obj.userData.altitude = this.map.queryTerrainElevation([m.lon, m.lat]);
   }
   private unload(ref: string) {

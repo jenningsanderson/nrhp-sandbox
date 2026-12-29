@@ -38,10 +38,10 @@ For each entry with model.status == queued, in index order:
    form/features from nomination+photos, complex = matched building only.
    Render from photo viewpoint, compare, iterate >=2. Renders + REVIEW.md saved (not in repo bundle).
 9. Independent review: separate agent re-reads/views, fixes largest discrepancy, render3,
-   or demotes: model.status=held, heldReason, excluded from manifest.
+   or demotes: model.status=held, heldReason, excluded from publication.
 10. Publish entry: model file models/<state>/<county>/models-by-gers/<GERS>.gltf (only copy),
     index updated status=finished, bytes/sha256/iterations/reviewer/provenance.
-    Regenerate manifest-web from all county indexes; validate paths/hashes/no duplicates/held absent.
+    Validate paths/hashes/no duplicates/held absent. STOP manifest regen: no web manifest; GeoParquet is the only catalog (churn/Washington agents: do not regenerate manifest-web).
 11. Bundle zip (index+models+scripts+reviews text, no images) for Jennings commit/push.
     County complete when queue empty: report finished/held/unmatched counts.
 
@@ -73,5 +73,5 @@ Sculpt origin = footprint ring vertex-mean (all builders). County-index web
 lon/lat must be that origin, NEVER the NRHP locator point (Civic Center was
 57.7 m off; Wold Barn index lon had a digit error, 467 km). Record anchor at
 sculpt time; pipeline/model_anchors.py backfills/audits models/model-anchors.json
-(bounds-validated), manifest + GeoParquet consumers override with verified anchors.
+(bounds-validated); GeoParquet consumers override with verified anchors.
 Unverified (bounds mismatch: complex/merged/reassigned) keep index anchor, flagged.

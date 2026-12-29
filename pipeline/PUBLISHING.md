@@ -58,7 +58,7 @@ hyparquet + hyparquet-compressors:
    at lon/lat.
 The map fetches models for the viewport at zoom 13.5 or closer (lean
 columns only: provenance/match stay in the file, not fetched per
-viewport; limit/centre fetch as above), with no manifest or whole-file
+viewport; limit/centre fetch as above), with no whole-file
 catalog. The S3 endpoint must support public range
 requests and CORS.
 

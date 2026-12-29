@@ -26,7 +26,9 @@ information, with provenance captured per building in
                 walls, material palette, roof form, stories->window rows,
                 feature cues (porch/tower/dome) when evidenced
 5. publish    — county index.yaml entry (status finished) + generated
-                manifest-web.json; push models first, manifest last, batched
+                model file; push models first, county index last, batched.
+                No web manifest: GeoParquet is the only catalog; do not
+                regenerate manifest-web (churn/Washington agents included).
 
 ## Provenance record (county index.yaml `metadata:`)
 nrhp record, gersId, match {score, runnerUp, evidence, confidence,
