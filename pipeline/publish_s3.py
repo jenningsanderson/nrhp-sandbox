@@ -4,8 +4,9 @@
 Config via environment (no credentials in files/chat):
   NRHP_S3_BUCKET   default yetigeolabs-nrhp-usw2 (Jennings bucket, us-west-2)
   NRHP_S3_PREFIX   default "" (bucket root)
-  NRHP_PUBLIC_BASE optional CDN/base URL, e.g. https://d123.cloudfront.net
-                   default https://<bucket>.s3.<region>.amazonaws.com
+  NRHP_PUBLIC_BASE base URL the files are served from
+                   default https://nrhp.yetigeolabs.com (CloudFront) for the default
+                   bucket, else https://<bucket>.s3.<region>.amazonaws.com
   AWS_PROFILE      your profile; AWS_REGION / AWS_DEFAULT_REGION default us-west-2
 Uses boto3 if installed, else aws CLI.
 Uploads:
@@ -35,7 +36,9 @@ def main():
     bucket = os.environ.get("NRHP_S3_BUCKET", "yetigeolabs-nrhp-usw2")
     prefix = os.environ.get("NRHP_S3_PREFIX", "").strip("/")
     region = os.environ.get("AWS_REGION") or os.environ.get("AWS_DEFAULT_REGION") or "us-west-2"
-    base = (os.environ.get("NRHP_PUBLIC_BASE") or f"https://{bucket}.s3.{region}.amazonaws.com").rstrip("/")
+    default_base = ("https://nrhp.yetigeolabs.com" if bucket == "yetigeolabs-nrhp-usw2"
+                    else f"https://{bucket}.s3.{region}.amazonaws.com")
+    base = (os.environ.get("NRHP_PUBLIC_BASE") or default_base).rstrip("/")
     p = pathlib.Path(args.parquet)
     digest, size = sha256(p), p.stat().st_size
     version = f"v{datetime.date.today().isoformat()}-{digest[:8]}"

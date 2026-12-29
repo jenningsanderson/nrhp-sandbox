@@ -5,7 +5,7 @@
   `models/<state>/<county>/models-by-gers/<GERS_ID>.gltf` (only copy in git).
 - Distribution artifact (generated, never hand-edited):
   `models/nrhp_buildings.parquet` — GeoParquet 1.1.0, with model blobs.
-  The map reads model blobs directly from the S3 parquet.
+  The map reads model blobs directly from the published parquet.
 
 ## Schema
 gers_id, nrhp_refs[], name, state, county, city, address,
@@ -59,7 +59,7 @@ hyparquet + hyparquet-compressors:
 The map fetches models for the viewport at zoom 13.5 or closer (lean
 columns only: provenance/match stay in the file, not fetched per
 viewport; limit/centre fetch as above), with no whole-file
-catalog. The S3 endpoint must support public range
+catalog. The endpoint must support public range
 requests and CORS.
 
 ## Build / validate
@@ -86,7 +86,7 @@ The site workflow builds and deploys `site/dist` to GitHub Pages on site
 changes to `main` or manual dispatch on `main`. Set the repository's Pages
 source to **GitHub Actions** and allow deployments to the `github-pages`
 environment. The default data URL is:
-https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet
+https://nrhp.yetigeolabs.com/latest.parquet
 Set `VITE_PARQUET_URL` at build time to use a different endpoint.
 
 For browsers to read the file, the S3 objects must be publicly readable and

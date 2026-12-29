@@ -121,10 +121,10 @@ queued, and unmatched rows are excluded from publication
 - Published to S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, bucket
   root): versioned `v<date>-<sha8>.parquet`, `latest.parquet`, and
   `latest.json`. Public endpoint:
-  `https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet`
+  `https://nrhp.yetigeolabs.com/latest.parquet`
   (range requests + CORS verified). The older `yetigeolabs-usw2/nrhp/`
   prefix is a different, private project — do not publish there.
-  CloudFront (`nrhp.yetigeolabs.com`) is planned, not yet the public path.
+  CloudFront serves it; don't link to the bucket's S3 address, which will be made private.
 
 ## Map site
 
