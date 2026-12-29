@@ -23,7 +23,7 @@ Ship everything with quality noted; iterate up to 10 rounds while improving.
 | [79001401](79001401/README.md) | Masonic Temple | Lewistown | `721f9c32-68b6-4547-89a5-58550d520f43` | finished | unjudged-legacy | — |
 | [80002411](80002411/README.md) | Lewistown Carnegie Library | Lewistown | `7ea82ebb-dd74-425b-b110-0d0f77b98960` | finished | unjudged-legacy | — |
 | [80002412](80002412/README.md) | Culver Studio | Lewistown | `f6576a7b-257d-48bd-be4e-52b044282e6a` | finished | unjudged-legacy (independent review recorded, no verdict) | — |
-| [80002413](80002413/README.md) | Fergus County Improvement Corporation Dormitory | Lewistown | `a4ea1073-686d-4906-b410-3c8d479a5623` | finished | unjudged-legacy | — |
+| [80002413](80002413/README.md) | Fergus County Improvement Corporation Dormitory | Lewistown | `cd920c2e-240e-4eb5-a554-ae4440ce8e0f` | finished | unjudged-legacy | — |
 | [82003163](82003163/README.md) | St. Leo's Catholic Church | Lewistown | `8f65c471-81cf-40a0-84f1-2bfd46f395dd` | finished | unjudged-legacy | — |
 | [85001408](85001408/README.md) | Huntoon Residence | Lewistown | `0caf3567-4805-4f16-8cf2-984ee44a0949` | finished | unjudged-legacy | — |
 | [85001409](85001409/README.md) | Fergus County High School | Lewistown | `2199c384-9af2-4eea-8226-d04ffadd5f39` | finished | unjudged-legacy | — |

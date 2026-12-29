@@ -106,5 +106,5 @@ def main():
     cli_main(SPEC, build, Path(__file__).parent, wall_color_from_stage=6,
              extras_factory=lambda stage: {"held":HELD,"stage":stage,"sculptOriginLocal":[0,0],"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"phiDeg":PHI_DEG,"overtureBuildingId":GERS,"overtureRelease":"2026-12-16.0","footprint":"8.27x18.13m 150m2 Microsoft ML 8275edac (west); east OSM d427549c w1083238379 rejected as empty lot","stage7":"identity resolved WEST: satellite white roof inside west polygon, east rectangle empty dirt to Center St; NAD 2235 Gilman Main St point (-112.360306,47.513790) inside west; Waymarking GPS (-112.360300,47.513917) at west north edge; nomination corner Main+Center, primary N+E party S+W; re-anchored west centroid, held pending judge","heightNote":NOTE,"inference":"manual bespoke sculpt; no photo textures",
         "method":"manual bespoke sculpt.py (tranche E rebuild); manual_lib primitives; no generic generator, no photo textures"},
-             held=HELD, set_bm_root=True)
+             held=HELD, set_bm_root=True, final_stage=6)
 if __name__=="__main__": main()

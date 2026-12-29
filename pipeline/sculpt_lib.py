@@ -691,20 +691,21 @@ def write_model(spec, geometry, out_dir, slug, stage=None,
             res = {**res, "bytes": p.stat().st_size}
     return res
 
-def cli_main(spec, build, here, choices=None, description=None,
+def cli_main(spec, build, here, final_stage, choices=None, description=None,
              texture_from_stage=None, wall_color_from_stage=None,
              wall_color=None, extras_factory=None, held=None,
              set_bm_root=False, catch_value_error=False, compact=True):
-    """--stage/--out driver. build(stage) returns a Builder or an object
+    """--stage/--out driver; builds final_stage unless told otherwise. Raise
+    final_stage when a round adds a stage: the parquet build ships it. build(stage) returns a Builder or an object
     with .B (sculptor); geometry is taken from .g / .B.g respectively."""
     ap = argparse.ArgumentParser(description=description)
     if choices:
-        ap.add_argument("--stage", type=int, choices=choices, default=3,
+        ap.add_argument("--stage", type=int, choices=choices, default=final_stage,
                         help="1=massing/roof, 2=+openings/features/materials, "
                              "3=+sculptor refinement, 4=+independent judge fix"
                              + (", 5=+sculptor round-5 fix" if 5 in choices else ""))
     else:
-        ap.add_argument("--stage", type=int, default=3)
+        ap.add_argument("--stage", type=int, default=final_stage)
     ap.add_argument("--out", default=str(Path(here) / "candidate.gltf"))
     a = ap.parse_args(); out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
     built = build(a.stage)

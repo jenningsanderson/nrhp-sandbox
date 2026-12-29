@@ -37,7 +37,7 @@ kind of model and no procedural generator. `pipeline/sculpt_lib.py` holds
 reusable primitives only (frames, walls/caps/roofs/openings, materials,
 writers, stage drivers); it chooses no massing, heights, bays, roof form,
 or features. Each `sculpt.py` is the individual specification — evidence,
-dimensions, stage `build()` functions, custom features — calling
+dimensions, one `build()`, custom features — calling
 components with explicit values. Do not copy helper classes into scripts;
 do not add generator logic to `sculpt_lib`.
 
@@ -74,15 +74,48 @@ do not add generator logic to `sculpt_lib`.
    Section 7, view the photos. Cache is shared by sculptor and judge.
 7. Write the building's own `sculpt.py`, rooted in the Overture footprint
    (plan/orientation/scale), form/features from nomination + photos;
-   complexes model the matched building only and flag the rest. The final
-   `sculpt.py` builds the final model; it is updated each round and stage
-   is a parameter, so earlier stages reproduce earlier models:
-   1 footprint lock + massing, 2 identity (openings/features),
-   3 materials + refinement (candidate judged), 4 judge gate,
-   5+ fix rounds.
+   complexes model the matched building only and flag the rest. Work in
+   this order: 1 footprint lock + massing, 2 identity (openings/features),
+   3 materials + refinement (candidate judged), 4 judge gate, 5+ fix
+   rounds. These are steps in the work, not branches in the code: each
+   round edits the model in place, and git history keeps earlier versions.
+   See "The committed sculpt.py" below.
 8. Render from the photo viewpoint, compare, iterate. Most of the time
    budget goes to sculpting and the judge loop — take your time, quality
    over count.
+
+### The committed sculpt.py
+
+`build-state-parquet` runs `sculpt.py` with no arguments and ships what it
+writes. So the committed script must be a clean, standalone description of
+the best model so far:
+
+- **No arguments needed.** `python sculpt.py` writes the best model to
+  `candidate.gltf` beside the script and exits 0.
+- **Only the final model.** No stage parameter, no `stage >= N` blocks, no
+  superseded geometry or unused code. Fold each accepted fix into `build()`;
+  if a round makes the model worse, take it back out.
+- **Only inputs in the repo, or ones it can refill.** Load footprints
+  through the shared helpers, which refill `.cache-nrhp-match/` (for a new
+  state, add it to `CACHES` in `pipeline/footprints.py`). No absolute or
+  home-directory paths, no other checkouts, no running another building's
+  script. Python packages must be in `pyproject.toml`.
+- **The index's building.** The script's GERS ID and footprint match
+  `index.yaml`. If sculpting shows the match is wrong, fix the index in the
+  same change; don't just note it in the script.
+- **No previews.** Render for review with `pipeline/render_gltf_png.py`,
+  separately from the script.
+
+Check before committing, from the building's folder. It must succeed and
+write a new `candidate.gltf` that is the model the judge last scored:
+
+```bash
+rm -f candidate.gltf && uv run python sculpt.py && ls -l candidate.gltf
+```
+
+Older scripts still take a stage. Until they are next edited, `final_stage`
+in their `cli_main(...)` call must name the latest one; when a new round
+touches one, clean it up to the rules above.
 
 ## Judge loop — ship everything, note quality, keep improving
 
@@ -101,8 +134,8 @@ do not add generator logic to `sculpt_lib`.
     no-model / truly impossible (demolished, no footprint after rematch
     search in latest Overture, wrong identity) has nothing to ship, with
     the evidence recorded in the index.
-11. **Regression + detail pass** on later rounds: compare stage N vs
-    N−1 — complexity added without evidence is a defect (regular square
+11. **Regression + detail pass** on later rounds: compare each round
+    with the previous committed version — complexity added without evidence is a defect (regular square
     windows becoming irregular overlapping shapes is a regression even if
     a mean score rises). Check window/opening regularity and bay rhythm,
     and verify silhouette details against the NPS description and images
@@ -124,7 +157,7 @@ anchors (complex/merged/reassigned) stay flagged.
   relatively. View with a local HTTP server or S3/Pages hosting; zip to
   share. No embedded/duplicated variant.
 - `uv run build-state-parquet <state>` — crawls
-  `models/<state>/<county>/<NRHP_REF>/sculpt.py`, runs each final stage,
+  `models/<state>/<county>/<NRHP_REF>/sculpt.py`, runs each with no arguments,
   captures output directly into `<state>.parquet`: GeoParquet 1.1.0,
   3D envelope geometry + bbox covering, GLB blob, Hilbert-sorted,
   32-row groups, ZSTD-19, quality/provenance columns. Ships every model;

@@ -94,5 +94,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, compact=False, catch_value_error=True)
+             wall_color=WALL4, compact=False, catch_value_error=True, final_stage=4)
 if __name__=="__main__": main()

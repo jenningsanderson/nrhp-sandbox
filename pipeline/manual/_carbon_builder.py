@@ -224,6 +224,8 @@ class B:
         return {"bytes":path.stat().st_size,"triangles":total}
 
 def render(path,out,az=35):
+    import os
+    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
     data=json.loads(Path(path).read_text()); buf=base64.b64decode(data["buffers"][0]["uri"].split(",",1)[1])
     tris=[]
     for prim in data["meshes"][0]["primitives"]:

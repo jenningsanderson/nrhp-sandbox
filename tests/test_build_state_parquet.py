@@ -1,4 +1,4 @@
-import hashlib, json, sys, tempfile, unittest
+import contextlib, hashlib, io, json, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
@@ -34,10 +34,11 @@ class BuildStateParquet(unittest.TestCase):
         (self.county / "index.yaml").write_text(yaml.safe_dump({"models": dict(buildings)}))
         out = self.root / "oregon.parquet"
         with mock.patch.object(sys, "argv", ["x", str(self.root / "models/oregon"), "--out", str(out)]), \
-                mock.patch("builtins.print") as printed:
+                contextlib.redirect_stdout(io.StringIO()) as out_text, contextlib.redirect_stderr(io.StringIO()) as err:
             build_state_parquet.main()
+        self.status = err.getvalue()
         rows = {r["nrhp_ref"]: r for r in pq.read_table(out).to_pylist()}
-        return rows, json.loads(printed.call_args[0][0])["skipped"]
+        return rows, json.loads(out_text.getvalue())["skipped"]
 
     def test_finds_every_output_location(self):
         rows, skipped = self.build(self.building("1", "lane/1/candidate.gltf"),
@@ -55,6 +56,8 @@ class BuildStateParquet(unittest.TestCase):
         rows, skipped = self.build(b, gone)
         self.assertNotIn(b"stale", rows["1"]["model_blob"])
         self.assertEqual(skipped, ["2:sculpt-failed"])
+        self.assertIn("skipped lane/2 2: ran, but wrote no model", self.status)
+        self.assertIn("[2/2] lane: 1 built", self.status)
 
     def test_has_the_columns_the_map_reads(self):
         rows, _ = self.build(self.building("1", "by-gers/g1/model.gltf", refs=["9", "1"]))

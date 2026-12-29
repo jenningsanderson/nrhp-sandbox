@@ -284,5 +284,5 @@ def main():
                      photo_credit='NRHP nomination Photos PDF') if "--stage" in sys.argv and "8" in sys.argv else SPEC
     cli_main(spec, build, HERE, choices=[1,2,3,4,5,6,7,8], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, compact=False, catch_value_error=True)
+             wall_color=WALL4, compact=False, catch_value_error=True, final_stage=8)
 if __name__=="__main__": main()

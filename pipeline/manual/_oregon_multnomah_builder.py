@@ -305,6 +305,8 @@ def dormer_rect(b,cx,cy,yaw,face,offset,eave,w=1.4,dist=3.4):
 
 
 def render(path,out,az=35):
+    import os
+    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
     data=json.loads(Path(path).read_text()); buf=base64.b64decode(data["buffers"][0]["uri"].split(",",1)[1])
     tris=[]
     for prim in data["meshes"][0]["primitives"]:
