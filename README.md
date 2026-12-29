@@ -109,10 +109,10 @@ on 429 (cache shared by sculptor and judge); read Section 7 and view the
 photos; write the building's own
 `models/<state>/<county_slug>/<NRHP_REF>/sculpt.py`, rooted in the
 Overture footprint (plan/orientation/scale) with form and features from
-nomination + photos; complexes model the matched building only. The final
-`sculpt.py` is the script that builds the final model — it is updated at
-each stage, and earlier stages reproduce earlier models from the same
-script (stage is a parameter). Render from the photo viewpoint, compare,
+nomination + photos; complexes model the matched building only. The
+committed `sculpt.py` is a clean, standalone script: run with no arguments
+it builds the best model so far, and nothing else (rules in `SKILL.md`).
+Older scripts still take a stage and default to their latest. Render from the photo viewpoint, compare,
 iterate.
 
 **Judge loop.** A separate, very critical judge (never the sculptor;
@@ -123,8 +123,8 @@ footprint fit ≥ 3) means a specific fix, re-render, re-judge — **iterate
 up to 10 rounds as long as the model keeps improving**, and ship the
 model with its honest quality noted either way.
 
-**Regression + detail pass.** Later rounds must check stage N against
-stage N−1: complexity added without evidence is a defect (regular square
+**Regression + detail pass.** Later rounds must check each version
+against the previous one: complexity added without evidence is a defect (regular square
 windows becoming irregular overlapping shapes is a regression, even if a
 mean score rises). Window/opening regularity and bay rhythm are checked,
 and silhouette details are verified against the NPS description and
