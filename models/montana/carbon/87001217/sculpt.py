@@ -156,3 +156,10 @@ finish(b,eave,9.3,
  ["Footprint slice (see mismatch) - held unchanged; building size inferred from 50x100ft dance floor + walls; interior stage/floor not modelled; main-door gable end vs south stage/exits orientation inferred from single photo"],
  "Footprint 20.8x4.6m/96m2 narrow slice vs hall with 50x100ft dance floor (~16x31m): clearly fragment/wrong. Model at evidence scale N-S rooted; held pending rematch.",
  held="Tier B sculpt: footprint 96m2 slice vs 50x100ft dance-floor hall; fragment, held pending rematch.")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -16,6 +16,7 @@ def finish(b,eave,total,evidence,gaps,mismatch=None,held=False,held_reason=None,
  rec=record(REF); gers=rec["match"]["gers"]
  out=ROOT/"models/montana/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)
  res=b.write(out/"model.gltf")
+ Path(__file__).with_name("candidate.gltf").write_bytes((out/"model.gltf").read_bytes())  # own model for county_package legacy lookup
  meta={"gersId":gers,"held":held,"heldReason":held_reason,
  "nrhp":{"ref":REF,"name":rec["name"],"city":rec["city"],"county":rec["county"],"address":rec.get("address"),"contributingBuildings":rec.get("contributingBuildings")},
  "match":rec["match"],

@@ -25,3 +25,11 @@ b.porch(0,width_frac=0.95,h=2.45,depth=2.6)  # full front porch
 panels(b,0,3,1.0,2.1,w=0.8,door_at=1); panels(b,3,2,1.0,2.1,w=0.8); panels(b,2,1,1.0,2.1,w=0.8)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=130)
+
+# --- county-package candidate (2026-12-29 redo, 86003692 Lower Logging Lake Snowshoe Cabin and Boathouse): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/d2339c96-6ef7-466b-9940-232065a899a0.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/d2339c96-6ef7-466b-9940-232065a899a0.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

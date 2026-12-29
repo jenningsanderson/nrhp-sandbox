@@ -125,3 +125,11 @@ finish(b,3.48,3.62,
   "Photo 1 viewed: dark inset cab, glazed band, wide flat overhang roof, corner anchor cables, stone parapet base on summit"],
  ["Shutter Z-braces simplified to railed shutter panels; shutters modeled closed as in Photo 1","Steps placement inferred (text: steps to lookout/vestibule)","Independent review fixed: full glass band replaced by shuttered dark wood cab + small 4-light window, thinner roof, diagonal anchor cables"],
  None)
+
+# --- county-package candidate (2026-12-29 redo, 86003688 Heaven's Peak Fire Lookout): this bespoke
+# script's legacy finish writes models/montana/by-gers/583221d5-78f5-4024-9bf0-72e45c6f2c7a/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/583221d5-78f5-4024-9bf0-72e45c6f2c7a/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

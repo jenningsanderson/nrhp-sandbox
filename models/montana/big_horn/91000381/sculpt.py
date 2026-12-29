@@ -22,3 +22,10 @@ b.box('roof',2,-4.6,2.5,2.85,3.7,1.7)
 b.chimney(-4.5,-2.5,h=5.6)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=300)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf', _Path(__file__).resolve().parent / 'candidate.gltf')

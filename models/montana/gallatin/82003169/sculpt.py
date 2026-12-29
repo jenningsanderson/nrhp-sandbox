@@ -116,3 +116,11 @@ panels(b,0,4,1.0,3.2,w=0.95); panels(b,2,5,4.7,7.0,w=0.9)
 finish(b,8.2,9.5,["Text: red-brick front, 2-story front+1-story gabled auditorium rear, flat front roof, full metal canopy, 3 triple windows in buff semicircular arches, small flat-lintel windows, pressed-metal cornice+raised name panel, buff stringer, retail flanking lobby","Photo front: marquee canopy, arched triple windows, name panel above cornice, storefronts"],
 ["Footprint L-shape interpreted as front block+auditorium strip+SE block; interior trusses not modeled","Lettering not modeled, panel only; palette red/buff brick from text"],
 "L-shaped 468m2 polygon; composed sub-blocks fill envelope, sub-block split inferred")
+
+# --- county-package candidate (2026-12-29 redo, 82003169 Ruby Theatre): this bespoke
+# script's legacy finish writes models/montana/by-gers/2d2447d3-1a3e-441b-b62e-93fe905d99b4/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/2d2447d3-1a3e-441b-b62e-93fe905d99b4/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

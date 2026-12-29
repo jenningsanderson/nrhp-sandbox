@@ -149,3 +149,10 @@ finish(b,4.4,15.8,
  ["Footprint west addition block larger than text ell proportions; composed church east/addition west within L envelope","Exposed rafters/knee braces simplified to eave overhang"],
  "Footprint 23.9x16.5m L-shape consistent with church+rear ell addition",
  materials=["clapboard/weatherboard","asphalt shingle roof","stone foundation"])
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

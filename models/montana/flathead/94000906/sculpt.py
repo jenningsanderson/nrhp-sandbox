@@ -102,3 +102,11 @@ panels(b,1,2,4.0,5.8,w=0.85)                            # rear wing
 b.chimney(-LX*0.30,0,h=9.2)
 finish(b,6.9,9.2,["Text: 2-story brick, flat roof, corbelled cornice, concrete keystones/sills, rear 2-story gabled wing, stucco storefront, pilaster bases, paired upper windows in relieving arches","Photos viewed: brick block, arched upper front pair, plain S wall w/ painted sign, storefront"],
 ["Painted wall sign not reproduced (no textures)","Rear wing gable sits over rear third per text; exact junction inferred"],None)
+
+# --- county-package candidate (2026-12-29 redo, 94000906 O'Neil Lumber Company Office): this bespoke
+# script's legacy finish writes models/montana/by-gers/0287a486-937a-4422-a96f-a59a178b7785/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/0287a486-937a-4422-a96f-a59a178b7785/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

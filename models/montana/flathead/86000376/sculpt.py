@@ -118,3 +118,11 @@ finish(b,2.55,4.6,
   "Photo 1 viewed: log walls, porch posts, low metal gable roof, light chimney at ridge"],
  ["Exact plan dims not in text; standard snowshoe-cabin size from type description","Door position on gable end inferred from type/photo","Independent review fixed: planar gable, panel openings, smaller coursed cinderblock chimney"],
  "Footprint 8.7x7.7m/62m2 vs cabin+porch ~7.9x4.5m: length consistent, width over; composed within footprint envelope")
+
+# --- county-package candidate (2026-12-29 redo, 86000376 Upper Logging Lake Snowshoe Cabin): this bespoke
+# script's legacy finish writes models/montana/by-gers/976c4efb-8db9-4211-bae3-a6f146bb83d6/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/976c4efb-8db9-4211-bae3-a6f146bb83d6/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

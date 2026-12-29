@@ -102,3 +102,11 @@ finish(b, iterations=4, eave=8.6, total=41.1,
                "Mission style tile roofs, and possess exaggerated, square towers"],
        photo_pages=[1, 3, 5, 7],
        review_notes="Independent review 2026-12-24 (render3 az0): FIXED tower pyramid cap -> flat parapet (photo p.7), baggage gable -> flat roof, blind-arch panels, arched trio/slits below sign. Tower 135ft=41.1m, sign 17x10ft centred 100ft verified. footprintMismatch ~61m vs 76.2m honest. Verdict fixed/held on length.")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(_REPO / 'models/montana/by-gers/9aba6d45-14a3-4c3a-9722-44220da5f294/model.gltf',
+                 _Path(__file__).resolve().parent / 'candidate.gltf')

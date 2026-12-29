@@ -58,3 +58,10 @@ for x,y in [(0.4,0.6),(-3.6,5.2)]:
 b.extras={'nrhpRef':REF,'overtureBuildingId':GERS,'reviewer':'independent','iterations':4,'scores':{'massingRoof':3.0,'openingsBays':3.5,'features':3.5,'materials':3.5,'footprintFit':2.5}}
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=125)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf', _Path(__file__).resolve().parent / 'candidate.gltf')

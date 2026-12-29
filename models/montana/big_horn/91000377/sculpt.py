@@ -143,3 +143,10 @@ finish(b,4.15,7.38,
  ["Siding/shingle texture suggested by color bands only","Porch extends east beyond footprint; rear balcony in photo not in text, not modeled"],
  "Footprint 14.2x9.0m rectangle long E-W consistent with east-front house",
  materials=["weatherboard lap siding","wood shingle siding+roof","concrete foundation","brick chimney"])
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

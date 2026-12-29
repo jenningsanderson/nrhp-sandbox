@@ -63,3 +63,11 @@ b.box('door',5.2,-3.0,4.6,6.6,0.5,2.6)   # east loft dormer door (in gambrel slo
 b.box('door',-3.4,-3.0,4.6,6.6,0.5,2.6)  # west loft dormer door
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/daniels/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=195)
+
+# --- county-package candidate (2026-12-29 redo, 05000279 LaPierre Barn): this bespoke
+# script's legacy finish writes models/montana/daniels/models-by-gers/d9896f9f-1d0f-466f-9b9b-d04f15424dba.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/daniels/models-by-gers/d9896f9f-1d0f-466f-9b9b-d04f15424dba.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

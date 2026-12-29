@@ -130,3 +130,11 @@ finish(b, eave=EAVE, total=EAVE+0.77,
           "original, though faded, sign for the CULVER STUDIO painted on the side wall"],
   photo_pages=[1,3], iterations=3,
   review_notes="Render vs Photos p.1 front + p.3 sign side.")
+
+# --- county-package candidate (2026-12-29 redo, 80002412 Culver Studio): this bespoke
+# script's legacy finish writes models/montana/by-gers/f6576a7b-257d-48bd-be4e-52b044282e6a/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/f6576a7b-257d-48bd-be4e-52b044282e6a/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

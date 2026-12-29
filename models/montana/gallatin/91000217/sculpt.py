@@ -170,3 +170,11 @@ finish(b,6.3,10.65,
  ["Footprint oversize rectangle (see mismatch) - held unchanged; Eastlake spindlework/scalloped metalwork simplified, stained glass as upper-light bands; house dims not in text, scale from photo bay rhythm"],
  "Footprint perfect 19.7x13.7m/271m2 rectangle 16.5m from point, address 91 vs 5 Central Ave, vs irregular-massed house with ~4-bay facades: oversize/likely wrong. Model at evidence scale axis-rooted; held pending rematch.",
  held="Tier B sculpt: 271m2 rectangle, 16.5m off, address-number mismatch vs irregular Queen Anne; held pending rematch.")
+
+# --- county-package candidate (2026-12-29 redo, 91000217 Quaw, Thomas, House): this bespoke
+# script's legacy finish writes models/montana/by-gers/ed3367dc-1e6f-42da-ab9c-22197069d8cc/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/ed3367dc-1e6f-42da-ab9c-22197069d8cc/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

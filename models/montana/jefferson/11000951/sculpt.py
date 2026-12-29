@@ -41,3 +41,5 @@ b.box('accent',ex+0.35,ey-0.35,2.85,3.05,2.0,1.1,yaw=math.pi/4)  # semicircular 
 for x,y in [(-10,6),(2,2),(12,-6)]: b.box('brick',x,y,EAVE,EAVE+1.1,0.7,0.7)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/jefferson/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=18)
+# county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
+_Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/jefferson/models-by-gers/{GERS}.gltf').read_bytes())

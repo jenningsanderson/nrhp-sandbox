@@ -28,7 +28,6 @@ from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
 from PIL import Image, ImageDraw
-from shapely import wkb
 
 ROOT = _REPO
 REF, GERS = "04001085", "995c5d60-f733-4b3b-86a6-7f1177335d53"
@@ -47,12 +46,35 @@ def plain_brick(color):
 bm.facade_texture = plain_brick  # no baked generic window
 
 def footprint():
+    # 2026-12-29 redo: stdlib WKB polygon parse (shapely not installed in
+    # this environment); same exterior ring + area centroid shapely gave.
+    import struct
     cache = json.loads((ROOT/".cache-nrhp-match/overture-montana.json").read_text())
     b = [x for x in cache["buildings"] if x["id"] == GERS][0]
-    g = wkb.loads(bytes.fromhex(b["geometry_wkb_hex"]))
-    lon0, lat0 = g.centroid.x, g.centroid.y
+    raw = bytes.fromhex(b["geometry_wkb_hex"])
+    endian = "<" if raw[0] == 1 else ">"
+    gtype = struct.unpack_from(endian + "I", raw, 1)[0] % 1000
+    off = 5
+    if gtype == 6:  # MultiPolygon: first polygon
+        off += 4 + 5
+    elif gtype != 3:
+        raise ValueError(f"04001085 footprint WKB type {gtype}, expected Polygon")
+    nrings = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
+    rings = []
+    for _ in range(nrings):
+        n = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
+        rings.append([struct.unpack_from(endian + "dd", raw, off + i * 16)
+                      for i in range(n)])
+        off += n * 16
+    ring = rings[0][:-1]  # exterior, drop closing point
+    # polygon area centroid (shapely .centroid equivalent for a simple ring)
+    a2 = cx = cy = 0.0
+    for (x1, y1), (x2, y2) in zip(ring, ring[1:] + ring[:1]):
+        cross = x1 * y2 - x2 * y1
+        a2 += cross; cx += (x1 + x2) * cross; cy += (y1 + y2) * cross
+    lon0, lat0 = cx / (3 * a2), cy / (3 * a2)
     pts = [[(lon-lon0)*111320*math.cos(math.radians(lat0)), (lat-lat0)*110540]
-           for lon, lat in list(g.exterior.coords)[:-1]]
+           for lon, lat in ring]
     return pts
 
 def P(p, h): return [p[0], h, -p[1]]
@@ -255,8 +277,11 @@ def main():
     bm.OUT = ROOT/"public/models/montana"
     result = bm.write_gltf(model, B.g, b"")
     print(result)
-    # manifest update
+    # manifest update (legacy paths; skipped if absent in restructured repo)
     mpath = ROOT/"public/models/montana/manifest.json"
+    if not mpath.exists():
+        print("legacy manifest/packet absent; model written to public/models/montana")
+        return
     man = json.loads(mpath.read_text())
     for m in man["models"]:
         if m["nrhpRef"] == REF:

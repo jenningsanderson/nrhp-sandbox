@@ -85,3 +85,11 @@ finish(b, iterations=3, eave=5.3, total=7.9,
                "conical asphalt sheet roof"],
        photo_pages=[1, 3],
        review_notes="Independent review 2026-12-24 (render3 az35): FIXED tank walls 3.7m -> 10ft/3.05m (6ft concrete+4ft frame), north tank full circle -> semicircular, lower cones. footprintMismatch MAJOR verified honest. Verdict fixed/held on plan dimensions.")
+
+# --- county-package candidate (2026-12-29 redo, 87002507 Northern Pacific Railroad Settling Tanks): this bespoke
+# script's legacy finish writes models/montana/by-gers/a4fe4fc0-2678-47f9-9ab1-54b688682d27/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/a4fe4fc0-2678-47f9-9ab1-54b688682d27/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -27,3 +27,11 @@ panels(b,1,3,0.7,3.4,w=2.0,door_at=1); panels(b,3,3,0.7,3.4,w=2.0)
 b.box('trim',b.pts[0][0]-0.3,b.cy+7,0.6,3.5,0.35,5.0)  # stucco sign/sculpture panel W
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=270)
+
+# --- county-package candidate (2026-12-29 redo, 08001014 Lake McDonald Lodge Coffee Shop): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/bf02f8f7-f1c0-4c40-940c-4353dbe89c53.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/bf02f8f7-f1c0-4c40-940c-4353dbe89c53.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

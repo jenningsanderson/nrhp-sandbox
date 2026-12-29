@@ -21,7 +21,10 @@ materials:
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000376.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000376
 quality:
-  verdict: finished
+  verdict: unjudged-legacy (independent review recorded, no verdict)
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-threshold

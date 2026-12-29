@@ -93,3 +93,10 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
 render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","185")))
 print(REF,stats)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(out, _Path(__file__).resolve().parent / 'candidate.gltf')

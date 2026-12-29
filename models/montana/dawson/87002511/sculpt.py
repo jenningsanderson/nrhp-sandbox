@@ -83,3 +83,11 @@ finish(b, iterations=3, eave=7.4, total=66.1,
                "tall, tapered concrete stack (1914) ... It is 217' in height overall"],
        photo_pages=[1, 3, 5],
        review_notes="Independent review 2026-12-24 (render3 az-35): FIXED floating 3rd-story panels (now east section only), stack bands 8m -> 8ft, stack base behind NE edge, dark flat roof cap. Stack 217ft=66.1m verified in glTF. Verdict fixed.")
+
+# --- county-package candidate (2026-12-29 redo, 87002511 Glendive Heat, Light and Power Company Power Plant): this bespoke
+# script's legacy finish writes models/montana/by-gers/f4115b12-cf63-48b1-a159-77ef7e9054a2/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/f4115b12-cf63-48b1-a159-77ef7e9054a2/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

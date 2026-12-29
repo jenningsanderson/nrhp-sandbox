@@ -24,7 +24,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001270
   review: pipeline/manual-review/87001270-REVIEW.md
 quality:
-  verdict: held
+  verdict: unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: Footprint 4.2x20.6m thin merged polygon vs two-story jerkinhead house ~7-8m wide in nomination
     photos; identity plausible (123/117 3rd Ave sequence) but footprint-fit 2/5, sculpted model held from
     manifest pending footprint split/rematch in latest Overture.

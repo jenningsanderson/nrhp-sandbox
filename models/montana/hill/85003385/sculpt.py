@@ -71,3 +71,5 @@ finish(b,REF,ROOT,record,EAVE,TOTAL,
  "fixed",["Main gable mass separated from lower flat-roof rear garage wing",
           "Portico pediment on Doric columns with steps; 5-bay facade with pair above door",
           "Sunroom with balustraded balcony; shouldered gable chimneys and quarter-round lights"],AZ)
+# own model for county_package legacy lookup (finish writes by-gers/<gers>/model.gltf)
+Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/'models/montana/by-gers'/record(REF)['match']['gers']/'model.gltf').read_bytes())

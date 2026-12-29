@@ -36,3 +36,5 @@ cs=[[tx-1.05,ty-1.05],[tx+1.05,ty-1.05],[tx+1.05,ty+1.05],[tx-1.05,ty+1.05]]
 for i in range(4): b.tri('roof',b.P(cs[i],8.55),b.P(cs[(i+1)%4],8.55),apex)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/liberty/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=120)
+# county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
+_Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/liberty/models-by-gers/{GERS}.gltf').read_bytes())

@@ -70,3 +70,11 @@ finish(b,REF,ROOT,record,EAVE,TOTAL,
  "fixed",["Intersecting front/rear and cross-arm roofs replacing single hip over cross",
           "Enclosed front porch with massive piers, sash band, steps and guardrails",
           "Shed dormers with 4 lights per wing; tapered rear buttresses; east chimney"],AZ)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(_REPO / 'models/montana/by-gers/4df7ab9f-66e3-4068-a661-975fed883c89/model.gltf',
+                 _Path(__file__).resolve().parent / 'candidate.gltf')

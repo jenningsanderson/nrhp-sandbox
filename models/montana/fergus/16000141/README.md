@@ -21,7 +21,10 @@ materials:
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000141.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000141
 quality:
-  verdict: finished
+  verdict: unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 3
   confidence: high

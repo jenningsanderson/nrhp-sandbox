@@ -22,7 +22,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001781
   review: pipeline/manual-review/92001781-REVIEW.md
 quality:
-  verdict: finished
+  verdict: legacy-review-publishable
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Legacy review verdict publishable in judge_summary; sculpting package verdict UNJUDGED (no JUDGE.md, no rubric scores). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-tierB-threshold

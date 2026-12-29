@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000545
   review: pipeline/manual-review/10000545-REVIEW.md
 quality:
-  verdict: held
+  verdict: held-unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Held status with held_reason recorded; no judge verdict or rubric scores recorded, sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but
     held from manifest/map pending rematch (see gaps/independentReview).'
   iterations: 3

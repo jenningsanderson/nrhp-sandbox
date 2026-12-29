@@ -45,3 +45,11 @@ panels(b,1,3,4.35,6.2,w=0.95)
 for x,y in [(-4,7),(0,-2),(5,-11)]: b.box('brick',x,y,EAVE,EAVE+1.15,0.65,0.65)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/deer_lodge/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=180)
+
+# --- county-package candidate (2026-12-29 redo, 00001522 Branscombe Automobile Machine Shop): this bespoke
+# script's legacy finish writes models/montana/deer_lodge/models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/deer_lodge/models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

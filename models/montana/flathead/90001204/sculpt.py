@@ -140,3 +140,11 @@ finish(b,5.7,10.52,
   "Photos viewed: white castle massing, SE round turret, tall crenelated chimney tower, steep dark roofs, low west garage"],
  ["Crenelated dormers simplified","Independent review fixed: planar cross gables, turret/tower pulled inside footprint (protruded ~1.15m), garage doors to south face + parapet crenellation, east wing wall, end parapets, panel openings"],
  "Footprint 12.8x9.9m single polygon; composed main+turret+tower+garage within envelope after independent-review pull-in")
+
+# --- county-package candidate (2026-12-29 redo, 90001204 Taylor, Ray E., House): this bespoke
+# script's legacy finish writes models/montana/by-gers/5c31398a-7451-4915-a3b5-13d1d0d79e2b/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/5c31398a-7451-4915-a3b5-13d1d0d79e2b/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -106,3 +106,11 @@ panels(b,2,2,1.5,2.8,w=0.95,door_at=0); panels(b,2,2,4.15,5.15,w=0.85)
 finish(b,3.6,6.2,["Text: Dora Crump main cabin 1.5-story frontal-gable cedar log, clay daub, log piers, full-width screened porch, shingled gables, cobblestone N chimney","Photos viewed: main + guest log cabins, porches, piers/stairs in forest"],
 ["Only matched main cabin modeled of 7 contributing buildings","Screening as open porch; shake/asphalt roof split not shown"],
 "Complex: footprint 15.6x7.1m single cabin; other 6 contributing not in footprint")
+
+# --- county-package candidate (2026-12-29 redo, 08001222 Greve's Tourist Cabins): this bespoke
+# script's legacy finish writes models/montana/by-gers/ebca07e5-7d95-48ad-a725-593e5ea2d060/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/ebca07e5-7d95-48ad-a725-593e5ea2d060/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

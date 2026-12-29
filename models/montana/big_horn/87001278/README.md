@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001278
   review: pipeline/manual-review/87001278-REVIEW.md
 quality:
-  verdict: held
+  verdict: unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: Footprint 1259m2 merged zigzag polygon vs single-story false-front store in nomination;
     model sculpted at east portion but held from manifest/map pending rematch.
   iterations: null

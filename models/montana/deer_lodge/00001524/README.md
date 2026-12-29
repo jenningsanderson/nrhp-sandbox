@@ -22,7 +22,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001524
   review: pipeline/manual-review/00001524-REVIEW.md
 quality:
-  verdict: held
+  verdict: legacy-review-held
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Legacy review verdict HELD recorded in judge_summary; no rubric scores and no JUDGE.md, so sculpting package verdict is UNJUDGED. Status field is separate.'
   held_reason: 'Tier B sculpt: footprint 305m2 vs single-pen log cabin; wrong/merged, held pending rematch.'
   iterations: null
   confidence: null

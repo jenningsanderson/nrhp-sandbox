@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001217
   review: pipeline/manual-review/87001217-REVIEW.md
 quality:
-  verdict: held
+  verdict: legacy-review-held
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Legacy review verdict HELD in judge_summary; sculpting package verdict UNJUDGED (no JUDGE.md, no rubric scores). Status/held_reason fields are separate.'
   held_reason: 'Tier B sculpt: footprint 96m2 slice vs 50x100ft dance-floor hall; fragment, held pending
     rematch.'
   iterations: null

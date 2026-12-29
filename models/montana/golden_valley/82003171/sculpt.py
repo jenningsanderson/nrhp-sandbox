@@ -20,3 +20,5 @@ panels(b,7,1,1.3,3.6,w=0.85);panels(b,1,1,0.1,2.6,w=1.3,door_at=0)
 b.box('stone',-4.6,0,0,0.35,1.4,2.2) # front steps W
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/golden_valley/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+# county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
+_Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/golden_valley/models-by-gers/{GERS}.gltf').read_bytes())

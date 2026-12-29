@@ -1,14 +1,14 @@
 ---
 nrhp_ref: '80004273'
-name: null
+name: Silver Creek School
 state: montana
-county: null
+county: Lewis and Clark
 city: null
 address: null
 gers_id: null
-status: null
-publishable: null
-held_reason: null
+status: held
+publishable: false
+held_reason: 'merged footprint fd0040cc split inferred; round-8 independent judge mean 3.30 < 3.5, HELD pending further fix/re-judge; not in county index census'
 lon: null
 lat: null
 eave_height_m: null
@@ -18,8 +18,9 @@ materials:
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004273.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004273
 quality:
-  verdict: null
-  held_reason: null
+  verdict: held
+  score: 3.30
+  held_reason: 'merged footprint fd0040cc split inferred; round-8 independent judge mean 3.30 < 3.5, HELD pending further fix/re-judge; not in county index census'
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)

@@ -135,3 +135,11 @@ finish(b,2.9,6.7,
   "Photos in Text PDF viewed (Photos PDF is placeholder/not digitized): steep roof dominates, screened east porch, dark siding, stovepipes"],
  ["Photos PDF not digitized (placeholder); photos in Text PDF viewed, cited as substitute location","Complex: outhouse+boathouse not modeled","Independent review fixed: planar steep gable, dark screen (was blue glass band), solid SE 1973 addition (was screened), propped plywood shutters, panel openings"],
  "Footprint 11.2x12.0m vs text 10.4x11.9m: good agreement")
+
+# --- county-package candidate (2026-12-29 redo, 11000541 Lonesomehurst Cabin): this bespoke
+# script's legacy finish writes models/montana/by-gers/53fc9d47-32c9-4b97-9a47-7e7f76239215/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/53fc9d47-32c9-4b97-9a47-7e7f76239215/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

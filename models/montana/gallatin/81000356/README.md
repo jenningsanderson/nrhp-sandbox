@@ -24,7 +24,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000356
   review: pipeline/manual-review/81000356-REVIEW.md
 quality:
-  verdict: held
+  verdict: held-unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Held status with held_reason recorded; no judge verdict or rubric scores recorded, sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: Footprint f4a42f41 518.5m2 merged/expanded bar vs one-room 1922 school + 1965 addition
     in nomination photo; identity plausible (55m, 7777 Chapman Rd) but footprint-fit 2/5, sculpted model
     held from manifest pending footprint split/rematch.

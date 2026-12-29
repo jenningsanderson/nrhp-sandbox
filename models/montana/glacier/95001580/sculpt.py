@@ -67,7 +67,7 @@ for a2,c2 in b.edges():
     nn,_=b.outward(a2,c2); q1=[a2[0]+nn[0]*0.06,a2[1]+nn[1]*0.06]; q2=[c2[0]+nn[0]*0.06,c2[1]+nn[1]*0.06]
     b.quad("stone",b.P(q1,0),b.P(q2,0),b.P(q2,0.4),b.P(q1,0.4))
 b.box("accent",-2.2,2.6,RIDGE-1.2,RIDGE+0.55,0.18,0.18)  # thin stove pipe (photo1)
-out=ROOT/f"models/montana/by-gers/{gers}/model.gltf"; stats=b.write(out)
+out=ROOT/f"models/montana/by-gers/{gers}/model.gltf"; stats=b.write(out); Path(__file__).with_name("candidate.gltf").write_bytes(out.read_bytes())  # own model for county_package legacy lookup
 meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"],"city":rec["city"],"county":rec["county"]},
  "match":{"evidence":rec["match"]["evidence"],"distanceM":rec["match"]["distanceM"],"road":rec["match"]["addr"],"sources":rec["match"]["sources"],"osmRecordIds":rec["match"]["osmRecordIds"],"heightM":rec["match"]["heightM"],"areaM2":rec["match"]["areaM2"]},
  "bestModel":{"manual":True,"method":"manual-bespoke-sculpted from nomination text+photos viewed","script":f"models/montana/glacier/95001580/sculpt.py","iterations":4,"independentReview":"render3 (independent): front reduced to text door+1 window, four log columns, chinking thinned, ridge steepened, stove pipe thinned; openings quad fix via shared builder",

@@ -61,3 +61,11 @@ meta["independentReview"] = {"verdict": "fixed", "held": False, "footprintMismat
 meta["bestModel"]["independentRender"] = "pipeline/manual-review/81000351-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
+
+# --- county-package candidate (2026-12-29 redo, 81000351 Pine Butte School): this bespoke
+# script's legacy finish writes models/montana/by-gers/f06d2eb2-994d-4d7a-89f4-e798bc6a1bc6/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/f06d2eb2-994d-4d7a-89f4-e798bc6a1bc6/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

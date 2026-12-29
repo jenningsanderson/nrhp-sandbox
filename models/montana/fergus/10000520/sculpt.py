@@ -114,3 +114,11 @@ finish(b, eave=EAVE, total=RIDGE,
           "roof is supported by five round log purlins and clad with a board-and-batten wood roof"],
   photo_pages=["Text PDF pp.29-34 (Photos PDF not digitized)"],
   iterations=3, review_notes="Render vs Text-PDF photo p.29 east facade / p.32 west+south.")
+
+# --- county-package candidate (2026-12-29 redo, 10000520 Reed and Bowles Trading Post): this bespoke
+# script's legacy finish writes models/montana/by-gers/74f0bff0-e801-4daf-a503-c78b2520a82f/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/74f0bff0-e801-4daf-a503-c78b2520a82f/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

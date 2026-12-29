@@ -48,3 +48,10 @@ win(b,12.35,0.4,1.05,2.15,w=0.9,yaw=math.pi/2)
 win(b,-12.0,-2.8,1.05,2.15,w=0.85,yaw=math.pi/2)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf', _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002957
   review: pipeline/manual-review/86002957-REVIEW.md
 quality:
-  verdict: held
+  verdict: held-unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Held status with held_reason recorded; no judge verdict or rubric scores recorded, sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: Footprint clearly wrong vs nomination/photos (41m2 vs three-section store); sculpted at
     estimated scale, held pending rematch.
   iterations: null

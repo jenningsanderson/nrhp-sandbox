@@ -145,3 +145,11 @@ finish(b,2.7,4.15,
  ["Footprint wrong/merged (see mismatch) - held unchanged; cabin length estimated from photo proportions (no dims in text); saddle notches simplified, chinking as pale stripes"],
  "Footprint 305m2 complex polygon vs single-pen log cabin (photo ~11x5m): clearly wrong/merged park building. Model at evidence scale E-W rooted; held pending rematch.",
  held="Tier B sculpt: footprint 305m2 vs single-pen log cabin; wrong/merged, held pending rematch.")
+
+# --- county-package candidate (2026-12-29 redo, 00001524 Glover Cabin): this bespoke
+# script's legacy finish writes models/montana/by-gers/dbb0cd5a-2a01-4e70-a27b-920ba52aec87/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/dbb0cd5a-2a01-4e70-a27b-920ba52aec87/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

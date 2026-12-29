@@ -24,7 +24,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001093
   review: pipeline/manual-review/88001093-REVIEW.md
 quality:
-  verdict: held
+  verdict: held-unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Held status with held_reason recorded; no judge verdict or rubric scores recorded, sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: 'Footprint oversize vs nomination: latest Overture 5e5cbbce is 15.9x8.5m/128.2m2 vs Section
     7 residence 19x27ft (5.8x8.2m) + east porch; site map + address confirm it is the residence site,
     but footprint-fit <2.5. Evidence-form model sculpted, held from manifest pending footprint split/rematch.'

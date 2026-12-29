@@ -24,7 +24,10 @@ GitHub is code only. Committed per building:
 `models/<state>/<county>/<NRHP_REF>/sculpt.py` + `README.md` (front
 matter: NRHP info, GERS, status, quality, materials links; body: evidence
 + judge review summaries), plus the county `index.yaml` (authoritative
-NRHP ref → GERS). Model binaries, stage packages, renders, and parquet
+NRHP ref → GERS) and county `README.md` next to it (overall status +
+table per model linking individual READMEs). Each county's actual
+models/packages are archived separately as a downloadable zip
+(`uv run build-county-package models/<state>/<county>`), eventually S3. Model binaries, stage packages, renders, and parquet
 are generated and distributed by zip, eventually direct to S3 — never
 committed. Workflows are manual-dispatch only; do not burn Actions
 allowance on per-push rebuilds.

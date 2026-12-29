@@ -107,3 +107,10 @@ finish(b,3.6,6.55,["Text: single-story milled-lumber false-front store E, centra
 ["HELD: merged footprint; store sculpted at E portion, rest of polygon left empty","Porch restored from c1908 photo (gone by 1986)"],
 "Footprint 1259m2 merged zigzag ~43x37m vs single-story store: clearly merged/wrong, held pending rematch",
 held=True,held_reason="Footprint 1259m2 merged zigzag polygon vs single-story false-front store in nomination; model sculpted at east portion but held from manifest/map pending rematch.")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -22,7 +22,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000347
   review: pipeline/manual-review/81000347-REVIEW.md
 quality:
-  verdict: finished
+  verdict: unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 3
   confidence: null

@@ -82,7 +82,7 @@ for a,c in b.edges():
     b.quad("stone",b.P(a2,0),b.P(c2,0),b.P(c2,0.7),b.P(a2,0.7))
 # small chimney (photo looking south, on side wing roof)
 b.box("stone",-8.0,3.0,4.6,7.0,0.75,0.75)  # meeting-room fireplace chimney, side wing (photo looking south)
-out=ROOT/f"models/montana/by-gers/{gers}/model.gltf"; stats=b.write(out)
+out=ROOT/f"models/montana/by-gers/{gers}/model.gltf"; stats=b.write(out); Path(__file__).with_name("candidate.gltf").write_bytes(out.read_bytes())  # own model for county_package legacy lookup
 meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"],"city":rec["city"],"county":rec["county"]},
  "match":{"evidence":rec["match"]["evidence"],"distanceM":rec["match"]["distanceM"],"road":rec["match"]["addr"],"sources":rec["match"]["sources"],"osmRecordIds":rec["match"]["osmRecordIds"],"heightM":rec["match"]["heightM"],"areaM2":rec["match"]["areaM2"]},
  "bestModel":{"manual":True,"method":"manual-bespoke-sculpted from nomination text+photos viewed","script":f"models/montana/lincoln/85003236/sculpt.py","iterations":3,"independentReview":"render3 (independent): clipped-gable roof rebuilt with long ridge (was flat pyramid), windows boarded, chimney to side wing; openings quad fix via shared builder",

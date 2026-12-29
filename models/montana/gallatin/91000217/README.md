@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000217
   review: pipeline/manual-review/91000217-REVIEW.md
 quality:
-  verdict: held
+  verdict: legacy-review-held
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Legacy review verdict HELD recorded in judge_summary; no rubric scores and no JUDGE.md, so sculpting package verdict is UNJUDGED. Status field is separate.'
   held_reason: 'Tier B sculpt: 271m2 rectangle, 16.5m off, address-number mismatch vs irregular Queen
     Anne; held pending rematch.'
   iterations: null

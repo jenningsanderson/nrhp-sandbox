@@ -33,3 +33,10 @@ panels(b,0,3,0.75,2.95,w=0.95,door_at=1)
 panels(b,2,3,2.55,3.25,w=1.15)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/cascade/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=140)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/f'models/montana/cascade/models-by-gers/{GERS}.gltf', _Path(__file__).resolve().parent / 'candidate.gltf')

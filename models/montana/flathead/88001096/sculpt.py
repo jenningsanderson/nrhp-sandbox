@@ -30,3 +30,11 @@ b.porch(2,width_frac=0.45,h=2.9,depth=1.6)  # E stoop/screen-deck zone
 b.box('stone',b.cx-2,b.cy,7.6,9.1,0.7,0.7)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=300)
+
+# --- county-package candidate (2026-12-29 redo, 88001096 Walsh's, Johnnie, Guest Lodge): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/f471e45e-b9a2-4d1a-9ce4-b7c4369b159f.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/f471e45e-b9a2-4d1a-9ce4-b7c4369b159f.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

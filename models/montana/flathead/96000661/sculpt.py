@@ -28,3 +28,11 @@ panels(b,0,2,3.6,4.9,w=0.8)  # gable-end upper windows/shutters zone
 b.box('stone',b.cx+1.5,b.cy-1.0,5.8,7.6,0.65,0.65)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=225)
+
+# --- county-package candidate (2026-12-29 redo, 96000661 Wurtz Homestead): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/b20d158f-c8fc-41eb-b346-81ab8009bea2.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/b20d158f-c8fc-41eb-b346-81ab8009bea2.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

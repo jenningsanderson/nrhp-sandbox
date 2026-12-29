@@ -47,3 +47,11 @@ finish(b,["side-gabled and measures 14 feet by 18 feet with a 6-foot 6-inch by 1
  ["'3 Forks' roof lettering not modeled","Wing placement on NE gable end from photo p3; footprint may already include wing, so wing may double-count area - flagged","Fanlight glazing simplified to arched glass"],
  "Footprint 8.6x8.6m/38m2 diamond vs text 4.3x5.5m + 2.0x3.0m wing (~30m2); polygon oversized/rotated SE-facing as text. Overture h1.46 rejected, ridge 4.75 from photo proportions.",
  EAVE,RIDGE+0.75,[1,3],az=35)
+
+# --- county-package candidate (2026-12-29 redo, 98001340 Airway Radio Station): this bespoke
+# script's legacy finish writes models/montana/by-gers/fa8697f8-b6d2-401f-b2b4-bbd16d58129c/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/fa8697f8-b6d2-401f-b2b4-bbd16d58129c/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -22,3 +22,10 @@ panels(b,3,3,1.0,2.8,w=0.95);panels(b,3,3,4.0,5.9,w=0.95)
 b.box('trim',-16.5,-10.5,5.9,6.5,3.2,0.3,yaw=0.9) # 19SMITH06 panel slab, no lettering
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf', _Path(__file__).resolve().parent / 'candidate.gltf')

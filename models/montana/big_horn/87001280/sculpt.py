@@ -104,3 +104,10 @@ panels(b,1,3,0.95,2.55,w=0.9); panels(b,3,2,0.95,2.55,w=0.9,door_at=0)
 b.chimney(1.8,-1.5,h=7.6)
 finish(b,3.5,7.6,["Text: square 1.5-story jerkinhead wood-shingle roof, rusticated cast-concrete-block lower, vertical cedar upper N gable central window, N hip porch 4 columns door+2 windows, W 3 windows","Photos viewed: block house, clipped-gable roof, full-width N porch"],
 ["Jerkinhead approximated as hipped gable; porch hip as slab","Block rustication via coursing bands"],None)
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

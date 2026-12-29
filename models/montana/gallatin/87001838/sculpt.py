@@ -78,3 +78,11 @@ b.box('glass',-7.32,-2.0,1.15,2.85,0.14,1.15)
 b.chimney(0,1.6,h=RIDGE+0.8)
 finish(b,ROOT/'models/montana/gallatin/models-by-gers'/f"{FOOTPRINTS['87001838-209'][1]}.gltf",
        sys.argv[2] if len(sys.argv)>2 else '87001838-209-render2.png',az=float(sys.argv[3]) if len(sys.argv)>3 else -35)
+
+# --- county-package candidate (2026-12-29 redo, 87001838 Spieth Houses - 204 N. Bozeman): this bespoke
+# script's legacy finish writes models/montana/gallatin/models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/gallatin/models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

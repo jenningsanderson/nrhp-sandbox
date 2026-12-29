@@ -125,3 +125,11 @@ finish(b,7.1,8.3,
   "Photos 1-4 viewed: symmetrical east facade, north arched row + tall upper windows, flat roof, tall west chimney, plain brick rear"],
  ["South elevation party wall to 1912 block, modeled blank","Dentils/keystones simplified to cornice/belt bands","Independent review fixed: stone lower only on east facade (north is brick), north west-end door added, invented south windows removed, stepped-down west roofline/cornice, attached narrow west chimney, panel openings"],
  "Footprint 30.7x8.3m vs text 23.2x7.6m: width matches 25ft facade; excess is E-W length, NOT the 1912 south half (that would widen N-S) - likely rear extension/merged polygon, flagged; footprint kept, bay rhythm per text/photo")
+
+# --- county-package candidate (2026-12-29 redo, 05000256 Three Valleys State Bank): this bespoke
+# script's legacy finish writes models/montana/by-gers/cd74df4f-b1a5-4027-beff-220ea6376b55/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/cd74df4f-b1a5-4027-beff-220ea6376b55/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -67,3 +67,11 @@ finish(b, iterations=4, eave=4.63, total=8.9,
                "narrow, two-over-two, double-hung wood-sash"],
        photo_pages=[1, 3],
        review_notes="Independent review 2026-12-24 (render3 az0): FIXED east windows 5->3, wide eave overhang, dark emblem disc, taller south windows. Verdict fixed (minor).")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(_REPO / 'models/montana/by-gers/5a8b41df-3ec6-452b-b9c7-ddb12061d276/model.gltf',
+                 _Path(__file__).resolve().parent / 'candidate.gltf')

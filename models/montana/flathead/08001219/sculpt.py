@@ -104,3 +104,11 @@ b.chimney(LX/4,0,h=6.7)
 finish(b,3.1,6.7,["Text: 1.5-story frontal-gable notched-log cabin, screened porch log knee walls under extended roof, multi-light sash, corrugated aluminum roof, S cross-gabled board-batten + back clapboard additions","Photo viewed: SW lake elevation, steep gable dark log cabin + porch; garage separate non-contributing, not modeled"],
 ["Screening rendered as open porch; log notching via stripes","19.1m footprint includes additions; main/addition split inferred"],
 "Footprint 19.1x9.1m rect = cabin+additions envelope; garage excluded")
+
+# --- county-package candidate (2026-12-29 redo, 08001219 Beck, Alice, Cabin): this bespoke
+# script's legacy finish writes models/montana/by-gers/ebbdab5f-6a69-4e33-9613-c4f05aed09fd/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/ebbdab5f-6a69-4e33-9613-c4f05aed09fd/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

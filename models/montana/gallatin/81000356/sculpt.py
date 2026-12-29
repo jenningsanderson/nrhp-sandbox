@@ -27,3 +27,11 @@ panels(b,7,2,1.15,2.7,w=1.0)  # 1965 addition end
 b.box('brick',b.cx-6,b.cy+12,5.4,6.9,0.5,0.5)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=115)
+
+# --- county-package candidate (2026-12-29 redo, 81000356 Cottonwood School): this bespoke
+# script's legacy finish writes models/montana/gallatin/models-by-gers/f4a42f41-0ba5-466f-9c07-4597d85349bf.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/gallatin/models-by-gers/f4a42f41-0ba5-466f-9c07-4597d85349bf.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -28,3 +28,11 @@ panels(b,2,2,1.15,2.9,w=1.0)
 b.box('wall',b.cx+4.4,b.cy+2.6,5.2,6.5,1.15,1.15); b.box('glass',b.cx+4.4,b.cy+2.6,5.75,6.3,1.22,1.22); b.box('roof',b.cx+4.4,b.cy+2.6,6.5,6.85,1.45,1.45)  # JUDGE r1: cupola read as chimney, add glazed band
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=125)
+
+# --- county-package candidate (2026-12-29 redo, 81000364 Trident School): this bespoke
+# script's legacy finish writes models/montana/gallatin/models-by-gers/9efa0320-f513-4814-a681-ca7fe9061d3c.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/gallatin/models-by-gers/9efa0320-f513-4814-a681-ca7fe9061d3c.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -24,3 +24,11 @@ b.porch(0,width_frac=0.92,h=2.45,depth=2.4)  # E gable porch, tie beam/posts
 panels(b,0,3,1.0,2.1,w=0.8,door_at=1); panels(b,3,2,1.0,2.1,w=0.85); panels(b,1,1,1.0,2.1,w=0.8)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=130)
+
+# --- county-package candidate (2026-12-29 redo, 86003701 Lower Park Creek Patrol Cabin): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/d214497b-5d24-4035-a8df-ffa94e8c89bb.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/d214497b-5d24-4035-a8df-ffa94e8c89bb.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

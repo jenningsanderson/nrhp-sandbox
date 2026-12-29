@@ -1,14 +1,14 @@
 ---
 nrhp_ref: '95000380'
-name: null
+name: Power, C. B., Bungalow
 state: montana
-county: null
+county: Lewis and Clark
 city: null
 address: null
-gers_id: null
-status: null
-publishable: null
-held_reason: null
+gers_id: c21c2542-f651-406c-87c6-4a6ff2d6646a
+status: held
+publishable: false
+held_reason: 'main-house-only of 5-building complex (complexPartial), identity plausible-by-elimination; round-8 independent judge mean 3.30, footprintFit 2.5, HELD; not in county index census'
 lon: null
 lat: null
 eave_height_m: null
@@ -18,8 +18,9 @@ materials:
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000380.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000380
 quality:
-  verdict: null
-  held_reason: null
+  verdict: held
+  score: 3.30
+  held_reason: 'main-house-only of 5-building complex (complexPartial), identity plausible-by-elimination; round-8 independent judge mean 3.30, footprintFit 2.5, HELD; not in county index census'
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)

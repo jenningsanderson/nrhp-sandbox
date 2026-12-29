@@ -78,3 +78,11 @@ b.box('stone', x, y, 7.55, 7.78, 1.15, 1.15, yaw=YAW)
 n = sys.argv[1] if len(sys.argv) > 1 else '1'
 finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf',
        f'{REF}-render{n}.png', az=35)
+
+# --- county-package candidate (2026-12-29 redo, 94000877 Continental Oil Company Filling Station): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/16912760-fe3b-4e74-847e-8563b27576fc.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/16912760-fe3b-4e74-847e-8563b27576fc.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

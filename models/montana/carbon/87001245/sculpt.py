@@ -163,3 +163,10 @@ finish(b,3.25,6.0,
   "Photo viewed looking NW: low house, front porch with lattice frieze, triple corner windows, two chimneys"],
  ["Main roof read as hip from single photo vs text 'gable roof' - labelled inference (cross-gable removed in indep review); stained door lights simplified; enclosed west porch as window row only"],
  "Footprint L-shape 15.6x9.1m/117m2 fits main+west ell+porch notch vs 752sqft+porches documented.")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

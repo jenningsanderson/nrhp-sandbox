@@ -25,3 +25,11 @@ panels(b,0,3,1.0,2.1,w=0.8,door_at=1); panels(b,3,2,1.0,2.1,w=0.8); panels(b,1,1
 b.box('trim',b.cx-1,b.cy+0.5,3.7,5.0,0.22,0.22)  # stovepipe
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=130)
+
+# --- county-package candidate (2026-12-29 redo, 99000777 Coal Creek Patrol Cabin): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/7a662e87-96e4-4a20-8b6d-ca04959c9b37.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/7a662e87-96e4-4a20-8b6d-ca04959c9b37.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -115,3 +115,38 @@ if __name__ == "__main__":
         [0.94, 0.92, 0.87, 1], [0.48, 0.27, 0.20, 1], [0.20, 0.16, 0.13, 1], PAR, 10.9,
         "Manual bespoke from S7 + Photos pp.1,3,5 viewed. White-painted brick front, elaborate corbelled/sawtooth cornice with corner pilasters, 4 arched upper windows in two bays, dark board-and-batten ground floor with two door+plate-glass entryways, stepped side parapets, unpainted brick sides/rear over concrete daylight-basement lower level (to -2.8m, slope), rear garage door flanked by 3x3 windows, chimney 10.9m, parapet 8.6m. FOOTPRINT MAJOR: polygon merges neighbours; Gleim sculpted NW 9.5m portion only. No generator, no photo textures.",
         texture="brick")
+
+# --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
+# Legacy bespoke script above writes its final model to a legacy path
+# (by-gers/<GERS>/model.gltf, county models-by-gers/<GERS>.gltf, or
+# public/models/montana/<REF>.gltf). pipeline.county_package's legacy
+# adapter looks for candidate.gltf beside sculpt.py first; without it, it
+# either fails or silently packages the alphabetically-first county
+# models-by-gers/*.gltf (another building's model -- observed in Madison:
+# 86002933 packaged 85003380's geometry). Copy THIS building's freshest
+# just-written model to candidate.gltf. Geometry/evidence unchanged;
+# stages remain honestly legacy single-stage (builder labels 3/4/5).
+def _county_package_candidate():
+    import shutil as _sh, time as _time
+    from pathlib import Path as _P
+    _here = _P(__file__).resolve().parent
+    _repo = next(q for q in _here.parents if (q / "pipeline/sculpt_lib.py").exists())
+    _cands = [
+        _repo / "models/montana/by-gers/d12f3ec3-19b6-4335-93e8-2a6c0f4ed4a3/model.gltf",
+        _here.parent / "models-by-gers/d12f3ec3-19b6-4335-93e8-2a6c0f4ed4a3.gltf",
+        _repo / "public/models/montana/95000143.gltf",
+        _here / "model.gltf",
+        _here / "95000143.gltf",
+        _here / "d12f3ec3-19b6-4335-93e8-2a6c0f4ed4a3.gltf",
+    ]
+    _existing = [p for p in _cands if p.exists() and p.name != "candidate.gltf"]
+    if not _existing:
+        raise RuntimeError("county-package candidate: 95000143 wrote no model to any known legacy path: "
+                           + ", ".join(str(p) for p in _cands))
+    _src = max(_existing, key=lambda p: p.stat().st_mtime)
+    if _time.time() - _src.stat().st_mtime > 3600:
+        raise RuntimeError(f"county-package candidate: 95000143 freshest legacy model is stale "
+                           f"({(_time.time()-_src.stat().st_mtime)/60:.0f} min old): {_src}")
+    _sh.copyfile(_src, _here / "candidate.gltf")
+    print("candidate.gltf <-", _src)
+_county_package_candidate()

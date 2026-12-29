@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001547
   review: pipeline/manual-review/02001547-REVIEW.md
 quality:
-  verdict: held
+  verdict: legacy-review-held
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Legacy review verdict HELD in judge_summary; sculpting package verdict UNJUDGED (no JUDGE.md, no rubric scores). Status/held_reason fields are separate.'
   held_reason: Footprint 8.6x16.7m rectangle vs circular conical tipi (likely merged with west dugout
     garage); nomination diameter/pole dimensions contradictory; sculpted but held pending rematch.
   iterations: null

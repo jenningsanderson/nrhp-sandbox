@@ -29,3 +29,11 @@ b.box('roof',b.cx,b.cy-4.6,7.5,7.85,1.85,1.85)  # JUDGE r1: cupola cap, was doub
 b.box('stone',b.cx+1.8,b.cy-6.3,0,0.5,1.8,1.0)  # basement stair/entry S
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+
+# --- county-package candidate (2026-12-29 redo, 81000342 Reese Creek School): this bespoke
+# script's legacy finish writes models/montana/gallatin/models-by-gers/97b650fc-683d-442c-950d-b1b2fee2aac0.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/gallatin/models-by-gers/97b650fc-683d-442c-950d-b1b2fee2aac0.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

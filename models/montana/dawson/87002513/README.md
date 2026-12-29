@@ -23,7 +23,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002513
   review: pipeline/manual-review/87002513-REVIEW.md
 quality:
-  verdict: held
+  verdict: legacy-review-held
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Legacy review verdict HELD recorded in judge_summary; no rubric scores and no JUDGE.md, so sculpting package verdict is UNJUDGED. Status field is separate.'
   held_reason: Single irregular 148m2 footprint cannot contain Gothic church + 1958 addition + Craftsman
     parsonage (2 contributing buildings); sculpted church only, held pending rematch.
   iterations: null

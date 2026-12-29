@@ -66,3 +66,11 @@ finish(b, iterations=3, eave=3.45, total=7.05,
                "gable roofed dormer extends from the east and west sides of the roof"],
        photo_pages=[1],
        review_notes="Independent review 2026-12-24 (render3 az35): FIXED south grouped band of 4 + 1 square window, east door flanked large+small (5 openings), dormer window, porch posts/cap, narrower chimney. Verdict fixed.")
+
+# --- county-package candidate (2026-12-29 redo, 81000354 Anderson School): this bespoke
+# script's legacy finish writes models/montana/by-gers/58e92662-6380-4c26-a3e4-d6da41c49941/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/58e92662-6380-4c26-a3e4-d6da41c49941/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

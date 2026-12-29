@@ -90,3 +90,11 @@ finish(b, iterations=4, eave=6.3, total=9.6,
                "large sandstone lintels and sandstone lug sills"],
        photo_pages=[1, 3, 5],
        review_notes="Independent review 2026-12-24 (render3 az150): FIXED missing wide north brick gable + tracery window (was on roof slope), cross-gables inset to walls, porch infill glazing, 2 upper north windows, entry centred on steps. Verdict fixed.")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(_REPO / 'models/montana/by-gers/29c8237a-17d4-4a8f-8452-33eb5528b4ae/model.gltf',
+                 _Path(__file__).resolve().parent / 'candidate.gltf')

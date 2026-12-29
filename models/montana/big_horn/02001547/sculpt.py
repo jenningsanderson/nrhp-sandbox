@@ -135,3 +135,10 @@ finish(b,0,12.45,
  "Footprint 8.6x16.7m rotated rectangle vs conical tipi; clearly merged/approximate, held pending rematch",
  held=True,heldReason="Footprint 8.6x16.7m rectangle vs circular conical tipi (likely merged with west dugout garage); nomination diameter/pole dimensions contradictory; sculpted but held pending rematch.",
  materials=["wood/cedar shingle walls+roof","lodgepole pine poles","tin smoke stack"])
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

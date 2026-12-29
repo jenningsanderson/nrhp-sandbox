@@ -40,3 +40,5 @@ panels(b,3,3,1.5,2.5,w=0.8)           # north casements
 panels(b,4,2,1.5,2.5,w=0.8)           # west casements
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+# county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
+_Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf').read_bytes())

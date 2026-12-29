@@ -105,3 +105,11 @@ for dx in (-LX/2+0.5,-LX/2+4.7):
  for dy in (-LY/2+0.7,LY/2-0.7): lbox(b,u,v,"trim",dx,dy,0,2.8,0.22,0.22)
 finish(b,7.1,7.78,["Text: Moderne, travertine panels, large central glass-block upper panel, plate-glass storefront, rear 1-story brick wing flat roof","Photos viewed: narrow 2-story E facade w/ glass block + stepped top, recessed storefront, rear brick wing + carport"],
 ["Art Nouveau paneling/lighting detail simplified to sign band + stepped parapet","42.6m depth taken as Overture truth; interior apartment not modeled"],None)
+
+# --- county-package candidate (2026-12-29 redo, 94000870 Anderson Style Shop): this bespoke
+# script's legacy finish writes models/montana/by-gers/ea515664-9221-4c43-b65e-66ca5caaa748/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/ea515664-9221-4c43-b65e-66ca5caaa748/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

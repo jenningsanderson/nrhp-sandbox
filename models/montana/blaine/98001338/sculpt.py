@@ -117,3 +117,10 @@ finish(b,2.75,4.55,
   "Photos viewed: house looking west (gable+lean-to) and north (slope+vestibule), bright standing-seam roof, weathered siding"],
  ["Complex of 3 contributing buildings+well: only matched shack modeled","Siding color weathered grey-brown from B&W photo, inferred","Independent review fixed: planar gable (was hip-like fan), panel openings, east gable window, corner boards, lean-to door+4-light window"],
  "Footprint 5.3x7.7m vs 4.4m square shack: consistent with shack+lean-to+vestibule envelope; composed within footprint")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(ROOT/"models/montana/by-gers"/record(REF)["match"]["gers"]/"model.gltf", _Path(__file__).resolve().parent / 'candidate.gltf')

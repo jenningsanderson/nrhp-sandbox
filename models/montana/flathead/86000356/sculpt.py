@@ -124,3 +124,11 @@ finish(b,2.6,5.0,
   "Photo 1 viewed: front gable porch on log posts with exposed tie/queen-post framing, log walls, door+woodpile under porch"],
  ["Window bars not modeled; exact window count sides inferred","HELD verdict: footprint match not defensible (see mismatch); porch orientation E assumed from polygon long axis and is unverified","Independent review fixed: planar gable, panel openings, woodpile; model geometry only - match held"],
  "SEVERE/HELD: footprint 19.8x13.4m/245m2 (OSM w83326258) vs nomination cabin+porch ~8.5x4.6m/39m2, and NRHP point lies ~5m EAST of footprint edge (13.8m from centroid) - polygon is not this cabin as drawn; cabin sculpted at nomination size centered on polygon centroid only as placeholder rooting, orientation unverified. VERDICT HELD pending match/footprint review - do not treat as footprint-rooted")
+
+# --- county-package candidate (2026-12-29 redo, 86000356 Lower Nyack Snowshoe Cabin): this bespoke
+# script's legacy finish writes models/montana/by-gers/2a8b9c72-bdfa-4b04-96bf-4473cbe6284a/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/2a8b9c72-bdfa-4b04-96bf-4473cbe6284a/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

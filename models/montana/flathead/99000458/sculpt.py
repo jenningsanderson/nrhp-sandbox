@@ -115,3 +115,11 @@ panels(b,2,4,1.4,2.5,w=0.75,door_at=1)                          # N end
 finish(b,5.4,13.75,["Text: 95x65ft 2-story gambrel+shed barn, horizontal wood siding faded red, stone foundation, cedar shingle gambrel, corrugated shed E, 2 large cupolas, center drive","Photos viewed: S gambrel face w/ hay opening + E shed lean-to, 2 cupolas in setting view, interiors"],
 ["Cupola louver detail simplified","Window counts approximated from text (15 small + 12 slit)"],
 "Footprint 525m2 L-shape consistent w/ 95x65ft (574m2 gross); shed strip = E lean-to")
+
+# --- county-package candidate (2026-12-29 redo, 99000458 Porter Ranch Barn): this bespoke
+# script's legacy finish writes models/montana/by-gers/aea4c56e-8041-4e2d-add9-a6ad57fc9344/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/aea4c56e-8041-4e2d-add9-a6ad57fc9344/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -100,3 +100,11 @@ finish(b, eave=EAVE, total=RIDGE,
           "post office rests on the ground; no foundation is currently associated with the building"],
   photo_pages=["Text PDF pp.31-36 (Photos PDF not digitized)"],
   iterations=3, review_notes="Render vs Text-PDF photo p.32 facade; footprint mismatch is the largest discrepancy and is flagged, not modeled over.")
+
+# --- county-package candidate (2026-12-29 redo, 10000545 Reed's Fort Post Office): this bespoke
+# script's legacy finish writes models/montana/by-gers/8108a610-72e3-4c33-80e9-91dc6257dab1/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/8108a610-72e3-4c33-80e9-91dc6257dab1/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

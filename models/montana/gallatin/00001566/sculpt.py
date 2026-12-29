@@ -78,3 +78,11 @@ panels(b,1,1,3.1,4.7,w=0.8)  # west rear single window
 b.chimney(-6.2,-2.6,h=RIDGE+0.55)  # render1 fix: chimney floated off slope  # end-wall chimney south slope west
 out=ROOT/'models/montana/gallatin/models-by-gers'/f'{GERS}.gltf'
 finish(b,out,sys.argv[1] if len(sys.argv)>1 else f'{REF}-render2.png',az=float(sys.argv[2]) if len(sys.argv)>2 else 35)
+
+# --- county-package candidate (2026-12-29 redo, 00001566 Methodist Episcopal Church): this bespoke
+# script's legacy finish writes models/montana/gallatin/models-by-gers/5c42edec-3647-4b58-8ded-75f5b3261573.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/gallatin/models-by-gers/5c42edec-3647-4b58-8ded-75f5b3261573.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

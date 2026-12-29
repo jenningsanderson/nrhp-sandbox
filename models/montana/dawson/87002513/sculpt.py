@@ -142,3 +142,11 @@ finish(b,5.6,11.37,
  "Footprint 17.6x15.4m irregular hexagon area148 far too small/merged for church+addition+parsonage; held pending rematch",
  held=True,heldReason="Single irregular 148m2 footprint cannot contain Gothic church + 1958 addition + Craftsman parsonage (2 contributing buildings); sculpted church only, held pending rematch.",
  materials=["polychrome brick","cedar shingle roof","stone-faced concrete base","concrete belt courses"])
+
+# --- county-package candidate (2026-12-29 redo, 87002513 First Methodist Episcopal Church and Parsonage): this bespoke
+# script's legacy finish writes models/montana/by-gers/e551b3e8-ad4e-400d-8a94-a032f6847775/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/e551b3e8-ad4e-400d-8a94-a032f6847775/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

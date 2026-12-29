@@ -83,3 +83,11 @@ finish(b, iterations=4, eave=3.3, total=8.62,
                "main entry to the house is centered on the east wall"],
        photo_pages=[1, 3, 5],
        review_notes="Independent review 2026-12-24 (render3 az70): FIXED main side-gambrel ridge E-W -> N-S with shingled N/S ends + intersecting east front gambrel; chimneys on primary ridge; frieze band. Verdict fixed.")
+
+# Package fix (2026-12-29): legacy county_package finder checks
+# candidate.gltf in this dir first; without it, it fell through to the
+# first models-by-gers/*.gltf in the county (wrong building) or failed.
+# Copy this building's own model there; geometry unchanged.
+import shutil as _shutil
+_shutil.copyfile(_REPO / 'models/montana/by-gers/87e8aba7-ce5c-486a-9571-2fa5442d9c95/model.gltf',
+                 _Path(__file__).resolve().parent / 'candidate.gltf')

@@ -27,3 +27,11 @@ panels(b,0,2,1.1,2.7,w=0.9,door_at=0); panels(b,2,3,1.1,2.7,w=0.9)
 b.box('stone',b.cx+3.4,b.cy+2.0,0,6.9,0.95,1.15)  # rubblestone chimney
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=150)
+
+# --- county-package candidate (2026-12-29 redo, 86000365 Skyland Camp--Bowman Lake Ranger Station): this bespoke
+# script's legacy finish writes models/montana/flathead/models-by-gers/336e7434-0c2c-4959-a067-cb957e01c9c2.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/flathead/models-by-gers/336e7434-0c2c-4959-a067-cb957e01c9c2.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

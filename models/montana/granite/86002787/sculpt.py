@@ -34,3 +34,5 @@ for x,y,h in [(-4.8,2.6,7.0),(1.2,3.4,7.2),(4.6,-1.8,6.7)]:
  b.box('brick',x,y,4.8,h,0.62,0.62)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/granite/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=200)
+# county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
+_Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/granite/models-by-gers/{GERS}.gltf').read_bytes())

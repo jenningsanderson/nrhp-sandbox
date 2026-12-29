@@ -24,7 +24,10 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000279
   review: pipeline/manual-review/05000279-REVIEW.md
 quality:
-  verdict: held
+  verdict: held-unjudged-legacy
+  package_verdict: UNJUDGED
+  judge_md: absent
+  quality_note: 'Held status with held_reason recorded; no judge verdict or rubric scores recorded, sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m)
     gambrel barn; identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit
     2/5, sculpted model held from manifest pending footprint redraw/rematch in latest Overture.

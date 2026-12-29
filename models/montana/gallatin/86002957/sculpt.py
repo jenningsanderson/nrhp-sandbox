@@ -122,3 +122,11 @@ finish(b,6.4,10.2,["Text: three log/shingle sections 1927/1928/1929-30, gable-en
 ["HELD footprint mismatch; overall dims estimated from photos/text (no dims in nomination)","Signage/bracket detail simplified; palette dark log/shingle from text+B&W"],
 "MAJOR: footprint 41m2 4.8x8.5m vs three-section store ~30m across in photos; model at estimated true scale at centroid, needs rematch",
 held="Footprint clearly wrong vs nomination/photos (41m2 vs three-section store); sculpted at estimated scale, held pending rematch.")
+
+# --- county-package candidate (2026-12-29 redo, 86002957 Eagle's Store): this bespoke
+# script's legacy finish writes models/montana/by-gers/99009648-b2cc-4e5e-9a07-56acd1be669d/model.gltf; copy that exact model to
+# candidate.gltf beside sculpt.py so pipeline.county_package packages THIS
+# building, not a first-sorted county models-by-gers file. Geometry unchanged.
+import shutil as _shutil_pkg
+_shutil_pkg.copyfile(_REPO / 'models/montana/by-gers/99009648-b2cc-4e5e-9a07-56acd1be669d/model.gltf',
+                     _Path(__file__).resolve().parent / 'candidate.gltf')

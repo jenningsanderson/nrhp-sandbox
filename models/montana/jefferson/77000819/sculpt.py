@@ -51,7 +51,7 @@ for a,bb in b.edges():
     n,L=b.outward(a,bb); a2=[a[0]+n[0]*0.06,a[1]+n[1]*0.06]; c2=[bb[0]+n[0]*0.06,bb[1]+n[1]*0.06]
     b.quad("trim",b.P(a2,WALL-0.25),b.P(c2,WALL-0.25),b.P(c2,WALL),b.P(a2,WALL))
 # independent review: invented inner doors/windows removed - nomination documents no shed openings; inner side is open lean-to
-out=ROOT/f"models/montana/by-gers/{gers}/model.gltf"; stats=b.write(out)
+out=ROOT/f"models/montana/by-gers/{gers}/model.gltf"; stats=b.write(out); Path(__file__).with_name("candidate.gltf").write_bytes(out.read_bytes())  # own model for county_package legacy lookup
 meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"],"city":rec["city"],"county":rec["county"]},
  "match":{"evidence":rec["match"]["evidence"],"distanceM":rec["match"]["distanceM"],"road":rec["match"]["addr"],"sources":rec["match"]["sources"],"osmRecordIds":rec["match"]["osmRecordIds"],"heightM":rec["match"]["heightM"],"areaM2":rec["match"]["areaM2"]},
  "bestModel":{"manual":True,"method":"manual-bespoke-sculpted from nomination text+photos viewed; matched building only","script":f"models/montana/jefferson/77000819/sculpt.py","iterations":3,"independentReview":"render3 (independent): SHED-ONLY flag retained; inner walls/invented openings removed, open lean-to on posts per text; openings quad fix via shared builder","verdict":"flagged shed-only - not the octagonal house/barn complex",
