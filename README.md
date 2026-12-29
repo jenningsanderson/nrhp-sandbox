@@ -176,13 +176,14 @@ uv run publish-state-parquet montana --execute    # upload
 ```
 
 It refuses a file with under 90% of the state's sculpted buildings (not
-counting `held` ones) unless given `--allow-partial`. It never touches the all-states `latest.parquet`
-at the bucket root, which is what the map reads.
+counting `held` ones) unless given `--allow-partial`.
+The map reads each state's `latest.parquet`, so an upload shows up there
+within about 5 minutes.
 
-Published copy: S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, bucket
-root), versioned `v<date>-<sha8>.parquet` + `latest.parquet` +
+Published copy: S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, one
+folder per state), versioned `v<date>-<sha8>.parquet` + `latest.parquet` +
 `latest.json`; public endpoint
-`https://nrhp.yetigeolabs.com/latest.parquet`
+`https://nrhp.yetigeolabs.com/<state>/latest.parquet`
 (range requests + CORS verified). The older `yetigeolabs-usw2` bucket is
 a different, private project — never publish there. CloudFront
 serves the file; don't link to the bucket's S3 address, which will be made
@@ -196,7 +197,9 @@ MapLibre custom protocol (`site/src/geoparquet/`) reads the footer once,
 caches row-group bbox statistics, then range-requests only intersecting
 row groups/columns per viewport (zoom ≥ 13.5, cap 40 resident models).
 Catalog/dots/search/extrusion exclusion come from the same client's
-`queryCatalog()`. `VITE_PARQUET_URL` overrides the endpoint at build time.
+`queryCatalog()`. States on the map are listed in `STATES` in
+`site/src/geoparquet/client.ts`: upload a new state before adding it.
+`VITE_PARQUET_URL` overrides the files at build time (comma-separated).
 
 ## Workflows — dispatch only
 

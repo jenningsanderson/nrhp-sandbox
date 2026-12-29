@@ -12,8 +12,7 @@ Uploads:
   <state>/v<YYYY-MM-DD>-<sha8>.parquet   never changes, cached for a year
   <state>/latest.parquet                 copy, cached for 5 minutes
   <state>/latest.json                    {version,url,latestUrl,sha256,bytes,rows,publishedAt}
-The all-states latest.parquet at the bucket root, which the map reads, is
-not touched.
+The map reads each state's latest.parquet.
 """
 import argparse, datetime, hashlib, json, sys, urllib.request
 from pathlib import Path

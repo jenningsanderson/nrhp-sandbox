@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { modelsFromRows } from '../src/geoparquet/catalog.ts';
-import { GeoParquetClient, selectRowGroups } from '../src/geoparquet/client.ts';
+import { GeoParquetClient, GeoParquetSet, selectRowGroups } from '../src/geoparquet/client.ts';
 
 const row = { gers_id: 'g1', state: 'montana', publishable: true, lon: -112, lat: 46,
   name: 'Building', nrhp_refs: ['1', '2'], model_format: 'gltf', model_bytes: 100, model_blob: new Uint8Array([1]),
@@ -35,4 +35,23 @@ try {
 } finally {
   globalThis.fetch = originalFetch;
 }
+
+const file = (rows, total, fail) => ({ url: `https://example.invalid/${total}.parquet`, footerReads: 1,
+  queryCatalog: async () => { if (fail) throw new Error('403'); return rows; },
+  queryViewport: async () => ({ rows, stats: { rowGroupsTotal: total, rowGroupsSelected: [0],
+    rowGroupsFetched: [0], cacheHits: 1, rows: rows.length } }) });
+const set = files => Object.assign(new GeoParquetSet([]), { clients: files });
+const states = set([file(['mt'], 3), file(['or'], 2)]);
+assert.deepEqual(await states.queryCatalog(), ['mt', 'or']);
+const view = await states.queryViewport({});
+assert.deepEqual(view.rows, ['mt', 'or']);
+assert.deepEqual(view.stats, { footerReads: 2, rowGroupsTotal: 5, rowGroupsSelected: [0, 3],
+  rowGroupsFetched: [0, 3], cacheHits: 2, rows: 2 });
+const logError = console.error; console.error = () => {};
+try {
+  const partial = set([file(['mt'], 3), file([], 2, true)]);
+  assert.deepEqual(await partial.queryCatalog(), ['mt'], 'one missing state must not hide the others');
+  assert.deepEqual(partial.failed, ['https://example.invalid/2.parquet']);
+  await assert.rejects(set([file([], 2, true)]).queryCatalog(), /403/);
+} finally { console.error = logError; }
 console.log('Catalog and row-group selection checks passed');
