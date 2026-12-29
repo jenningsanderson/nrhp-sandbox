@@ -176,3 +176,11 @@ finish(b,6.1,10.4,
  ["Footprint wrong building (see mismatch) - held unchanged; random coursing as horizontal bands only, scissor trusses interior, bell (removed) not modelled"],
  "Footprint 2733m2 named Bair Family Student Center vs described cross-axial commons ~430m2: clearly wrong/merged successor. Model at nomination dims; held pending rematch.",
  held="Tier B sculpt: footprint 2733m2 Bair Family Student Center vs ~430m2 Prescott Commons; wrong/merged, held pending rematch.")
+
+# 2026-12-29 county-package redo (82003182 — Prescott Commons): the write above puts this
+# building at a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(_Path(__file__).parent / "candidate.gltf")

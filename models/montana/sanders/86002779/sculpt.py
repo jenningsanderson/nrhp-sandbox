@@ -111,3 +111,32 @@ finish(b,4.1,8.6,["Text: 28x40ft 1.5-story bungalow, half siding/half wood shing
 ["HELD footprint mismatch (below); palette inferred from B&W photo","Rafter tails/brackets simplified; west stair omitted"],
 "MAJOR: footprint 259m2, 24.8x22m diagonal merged polygon vs documented 28x40ft (104m2) house; model at true scale at centroid, needs rematch",
 held="Footprint clearly wrong vs nomination (259m2 merged diagonal vs 28x40ft house); sculpted at true scale, held pending rematch.")
+
+
+# --- county_package candidate ---
+# Legacy sculpt.py writes its model to by-gers/ or county models-by-gers/,
+# which pipeline.county_package does not reliably locate (it checks
+# candidate.gltf first, then public/, then an unkeyed models-by-gers glob
+# that can pick another building's model). Copy THIS building's model
+# (keyed by its GERS id from README.md) to candidate.gltf so the package
+# contains the correct geometry. Quality/held status unchanged.
+if __name__ == "__main__":
+    import re as _re
+    from pathlib import Path as _P
+    _here = _P(__file__).resolve().parent
+    _repo = next(q for q in _here.parents if (q / "pipeline/sculpt_lib.py").exists())
+    _readme = (_here / "README.md").read_text(errors="ignore") if (_here / "README.md").exists() else ""
+    _m = _re.search(r"gers_id:\s*'?([0-9a-f-]{36})", _readme)
+    _gers = _m.group(1) if _m else None
+    _srcs = []
+    if _gers:
+        _srcs += [_repo / "models/montana/by-gers" / _gers / "model.gltf",
+                  _here.parent / "models-by-gers" / f"{_gers}.gltf"]
+    _srcs.append(_repo / f"public/models/montana/{_here.name}.gltf")
+    _cand = _here / "candidate.gltf"
+    if _cand.exists():
+        _cand.unlink()
+    for _s in _srcs:
+        if _s.exists():
+            _cand.write_bytes(_s.read_bytes())
+            break

@@ -103,3 +103,11 @@ b.chimney(-2.0,0,h=6.6)                                 # central waiting-room c
 finish(b,3.3,6.6,["Text: 1-story 24x84ft, square E bay, wood-shingle overhanging gable, white clapboard, N 3x6/6, E bay windows+doors, W freight doors+high window, S blank, central chimney","Photos viewed: KEVIN gable end, long elevation w/ bay, chimney"],
 ["Bay inset into footprint rect (polygon lacks bay projection)","Sign lettering omitted (no textures)"],
 "Footprint 25.1x8.8m rect vs 24x84ft (7.3x25.6m): length matches, width incl. bay zone")
+
+# 2026-12-29 county-package redo (80002433 — Kevin Depot): finish() above writes this
+# building to a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(Path(__file__).parent / "candidate.gltf")

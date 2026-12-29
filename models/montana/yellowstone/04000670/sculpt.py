@@ -78,3 +78,11 @@ meta["independentReview"] = {"verdict": "fixed", "held": False, "footprintMismat
 meta["bestModel"]["independentRender"] = "pipeline/manual-review/04000670-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
+
+# 2026-12-29 county-package redo (04000670 — Armour Cold Storage): the write above puts this
+# building at a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(_Path(__file__).parent / "candidate.gltf")

@@ -143,3 +143,32 @@ b.box("wall",-2.6,0,5.0,5.7,0.8,0.8); b.box("roof",-2.6,0,5.7,5.95,1.0,1.0)  # r
 # eave brackets: small trim blocks under south eaves
 for x in range(-7,8,2): b.box("trim",x,-3.8,3.15 if x<0 else 5.65,3.4 if x<0 else 5.9,0.14,0.3)
 finish(b,5.9,8.6,["Text: 48x24ft, east 2-story/west freight 1-story, yellow clapboard brown trim, red asphalt gable, windowed bay facing track, freight doors no other fenestration","Photos1-3: separate east/west roof heights, south upper 3, east gable 2+2, bay, platform, chimney"],["West gable end blank per text (freight: no other fenestration); north vestibule is non-historic addition, included labeled","Privy not modeled (separate feature)","Bracket/dormer simplified"],"Footprint 19.7x12.2m stepped incl. platform vs text 14.6x7.3m; scaled to text, centroid/axis rooted")
+
+
+# --- county_package candidate ---
+# Legacy sculpt.py writes its model to by-gers/ or county models-by-gers/,
+# which pipeline.county_package does not reliably locate (it checks
+# candidate.gltf first, then public/, then an unkeyed models-by-gers glob
+# that can pick another building's model). Copy THIS building's model
+# (keyed by its GERS id from README.md) to candidate.gltf so the package
+# contains the correct geometry. Quality/held status unchanged.
+if __name__ == "__main__":
+    import re as _re
+    from pathlib import Path as _P
+    _here = _P(__file__).resolve().parent
+    _repo = next(q for q in _here.parents if (q / "pipeline/sculpt_lib.py").exists())
+    _readme = (_here / "README.md").read_text(errors="ignore") if (_here / "README.md").exists() else ""
+    _m = _re.search(r"gers_id:\s*'?([0-9a-f-]{36})", _readme)
+    _gers = _m.group(1) if _m else None
+    _srcs = []
+    if _gers:
+        _srcs += [_repo / "models/montana/by-gers" / _gers / "model.gltf",
+                  _here.parent / "models-by-gers" / f"{_gers}.gltf"]
+    _srcs.append(_repo / f"public/models/montana/{_here.name}.gltf")
+    _cand = _here / "candidate.gltf"
+    if _cand.exists():
+        _cand.unlink()
+    for _s in _srcs:
+        if _s.exists():
+            _cand.write_bytes(_s.read_bytes())
+            break

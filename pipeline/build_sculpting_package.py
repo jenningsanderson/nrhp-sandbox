@@ -410,15 +410,32 @@ def build_package(sculpt_dir: Path) -> dict:
     gers_m = re.search(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b",
                        src + readme)
     gers = gers_m.group(0) if gers_m else ""
-    verdict = parse_verdict(judge)
-    native = native_geometry_stages(src)
+    verdict = parse_verdict(judge) or parse_verdict(readme)
+    legacy = not any(k in src for k in ("def write(", "def write_stage", "def write_candidate", "cli_main("))
+    native = [3] if legacy else native_geometry_stages(src)
 
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
         native_bytes = {}
         for st in native:
             try:
-                native_bytes[st] = run_stage(sculpt_dir, st, tmp)
+                if legacy:
+                    r = subprocess.run([sys.executable, str(sculpt_dir / "sculpt.py")],
+                                       capture_output=True, text=True, cwd=sculpt_dir)
+                    cands = [sculpt_dir / "candidate.gltf",
+                             REPO / "public/models" / sculpt_dir.parent.parent.name / f"{ref}.gltf"]
+                    # NOTE: never fall back to county models-by-gers/*.gltf glob:
+                    # alphabetically-first is another building's geometry.
+                    found = next((c for c in cands if c.exists()), None)
+                    # legacy scripts often fail in a post-write render step;
+                    # a model file written this run is still the final model.
+                    import time as _t
+                    fresh = found and (_t.time() - found.stat().st_mtime < 600)
+                    if not found or (r.returncode != 0 and not fresh):
+                        raise RuntimeError(f"legacy sculpt.py failed:\n{r.stdout}\n{r.stderr}")
+                    native_bytes[st] = found.read_bytes()
+                else:
+                    native_bytes[st] = run_stage(sculpt_dir, st, tmp)
             except Exception as e:  # fall back to candidate for final stage
                 if st == max(native) and (sculpt_dir / "candidate.gltf").exists():
                     native_bytes[st] = (sculpt_dir / "candidate.gltf").read_bytes()
@@ -427,7 +444,12 @@ def build_package(sculpt_dir: Path) -> dict:
                     raise
     # Map native geometry onto refined protocol; rounds beyond 5 append.
     extra = [n for n in native if n >= 6]
-    if 5 in native:
+    if legacy:
+        plan = [(3, 3), (4, 3), (5, 3)]
+        notes = {3: "Legacy single-stage sculpt.py final geometry; stages 1-2 were not recorded as separate geometry (no fake iteration).",
+                 4: "Judge gate on candidate geometry; see review/quality in README.",
+                 5: "Ships with quality noted; iteration continues up to 10 rounds while improving."}
+    elif 5 in native:
         plan = [(1, 1), (2, 2), (3, 3), (4, 3), (5, 5)] + [(n, n) for n in extra]
         notes = {4: "Judge gate on stage-3 geometry.", 5: "Judge largest-fix applied; re-judged."}
         notes.update({n: f"Held-loop round {n} fix applied; independently re-judged."

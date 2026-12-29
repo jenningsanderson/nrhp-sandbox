@@ -22,3 +22,11 @@ panels(b,0,2,0.9,2.3,w=0.9,door_at=0);panels(b,2,2,0.9,2.3,w=0.9)
 b.chimney(-2,0,h=5.9);b.chimney(3,-1,h=5.9)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+
+# 2026-12-29 county-package redo (01000921 — Torgrimson Place): finish() above writes this
+# building to a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(_Path(__file__).parent / "candidate.gltf")

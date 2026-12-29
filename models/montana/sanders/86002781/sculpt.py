@@ -43,3 +43,32 @@ finish(b,["Built of rough-hammered stone blocks, the square-shaped structure is 
  ["Round columns as square posts; stone texture flat color","Primary facade taken as east edge e5 (dormer above entrance); south photo view shows dormer obliquely - orientation labeled inferred","Indep review: stone core inset from porch-inclusive polygon, columns at polygon edge; SE footprint notch held - no posts/rails on notch edges, hip roof still spans it as porch roof"],
  "Footprint 19.6x14.6m/176m2 L-shape includes encircling porch + pantry; indep review insets stone core ~1.6m inside polygon. SE notch vs square-plan text unresolved (held). Overture h4.43 vs ridge 6.35/chimney 7.5.",
  EAVE,RIDGE+1.15,[1],az=35)
+
+
+# --- county_package candidate ---
+# Legacy sculpt.py writes its model to by-gers/ or county models-by-gers/,
+# which pipeline.county_package does not reliably locate (it checks
+# candidate.gltf first, then public/, then an unkeyed models-by-gers glob
+# that can pick another building's model). Copy THIS building's model
+# (keyed by its GERS id from README.md) to candidate.gltf so the package
+# contains the correct geometry. Quality/held status unchanged.
+if __name__ == "__main__":
+    import re as _re
+    from pathlib import Path as _P
+    _here = _P(__file__).resolve().parent
+    _repo = next(q for q in _here.parents if (q / "pipeline/sculpt_lib.py").exists())
+    _readme = (_here / "README.md").read_text(errors="ignore") if (_here / "README.md").exists() else ""
+    _m = _re.search(r"gers_id:\s*'?([0-9a-f-]{36})", _readme)
+    _gers = _m.group(1) if _m else None
+    _srcs = []
+    if _gers:
+        _srcs += [_repo / "models/montana/by-gers" / _gers / "model.gltf",
+                  _here.parent / "models-by-gers" / f"{_gers}.gltf"]
+    _srcs.append(_repo / f"public/models/montana/{_here.name}.gltf")
+    _cand = _here / "candidate.gltf"
+    if _cand.exists():
+        _cand.unlink()
+    for _s in _srcs:
+        if _s.exists():
+            _cand.write_bytes(_s.read_bytes())
+            break

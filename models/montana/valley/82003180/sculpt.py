@@ -69,3 +69,11 @@ finish(b, eave=4.55, total=8.15,
   iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/82003180-render3.png', 'footprintCheck': '206m2 vs documented 121m2 excl porches (~150 incl porches/bay): inflated but shape/address fit, not clearly wrong', 'changes': ['Porch band windows narrowed with posts/mullions (was merged dark band)', 'Dormer casements separated; west windows narrowed', 'Eave bracket/rafter ends added; chimneys slimmed/muted'], 'gaps': ['Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held']},
   held=False,
   photo_pages="Photos PDF pp.1,3,5 (NW, S, W elevations); caption sheets interleaved")
+
+# 2026-12-29 county-package redo (82003180 — Sargent, Charles C., House): finish() above writes this
+# building to a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(Path(__file__).parent / "candidate.gltf")

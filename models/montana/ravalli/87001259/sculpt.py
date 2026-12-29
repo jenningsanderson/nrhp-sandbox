@@ -165,3 +165,32 @@ b.box("trim",mx,my,3.82,3.92,L*0.42,0.08,yaw=math.atan2(c[1]-a[1],c[0]-a[0]))  #
 b.box("trim",mx,my,0.82,0.92,L*0.42,0.08,yaw=math.atan2(c[1]-a[1],c[0]-a[0]))  # porch rail
 b.chimney(2.0,0,h=9.3)
 finish(b,6.1,9.3,["Text: L 2st Mansard white/cream, dormers cutting eave, porch spans ell+balcony, roof skirt between stories, cottage window south, 1/1 windows","Photos west/south: dormers, skirt, porch/balcony, plate window"],["Mansard top simplified flat cap","Ornament (brackets/dentils/cresting) simplified to bands","Chimneys replaced 1983 per text; one shown"],"Footprint L used as-is")
+
+
+# --- county_package candidate ---
+# Legacy sculpt.py writes its model to by-gers/ or county models-by-gers/,
+# which pipeline.county_package does not reliably locate (it checks
+# candidate.gltf first, then public/, then an unkeyed models-by-gers glob
+# that can pick another building's model). Copy THIS building's model
+# (keyed by its GERS id from README.md) to candidate.gltf so the package
+# contains the correct geometry. Quality/held status unchanged.
+if __name__ == "__main__":
+    import re as _re
+    from pathlib import Path as _P
+    _here = _P(__file__).resolve().parent
+    _repo = next(q for q in _here.parents if (q / "pipeline/sculpt_lib.py").exists())
+    _readme = (_here / "README.md").read_text(errors="ignore") if (_here / "README.md").exists() else ""
+    _m = _re.search(r"gers_id:\s*'?([0-9a-f-]{36})", _readme)
+    _gers = _m.group(1) if _m else None
+    _srcs = []
+    if _gers:
+        _srcs += [_repo / "models/montana/by-gers" / _gers / "model.gltf",
+                  _here.parent / "models-by-gers" / f"{_gers}.gltf"]
+    _srcs.append(_repo / f"public/models/montana/{_here.name}.gltf")
+    _cand = _here / "candidate.gltf"
+    if _cand.exists():
+        _cand.unlink()
+    for _s in _srcs:
+        if _s.exists():
+            _cand.write_bytes(_s.read_bytes())
+            break

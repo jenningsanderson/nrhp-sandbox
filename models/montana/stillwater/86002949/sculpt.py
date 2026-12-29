@@ -23,3 +23,11 @@ for e in (0,3):
 panels(b,1,4,2.6,5.0,w=1.1);panels(b,2,5,2.6,5.0,w=1.1,door_at=2);panels(b,2,5,0.35,1.25,w=0.9)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+
+# 2026-12-29 county-package redo (86002949 — Sandstone and Cobblestone Schools): finish() above writes this
+# building to a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(_Path(__file__).parent / "candidate.gltf")

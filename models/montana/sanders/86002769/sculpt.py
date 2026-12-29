@@ -119,3 +119,32 @@ b.box("roof",x,y,3.45,3.62,4.4,1.7,yaw=yaw)  # awning, left/west end of facade
 finish(b,7.4,8.3,["Text: 2-story brick-veneer hotel, north 8+8 sash w/ stone relieving arches, centered doors w/ gabled bracketed hood, picture windows+awning entry, corbeled cornice N+W, west entrance, east 1-story annex","Photo looking west: long 2-story brick facade, regular upper windows, storefront awnings, flat parapet roof"],
 ["East annex split from main block along inferred line in merged polygon; split position not documented","Palette: brick inferred from text, B&W photo"],
 "Footprint 600m2 trapezoid incl. east 1-story annex; indep review split main/annex along inferred line, outer walls follow polygon")
+
+
+# --- county_package candidate ---
+# Legacy sculpt.py writes its model to by-gers/ or county models-by-gers/,
+# which pipeline.county_package does not reliably locate (it checks
+# candidate.gltf first, then public/, then an unkeyed models-by-gers glob
+# that can pick another building's model). Copy THIS building's model
+# (keyed by its GERS id from README.md) to candidate.gltf so the package
+# contains the correct geometry. Quality/held status unchanged.
+if __name__ == "__main__":
+    import re as _re
+    from pathlib import Path as _P
+    _here = _P(__file__).resolve().parent
+    _repo = next(q for q in _here.parents if (q / "pipeline/sculpt_lib.py").exists())
+    _readme = (_here / "README.md").read_text(errors="ignore") if (_here / "README.md").exists() else ""
+    _m = _re.search(r"gers_id:\s*'?([0-9a-f-]{36})", _readme)
+    _gers = _m.group(1) if _m else None
+    _srcs = []
+    if _gers:
+        _srcs += [_repo / "models/montana/by-gers" / _gers / "model.gltf",
+                  _here.parent / "models-by-gers" / f"{_gers}.gltf"]
+    _srcs.append(_repo / f"public/models/montana/{_here.name}.gltf")
+    _cand = _here / "candidate.gltf"
+    if _cand.exists():
+        _cand.unlink()
+    for _s in _srcs:
+        if _s.exists():
+            _cand.write_bytes(_s.read_bytes())
+            break

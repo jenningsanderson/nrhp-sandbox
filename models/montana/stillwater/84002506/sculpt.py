@@ -165,3 +165,11 @@ finish(b,6.0,9.35,
  ["Footprint merged/elongated (see mismatch) - held unchanged; porch garland relief, return eaves simplified; siding pale yellow (original) vs white in 1983 photo/asbestos hardboard - labelled inference"],
  "Footprint 21.0x8.3m elongated L (136m2) vs basically square house + small rear kitchen projection: clearly merged/oversize length. Model sculpted at evidence scale axis-rooted in SE block; held pending rematch.",
  held="Tier B sculpt: footprint 21m elongated L vs basically-square house+small kitchen; merged/oversize, held from manifest/map pending rematch.")
+
+# 2026-12-29 county-package redo (84002506 — Hovda, Oliver H., House): finish() above writes this
+# building to a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(Path(__file__).parent / "candidate.gltf")

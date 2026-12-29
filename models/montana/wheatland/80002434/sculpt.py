@@ -81,3 +81,11 @@ finish(b,REF,ROOT,record,EAVE,TOTAL,
  "fixed",["L-shaped wings carved inside footprint, notch open at rear",
           "Corner bay at east corner with domed cupola and flagpole, replacing offset white tower",
           "Veranda deck on 7 columns/front with banister; cornice band; 10+7 bay fronts"],AZ)
+
+# 2026-12-29 county-package redo (80002434 — Graves Hotel): finish() above writes this
+# building to a by-gers/models-by-gers path the legacy package lookup does
+# not select (it would take the first county models-by-gers/*.gltf, i.e.
+# another building, or fail). Also write this sculpt's own final geometry
+# as candidate.gltf beside sculpt.py. Geometry and quality verdict are
+# unchanged; legacy single-stage, no fabricated stages 1-2.
+b.write(Path(__file__).parent / "candidate.gltf")
