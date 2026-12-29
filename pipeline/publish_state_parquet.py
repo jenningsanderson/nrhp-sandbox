@@ -19,13 +19,24 @@ import argparse, datetime, hashlib, json, sys, urllib.request
 from pathlib import Path
 
 import pyarrow.parquet as pq
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 BUCKET = "yetigeolabs-nrhp-usw2"
 REGION = "us-west-2"
 PUBLIC_BASE = "https://nrhp.yetigeolabs.com"
 PARQUET_TYPE = "application/vnd.apache.parquet"
-MIN_COVERAGE = 0.9  # share of the state's sculpt scripts that must be in the file
+MIN_COVERAGE = 0.9  # share of the state's publishable buildings that must be in the file
+
+
+def expected_rows(state_dir):
+    """Buildings with a sculpt script, minus those the index holds back for a better match."""
+    n = 0
+    for index in state_dir.glob("*/index.yaml"):
+        for e in ((yaml.safe_load(index.read_text()) or {}).get("models") or {}).values():
+            if e.get("status") != "held":
+                n += sum((index.parent / str(r) / "sculpt.py").exists() for r in e.get("nrhpRefs") or [])
+    return n
 
 
 def check(path, state, sculpted, allow_partial=False):
@@ -39,7 +50,7 @@ def check(path, state, sculpted, allow_partial=False):
     if set(states) != {state}:
         sys.exit(f"{path} holds {sorted(set(map(str, states))) or 'no rows'}, expected only {state}")
     if len(states) < MIN_COVERAGE * sculpted and not allow_partial:
-        sys.exit(f"{path} has {len(states)} of {state}'s {sculpted} sculpted buildings. "
+        sys.exit(f"{path} has {len(states)} of {state}'s {sculpted} sculpted buildings (not counting held ones). "
                  "Check the build's skipped list, or pass --allow-partial to publish it anyway.")
     return len(states)
 
@@ -92,11 +103,11 @@ def main():
     if a.state not in known:
         ap.error(f"unknown state {a.state!r}; choose from {', '.join(known)}")
     path = a.parquet or Path(f"{a.state}.parquet")
-    sculpted = sum(1 for _ in (ROOT / "models" / a.state).glob("*/*/sculpt.py"))
+    sculpted = expected_rows(ROOT / "models" / a.state)
     rows = check(path, a.state, sculpted, a.allow_partial)
     meta = release(path, a.state, rows, datetime.datetime.now(datetime.timezone.utc))
     print(json.dumps(meta, indent=2))
-    print(f"{rows} of {sculpted} sculpted buildings, {meta['bytes'] / 1e6:.1f} MB")
+    print(f"{rows} of {sculpted} sculpted buildings (not counting held ones), {meta['bytes'] / 1e6:.1f} MB")
     if not a.execute:
         print(f"Dry run: would upload to s3://{BUCKET}/{a.state}/. Add --execute to publish.")
         return

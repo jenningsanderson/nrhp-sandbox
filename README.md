@@ -163,8 +163,8 @@ uv run publish-state-parquet montana              # check only
 uv run publish-state-parquet montana --execute    # upload
 ```
 
-It refuses a file with under 90% of the state's sculpted buildings unless
-given `--allow-partial`. It never touches the all-states `latest.parquet`
+It refuses a file with under 90% of the state's sculpted buildings (not
+counting `held` ones) unless given `--allow-partial`. It never touches the all-states `latest.parquet`
 at the bucket root, which is what the map reads.
 
 Published copy: S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, bucket
