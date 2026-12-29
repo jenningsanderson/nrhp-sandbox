@@ -136,6 +136,16 @@ sculpt time; placement must use that origin, **never** the NRHP locator
 point (that put Helena's Civic Center 57.7 m off). Unverified anchors
 (complex/merged/reassigned) stay flagged in the index.
 
+## Footprint caches
+
+Montana and Washington scripts read their Overture footprint from
+`.cache-nrhp-match/` (not in git). `build-state-parquet` and the shared
+helpers refill whatever is missing, which takes about a minute; to do it by
+hand, run `uv run refill-footprints montana`. Footprints come from
+`models/model-anchors.json` first (the ones the models were sculpted from),
+then from the Overture release each state used. Overture keeps only its
+latest releases online, so once that one is gone the newest is used instead.
+
 ## Publishing: GeoParquet on S3
 
 `uv run build-state-parquet <state>` crawls a state directory, runs every

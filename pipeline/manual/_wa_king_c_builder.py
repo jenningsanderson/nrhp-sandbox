@@ -12,6 +12,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+import footprints
 REFS = {
  "75001853": ("e7eab61e-2af8-48af-be5a-456961ef47d0","Barnes Building"),
  "12001221": ("213c5a3d-12b4-48d2-9702-a116277d4002","Bay View Brewery"),
@@ -26,6 +28,7 @@ _CACHE=None
 def _building(gers):
     global _CACHE
     if _CACHE is None:
+        footprints.ensure("washington", gers)
         data=json.loads((ROOT/".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json").read_text())
         _CACHE={b["id"]:b for b in data}
     return _CACHE[gers]
