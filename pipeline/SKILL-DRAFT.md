@@ -75,3 +75,12 @@ lon/lat must be that origin, NEVER the NRHP locator point (Civic Center was
 sculpt time; pipeline/model_anchors.py backfills/audits models/model-anchors.json
 (bounds-validated); GeoParquet consumers override with verified anchors.
 Unverified (bounds mismatch: complex/merged/reassigned) keep index anchor, flagged.
+
+## Sculpting directory protocol (Jennings 2026-12-29)
+Per county: models/<state>/<county>/sculpting/<NRHP_ID>/
+- sculpt.py — new bespoke script, stage parameter (1 massing/roof, 2 openings/features/materials, 3 refinement, 4 judge fix)
+- iteration-1.png, iteration-2.png, iteration-3.png, iteration-4-judge.png — PNG render each round (small, pipeline/render_gltf_png.py)
+- README.md — evidence read/viewed, materials links, anchor (sculpt origin), what improved each round with renders embedded, gaps
+- JUDGE.md — independent blind judge (different agent id recorded), rubric massing/openings/features/materials/footprintFit, initial+final scores, largest discrepancy, fix, verdict. Pass: footprintFit>=3, no category<3, mean>=3.5. Else held.
+- candidate.gltf until judge passes; only then copy to models-by-gers/<GERS>.gltf and update index review block (sculptorAgentId, judgeAgentId, independence, scores, iterations).
+Rebuild-from-scratch proof: Lewis & Clark County 2026-12-29, all 55 records.

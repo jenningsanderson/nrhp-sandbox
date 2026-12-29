@@ -1,0 +1,7 @@
+# 02000048 Montana State Arsenal, Armory and Drill Hall — tranche E rebuild
+Status: finished/publishable in index (assumptive, score 25.3); candidate rebuilt, index/models-by-gers untouched.
+Evidence: index group/judge (Art Moderne 1940-42, 7-bay, flat roof/parapet, raised arched drill-hall roof, white + blue/black/gray bands, 4 pilasters beyond roofline, 3 double doors, bay window counts front 3/1/2 east 8/9 west 5/5 north 6/6; judge: signage band lettering not fabricated + flagpole, entry-bay panels removed, 3 east flank bays). Old script no docstring.
+Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000048.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000048.pdf ; https://npgallery.nps.gov/AssetDetail/NRIS/02000048
+Anchor: local (0,0)=footprint area centroid, GERS 16e71681-e607-4dd2-8514-3d012f5ef647; approx -112.032314,46.598619 bbox centre. NRHP point -112.032952,46.598382 locator only.
+Stages/improvements: 1 rotated polygon walls, flat cap, arched drill-hall vault -> 2 3 double doors, front/east/west/north windows, 4 roofline pilasters -> 3 colour bands, signage band, steps, flagpole+plain flag slab.
+Gaps: footprint front stepped/asymmetric vs symmetric 7-bay facade, entry west-of-centre in plan; glazing simplified; signage band only; rear third level/slope simplified; vault extent inferred; cached 2026-11-18 geometry not re-verified vs latest Overture.

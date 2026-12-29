@@ -1,0 +1,7 @@
+# 84002489 Methodist-Episcopal Church of Marysville — tranche E rebuild
+Status: finished publishable-ASSUMPTIVE in index; candidate rebuilt, index/models-by-gers untouched. Footprint identity inferred — confirm before index promotion.
+Evidence: old docstring + index (one-storey rectangular steep gable; square belfry over projecting west vestibule ~6ft; paired doors/transom; 2 windows flank entry; 3 6/6 windows each north/south; flared pyramidal belfry, ball-and-spire, louvered; clapboard covered corners; east board-and-batten 1958; sandstone foundation; chimney NW roof; weathered unpainted siding). Queue cabin c9da4429 rejected; rooted 8c0bdb19 13.5x7.5m Grand/3rd.
+Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002489.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002489.pdf ; https://npgallery.nps.gov/AssetDetail/NRIS/84002489
+Anchor: local (0,0)=footprint area centroid, GERS 8c0bdb19-1569-4511-9ba3-05b0feeb8fd4; approx -112.300091,46.750300 bbox centre. NRHP point -112.300411,46.751245 locator only (~105m).
+Stages/improvements: 1 nave/vestibule/belfry massing in rotated footprint frame -> 2 doors, flank+side windows, louver panels -> 3 ball-spire finial, louver slats, east battens, chimney (corner boards omitted after render check: dangled off rotated footprint).
+Gaps: footprint identity assumptive; heights photo-estimated; east gable window inferred; vestibule/belfry proud of footprint rectangle.

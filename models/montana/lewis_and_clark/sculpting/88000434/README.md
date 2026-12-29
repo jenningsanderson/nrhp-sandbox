@@ -1,0 +1,7 @@
+# 88000434 Algeria Shrine Temple — tranche E rebuild
+Status: finished/publishable in index (assumptive match score 29); candidate rebuilt, index/models-by-gers untouched.
+Evidence: index group/judge summary (Moorish Revival 1921; 35x50ft recessed Moorish arch; 5 arched double doors; west minaret 175ft/53.3m; east onion dome; red brick first floor, buff diamond brick above; barrel-vault auditorium 48ft; north 10 circular windows) and judge fix (light recess, dark tracery, distinct vault tone, stacked tower windows, diamond grid, balcony rail). Old script had no docstring.
+Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000434.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000434.pdf ; https://npgallery.nps.gov/AssetDetail/NRIS/88000434
+Anchor: local (0,0)=footprint area centroid, GERS 0e68ba88-65ff-4ab0-a54a-5c3d34eb55f6 (named Helena Civic Center); approx -112.040501,46.594855 bbox centre. NRHP point -112.039998,46.595243 locator only.
+Stages/improvements: 1 polygon walls+cap, barrel vault arc, flanking towers, minaret to 53.3m, east dome -> 2 light Moorish recess+dark blind arches, 5 doors, stacked tower windows, north 10 discs, side windows -> 3 stringcourse, diamond parapet band, coping, balcony rail, finial disc, vault lunette.
+Gaps: diamond brick simplified to rotated blocks; vault extent/axis inferred inside merged footprint incl. 1938-39 east addition; unseen elevations sparse; colours from text (B&W photos); candidate geometry cached 2026-11-18 queue, not re-verified vs latest Overture.

@@ -1,0 +1,7 @@
+# 97001381 Wolf Creek Hotel — tranche E rebuild
+Status: finished/publishable in index; candidate rebuilt, index/models-by-gers untouched.
+Evidence: old docstring + index/judge (2.5-storey rectangular high hipped roof, wide clapboards, shallow hipped front porch turned posts/concrete floor, two doorways centre+east, upper heads tie cornice, two hipped front dormers, cupola lost, east T-111 shed porch; attached log house west front-gable, full porch square posts, drop siding over logs — judge: brown + horizontal courses, distinct east shed). Queue east neighbour rejected; main 0b214590 227m2, log house 38a5c899 west.
+Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001381.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001381.pdf ; https://npgallery.nps.gov/AssetDetail/NRIS/97001381
+Anchor: local (0,0)=main-block footprint area centroid, GERS 0b214590-7535-441b-af40-70573b0a6e71; approx -112.070457,47.006439 bbox centre. Log house placed west by relative footprint position, offset approximate. NRHP point -112.070047,47.006239 locator only.
+Stages/improvements: 1 main hip-roof block, front porch, brown log house, east shed -> 2 two doors, 5 upper bays, porch posts, dormers, log-house openings -> 3 cornice, drop-siding courses, chimneys, steps.
+Gaps: ice house/shed outbuildings not modelled; rear bay rhythm inferred; log-house depth/offset from ML footprint approx; hip roof over bbox of irregular footprint.

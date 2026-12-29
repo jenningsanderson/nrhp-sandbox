@@ -1,0 +1,7 @@
+# 80004273 Silver Creek School — tranche E rebuild (HELD)
+Status: HELD in index — "merged footprint contradicts nomination dimensions; needs latest-Overture/satellite footprint split before any GERS assignment". Candidate is evidence-form only, held=true, overtureBuildingId=null in glTF extras; not sited, index/models-by-gers untouched.
+Evidence: index group/judge (1888 brick-veneer school, steep gable front, gabled entry vestibule, diamond gable window, tall side windows, lower north addition 3 windows, belfry gone by 1979 not modelled, rock foundation; original 50x42ft=15.2x12.8m vs candidate fd0040cc-89b5-49c7-bcf9-f1049c358cb9 16.8x10.2m/171m2 merging main+addition; judge photo 3 south windows). Old script no docstring.
+Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004273.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004273.pdf ; https://npgallery.nps.gov/AssetDetail/NRIS/80004273
+Anchor: local (0,0)=nomination-form main-block centre; NO GERS anchor. NRHP point -112.008305,46.660325 and candidate bbox centre approx -112.008572,46.660088 are locators/rejected siting, explicitly not sculpt origin.
+Stages/improvements: 1 nomination-size main+addition+vestibule massing -> 2 door/steps, 3 south + east + addition windows, true diamond gable window -> 3 chimney, vestibule/diamond trim, corner boards, eave trim.
+Gaps: main/addition split and front-west orientation inferred; colours dark red-brown from name+B&W; heights estimated; footprint split/rematch still required before any promotion.
