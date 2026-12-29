@@ -15,7 +15,7 @@ ModelLayer uses the same client for model blobs (cap 40 resident).
 Catalog/dots/search/extrusion exclusion come from `client.queryCatalog()`
 (catalog columns only) — GeoParquet is the only catalog, no fallback.
 Default parquet:
-https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet
+https://nrhp.yetigeolabs.com/latest.parquet
 (every model ships, quality columns noted; override VITE_PARQUET_URL).
 
 ## Develop / build / test

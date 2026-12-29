@@ -6,8 +6,10 @@ const row = { gers_id: 'g1', state: 'montana', publishable: true, lon: -112, lat
   name: 'Building', nrhp_refs: ['1', '2'], model_format: 'gltf', model_bytes: 100, model_blob: new Uint8Array([1]),
   materials_json: '{"text":"source"}', provenance_json: '{"gaps":["missing detail"]}' };
 const models = modelsFromRows([row, { ...row, state: 'oregon', gers_id: 'g2' },
-  { ...row, publishable: false }, { ...row, model_blob: null }]);
-assert.deepEqual(models.map(m => m.gers), ['g1', 'g2']);
+  { ...row, gers_id: 'g3', publishable: false },
+  { ...row, gers_id: 'g4', model_blob: undefined },   // catalog queries don't fetch blobs
+  { ...row, gers_id: 'g5', model_format: undefined }]);
+assert.deepEqual(models.map(m => m.gers), ['g1', 'g2', 'g4']);
 assert.equal(models[0].ref, '1');
 assert.equal(models[0].materials.text, 'source');
 assert.deepEqual(models[0].gaps, ['missing detail']);
