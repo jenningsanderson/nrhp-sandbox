@@ -1,6 +1,4 @@
-# County index schema — nrhp-county-index/v1
-
-Source of truth (Jennings, 2026-12-28):
+# nrhp-county-index/v1
 
 ```
 models/<state>/<county_slug>/index.yaml
@@ -61,5 +59,4 @@ at entry level win over `metadata.held`.
 
 ```
 python3 pipeline/county_index.py validate   # YAML, files, hashes, counts
-# No web manifest exists or is generated: GeoParquet is the only catalog.
 ```
