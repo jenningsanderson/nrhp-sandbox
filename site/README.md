@@ -14,9 +14,10 @@ Range requests only for intersecting row groups, column-pruned
 ModelLayer uses the same client for model blobs (cap 40 resident).
 Catalog/dots/search/extrusion exclusion come from `client.queryCatalog()`
 (catalog columns only) — GeoParquet is the only catalog, no fallback.
-Default parquet:
-https://nrhp.yetigeolabs.com/latest.parquet
-(every model ships, quality columns noted; override VITE_PARQUET_URL).
+Default parquet, one file per state (`STATES` in `src/geoparquet/client.ts`):
+`https://nrhp.yetigeolabs.com/<state>/latest.parquet`
+(every model ships, quality columns noted; override with VITE_PARQUET_URL,
+comma-separated for several files).
 
 ## Develop / build / test
     cd site && npm install

@@ -1,4 +1,4 @@
-// Live S3 test: footer once, Helena viewport range query, cache hit.
+// Live test: each state's footer once, Helena viewport range query, cache hit.
 import { GeoParquetProtocol } from '../src/geoparquet/protocol.ts';
 let requests=0, bytes=0; const orig=globalThis.fetch;
 globalThis.fetch=async(...a)=>{const r=await orig(...a); requests++;
@@ -17,4 +17,4 @@ console.log(JSON.stringify({footerReads:p.client.footerReads,
   blobBytes:q1.rows[0]?.model_blob?.byteLength,
   secondFetch:{fetched:q2.stats.rowGroupsFetched,cacheHits:q2.stats.cacheHits},
   requestsAfterFirst:afterFirst,totalRequests:requests,geojsonFeatures:gj.features.length},null,1));
-if(p.client.footerReads!==1||!q1.rows.length||q2.stats.rowGroupsFetched.length)process.exit(1);
+if(p.client.footerReads!==p.client.clients.length||p.client.failed.length||!q1.rows.length||q2.stats.rowGroupsFetched.length)process.exit(1);

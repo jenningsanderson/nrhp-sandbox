@@ -4,7 +4,7 @@ import maplibregl from 'maplibre-gl';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import type { NrhpModel } from '../types';
-import type { GeoParquetClient, NrhpRow } from '../geoparquet/client';
+import type { GeoParquetSet, NrhpRow } from '../geoparquet/client';
 import { modelsFromRows } from '../geoparquet/catalog.ts';
 
 export const MAX_LOADED = 40, MAX_CONCURRENT = 4, MIN_MODEL_ZOOM = 13.5;
@@ -24,10 +24,10 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
   private renderer?: THREE.WebGLRenderer; private scene?: THREE.Scene;
   private camera = new THREE.Camera();
   private map: maplibregl.Map;
-  private client: GeoParquetClient;
+  private client: GeoParquetSet;
   private onStatus: (s: string) => void;
   private onModels: (models: NrhpModel[], loadedGers: string[]) => void;
-  constructor(map: maplibregl.Map, client: GeoParquetClient,
+  constructor(map: maplibregl.Map, client: GeoParquetSet,
               onStatus: (s: string) => void,
               onModels: (models: NrhpModel[], loadedGers: string[]) => void) {
     this.map = map; this.client = client; this.onStatus = onStatus; this.onModels = onModels;

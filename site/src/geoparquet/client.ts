@@ -4,9 +4,12 @@
 import { asyncBufferFromUrl, parquetMetadataAsync, parquetReadObjects } from 'hyparquet';
 import { compressors } from 'hyparquet-compressors';
 
-export const DEFAULT_PARQUET_URL =
-  import.meta.env?.VITE_PARQUET_URL ??
-  'https://nrhp.yetigeolabs.com/latest.parquet';
+// States on the map. Each has its own file, uploaded by publish-state-parquet;
+// upload a new state's file before adding it here.
+const STATES = ['montana', 'oregon', 'washington'];
+export const DEFAULT_PARQUET_URLS: string[] =
+  import.meta.env?.VITE_PARQUET_URL?.split(',') ??
+  STATES.map(state => `https://nrhp.yetigeolabs.com/${state}/latest.parquet`);
 
 export interface Bbox { xmin: number; ymin: number; xmax: number; ymax: number }
 export interface NrhpRow {
@@ -21,6 +24,9 @@ export interface NrhpRow {
 export interface QueryStats {
   footerReads: number; rowGroupsTotal: number; rowGroupsSelected: number[];
   rowGroupsFetched: number[]; cacheHits: number; rows: number;
+}
+export interface ViewportOptions {
+  withModels?: boolean; limit?: number; center?: { lon: number; lat: number };
 }
 const MODEL_COLUMNS = ['gers_id','nrhp_refs','name','state','county','city','address',
   'status','publishable','lon','lat','height_m','bbox','model_blob','model_format',
@@ -63,7 +69,7 @@ export class GeoParquetClient {
   private inFlight = new Map<string, Promise<NrhpRow[]>>();  // dedup fetches
   private starts: number[] = [];
 
-  constructor(url = DEFAULT_PARQUET_URL) { this.url = url; }
+  constructor(url: string) { this.url = url; }
 
   /** Read footer/metadata exactly once; concurrent callers share promise. */
   init(): Promise<Metadata> {
@@ -119,7 +125,7 @@ export class GeoParquetClient {
     return parts.flat().filter(r => r.publishable !== false);
   }
 
-  async queryViewport(viewport: Bbox, { withModels = true, limit = 0, center }: { withModels?: boolean; limit?: number; center?: { lon: number; lat: number } } = {}):
+  async queryViewport(viewport: Bbox, { withModels = true, limit = 0, center }: ViewportOptions = {}):
       Promise<{ rows: NrhpRow[]; stats: QueryStats }> {
     const metadata = await this.init();
     const selected = selectRowGroups(metadata, viewport);
@@ -165,5 +171,50 @@ export class GeoParquetClient {
     return { rows, stats: { footerReads: this.footerReads,
       rowGroupsTotal: metadata.row_groups.length, rowGroupsSelected: selected,
       rowGroupsFetched: fetched.sort((a, b) => a - b), cacheHits, rows: rows.length } };
+  }
+}
+
+/** Several GeoParquet files (one per state) queried as one. A file that can't
+ *  be read is reported in `failed` and retried on the next query, so one
+ *  missing state doesn't take down the others. */
+export class GeoParquetSet {
+  readonly clients: GeoParquetClient[];
+  failed: string[] = [];
+
+  constructor(urls = DEFAULT_PARQUET_URLS) { this.clients = urls.map(url => new GeoParquetClient(url)); }
+
+  get footerReads() { return this.clients.reduce((n, c) => n + c.footerReads, 0); }
+
+  private async each<T>(run: (client: GeoParquetClient) => Promise<T>): Promise<T[]> {
+    const results = await Promise.allSettled(this.clients.map(run));
+    const ok: T[] = [], failed: string[] = []; let reason: unknown;
+    results.forEach((r, i) => {
+      if (r.status === 'fulfilled') { ok.push(r.value); return; }
+      failed.push(this.clients[i].url); reason = r.reason;
+      console.error(`Unable to read ${this.clients[i].url}`, r.reason);
+    });
+    this.failed = failed;
+    if (!ok.length) throw reason;
+    return ok;
+  }
+
+  async init() { await this.each(c => c.init()); }
+
+  async queryCatalog(): Promise<NrhpRow[]> {
+    return (await this.each(c => c.queryCatalog())).flat();
+  }
+
+  /** Files outside the viewport match no row groups, so they fetch nothing. */
+  async queryViewport(viewport: Bbox, options: ViewportOptions = {}): Promise<{ rows: NrhpRow[]; stats: QueryStats }> {
+    const parts = await this.each(c => c.queryViewport(viewport, options));
+    const stats: QueryStats = { footerReads: this.footerReads, rowGroupsTotal: 0,
+      rowGroupsSelected: [], rowGroupsFetched: [], cacheHits: 0, rows: 0 };
+    for (const { stats: s } of parts) {
+      // Number row groups across all files.
+      stats.rowGroupsSelected.push(...s.rowGroupsSelected.map(i => i + stats.rowGroupsTotal));
+      stats.rowGroupsFetched.push(...s.rowGroupsFetched.map(i => i + stats.rowGroupsTotal));
+      stats.rowGroupsTotal += s.rowGroupsTotal; stats.cacheHits += s.cacheHits; stats.rows += s.rows;
+    }
+    return { rows: parts.flatMap(p => p.rows), stats };
   }
 }

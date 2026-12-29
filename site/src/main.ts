@@ -17,7 +17,9 @@ try {
   // Catalog (dots/search/extrusion exclusion) comes from the GeoParquet
   // itself: catalog columns only, no model blobs, no fallback.
   const models = modelsFromRows(await protocol.client.queryCatalog());
-  status.set(`${models.length} manual models · zoom in to load them in place`);
+  const missing = protocol.client.failed.length;
+  status.set(`${models.length} manual models · zoom in to load them in place` +
+    (missing ? ` · ${missing} state file${missing > 1 ? 's' : ''} failed to load` : ''));
   const { map, layer, show } = await createMap(
     document.getElementById('map')!, models, protocol, detail, s => status.set(s));
   new SearchBox(hud, models, m => {
