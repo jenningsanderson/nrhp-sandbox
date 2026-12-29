@@ -3,7 +3,11 @@
 
 Source of truth (Jennings 2026-12-28):
   models/<state>/<county_slug>/index.yaml
-  models/<state>/<county_slug>/models-by-gers/<GERS_ID>.gltf
+  models/<state>/<county_slug>/<NRHP_REF>/sculpt.py + README.md
+GitHub is code only: model binaries/packages/parquet are generated
+(zip/S3), never committed, so validation checks sculpt scripts, not
+model files. Every model ships with quality noted; status/heldReason
+record quality/identity, they do not withhold a model.
 
 index.yaml schema nrhp-county-index/v1: see models/INDEX_SCHEMA.md
 Command:
@@ -71,34 +75,32 @@ def validate():
                     print("DUPLICATE GERS", state, gers); ok = False
                 seen_gers.add(gers)
                 assert (e["gersId"] == gers or (e["gersId"] is None and gers.startswith("unmatched-"))) and e["status"] in ("finished", "held", "queued", "unmatched")
-                assert e["publishable"] == (e["status"] == "finished")
+                # legacy publishable flag mirrors finished; shipping is
+                # ship-everything-with-quality, see INDEX_SCHEMA.md
                 if e["status"] == "finished": finished += 1; pub_refs += len(e["nrhpRefs"])
                 elif e["status"] == "held": held += 1
                 else: queued += 1
-                if e["modelFile"]:
-                    p = idx.parent / e["modelFile"]
-                    if not p.exists():
-                        print("MISSING", p); ok = False; continue
-                    files += 1
-                    if p.stat().st_size != e["bytes"] or sha256(p) != e["sha256"]:
-                        print("HASH/BYTES MISMATCH", p); ok = False
-                    hashes.setdefault(e["sha256"], []).append(gers)
-                elif e["status"] not in ("queued", "held", "unmatched"):
-                    print("NO FILE BUT NOT QUEUED", state, gers); ok = False
-            # every file on disk indexed
-            on_disk = {p.stem for p in (idx.parent / "models-by-gers").glob("*.gltf")} \
-                if (idx.parent / "models-by-gers").exists() else set()
-            indexed = {g for g, e in data["models"].items() if e["modelFile"]}
-            if on_disk != indexed:
-                print("UNINDEXED/MISSING FILES", idx, on_disk ^ indexed); ok = False
+                for ref in e["nrhpRefs"]:
+                    if (idx.parent / str(ref) / "sculpt.py").exists():
+                        files += 1
+            # every sculpt script on disk is indexed
+            on_disk = {p.parent.name for p in idx.parent.glob("*/sculpt.py")}
+            indexed = {str(r) for e in data["models"].values() for r in e["nrhpRefs"]}
+            if not on_disk <= indexed:
+                print("UNINDEXED SCULPT SCRIPTS", idx, on_disk - indexed); ok = False
         dup_hashes = {h: g for h, g in hashes.items() if len(g) > 1}
         print(f"{state}: entries={total} finished={finished} held={held} queued={queued} "
-              f"publishableRefs={pub_refs} modelFiles={files} duplicateHashes={len(dup_hashes)}")
+              f"publishableRefs={pub_refs} sculptScripts={files}")
     print("VALIDATE", "OK" if ok else "FAILED")
     return ok
 
 
-if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["validate"])
-    a = ap.parse_args()
+def main():
+    ap = argparse.ArgumentParser(prog="validate-county-indexes")
+    ap.add_argument("cmd", nargs="?", choices=["validate"], default="validate")
+    ap.parse_args()
     sys.exit(0 if validate() else 1)
+
+
+if __name__ == "__main__":
+    main()

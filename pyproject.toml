@@ -1,0 +1,29 @@
+[project]
+name = "nrhp-sandbox"
+version = "0.1.0"
+description = "NRHP buildings: individual 3D sculpt scripts, county indexes, GeoParquet publishing"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=11",
+    "pyarrow>=18",
+    "pyyaml>=6",
+    "requests>=2.32",
+    "shapely>=2",
+]
+
+[project.scripts]
+build-state-parquet = "pipeline.build_state_parquet:main"
+build-sculpting-package = "pipeline.build_sculpting_package:main"
+validate-county-indexes = "pipeline.county_index:main"
+migrate-layout = "pipeline.migrate_layout:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline"]
+
+[tool.uv]
+package = true

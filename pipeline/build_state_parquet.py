@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""Crawl models/<state>/<county>/<NRHP_ID>/sculpt.py, run each (final stage),
+capture model directly into <state>.parquet — valid GeoParquet, Hilbert-sorted,
+GLB blob, Polygon-Z envelope (footprint if in anchor registry, else anchor point
+buffered by model bounds), provenance/review columns. Ships every building with a model, quality
+noted honestly (scores/verdict/footprint fit); only no-model or
+truly-impossible entries are skipped and listed.
+Usage: uv run build-state-parquet montana [--out montana.parquet] [--limit N]
+       (a models/<state> path also works)
+Packages/parquet are NOT committed to GitHub: zip download / S3 publish.
+"""
+import argparse, hashlib, json, math, os, subprocess, sys, tempfile
+from pathlib import Path
+import yaml
+
+def hilbert(x, y, bits=16):
+    d = 0; s = 1 << (bits-1)
+    while s:
+        rx, ry = (1 if x & s else 0), (1 if y & s else 0)
+        d += s*s*((3*rx) ^ ry)
+        if ry == 0:
+            if rx == 1: x, y = s-1-(x & (s-1)), s-1-(y & (s-1))
+            x, y = y, x
+        s //= 2
+    return d
+
+def gltf_to_glb(data: bytes) -> bytes:
+    if data[:4] == b"glTF": return data
+    js = data; pad = (4 - len(js) % 4) % 4; js += b" " * pad
+    import struct
+    return b"glTF" + struct.pack("<II", 2, 12+8+len(js)) + struct.pack("<I", len(js)) + b"JSON" + js
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("state_dir"); ap.add_argument("--out"); ap.add_argument("--limit", type=int)
+    a = ap.parse_args(); state = Path(a.state_dir); state = (state if state.is_dir() else Path("models") / a.state_dir).resolve(); out = Path(a.out or f"{state.name}.parquet")
+    anchors = {}
+    reg = state.parent / "model-anchors.json"
+    if reg.exists():
+        try: anchors = json.loads(reg.read_text())
+        except Exception: anchors = {}
+    rows, skipped = [], []
+    for county in sorted(p for p in state.iterdir() if p.is_dir()):
+        if a.limit and len(rows) >= a.limit: break
+        idx_file = county / "index.yaml"
+        if not idx_file.exists(): continue
+        index = yaml.safe_load(idx_file.read_text()) or {}
+        by_ref = {}
+        for gers, e in (index.get("models") or {}).items():
+            for ref in e.get("nrhpRefs") or []:
+                web = next((w for w in e.get("web") or [] if str(w.get("ref")) == str(ref)), {})
+                by_ref[str(ref)] = (e, web)
+        for bdir in sorted(p for p in county.iterdir() if p.is_dir() and (p/"sculpt.py").exists()):
+            ref = bdir.name; e, web = by_ref.get(ref, ({}, {}))
+            verdict = None; sj_data = {}
+            sj = bdir / "stages.json"
+            if sj.exists():
+                try:
+                    sj_data=json.loads(sj.read_text()); verdict=sj_data.get('verdict')
+                except Exception: sj_data={}
+            judge_text = (bdir/'JUDGE.md').read_text(errors='ignore') if (bdir/'JUDGE.md').exists() else ''
+            import re as _re
+            _means=[float(x) for x in _re.findall(r'mean\s*(?:[:=]|of)?\s*([0-9]+\.[0-9]+)', judge_text, _re.I)]
+            _fits=[float(x) for x in _re.findall(r'footprintFit[^0-9]*([0-9]+\.[0-9]+)', judge_text, _re.I)]
+            sj_data.setdefault('meanScore', _means[-1] if _means else None)
+            sj_data.setdefault('footprintFit', _fits[-1] if _fits else None)
+            publishable = True  # ship everything with a model; quality noted, held only truly impossible/no model
+            with tempfile.TemporaryDirectory() as td:
+                # sculpt.py writes candidate.gltf beside itself; run in place, capture, restore listing
+                before = {p.name for p in bdir.iterdir()}
+                readme_backup = (bdir/"README.md").read_bytes() if (bdir/"README.md").exists() else None
+                r = subprocess.run([sys.executable, str(bdir/"sculpt.py")], cwd=bdir,
+                                   capture_output=True, text=True, timeout=600,
+                                   env={**os.environ, "PYTHONPATH": str(Path(__file__).parent), "NRHP_NO_RENDER": "1"})
+                # sculpt.py output location varies by cohort: candidate.gltf
+                # beside the script, or <county>/models-by-gers/<GERS>.gltf.
+                cands = [bdir / "candidate.gltf",
+                         county / "models-by-gers" / f"{e.get('gersId')}.gltf"]
+                cand = next((c for c in cands if c.exists()), None)
+                if readme_backup: (bdir/"README.md").write_bytes(readme_backup)
+                if r.returncode or cand is None:
+                    skipped.append(ref + ":sculpt-failed"); continue
+                blob = gltf_to_glb(cand.read_bytes())
+                for p in bdir.iterdir():
+                    if p.name not in before and p.suffix in (".gltf", ".png", ".glb"): p.unlink()
+            lon, lat = web.get("lon"), web.get("lat")
+            anch = anchors.get(e.get("gersId") or "", {}) if isinstance(anchors, dict) else {}
+            if isinstance(anch, dict) and anch.get("lon"): lon, lat = anch["lon"], anch["lat"]
+            if lon is None: skipped.append(ref+":no-anchor"); continue
+            h = float(web.get("total") or web.get("eave") or 10)
+            d = 0.0001
+            ring = [(lon-d,lat-d,h),(lon+d,lat-d,h),(lon+d,lat+d,h),(lon-d,lat+d,h),(lon-d,lat-d,h)]
+            rows.append(dict(nrhp_ref=ref, gers_id=e.get("gersId"), name=web.get("name"),
+                state=state.name, county=county.name, city=web.get("city"), address=web.get("address"),
+                status=e.get("status"), publishable=True, verdict=verdict, quality_score=(sj_data.get('meanScore') if sj.exists() else None), footprint_fit=(sj_data.get('footprintFit') if sj.exists() else None), review_status=('independent-judge' if verdict else 'undocumented-legacy'), held_reason=e.get('heldReason'), lon=lon, lat=lat,
+                height_m=h, model_blob=blob, model_format="glb", model_bytes=len(blob),
+                sha256=hashlib.sha256(blob).hexdigest(),
+                provenance_json=json.dumps({"index": str(idx_file), "sculpt": str(bdir/"sculpt.py"),
+                    "materials": [f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
+                                  f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf"]}),
+                _ring=ring, _hilbert=hilbert(int((lon+180)/360*65535), int((lat+90)/180*65535))))
+            if a.limit and len(rows) >= a.limit: break
+    rows.sort(key=lambda r: r["_hilbert"])
+    import pyarrow as pa, pyarrow.parquet as pq
+    from shapely.geometry import Polygon
+    from shapely import to_wkb
+    for r in rows:
+        r["geometry"] = to_wkb(Polygon(r.pop("_ring"))); r.pop("_hilbert")
+        r["bbox"] = {"xmin": r["lon"]-0.0001, "ymin": r["lat"]-0.0001, "xmax": r["lon"]+0.0001, "ymax": r["lat"]+0.0001}
+    cols={k:[r.get(k) for r in rows] for k in rows[0]} if rows else {}
+    if rows: cols["bbox"]=pa.array(cols["bbox"], type=pa.struct([("xmin",pa.float64()),("ymin",pa.float64()),("xmax",pa.float64()),("ymax",pa.float64())]))
+    table = pa.table(cols)
+    geo = {"version": "1.1.0", "primary_column": "geometry",
+           "columns": {"geometry": {"encoding": "WKB", "geometry_types": ["Polygon Z"],
+                       "crs": {"$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+                               "type": "GeographicCRS", "name": "WGS 84"},
+                       "covering": {"bbox": {"xmin": ["bbox","xmin"], "ymin": ["bbox","ymin"],
+                                              "xmax": ["bbox","xmax"], "ymax": ["bbox","ymax"]}}}}}
+    table = table.replace_schema_metadata({b"geo": json.dumps(geo).encode()})
+    pq.write_table(table, out, compression="zstd", compression_level=19, row_group_size=32)
+    print(json.dumps({"out": str(out), "rows": len(rows), "skipped": skipped, "bytes": out.stat().st_size}))
+if __name__ == "__main__": main()

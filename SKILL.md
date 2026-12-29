@@ -1,0 +1,139 @@
+---
+name: nrhp-buildings
+description: Produce NRHP building 3D models county by county — match NRHP records to Overture GERS footprints, sculpt each building individually from nomination text/photos, judge/regress-check/iterate up to 10 rounds, ship everything with quality noted, and publish stage packages and state GeoParquet from a code-only GitHub repo via uv.
+---
+
+# NRHP buildings — county sculpting skill
+
+Goal: *okay* 3D models of every building on the National Register of
+Historic Places, linked **Overture GERS ID ↔ NRHP ref ↔ 3D model**, on an
+accurate map where ordinary buildings stay quiet extrusions and NRHP
+buildings stand out as identifiable models. Buildings first; structures,
+sites, objects, and district-contributing buildings later. NRHP nomination
+text/photos are canonical for what a building is; Overture roots it in
+place and gets the size right. This skill is the producing process:
+county matching, individual sculpting, critical judging, and publishing
+as stage packages and GeoParquet.
+
+Unit of work is ALWAYS a county, in any state. One county run = one
+`index.yaml` census + its buildings' sculpt scripts. Nothing in the
+tooling is specific to a state or county: state/county are arguments or
+discovered from `models/<state>/<county>/`.
+
+GitHub is code only. Committed per building:
+`models/<state>/<county>/<NRHP_REF>/sculpt.py` + `README.md` (front
+matter: NRHP info, GERS, status, quality, materials links; body: evidence
++ judge review summaries), plus the county `index.yaml` (authoritative
+NRHP ref → GERS). Model binaries, stage packages, renders, and parquet
+are generated and distributed by zip, eventually direct to S3 — never
+committed. Workflows are manual-dispatch only; do not burn Actions
+allowance on per-push rebuilds.
+
+Every model is sculpted individually for its building. There is no other
+kind of model and no procedural generator. `pipeline/sculpt_lib.py` holds
+reusable primitives only (frames, walls/caps/roofs/openings, materials,
+writers, stage drivers); it chooses no massing, heights, bays, roof form,
+or features. Each `sculpt.py` is the individual specification — evidence,
+dimensions, stage `build()` functions, custom features — calling
+components with explicit values. Do not copy helper classes into scripts;
+do not add generator logic to `sculpt_lib`.
+
+## Phase 1 — County match → index.yaml (the matching report)
+
+1. Census all NRHP records in the county (ref, name, category, address,
+   city, point/polygon, listed date, significance) from NPS sources;
+   record retrieval date + source URLs.
+2. Bounds = envelope of NRHP points/polygons expanded by 1 km; record in
+   the index header.
+3. Fetch Overture buildings intersecting the bounds from the **latest**
+   Overture release (discover via `stac.overturemaps.org` at run start,
+   record the version, actually fetch it and re-verify GERS — cached older
+   geometry is not latest). Never use the OSM Overpass API.
+4. Match each building record: candidates within 100 m / intersecting
+   polygon, exact-address within 2 km. Score point-in-footprint, distance,
+   road-name +25, house-number +15, name similarity, polygon overlap;
+   penalties for merged/oversize footprints; already-matched GERS
+   excluded; duplicate claims flagged. Decide: score ≥ 34 with margin, or
+   nearest footprint ≤ 25 m with matching road (assumptive, flagged).
+   The nearest candidate is sometimes the wrong building — explicit
+   rejection + reassignment by size/address/name convergence, evidence
+   recorded. Unmatched stay in the index tiered A/B/C; structures tier S,
+   never forced into a footprint.
+5. Write `models/<state>/<county>/index.yaml`: complete census including
+   unmatched, match evidence, top candidates, nomination links, status.
+   Validate: every record exactly once, no GERS twice (shared-GERS refs
+   grouped), counts sum. No review gate — proceed to Phase 2.
+
+## Phase 2 — Sculpt queue, in index order
+
+6. Fetch nomination Text + Photos PDFs cache-first, sequentially with
+   pauses, stop on 429; label not-digitized/text-only/substitute. Read
+   Section 7, view the photos. Cache is shared by sculptor and judge.
+7. Write the building's own `sculpt.py`, rooted in the Overture footprint
+   (plan/orientation/scale), form/features from nomination + photos;
+   complexes model the matched building only and flag the rest. The final
+   `sculpt.py` builds the final model; it is updated each round and stage
+   is a parameter, so earlier stages reproduce earlier models:
+   1 footprint lock + massing, 2 identity (openings/features),
+   3 materials + refinement (candidate judged), 4 judge gate,
+   5+ fix rounds.
+8. Render from the photo viewpoint, compare, iterate. Most of the time
+   budget goes to sculpting and the judge loop — take your time, quality
+   over count.
+
+## Judge loop — ship everything, note quality, keep improving
+
+9. A separate, very critical judge (never the sculptor; same-agent second
+   passes labeled as such; agent IDs recorded) scores massing/roof,
+   openings/bays, features, materials/color, footprint fit against the
+   nomination text and photos. Pass bar: mean ≥ 3.5, no category < 3,
+   footprint fit ≥ 3. The stage-4 gate never silently changes the
+   geometry it scores.
+10. Below the bar triggers another fix round addressing the judge's
+    largest discrepancy, then independent re-judge — **up to 10 rounds as
+    long as the model keeps improving**. A model is never withheld for
+    scoring below the bar: it ships with quality scores, verdict,
+    footprint fit, and review status recorded (README front matter,
+    index, parquet columns), and iteration continues regardless. Only
+    no-model / truly impossible (demolished, no footprint after rematch
+    search in latest Overture, wrong identity) has nothing to ship, with
+    the evidence recorded in the index.
+11. **Regression + detail pass** on later rounds: compare stage N vs
+    N−1 — complexity added without evidence is a defect (regular square
+    windows becoming irregular overlapping shapes is a regression even if
+    a mean score rises). Check window/opening regularity and bay rhythm,
+    and verify silhouette details against the NPS description and images
+    in a separate detail pass: statues vs spires/finials, signage,
+    ornament, chimneys, dormers.
+
+## Anchors
+
+Sculpt origin is the footprint ring vertex-mean, recorded at sculpt time.
+Placement uses that origin, **never** the NRHP locator point. Unverified
+anchors (complex/merged/reassigned) stay flagged.
+
+## Packages and parquet (generated, not git)
+
+- `uv run build-sculpting-package models/<state>/<county>/<NRHP_REF>` —
+  inspectable package: `stages.html` viewer (stage stepper/slider,
+  ghost-previous, footprint+anchor, judge text + rubric, evidence links),
+  `stages.json` manifest, `stages/*.glb` actual stage models fetched
+  relatively. View with a local HTTP server or S3/Pages hosting; zip to
+  share. No embedded/duplicated variant.
+- `uv run build-state-parquet <state>` — crawls
+  `models/<state>/<county>/<NRHP_REF>/sculpt.py`, runs each final stage,
+  captures output directly into `<state>.parquet`: GeoParquet 1.1.0,
+  3D envelope geometry + bbox covering, GLB blob, Hilbert-sorted,
+  32-row groups, ZSTD-19, quality/provenance columns. Ships every model;
+  skipped no-model/impossible entries are listed.
+- `uv run validate-county-indexes` — YAML, sculpt scripts, counts.
+- Published parquet: S3 `yetigeolabs-nrhp-usw2` (versioned + latest),
+  manual-dispatch workflow only. GeoParquet is the only catalog; never
+  regenerate a web manifest.
+
+## Invariants
+
+NRHP canonical for what the building is; Overture roots/size. Uncertainty
+labeled, never smoothed. No OSM edits without explicit owner say-so —
+validated change records are prepared, not applied. Pace NPS fetches;
+stop on 429. New states only when the owner picks them.

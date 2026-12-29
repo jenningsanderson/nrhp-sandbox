@@ -28,7 +28,7 @@ running a sculpt.py does not update index.yaml or models-by-gers/.
 
 Usage:
     python3 pipeline/migrate_layout.py [--apply] [--force]
-                                       [--states montana oregon washington]
+                                       [--states <state> ...]  (default: every state under models/)
                                        [--report PATH]
 Default is a dry run printing the JSON report counts.
 """
@@ -383,7 +383,7 @@ def migrate(states, apply=False, force=False):
     orphan = sorted(manual_refs - mapped_refs)
     report["_orphan_manual_scripts"] = {
         "count": len(orphan),
-        "note": "pipeline/manual/<ref>.py with no MT/OR/WA index entry",
+        "note": "pipeline/manual/<ref>.py with no county-index entry in any state",
         "refs": orphan,
     }
     return report
@@ -393,11 +393,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--apply", action="store_true", help="write files (default dry run)")
     ap.add_argument("--force", action="store_true",
-                    help="regenerate manual-sourced destinations that already exist")
+                    help="regenerate destinations that already exist")
     ap.add_argument("--states", nargs="+",
-                    default=["montana", "oregon", "washington"])
+                    default=None, help="states under models/ (default: all)")
     ap.add_argument("--report", help="also write the JSON report to this path")
     a = ap.parse_args()
+    if not a.states:
+        a.states = sorted(d.name for d in (ROOT / 'models').iterdir() if d.is_dir())
     report = migrate(a.states, apply=a.apply, force=a.force)
     report["_mode"] = {"apply": a.apply, "force": a.force, "states": a.states}
     if a.report:
