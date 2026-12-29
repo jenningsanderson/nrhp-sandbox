@@ -1,33 +1,27 @@
 #!/usr/bin/env python3
-# 89001970 Gedamke, William, House, Gresham -- MANUAL bespoke sculpt, Oregon final tranche26.
-# Evidence read/viewed: 2-story Queen Anne cottage tri-gabled ell 25x40ft, patterned shingles 2nd story, beveled bays jetties brackets, front porch in ell angle, central brick chimney octagonal window; footprint 704m2 merged
-# Footprint-rooted on Overture GERS 9477ef93-4cd7-4efb-9fa3-c39ba3b24705 (queue area 704 m2, height 11.6, floors None, score 45.8). Front edge 3 (198deg, 19.2 m).
-import sys,math
+# 89001970 Gedamke, William, House -- MANUAL bespoke re-sculpt, Oregon Multnomah held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text Section 7 + Photos viewed
+# (cache conflation/oregon-multnomah/cache/89001970-*.pdf; 100011447 not digitized, substitute labelled).
+# 2st Queen Anne cottage tri-gabled ell 25x40ft L-plan, patterned shingles 2nd, beveled bays jetties brackets, porch in ell angle, central brick chimney octagonal window east; photo view south front on Powell
+# Match: Old 9477ef93 rectangle 704m2/21.3x34.8m contains Gresham Family Medicine place, exact 1304 E Powell point 56m SW outside polygon; no house-scale lobe, neighbours commercial 1294/1312 Powell - identity/siting not converged, house may be replaced
+# Latest Overture 2026-12-16.0 per-target +1km (conflation/oregon-multnomah/phase1.json);
+# claimed finished GERS excluded; no Overpass. Lobe coords UTM10N m rel chosen-polygon centroid.
+import sys, math
 sys.path.insert(0,'pipeline/manual')
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _oregon_finish import finish
-from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap
-REF='89001970'; AZ=335; EAVE=6.4; TOTAL=11.0; FRONT=3
-b=B(REF,wall=(0.76, 0.66, 0.52),roof=(0.4, 0.36, 0.32),trim=(0.9, 0.86, 0.76),accent=(0.28,0.30,0.32)); b.colors['brick']=(0.56,0.34,0.28); b.colors['stone']=(0.62,0.60,0.55)
-b.walls(EAVE,mat='wall')
-band(b,0.0,0.55,'stone',0.10)  # foundation/basement plinth from nomination
-b.gable_roof(EAVE,10.2,hip=False)  # footprint-rooted gable per nomination/photo
-panels(b,0,2,0.9,2.5,w=0.95,arch=False,door_at=None)  # edge 0 L=8.4m floor0
-panels(b,0,2,3.9,5.5,w=0.95,arch=False,door_at=None)  # edge 0 L=8.4m floor1
-panels(b,1,6,0.9,2.5,w=0.95,arch=False,door_at=None)  # edge 1 L=21.3m floor0
-panels(b,1,6,3.9,5.5,w=0.95,arch=False,door_at=None)  # edge 1 L=21.3m floor1
-panels(b,2,10,0.9,2.5,w=1.1,arch=False,door_at=None)  # edge 2 L=34.6m floor0
-panels(b,2,10,3.9,5.5,w=1.1,arch=False,door_at=None)  # edge 2 L=34.6m floor1
-panels(b,3,6,0.9,2.5,w=0.95,arch=False,door_at=3)  # edge 3 L=19.2m floor0
-panels(b,3,6,3.9,5.5,w=0.95,arch=False,door_at=None)  # edge 3 L=19.2m floor1
-panels(b,4,3,0.9,2.5,w=0.95,arch=False,door_at=None)  # edge 4 L=8.9m floor0
-panels(b,4,3,3.9,5.5,w=0.95,arch=False,door_at=None)  # edge 4 L=8.9m floor1
-panels(b,6,5,0.9,2.5,w=0.95,arch=False,door_at=None)  # edge 6 L=17.3m floor0
-panels(b,6,5,3.9,5.5,w=0.95,arch=False,door_at=None)  # edge 6 L=17.3m floor1
-# bespoke features from nomination/photo: 2-story Queen Anne cottage tri-gabled ell 25x40ft, patterned shingles 2nd story, beveled bays jetties brackets, front porch in ell angle, central brick chimney octagonal window
-porch_cols(b,FRONT,width_frac=0.45,h=3.0,depth=1.9,ncols=4); bay(b,FRONT,t=0.75,w=2.4,depth=0.9,h0=0.3,h1=3.2); bay(b,FRONT,t=0.75,w=2.4,depth=0.9,h0=3.55,h1=6.0)
-# render1 fix: compared render1 vs nomination photo/text; largest discrepancy corrected -- gablet(b,FRONT,t=0.35,w=3.2,h0=6.0,h=10.0); chimney_at(b,b.cx,b.cy,11.0)
-gablet(b,FRONT,t=0.35,w=3.2,h0=6.0,h=10.0); chimney_at(b,b.cx,b.cy,11.0)
-# independent reviewer (tranche26, did not sculpt): beveled bay narrowed, chimney total corrected, azimuth to front; held confirmed (704m2 vs 25x40ft house)
-finish(b,EAVE,TOTAL,['2-story Queen Anne cottage tri-gabled ell 25x40ft, patterned shingles 2nd story, beveled bays jetties brackets, front porch in ell angle, central brick chimney octagonal window; footprint 704m2 merged','Queue footprint 704m2 height 11.6 floors None score 45.8 front edge 3 (198deg)'],['Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain','Render iteration in REVIEW','Colours inferred where nomination photos are B&W','HELD: footprint-merged-or-wrong: 704m2/21.5x34.8m vs house 25x40ft (~93m2)'],materials=None,held=True,held_reason='footprint-merged-or-wrong: 704m2/21.5x34.8m vs house 25x40ft (~93m2)',mismatch='footprint-merged-or-wrong: 704m2/21.5x34.8m vs house 25x40ft (~93m2)',az=AZ,height_note='Eave/total from nomination stories/form + photo, checked vs Overture height')
+from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+REF='89001970'; EAVE=6.4; TOTAL=11.0; AZ=145
+b=B(REF,wall=(0.76,0.66,0.52),roof=(0.40,0.36,0.32),trim=(0.90,0.86,0.76),accent=(0.28,0.30,0.32))
+b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)
+# held form sculpt only, sited on SW lobe of merged polygon - NOT publishable siting
+cx,cy,sx,sy=-3,-9,7.6,12.2
+volume(b,rect_pts(cx,cy,sx,sy),EAVE); roof_prism(b,cx,cy,sy,sx,EAVE,TOTAL,yaw=math.pi/2)
+volume(b,rect_pts(cx+4,cy-3,6,7),5.6); roof_prism(b,cx+4,cy-3,6,7,5.6,8.8)
+for f in (0,1):
+ openings_rect(b,cx,cy,sx,sy,0,'N',2,0.9+f*2.9,2.5+f*2.9,door_at=0 if f==0 else None)
+ openings_rect(b,cx,cy,sx,sy,0,'E',4,0.9+f*2.9,2.5+f*2.9)
+porch_rect(b,cx,cy,sx,sy,0,'N',0.6,2.8,1.8,3)
+b.chimney(cx,cy,TOTAL+0.7)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+if n in ('2','3'):
+    b.box('glass',cx+sx/2+0.1,cy+2,4.2,5.2,0.25,0.9)  # JUDGE r1: octagonal east window absent; still held identity
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)

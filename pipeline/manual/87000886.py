@@ -1,46 +1,28 @@
-import sys,math
-from pathlib import Path
-sys.path.insert(0,str(Path(__file__).parent))
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _t10_helpers import *
-from _oregon_finish import finish
-REF='87000886'
-# Dosch, Henry E., Investment Property, Portland — bespoke manual sculpt, tranche23
-# Evidence read/viewed: Sec7: Dosch/Elliston joined structures rect ~35x70ft E-oriented, E Italianate 2st+basement drop siding symmetrical bracketed villa: 1-bay porch, two full-height polygonal bays flanking entry, bracketed cornices paneled friezes low hip, rear W 3st plain low-pitch; photos to verify bays/porch
-EV='Sec7: Dosch/Elliston joined structures rect ~35x70ft E-oriented, E Italianate 2st+basement drop siding symmetrical bracketed villa: 1-bay porch, two full-height polygonal bays flanking entry, bracketed cornices paneled friezes low hip, rear W 3st plain low-pitch; photos to verify bays/porch'
-FP='Queue footprint 393m2 height 9.14008617401123 floors 5 score 55.0 front azimuth 90 (nomination/photo)'
-GAPS=['Unseen elevations inferred from footprint bay rhythm; undocumented inference', 'Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour']
-b=B(REF,wall=(0.72, 0.66, 0.58),roof=(0.45, 0.4, 0.34),trim=(0.94, 0.92, 0.86),accent=(0.3, 0.26, 0.22))
-
-EAVE=6.6; TOTAL=9.2; AZ=90
-FRONT=front_edge(b,AZ)
-_cands=[]
-for _i,(_a,_c) in enumerate(b.edges()):
- _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
- _cands.append((_d-min(_L,24)*0.9,-_L,_i)) if _L>=3 else None  # reviewer: length-weighted front edge, skip tiny segments
-if _cands: FRONT=min(_cands)[2]
-b.walls(EAVE,mat='wall')
-b.gable_roof(EAVE,TOTAL,hip=True)
-openings(b,FRONT,2,EAVE,spacing=3.0,w=1.0,arch=False,storefront=False,win_h=1.5)
-band(b,6.0,6.6,'trim',0.18)
-porch_front(b,FRONT,0.26,1.8,3.4,2)
-bay_front(b,FRONT,2,EAVE,side=0.18,size=2.6)
-bay_front(b,FRONT,2,EAVE,side=0.82,size=2.6)
-# Independent review fix (separate reviewer, did not sculpt): east Italianate bays/porch hidden; render3 east front with full-height polygonal bays, 1-bay porch and bracketed cornice; held confirmed
-_a,_c=b.edges()[FRONT]; _n,_L=b.outward(_a,_c); _yaw=math.atan2(_c[1]-_a[1],_c[0]-_a[0])
-def _fp(t,off=0): return (_a[0]+(_c[0]-_a[0])*t+_n[0]*off,_a[1]+(_c[1]-_a[1])*t+_n[1]*off)
-def _fb(t,off,w,dep,h0,h1,mat='trim'):
- x,y=_fp(t,off); b.box(mat,x,y,h0,h1,w,dep,yaw=_yaw)
-def _cols(cnt,h,off=1.8,wf=0.85,r=0.18):
- for k in range(cnt):
-  t=(1-wf)/2+wf*(k/(cnt-1) if cnt>1 else .5); _fb(t,off,r*2,r*2,0,h,'trim')
-def _rail(h=0.9,off=1.8,wf=0.85): _fb(.5,off,_L*wf,0.08,h-0.12,h,'trim')
-def _pil(cnt,h0,h1,w=0.45):
- for k in range(cnt): _fb((k+.5)/cnt,0.16,w,0.3,h0,h1,'trim')
-def _gable_overlay():
- ax=b._axis(); yaw=math.atan2(ax[1],ax[0]); proj=[(p[0]-b.cx)*ax[0]+(p[1]-b.cy)*ax[1] for p in b.pts]; perp=[-ax[1],ax[0]]; pp=[(p[0]-b.cx)*perp[0]+(p[1]-b.cy)*perp[1] for p in b.pts]
- gable_prism(b,b.cx,b.cy,max(proj)-min(proj),max(pp)-min(pp),EAVE,TOTAL,yaw=yaw)
-bay_front(b,FRONT,2,EAVE,side=0.16,size=3.2); bay_front(b,FRONT,2,EAVE,side=0.84,size=3.2); porch_front(b,FRONT,0.3,2.0,3.5,3); band(b,6.0,6.65,'trim',0.24)
-
-finish(b,EAVE,TOTAL,[EV,FP],GAPS,materials=None,held=True,held_reason='Footprint 393m2 30.6x12.8m vs nomination ~35x70ft (228m2); length oversize merges adjacent mass, needs rematch',mismatch='footprint-oversize',az=125,height_note='Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence')
+#!/usr/bin/env python3
+# 87000886 Dosch, Henry E., Investment Property -- MANUAL bespoke re-sculpt, Oregon Multnomah held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text Section 7 + Photos viewed
+# (cache conflation/oregon-multnomah/cache/87000886-*.pdf; 100011447 not digitized, substitute labelled).
+# Elliston Apartments: joined structures 35x70ft, 2st Italianate wood front east with polygonal bays/porch + 3st rear, low-pitch hip, bracketed cornices; photo east elevation
+# Match: REASSIGNED a1acc8e4 named The Elliston contains 425 NW 18th Ave, 340.8m2/26.9x14.4m east bays articulate; old 598ada01 contains 325 NW 18th (wrong block south of Flanders) rejected; claimed Wickersham 410 excluded
+# Latest Overture 2026-12-16.0 per-target +1km (conflation/oregon-multnomah/phase1.json);
+# claimed finished GERS excluded; no Overpass. Lobe coords UTM10N m rel chosen-polygon centroid.
+import sys, math
+sys.path.insert(0,'pipeline/manual')
+from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+REF='87000886'; EAVE=6.6; TOTAL=9.2; AZ=90
+b=B(REF,wall=(0.72,0.66,0.58),roof=(0.45,0.40,0.34),trim=(0.94,0.92,0.86),accent=(0.30,0.26,0.22))
+b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)
+# east front section lower, west rear section taller (joined structures)
+volume(b,rect_pts(7,0,13,11.5),6.6); roof_prism(b,7,0,13,11.5,6.6,8.4,hip=True)
+volume(b,rect_pts(-6.5,0,14,12.5),9.0); roof_prism(b,-6.5,0,14,12.5,9.0,10.2,hip=True)
+for f in (0,1):
+ openings_rect(b,7,0,13,11.5,0,'E',3,0.9+f*2.9,2.6+f*2.9,door_at=1 if f==0 else None,arch=True)
+ openings_rect(b,0,0,26,12,0,'S',8,0.9+f*2.9,2.6+f*2.9,arch=True)
+ openings_rect(b,0,0,26,12,0,'N',8,0.9+f*2.9,2.6+f*2.9,arch=True)
+openings_rect(b,-6.5,0,14,12.5,0,'S',5,6.7,8.4,arch=True)
+for dy in (-3.6,3.6): b.box('wall',13.8,dy,0,6.6,1.4,2.6)  # polygonal bays east
+porch_rect(b,7,0,13,11.5,0,'E',0.35,3.0,1.8,4)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+if n in ('2','3'):
+    for dy in (-3.6,3.6): b.box('glass',14.6,dy,0.9,5.8,0.3,1.8)  # JUDGE r1: east bay glazing absent vs photo
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)

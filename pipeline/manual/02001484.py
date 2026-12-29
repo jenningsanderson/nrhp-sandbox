@@ -1,47 +1,30 @@
 #!/usr/bin/env python3
-# 02001484 Clarke--Mossman House, Portland -- MANUAL bespoke sculpt, Oregon tranche27 (final27).
-# Evidence read/viewed: c1893 Colonial Revival Classic Box 2st symmetrical square volume, full-width/wraparound porch, dormers, decorative entrance pediment, paired double-hung sash, weatherboard half-timber/stucco, brick foundation; photo porch + hip + dormer
-# Footprint-rooted on Overture GERS 6c458e43-a305-4ab0-bbe7-30b36b754d2a (queue area 305 m2, height 3.1, floors 1, score 45.0). Front edge 17 (E, 10.3 m).
-import sys,math
+# 02001484 Clarke--Mossman House -- MANUAL bespoke re-sculpt, Oregon Multnomah held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text Section 7 + Photos viewed
+# (cache conflation/oregon-multnomah/cache/02001484-*.pdf; 100011447 not digitized, substitute labelled).
+# c1893 Colonial Revival Classic Box 2st symmetrical square volume facing east, full-width/wraparound porch, hip dormers, entrance pediment, paired sash, weatherboard half-timber/stucco; photo porch+hip+dormer; later garage/master-suite addition west/south
+# Match: Old 6c458e43 contains 1625 NW 29th Ave (NRHP point 303m east, offset), articulated 305m2: east main-box lobe + west/north addition lobes; model main at full height, additions lower; claimed d28d082f excluded
+# Latest Overture 2026-12-16.0 per-target +1km (conflation/oregon-multnomah/phase1.json);
+# claimed finished GERS excluded; no Overpass. Lobe coords UTM10N m rel chosen-polygon centroid.
+import sys, math
 sys.path.insert(0,'pipeline/manual')
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _oregon_finish import finish
-REF='02001484'; AZ=90; EAVE=6.4; TOTAL=9.6; FRONT=17
-b=B(REF,wall=(0.86, 0.82, 0.72),roof=(0.4, 0.36, 0.32),trim=(0.94, 0.92, 0.86),accent=(0.28,0.30,0.32)); b.colors['brick']=(0.56,0.34,0.28); b.colors['stone']=(0.62,0.60,0.55)
-b.walls(EAVE,mat='wall')
-band(b,0.0,0.55,'stone',0.10)  # foundation/basement plinth from nomination
-b.gable_roof(EAVE,TOTAL,hip=True)  # footprint-rooted hipped roof
-panels(b,0,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 0 L=5.4m floor0
-panels(b,0,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 0 L=5.4m floor1
-panels(b,1,3,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 1 L=8.6m floor0
-panels(b,1,3,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 1 L=8.6m floor1
-panels(b,2,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 2 L=6.2m floor0
-panels(b,2,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 2 L=6.2m floor1
-panels(b,3,1,0.85,2.51,w=1.25,arch=False,door_at=None)  # edge 3 L=4.6m floor0
-panels(b,3,1,4.05,5.71,w=1.25,arch=False,door_at=None)  # edge 3 L=4.6m floor1
-panels(b,6,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 6 L=5.5m floor0
-panels(b,6,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 6 L=5.5m floor1
-panels(b,7,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 7 L=6.0m floor0
-panels(b,7,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 7 L=6.0m floor1
-panels(b,8,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 8 L=6.9m floor0
-panels(b,8,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 8 L=6.9m floor1
-panels(b,9,1,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 9 L=2.8m floor0
-panels(b,9,1,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 9 L=2.8m floor1
-panels(b,10,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 10 L=5.4m floor0
-panels(b,10,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 10 L=5.4m floor1
-panels(b,12,2,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 12 L=5.9m floor0
-panels(b,12,2,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 12 L=5.9m floor1
-panels(b,14,1,0.85,2.51,w=1.25,arch=False,door_at=None)  # edge 14 L=4.6m floor0
-panels(b,14,1,4.05,5.71,w=1.25,arch=False,door_at=None)  # edge 14 L=4.6m floor1
-panels(b,17,3,0.85,2.51,w=0.95,arch=False,door_at=1)  # edge 17 L=10.3m floor0
-panels(b,17,3,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 17 L=10.3m floor1
-panels(b,18,3,0.85,2.51,w=0.95,arch=False,door_at=None)  # edge 18 L=11.1m floor0
-panels(b,18,3,4.05,5.71,w=0.95,arch=False,door_at=None)  # edge 18 L=11.1m floor1
-from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap
-porch_cols(b,FRONT,width_frac=0.75,h=3.0,depth=2.1,ncols=5)
-dormer(b,b.cx+3.5,b.cy,7.4,w=1.4,d=1.4,h=1.3,yaw=1.57)
-band2(b,0.0,0.6,'brick',0.12)
-gablet(b,FRONT,t=0.5,w=2.8,h0=6.2,h=9.3)  # render1 fix: entrance pediment over porch centre
-# Independent reviewer fix (tranche27, separate agent): held confirmed; buried low gablet raised to pedimented hip dormer per Sec7/photo, porch narrowed
-finish(b,EAVE,TOTAL,['c1893 Colonial Revival Classic Box 2st symmetrical square volume, full-width/wraparound porch, dormers, decorative entrance pediment, paired double-hung sash, weatherboard half-timber/stucco, brick foundation; photo porch + hip + dormer','Queue footprint 305m2 height 3.1 floors 1 score 45.0 front edge 17 (E)'],['Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain', 'Render iteration in REVIEW', 'Colours inferred where nomination photos are B&W', 'HELD: Footprint 305m2 bbox24.6x19.4m vs Classic Box house+porch (~150m2); merges later garage/master-suite addition; needs rematch/split'],materials=None,held=True,held_reason='Footprint 305m2 bbox24.6x19.4m vs Classic Box house+porch (~150m2); merges later garage/master-suite addition; needs rematch/split',mismatch='footprint-mismatch',az=AZ,height_note='Eave/total from nomination stories/form + photo, checked vs Overture height')
+from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+REF='02001484'; EAVE=6.4; TOTAL=9.6; AZ=90
+b=B(REF,wall=(0.86,0.82,0.72),roof=(0.40,0.36,0.32),trim=(0.94,0.92,0.86),accent=(0.28,0.30,0.32))
+b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)
+cx,cy,sx,sy=6.1,-0.9,12.4,13.0
+volume(b,rect_pts(cx,cy,sx,sy),EAVE); roof_prism(b,cx,cy,sx,sy,EAVE,TOTAL,hip=True)
+for f in (0,1):
+ openings_rect(b,cx,cy,sx,sy,0,'E',3,0.9+f*2.9,2.6+f*2.9,door_at=1 if f==0 else None)
+ openings_rect(b,cx,cy,sx,sy,0,'S',4,0.9+f*2.9,2.6+f*2.9)
+ openings_rect(b,cx,cy,sx,sy,0,'N',4,0.9+f*2.9,2.6+f*2.9)
+porch_rect(b,cx,cy,sx,sy,0,'E',0.95,2.9,2.1,5)
+porch_rect(b,cx,cy,sx,sy,0,'S',0.6,2.9,1.9,4)
+dormer_rect(b,cx,cy,0,'E',0,EAVE,w=1.8)
+volume(b,rect_pts(-4,3,9,14),5.2); roof_prism(b,-4,3,14,9,5.2,7.6,hip=True,yaw=math.pi/2)  # west addition lower
+b.box('wall',-9,-6,0,2.9,6.8,6.1); b.box('roof',-9,-6,2.9,3.25,7.2,6.5)  # garage SW
+b.chimney(6,0,TOTAL+0.6)
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+if n in ('2','3'):
+    dormer_rect(b,cx,cy,0,'S',0,EAVE,w=1.6); dormer_rect(b,cx,cy,0,'N',0,EAVE,w=1.6)  # JUDGE r1: hip dormers missing side faces
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
