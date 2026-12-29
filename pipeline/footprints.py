@@ -32,7 +32,7 @@ def _wanted(state):
     """GERS id -> (lon, lat) or None, for every indexed building with a sculpt script."""
     out = {}
     for index in sorted((ROOT / "models" / state).glob("*/index.yaml")):
-        for gers, e in ((yaml.safe_load(index.read_text()) or {}).get("models") or {}).items():
+        for gers, e in ((yaml.load(index.read_text(), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}).get("models") or {}).items():
             if gers and any((index.parent / str(r) / "sculpt.py").exists() for r in e.get("nrhpRefs") or []):
                 out[gers] = next(((w["lon"], w["lat"]) for w in e.get("web") or [] if w.get("lon")), None)
     return out

@@ -189,6 +189,8 @@ def render(gltf_path, out_path, azimuth_deg, elev_deg=14, dist=50,
            target=(0, 3.5, 0), colors=None):
     """Z-buffer perspective render; azimuth = camera offset atan2(z,x) deg
     in glTF coords (x east, z south). NW camera = (-x,-z) => az -135."""
+    import os
+    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
     import numpy as np
     data = json.loads(Path(gltf_path).read_text())
     buf = base64.b64decode(data["buffers"][0]["uri"].split(",", 1)[1])

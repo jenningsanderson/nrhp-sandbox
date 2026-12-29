@@ -9,10 +9,12 @@ Usage: uv run build-state-parquet montana [--out montana.parquet] [--limit N]
        (a models/<state> path also works)
 Packages/parquet are NOT committed to GitHub: zip download / S3 publish.
 """
-import argparse, hashlib, json, math, os, subprocess, sys, tempfile
+import argparse, hashlib, json, math, os, subprocess, sys, tempfile, time
 from pathlib import Path
 import yaml
 from pipeline import footprints
+
+YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the C one is about 9x faster
 
 def hilbert(x, y, bits=16):
     d = 0; s = 1 << (bits-1)
@@ -31,6 +33,29 @@ def gltf_to_glb(data: bytes) -> bytes:
     import struct
     return b"glTF" + struct.pack("<II", 2, 12+8+len(js)) + struct.pack("<I", len(js)) + b"JSON" + js
 
+class Progress:
+    """Status on stderr; stdout stays the final JSON summary."""
+    def __init__(self, total):
+        self.total, self.done, self.skipped, self.start = total, 0, 0, time.monotonic()
+        self.live = sys.stderr.isatty()
+
+    def _print(self, line, end="\n"):
+        # On a terminal, wipe the live status line before printing over it.
+        print(("\r\033[K" if self.live else "") + line, end=end, file=sys.stderr, flush=True)
+
+    def running(self, name):
+        if self.live: self._print(f"[{self.done}/{self.total}] {name}", end="")
+
+    def finished(self, name, problem=None):
+        self.done += 1
+        if problem:
+            self.skipped += 1; self._print(f"  skipped {name}: {problem}")
+
+    def county(self, name, built):
+        elapsed = time.monotonic() - self.start
+        left = elapsed / self.done * (self.total - self.done) if self.done else 0
+        self._print(f"[{self.done}/{self.total}] {name}: {built} built, {elapsed:.0f}s elapsed, about {left:.0f}s left")
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("state_dir"); ap.add_argument("--out"); ap.add_argument("--limit", type=int)
     a = ap.parse_args(); state = Path(a.state_dir); state = (state if state.is_dir() else Path("models") / a.state_dir).resolve(); out = Path(a.out or f"{state.name}.parquet")
@@ -44,18 +69,22 @@ def main():
     # Older scripts write to these without creating them.
     for d in (public, state.parents[1] / "public/data/nrhp-enrich/manual-review"): d.mkdir(parents=True, exist_ok=True)
     rows, skipped = [], []
+    total = sum(1 for _ in state.glob("*/*/sculpt.py"))
+    progress = Progress(min(total, a.limit or total))
+    print(f"Building {progress.total} models for {state.name}", file=sys.stderr, flush=True)
     for county in sorted(p for p in state.iterdir() if p.is_dir()):
         if a.limit and len(rows) >= a.limit: break
         idx_file = county / "index.yaml"
         if not idx_file.exists(): continue
-        index = yaml.safe_load(idx_file.read_text()) or {}
-        by_ref = {}
+        index = yaml.load(idx_file.read_text(), Loader=YAML_LOADER) or {}
+        by_ref = {}; before_county = len(rows)
         for gers, e in (index.get("models") or {}).items():
             for ref in e.get("nrhpRefs") or []:
                 web = next((w for w in e.get("web") or [] if str(w.get("ref")) == str(ref)), {})
                 by_ref[str(ref)] = (e, web)
         for bdir in sorted(p for p in county.iterdir() if p.is_dir() and (p/"sculpt.py").exists()):
             ref = bdir.name; e, web = by_ref.get(ref, ({}, {}))
+            label = f"{county.name}/{ref} {web.get('name') or ''}".rstrip(); progress.running(label)
             verdict = None; sj_data = {}
             sj = bdir / "stages.json"
             if sj.exists():
@@ -88,14 +117,17 @@ def main():
                 cand = next((c for c in cands if mtime(c) not in (None, old[c])), None)
                 if readme_backup: (bdir/"README.md").write_bytes(readme_backup)
                 if r.returncode or cand is None:
-                    skipped.append(ref + ":sculpt-failed"); continue
+                    skipped.append(ref + ":sculpt-failed")
+                    error = (r.stderr.strip().splitlines() or [f"exit code {r.returncode}"])[-1]
+                    progress.finished(label, error if r.returncode else "ran, but wrote no model where the index's GERS ID says")
+                    continue
                 blob = gltf_to_glb(cand.read_bytes())
                 for p in bdir.iterdir():
                     if p.name not in before and p.suffix in (".gltf", ".png", ".glb"): p.unlink()
             lon, lat = web.get("lon"), web.get("lat")
             anch = anchors.get(e.get("gersId") or "", {}) if isinstance(anchors, dict) else {}
             if isinstance(anch, dict) and anch.get("lon"): lon, lat = anch["lon"], anch["lat"]
-            if lon is None: skipped.append(ref+":no-anchor"); continue
+            if lon is None: skipped.append(ref+":no-anchor"); progress.finished(label, "no location in the index" + (" (held)" if e.get("status") == "held" else "")); continue
             h = float(web.get("total") or web.get("eave") or 10)
             d = 0.0001
             ring = [(lon-d,lat-d,h),(lon+d,lat-d,h),(lon+d,lat+d,h),(lon-d,lat+d,h),(lon-d,lat-d,h)]
@@ -109,7 +141,10 @@ def main():
                     "materials": [f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
                                   f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf"]}),
                 _ring=ring, _hilbert=hilbert(int((lon+180)/360*65535), int((lat+90)/180*65535))))
+            progress.finished(label)
             if a.limit and len(rows) >= a.limit: break
+        progress.county(county.name, len(rows) - before_county)
+    print(f"Writing {out}...", file=sys.stderr, flush=True)
     rows.sort(key=lambda r: r["_hilbert"])
     import pyarrow as pa, pyarrow.parquet as pq
     from shapely.geometry import Polygon

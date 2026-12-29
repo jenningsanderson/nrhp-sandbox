@@ -93,5 +93,5 @@ def main():
     cli_main(SPEC, build, Path(__file__).parent, wall_color_from_stage=6,
              extras_factory=lambda stage: {"held":HELD,"stage":stage,"sculptOriginLocal":[0,0],"overtureRelease":"2026-12-16.0","footprintImpossible":"nearest 5a26bf41 12m2 446m S; none within 350m of -112.304174,46.578118 (NAD27 UTM 400137/5158903)",
         "method":"manual bespoke sculpt.py (tranche E rebuild); manual_lib primitives; no generic generator, no photo textures"},
-             held=HELD, set_bm_root=True)
+             held=HELD, set_bm_root=True, final_stage=6)
 if __name__=="__main__": main()

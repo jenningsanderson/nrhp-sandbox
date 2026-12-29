@@ -7,9 +7,6 @@ sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipe
 from sculpt_lib import polygon_walls, polygon_cap, rect_pts, onion_dome, ModelSpec, cli_main
 import manual_lib as ml
 from manual_lib import Builder, P
-# Footprint cache lives in sibling repo (restructured .cache-nrhp-match has no
-# overture-montana.json); point manual_lib.ROOT there only for footprint().
-ml.ROOT=Path.home()/"workspace/helena-procedural-buildings"
 import build_nrhp_models as bm
 
 REF="84002489"; NAME="Methodist-Episcopal Church of Marysville"; GERS='8c0bdb19-1569-4511-9ba3-05b0feeb8fd4'; HELD=True  # judge-demoted tranche E: footprintFit 2.5<3, assumptive identity unconfirmed
@@ -148,5 +145,5 @@ def main():
     cli_main(SPEC, build, Path(__file__).parent, wall_color_from_stage=None,
              extras_factory=lambda stage: {"held":HELD,"stage":stage,"sculptOriginLocal":[0,0],"overtureBuildingId":GERS,"overtureRelease":"2026-12-16.0","sculptOriginLonLat":[-112.300041,46.750300],"stage6":'identity confirmed: 287 Grand address point inside 8c0bdb19, marker Grand&3rd, satellite ridge; total length=footprint 13.5m incl vestibule; held pending judge',
         "method":"manual bespoke sculpt.py (tranche E rebuild); manual_lib primitives; no generic generator, no photo textures"},
-             held=HELD, set_bm_root=True)
+             held=HELD, set_bm_root=True, final_stage=6)
 if __name__=="__main__": main()

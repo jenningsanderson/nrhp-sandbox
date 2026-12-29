@@ -7,9 +7,6 @@ sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipe
 from sculpt_lib import polygon_walls, polygon_cap, rect_pts, onion_dome, ModelSpec, cli_main
 import manual_lib as ml
 from manual_lib import Builder, P
-# Footprint cache lives in sibling repo (restructured .cache-nrhp-match has no
-# overture-montana.json); point manual_lib.ROOT there only for footprint().
-ml.ROOT=Path.home()/"workspace/helena-procedural-buildings"
 import build_nrhp_models as bm
 
 REF="97001381"; NAME="Wolf Creek Hotel"; GERS='0b214590-7535-441b-af40-70573b0a6e71'; HELD=False
@@ -86,5 +83,5 @@ def main():
     cli_main(SPEC, build, Path(__file__).parent, wall_color_from_stage=None,
              extras_factory=lambda stage: {"held":HELD,"stage":stage,"sculptOriginLocal":[0,0],
         "method":"manual bespoke sculpt.py (tranche E rebuild); manual_lib primitives; no generic generator, no photo textures"},
-             held=HELD, set_bm_root=True)
+             held=HELD, set_bm_root=True, final_stage=4)
 if __name__=="__main__": main()

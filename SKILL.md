@@ -76,7 +76,8 @@ do not add generator logic to `sculpt_lib`.
    (plan/orientation/scale), form/features from nomination + photos;
    complexes model the matched building only and flag the rest. The final
    `sculpt.py` builds the final model; it is updated each round and stage
-   is a parameter, so earlier stages reproduce earlier models:
+   is a parameter (default: the latest; `cli_main` scripts set it with
+   `final_stage`), so earlier stages reproduce earlier models:
    1 footprint lock + massing, 2 identity (openings/features),
    3 materials + refinement (candidate judged), 4 judge gate,
    5+ fix rounds.

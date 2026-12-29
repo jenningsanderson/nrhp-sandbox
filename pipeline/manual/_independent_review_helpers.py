@@ -138,6 +138,8 @@ def steps(b, cx, cy, normal, width=1.8, top_h=0.9, n=4, mat="stone"):
 
 def render_z(path, out, az=35):
     """Z-buffer render (numpy) with simple lambert shading; no tri outlines."""
+    import os
+    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
     import numpy as np
     from PIL import Image
     data = json.loads(Path(path).read_text())

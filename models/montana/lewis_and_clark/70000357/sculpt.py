@@ -172,5 +172,5 @@ def main():
     cli_main(SPEC, build, Path(__file__).parent, wall_color_from_stage=7,
              extras_factory=lambda stage: {"held":HELD,"stage":stage,"sculptOriginLocal":[0,0],"overtureBuildingId":GERS,"overtureRelease":"2026-12-16.0","sculptOriginLonLat":[-112.035122,46.587844],"stage6":"rematch 0b7daa55 Original Governor's Mansion 304 N Ewing; index point 1.24km off; nomination+1970 photos; held pending judge","stage7":"pressed-brick wall baseColorFactor; turret openings 3 floors x3 faces; sloped porch roofs+fascia (was flat slab); stale inferred/not-sited heightNote replaced; held pending judge","heightNote":NOTE,"inference":"manual bespoke sculpt; no photo textures",
         "method":"manual bespoke sculpt.py (tranche E rebuild); manual_lib primitives; no generic generator, no photo textures"},
-             held=HELD, set_bm_root=True)
+             held=HELD, set_bm_root=True, final_stage=7)
 if __name__=="__main__": main()
