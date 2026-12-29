@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Upload a state's parquet (from build-state-parquet) to S3.
+
+Dry run by default: checks the file and prints what would be uploaded.
+Usage: uv run publish-state-parquet montana [--parquet montana.parquet] [--execute]
+
+Credentials are the usual AWS ones, never stored here: a local login
+(`aws sso login`, optionally AWS_PROFILE=...), or the role that the
+publish-parquet-s3 workflow assumes.
+
+Uploads:
+  <state>/v<YYYY-MM-DD>-<sha8>.parquet   never changes, cached for a year
+  <state>/latest.parquet                 copy, cached for 5 minutes
+  <state>/latest.json                    {version,url,latestUrl,sha256,bytes,rows,publishedAt}
+The all-states latest.parquet at the bucket root, which the map reads, is
+not touched.
+"""
+import argparse, datetime, hashlib, json, sys, urllib.request
+from pathlib import Path
+
+import pyarrow.parquet as pq
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+BUCKET = "yetigeolabs-nrhp-usw2"
+REGION = "us-west-2"
+PUBLIC_BASE = "https://nrhp.yetigeolabs.com"
+PARQUET_TYPE = "application/vnd.apache.parquet"
+MIN_COVERAGE = 0.9  # share of the state's publishable buildings that must be in the file
+
+
+def expected_rows(state_dir):
+    """Buildings with a sculpt script, minus those the index holds back for a better match."""
+    n = 0
+    for index in state_dir.glob("*/index.yaml"):
+        for e in ((yaml.safe_load(index.read_text()) or {}).get("models") or {}).values():
+            if e.get("status") != "held":
+                n += sum((index.parent / str(r) / "sculpt.py").exists() for r in e.get("nrhpRefs") or [])
+    return n
+
+
+def check(path, state, sculpted, allow_partial=False):
+    """Return the row count, or exit if this file shouldn't be published."""
+    if not path.is_file():
+        sys.exit(f"{path} not found. Build it first: uv run build-state-parquet {state}")
+    schema = pq.read_schema(path)
+    if b"geo" not in (schema.metadata or {}) or "state" not in schema.names:
+        sys.exit(f"{path} is not a GeoParquet file from build-state-parquet")
+    states = pq.read_table(path, columns=["state"])["state"].to_pylist()
+    if set(states) != {state}:
+        sys.exit(f"{path} holds {sorted(set(map(str, states))) or 'no rows'}, expected only {state}")
+    if len(states) < MIN_COVERAGE * sculpted and not allow_partial:
+        sys.exit(f"{path} has {len(states)} of {state}'s {sculpted} sculpted buildings (not counting held ones). "
+                 "Check the build's skipped list, or pass --allow-partial to publish it anyway.")
+    return len(states)
+
+
+def release(path, state, rows, now):
+    data = path.read_bytes()
+    digest = hashlib.sha256(data).hexdigest()
+    version = f"v{now.date().isoformat()}-{digest[:8]}"
+    return {"version": version,
+            "url": f"{PUBLIC_BASE}/{state}/{version}.parquet",
+            "latestUrl": f"{PUBLIC_BASE}/{state}/latest.parquet",
+            "sha256": digest, "bytes": len(data), "rows": rows,
+            "publishedAt": now.isoformat()}
+
+
+def upload(s3, path, state, meta):
+    """Versioned file first, so latest.* never points at something missing."""
+    versioned = f"{state}/{meta['version']}.parquet"
+    tags = {"sha256": meta["sha256"], "version": meta["version"]}
+    s3.upload_file(str(path), BUCKET, versioned, ExtraArgs={
+        "ContentType": PARQUET_TYPE, "Metadata": tags,
+        "CacheControl": "public, max-age=31536000, immutable"})
+    s3.copy_object(Bucket=BUCKET, Key=f"{state}/latest.parquet",
+                   CopySource={"Bucket": BUCKET, "Key": versioned},
+                   ContentType=PARQUET_TYPE, CacheControl="public, max-age=300",
+                   MetadataDirective="REPLACE", Metadata=tags)
+    s3.put_object(Bucket=BUCKET, Key=f"{state}/latest.json",
+                  Body=json.dumps(meta, indent=2).encode(),
+                  ContentType="application/json", CacheControl="public, max-age=300")
+
+
+def verify(meta):
+    size = meta["bytes"]
+    req = urllib.request.Request(meta["url"], headers={"Range": f"bytes={size - 4}-{size - 1}"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        if r.status != 206 or r.read() != b"PAR1":
+            sys.exit(f"Uploaded, but {meta['url']} did not serve the parquet footer")
+    print("Verified:", meta["url"])
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("state", help="state directory name under models/, e.g. montana")
+    ap.add_argument("--parquet", type=Path, help="default: <state>.parquet")
+    ap.add_argument("--execute", action="store_true", help="actually upload")
+    ap.add_argument("--allow-partial", action="store_true",
+                    help=f"publish even if under {MIN_COVERAGE:.0%} of the sculpted buildings are in the file")
+    a = ap.parse_args()
+    known = sorted(p.name for p in (ROOT / "models").iterdir() if p.is_dir())
+    if a.state not in known:
+        ap.error(f"unknown state {a.state!r}; choose from {', '.join(known)}")
+    path = a.parquet or Path(f"{a.state}.parquet")
+    sculpted = expected_rows(ROOT / "models" / a.state)
+    rows = check(path, a.state, sculpted, a.allow_partial)
+    meta = release(path, a.state, rows, datetime.datetime.now(datetime.timezone.utc))
+    print(json.dumps(meta, indent=2))
+    print(f"{rows} of {sculpted} sculpted buildings (not counting held ones), {meta['bytes'] / 1e6:.1f} MB")
+    if not a.execute:
+        print(f"Dry run: would upload to s3://{BUCKET}/{a.state}/. Add --execute to publish.")
+        return
+    import boto3
+    from botocore.exceptions import BotoCoreError, ClientError
+    try:
+        upload(boto3.Session(region_name=REGION).client("s3"), path, a.state, meta)
+    except (BotoCoreError, ClientError) as e:
+        sys.exit(f"Upload failed: {e}\nIf you're running locally, sign in with `aws sso login`.")
+    verify(meta)
+
+
+if __name__ == "__main__":
+    main()

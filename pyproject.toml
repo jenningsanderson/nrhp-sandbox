@@ -5,8 +5,10 @@ description = "NRHP buildings: individual 3D sculpt scripts, county indexes, Geo
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "boto3>=1.45.10",
     "pillow>=11",
     "pyarrow>=18",
+    "pyproj>=3.8.0",
     "pyyaml>=6",
     "requests>=2.32",
     "shapely>=2",
@@ -14,6 +16,8 @@ dependencies = [
 
 [project.scripts]
 build-state-parquet = "pipeline.build_state_parquet:main"
+refill-footprints = "pipeline.footprints:main"
+publish-state-parquet = "pipeline.publish_state_parquet:main"
 build-sculpting-package = "pipeline.build_sculpting_package:main"
 validate-county-indexes = "pipeline.county_index:main"
 migrate-layout = "pipeline.migrate_layout:main"

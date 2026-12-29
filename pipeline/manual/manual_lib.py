@@ -12,11 +12,13 @@ import io, json, math, struct, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import build_nrhp_models as bm
+import footprints
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
 
 def footprint(gers):
+    footprints.ensure("montana", gers)
     cache = json.loads((ROOT / ".cache-nrhp-match/overture-montana.json").read_text())
     b = [x for x in cache["buildings"] if x["id"] == gers][0]
     raw = bytes.fromhex(b["geometry_wkb_hex"])

@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import manual_lib as ml
 import build_nrhp_models as bm
+import footprints
 
 ROOT = Path(__file__).resolve().parents[2]
 WA_CACHE = ROOT / ".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json"
@@ -22,6 +23,7 @@ _cache = None
 def footprint_wa(gers):
     global _cache
     if _cache is None:
+        footprints.ensure("washington", gers)
         _cache = {x["id"]: x for x in json.loads(WA_CACHE.read_text())}
     b = _cache[gers]
     raw = bytes.fromhex(b["geometry_wkb_hex"])

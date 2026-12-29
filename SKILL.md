@@ -129,9 +129,12 @@ anchors (complex/merged/reassigned) stay flagged.
   3D envelope geometry + bbox covering, GLB blob, Hilbert-sorted,
   32-row groups, ZSTD-19, quality/provenance columns. Ships every model;
   skipped no-model/impossible entries are listed.
+- `uv run refill-footprints <montana|washington>` — refills the Overture
+  footprint cache the scripts read; the build does this itself.
 - `uv run validate-county-indexes` — YAML, sculpt scripts, counts.
-- Published parquet: S3 `yetigeolabs-nrhp-usw2` (versioned + latest),
-  manual-dispatch workflow only. GeoParquet is the only catalog; never
+- `uv run publish-state-parquet <state> [--execute]` — uploads that file
+  to `<state>/` in S3 `yetigeolabs-nrhp-usw2` (versioned + latest), run
+  locally or by the manual-dispatch workflow. GeoParquet is the only catalog; never
   regenerate a web manifest.
 
 ## Invariants

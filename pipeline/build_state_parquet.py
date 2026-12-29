@@ -12,6 +12,7 @@ Packages/parquet are NOT committed to GitHub: zip download / S3 publish.
 import argparse, hashlib, json, math, os, subprocess, sys, tempfile
 from pathlib import Path
 import yaml
+from pipeline import footprints
 
 def hilbert(x, y, bits=16):
     d = 0; s = 1 << (bits-1)
@@ -33,11 +34,15 @@ def gltf_to_glb(data: bytes) -> bytes:
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("state_dir"); ap.add_argument("--out"); ap.add_argument("--limit", type=int)
     a = ap.parse_args(); state = Path(a.state_dir); state = (state if state.is_dir() else Path("models") / a.state_dir).resolve(); out = Path(a.out or f"{state.name}.parquet")
+    footprints.ensure(state.name)
     anchors = {}
     reg = state.parent / "model-anchors.json"
     if reg.exists():
-        try: anchors = json.loads(reg.read_text())
+        try: anchors = {g: v for g, v in json.loads(reg.read_text())["anchors"].items() if v.get("verified")}
         except Exception: anchors = {}
+    public = state.parents[1] / "public" / "models" / state.name
+    # Older scripts write to these without creating them.
+    for d in (public, state.parents[1] / "public/data/nrhp-enrich/manual-review"): d.mkdir(parents=True, exist_ok=True)
     rows, skipped = [], []
     for county in sorted(p for p in state.iterdir() if p.is_dir()):
         if a.limit and len(rows) >= a.limit: break
@@ -68,14 +73,19 @@ def main():
                 # sculpt.py writes candidate.gltf beside itself; run in place, capture, restore listing
                 before = {p.name for p in bdir.iterdir()}
                 readme_backup = (bdir/"README.md").read_bytes() if (bdir/"README.md").exists() else None
+                # sculpt.py output location varies by cohort: candidate.gltf beside
+                # the script, <county>/models-by-gers/<GERS>.gltf,
+                # <state>/by-gers/<GERS>/model.gltf, or public/models/<state>/<REF>.gltf. Only take one this run wrote.
+                cands = [bdir / "candidate.gltf",
+                         county / "models-by-gers" / f"{e.get('gersId')}.gltf",
+                         state / "by-gers" / str(e.get("gersId")) / "model.gltf",
+                         public / f"{ref}.gltf"]
+                mtime = lambda c: c.stat().st_mtime_ns if c.exists() else None
+                old = {c: mtime(c) for c in cands}
                 r = subprocess.run([sys.executable, str(bdir/"sculpt.py")], cwd=bdir,
                                    capture_output=True, text=True, timeout=600,
                                    env={**os.environ, "PYTHONPATH": str(Path(__file__).parent), "NRHP_NO_RENDER": "1"})
-                # sculpt.py output location varies by cohort: candidate.gltf
-                # beside the script, or <county>/models-by-gers/<GERS>.gltf.
-                cands = [bdir / "candidate.gltf",
-                         county / "models-by-gers" / f"{e.get('gersId')}.gltf"]
-                cand = next((c for c in cands if c.exists()), None)
+                cand = next((c for c in cands if mtime(c) not in (None, old[c])), None)
                 if readme_backup: (bdir/"README.md").write_bytes(readme_backup)
                 if r.returncode or cand is None:
                     skipped.append(ref + ":sculpt-failed"); continue
@@ -89,11 +99,12 @@ def main():
             h = float(web.get("total") or web.get("eave") or 10)
             d = 0.0001
             ring = [(lon-d,lat-d,h),(lon+d,lat-d,h),(lon+d,lat+d,h),(lon-d,lat+d,h),(lon-d,lat-d,h)]
-            rows.append(dict(nrhp_ref=ref, gers_id=e.get("gersId"), name=web.get("name"),
+            rows.append(dict(nrhp_ref=ref, nrhp_refs=[ref] + [str(x) for x in e.get("nrhpRefs") or [] if str(x) != ref], gers_id=e.get("gersId"), name=web.get("name"),
                 state=state.name, county=county.name, city=web.get("city"), address=web.get("address"),
                 status=e.get("status"), publishable=True, verdict=verdict, quality_score=(sj_data.get('meanScore') if sj.exists() else None), footprint_fit=(sj_data.get('footprintFit') if sj.exists() else None), review_status=('independent-judge' if verdict else 'undocumented-legacy'), held_reason=e.get('heldReason'), lon=lon, lat=lat,
                 height_m=h, model_blob=blob, model_format="glb", model_bytes=len(blob),
-                sha256=hashlib.sha256(blob).hexdigest(),
+                model_sha256=hashlib.sha256(blob).hexdigest(),
+                materials_json=json.dumps(web["materials"]) if web.get("materials") else None,
                 provenance_json=json.dumps({"index": str(idx_file), "sculpt": str(bdir/"sculpt.py"),
                     "materials": [f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
                                   f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf"]}),
