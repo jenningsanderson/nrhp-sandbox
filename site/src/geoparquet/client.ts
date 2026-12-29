@@ -6,7 +6,7 @@ import { compressors } from 'hyparquet-compressors';
 
 export const DEFAULT_PARQUET_URL =
   import.meta.env?.VITE_PARQUET_URL ??
-  'https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet';
+  'https://nrhp.yetigeolabs.com/latest.parquet';
 
 export interface Bbox { xmin: number; ymin: number; xmax: number; ymax: number }
 export interface NrhpRow {

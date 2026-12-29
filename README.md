@@ -180,10 +180,11 @@ at the bucket root, which is what the map reads.
 Published copy: S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, bucket
 root), versioned `v<date>-<sha8>.parquet` + `latest.parquet` +
 `latest.json`; public endpoint
-`https://yetigeolabs-nrhp-usw2.s3.us-west-2.amazonaws.com/latest.parquet`
+`https://nrhp.yetigeolabs.com/latest.parquet`
 (range requests + CORS verified). The older `yetigeolabs-usw2` bucket is
 a different, private project — never publish there. CloudFront
-(`nrhp.yetigeolabs.com`) is planned, not yet the public path.
+serves the file; don't link to the bucket's S3 address, which will be made
+private.
 
 ## Map site
 
