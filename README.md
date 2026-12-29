@@ -153,6 +153,20 @@ geometry (Polygon Z / MultiPolygon Z, z = total height) + bbox covering,
 GLB `model_blob`, Hilbert-sorted over the dataset extent, 32-row groups,
 ZSTD-19 — readers range-fetch only intersecting row groups.
 
+`uv run publish-state-parquet <state>` checks that file and uploads it to
+`<state>/` in the bucket below (versioned file, `latest.parquet`,
+`latest.json`). It is a dry run unless given `--execute`:
+
+```bash
+aws sso login                                     # or AWS_PROFILE=... for another profile
+uv run publish-state-parquet montana              # check only
+uv run publish-state-parquet montana --execute    # upload
+```
+
+It refuses a file with under 90% of the state's sculpted buildings unless
+given `--allow-partial`. It never touches the all-states `latest.parquet`
+at the bucket root, which is what the map reads.
+
 Published copy: S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, bucket
 root), versioned `v<date>-<sha8>.parquet` + `latest.parquet` +
 `latest.json`; public endpoint
@@ -177,8 +191,8 @@ GitHub Actions allowance is not to be burned on per-push rebuilds. The
 only workflows are **manual-dispatch** (`workflow_dispatch`), owner-landed
 in `.github/workflows/`:
 
-- **publish-parquet-s3** — build + publish the parquet to
-  `yetigeolabs-nrhp-usw2` via GitHub OIDC when the owner dispatches it.
+- **publish-parquet-s3** — runs the same two commands for the state the
+  owner picks at dispatch, signing in to AWS via GitHub OIDC.
 - **publish-site-vite** — build `site/dist` and deploy when dispatched.
 
 No push triggers, no scheduled rebuilds. After any publish, verify served
@@ -203,6 +217,12 @@ uv run validate-county-indexes
 
 # State parquet from sculpt scripts
 uv run build-state-parquet montana
+
+# Check it, then upload it to S3 with --execute
+uv run publish-state-parquet montana
+
+# Tests
+uv run python -m unittest discover -s tests
 
 # Stages packages for a county (local dir; zip to share)
 uv run build-sculpting-package models/montana/lewis_and_clark/81000660

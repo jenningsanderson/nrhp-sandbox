@@ -1,0 +1,59 @@
+import datetime, json, tempfile, unittest
+from pathlib import Path
+
+import pyarrow as pa, pyarrow.parquet as pq
+
+from pipeline import publish_state_parquet as pub
+
+
+class PublishStateParquet(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup)
+        self.path = Path(tmp.name) / "montana.parquet"
+
+    def write(self, states, geo=True):
+        t = pa.table({"state": pa.array(states, pa.string())})
+        pq.write_table(t.replace_schema_metadata({b"geo": b"{}"} if geo else None), self.path)
+
+    def test_accepts_complete_state(self):
+        self.write(["montana"] * 9)
+        self.assertEqual(pub.check(self.path, "montana", 10), 9)
+
+    def test_rejects_unpublishable_files(self):
+        with self.assertRaisesRegex(SystemExit, "Build it first"):
+            pub.check(self.path, "montana", 1)
+        for states, geo, message in [(["montana", "oregon"], True, "expected only montana"),
+                                     ([], True, "no rows"),
+                                     (["montana"], False, "not a GeoParquet")]:
+            self.write(states, geo)
+            with self.subTest(message), self.assertRaisesRegex(SystemExit, message):
+                pub.check(self.path, "montana", 1)
+
+    def test_partial_state_needs_the_flag(self):
+        self.write(["montana"] * 8)
+        with self.assertRaisesRegex(SystemExit, "8 of montana's 10"):
+            pub.check(self.path, "montana", 10)
+        self.assertEqual(pub.check(self.path, "montana", 10, allow_partial=True), 8)
+
+    def test_uploads_only_under_the_state_and_versioned_first(self):
+        calls = []
+
+        class S3:
+            def upload_file(self, path, bucket, key, ExtraArgs): calls.append((bucket, key, ExtraArgs))
+            def copy_object(self, **k): calls.append((k["Bucket"], k["Key"], k))
+            def put_object(self, **k): calls.append((k["Bucket"], k["Key"], k))
+
+        self.write(["montana"])
+        now = datetime.datetime(2026, 12, 29, tzinfo=datetime.timezone.utc)
+        meta = pub.release(self.path, "montana", 1, now)
+        pub.upload(S3(), self.path, "montana", meta)
+        versioned = f"montana/v2026-12-29-{meta['sha256'][:8]}.parquet"
+        self.assertEqual([c[1] for c in calls], [versioned, "montana/latest.parquet", "montana/latest.json"])
+        self.assertEqual({c[0] for c in calls}, {"yetigeolabs-nrhp-usw2"})
+        self.assertEqual(calls[1][2]["CopySource"]["Key"], versioned)
+        self.assertIn("immutable", calls[0][2]["CacheControl"])
+        self.assertEqual(json.loads(calls[2][2]["Body"])["url"], f"https://nrhp.yetigeolabs.com/{versioned}")
+
+
+if __name__ == "__main__":
+    unittest.main()
