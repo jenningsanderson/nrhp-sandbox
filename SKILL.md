@@ -77,12 +77,37 @@ do not add generator logic to `sculpt_lib`.
    complexes model the matched building only and flag the rest. Work in
    this order: 1 footprint lock + massing, 2 identity (openings/features),
    3 materials + refinement (candidate judged), 4 judge gate, 5+ fix
-   rounds. These are steps in the work, not branches in the code: each
-   round edits the model in place, and git history keeps earlier versions.
-   See "The committed sculpt.py" below.
+   rounds. Each round edits `sculpt.py` in place, then saves the model it
+   built for the package (see "What a run produces" below).
 8. Render from the photo viewpoint, compare, iterate. Most of the time
    budget goes to sculpting and the judge loop — take your time, quality
    over count.
+
+### What a run produces
+
+**The package (not in git)** shows how the model developed. While sculpting,
+save each round's model in the building's folder, before changing the script
+for the next round:
+
+```bash
+mkdir -p rounds && uv run python sculpt.py && cp candidate.gltf rounds/stage-1.gltf
+```
+
+Use the numbers in step 7. The judge gate scores stage 3 unchanged, so there
+is no `stage-4.gltf`; the first fix is `stage-5.gltf`. A round that made the
+model worse is still worth saving: take the change back out of `sculpt.py`,
+then save that result as the next round. When the last round is saved, run
+`uv run build-sculpting-package <building-dir>`, which puts every saved round
+in the viewer. It fails if `sculpt.py` doesn't build the last saved round.
+The judge's full reviews go in `JUDGE.md` in the same folder; the viewer shows
+their text, scores and verdict. Build the package in the same run: `rounds/`
+and `JUDGE.md` exist only on this machine and in the county zip. To continue
+an earlier building, restore both from the zip first and number on from there.
+
+**The commit** is only the final `sculpt.py` and `README.md`, plus the
+county's `index.yaml` and `README.md`. The building's README describes each
+stage in words: what was built or changed and why, the judge's scores and
+largest discrepancy, and any change that was taken back out.
 
 ### The committed sculpt.py
 
@@ -92,7 +117,8 @@ the best model so far:
 
 - **No arguments needed.** `python sculpt.py` writes the best model to
   `candidate.gltf` beside the script and exits 0.
-- **Only the final model.** No stage parameter, no `stage >= N` blocks, no
+- **Only the final model.** Earlier stages live in the package and the
+  README, not here. No stage parameter, no `stage >= N` blocks, no
   superseded geometry or unused code. Fold each accepted fix into `build()`;
   if a round makes the model worse, take it back out.
 - **Only inputs in the repo, or ones it can refill.** Load footprints
