@@ -16,8 +16,26 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Uses the build action directly: that repo's reusable publish.yml is rejected by GitHub.
 jobs:
-  publish:
-    uses: jenningsanderson/slides/.github/workflows/publish.yml@main
-    with:
-      base-url: /nrhp-sandbox/   # set here, not in config.yaml, where it would break the local preview
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jenningsanderson/slides@main
+        with:
+          base-url: /nrhp-sandbox/   # set here, not in config.yaml, where it would break the local preview
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
