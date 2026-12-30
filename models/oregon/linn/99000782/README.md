@@ -52,7 +52,7 @@ anchor:
 
 28485 Brownsville Rd., Brownsville, Linn County, Oregon.
 
-Status **finished**. GERS `f236f04d-fe76-4102-84f7-c0ea9d74e7bc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f236f04d-fe76-4102-84f7-c0ea9d74e7bc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000782.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

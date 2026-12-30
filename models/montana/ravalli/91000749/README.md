@@ -55,7 +55,7 @@ anchor:
 
 113 College St., Stevensville, Ravalli County, Montana.
 
-Status **finished**. GERS `c78de2ca-9b1e-4576-a3c3-254a046015b4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c78de2ca-9b1e-4576-a3c3-254a046015b4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000749.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

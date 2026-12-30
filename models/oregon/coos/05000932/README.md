@@ -41,7 +41,7 @@ index: models/oregon/coos/index.yaml
 
 768 Virginia St., North Bend, Coos County, Oregon.
 
-Status **held** — held: Footprint merged/oversize: 2991m2 block polygon vs documented 60x105ft (~585m2) hotel; model sculpted at documented scale at SE corner, needs rematch. GERS `178b1272-38df-475a-9e48-296bb0d4a56b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint merged/oversize: 2991m2 block polygon vs documented 60x105ft (~585m2) hotel; model sculpted at documented scale at SE corner, needs rematch. GERS `178b1272-38df-475a-9e48-296bb0d4a56b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000932.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

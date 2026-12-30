@@ -54,7 +54,7 @@ anchor:
 
 Jct. of Moulton Ave. and Rowley St., Winnett, Petroleum County, Montana.
 
-Status **finished**. GERS `824b82be-4065-4f3a-ae2c-4f17d702096a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `824b82be-4065-4f3a-ae2c-4f17d702096a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95000383.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

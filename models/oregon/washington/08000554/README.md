@@ -42,7 +42,7 @@ index: models/oregon/washington/index.yaml
 
 14850 132nd Terr, SW, Tigard, Washington County, Oregon.
 
-Status **held** — held: Footprint 363m2 24x15m rectangle vs 28x26ft log house (68m2); merges adjacent mass, needs rematch. GERS `1b5b08a8-9425-40d4-ba23-216e6d846de3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 363m2 24x15m rectangle vs 28x26ft log house (68m2); merges adjacent mass, needs rematch. GERS `1b5b08a8-9425-40d4-ba23-216e6d846de3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000554.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

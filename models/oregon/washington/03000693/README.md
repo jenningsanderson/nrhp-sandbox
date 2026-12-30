@@ -41,7 +41,7 @@ index: models/oregon/washington/index.yaml
 
 34680 SE Firdale Rd., Cornelius, Washington County, Oregon.
 
-Status **held** — held: Ten-feature farmstead ensemble; footprint 90m2 is house fragment only, needs multi-packet/rematch. GERS `b501c54c-91ee-40fc-9d38-effd56ebe5fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Ten-feature farmstead ensemble; footprint 90m2 is house fragment only, needs multi-packet/rematch. GERS `b501c54c-91ee-40fc-9d38-effd56ebe5fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/03000693.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

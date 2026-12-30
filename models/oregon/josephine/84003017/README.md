@@ -41,7 +41,7 @@ index: models/oregon/josephine/index.yaml
 
 4th and H Sts., Grants Pass, Josephine County, Oregon.
 
-Status **held** — held: footprint-merged-or-wrong: 1108m2/52x43m vs 50x60ft (~279m2) city hall. GERS `148bed6d-e577-4e8a-b96a-d4730efa9948`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged-or-wrong: 1108m2/52x43m vs 50x60ft (~279m2) city hall. GERS `148bed6d-e577-4e8a-b96a-d4730efa9948`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003017.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

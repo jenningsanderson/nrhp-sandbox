@@ -53,7 +53,7 @@ anchor:
 
 22825 Willamette Dr., West Linn, Clackamas County, Oregon.
 
-Status **finished**. GERS `7d783f88-5bb9-4d42-8259-eb85e91f03b1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7d783f88-5bb9-4d42-8259-eb85e91f03b1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007086.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

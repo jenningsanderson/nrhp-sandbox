@@ -41,7 +41,7 @@ index: models/oregon/washington/index.yaml
 
 2212 "A" St., Forest Grove, Washington County, Oregon.
 
-Status **held** — held: Footprint 313m2 bbox26x14m merges house with carport/garage mass visible beside it; house alone is far smaller, needs rematch/split. GERS `45c0bf0e-7193-4a38-a443-02d1da559889`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 313m2 bbox26x14m merges house with carport/garage mass visible beside it; house alone is far smaller, needs rematch/split. GERS `45c0bf0e-7193-4a38-a443-02d1da559889`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000851.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

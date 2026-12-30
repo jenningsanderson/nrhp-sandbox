@@ -42,7 +42,7 @@ index: models/oregon/josephine/index.yaml
 
 10 mi. W of Wolf Creek at Rogue River, Wolf Creek, Josephine County, Oregon.
 
-Status **held** — held: Footprint 141m2 vs cabin+porches ~96m2 (17.5+16 x 31ft); oversize/merges outbuilding mass, needs rematch. GERS `ee279eb2-de34-4a68-94b3-e4dd53909eb1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 141m2 vs cabin+porches ~96m2 (17.5+16 x 31ft); oversize/merges outbuilding mass, needs rematch. GERS `ee279eb2-de34-4a68-94b3-e4dd53909eb1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/75001584.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

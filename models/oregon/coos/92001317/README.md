@@ -53,7 +53,7 @@ anchor:
 
 572 E. First St., Coquille, Coos County, Oregon.
 
-Status **finished**. GERS `96845816-857b-4e82-894a-04cd1a38d109`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `96845816-857b-4e82-894a-04cd1a38d109`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001317.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -43,7 +43,7 @@ index: models/oregon/benton/index.yaml
 
 22930 Harris Rd., Philomath, Benton County, Oregon.
 
-Status **held** — held: Footprint 250m2/11-15m vs nomination T house first section 16x28ft + addition (photo modest 2st); oversize/merges adjacent mass, needs rematch. GERS `d432e023-160e-4885-8bb3-58a3d14c92ee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 250m2/11-15m vs nomination T house first section 16x28ft + addition (photo modest 2st); oversize/merges adjacent mass, needs rematch. GERS `d432e023-160e-4885-8bb3-58a3d14c92ee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000833.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

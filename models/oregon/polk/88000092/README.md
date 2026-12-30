@@ -41,7 +41,7 @@ index: models/oregon/polk/index.yaml
 
 487 S. Third St., Independence, Polk County, Oregon.
 
-Status **held** — held: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch. GERS `fd83ceb7-4c92-49e8-8112-b56645df890d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 1778m2 bbox37x60m merged complex vs 1.5st Gothic house; clearly merged, needs rematch. GERS `fd83ceb7-4c92-49e8-8112-b56645df890d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88000092.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

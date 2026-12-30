@@ -52,7 +52,7 @@ anchor:
 
 525 S.W. Fourth Ave., Canby, Clackamas County, Oregon.
 
-Status **finished**. GERS `a149f4fe-2ae7-438e-95d3-b196f1c85d6b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a149f4fe-2ae7-438e-95d3-b196f1c85d6b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002961.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

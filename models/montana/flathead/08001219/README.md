@@ -55,7 +55,7 @@ anchor:
 
 S. of Kelly's Camp Rd., E. of McDonald Creek., Glacier National Park, Lake McDonald, Flathead County, Montana.
 
-Status **finished**. GERS `ebbdab5f-6a69-4e33-9613-c4f05aed09fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ebbdab5f-6a69-4e33-9613-c4f05aed09fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001219.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

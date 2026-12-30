@@ -54,7 +54,7 @@ anchor:
 
 SE Corner of US Highway 2 and Glacier Ave., East Glacier Park, Glacier County, Montana.
 
-Status **finished**. GERS `b16b2007-dfed-4d4e-ab55-78a826ac5690`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b16b2007-dfed-4d4e-ab55-78a826ac5690`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100004092.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -54,7 +54,7 @@ anchor:
 
 637 16th St., Astoria, Clatsop County, Oregon.
 
-Status **finished**. GERS `e21011ad-887b-4478-9276-c648b563d9a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e21011ad-887b-4478-9276-c648b563d9a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000375.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

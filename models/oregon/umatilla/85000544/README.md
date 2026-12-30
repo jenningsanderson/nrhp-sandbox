@@ -42,7 +42,7 @@ index: models/oregon/umatilla/index.yaml
 
 104 SW Dorian Ave., Pendleton, Umatilla County, Oregon.
 
-Status **held** — held: HELD independent review: footprint 48x48m/1372m2 merges 3-story main block with 1962 single-story wings; uniform 13.5m extrusion misrepresents plan/height - rematch/split. GERS `4125536a-cb8b-4b8d-b2c1-ccbaf5b4f0da`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD independent review: footprint 48x48m/1372m2 merges 3-story main block with 1962 single-story wings; uniform 13.5m extrusion misrepresents plan/height - rematch/split. GERS `4125536a-cb8b-4b8d-b2c1-ccbaf5b4f0da`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85000544.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/clackamas/index.yaml
 
 2725 SW Iron Mountain Blvd., Lake Oswego, Clackamas County, Oregon.
 
-Status **held** — held: HELD ensemble footprint 3909m2 merges arena+barn+annexes (134m long); one roof volume cannot represent both. GERS `09fa0e6f-cd57-470b-8499-d2dfced32ce1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD ensemble footprint 3909m2 merges arena+barn+annexes (134m long); one roof volume cannot represent both. GERS `09fa0e6f-cd57-470b-8499-d2dfced32ce1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87002236.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

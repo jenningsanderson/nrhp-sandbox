@@ -53,7 +53,7 @@ anchor:
 
 890 Aspen Dr., Springfield, Lane County, Oregon.
 
-Status **finished**. GERS `51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `51b021f9-ff7f-48bf-8a7a-d1f019e4c2aa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002088.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -53,7 +53,7 @@ anchor:
 
 146 S.W. Second St., Corvallis, Benton County, Oregon.
 
-Status **finished**. GERS `83e15a4a-46d5-4e35-9985-e23a1f656c3f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `83e15a4a-46d5-4e35-9985-e23a1f656c3f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000293.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

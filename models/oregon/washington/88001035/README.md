@@ -53,7 +53,7 @@ anchor:
 
 2117 A St., Forest Grove, Washington County, Oregon.
 
-Status **finished**. GERS `5757ed6b-6b0d-4941-b5db-3b7a455e3e56`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5757ed6b-6b0d-4941-b5db-3b7a455e3e56`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001035.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

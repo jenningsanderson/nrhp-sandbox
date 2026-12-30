@@ -55,7 +55,7 @@ anchor:
 
 512 E. Main St., Cut Bank, Glacier County, Montana.
 
-Status **finished**. GERS `027eb113-bf9b-4461-871d-c8b9026bde46`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `027eb113-bf9b-4461-871d-c8b9026bde46`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000446.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -43,7 +43,7 @@ index: models/oregon/wallowa/index.yaml
 
 2nd and Main Sts., Joseph, Wallowa County, Oregon.
 
-Status **held** — held: Footprint 498m2 stepped 24x27.5m vs nomination 25x91ft (211m2); merges adjacent masses, needs rematch. GERS `d2acad44-73e7-4603-96a5-8b5f63f2280a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 498m2 stepped 24x27.5m vs nomination 25x91ft (211m2); merges adjacent masses, needs rematch. GERS `d2acad44-73e7-4603-96a5-8b5f63f2280a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002324.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

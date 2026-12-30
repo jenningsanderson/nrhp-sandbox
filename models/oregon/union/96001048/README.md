@@ -52,7 +52,7 @@ anchor:
 
 1612 Walnut St., La Grande, Union County, Oregon.
 
-Status **finished**. GERS `46695797-63aa-4529-9c2b-c26d8cf551ab`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `46695797-63aa-4529-9c2b-c26d8cf551ab`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001048.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

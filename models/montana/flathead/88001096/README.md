@@ -55,7 +55,7 @@ anchor:
 
 Glacier National Park, Big Prairie, Flathead County, Montana.
 
-Status **finished**. GERS `f471e45e-b9a2-4d1a-9ce4-b7c4369b159f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f471e45e-b9a2-4d1a-9ce4-b7c4369b159f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001096.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -54,7 +54,7 @@ anchor:
 
 Washington St. at the foot of Sixth St., Metolius, Jefferson County, Oregon.
 
-Status **finished**. GERS `a918b34b-761e-4a80-9cdd-1496a5815291`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a918b34b-761e-4a80-9cdd-1496a5815291`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000285.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

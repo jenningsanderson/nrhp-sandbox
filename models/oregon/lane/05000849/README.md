@@ -53,7 +53,7 @@ anchor:
 
 51 E 2nd St., Lowell, Lane County, Oregon.
 
-Status **finished**. GERS `b480c434-69c7-4d32-9398-f11825e90c07`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b480c434-69c7-4d32-9398-f11825e90c07`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000849.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

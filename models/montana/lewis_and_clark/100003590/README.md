@@ -47,7 +47,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `cb88f821-2d7f-403a-9548-6daec941b387`
 - Anchor (sculpt origin): lon -112.03310048125, lat 46.58725265 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from the county `index.yaml`
   (footprint source: conflation/montana-review-queue.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 6.1 m, total 9.5 m. Eave 6.1m/ridge 9.5m by photo proportion (two stories + attic); Overture ML 4.94m set aside as one-story.

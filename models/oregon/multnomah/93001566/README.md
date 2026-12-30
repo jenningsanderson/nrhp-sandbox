@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 3628--3646 SE. Hawthorne Blvd., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint fragment: Overture polygon 286 m2 is only a strip of the 95x57 ft Frances Building and omits most of it and the Echo Theater (~890 m2 combined); true form sculpted, held for rematch. GERS `cfb5a462-5a99-44b5-b44e-7ac8ed59e7cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint fragment: Overture polygon 286 m2 is only a strip of the 95x57 ft Frances Building and omits most of it and the Echo Theater (~890 m2 combined); true form sculpted, held for rematch. GERS `cfb5a462-5a99-44b5-b44e-7ac8ed59e7cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001566.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

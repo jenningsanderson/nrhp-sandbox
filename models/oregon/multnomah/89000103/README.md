@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 3556--62 SE Hawthorne, Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 74m2 7x11m is narrower than 33ft lot/frontage and photo two-bay commercial front; partial footprint needs rematch. GERS `a5747669-5a54-4487-a3c4-5b4857d1c15e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 74m2 7x11m is narrower than 33ft lot/frontage and photo two-bay commercial front; partial footprint needs rematch. GERS `a5747669-5a54-4487-a3c4-5b4857d1c15e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000103.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -47,7 +47,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `d8fb204a-ac16-43aa-a02f-2e78441ed19c`
 - Anchor (sculpt origin): lon -112.39260122222223, lat 47.49233246666667 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from the county `index.yaml`
   (footprint source: conflation/montana-review-queue.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 5.36 m, total 6.4 m. Parapet 6.4m by photo proportion; Overture 5.36m treated as side eave, manifest total 8.56m rejected.

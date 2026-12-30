@@ -44,7 +44,7 @@ index: models/oregon/clackamas/index.yaml
 
 14900 S. Macksburg Rd., Molalla, Clackamas County, Oregon.
 
-Status **held** — held: Latest Overture footprint 64beee76 401m2 vs house+wing+garage 247m2, hexagon merges extra mass with no delineated historic lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.. GERS `64beee76-7046-44c8-acd5-9fe041ede3fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture footprint 64beee76 401m2 vs house+wing+garage 247m2, hexagon merges extra mass with no delineated historic lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.. GERS `64beee76-7046-44c8-acd5-9fe041ede3fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000456.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

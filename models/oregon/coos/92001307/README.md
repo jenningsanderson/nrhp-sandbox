@@ -41,7 +41,7 @@ index: models/oregon/coos/index.yaml
 
 125 Central Ave., Coos Bay, Coos County, Oregon.
 
-Status **held** — held: Footprint 930m2 30x31m merges Irving/Chandler/Jones blocks and rooftop house into one mass; nomination blocks are separate 50x100ft volumes, needs rematch/split. GERS `a3e1f7f7-4a8e-4b4c-b820-f81673c6be59`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 930m2 30x31m merges Irving/Chandler/Jones blocks and rooftop house into one mass; nomination blocks are separate 50x100ft volumes, needs rematch/split. GERS `a3e1f7f7-4a8e-4b4c-b820-f81673c6be59`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001307.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

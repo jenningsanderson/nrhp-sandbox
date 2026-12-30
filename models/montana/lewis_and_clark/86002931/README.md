@@ -73,7 +73,7 @@ Eave 5.8/ridge 9.9 by 2 stories+steep roof; Overture ML 3.16m rejected, flagged.
 ## Anchor
 
 GERS `5f33efd3-2101-4526-b5cb-82cb93c249a6`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.6817498, 46.9562633 (`models/model-anchors.json`),
+lon/lat -112.6817498, 46.9562633 (the county `index.yaml`),
 never the NRHP locator point. Local frame u at 7.4° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

@@ -52,7 +52,7 @@ anchor:
 
 SW jct. of Poppleton and Main Sts., Sheridan, Madison County, Montana.
 
-Status **finished**. GERS `4532be32-6bd9-4c41-ac13-f45660d4b4e3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4532be32-6bd9-4c41-ac13-f45660d4b4e3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003672.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

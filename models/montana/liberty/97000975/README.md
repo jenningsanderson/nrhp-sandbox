@@ -52,7 +52,7 @@ anchor:
 
 Jct. of Washington Ave. and First St. E, Chester, Liberty County, Montana.
 
-Status **finished**. GERS `71094751-0a3b-471a-909a-260090936421`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `71094751-0a3b-471a-909a-260090936421`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000975.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

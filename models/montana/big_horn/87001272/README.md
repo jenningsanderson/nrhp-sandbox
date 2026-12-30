@@ -58,7 +58,7 @@ anchor:
 
 E of Chicago Burlington RR tracks, W side of US 87, Lodge Grass, Big Horn County, Montana.
 
-Status **finished**. GERS `57d59d66-d31d-4a03-9db7-dfd9509ba3df`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `57d59d66-d31d-4a03-9db7-dfd9509ba3df`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001272.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

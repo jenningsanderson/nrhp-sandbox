@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 2127 26th Ave., NW, Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 8814m2 merges whole American Can complex (office/manufacturing/service buildings of differing heights) into one mass; modelled on footprint, needs split/rematch. GERS `e10910f6-9def-4928-8d0f-e1de3a4a0bf4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 8814m2 merges whole American Can complex (office/manufacturing/service buildings of differing heights) into one mass; modelled on footprint, needs split/rematch. GERS `e10910f6-9def-4928-8d0f-e1de3a4a0bf4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000996.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

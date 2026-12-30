@@ -52,7 +52,7 @@ anchor:
 
 Going-to-the-Sun Rd., 5 mi.E. of US 89, Saint Mary, Glacier County, Montana.
 
-Status **finished**. GERS `46612973-92c0-48e3-a488-66043caebac2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `46612973-92c0-48e3-a488-66043caebac2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000335.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

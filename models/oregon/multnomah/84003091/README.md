@@ -44,7 +44,7 @@ index: models/oregon/multnomah/index.yaml
 
 2806 and 2816 SW 1st Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 4399m2/88x80m vs two houses (Taylor 26x46ft + Haehlen); merged block/adjacent buildings, needs rematch/split. GERS `fbfd75a7-e805-4795-a0f3-de8c2ab3048b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 4399m2/88x80m vs two houses (Taylor 26x46ft + Haehlen); merged block/adjacent buildings, needs rematch/split. GERS `fbfd75a7-e805-4795-a0f3-de8c2ab3048b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003091.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

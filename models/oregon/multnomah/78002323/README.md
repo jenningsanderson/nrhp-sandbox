@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 525 NW 17th Ave., 526 NW 18th Ave., 1704, 1710, 1716, 1720, 1728, 1734 NW Hoyt St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Eight-house Hoyt Street ensemble; footprint merges several houses/fragment, needs multi-packet/rematch. GERS `4017db3c-ea9f-42cb-8a4b-72c7b4df6ebb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Eight-house Hoyt Street ensemble; footprint merges several houses/fragment, needs multi-packet/rematch. GERS `4017db3c-ea9f-42cb-8a4b-72c7b4df6ebb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002323.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

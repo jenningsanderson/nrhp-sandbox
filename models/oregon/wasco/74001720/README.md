@@ -55,7 +55,7 @@ anchor:
 
 3rd and Lincoln Sts., The Dalles, Wasco County, Oregon.
 
-Status **finished**. GERS `60938c99-d6c2-453c-8f6a-808d1645a083`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `60938c99-d6c2-453c-8f6a-808d1645a083`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001720.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

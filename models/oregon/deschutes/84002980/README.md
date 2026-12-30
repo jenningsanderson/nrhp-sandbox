@@ -39,7 +39,7 @@ index: models/oregon/deschutes/index.yaml
 
 935-937 NW Wall St., Bend, Deschutes County, Oregon.
 
-Status **held** — held: HELD footprint 274m2/~38m diagonal vs 20x75ft nomination building, merged oversize. GERS `339ff086-7774-4206-b8f5-18a0438df8c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 274m2/~38m diagonal vs 20x75ft nomination building, merged oversize. GERS `339ff086-7774-4206-b8f5-18a0438df8c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84002980.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

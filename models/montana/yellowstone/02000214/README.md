@@ -52,7 +52,7 @@ anchor:
 
 415 Broadwater Ave., Billings, Yellowstone County, Montana.
 
-Status **finished**. GERS `16046b49-f21a-47cc-9157-48ece9594f45`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `16046b49-f21a-47cc-9157-48ece9594f45`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000214.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

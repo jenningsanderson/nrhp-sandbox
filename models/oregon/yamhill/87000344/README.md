@@ -44,7 +44,7 @@ index: models/oregon/yamhill/index.yaml
 
 527 Church St., Dayton, Yamhill County, Oregon.
 
-Status **held** — held: Latest Overture footprint 0b42a8e1 204m2 plain parallelogram ~24m long vs 28x54ft house (140m2) merges rear structures with no delineated lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.. GERS `0b42a8e1-3b40-4bc7-b1d1-de35cb680296`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture footprint 0b42a8e1 204m2 plain parallelogram ~24m long vs 28x54ft house (140m2) merges rear structures with no delineated lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.. GERS `0b42a8e1-3b40-4bc7-b1d1-de35cb680296`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000344.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

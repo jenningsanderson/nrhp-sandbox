@@ -43,7 +43,7 @@ index: models/oregon/polk/index.yaml
 
 887 Main St., Dallas, Polk County, Oregon.
 
-Status **held** — held: Footprint 3998m2/59x93m merges 2st 9-bay Wilson Building with whole adjoining block; modelled on footprint, needs rematch. GERS `d202de00-2b4f-42ce-8f85-32432b773f94`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 3998m2/59x93m merges 2st 9-bay Wilson Building with whole adjoining block; modelled on footprint, needs rematch. GERS `d202de00-2b4f-42ce-8f85-32432b773f94`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98000952.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

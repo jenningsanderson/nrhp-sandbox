@@ -42,7 +42,7 @@ index: models/oregon/lane/index.yaml
 
 765--781 Monroe St., Eugene, Lane County, Oregon.
 
-Status **held** — held: Footprint 20.0x9.1m rectangle contradicts nomination footprint 44x45ft (13.4x13.7m, two longitudinal false-front volumes); shape merges/truncates volumes, needs rematch/split. GERS `771cc63b-6c24-4716-84fc-a43e52c74f8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 20.0x9.1m rectangle contradicts nomination footprint 44x45ft (13.4x13.7m, two longitudinal false-front volumes); shape merges/truncates volumes, needs rematch/split. GERS `771cc63b-6c24-4716-84fc-a43e52c74f8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000619.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

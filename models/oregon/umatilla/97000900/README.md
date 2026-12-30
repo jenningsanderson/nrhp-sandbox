@@ -41,7 +41,7 @@ index: models/oregon/umatilla/index.yaml
 
 1 Bonanza St., Echo, Umatilla County, Oregon.
 
-Status **held** — held: footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2). GERS `93f0c0d1-034e-496c-ae5b-fe57e7993182`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2). GERS `93f0c0d1-034e-496c-ae5b-fe57e7993182`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000900.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

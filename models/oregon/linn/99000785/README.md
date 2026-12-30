@@ -41,7 +41,7 @@ index: models/oregon/linn/index.yaml
 
 36898 Northern Dr., Brownsville, Linn County, Oregon.
 
-Status **held** — held: Footprint 232m2 vs 32x40ft barn (119m2); merges loafing shed/additions, needs rematch. GERS `fab6b95a-7b46-404d-932b-84441d478986`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 232m2 vs 32x40ft barn (119m2); merges loafing shed/additions, needs rematch. GERS `fab6b95a-7b46-404d-932b-84441d478986`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000785.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 1921--1927 SE 7th and 621--637 SE Harrison, Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 85m2 is one 20x40ft house; listing covers multiple Lent investment properties at two address ranges, single packet cannot represent listing. GERS `2534f82e-a018-418e-9120-f1f3fda3b220`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 85m2 is one 20x40ft house; listing covers multiple Lent investment properties at two address ranges, single packet cannot represent listing. GERS `2534f82e-a018-418e-9120-f1f3fda3b220`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000082.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -47,7 +47,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `bdf61312-c44d-4ecf-9fe2-ca45840e00e6`
 - Anchor (sculpt origin): lon -112.45376759999999, lat 46.7972474 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from the county `index.yaml`
   (footprint source: cache:overture-montana.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 4.21 m, total 5.76 m. Eave 4.21m/ridge 5.76m from index (Overture height); 60x25ft cabin per nomination.

@@ -52,7 +52,7 @@ anchor:
 
 4192 Coleman Creek Rd., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `fbdef41b-4a11-451f-bdfc-94e1990fbb74`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fbdef41b-4a11-451f-bdfc-94e1990fbb74`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003325.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

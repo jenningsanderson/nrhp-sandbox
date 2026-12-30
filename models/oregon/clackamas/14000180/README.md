@@ -43,7 +43,7 @@ index: models/oregon/clackamas/index.yaml
 
 606 John Adams St., Oregon City, Clackamas County, Oregon.
 
-Status **held** — held: Latest Overture footprint 50ae14cc 1270m2 merges 58x68ft Carnegie library (367m2) with later expansion/adjacent mass; exact address/library place identity but historic lobe not delineated, footprint-fit 2/5, held pending split/rematch.. GERS `50ae14cc-ad15-4672-8623-f7401cf11628`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture footprint 50ae14cc 1270m2 merges 58x68ft Carnegie library (367m2) with later expansion/adjacent mass; exact address/library place identity but historic lobe not delineated, footprint-fit 2/5, held pending split/rematch.. GERS `50ae14cc-ad15-4672-8623-f7401cf11628`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14000180.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

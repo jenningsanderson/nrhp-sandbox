@@ -42,7 +42,7 @@ index: models/oregon/coos/index.yaml
 
 1920 N. Fourteenth St., Coos Bay, Coos County, Oregon.
 
-Status **held** — held: Footprint 221m2 plain 22.2x9.9m rectangle merges house with west 1950s garage/shop/porte-cochere described in nomination, needs rematch. GERS `6f07c7ae-c44c-40c9-86c6-46be860a5db0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 221m2 plain 22.2x9.9m rectangle merges house with west 1950s garage/shop/porte-cochere described in nomination, needs rematch. GERS `6f07c7ae-c44c-40c9-86c6-46be860a5db0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001510.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

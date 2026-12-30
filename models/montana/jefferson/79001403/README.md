@@ -54,7 +54,7 @@ anchor:
 
 SE of Boulder on MT 281, Boulder, Jefferson County, Montana.
 
-Status **finished**. GERS `9f22a359-8f0a-4d8b-bdfd-435c032e6d83`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9f22a359-8f0a-4d8b-bdfd-435c032e6d83`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001403.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

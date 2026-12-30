@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 1760 NE. Irving St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Listing is nine 2st apartment buildings on 4.5 acres courtyard complex; single 347m2 long footprint is one building fragment of complex, needs multi-packet. GERS `0f6044a5-3359-4592-90b7-8831a2c5e04a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Listing is nine 2st apartment buildings on 4.5 acres courtyard complex; single 347m2 long footprint is one building fragment of complex, needs multi-packet. GERS `0f6044a5-3359-4592-90b7-8831a2c5e04a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000085.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

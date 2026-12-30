@@ -55,7 +55,7 @@ anchor:
 
 North Somers Rd., Kalispell, Flathead County, Montana.
 
-Status **finished**. GERS `aea4c56e-8041-4e2d-add9-a6ad57fc9344`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `aea4c56e-8041-4e2d-add9-a6ad57fc9344`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000458.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

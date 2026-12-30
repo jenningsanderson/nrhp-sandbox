@@ -53,7 +53,7 @@ anchor:
 
 1837 SW. Edgewood Rd., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `17560731-add7-4d11-a335-ea128a54690b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `17560731-add7-4d11-a335-ea128a54690b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000846.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

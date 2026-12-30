@@ -41,7 +41,7 @@ index: models/oregon/jackson/index.yaml
 
 816 W. Tenth St., Medford, Jackson County, Oregon.
 
-Status **held** — held: Footprint 467m2/26.7x35.9m far oversize vs boxy 2.5st house (~3600sqft total); merges adjacent mass/lot structures, needs rematch/split. GERS `bc1e02be-6b2f-4019-acef-7edbd7726792`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 467m2/26.7x35.9m far oversize vs boxy 2.5st house (~3600sqft total); merges adjacent mass/lot structures, needs rematch/split. GERS `bc1e02be-6b2f-4019-acef-7edbd7726792`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000049.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

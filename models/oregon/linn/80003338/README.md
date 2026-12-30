@@ -44,7 +44,7 @@ index: models/oregon/linn/index.yaml
 
 213 Water St., Albany, Linn County, Oregon.
 
-Status **held** — held: Footprint 389m2 bbox 25.3x19.2m vs nomination 34x60ft (10.4x18.3m,190m2); ~2x oversize merges adjacent mass, needs rematch. GERS `b5c974fe-0771-4805-9f49-03fc369f95bb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 389m2 bbox 25.3x19.2m vs nomination 34x60ft (10.4x18.3m,190m2); ~2x oversize merges adjacent mass, needs rematch. GERS `b5c974fe-0771-4805-9f49-03fc369f95bb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003338.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

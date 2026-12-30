@@ -42,7 +42,7 @@ index: models/oregon/multnomah/index.yaml
 
 2645 NW Beuhla Vista Terrace, Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 556m2/38x35m merges L house (~7800sqft total) with garage/courts/porte-cochere mass; needs split/rematch. GERS `a71f7ac6-685f-4c5d-83cb-bc37044d52a6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 556m2/38x35m merges L house (~7800sqft total) with garage/courts/porte-cochere mass; needs split/rematch. GERS `a71f7ac6-685f-4c5d-83cb-bc37044d52a6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85001528.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

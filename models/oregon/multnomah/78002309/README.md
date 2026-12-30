@@ -44,7 +44,7 @@ index: models/oregon/multnomah/index.yaml
 
 1934 SW Vista Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 527m2 about double 4959sqft/2st floorplate and includes atrium court/wings as one polygon; uniform hip volume fills court. GERS `6ab1d897-fdb1-482e-b84d-4b3eea3b2828`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 527m2 about double 4959sqft/2st floorplate and includes atrium court/wings as one polygon; uniform hip volume fills court. GERS `6ab1d897-fdb1-482e-b84d-4b3eea3b2828`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002309.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

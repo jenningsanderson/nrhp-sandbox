@@ -45,7 +45,7 @@ index: models/oregon/multnomah/index.yaml
 
 1965 SW. Montgomery Pl., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Latest Overture 2026-12-16.0 unchanged: 6869fe23 contains 1965 SW Montgomery Pl but sprawling 400m2/25.8x27.7m merges house with south terrace/decks/garage; no plan dims in nomination and no articulated main-block lobe, footprint-fit 2/5 <2.5. Held pending footprint split/redraw.. GERS `6869fe23-6b15-4d1e-b305-364c193cc6f4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture 2026-12-16.0 unchanged: 6869fe23 contains 1965 SW Montgomery Pl but sprawling 400m2/25.8x27.7m merges house with south terrace/decks/garage; no plan dims in nomination and no articulated main-block lobe, footprint-fit 2/5 <2.5. Held pending footprint split/redraw.. GERS `6869fe23-6b15-4d1e-b305-364c193cc6f4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000137.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -41,7 +41,7 @@ index: models/oregon/clackamas/index.yaml
 
 3101 S.E. Courtney Rd., Oak Grove, Clackamas County, Oregon.
 
-Status **held** — held: Footprint 476m2/37.9x23.4m far oversize vs 2st house+tower; merges adjacent mass/winery-era building, needs rematch/split. GERS `d5651bff-94e0-4e31-b462-ade37ac944be`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 476m2/37.9x23.4m far oversize vs 2st house+tower; merges adjacent mass/winery-era building, needs rematch/split. GERS `d5651bff-94e0-4e31-b462-ade37ac944be`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001498.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/crook/index.yaml
 
 247 N. Main St., Prineville, Crook County, Oregon.
 
-Status **held** — held: Footprint 879m2/25x34.7m oversize vs 50x80ft tax lot (372m2) bank+store; merges adjacent mass, needs rematch. GERS `5a08c62d-2d7c-4c3d-bf59-c4fdc6686022`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 879m2/25x34.7m oversize vs 50x80ft tax lot (372m2) bank+store; merges adjacent mass, needs rematch. GERS `5a08c62d-2d7c-4c3d-bf59-c4fdc6686022`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003035.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

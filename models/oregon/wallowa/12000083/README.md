@@ -43,7 +43,7 @@ index: models/oregon/wallowa/index.yaml
 
 105 NE 1st St., Enterprise, Wallowa County, Oregon.
 
-Status **held** — held: Footprint 307m2 stepped 26.8x14.7m vs nomination 60x75ft (419m2) rectangle; shape/area mismatch, needs rematch. GERS `fe316df3-e5db-4b98-9cfd-4fbb34610f87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 307m2 stepped 26.8x14.7m vs nomination 60x75ft (419m2) rectangle; shape/area mismatch, needs rematch. GERS `fe316df3-e5db-4b98-9cfd-4fbb34610f87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/12000083.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

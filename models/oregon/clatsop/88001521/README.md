@@ -52,7 +52,7 @@ anchor:
 
 107 Skipanon Rd., Warrenton, Clatsop County, Oregon.
 
-Status **finished**. GERS `1c89096c-8fea-436a-bad3-f241da07d689`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1c89096c-8fea-436a-bad3-f241da07d689`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001521.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

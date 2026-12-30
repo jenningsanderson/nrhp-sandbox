@@ -58,7 +58,7 @@ anchor:
 
 324 W. Corcoran, Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `0d44b003-8ec4-4ebf-a9af-73d6f37d4587`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0d44b003-8ec4-4ebf-a9af-73d6f37d4587`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001773.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

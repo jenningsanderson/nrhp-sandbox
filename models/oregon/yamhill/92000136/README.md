@@ -43,7 +43,7 @@ index: models/oregon/yamhill/index.yaml
 
 30295 N. OR 99W, Newberg, Yamhill County, Oregon.
 
-Status **held** — held: Footprint 532m2 L-plan 28x27m vs primary dwelling mass in photos/Sec7; merges secondary farm mass, needs rematch/split. GERS `54542116-6a68-4272-a8d7-693bf50ada2e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 532m2 L-plan 28x27m vs primary dwelling mass in photos/Sec7; merges secondary farm mass, needs rematch/split. GERS `54542116-6a68-4272-a8d7-693bf50ada2e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000136.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -52,7 +52,7 @@ anchor:
 
 5611 NE. Elam Young Pkwy., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `f048c828-b27c-4cf0-9da4-b60175a6c34c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f048c828-b27c-4cf0-9da4-b60175a6c34c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001504.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

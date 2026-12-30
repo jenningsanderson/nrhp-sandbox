@@ -42,7 +42,7 @@ index: models/oregon/multnomah/index.yaml
 
 3030 SW 2nd Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 1434m2/29x59m merges 1st L-shaped additions (S7) extruded full 2st+raised-basement height; form wrong as sited. GERS `ccaa5cb0-b74e-49c5-b612-15c3da0ac984`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 1434m2/29x59m merges 1st L-shaped additions (S7) extruded full 2st+raised-basement height; form wrong as sited. GERS `ccaa5cb0-b74e-49c5-b612-15c3da0ac984`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79003737.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

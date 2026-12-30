@@ -52,7 +52,7 @@ anchor:
 
 Railroad St., E of jct. with I-90, Alberton, Mineral County, Montana.
 
-Status **finished**. GERS `840fedb8-684a-4b15-bf1b-0986a3533ff1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `840fedb8-684a-4b15-bf1b-0986a3533ff1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001600.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

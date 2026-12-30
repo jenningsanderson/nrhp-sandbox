@@ -44,7 +44,7 @@ index: models/oregon/marion/index.yaml
 
 310 and 342 N. 2nd St., Jefferson, Marion County, Oregon.
 
-Status **held** — held: HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on lot; one gable volume cannot represent both. GERS `5724550c-b54a-42fa-80c5-7dcb86016c62`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on lot; one gable volume cannot represent both. GERS `5724550c-b54a-42fa-80c5-7dcb86016c62`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003346.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

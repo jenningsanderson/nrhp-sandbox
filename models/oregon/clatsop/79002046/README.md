@@ -42,7 +42,7 @@ index: models/oregon/clatsop/index.yaml
 
 1401 Commercial St., Astoria, Clatsop County, Oregon.
 
-Status **held** — held: HELD footprint solid 34x39m rectangle fills L-plan courtyard/notch; 8st solid block misrepresents L massing. GERS `56905d6b-a227-4522-a0bc-e45e7afb4e97`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint solid 34x39m rectangle fills L-plan courtyard/notch; 8st solid block misrepresents L massing. GERS `56905d6b-a227-4522-a0bc-e45e7afb4e97`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002046.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

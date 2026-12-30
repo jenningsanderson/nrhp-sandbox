@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 925--935 10th Ave., SW, Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 436m2 15.8x~26m is one 50ft-frontage half of documented 100x90ft building (836m2, two halves); fragment only, needs rematch DEMOTED by reviewer. GERS `36efc27d-9179-43cb-8b33-14896c3fab53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 436m2 15.8x~26m is one 50ft-frontage half of documented 100x90ft building (836m2, two halves); fragment only, needs rematch DEMOTED by reviewer. GERS `36efc27d-9179-43cb-8b33-14896c3fab53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000997.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

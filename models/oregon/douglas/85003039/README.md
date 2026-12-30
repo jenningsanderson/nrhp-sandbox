@@ -41,7 +41,7 @@ index: models/oregon/douglas/index.yaml
 
 1191 Coos Bay Wagon Rd., Lookingglass, Douglas County, Oregon.
 
-Status **held** — held: Footprint 268m2 stepped ML polygon (20.1x19.3m, not octagonal) contradicts 31ft/side 74ft-overall octagonal barn (~423m2); merges lean-to/adjacent mass, needs rematch DEMOTED by reviewer. GERS `794ecd5d-c0d0-47a1-8315-bcc054f0f54d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 268m2 stepped ML polygon (20.1x19.3m, not octagonal) contradicts 31ft/side 74ft-overall octagonal barn (~423m2); merges lean-to/adjacent mass, needs rematch DEMOTED by reviewer. GERS `794ecd5d-c0d0-47a1-8315-bcc054f0f54d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003039.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

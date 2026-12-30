@@ -43,7 +43,7 @@ index: models/oregon/umatilla/index.yaml
 
 201--239 SE. Court Ave., Pendleton, Umatilla County, Oregon.
 
-Status **held** — held: Footprint 188m2/23x8m fragment vs nomination two buildings with primary 200ft (61m) facade eight bays; only part of LaDow Block, needs rematch/multi-packet. GERS `e1e2106a-5d6b-4e83-990e-823f6ed64c65`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 188m2/23x8m fragment vs nomination two buildings with primary 200ft (61m) facade eight bays; only part of LaDow Block, needs rematch/multi-packet. GERS `e1e2106a-5d6b-4e83-990e-823f6ed64c65`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001381.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -53,7 +53,7 @@ anchor:
 
 375 W. Central Ave., Coos Bay, Coos County, Oregon.
 
-Status **finished**. GERS `07c8a12d-0ca1-4bb3-922e-bfec1f15efcd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `07c8a12d-0ca1-4bb3-922e-bfec1f15efcd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000125.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

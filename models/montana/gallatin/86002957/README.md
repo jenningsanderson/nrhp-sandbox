@@ -44,7 +44,7 @@ index: models/montana/gallatin/index.yaml
 
 3 Canyon St., West Yellowstone, Gallatin County, Montana.
 
-Status **held** — held: Footprint clearly wrong vs nomination/photos (41m2 vs three-section store); sculpted at estimated scale, held pending rematch.. GERS `99009648-b2cc-4e5e-9a07-56acd1be669d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint clearly wrong vs nomination/photos (41m2 vs three-section store); sculpted at estimated scale, held pending rematch.. GERS `99009648-b2cc-4e5e-9a07-56acd1be669d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002957.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

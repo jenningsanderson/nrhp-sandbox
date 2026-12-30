@@ -40,7 +40,7 @@ index: models/oregon/douglas/index.yaml
 
 101 W. Central Ave., Sutherlin, Douglas County, Oregon.
 
-Status **held** — held: Footprint 648m2 rect 28.6x22.5m vs bank 26x58ft=142m2; merges whole block, needs rematch/splitting. GERS `60bcacb9-46b7-4883-9935-e35049911a38`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 648m2 rect 28.6x22.5m vs bank 26x58ft=142m2; merges whole block, needs rematch/splitting. GERS `60bcacb9-46b7-4883-9935-e35049911a38`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84002987.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

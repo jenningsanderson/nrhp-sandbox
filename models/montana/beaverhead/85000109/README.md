@@ -56,7 +56,7 @@ anchor:
 
 Chapman and S. Atlantic Sts., Dillon, Beaverhead County, Montana.
 
-Status **finished**. GERS `e928db54-f450-40e1-b67a-79401530f840`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e928db54-f450-40e1-b67a-79401530f840`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85000109.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

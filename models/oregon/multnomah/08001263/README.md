@@ -42,7 +42,7 @@ index: models/oregon/multnomah/index.yaml
 
 2181 NW Nicolai St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 6422m2/137x89m vs S7 103172sqft 4st+basement (~1915m2 footprint); merged adjacent non-nominated warehouse/additions. GERS `571c849d-6fcb-49d7-ac54-b4d8f288d016`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 6422m2/137x89m vs S7 103172sqft 4st+basement (~1915m2 footprint); merged adjacent non-nominated warehouse/additions. GERS `571c849d-6fcb-49d7-ac54-b4d8f288d016`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001263.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

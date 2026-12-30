@@ -43,7 +43,7 @@ index: models/oregon/jackson/index.yaml
 
 426 W. 6th St., Medford, Jackson County, Oregon.
 
-Status **held** — held: Footprint 1287m2/62x70m complex vs nomination ~80x68ft (24.4x20.7m,505m2) house; merges funeral-home additions/adjacent mass, needs rematch/split. GERS `d2d09496-a72d-4c68-bd70-b83102a4967e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 1287m2/62x70m complex vs nomination ~80x68ft (24.4x20.7m,505m2) house; merges funeral-home additions/adjacent mass, needs rematch/split. GERS `d2d09496-a72d-4c68-bd70-b83102a4967e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002153.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

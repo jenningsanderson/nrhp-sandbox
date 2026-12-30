@@ -47,7 +47,7 @@ index: models/oregon/klamath/index.yaml
 
 229 S. 6th St., Klamath Falls, Klamath County, Oregon.
 
-Status **held** — held: HELD for rematch; manual model in packet, do not publish as sited. Fenestration was on wrong facades (sculptor SW=e0/e2; actually SW front=e4 28.2m, SE=e5): moved 6 tripartite upper + storefronts/hotel door to e4, SE banks to e5, roof slab realigned. FOOTPRINT WRONG: 790m2 irregular hexagon vs text 90x68ft=568m2 (+39%), stepped NE/NW edges suggest merged adjacent mass (boundary excludes NW 1-story building). Held for rematch/re-digitize; do not publish as sited.. GERS `78a991e2-ee3b-4926-a783-22f764b2f117`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD for rematch; manual model in packet, do not publish as sited. Fenestration was on wrong facades (sculptor SW=e0/e2; actually SW front=e4 28.2m, SE=e5): moved 6 tripartite upper + storefronts/hotel door to e4, SE banks to e5, roof slab realigned. FOOTPRINT WRONG: 790m2 irregular hexagon vs text 90x68ft=568m2 (+39%), stepped NE/NW edges suggest merged adjacent mass (boundary excludes NW 1-story building). Held for rematch/re-digitize; do not publish as sited.. GERS `78a991e2-ee3b-4926-a783-22f764b2f117`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06000938.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

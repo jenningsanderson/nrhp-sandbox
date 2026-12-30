@@ -43,7 +43,7 @@ index: models/oregon/yamhill/index.yaml
 
 610-620 W. First St., Newberg, Yamhill County, Oregon.
 
-Status **held** — held: Footprint 1549m2 vs 115x85ft block +20x70ft warehouse (c1038m2); merges adjacent mass, needs rematch. GERS `ef22fd4e-ea97-4fce-889e-53d0127a2bc8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 1549m2 vs 115x85ft block +20x70ft warehouse (c1038m2); merges adjacent mass, needs rematch. GERS `ef22fd4e-ea97-4fce-889e-53d0127a2bc8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000450.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

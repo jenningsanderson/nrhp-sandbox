@@ -54,7 +54,7 @@ anchor:
 
 524 S. First St., Hamilton, Ravalli County, Montana.
 
-Status **finished**. GERS `de1b2967-1c9d-4b11-8ee9-cf886e51e6ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `de1b2967-1c9d-4b11-8ee9-cf886e51e6ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001279.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

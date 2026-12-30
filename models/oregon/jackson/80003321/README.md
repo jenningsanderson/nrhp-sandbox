@@ -42,7 +42,7 @@ index: models/oregon/jackson/index.yaml
 
 450 S. 4th St., Central Point, Jackson County, Oregon.
 
-Status **held** — held: Footprint is whole merged school campus (6506m2) vs historic block 551m2; modelled historic block only, placement inferred, needs rematch. GERS `e0a8891a-5382-43ca-a207-8c28b15d7396`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint is whole merged school campus (6506m2) vs historic block 551m2; modelled historic block only, placement inferred, needs rematch. GERS `e0a8891a-5382-43ca-a207-8c28b15d7396`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003321.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

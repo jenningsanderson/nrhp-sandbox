@@ -42,7 +42,7 @@ index: models/oregon/jackson/index.yaml
 
 8495 Crater Lake Hwy., White City, Jackson County, Oregon.
 
-Status **held** — held: HELD footprint 86x86m merges admin building with connected station-hospital wings/hallways vs 52x140ft U; single volume misrepresents complex. GERS `5473248f-7bbe-4346-a827-ee0629dd9bb2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 86x86m merges admin building with connected station-hospital wings/hallways vs 52x140ft U; single volume misrepresents complex. GERS `5473248f-7bbe-4346-a827-ee0629dd9bb2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/16000881.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

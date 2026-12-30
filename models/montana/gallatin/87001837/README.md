@@ -55,7 +55,7 @@ anchor:
 
 202 W. Main, Bozeman, Gallatin County, Montana.
 
-Status **finished**. GERS `10057456-121e-44f0-9142-85dc0c2556eb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `10057456-121e-44f0-9142-85dc0c2556eb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001837.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

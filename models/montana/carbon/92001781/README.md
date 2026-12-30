@@ -58,7 +58,7 @@ anchor:
 
 Jct. of N. Montana Ave. and School St., Fromberg, Carbon County, Montana.
 
-Status **finished**. GERS `2d119131-b707-42f1-bb55-17910cbc7d52`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2d119131-b707-42f1-bb55-17910cbc7d52`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001781.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

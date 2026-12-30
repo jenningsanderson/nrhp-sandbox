@@ -44,7 +44,7 @@ index: models/oregon/marion/index.yaml
 
 1095 S. Saginaw St., Salem, Marion County, Oregon.
 
-Status **held** — held: Footprint 799m2 L-plan 44.7x24.8m vs single Craftsman house+verandah in Sec7/photos; merges adjacent masses, needs rematch/split. GERS `3a42a1ed-c263-4a6b-bbbd-29855191a6a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 799m2 L-plan 44.7x24.8m vs single Craftsman house+verandah in Sec7/photos; merges adjacent masses, needs rematch/split. GERS `3a42a1ed-c263-4a6b-bbbd-29855191a6a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85001181.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

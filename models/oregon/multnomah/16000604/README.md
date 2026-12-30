@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 3138 N. Vancouver Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: merged footprint: church + parsonage + 1973 annex in one Overture polygon. GERS `3632e11d-f2b4-4a44-b8d6-07f1271cfe67`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: merged footprint: church + parsonage + 1973 annex in one Overture polygon. GERS `3632e11d-f2b4-4a44-b8d6-07f1271cfe67`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/16000604.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -57,7 +57,7 @@ anchor:
 
 213 Main St., Scobey, Daniels County, Montana.
 
-Status **finished**. GERS `06fbd80c-76b6-4e78-a6da-a09af08095a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `06fbd80c-76b6-4e78-a6da-a09af08095a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95000535.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

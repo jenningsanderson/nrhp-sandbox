@@ -58,7 +58,7 @@ anchor:
 
 NE of Sun River off U.S. 81, Sun River, Cascade County, Montana.
 
-Status **finished**. GERS `b22561e9-6e57-4ab8-abe4-cdc0936a7c4d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b22561e9-6e57-4ab8-abe4-cdc0936a7c4d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001399.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

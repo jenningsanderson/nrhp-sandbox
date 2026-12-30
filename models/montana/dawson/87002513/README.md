@@ -46,7 +46,7 @@ index: models/montana/dawson/index.yaml
 
 209 N. Kendrick, Glendive, Dawson County, Montana.
 
-Status **held** — held: Single irregular 148m2 footprint cannot contain Gothic church + 1958 addition + Craftsman parsonage (2 contributing buildings); sculpted church only, held pending rematch.. GERS `e551b3e8-ad4e-400d-8a94-a032f6847775`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Single irregular 148m2 footprint cannot contain Gothic church + 1958 addition + Craftsman parsonage (2 contributing buildings); sculpted church only, held pending rematch.. GERS `e551b3e8-ad4e-400d-8a94-a032f6847775`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87002513.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

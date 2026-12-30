@@ -43,7 +43,7 @@ index: models/oregon/wallowa/index.yaml
 
 Wallowa-Whitman National Forest, Enterprise, Wallowa County, Oregon.
 
-Status **held** — held: district footprint unassigned to specific contributing building; verify which building GERS ec8fb6f9 represents before publishing. GERS `ec8fb6f9-5ccf-424f-a5b3-4a7822162822`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: district footprint unassigned to specific contributing building; verify which building GERS ec8fb6f9 represents before publishing. GERS `ec8fb6f9-5ccf-424f-a5b3-4a7822162822`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000844.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

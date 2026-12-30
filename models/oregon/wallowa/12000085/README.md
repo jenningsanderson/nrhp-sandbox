@@ -42,7 +42,7 @@ index: models/oregon/wallowa/index.yaml
 
 208 W. Main St., Enterprise, Wallowa County, Oregon.
 
-Status **held** — held: Merged/oversize footprint: 75.7m-wide block row vs 60ft (18.3m) theatre; needs footprint split before publishing. GERS `6e831b01-8a09-4478-b572-f4ab0f738e59`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Merged/oversize footprint: 75.7m-wide block row vs 60ft (18.3m) theatre; needs footprint split before publishing. GERS `6e831b01-8a09-4478-b572-f4ab0f738e59`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/12000085.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

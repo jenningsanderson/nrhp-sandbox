@@ -53,7 +53,7 @@ anchor:
 
 52643 Columbia R. Hwy., Scappoose, Columbia County, Oregon.
 
-Status **finished**. GERS `f9aa9cec-ebbe-4d78-a8d3-86813f254fe1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f9aa9cec-ebbe-4d78-a8d3-86813f254fe1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100000618.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

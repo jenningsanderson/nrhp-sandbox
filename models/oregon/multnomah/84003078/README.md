@@ -52,7 +52,7 @@ anchor:
 
 726 E. Columbia St., Troutdale, Multnomah County, Oregon.
 
-Status **finished**. GERS `10e27fc6-36bd-405c-b115-6a06f2fc94fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `10e27fc6-36bd-405c-b115-6a06f2fc94fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003078.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

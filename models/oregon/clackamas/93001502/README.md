@@ -42,7 +42,7 @@ index: models/oregon/clackamas/index.yaml
 
 39150 Pioneer Blvd., Sandy, Clackamas County, Oregon.
 
-Status **held** — held: Latest Overture footprint 9dbc7ffe 1390m2/63.5m long vs 86.5x75ft building (603m2) merges adjacent mass; exact address inside but historic lobe ambiguous, footprint-fit 2/5, held pending split/rematch.. GERS `9dbc7ffe-ae15-4083-a1de-d1923335ea17`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture footprint 9dbc7ffe 1390m2/63.5m long vs 86.5x75ft building (603m2) merges adjacent mass; exact address inside but historic lobe ambiguous, footprint-fit 2/5, held pending split/rematch.. GERS `9dbc7ffe-ae15-4083-a1de-d1923335ea17`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001502.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

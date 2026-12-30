@@ -42,7 +42,7 @@ index: models/oregon/yamhill/index.yaml
 
 303 Main St., Dayton, Yamhill County, Oregon.
 
-Status **held** — held: footprint-merged-or-wrong: 505m2/28x42m vs single rectangular church+tower in photo/nomination. GERS `a28cd932-aa40-474b-80da-2b95208637fc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged-or-wrong: 505m2/28x42m vs single rectangular church+tower in photo/nomination. GERS `a28cd932-aa40-474b-80da-2b95208637fc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000340.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 
