@@ -12,7 +12,9 @@ Uploads:
   <state>/v<YYYY-MM-DD>-<sha8>.parquet   never changes, cached for a year
   <state>/latest.parquet                 copy, cached for 5 minutes
   <state>/latest.json                    {version,url,latestUrl,sha256,bytes,rows,publishedAt}
-The map reads each state's latest.parquet.
+The map reads each state's latest.parquet. After an upload, both latest.*
+files are cleared from CloudFront, so new visitors get the new file at once.
+A browser that already loaded the old one can keep it for up to 5 minutes.
 """
 import argparse, datetime, hashlib, json, sys, urllib.request
 from pathlib import Path
@@ -24,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BUCKET = "yetigeolabs-nrhp-usw2"
 REGION = "us-west-2"
 PUBLIC_BASE = "https://nrhp.yetigeolabs.com"
+DISTRIBUTION = "E3ITYIQVT4IRFR"  # CloudFront for PUBLIC_BASE: DistributionId of the nrhp-site stack
 PARQUET_TYPE = "application/vnd.apache.parquet"
 MIN_COVERAGE = 0.9  # share of the state's publishable buildings that must be in the file
 
@@ -81,6 +84,19 @@ def upload(s3, path, state, meta):
                   ContentType="application/json", CacheControl="public, max-age=300")
 
 
+def clear_cache(cloudfront, state, meta):
+    """Clear latest.* from CloudFront and wait until that has reached every location."""
+    paths = [f"/{state}/latest.parquet", f"/{state}/latest.json"]
+    made = cloudfront.create_invalidation(DistributionId=DISTRIBUTION, InvalidationBatch={
+        "Paths": {"Quantity": len(paths), "Items": paths},
+        "CallerReference": f"{state}-{meta['version']}-{meta['publishedAt']}"})
+    print("Clearing the CloudFront cache...", flush=True)
+    cloudfront.get_waiter("invalidation_completed").wait(
+        DistributionId=DISTRIBUTION, Id=made["Invalidation"]["Id"],
+        WaiterConfig={"Delay": 5, "MaxAttempts": 36})
+    print("Cleared:", " ".join(paths))
+
+
 def verify(meta):
     size = meta["bytes"]
     req = urllib.request.Request(meta["url"], headers={"Range": f"bytes={size - 4}-{size - 1}"})
@@ -112,11 +128,17 @@ def main():
         return
     import boto3
     from botocore.exceptions import BotoCoreError, ClientError
+    aws = boto3.Session(region_name=REGION)
     try:
-        upload(boto3.Session(region_name=REGION).client("s3"), path, a.state, meta)
+        upload(aws.client("s3"), path, a.state, meta)
     except (BotoCoreError, ClientError) as e:
         sys.exit(f"Upload failed: {e}\nIf you're running locally, sign in with `aws sso login`.")
     verify(meta)
+    try:
+        clear_cache(aws.client("cloudfront"), a.state, meta)
+    except (BotoCoreError, ClientError) as e:  # the upload itself worked
+        print(f"Uploaded, but couldn't confirm the CloudFront cache was cleared: {e}\n"
+              "The map will show the new file within about 5 minutes anyway.", file=sys.stderr)
 
 
 if __name__ == "__main__":
