@@ -137,6 +137,11 @@ the best model so far:
 - **The index's building.** The script's GERS ID and footprint match
   `index.yaml`. If sculpting shows the match is wrong, fix the index in the
   same change; don't just note it in the script.
+- **Footprint verdict.** Set `footprintProblem` in the index entry to what
+  the judge found: `none` if the footprint fits, otherwise the main reason it
+  doesn't (values in `models/INDEX_SCHEMA.md`). A footprint fit below 3 always
+  has a reason. Never use `unchecked` for new work; replace it when you touch
+  an older building. `build-mapping-tasks` turns these into mapping tasks.
 - **No previews.** Render for review with `pipeline/render_gltf_png.py`,
   separately from the script.
 

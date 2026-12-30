@@ -28,10 +28,12 @@ the same tasks.
 - Districts, sites, structures and objects. Only single buildings are listed.
 - Places whose location the Register restricts. They aren't in the public data we read.
 - Listings with no point in the public data.
-- Models held for reasons mapping can't fix, such as a low score or missing nomination text.
+- Problems mapping can't fix: demolished buildings, listings with several buildings where we matched one, and low-scoring models.
+- Buildings marked `unchecked`, because nobody has recorded whether the footprint fits.
 
-"What's wrong" is read from our own notes and from distances, so some tasks
-will turn out to be fine as they are.
+"What's wrong" comes from each building's `footprintProblem` in our indexes
+(see [INDEX_SCHEMA.md](../models/INDEX_SCHEMA.md)) and, for buildings we haven't
+matched, from distances. To fix a wrong task, correct the index and rebuild.
 
 ## Before publishing
 
