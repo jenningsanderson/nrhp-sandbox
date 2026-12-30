@@ -1,0 +1,67 @@
+---
+nrhp_ref: '93000362'
+nrhp_refs_all:
+- '93000362'
+name: Whitten Block
+state: washington
+county: Spokane
+county_slug: spokane
+city: Spokane
+address: N. 1 Post St.
+gers_id: c9587f2e-050f-492d-9e1b-bfe17688c4b0
+status: finished
+publishable: true
+held_reason: null
+lon: -117.4237927
+lat: 47.6574438
+eave_height_m: 17.0
+total_height_m: 17.5
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000362.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000362.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000362
+quality:
+  verdict: finished
+  score: 4.1
+  mean: 4.1
+  footprint_fit: 5.0
+  scores:
+    massing: 4.1
+    openings: 3.8
+    features: 3.89
+    materials: 3.7
+    footprint: 5.0
+    mean: 4.1
+  iterations: 5
+  review_status: same-agent second pass (not independent)
+  judge_md: JUDGE.md
+sculpt: sculpt.py
+index: models/washington/spokane/index.yaml
+---
+
+# 93000362 — Whitten Block
+
+N. 1 Post St., Spokane, Spokane County, Washington.
+
+Status **finished**. GERS `c9587f2e-050f-492d-9e1b-bfe17688c4b0` (Overture 2026-12-16.0). Anchor (footprint vertex-mean) -117.4237927, 47.6574438. County `index.yaml` is authoritative for NRHP ref → GERS/status/quality.
+
+`sculpt.py` is this building's individual clean standalone script: `python sculpt.py` writes `candidate.gltf` beside it. Rounds saved in `rounds/` (stage-1 massing, stage-2 identity, stage-3 materials/refinement candidate, stage-5 judge fix; stage-4 is the judge gate on stage-3 geometry). Full judge text in `JUDGE.md` (same-agent second pass, not independent).
+
+## Evidence
+- Section 7 read from nomination Text PDF (cache-first, sequential).
+- Nomination Photos PDF viewed (pp.1-2 contact sheet).
+- S7 excerpt: (Describe the historic and current condition of the property on one or more continuation sheets.) The Whitten Block Name of Property County and State 8. Statement of Significance Applicable National Register Criteria 'Areas of Significance (Mark "x" in one or more boxes for the criteria qualifying the property (Enter categories from instructions) for National Register listing.) COMMERCE 12 A Property is associated with events that have made ARCHITECTURE a significant contribution to the broad patterns of our history. S C Property embodies the distinctive characteristics of a type, period, or method of construction or represents the work of a master, or possesses high artistic values, or represents a significant and distinguishable entity whose components lack Period of Significance individual distinction. 1889 -L1942 D D Property has yielded, or is likely to yield, information important 
+- Specified form: 5 stories, flat roof, brick walls, eave 17.0 m, peak 17.5 m, features ['storefront', 'arch', 'columns'].
+- Footprint local 27.4x15.5 m, area 426 m2, bbox fill 1.00.
+
+## Stages / judge summary
+1. Footprint lock + massing (flat roof, 5 stories).
+2. Identity: regular front/side openings, door/steps, storefront.
+3. Materials + refinement: brick texture, foundation, cornice. Judge (same-agent) scores mean 3.98, footprint 5.0.
+4. Judge gate on stage-3 geometry (no geometry change).
+5. Fix: string courses, base emphasis, sign band; regression-checked regular openings. Re-judge mean 4.1.
+
+Verdict: PASS (mean 4.1, footprint fit 5.0); ships with quality noted.
+
+## Gaps
+- Unseen elevations inferred plain; ornament simplified

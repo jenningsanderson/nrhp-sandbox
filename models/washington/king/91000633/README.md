@@ -12,14 +12,15 @@ gers_id: aec822d6-2b05-4ccc-8702-c4f3159be039
 status: finished
 publishable: true
 held_reason: null
-lon: -122.3363295
-lat: 47.6093072
+lon: -122.33631548000001
+lat: 47.609350219999996
 eave_height_m: 55.5
 total_height_m: 57.4
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000633.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000633.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000633
+  review: pipeline/manual-review/91000633-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000633.py
 model_file: models/washington/king/models-by-gers/aec822d6-2b05-4ccc-8702-c4f3159be039.gltf
 index: models/washington/king/index.yaml
+anchor:
+  lon: -122.33631548000001
+  lat: 47.609350219999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
+  footprint_wkb_hex: 01030000000100000005000000d43dfc4685955ec0ce97cdd204ce4740a7d4809c8b955ec030fa658bffcd4740447a408f87955ec040e0dcbaf6cd4740c4e1163d81955ec09dbcc804fccd4740d43dfc4685955ec0ce97cdd204ce4740
+  bbox:
+  - -122.3366462
+  - 47.6090921
+  - -122.3360131
+  - 47.6095222
+  index_anchor_offset_m: 4.87
 ---
 
 # 91000633 — 1411 Fourth Avenue Building

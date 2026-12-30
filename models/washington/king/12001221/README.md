@@ -22,6 +22,7 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001221.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001221.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001221
+  review: pipeline/manual-review/12001221-REVIEW.md
 quality:
   verdict: held
   held_reason: Matched footprint 1008m2 (40x25m, h5.4, named SJS Mechanical) is one small piece at N end
@@ -50,4 +51,4 @@ Status **held** — held: Matched footprint 1008m2 (40x25m, h5.4, named SJS Mech
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml._
+_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/12001221-REVIEW.md`._

@@ -12,14 +12,15 @@ gers_id: e7eab61e-2af8-48af-be5a-456961ef47d0
 status: finished
 publishable: true
 held_reason: null
-lon: -122.3469375
-lat: 47.6140172
+lon: -122.34693748
+lat: 47.61401716
 eave_height_m: 17.5
 total_height_m: 20.1
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001853.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001853.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001853
+  review: pipeline/manual-review/75001853-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/75001853.py
 model_file: models/washington/king/models-by-gers/e7eab61e-2af8-48af-be5a-456961ef47d0.gltf
 index: models/washington/king/index.yaml
+anchor:
+  lon: -122.34693748
+  lat: 47.61401716
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
+  footprint_wkb_hex: 01030000000100000005000000a550717731965ec0280cca349ace4740692fec7a33965ec02d1fee8f9cce47401980fc5b38965ec043a8f7f994ce474055a1815836965ec03e95d39e92ce4740a550717731965ec0280cca349ace4740
+  bbox:
+  - -122.3471899
+  - 47.6138495
+  - -122.3467692
+  - 47.6141529
+  index_anchor_offset_m: 0.0
 ---
 
 # 75001853 — Barnes Building

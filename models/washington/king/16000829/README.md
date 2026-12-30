@@ -12,14 +12,15 @@ gers_id: 81e5b3fa-d03e-4368-bfd0-982a954fb479
 status: finished
 publishable: true
 held_reason: null
-lon: -122.3028336
-lat: 47.6433646
+lon: -122.302835
+lat: 47.64337762
 eave_height_m: 3.2
 total_height_m: 7.9
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000829.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000829.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000829
+  review: pipeline/manual-review/16000829-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/16000829.py
 model_file: models/washington/king/models-by-gers/81e5b3fa-d03e-4368-bfd0-982a954fb479.gltf
 index: models/washington/king/index.yaml
+anchor:
+  lon: -122.302835
+  lat: 47.64337762
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
+  footprint_wkb_hex: 01030000000100000005000000aa398abd61935ec060e234e95bd24740f7feab3363935ec025d0bb0c5ad24740f8d6d18261935ec080c5d0a057d24740ab11b00c60935ec0bad7497d59d24740aa398abd61935ec060e234e95bd24740
+  bbox:
+  - -122.3029298
+  - 47.6432992
+  - -122.3027374
+  - 47.6434299
+  index_anchor_offset_m: 1.44
 ---
 
 # 16000829 — 1926 Model Brick Home
