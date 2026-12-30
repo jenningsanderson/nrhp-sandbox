@@ -46,15 +46,16 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation text only, no
-        photo comparison possible.
-      - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest area-default rejected).'
-      - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text makes facade asymmetric
-        as described.
-      - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved arch panels, rosettes
-        and crosses simplified; canted east storefront panes not modeled.
-      footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m), close; model
-        rooted to footprint. North facade is street frontage per text (not longest edge).'
+      - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation
+        text only, no photo comparison possible.
+      - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest
+        area-default rejected).'
+      - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text
+        makes facade asymmetric as described.
+      - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved
+        arch panels, rosettes and crosses simplified; canted east storefront panes not modeled.
+      footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m),
+        close; model rooted to footprint. North facade is street frontage per text (not longest edge).'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000237.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000237.pdf
@@ -62,17 +63,19 @@ models:
         evidence:
         - two-story, rectangular, brick building, approximately 40 ft. by 80 ft.
         - constructed from brick and covered by a half-gable roof
-        - four brick pilasters, capped at each story with decorative brick coursing and rough-faced sandstone blocks
-        - central, narrow, slightly protruding bay at the center of the north elevation features a pressed-iron pediment
-        - 'second story features six one-over-one, wood-framed, original, double-hung windows: three across the east bay,
-          one at the center, and two more spaced across the west bay'
+        - four brick pilasters, capped at each story with decorative brick coursing and rough-faced sandstone
+          blocks
+        - central, narrow, slightly protruding bay at the center of the north elevation features a pressed-iron
+          pediment
+        - 'second story features six one-over-one, wood-framed, original, double-hung windows: three across
+          the east bay, one at the center, and two more spaced across the west bay'
         - Round arches, formed by two soldiered courses of brick, define the individual window openings
         - open porch, erected in 1994 or 1995, features a rolled metal shed-roof across the sidewalk
         - ten boarded-over (with plywood) window openings on the second floor
         - original brick masonry is covered in stucco
         photoPages: []
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
-        ''stories'': 2.0}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'':
+        ''pitched'', ''stories'': 2.0}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 0cc567af-9735-4808-b13a-a326fde4b0eb
       nrhp:
@@ -100,8 +103,8 @@ models:
         buildingId: 0cc567af-9735-4808-b13a-a326fde4b0eb
         eaveHeightM: 5.0
         totalHeightM: 9.35
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
-          ''stories'': 2.0}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'':
+          ''pitched'', ''stories'': 2.0}. Footprint/height Overture; unseen elevations inferred.'
         city: White Sulphur Springs
         county: Meagher
         address: 18-20 E. Main St.
@@ -118,14 +121,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/09000237.py
+          review: public/data/nrhp-enrich/manual-review/09000237-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 0cc567af-9735-4808-b13a-a326fde4b0eb
           nrhpRef: 09000237
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/09000237
           materials:
             ref: 09000237
@@ -139,15 +143,21 @@ models:
             eaveHeightM: 8.5
             totalHeightM: 9.35
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/09000237-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/09000237-render1.png
+            - public/data/nrhp-enrich/manual-review/09000237-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/09000237-render2.png
+            - public/data/nrhp-enrich/manual-review/09000237-render2-ne.png
             gaps:
-            - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation text only,
-              no photo comparison possible.
-            - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest area-default
-              rejected).'
-            - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text makes facade asymmetric
-              as described.
-            - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved arch panels,
-              rosettes and crosses simplified; canted east storefront panes not modeled.
+            - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation
+              text only, no photo comparison possible.
+            - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest
+              area-default rejected).'
+            - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per
+              text makes facade asymmetric as described.
+            - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated);
+              carved arch panels, rosettes and crosses simplified; canted east storefront panes not modeled.
             materials:
               nrhpRef: 09000237
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000237.pdf
@@ -160,10 +170,12 @@ models:
               evidenceQuotes:
               - two-story, rectangular, brick building, approximately 40 ft. by 80 ft.
               - constructed from brick and covered by a half-gable roof
-              - four brick pilasters, capped at each story with decorative brick coursing and rough-faced sandstone blocks
-              - central, narrow, slightly protruding bay at the center of the north elevation features a pressed-iron pediment
-              - 'second story features six one-over-one, wood-framed, original, double-hung windows: three across the east
-                bay, one at the center, and two more spaced across the west bay'
+              - four brick pilasters, capped at each story with decorative brick coursing and rough-faced
+                sandstone blocks
+              - central, narrow, slightly protruding bay at the center of the north elevation features
+                a pressed-iron pediment
+              - 'second story features six one-over-one, wood-framed, original, double-hung windows: three
+                across the east bay, one at the center, and two more spaced across the west bay'
               - Round arches, formed by two soldiered courses of brick, define the individual window openings
               - open porch, erected in 1994 or 1995, features a rolled metal shed-roof across the sidewalk
               - ten boarded-over (with plywood) window openings on the second floor
@@ -172,18 +184,26 @@ models:
               gersId: 0cc567af-9735-4808-b13a-a326fde4b0eb
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/09000237.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/09000237-render1.png
+              - public/data/nrhp-enrich/manual-review/09000237-render1-ne.png
+              - public/data/nrhp-enrich/manual-review/09000237-render2.png
+              - public/data/nrhp-enrich/manual-review/09000237-render2-ne.png
+              reviewPath: public/data/nrhp-enrich/manual-review/09000237-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m), close;
-              model rooted to footprint. North facade is street frontage per text (not longest edge).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m),
+              close; model rooted to footprint. North facade is street frontage per text (not longest
+              edge).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 0cc567af-9735-4808-b13a-a326fde4b0eb
         nrhpRef: 09000237
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/09000237
         materials:
           ref: 09000237
@@ -197,14 +217,21 @@ models:
           eaveHeightM: 8.5
           totalHeightM: 9.35
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/09000237-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/09000237-render1.png
+          - public/data/nrhp-enrich/manual-review/09000237-render1-ne.png
+          - public/data/nrhp-enrich/manual-review/09000237-render2.png
+          - public/data/nrhp-enrich/manual-review/09000237-render2-ne.png
           gaps:
-          - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation text only,
-            no photo comparison possible.
-          - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest area-default rejected).'
-          - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text makes facade asymmetric
-            as described.
-          - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved arch panels, rosettes
-            and crosses simplified; canted east storefront panes not modeled.
+          - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation
+            text only, no photo comparison possible.
+          - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest
+            area-default rejected).'
+          - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text
+            makes facade asymmetric as described.
+          - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved
+            arch panels, rosettes and crosses simplified; canted east storefront panes not modeled.
           materials:
             nrhpRef: 09000237
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000237.pdf
@@ -217,10 +244,12 @@ models:
             evidenceQuotes:
             - two-story, rectangular, brick building, approximately 40 ft. by 80 ft.
             - constructed from brick and covered by a half-gable roof
-            - four brick pilasters, capped at each story with decorative brick coursing and rough-faced sandstone blocks
-            - central, narrow, slightly protruding bay at the center of the north elevation features a pressed-iron pediment
-            - 'second story features six one-over-one, wood-framed, original, double-hung windows: three across the east bay,
-              one at the center, and two more spaced across the west bay'
+            - four brick pilasters, capped at each story with decorative brick coursing and rough-faced
+              sandstone blocks
+            - central, narrow, slightly protruding bay at the center of the north elevation features a
+              pressed-iron pediment
+            - 'second story features six one-over-one, wood-framed, original, double-hung windows: three
+              across the east bay, one at the center, and two more spaced across the west bay'
             - Round arches, formed by two soldiered courses of brick, define the individual window openings
             - open porch, erected in 1994 or 1995, features a rolled metal shed-roof across the sidewalk
             - ten boarded-over (with plywood) window openings on the second floor
@@ -229,11 +258,18 @@ models:
             gersId: 0cc567af-9735-4808-b13a-a326fde4b0eb
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/09000237.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/09000237-render1.png
+            - public/data/nrhp-enrich/manual-review/09000237-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/09000237-render2.png
+            - public/data/nrhp-enrich/manual-review/09000237-render2-ne.png
+            reviewPath: public/data/nrhp-enrich/manual-review/09000237-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m), close; model
-            rooted to footprint. North facade is street frontage per text (not longest edge).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m),
+            close; model rooted to footprint. North facade is street frontage per text (not longest edge).'
       state: montana
       synthesis:
         name: Parberry Block East
@@ -265,6 +301,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/09000237.py
+        review: public/data/nrhp-enrich/manual-review/09000237-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -274,15 +311,16 @@ models:
         triangles: 1565
         iterations: 2
         gaps:
-        - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation text only, no
-          photo comparison possible.
-        - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest area-default rejected).'
-        - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text makes facade asymmetric
-          as described.
-        - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved arch panels, rosettes
-          and crosses simplified; canted east storefront panes not modeled.
-        footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m), close; model
-          rooted to footprint. North facade is street frontage per text (not longest edge).'
+        - Photos PDF is NPS not-digitized placeholder (1 page viewed); sculpted from Section 7 + continuation
+          text only, no photo comparison possible.
+        - 'Height not stated: parapet 8.5m / pediment 9.35m estimated from two described floors (manifest
+          area-default rejected).'
+        - Pilaster/bay widths and window spacing inferred; east upper window count 3 vs west 2 per text
+          makes facade asymmetric as described.
+        - Faded painted advertisements on east wall omitted as geometry (no lettering fabricated); carved
+          arch panels, rosettes and crosses simplified; canted east storefront panes not modeled.
+        footprintMismatch: 'Minor: Overture footprint 13.28x25.04m vs nomination approx 40x80ft (12.19x24.38m),
+          close; model rooted to footprint. North facade is street frontage per text (not longest edge).'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000237.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000237.pdf
@@ -290,18 +328,39 @@ models:
           evidence:
           - two-story, rectangular, brick building, approximately 40 ft. by 80 ft.
           - constructed from brick and covered by a half-gable roof
-          - four brick pilasters, capped at each story with decorative brick coursing and rough-faced sandstone blocks
-          - central, narrow, slightly protruding bay at the center of the north elevation features a pressed-iron pediment
-          - 'second story features six one-over-one, wood-framed, original, double-hung windows: three across the east bay,
-            one at the center, and two more spaced across the west bay'
+          - four brick pilasters, capped at each story with decorative brick coursing and rough-faced
+            sandstone blocks
+          - central, narrow, slightly protruding bay at the center of the north elevation features a pressed-iron
+            pediment
+          - 'second story features six one-over-one, wood-framed, original, double-hung windows: three
+            across the east bay, one at the center, and two more spaced across the west bay'
           - Round arches, formed by two soldiered courses of brick, define the individual window openings
           - open porch, erected in 1994 or 1995, features a rolled metal shed-roof across the sidewalk
           - ten boarded-over (with plywood) window openings on the second floor
           - original brick masonry is covered in stucco
           photoPages: []
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/09000237.py
+    anchor:
+      lon: -110.90282102
+      lat: 46.54800224
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -110.9029263
+      - 46.5478661
+      - -110.9027508
+      - 46.5480933
+      footprintWkbHex: 01030000000100000005000000069c4aabc6b95bc0695721e52746474016719582c9b95bc00f54d7eb27464740b14c648bc9b95bc03748d27f204647406bd784b4c6b95bc0250bf37920464740069c4aabc6b95bc0695721e527464740
+      indexAnchorOffsetM: 2.83
+      boundsCentreOffsetM: 3.64
+      widthRatio: 1.041
+      depthRatio: 1.092
+      nrhpRefs:
+      - 09000237
+      name: Parberry Block East
   30f02362-9f2f-4495-b651-2d3c8e083b8d:
     gersId: 30f02362-9f2f-4495-b651-2d3c8e083b8d
     nrhpRefs:
@@ -370,9 +429,10 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/98001084.py
+          review: pipeline/manual-review/98001084-REVIEW.md
       provenance:
-        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
-          roots/orients it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture
+          footprint/GERS roots/orients it; no generic generator, no photo textures
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001084.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001084.pdf
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98001084
@@ -385,19 +445,44 @@ models:
           - 4.1m from footprint
           - road match central avenue south
         evidence:
-        - 'Text: 24x74ft front-gabled Greek Revival, drop siding, wood-shingle roof, raised concrete basement, north paired
-          doors flanked by 6-over-6 windows + landing/6 steps, west 4 windows, east mirror w/ south doors, south blank, 2
-          ridge + 1 west brick chimneys, pedimented trim'
+        - 'Text: 24x74ft front-gabled Greek Revival, drop siding, wood-shingle roof, raised concrete basement,
+          north paired doors flanked by 6-over-6 windows + landing/6 steps, west 4 windows, east mirror
+          w/ south doors, south blank, 2 ridge + 1 west brick chimneys, pedimented trim'
         - 'Photos viewed: white hall, dark gable roof, raised entry stairs w/ railings, tall west chimney'
         gaps:
         - Pedimented window heads simplified to arched trim panels
         - Amber glazing (1950s) not tinted
-        - 'Independent review fixed: planar gable, paired north doors + sign board (was single door + invented gable window),
-          east two south doors, six steps, basement windows, narrower west chimney, panel openings'
-        footprintMismatch: 'Footprint 9.0x22.7m vs text 7.3x22.6m: length exact, width ~1.7m over; footprint kept'
+        - 'Independent review fixed: planar gable, paired north doors + sign board (was single door +
+          invented gable window), east two south doors, six steps, basement windows, narrower west chimney,
+          panel openings'
+        footprintMismatch: 'Footprint 9.0x22.7m vs text 7.3x22.6m: length exact, width ~1.7m over; footprint
+          kept'
         iterations: 3
-        independentReview: '2026-12-24 independent review: nomination cache text read, photo pages + render2 viewed, largest
-          discrepancies fixed, render3 viewed/iterated'
+        renders:
+        - pipeline/manual-review/98001084-render1.png
+        - pipeline/manual-review/98001084-render2.png
+        - pipeline/manual-review/98001084-render3.png
+        independentReview: '2026-12-24 independent review: nomination cache text read, photo pages + render2
+          viewed, largest discrepancies fixed, render3 viewed/iterated'
+    anchor:
+      lon: -110.90308345999999
+      lat: 46.544816159999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -110.9031302
+      - 46.5447338
+      - -110.9030133
+      - 46.5449395
+      footprintWkbHex: 01030000000100000005000000eb419ce2ccb95bc0a101abd9b9454740747396fecab95bc04e0350d6b945474098d64bf8cab95bc0e5677e90c0454740d904bddcccb95bc03866d993c0454740eb419ce2ccb95bc0a101abd9b9454740
+      indexAnchorOffsetM: 11.27
+      boundsCentreOffsetM: 1.66
+      widthRatio: 1.094
+      depthRatio: 1.171
+      nrhpRefs:
+      - '98001084'
+      name: Union League of America Hall
   80e75ffd-27cb-4636-8678-c7ef012051fc:
     gersId: 80e75ffd-27cb-4636-8678-c7ef012051fc
     nrhpRefs:
@@ -435,15 +520,15 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower, circular south tower or
-        inset NW porch. Towers/porch sculpted within footprint extents from text+photos; exact projection depths inferred,
-        flagged.'
-      - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south view clearly shows both
-        towers and conical roof - modeled as photographed on p.3.
-      - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed 2nd floor east). North/east
-        small gables + north dormer from text, sized by photo proportion.
-      - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred. Granite grey-brown +
-        dark shingle roof from B/W photos/text.
+      - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower, circular
+        south tower or inset NW porch. Towers/porch sculpted within footprint extents from text+photos;
+        exact projection depths inferred, flagged.'
+      - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south view
+        clearly shows both towers and conical roof - modeled as photographed on p.3.
+      - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed
+        2nd floor east). North/east small gables + north dormer from text, sized by photo proportion.
+      - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred. Granite
+        grey-brown + dark shingle roof from B/W photos/text.
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000820.pdf
@@ -452,36 +537,36 @@ models:
         evidence:
         - two story structure rests on an elevated basement
         - heavily rusticated stone (the back, or east facade is layed up in field stone)
-        - With the exception of two full height towers along the south facade, the plan of the mansion is square, about 40
-          feet to the side
-        - porch inset into the northwest corner of the building, enclosed by one semi-circular arched opening on the north
-          side and three identical openings along the west
-        - Below the porch are two semi-circular headed basement windows on the west side and one square-headed basement window
-          on the north
-        - Centered above the porch on the west are two semi-circular headed windows, and between and above these, in the gable,
-          is a small circular window
+        - With the exception of two full height towers along the south facade, the plan of the mansion
+          is square, about 40 feet to the side
+        - porch inset into the northwest corner of the building, enclosed by one semi-circular arched
+          opening on the north side and three identical openings along the west
+        - Below the porch are two semi-circular headed basement windows on the west side and one square-headed
+          basement window on the north
+        - Centered above the porch on the west are two semi-circular headed windows, and between and above
+          these, in the gable, is a small circular window
         - rectangular tower set off from the rest of the building at a 45 degree angle
-        - basement opening has three windows (center one wider) separated by stone mullions, the first floor has two wide
-          windows separated by a stone mullion and featuring a leaded stained glass panel in the top of each, and the second
-          floor has a single semi-circular arched window
+        - basement opening has three windows (center one wider) separated by stone mullions, the first
+          floor has two wide windows separated by a stone mullion and featuring a leaded stained glass
+          panel in the top of each, and the second floor has a single semi-circular arched window
         - Below this second floor window is a checker board pattern of recessed stone
         - circular tower with three single window openings at each of the three levels
         - basement and first floor windows are double-hung, one-over-one, square-headed
         - second floor windows are double-hung one-over-one, semi-circular arched
-        - hip roof which covers the main mass. Gables extend above the roofline to cover the main entrance porch and the southwest
-          tower featuring small projecting turrets at the corners
+        - hip roof which covers the main mass. Gables extend above the roofline to cover the main entrance
+          porch and the southwest tower featuring small projecting turrets at the corners
         - curious stone finials atop the turrets and the peaks
-        - A small dormer covers a second story window between the towers and on the north facade, and small gables sit on
-          the north and east facades
+        - A small dormer covers a second story window between the towers and on the north facade, and
+          small gables sit on the north and east facades
         - A steep conical roof tops the circular tower, and a single chimney rises behind the south dormer
         photoPages:
         - 1
         - 2
         - 3
         - 4
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''granite'', ''roofForm'': ''conical-note'',
-        ''stories'': 2.0, ''feature:tower'': True, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''granite'',
+        ''roofForm'': ''conical-note'', ''stories'': 2.0, ''feature:tower'': True, ''feature:porch'':
+        True}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 80e75ffd-27cb-4636-8678-c7ef012051fc
       nrhp:
@@ -509,9 +594,9 @@ models:
         buildingId: 80e75ffd-27cb-4636-8678-c7ef012051fc
         eaveHeightM: 6.56
         totalHeightM: 13.0
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''granite'', ''roofForm'': ''conical-note'',
-          ''stories'': 2.0, ''feature:tower'': True, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''granite'',
+          ''roofForm'': ''conical-note'', ''stories'': 2.0, ''feature:tower'': True, ''feature:porch'':
+          True}. Footprint/height Overture; unseen elevations inferred.'
         city: White Sulphur Springs
         county: Meagher
         address: 310 2nd Ave., NE
@@ -529,28 +614,31 @@ models:
           photo:
             additions: null
             bays: null
-            disagree: text describes circular tower with steep conical roof and rectangular corner tower; neither conical
-              roof nor clearly circular tower is visible in this view - may be on occluded facade, flag for another photo
-            notes: Corner view of rusticated stone house on elevated basement; irregular massing makes bay count unreliable;
-              utility pole and retaining wall in foreground; house appears vacant/derelict with sign posted
-            porch: arched stone loggia/porch across ground floor of front facade, four semicircular arches, exterior stair
-              at right
+            disagree: text describes circular tower with steep conical roof and rectangular corner tower;
+              neither conical roof nor clearly circular tower is visible in this view - may be on occluded
+              facade, flag for another photo
+            notes: Corner view of rusticated stone house on elevated basement; irregular massing makes
+              bay count unreliable; utility pole and retaining wall in foreground; house appears vacant/derelict
+              with sign posted
+            porch: arched stone loggia/porch across ground floor of front facade, four semicircular arches,
+              exterior stair at right
             roof: steep intersecting gable/hip confirmed; gabled dormer on side slope
-            tower: gabled front projection with stone finials; small turret-like projection with arched opening at right;
-              no conical tower roof visible in this view
+            tower: gabled front projection with stone finials; small turret-like projection with arched
+              opening at right; no conical tower roof visible in this view
             usable: true
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/77000820.py
+          review: public/data/nrhp-enrich/manual-review/77000820-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 80e75ffd-27cb-4636-8678-c7ef012051fc
           nrhpRef: '77000820'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/77000820
           materials:
             ref: '77000820'
@@ -563,25 +651,27 @@ models:
             triangles: 2089
             eaveHeightM: 8.2
             totalHeightM: 13.0
-            heightNote: Manual model from nomination Section 7 + photos p.1 NW/p.3 south; ML footprint 13.9x15.4m roots it
-              (towers/porch sculpted within extents, footprint does not resolve them), ML height 6.56m rejected, eave 8.2m/conical
-              apex 13.0m inferred from elevated basement + 2 stories + photo proportions.
+            heightNote: Manual model from nomination Section 7 + photos p.1 NW/p.3 south; ML footprint
+              13.9x15.4m roots it (towers/porch sculpted within extents, footprint does not resolve them),
+              ML height 6.56m rejected, eave 8.2m/conical apex 13.0m inferred from elevated basement +
+              2 stories + photo proportions.
             iterations: 3
             gaps:
-            - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower, circular south tower
-              or inset NW porch. Towers/porch sculpted within footprint extents from text+photos; exact projection depths
-              inferred, flagged.'
-            - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south view clearly shows
-              both towers and conical roof - modeled as photographed on p.3.
-            - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed 2nd floor east).
-              North/east small gables + north dormer from text, sized by photo proportion.
-            - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred. Granite grey-brown
-              + dark shingle roof from B/W photos/text.
+            - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower,
+              circular south tower or inset NW porch. Towers/porch sculpted within footprint extents from
+              text+photos; exact projection depths inferred, flagged.'
+            - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south
+              view clearly shows both towers and conical roof - modeled as photographed on p.3.
+            - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed
+              2nd floor east). North/east small gables + north dormer from text, sized by photo proportion.
+            - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred.
+              Granite grey-brown + dark shingle roof from B/W photos/text.
             materials:
               nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/77000820
               textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000820.pdf
               photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000820.pdf
-              textCache: .cache-nrhp-text/77000820.txt (Section 7 read; cache-first, no NPS fetch this session)
+              textCache: .cache-nrhp-text/77000820.txt (Section 7 read; cache-first, no NPS fetch this
+                session)
               photosCache: .cache-nrhp-photos/77000820.pdf
               photoPagesViewed:
               - 1
@@ -594,41 +684,48 @@ models:
               evidenceQuotes:
               - two story structure rests on an elevated basement
               - heavily rusticated stone (the back, or east facade is layed up in field stone)
-              - With the exception of two full height towers along the south facade, the plan of the mansion is square, about
-                40 feet to the side
-              - porch inset into the northwest corner of the building, enclosed by one semi-circular arched opening on the
-                north side and three identical openings along the west
-              - Below the porch are two semi-circular headed basement windows on the west side and one square-headed basement
-                window on the north
-              - Centered above the porch on the west are two semi-circular headed windows, and between and above these, in
-                the gable, is a small circular window
+              - With the exception of two full height towers along the south facade, the plan of the mansion
+                is square, about 40 feet to the side
+              - porch inset into the northwest corner of the building, enclosed by one semi-circular arched
+                opening on the north side and three identical openings along the west
+              - Below the porch are two semi-circular headed basement windows on the west side and one
+                square-headed basement window on the north
+              - Centered above the porch on the west are two semi-circular headed windows, and between
+                and above these, in the gable, is a small circular window
               - rectangular tower set off from the rest of the building at a 45 degree angle
-              - basement opening has three windows (center one wider) separated by stone mullions, the first floor has two
-                wide windows separated by a stone mullion and featuring a leaded stained glass panel in the top of each, and
-                the second floor has a single semi-circular arched window
+              - basement opening has three windows (center one wider) separated by stone mullions, the
+                first floor has two wide windows separated by a stone mullion and featuring a leaded stained
+                glass panel in the top of each, and the second floor has a single semi-circular arched
+                window
               - Below this second floor window is a checker board pattern of recessed stone
               - circular tower with three single window openings at each of the three levels
               - basement and first floor windows are double-hung, one-over-one, square-headed
               - second floor windows are double-hung one-over-one, semi-circular arched
-              - hip roof which covers the main mass. Gables extend above the roofline to cover the main entrance porch and
-                the southwest tower featuring small projecting turrets at the corners
+              - hip roof which covers the main mass. Gables extend above the roofline to cover the main
+                entrance porch and the southwest tower featuring small projecting turrets at the corners
               - curious stone finials atop the turrets and the peaks
-              - A small dormer covers a second story window between the towers and on the north facade, and small gables sit
-                on the north and east facades
-              - A steep conical roof tops the circular tower, and a single chimney rises behind the south dormer
+              - A small dormer covers a second story window between the towers and on the north facade,
+                and small gables sit on the north and east facades
+              - A steep conical roof tops the circular tower, and a single chimney rises behind the south
+                dormer
               overtureRelease: 2026-11-18.0
               gersId: 80e75ffd-27cb-4636-8678-c7ef012051fc
+              review: public/data/nrhp-enrich/manual-review/77000820-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/77000820-render1.png
+              - public/data/nrhp-enrich/manual-review/77000820-render2.png
+              - public/data/nrhp-enrich/manual-review/77000820-render2-south.png
               script: pipeline/manual/77000820.py
-            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
-              loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
-              GitHub later model+metadata/text only, no images.
+            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+              review loop; Overture footprint/GERS roots it. No generic generator, no photo textures.
+              Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 80e75ffd-27cb-4636-8678-c7ef012051fc
         nrhpRef: '77000820'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/77000820
         materials:
           ref: '77000820'
@@ -641,20 +738,21 @@ models:
           triangles: 2089
           eaveHeightM: 8.2
           totalHeightM: 13.0
-          heightNote: Manual model from nomination Section 7 + photos p.1 NW/p.3 south; ML footprint 13.9x15.4m roots it (towers/porch
-            sculpted within extents, footprint does not resolve them), ML height 6.56m rejected, eave 8.2m/conical apex 13.0m
-            inferred from elevated basement + 2 stories + photo proportions.
+          heightNote: Manual model from nomination Section 7 + photos p.1 NW/p.3 south; ML footprint 13.9x15.4m
+            roots it (towers/porch sculpted within extents, footprint does not resolve them), ML height
+            6.56m rejected, eave 8.2m/conical apex 13.0m inferred from elevated basement + 2 stories +
+            photo proportions.
           iterations: 3
           gaps:
-          - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower, circular south tower
-            or inset NW porch. Towers/porch sculpted within footprint extents from text+photos; exact projection depths inferred,
-            flagged.'
-          - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south view clearly shows
-            both towers and conical roof - modeled as photographed on p.3.
-          - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed 2nd floor east).
-            North/east small gables + north dormer from text, sized by photo proportion.
-          - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred. Granite grey-brown
-            + dark shingle roof from B/W photos/text.
+          - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower,
+            circular south tower or inset NW porch. Towers/porch sculpted within footprint extents from
+            text+photos; exact projection depths inferred, flagged.'
+          - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south
+            view clearly shows both towers and conical roof - modeled as photographed on p.3.
+          - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed
+            2nd floor east). North/east small gables + north dormer from text, sized by photo proportion.
+          - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred.
+            Granite grey-brown + dark shingle roof from B/W photos/text.
           materials:
             nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/77000820
             textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000820.pdf
@@ -672,34 +770,40 @@ models:
             evidenceQuotes:
             - two story structure rests on an elevated basement
             - heavily rusticated stone (the back, or east facade is layed up in field stone)
-            - With the exception of two full height towers along the south facade, the plan of the mansion is square, about
-              40 feet to the side
-            - porch inset into the northwest corner of the building, enclosed by one semi-circular arched opening on the north
-              side and three identical openings along the west
-            - Below the porch are two semi-circular headed basement windows on the west side and one square-headed basement
-              window on the north
-            - Centered above the porch on the west are two semi-circular headed windows, and between and above these, in the
-              gable, is a small circular window
+            - With the exception of two full height towers along the south facade, the plan of the mansion
+              is square, about 40 feet to the side
+            - porch inset into the northwest corner of the building, enclosed by one semi-circular arched
+              opening on the north side and three identical openings along the west
+            - Below the porch are two semi-circular headed basement windows on the west side and one square-headed
+              basement window on the north
+            - Centered above the porch on the west are two semi-circular headed windows, and between and
+              above these, in the gable, is a small circular window
             - rectangular tower set off from the rest of the building at a 45 degree angle
-            - basement opening has three windows (center one wider) separated by stone mullions, the first floor has two wide
-              windows separated by a stone mullion and featuring a leaded stained glass panel in the top of each, and the
-              second floor has a single semi-circular arched window
+            - basement opening has three windows (center one wider) separated by stone mullions, the first
+              floor has two wide windows separated by a stone mullion and featuring a leaded stained glass
+              panel in the top of each, and the second floor has a single semi-circular arched window
             - Below this second floor window is a checker board pattern of recessed stone
             - circular tower with three single window openings at each of the three levels
             - basement and first floor windows are double-hung, one-over-one, square-headed
             - second floor windows are double-hung one-over-one, semi-circular arched
-            - hip roof which covers the main mass. Gables extend above the roofline to cover the main entrance porch and the
-              southwest tower featuring small projecting turrets at the corners
+            - hip roof which covers the main mass. Gables extend above the roofline to cover the main
+              entrance porch and the southwest tower featuring small projecting turrets at the corners
             - curious stone finials atop the turrets and the peaks
-            - A small dormer covers a second story window between the towers and on the north facade, and small gables sit
-              on the north and east facades
-            - A steep conical roof tops the circular tower, and a single chimney rises behind the south dormer
+            - A small dormer covers a second story window between the towers and on the north facade,
+              and small gables sit on the north and east facades
+            - A steep conical roof tops the circular tower, and a single chimney rises behind the south
+              dormer
             overtureRelease: 2026-11-18.0
             gersId: 80e75ffd-27cb-4636-8678-c7ef012051fc
+            review: public/data/nrhp-enrich/manual-review/77000820-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/77000820-render1.png
+            - public/data/nrhp-enrich/manual-review/77000820-render2.png
+            - public/data/nrhp-enrich/manual-review/77000820-render2-south.png
             script: pipeline/manual/77000820.py
-          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
-            loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
-            GitHub later model+metadata/text only, no images.
+          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+            review loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator
+            merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       state: montana
       synthesis:
         name: Sherman, Byron R., House
@@ -731,6 +835,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/77000820.py
+        review: public/data/nrhp-enrich/manual-review/77000820-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -738,15 +843,17 @@ models:
         photo:
           additions: null
           bays: null
-          disagree: text describes circular tower with steep conical roof and rectangular corner tower; neither conical roof
-            nor clearly circular tower is visible in this view - may be on occluded facade, flag for another photo
-          notes: Corner view of rusticated stone house on elevated basement; irregular massing makes bay count unreliable;
-            utility pole and retaining wall in foreground; house appears vacant/derelict with sign posted
-          porch: arched stone loggia/porch across ground floor of front facade, four semicircular arches, exterior stair at
-            right
+          disagree: text describes circular tower with steep conical roof and rectangular corner tower;
+            neither conical roof nor clearly circular tower is visible in this view - may be on occluded
+            facade, flag for another photo
+          notes: Corner view of rusticated stone house on elevated basement; irregular massing makes bay
+            count unreliable; utility pole and retaining wall in foreground; house appears vacant/derelict
+            with sign posted
+          porch: arched stone loggia/porch across ground floor of front facade, four semicircular arches,
+            exterior stair at right
           roof: steep intersecting gable/hip confirmed; gabled dormer on side slope
-          tower: gabled front projection with stone finials; small turret-like projection with arched opening at right; no
-            conical tower roof visible in this view
+          tower: gabled front projection with stone finials; small turret-like projection with arched
+            opening at right; no conical tower roof visible in this view
           usable: true
       bestModel:
         kind: manual
@@ -755,15 +862,15 @@ models:
         triangles: 2089
         iterations: 3
         gaps:
-        - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower, circular south tower
-          or inset NW porch. Towers/porch sculpted within footprint extents from text+photos; exact projection depths inferred,
-          flagged.'
-        - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south view clearly shows
-          both towers and conical roof - modeled as photographed on p.3.
-        - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed 2nd floor east).
-          North/east small gables + north dormer from text, sized by photo proportion.
-        - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred. Granite grey-brown
-          + dark shingle roof from B/W photos/text.
+        - 'ML footprint is a plain 13.9x15.4m rectangle: it does not resolve the SW 45-degree tower, circular
+          south tower or inset NW porch. Towers/porch sculpted within footprint extents from text+photos;
+          exact projection depths inferred, flagged.'
+        - Photo-synthesis note claiming no conical/circular tower visible was from p.1 only; p.3 south
+          view clearly shows both towers and conical roof - modeled as photographed on p.3.
+        - East (field-stone) facade not photographed; fenestration inferred from text rule (square-headed
+          2nd floor east). North/east small gables + north dormer from text, sized by photo proportion.
+        - ML height 6.56m rejected; eave 8.2m, hip 11.0m, SW gable 11.5m, conical apex 13.0m inferred.
+          Granite grey-brown + dark shingle roof from B/W photos/text.
         footprintMismatch: null
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000820.pdf
@@ -772,36 +879,56 @@ models:
           evidence:
           - two story structure rests on an elevated basement
           - heavily rusticated stone (the back, or east facade is layed up in field stone)
-          - With the exception of two full height towers along the south facade, the plan of the mansion is square, about
-            40 feet to the side
-          - porch inset into the northwest corner of the building, enclosed by one semi-circular arched opening on the north
-            side and three identical openings along the west
-          - Below the porch are two semi-circular headed basement windows on the west side and one square-headed basement
-            window on the north
-          - Centered above the porch on the west are two semi-circular headed windows, and between and above these, in the
-            gable, is a small circular window
+          - With the exception of two full height towers along the south facade, the plan of the mansion
+            is square, about 40 feet to the side
+          - porch inset into the northwest corner of the building, enclosed by one semi-circular arched
+            opening on the north side and three identical openings along the west
+          - Below the porch are two semi-circular headed basement windows on the west side and one square-headed
+            basement window on the north
+          - Centered above the porch on the west are two semi-circular headed windows, and between and
+            above these, in the gable, is a small circular window
           - rectangular tower set off from the rest of the building at a 45 degree angle
-          - basement opening has three windows (center one wider) separated by stone mullions, the first floor has two wide
-            windows separated by a stone mullion and featuring a leaded stained glass panel in the top of each, and the second
-            floor has a single semi-circular arched window
+          - basement opening has three windows (center one wider) separated by stone mullions, the first
+            floor has two wide windows separated by a stone mullion and featuring a leaded stained glass
+            panel in the top of each, and the second floor has a single semi-circular arched window
           - Below this second floor window is a checker board pattern of recessed stone
           - circular tower with three single window openings at each of the three levels
           - basement and first floor windows are double-hung, one-over-one, square-headed
           - second floor windows are double-hung one-over-one, semi-circular arched
-          - hip roof which covers the main mass. Gables extend above the roofline to cover the main entrance porch and the
-            southwest tower featuring small projecting turrets at the corners
+          - hip roof which covers the main mass. Gables extend above the roofline to cover the main entrance
+            porch and the southwest tower featuring small projecting turrets at the corners
           - curious stone finials atop the turrets and the peaks
-          - A small dormer covers a second story window between the towers and on the north facade, and small gables sit on
-            the north and east facades
-          - A steep conical roof tops the circular tower, and a single chimney rises behind the south dormer
+          - A small dormer covers a second story window between the towers and on the north facade, and
+            small gables sit on the north and east facades
+          - A steep conical roof tops the circular tower, and a single chimney rises behind the south
+            dormer
           photoPages:
           - 1
           - 2
           - 3
           - 4
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/77000820.py
+    anchor:
+      lon: -110.9008912
+      lat: 46.550869999999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -110.900964
+      - 46.550814
+      - -110.900782
+      - 46.550953
+      footprintWkbHex: 01030000000100000005000000e5b7e864a9b95bc0880e8123814647408dee2076a6b95bc0e816ba1281464740d5b48b69a6b95bc06859f78f854647402c7e5358a9b95bc00951bea085464740e5b7e864a9b95bc0880e812381464740
+      indexAnchorOffsetM: 2.04
+      boundsCentreOffsetM: 2.47
+      widthRatio: 1.079
+      depthRatio: 1.003
+      nrhpRefs:
+      - '77000820'
+      name: Sherman, Byron R., House
   8b092cf6-3599-4402-885c-be4e18005821:
     gersId: 8b092cf6-3599-4402-885c-be4e18005821
     nrhpRefs:
@@ -839,35 +966,37 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible, render compared
-        against nomination description only'
+      - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible,
+        render compared against nomination description only'
       - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single wall material
       - STOCKMENS BANK lettering abstracted as 13 trim blocks on architrave, not letterforms
       - Union Jack transom spokes abstracted as vertical bars; recessed-panel dentils simplified
       - South parapet stepping inferred from roof slope; text specifies stepping only for north parapet
       - c.1960 red garage/blue entrance paint not differentiated
-      footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m); used as-is, east short edge
-        is Main St principal facade per text.'
+      footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m); used
+        as-is, east short edge is Main St principal facade per text.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000224.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000224.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000224
         evidence:
         - one-story, brick and structural clay tile commercial building
-        - approximately 60' x 30' rectangular footprint, with the longer side running east-west along Grant Avenue
+        - approximately 60' x 30' rectangular footprint, with the longer side running east-west along
+          Grant Avenue
         - roof slopes from the 16' tall east facade to the 12' tall rear elevation
         - Simple, squared brick pilasters define the bays
         - heavy cast concrete frieze and cornice embellished with evenly-spaced, simple block modillions
-        - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights containing a spoke or "Union
-          Jack" pattern
-        - south facade along Grant Avenue, which contains five window bays, with the western-most containing an original walk-in
-          entrance
+        - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights containing
+          a spoke or "Union Jack" pattern
+        - south facade along Grant Avenue, which contains five window bays, with the western-most containing
+          an original walk-in entrance
         - A chimney is incorporated into the fourth pilaster from the east facade
         - north elevation has a plain brick parapet, which steps down three times
         photoPages:
         - 1
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
-        ''other-note'', ''stories'': 1.0}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+        ''red'', ''roofForm'': ''other-note'', ''stories'': 1.0}. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: 8b092cf6-3599-4402-885c-be4e18005821
       nrhp:
@@ -895,8 +1024,9 @@ models:
         buildingId: 8b092cf6-3599-4402-885c-be4e18005821
         eaveHeightM: 5.0
         totalHeightM: 4.9
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
-          ''other-note'', ''stories'': 1.0}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+          ''red'', ''roofForm'': ''other-note'', ''stories'': 1.0}. Footprint/height Overture; unseen
+          elevations inferred.'
         city: Martinsdale
         county: Meagher
         address: 9 Main St.
@@ -915,8 +1045,9 @@ models:
             additions: null
             bays: null
             disagree: null
-            notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National Register record has
-              not yet been digitized'', 18714 bytes, same hash as other placeholders in chunk) - no photo to read'
+            notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National
+              Register record has not yet been digitized'', 18714 bytes, same hash as other placeholders
+              in chunk) - no photo to read'
             porch: null
             roof: null
             tower: null
@@ -925,14 +1056,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/13000224.py
+          review: public/data/nrhp-enrich/manual-review/13000224-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 8b092cf6-3599-4402-885c-be4e18005821
           nrhpRef: '13000224'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/13000224
           materials:
             ref: '13000224'
@@ -946,13 +1078,20 @@ models:
             eaveHeightM: 4.88
             totalHeightM: 4.9
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/13000224-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/13000224-render1.png
+            - public/data/nrhp-enrich/manual-review/13000224-render2.png
+            - public/data/nrhp-enrich/manual-review/13000224-render2-east.png
             gaps:
-            - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible, render compared
-              against nomination description only'
-            - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single wall material
+            - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render
+              possible, render compared against nomination description only'
+            - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single
+              wall material
             - STOCKMENS BANK lettering abstracted as 13 trim blocks on architrave, not letterforms
             - Union Jack transom spokes abstracted as vertical bars; recessed-panel dentils simplified
-            - South parapet stepping inferred from roof slope; text specifies stepping only for north parapet
+            - South parapet stepping inferred from roof slope; text specifies stepping only for north
+              parapet
             - c.1960 red garage/blue entrance paint not differentiated
             materials:
               nrhpRef: '13000224'
@@ -965,32 +1104,39 @@ models:
               - 1
               evidenceQuotes:
               - one-story, brick and structural clay tile commercial building
-              - approximately 60' x 30' rectangular footprint, with the longer side running east-west along Grant Avenue
+              - approximately 60' x 30' rectangular footprint, with the longer side running east-west
+                along Grant Avenue
               - roof slopes from the 16' tall east facade to the 12' tall rear elevation
               - Simple, squared brick pilasters define the bays
               - heavy cast concrete frieze and cornice embellished with evenly-spaced, simple block modillions
-              - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights containing a spoke
-                or "Union Jack" pattern
-              - south facade along Grant Avenue, which contains five window bays, with the western-most containing an original
-                walk-in entrance
+              - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights
+                containing a spoke or "Union Jack" pattern
+              - south facade along Grant Avenue, which contains five window bays, with the western-most
+                containing an original walk-in entrance
               - A chimney is incorporated into the fourth pilaster from the east facade
               - north elevation has a plain brick parapet, which steps down three times
               overtureRelease: 2026-11-18.0
               gersId: 8b092cf6-3599-4402-885c-be4e18005821
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/13000224.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/13000224-render1.png
+              - public/data/nrhp-enrich/manual-review/13000224-render2.png
+              - public/data/nrhp-enrich/manual-review/13000224-render2-east.png
+              reviewPath: public/data/nrhp-enrich/manual-review/13000224-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m); used as-is, east short
-              edge is Main St principal facade per text.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m);
+              used as-is, east short edge is Main St principal facade per text.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 8b092cf6-3599-4402-885c-be4e18005821
         nrhpRef: '13000224'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/13000224
         materials:
           ref: '13000224'
@@ -1004,10 +1150,16 @@ models:
           eaveHeightM: 4.88
           totalHeightM: 4.9
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/13000224-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/13000224-render1.png
+          - public/data/nrhp-enrich/manual-review/13000224-render2.png
+          - public/data/nrhp-enrich/manual-review/13000224-render2-east.png
           gaps:
-          - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible, render compared
-            against nomination description only'
-          - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single wall material
+          - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible,
+            render compared against nomination description only'
+          - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single wall
+            material
           - STOCKMENS BANK lettering abstracted as 13 trim blocks on architrave, not letterforms
           - Union Jack transom spokes abstracted as vertical bars; recessed-panel dentils simplified
           - South parapet stepping inferred from roof slope; text specifies stepping only for north parapet
@@ -1023,25 +1175,32 @@ models:
             - 1
             evidenceQuotes:
             - one-story, brick and structural clay tile commercial building
-            - approximately 60' x 30' rectangular footprint, with the longer side running east-west along Grant Avenue
+            - approximately 60' x 30' rectangular footprint, with the longer side running east-west along
+              Grant Avenue
             - roof slopes from the 16' tall east facade to the 12' tall rear elevation
             - Simple, squared brick pilasters define the bays
             - heavy cast concrete frieze and cornice embellished with evenly-spaced, simple block modillions
-            - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights containing a spoke or
-              "Union Jack" pattern
-            - south facade along Grant Avenue, which contains five window bays, with the western-most containing an original
-              walk-in entrance
+            - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights
+              containing a spoke or "Union Jack" pattern
+            - south facade along Grant Avenue, which contains five window bays, with the western-most
+              containing an original walk-in entrance
             - A chimney is incorporated into the fourth pilaster from the east facade
             - north elevation has a plain brick parapet, which steps down three times
             overtureRelease: 2026-11-18.0
             gersId: 8b092cf6-3599-4402-885c-be4e18005821
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/13000224.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/13000224-render1.png
+            - public/data/nrhp-enrich/manual-review/13000224-render2.png
+            - public/data/nrhp-enrich/manual-review/13000224-render2-east.png
+            reviewPath: public/data/nrhp-enrich/manual-review/13000224-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m); used as-is, east short
-            edge is Main St principal facade per text.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m);
+            used as-is, east short edge is Main St principal facade per text.'
       state: montana
       synthesis:
         name: Stockmen's Bank of Martinsdale
@@ -1071,6 +1230,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/13000224.py
+        review: public/data/nrhp-enrich/manual-review/13000224-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: render is NPS placeholder
@@ -1079,8 +1239,9 @@ models:
           additions: null
           bays: null
           disagree: null
-          notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National Register record has
-            not yet been digitized'', 18714 bytes, same hash as other placeholders in chunk) - no photo to read'
+          notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National
+            Register record has not yet been digitized'', 18714 bytes, same hash as other placeholders
+            in chunk) - no photo to read'
           porch: null
           roof: null
           tower: null
@@ -1092,36 +1253,57 @@ models:
         triangles: 1268
         iterations: 2
         gaps:
-        - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible, render compared
-          against nomination description only'
-        - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single wall material
+        - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (p.1 viewed); no photo-vs-render possible,
+          render compared against nomination description only'
+        - Brown tapestry brick (east/south) vs red brick (north/rear) not differentiated - single wall
+          material
         - STOCKMENS BANK lettering abstracted as 13 trim blocks on architrave, not letterforms
         - Union Jack transom spokes abstracted as vertical bars; recessed-panel dentils simplified
         - South parapet stepping inferred from roof slope; text specifies stepping only for north parapet
         - c.1960 red garage/blue entrance paint not differentiated
-        footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m); used as-is, east short
-          edge is Main St principal facade per text.'
+        footprintMismatch: 'Minor: Overture footprint 17.7x8.4m vs nomination ~60x30ft (18.3x9.1m); used
+          as-is, east short edge is Main St principal facade per text.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000224.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000224.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000224
           evidence:
           - one-story, brick and structural clay tile commercial building
-          - approximately 60' x 30' rectangular footprint, with the longer side running east-west along Grant Avenue
+          - approximately 60' x 30' rectangular footprint, with the longer side running east-west along
+            Grant Avenue
           - roof slopes from the 16' tall east facade to the 12' tall rear elevation
           - Simple, squared brick pilasters define the bays
           - heavy cast concrete frieze and cornice embellished with evenly-spaced, simple block modillions
-          - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights containing a spoke or
-            "Union Jack" pattern
-          - south facade along Grant Avenue, which contains five window bays, with the western-most containing an original
-            walk-in entrance
+          - 5' x 5' stationary pane and operational transom with three horizontally-arranged lights containing
+            a spoke or "Union Jack" pattern
+          - south facade along Grant Avenue, which contains five window bays, with the western-most containing
+            an original walk-in entrance
           - A chimney is incorporated into the fourth pilaster from the east facade
           - north elevation has a plain brick parapet, which steps down three times
           photoPages:
           - 1
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/13000224.py
+    anchor:
+      lon: -110.31503273999999
+      lat: 46.45865818
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -110.3151787
+      - 46.4586051
+      - -110.3149354
+      - 46.4587002
+      footprintWkbHex: 0103000000010000000500000092d6cee627945bc0e4e83b09b63a474001f6d1a92b945bc097d52ab0b63a4740553948e32b945bc062105839b43a4740b079b02028945bc0b0236992b33a474092d6cee627945bc0e4e83b09b63a4740
+      indexAnchorOffsetM: 1.97
+      boundsCentreOffsetM: 1.9
+      widthRatio: 1.027
+      depthRatio: 1.025
+      nrhpRefs:
+      - '13000224'
+      name: Stockmen's Bank of Martinsdale
   30538335-d35f-4914-a73b-45f4a9df0277:
     gersId: 30538335-d35f-4914-a73b-45f4a9df0277
     nrhpRefs:
@@ -1189,10 +1371,12 @@ models:
         areaM2: 272.3
         assumptive: true
         evidence:
-        - '45795924 (310.4m2, named 2 Bassett Brewery) rejected: brewery was at 202 E Main (web search 2026-12-28), west neighbour'
-        - 'Reassigned 30538335 (272.3m2, 28.0x9.7m long rectangle perpendicular to Main, OSM): east of brewery in 202/206/210
-          sequence (Strand Theater 210 east), 206 E Main address point 6.5m north of front, Red Ants Pants place at 206 E
-          Main 8.2m - Red Ants opened in historic Wellman Block per 2019 WSS survey'
+        - '45795924 (310.4m2, named 2 Bassett Brewery) rejected: brewery was at 202 E Main (web search
+          2026-12-28), west neighbour'
+        - 'Reassigned 30538335 (272.3m2, 28.0x9.7m long rectangle perpendicular to Main, OSM): east of
+          brewery in 202/206/210 sequence (Strand Theater 210 east), 206 E Main address point 6.5m north
+          of front, Red Ants Pants place at 206 E Main 8.2m - Red Ants opened in historic Wellman Block
+          per 2019 WSS survey'
         - 78e76e5b merged Mathis Food Farm block west rejected
         candidates:
         - gers: 11d55c4a-dfd4-41a4-9b09-d4e91714972a
@@ -1701,9 +1885,9 @@ models:
         materials: common-bond red brick, stone foundation, stuccoed west wall
         roof: gable behind false front, ribbed metal
         style: Western Commercial, 1911 remodelled front
-        features: north front recessed central entry, large display windows amethyst transoms, 4 second-story 1/1 windows
-          segmental arches stone lintels (outer narrower), ornate metal cornice semi-elliptical pediment WELLMAN BLOCK 1911
-          ball finials, south rear stair + engaged chimney
+        features: north front recessed central entry, large display windows amethyst transoms, 4 second-story
+          1/1 windows segmental arches stone lintels (outer narrower), ornate metal cornice semi-elliptical
+          pediment WELLMAN BLOCK 1911 ball finials, south rear stair + engaged chimney
         quotes:
         - long rectangular massing is set perpendicular to the street facing north
         - ornate metal cornice with a semi-elliptical central pediment
@@ -1726,7 +1910,9 @@ models:
         eaveHeightM: 7.0
         totalHeightM: 9.48
         script: pipeline/manual/94000140.py
-        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        review: pipeline/manual-review/94000140-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT
+          independent review)
         scores:
           massingRoof: 4
           openingsBays: 4
@@ -1735,15 +1921,39 @@ models:
           footprintFit: 3.5
         gaps: *id001
       provenance:
-        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
-          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
-          no photo textures
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture
+          2026-12-16.0 footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent
+          critical judge; no generic generator, no photo textures
         phase1: conflation/missoula-singles-churn/phase1.json
         phase1b: conflation/missoula-singles-churn/phase1b.json
         iterations:
         - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
-        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script
+          comments)
         - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/94000140-render1.png
+        - pipeline/manual-review/94000140-render2.png
+        - pipeline/manual-review/94000140-render3.png
+    anchor:
+      lon: -110.900729
+      lat: 46.54796924
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/missoula-singles-churn/phase1b.json
+      bbox:
+      - -110.9008112
+      - 46.5478161
+      - -110.9006742
+      - 46.5480722
+      footprintWkbHex: 01030000000100000005000000765666a5a4b95bc045f7072527464740bdcee1b5a6b95bc0636cd73a27464740b7f704e4a6b95bc0915154ec1e464740707f89d3a4b95bc073dc84d61e464740765666a5a4b95bc045f7072527464740
+      indexAnchorOffsetM: 96.51
+      boundsCentreOffsetM: 1.15
+      widthRatio: 1.059
+      depthRatio: 1.124
+      nrhpRefs:
+      - '94000140'
+      name: Wellman Block
 overtureLatest: 2026-12-16.0
 pipelineChurn:
   missoulaSingles2026-12-28:

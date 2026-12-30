@@ -45,11 +45,12 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not reconciled)
+      - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text
+        addition 65ft not reconciled)
       - HOTEL sign/lettering not modeled
       - South front altered panels simplified
-      footprintMismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon merges main+addition
-        (no step); composed within envelope, address/road evidence supports match
+      footprintMismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon
+        merges main+addition (no step); composed within envelope, address/road evidence supports match
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004592.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004592.pdf
@@ -84,9 +85,10 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/80004592.py
+          review: pipeline/manual-review/80004592-REVIEW.md
       provenance:
-        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
-          roots/orients it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture
+          footprint/GERS roots/orients it; no generic generator, no photo textures
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004592.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004592.pdf
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80004592
@@ -104,23 +106,46 @@ models:
           - road match main street
           - address number 100~101
         evidence:
-        - 'Text: 1915 2-story clapboard 50x65ft, flat roof 2ft parapet, cornice W/S, NE chimney, window counts W5/S2dbl+1/E6
-          upper, display windows SW, 1948 concrete-block 1-story addition'
-        - 'Photos viewed: dark clapboard main, light cornice/parapet, ground awnings, light block addition north, SW corner
-          sign'
+        - 'Text: 1915 2-story clapboard 50x65ft, flat roof 2ft parapet, cornice W/S, NE chimney, window
+          counts W5/S2dbl+1/E6 upper, display windows SW, 1948 concrete-block 1-story addition'
+        - 'Photos viewed: dark clapboard main, light cornice/parapet, ground awnings, light block addition
+          north, SW corner sign'
         gaps:
-        - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not
-          reconciled)
+        - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text
+          addition 65ft not reconciled)
         - HOTEL sign/lettering not modeled
         - South front altered panels simplified
-        footprintMismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon merges main+addition
-          (no step); composed within envelope, address/road evidence supports match
+        footprintMismatch: Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon
+          merges main+addition (no step); composed within envelope, address/road evidence supports match
         iterations: 3
         independentReview:
           reviewer: independent tranche 2, did not sculpt
           iteration: 3
           gaps:
-          - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text addition 65ft not
-            reconciled)
+          - Footprint width 11.1m vs text 50ft=15.2m; length 29.4m composed main 19.8m+addition 9.6m (text
+            addition 65ft not reconciled)
           - HOTEL sign/lettering not modeled
           - South front altered panels simplified
+        renders:
+        - pipeline/manual-review/80004592-render1.png
+        - pipeline/manual-review/80004592-render2.png
+        - pipeline/manual-review/80004592-render3.png
+    anchor:
+      lon: -105.58646076
+      lat: 47.417142840000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -105.5866213
+      - 47.416974
+      - -105.58631
+      - 47.4172554
+      footprintWkbHex: 01030000000100000005000000bac1ab4088655ac02a8afc9f68b54740c5a810348b655ac0fe2378e860b5474061bbc50d89655ac023a46e675fb5474056d4601a86655ac04e0af31e67b54740bac1ab4088655ac02a8afc9f68b54740
+      indexAnchorOffsetM: 37.7
+      boundsCentreOffsetM: 0.06
+      widthRatio: 1.011
+      depthRatio: 1.012
+      nrhpRefs:
+      - '80004592'
+      name: Gladstone Hotel

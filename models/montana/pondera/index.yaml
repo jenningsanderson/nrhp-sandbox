@@ -46,7 +46,8 @@ models:
       iterations: 3
       gaps:
       - Stone coursing/carved lettering simplified; palette sandstone from text/B&W
-      footprintMismatch: Footprint main+tower bump matches text; boiler addition extends west beyond polygon as documented
+      footprintMismatch: Footprint main+tower bump matches text; boiler addition extends west beyond polygon
+        as documented
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000646.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000646.pdf
@@ -79,9 +80,10 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/85000646.py
+          review: pipeline/manual-review/85000646-REVIEW.md
       provenance:
-        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
-          roots/orients it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture
+          footprint/GERS roots/orients it; no generic generator, no photo textures
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000646.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000646.pdf
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/85000646
@@ -95,19 +97,45 @@ models:
           - road match 3rd street
           - address number 820~820
         evidence:
-        - 'Text: 2-story+basement sandstone, 3-bay symmetric, projecting central bell tower, hipped cedar roof, stucco tower
-          w/ metal detail+hipped cap, arched stair window, 3/1 sash, rear boiler addition, fire-escape chute'
+        - 'Text: 2-story+basement sandstone, 3-bay symmetric, projecting central bell tower, hipped cedar
+          roof, stucco tower w/ metal detail+hipped cap, arched stair window, 3/1 sash, rear boiler addition,
+          fire-escape chute'
         - 'Photos all elevations: stone massing, tower front, hip roof, rear chute, side windows'
         gaps:
         - Stone coursing/carved lettering simplified; palette sandstone from text/B&W
-        footprintMismatch: Footprint main+tower bump matches text; boiler addition extends west beyond polygon as documented
+        footprintMismatch: Footprint main+tower bump matches text; boiler addition extends west beyond
+          polygon as documented
         iterations: 3
         independentReview:
           date: '2026-12-27'
           verdict: publishable
-          changes: Bell tower narrowed/projected with open belfry posts + wide hipped cap (was flat trim band), main hip ridge
-            lowered below cap, basement windows added
+          render: pipeline/manual-review/85000646-render3.png
+          changes: Bell tower narrowed/projected with open belfry posts + wide hipped cap (was flat trim
+            band), main hip ridge lowered below cap, basement windows added
+        renders:
+        - pipeline/manual-review/85000646-render1.png
+        - pipeline/manual-review/85000646-render2.png
+        - pipeline/manual-review/85000646-render3.png
         materialsNote: Palette inferred from B&W nomination photos + text materials; no color photo consulted
+    anchor:
+      lon: -112.25666192222224
+      lat: 48.304584955555555
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -112.2568138
+      - 48.3044758
+      - -112.2565982
+      - 48.3046755
+      footprintWkbHex: 01030000000100000009000000b735d88a6c105cc077c0d07eff264840805bc1806f105cc03c32569bff264840560a26a36f105cc06368d02bf9264840dac69fa86c105cc033b62110f926484081ac4c9d6c105cc0df69d729fb264840bdc799266c105cc0f7aba525fb264840994ddb1a6c105cc0f058c74cfd26484010502b966c105cc0d816f950fd264840b735d88a6c105cc077c0d07eff264840
+      indexAnchorOffsetM: 18.69
+      boundsCentreOffsetM: 0.69
+      widthRatio: 1.284
+      depthRatio: 1.042
+      nrhpRefs:
+      - '85000646'
+      name: Valier Public School
   cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2:
     gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
     nrhpRefs:
@@ -145,22 +173,27 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred on centroid,
-        front SSW parallel to long street edge - exact siting within block unverified.'
-      - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion, Overture ML 5.65m rejected.
-      - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate from photo p.3.
+      - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred
+        on centroid, front SSW parallel to long street edge - exact siting within block unverified.'
+      - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion, Overture
+        ML 5.65m rejected.
+      - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate
+        from photo p.3.
       - Signage as blank panel.
-      footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown buildings, not Conrad
-        City Hall. Model is evidence form only (11.5m front from 12ft pilaster spacing x 23m deep photo ratio), centred on
-        footprint centroid, front SSW; rest of polygon left empty. Exact siting unverified.'
+      footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown
+        buildings, not Conrad City Hall. Model is evidence form only (11.5m front from 12ft pilaster spacing
+        x 23m deep photo ratio), centred on footprint centroid, front SSW; rest of polygon left empty.
+        Exact siting unverified.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002429.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002429.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002429
         evidence:
         - frame construction with a brick veneer
-        - front facade is adorned in a two color brick scheme with raised pilasters separating the facade into bays
-        - exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental details
+        - front facade is adorned in a two color brick scheme with raised pilasters separating the facade
+          into bays
+        - exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental
+          details
         - pilasters are spaced approximately twelve feet on center
         - second story windows are arched wood sash windows
         - front entrance doors have a flat arch of dark brick with a brick keystone above them
@@ -169,8 +202,9 @@ models:
         - 1
         - 3
         - 5
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''tan'', ''stories'':
-        2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+        ''tan'', ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture;
+        unseen elevations inferred.'
     metadata:
       gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
       nrhp:
@@ -198,8 +232,9 @@ models:
         buildingId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
         eaveHeightM: 5.65
         totalHeightM: 9.05
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''tan'',
-          ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'',
+          ''color'': ''tan'', ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Conrad
         county: Pondera
         address: 15 4th Ave., SW
@@ -218,9 +253,9 @@ models:
             additions: null
             bays: 3
             disagree: null
-            notes: 'Corner view: 3-bay front with large arched second-story windows over rectangular first-story windows and
-              central entry; long plain side elevation (about 5 upper windows) at right; adjacent building at left is not
-              part of subject; fills roofForm gap in text'
+            notes: 'Corner view: 3-bay front with large arched second-story windows over rectangular first-story
+              windows and central entry; long plain side elevation (about 5 upper windows) at right; adjacent
+              building at left is not part of subject; fills roofForm gap in text'
             porch: null
             roof: flat roof behind raised brick parapet/cornice; no dormers
             tower: null
@@ -229,14 +264,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/80002429.py
+          review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
           nrhpRef: '80002429'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002429
           materials:
             ref: '80002429'
@@ -250,12 +286,19 @@ models:
             eaveHeightM: 8.6
             totalHeightM: 9.05
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/80002429-render1.png
+            - public/data/nrhp-enrich/manual-review/80002429-render2.png
+            - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
             gaps:
-            - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred on centroid,
-              front SSW parallel to long street edge - exact siting within block unverified.'
-            - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion, Overture ML 5.65m
-              rejected.
-            - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate from photo p.3.
+            - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m
+              centred on centroid, front SSW parallel to long street edge - exact siting within block
+              unverified.'
+            - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion,
+              Overture ML 5.65m rejected.
+            - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate
+              from photo p.3.
             - Signage as blank panel.
             materials:
               nrhpRef: '80002429'
@@ -274,8 +317,10 @@ models:
               - 6
               evidenceQuotes:
               - frame construction with a brick veneer
-              - front facade is adorned in a two color brick scheme with raised pilasters separating the facade into bays
-              - exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental details
+              - front facade is adorned in a two color brick scheme with raised pilasters separating the
+                facade into bays
+              - exterior brick is a fired brick of light tan color with a darker brick used to highlight
+                ornamental details
               - pilasters are spaced approximately twelve feet on center
               - second story windows are arched wood sash windows
               - front entrance doors have a flat arch of dark brick with a brick keystone above them
@@ -284,19 +329,26 @@ models:
               gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/80002429.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/80002429-render1.png
+              - public/data/nrhp-enrich/manual-review/80002429-render2.png
+              - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown buildings, not
-              Conrad City Hall. Model is evidence form only (11.5m front from 12ft pilaster spacing x 23m deep photo ratio),
-              centred on footprint centroid, front SSW; rest of polygon left empty. Exact siting unverified.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown
+              buildings, not Conrad City Hall. Model is evidence form only (11.5m front from 12ft pilaster
+              spacing x 23m deep photo ratio), centred on footprint centroid, front SSW; rest of polygon
+              left empty. Exact siting unverified.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
         nrhpRef: '80002429'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002429
         materials:
           ref: '80002429'
@@ -310,12 +362,18 @@ models:
           eaveHeightM: 8.6
           totalHeightM: 9.05
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/80002429-render1.png
+          - public/data/nrhp-enrich/manual-review/80002429-render2.png
+          - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
           gaps:
-          - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred on centroid,
-            front SSW parallel to long street edge - exact siting within block unverified.'
-          - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion, Overture ML 5.65m
-            rejected.
-          - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate from photo p.3.
+          - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m
+            centred on centroid, front SSW parallel to long street edge - exact siting within block unverified.'
+          - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion,
+            Overture ML 5.65m rejected.
+          - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate
+            from photo p.3.
           - Signage as blank panel.
           materials:
             nrhpRef: '80002429'
@@ -334,8 +392,10 @@ models:
             - 6
             evidenceQuotes:
             - frame construction with a brick veneer
-            - front facade is adorned in a two color brick scheme with raised pilasters separating the facade into bays
-            - exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental details
+            - front facade is adorned in a two color brick scheme with raised pilasters separating the
+              facade into bays
+            - exterior brick is a fired brick of light tan color with a darker brick used to highlight
+              ornamental details
             - pilasters are spaced approximately twelve feet on center
             - second story windows are arched wood sash windows
             - front entrance doors have a flat arch of dark brick with a brick keystone above them
@@ -344,12 +404,19 @@ models:
             gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/80002429.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/80002429-render1.png
+            - public/data/nrhp-enrich/manual-review/80002429-render2.png
+            - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown buildings, not
-            Conrad City Hall. Model is evidence form only (11.5m front from 12ft pilaster spacing x 23m deep photo ratio),
-            centred on footprint centroid, front SSW; rest of polygon left empty. Exact siting unverified.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown
+            buildings, not Conrad City Hall. Model is evidence form only (11.5m front from 12ft pilaster
+            spacing x 23m deep photo ratio), centred on footprint centroid, front SSW; rest of polygon
+            left empty. Exact siting unverified.'
       state: montana
       synthesis:
         name: Conrad City Hall
@@ -367,14 +434,17 @@ models:
         - value: arched second-story windows
           evidence: second story windows are arched wood sash windows
         - value: dark-brick keystones/cornice/insets
-          evidence: dark brick highlights pilaster bases and capitals, window arch keystones, cornice details
+          evidence: dark brick highlights pilaster bases and capitals, window arch keystones, cornice
+            details
         color:
           value: light tan brick with darker brick ornament
-          evidence: exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental details
+          evidence: exterior brick is a fired brick of light tan color with a darker brick used to highlight
+            ornamental details
       applied:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/80002429.py
+        review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -383,9 +453,9 @@ models:
           additions: null
           bays: 3
           disagree: null
-          notes: 'Corner view: 3-bay front with large arched second-story windows over rectangular first-story windows and
-            central entry; long plain side elevation (about 5 upper windows) at right; adjacent building at left is not part
-            of subject; fills roofForm gap in text'
+          notes: 'Corner view: 3-bay front with large arched second-story windows over rectangular first-story
+            windows and central entry; long plain side elevation (about 5 upper windows) at right; adjacent
+            building at left is not part of subject; fills roofForm gap in text'
           porch: null
           roof: flat roof behind raised brick parapet/cornice; no dormers
           tower: null
@@ -397,22 +467,27 @@ models:
         triangles: 1084
         iterations: 2
         gaps:
-        - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred on centroid,
-          front SSW parallel to long street edge - exact siting within block unverified.'
-        - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion, Overture ML 5.65m rejected.
-        - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate from photo p.3.
+        - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m
+          centred on centroid, front SSW parallel to long street edge - exact siting within block unverified.'
+        - Depth 23m from photo side/front ratio, not text; parapet 8.6m/panel 9.05m photo proportion,
+          Overture ML 5.65m rejected.
+        - West side fenestration inferred (adjacent building in photo); lean-to size/position approximate
+          from photo p.3.
         - Signage as blank panel.
-        footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown buildings, not Conrad
-          City Hall. Model is evidence form only (11.5m front from 12ft pilaster spacing x 23m deep photo ratio), centred
-          on footprint centroid, front SSW; rest of polygon left empty. Exact siting unverified.'
+        footprintMismatch: 'MAJOR: Overture ML polygon 53x41m bbox is a merged block of several downtown
+          buildings, not Conrad City Hall. Model is evidence form only (11.5m front from 12ft pilaster
+          spacing x 23m deep photo ratio), centred on footprint centroid, front SSW; rest of polygon left
+          empty. Exact siting unverified.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002429.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002429.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002429
           evidence:
           - frame construction with a brick veneer
-          - front facade is adorned in a two color brick scheme with raised pilasters separating the facade into bays
-          - exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental details
+          - front facade is adorned in a two color brick scheme with raised pilasters separating the facade
+            into bays
+          - exterior brick is a fired brick of light tan color with a darker brick used to highlight ornamental
+            details
           - pilasters are spaced approximately twelve feet on center
           - second story windows are arched wood sash windows
           - front entrance doors have a flat arch of dark brick with a brick keystone above them
@@ -421,6 +496,25 @@ models:
           - 1
           - 3
           - 5
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/80002429.py
+    anchor:
+      lon: -111.94780457272728
+      lat: 48.16956505454546
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -111.9481791
+      - 48.1693168
+      - -111.9474613
+      - 48.1696864
+      footprintWkbHex: 0103000000010000000b00000078c4d78dadfc5bc0f0202c19b61548400c5064f7aefc5bc088821953b0154840c951256fa5fc5bc0e954432cac154840716eb834a3fc5bc0c1882249b5154840c9c452c9a5fc5bc02c39dd68b6154840047e4397a6fc5bc09e5c5320b3154840ce7b52dca7fc5bc04b1641adb3154840e08dbbf7a6fc5bc01f436c55b7154840df56d526a9fc5bc0ba49b148b8154840eaa2320faafc5bc098231a93b415484078c4d78dadfc5bc0f0202c19b6154840
+      indexAnchorOffsetM: 9.03
+      boundsCentreOffsetM: 7.94
+      widthRatio: 0.351
+      depthRatio: 0.667
+      nrhpRefs:
+      - '80002429'
+      name: Conrad City Hall

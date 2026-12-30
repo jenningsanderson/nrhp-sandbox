@@ -46,15 +46,16 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS footprint; placing them
-        would fabricate spacing - flagged, not modeled.'
+      - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS footprint;
+        placing them would fabricate spacing - flagged, not modeled.'
       - Ridge 8.7m photo proportion; wall/eave 5.49m = 18ft text; Overture default 5.0m superseded.
-      - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece supports, not individual
-        logs.
+      - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece supports,
+        not individual logs.
       - No chimney modeled (fireplace interior SE corner; no prominent stack in photos).
-      footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length (62ft=18.9m) but narrower
-        than porch-inclusive width (34ft=10.4m), and covers neither cookhouse nor bunkhouse. Model is Biddle Lodge only at
-        evidence dimensions centred on footprint; other two contributing buildings omitted for lack of joined footprint.'
+      footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length
+        (62ft=18.9m) but narrower than porch-inclusive width (34ft=10.4m), and covers neither cookhouse
+        nor bunkhouse. Model is Biddle Lodge only at evidence dimensions centred on footprint; other two
+        contributing buildings omitted for lack of joined footprint.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000118.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000118.pdf
@@ -64,11 +65,12 @@ models:
         - eight foot wide porch wraps around the entire structure
         - gable roof extends to shelter the porch, giving the roof line a gable-on-hip appearance
         - constructed of 12" pine logs
-        - nailed to vertical supports at approximately eight foot intervals to create eighteen foot high walls (piece-sur-piece
-          construction)
+        - nailed to vertical supports at approximately eight foot intervals to create eighteen foot high
+          walls (piece-sur-piece construction)
         - one three foot eight inch wide entry door midway on the east side
         - All the windows are the same size and style- five feet wide, three feet high sliding windows
-        - east side has two windows, each eight feet from the central door, three and one half feet up the wall
+        - east side has two windows, each eight feet from the central door, three and one half feet up
+          the wall
         - porch is supported by posts at six foot intervals
         - Cookhouse is an eighteen by fifty foot one-story structure
         - bunkhouse is forty feet long and eighteen feet wide
@@ -89,9 +91,9 @@ models:
         - 31
         - 33
         - 35
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
-        ''stories'': 2.0, ''feature:porch'': True, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'':
+        ''pitched'', ''stories'': 2.0, ''feature:porch'': True, ''photoRoof'': ''flat''}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: 59d8f92a-f730-4867-8244-103ac14f91b7
       nrhp:
@@ -129,9 +131,9 @@ models:
         buildingId: 59d8f92a-f730-4867-8244-103ac14f91b7
         eaveHeightM: 5.0
         totalHeightM: 8.7
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
-          ''stories'': 2.0, ''feature:porch'': True, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'':
+          ''pitched'', ''stories'': 2.0, ''feature:porch'': True, ''photoRoof'': ''flat''}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Broadus
         county: Powder River
         address: E of MT 59, roughly 26 mi. S of Broadus
@@ -150,25 +152,30 @@ models:
             bays: null
             porch: null
             tower: null
-            roof: low gabled/flat roofs on distant ranch buildings at center/right; form not readable at this distance
-            additions: several low outbuildings scattered at center and right; which is the lodge is not identifiable
-            disagree: text synthesis describes a 2-story log lodge with 8-ft wraparound porch, but no building in this distant
-              landscape view is large/clear enough to verify stories, porch, bays or log construction
+            roof: low gabled/flat roofs on distant ranch buildings at center/right; form not readable
+              at this distance
+            additions: several low outbuildings scattered at center and right; which is the lodge is not
+              identifiable
+            disagree: text synthesis describes a 2-story log lodge with 8-ft wraparound porch, but no
+              building in this distant landscape view is large/clear enough to verify stories, porch,
+              bays or log construction
             usable: false
-            notes: Very distant landscape view across open rangeland to bluffs; ranch complex is tiny at center/right, a small
-              gabled building left of center and low long buildings at right; not usable for facade/massing modelling
+            notes: Very distant landscape view across open rangeland to bluffs; ranch complex is tiny
+              at center/right, a small gabled building left of center and low long buildings at right;
+              not usable for facade/massing modelling
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/96000118.py
+          review: public/data/nrhp-enrich/manual-review/96000118-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 59d8f92a-f730-4867-8244-103ac14f91b7
           nrhpRef: '96000118'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96000118
           materials:
             ref: '96000118'
@@ -182,12 +189,18 @@ models:
             eaveHeightM: 5.49
             totalHeightM: 8.7
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/96000118-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/96000118-render1.png
+            - public/data/nrhp-enrich/manual-review/96000118-render2.png
+            - public/data/nrhp-enrich/manual-review/96000118-render2-south.png
+            - public/data/nrhp-enrich/manual-review/96000118-photo-vs-render.png
             gaps:
-            - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS footprint; placing
-              them would fabricate spacing - flagged, not modeled.'
+            - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS
+              footprint; placing them would fabricate spacing - flagged, not modeled.'
             - Ridge 8.7m photo proportion; wall/eave 5.49m = 18ft text; Overture default 5.0m superseded.
-            - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece supports, not individual
-              logs.
+            - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece
+              supports, not individual logs.
             - No chimney modeled (fireplace interior SE corner; no prominent stack in photos).
             materials:
               nrhpRef: '96000118'
@@ -235,11 +248,12 @@ models:
               - eight foot wide porch wraps around the entire structure
               - gable roof extends to shelter the porch, giving the roof line a gable-on-hip appearance
               - constructed of 12" pine logs
-              - nailed to vertical supports at approximately eight foot intervals to create eighteen foot high walls (piece-sur-piece
-                construction)
+              - nailed to vertical supports at approximately eight foot intervals to create eighteen foot
+                high walls (piece-sur-piece construction)
               - one three foot eight inch wide entry door midway on the east side
               - All the windows are the same size and style- five feet wide, three feet high sliding windows
-              - east side has two windows, each eight feet from the central door, three and one half feet up the wall
+              - east side has two windows, each eight feet from the central door, three and one half feet
+                up the wall
               - porch is supported by posts at six foot intervals
               - Cookhouse is an eighteen by fifty foot one-story structure
               - bunkhouse is forty feet long and eighteen feet wide
@@ -247,20 +261,27 @@ models:
               gersId: 59d8f92a-f730-4867-8244-103ac14f91b7
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/96000118.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/96000118-render1.png
+              - public/data/nrhp-enrich/manual-review/96000118-render2.png
+              - public/data/nrhp-enrich/manual-review/96000118-render2-south.png
+              - public/data/nrhp-enrich/manual-review/96000118-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/96000118-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length (62ft=18.9m)
-              but narrower than porch-inclusive width (34ft=10.4m), and covers neither cookhouse nor bunkhouse. Model is Biddle
-              Lodge only at evidence dimensions centred on footprint; other two contributing buildings omitted for lack of
-              joined footprint.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive
+              length (62ft=18.9m) but narrower than porch-inclusive width (34ft=10.4m), and covers neither
+              cookhouse nor bunkhouse. Model is Biddle Lodge only at evidence dimensions centred on footprint;
+              other two contributing buildings omitted for lack of joined footprint.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 59d8f92a-f730-4867-8244-103ac14f91b7
         nrhpRef: '96000118'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/96000118
         materials:
           ref: '96000118'
@@ -274,12 +295,18 @@ models:
           eaveHeightM: 5.49
           totalHeightM: 8.7
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/96000118-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/96000118-render1.png
+          - public/data/nrhp-enrich/manual-review/96000118-render2.png
+          - public/data/nrhp-enrich/manual-review/96000118-render2-south.png
+          - public/data/nrhp-enrich/manual-review/96000118-photo-vs-render.png
           gaps:
-          - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS footprint; placing
-            them would fabricate spacing - flagged, not modeled.'
+          - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS
+            footprint; placing them would fabricate spacing - flagged, not modeled.'
           - Ridge 8.7m photo proportion; wall/eave 5.49m = 18ft text; Overture default 5.0m superseded.
-          - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece supports, not individual
-            logs.
+          - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece
+            supports, not individual logs.
           - No chimney modeled (fireplace interior SE corner; no prominent stack in photos).
           materials:
             nrhpRef: '96000118'
@@ -327,11 +354,12 @@ models:
             - eight foot wide porch wraps around the entire structure
             - gable roof extends to shelter the porch, giving the roof line a gable-on-hip appearance
             - constructed of 12" pine logs
-            - nailed to vertical supports at approximately eight foot intervals to create eighteen foot high walls (piece-sur-piece
-              construction)
+            - nailed to vertical supports at approximately eight foot intervals to create eighteen foot
+              high walls (piece-sur-piece construction)
             - one three foot eight inch wide entry door midway on the east side
             - All the windows are the same size and style- five feet wide, three feet high sliding windows
-            - east side has two windows, each eight feet from the central door, three and one half feet up the wall
+            - east side has two windows, each eight feet from the central door, three and one half feet
+              up the wall
             - porch is supported by posts at six foot intervals
             - Cookhouse is an eighteen by fifty foot one-story structure
             - bunkhouse is forty feet long and eighteen feet wide
@@ -339,13 +367,20 @@ models:
             gersId: 59d8f92a-f730-4867-8244-103ac14f91b7
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/96000118.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/96000118-render1.png
+            - public/data/nrhp-enrich/manual-review/96000118-render2.png
+            - public/data/nrhp-enrich/manual-review/96000118-render2-south.png
+            - public/data/nrhp-enrich/manual-review/96000118-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/96000118-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length (62ft=18.9m) but
-            narrower than porch-inclusive width (34ft=10.4m), and covers neither cookhouse nor bunkhouse. Model is Biddle
-            Lodge only at evidence dimensions centred on footprint; other two contributing buildings omitted for lack of joined
-            footprint.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length
+            (62ft=18.9m) but narrower than porch-inclusive width (34ft=10.4m), and covers neither cookhouse
+            nor bunkhouse. Model is Biddle Lodge only at evidence dimensions centred on footprint; other
+            two contributing buildings omitted for lack of joined footprint.'
       state: montana
       synthesis:
         name: Cross Ranch Headquarters
@@ -354,23 +389,28 @@ models:
           evidence: lodge is a two story log home... eighteen by fifty foot one-story structure
         primaryMaterial:
           value: pine logs, piece-sur-piece
-          evidence: constructed of 12" pine logs... notched, stacked horizontally... (piece-sur-piece construction)
+          evidence: constructed of 12" pine logs... notched, stacked horizontally... (piece-sur-piece
+            construction)
         roofForm:
           value: gable extending over porch (gable-on-hip appearance)
           evidence: gable roof extends to shelter the porch, giving the roof line a gable-on-hip appearance
         style:
           value: Tidewater South / rural French Colonial influence
-          evidence: overall look is similar to homes in the Tidewater South Tradition and rural French Colonial houses
+          evidence: overall look is similar to homes in the Tidewater South Tradition and rural French
+            Colonial houses
         features:
         - value: 8-ft wraparound porch on posts
-          evidence: eight foot wide porch wraps around the entire structure... supported by posts at six foot intervals
+          evidence: eight foot wide porch wraps around the entire structure... supported by posts at six
+            foot intervals
         - value: uniform sliding windows
-          evidence: All the windows are the same size and style- five feet wide, three feet high sliding windows
+          evidence: All the windows are the same size and style- five feet wide, three feet high sliding
+            windows
         color: null
       applied:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/96000118.py
+        review: public/data/nrhp-enrich/manual-review/96000118-REVIEW.md
       conflicts: []
       photoSynthesis:
         name: Cross Ranch Headquarters
@@ -379,13 +419,17 @@ models:
           bays: null
           porch: null
           tower: null
-          roof: low gabled/flat roofs on distant ranch buildings at center/right; form not readable at this distance
-          additions: several low outbuildings scattered at center and right; which is the lodge is not identifiable
-          disagree: text synthesis describes a 2-story log lodge with 8-ft wraparound porch, but no building in this distant
-            landscape view is large/clear enough to verify stories, porch, bays or log construction
+          roof: low gabled/flat roofs on distant ranch buildings at center/right; form not readable at
+            this distance
+          additions: several low outbuildings scattered at center and right; which is the lodge is not
+            identifiable
+          disagree: text synthesis describes a 2-story log lodge with 8-ft wraparound porch, but no building
+            in this distant landscape view is large/clear enough to verify stories, porch, bays or log
+            construction
           usable: false
-          notes: Very distant landscape view across open rangeland to bluffs; ranch complex is tiny at center/right, a small
-            gabled building left of center and low long buildings at right; not usable for facade/massing modelling
+          notes: Very distant landscape view across open rangeland to bluffs; ranch complex is tiny at
+            center/right, a small gabled building left of center and low long buildings at right; not
+            usable for facade/massing modelling
       bestModel:
         kind: manual
         path: model.gltf
@@ -393,15 +437,16 @@ models:
         triangles: 790
         iterations: 2
         gaps:
-        - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS footprint; placing them
-          would fabricate spacing - flagged, not modeled.'
+        - 'Only Biddle Lodge modeled: cookhouse (18x50ft) and bunkhouse (18x40ft) have no joined GERS
+          footprint; placing them would fabricate spacing - flagged, not modeled.'
         - Ridge 8.7m photo proportion; wall/eave 5.49m = 18ft text; Overture default 5.0m superseded.
-        - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece supports, not individual
-          logs.
+        - Log round-side profile represented by clapboard-course texture + vertical piece-sur-piece supports,
+          not individual logs.
         - No chimney modeled (fireplace interior SE corner; no prominent stack in photos).
-        footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length (62ft=18.9m) but
-          narrower than porch-inclusive width (34ft=10.4m), and covers neither cookhouse nor bunkhouse. Model is Biddle Lodge
-          only at evidence dimensions centred on footprint; other two contributing buildings omitted for lack of joined footprint.'
+        footprintMismatch: 'Significant: single ML polygon 8.0x19.4m matches lodge porch-inclusive length
+          (62ft=18.9m) but narrower than porch-inclusive width (34ft=10.4m), and covers neither cookhouse
+          nor bunkhouse. Model is Biddle Lodge only at evidence dimensions centred on footprint; other
+          two contributing buildings omitted for lack of joined footprint.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000118.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000118.pdf
@@ -411,11 +456,12 @@ models:
           - eight foot wide porch wraps around the entire structure
           - gable roof extends to shelter the porch, giving the roof line a gable-on-hip appearance
           - constructed of 12" pine logs
-          - nailed to vertical supports at approximately eight foot intervals to create eighteen foot high walls (piece-sur-piece
-            construction)
+          - nailed to vertical supports at approximately eight foot intervals to create eighteen foot
+            high walls (piece-sur-piece construction)
           - one three foot eight inch wide entry door midway on the east side
           - All the windows are the same size and style- five feet wide, three feet high sliding windows
-          - east side has two windows, each eight feet from the central door, three and one half feet up the wall
+          - east side has two windows, each eight feet from the central door, three and one half feet
+            up the wall
           - porch is supported by posts at six foot intervals
           - Cookhouse is an eighteen by fifty foot one-story structure
           - bunkhouse is forty feet long and eighteen feet wide
@@ -436,6 +482,25 @@ models:
           - 31
           - 33
           - 35
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/96000118.py
+    anchor:
+      lon: -105.32022604
+      lat: 45.09506722
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -105.3202921
+      - 45.0949613
+      - -105.320182
+      - 45.0951387
+      footprintWkbHex: 0103000000010000000500000025b1a4dc7d545ac036d5496c2d8c4640129c9f877f545ac0bf8a42812d8c4640b3aa6faa7f545ac051e740c5278c4640c5bf74ff7d545ac05df11eb1278c464025b1a4dc7d545ac036d5496c2d8c4640
+      indexAnchorOffsetM: 2.09
+      boundsCentreOffsetM: 2.17
+      widthRatio: 1.342
+      depthRatio: 0.995
+      nrhpRefs:
+      - '96000118'
+      name: Cross Ranch Headquarters
