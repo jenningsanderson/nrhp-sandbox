@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D models of historic places</title>
+
+  <!-- Reveal.js 5.1.0 (local) -->
+  <link rel="stylesheet" href="vendor/reveal.js/dist/reset.css">
+  <link rel="stylesheet" href="vendor/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="vendor/reveal.js/dist/theme/white.css">
+  <link rel="stylesheet" href="vendor/highlight.js/github.min.css">
+
+  <!-- Custom theme -->
+  <link rel="stylesheet" href="css/default.css">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+<section class="hero">
+<h1>3D models of historic places</h1>
+<h2>National Register buildings, sculpted by an LLM</h2>
+<style>
+/* Small changes to the slides-builder theme, for the whole deck. */
+.reveal .slides > section.present { display: flex !important; }  /* centre slides vertically */
+.reveal pre { font-size: 0.8em; }
+.reveal section iframe { width: 100% !important; max-width: none; max-height: none; border: 0; }
+.reveal .slide-number { right: auto; left: 16px; }               /* clear of the arrows */
+</style>
+<aside class="notes">
+The National Register of Historic Places is the official US list of places worth preserving. The goal is a decent 3D model of every building on it.
+</aside>
+</section>
+<section>
+<h2>Downtown Seattle, December 2026</h2>
+<iframe data-src="https://nrhp.yetigeolabs.com/#16.7/47.6042/-122.3322/20/58" title="Live map of downtown Seattle with the historic buildings modeled in 3D among plain grey blocks" style="width:100%;height:430px;border:0"></iframe>
+
+<p>The detailed buildings are ours. The grey ones come with the basemap.</p>
+<aside class="notes">
+This is the live map, so it needs a network connection. Drag to move, right-drag to tilt. After clicking the map, click outside it before using the arrow keys.
+</aside>
+</section>
+<section>
+<h2>The descriptions already exist</h2>
+<ul>
+<li>Listings come with a <strong>nomination</strong>: pages of text on its size, shape and materials, usually with photos.</li>
+<li>Most maps still show the building as a plain block.</li>
+<li>Turning one into the other by hand takes a skilled modeler for every building.</li>
+</ul>
+<p>Can an LLM read the nomination and build the model?</p>
+<aside class="notes">
+Nominations are scanned PDFs on the National Park Service's site. Some aren't digitized, and some have mistakes, as we'll see.
+</aside>
+</section>
+<section>
+<h2>How a model gets made</h2>
+<ol>
+<li><strong>Identify the building.</strong> Match its Register record to a footprint in Overture Maps.</li>
+<li><strong>Gather the evidence.</strong> Fetch the nomination's text and photos.</li>
+<li><strong>Sculpt it.</strong> Build it up in rounds. A critical review compares each round with the evidence.</li>
+<li><strong>Save the script.</strong> One standalone script rebuilds the final model.</li>
+</ol>
+<aside class="notes">
+The LLM works through one county at a time. The scripts share basic parts such as walls, roofs and windows, but not designs.
+</aside>
+</section>
+<section>
+<h2>One building: the Grand Union Hotel</h2>
+<table>
+<thead>
+<tr>
+<th>What we had</th>
+<th>What we did with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A Register point about 220 m from the hotel</td>
+<td>Matched by name, size and street instead</td>
+</tr>
+<tr>
+<td>17.7 m tall in Overture</td>
+<td>Text and photo show three stories, so 12.4 m walls</td>
+</tr>
+<tr>
+<td>Red brick, cream trim, a bold cornice</td>
+<td>Modeled</td>
+</tr>
+<tr>
+<td>Chimneys, removed in the 1960s</td>
+<td>Left off</td>
+</tr>
+<tr>
+<td>A photo of the county jail, filed by mistake</td>
+<td>Ignored</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+Fort Benton, Montana. Reference number 76001121. It took three rounds. The number of windows on each side is approximate, and its README says so.
+</aside>
+</section>
+<section>
+<h2>The result</h2>
+<iframe data-src="https://nrhp.yetigeolabs.com/?ref=76001121#18.3/47.816177/-110.668219/-18/65" title="Live map of Fort Benton, Montana, opened at the 3D model of the Grand Union Hotel" style="width:100%;height:430px;border:0"></iframe>
+
+<p>Fort Benton, Montana</p>
+<aside class="notes">
+The card on the map links to the nomination text and photos, so anyone can compare them with the model.
+</aside>
+</section>
+<section>
+<h2>Models as code</h2>
+<p>We keep the script, not the model:</p>
+<pre><code class="language-python">EAVE = 12.4
+b.walls(EAVE)
+band(b, 4.15, 4.45, 'trim', 0.13)    # string courses
+band(b, 8.25, 8.55, 'trim', 0.13)
+band(b, 11.7, 12.4, 'accent', 0.22)  # bold cornice
+b.flat_roof(EAVE)
+</code></pre>
+<p>A script can be read, reviewed, corrected and rerun.</p>
+<aside class="notes">
+Lightly tidied from the Grand Union Hotel's sculpt.py. The whole script is about 50 lines.
+</aside>
+</section>
+<section>
+<h2>Rooted in Overture</h2>
+<p>Each script holds its footprint, with the building's ID and version:</p>
+<pre><code class="language-python">{'gersId': 'bedbec01-530a-4be8-9898-bee07934b3cd',
+ 'version': 7,
+ 'outline': [...]}
+</code></pre>
+<ul>
+<li>The footprint sets the position, direction and size.</li>
+<li>When the version changes in Overture, we know which model to look at again.</li>
+</ul>
+<aside class="notes">
+GERS is Overture's system of stable IDs. The check-footprints command lists the buildings whose footprint has changed.
+</aside>
+</section>
+<section>
+<h2>So far</h2>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Models on the map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Montana</td>
+<td>825</td>
+</tr>
+<tr>
+<td>Oregon</td>
+<td>1,185</td>
+</tr>
+<tr>
+<td>Washington</td>
+<td>932</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>2,942</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Published as one GeoParquet file per state, 39 MB in all. The browser fetches only the buildings in view, so there's no map server to run.</p>
+<aside class="notes">
+Counts are from the files published on December 30, 2026. Some of these are held for more work, and are on the map with that noted in the index.
+</aside>
+</section>
+<section>
+<h2>Good models need good footprints</h2>
+<table>
+<thead>
+<tr>
+<th>Problem we've recorded</th>
+<th>Buildings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Footprint too big, often several buildings in one</td>
+<td>351</td>
+</tr>
+<tr>
+<td>Too small, or the wrong shape</td>
+<td>135</td>
+</tr>
+<tr>
+<td>Wrong building, or we can't be sure</td>
+<td>63</td>
+</tr>
+<tr>
+<td>No footprint at all</td>
+<td>32</td>
+</tr>
+</tbody>
+</table>
+<p>A better sculptor can't fix these. A mapper can.</p>
+<aside class="notes">
+Counted on December 30, 2026. For about half of our models nobody has recorded whether the footprint fits, so the real numbers are higher.
+</aside>
+</section>
+<section>
+<h2>Two buildings, mixed up</h2>
+<p>Lewistown, Montana:</p>
+<table>
+<thead>
+<tr>
+<th>Listing</th>
+<th>Matched footprint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fergus County High School</td>
+<td>13 × 14 m: the size of a house</td>
+</tr>
+<tr>
+<td>Clark-Cardwell House</td>
+<td>94 × 92 m: the size of a school</td>
+</tr>
+</tbody>
+</table>
+<p>Reviewing the models against the evidence is what exposed the bad map data.</p>
+<aside class="notes">
+References 85001409 and 86000063. The second footprint is the school's own complex. The two are about 100 m apart, and the Register's points are only approximate.
+</aside>
+</section>
+<section>
+<h2>1,061 tasks for mappers</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>How many</th>
+<th>What a mapper does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draw</td>
+<td>148</td>
+<td>Find a building nobody has mapped, and trace it</td>
+</tr>
+<tr>
+<td>Find</td>
+<td>455</td>
+<td>Work out which building is the listed one</td>
+</tr>
+<tr>
+<td>Redraw</td>
+<td>458</td>
+<td>Correct an outline that doesn't fit</td>
+</tr>
+</tbody>
+</table>
+<p>Ready for MapRoulette, where people improve OpenStreetMap one small task at a time.</p>
+<aside class="notes">
+None of these have been posted yet. OpenStreetMap's guidelines ask us to tell the community first.
+</aside>
+</section>
+<section class="statement">
+<blockquote>
+<p>Fix the map, and the model follows.</p>
+</blockquote>
+<p>OpenStreetMap → Overture → a new model</p>
+<aside class="notes">
+Overture takes in OpenStreetMap, so a building fixed there can turn up in a later Overture release. Then we can sculpt it. Everyone else who uses the map gets the fix too.
+</aside>
+</section>
+<section>
+<h2>What's next</h2>
+<ul>
+<li><strong>More states</strong>, starting with Hawaii</li>
+<li><strong>Mapping tasks</strong> posted for volunteers</li>
+<li><strong>Closing the loop</strong>: noticing when a fix reaches Overture, and sculpting that building</li>
+</ul>
+<p><a href="https://nrhp.yetigeolabs.com/">nrhp.yetigeolabs.com</a></p>
+<aside class="notes">
+None of these three is finished.
+</aside>
+</section>
+  </div>
+</div>
+
+<!-- Reveal.js core + plugins (local) — RevealMarkdown intentionally excluded -->
+<script src="vendor/reveal.js/dist/reveal.js"></script>
+<script src="vendor/reveal.js/plugin/highlight/highlight.js"></script>
+<script src="vendor/reveal.js/plugin/notes/notes.js"></script>
+<script src="vendor/reveal.js/plugin/zoom/zoom.js"></script>
+<!-- Terminal session player -->
+<script src="js/terminal-player.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: 'c/t',
+    transition: 'slide',
+    transitionSpeed: 'fast',
+    backgroundTransition: 'fade',
+    controls: true,
+    progress: true,
+    center: false,
+    width: 1280,
+    height: 720,
+    margin: 0.04,
+    viewDistance: 20,
+    plugins: [ RevealHighlight, RevealNotes, RevealZoom ]
+  });
+
+  function _initTerminalPlayers(slide) {
+    if (!slide) return;
+    slide.querySelectorAll('[data-terminal-player]').forEach(el => {
+      if (el._terminalPlayer) return;
+      TerminalPlayer.create(el, el.dataset.terminalPlayer, {
+        height:    el.dataset.height ? +el.dataset.height : null,
+        finalHold: +(el.dataset.finalHold || 9000),
+        loop:       el.dataset.loop !== 'false',
+      });
+    });
+  }
+
+  Reveal.on('ready',        ({ currentSlide }) => _initTerminalPlayers(currentSlide));
+  Reveal.on('slidechanged', ({ currentSlide }) => _initTerminalPlayers(currentSlide));
+</script>
+</body>
+</html>
