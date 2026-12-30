@@ -33,6 +33,7 @@ models/<state>/<county>/<NRHP_REF>/    one building: sculpt.py and a README.md
                                        with its evidence, rounds and reviews
 pipeline/                              shared modeling code and the commands below
 conflation/                            notes and data from matching records to footprints
+mapping-tasks/                         buildings that need mapping before we can model them
 site/                                  the map (see site/README.md)
 ```
 
@@ -64,6 +65,15 @@ To run the tests:
 
 ```bash
 uv run python -m unittest discover -s tests
+```
+
+## Find buildings that need mapping
+
+A model needs a good footprint. This lists the Register buildings that don't
+have one, as MapRoulette tasks (see [mapping-tasks](mapping-tasks/README.md)):
+
+```bash
+uv run build-mapping-tasks
 ```
 
 ## Publish a state
