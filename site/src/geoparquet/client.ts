@@ -1,8 +1,9 @@
-// GeoParquet range-request client: footer read ONCE at init, cached
-// row-group bbox statistics, then only intersecting row groups / columns
-// are range-fetched per viewport. Row groups + in-flight requests cached.
+// GeoParquet range-request client. The map opens from a small building list
+// published beside each file; models are range-fetched from the file, a row
+// group at a time, for the buildings in view. The footer is read once, when a
+// file first has a building in view. Row groups + in-flight requests cached.
 import { asyncBufferFromUrl, parquetMetadataAsync, parquetReadObjects } from 'hyparquet';
-import { compressors } from 'hyparquet-compressors';
+import { decompress } from 'fzstd';
 
 // States on the map. Each has its own file, uploaded by publish-state-parquet;
 // upload a new state's file before adding it here.
@@ -10,6 +11,9 @@ const STATES = ['montana', 'oregon', 'washington'];
 export const DEFAULT_PARQUET_URLS: string[] =
   import.meta.env?.VITE_PARQUET_URL?.split(',') ??
   STATES.map(state => `https://nrhp.yetigeolabs.com/${state}/latest.parquet`);
+
+// build-state-parquet writes zstd. hyparquet itself handles uncompressed and snappy.
+const compressors = { ZSTD: (input: Uint8Array) => decompress(input) };
 
 export interface Bbox { xmin: number; ymin: number; xmax: number; ymax: number }
 export interface NrhpRow {
@@ -21,6 +25,8 @@ export interface NrhpRow {
   materials_json?: string; provenance_json?: string;
   [k: string]: unknown;
 }
+/** <state>/latest-buildings.json, from publish-state-parquet. Buildings are in file order. */
+export interface BuildingList { url: string; bytes: number; footerBytes: number; buildings: NrhpRow[] }
 export interface QueryStats {
   footerReads: number; rowGroupsTotal: number; rowGroupsSelected: number[];
   rowGroupsFetched: number[]; cacheHits: number; rows: number;
@@ -59,6 +65,12 @@ export function selectRowGroups(metadata: Metadata, v: Bbox): number[] {
   return picked;
 }
 
+/** Positions of the rows whose point is in the viewport, or just outside it. */
+export function rowsInView(rows: NrhpRow[], v: Bbox, margin = 0.0002): number[] {
+  return rows.flatMap((r, i) => r.lon >= v.xmin - margin && r.lon <= v.xmax + margin &&
+    r.lat >= v.ymin - margin && r.lat <= v.ymax + margin ? [i] : []);
+}
+
 export class GeoParquetClient {
   readonly url: string;
   metadata: Metadata | null = null;
@@ -68,16 +80,27 @@ export class GeoParquetClient {
   private rgCache = new Map<string, NrhpRow[]>();            // `${cols}:${gi}`
   private inFlight = new Map<string, Promise<NrhpRow[]>>();  // dedup fetches
   private starts: number[] = [];
+  private listPromise: Promise<BuildingList | null> | null = null;
 
   constructor(url: string) { this.url = url; }
+
+  /** The building list, or null if this file has none (it then does without). */
+  private list(): Promise<BuildingList | null> {
+    if (!this.url.endsWith('/latest.parquet')) return Promise.resolve(null);
+    this.listPromise ??= fetch(this.url.replace(/\.parquet$/, '-buildings.json'))
+      .then(r => r.ok ? r.json() as Promise<BuildingList> : null)
+      .catch(() => { this.listPromise = null; return null; });
+    return this.listPromise;
+  }
 
   /** Read footer/metadata exactly once; concurrent callers share promise. */
   init(): Promise<Metadata> {
     if (this.metadata) return Promise.resolve(this.metadata);
     this.initPromise ??= (async () => {
+      const list = await this.list();
       this.footerReads++;
-      this.file = await asyncBufferFromUrl({ url: this.url });
-      this.metadata = await parquetMetadataAsync(this.file);
+      this.file = await asyncBufferFromUrl({ url: list?.url ?? this.url, byteLength: list?.bytes });
+      this.metadata = await parquetMetadataAsync(this.file, { initialFetchSize: list?.footerBytes });
       let s = 0;
       this.starts = this.metadata.row_groups.map(rg => { const v = s; s += Number(rg.num_rows); return v; });
       return this.metadata;
@@ -114,11 +137,11 @@ export class GeoParquetClient {
     return p.then(rows => ({ rows, fetched: true }));
   }
 
-  /** Whole catalog: every row group, catalog columns only (no blobs).
-   *  This is the map's only catalog source -- dots and search
-   *  both derive from it. Footer still read once; row groups
-   *  cached and reused by viewport queries. */
+  /** Every building without its model, for the dots and search: from the
+   *  building list, or else from the file's own columns (many more requests). */
   async queryCatalog(): Promise<NrhpRow[]> {
+    const list = await this.list();
+    if (list) return list.buildings.filter(r => r.publishable !== false);
     const metadata = await this.init();
     const parts = await Promise.all(metadata.row_groups.map((_, gi) =>
       this.fetchRowGroup(gi, CATALOG_COLUMNS).then(r => r.rows)));
@@ -127,8 +150,16 @@ export class GeoParquetClient {
 
   async queryViewport(viewport: Bbox, { withModels = true, limit = 0, center }: ViewportOptions = {}):
       Promise<{ rows: NrhpRow[]; stats: QueryStats }> {
+    const list = await this.list();
+    const inView = list && rowsInView(list.buildings, viewport);
+    if (inView && !inView.length) return { rows: [], stats: { footerReads: this.footerReads,
+      rowGroupsTotal: this.metadata?.row_groups.length ?? 0, rowGroupsSelected: [],
+      rowGroupsFetched: [], cacheHits: 0, rows: 0 } };
     const metadata = await this.init();
-    const selected = selectRowGroups(metadata, viewport);
+    // A row group's bbox can span a whole state, so go by its buildings if we can.
+    const selected = inView
+      ? [...new Set(inView.map(row => this.starts.filter(start => start <= row).length - 1))]
+      : selectRowGroups(metadata, viewport);
     const columns = withModels ? MODEL_COLUMNS : CATALOG_COLUMNS;
     const fetched: number[] = []; let cacheHits = 0; const rows: NrhpRow[] = [];
     // With a limit (map caps resident models at 40), fetch row groups
@@ -207,7 +238,7 @@ export class GeoParquetSet {
     })).flat();
   }
 
-  /** Files outside the viewport match no row groups, so they fetch nothing. */
+  /** Files with no building in the viewport fetch nothing. */
   async queryViewport(viewport: Bbox, options: ViewportOptions = {}): Promise<{ rows: NrhpRow[]; stats: QueryStats }> {
     const parts = await this.each(c => c.queryViewport(viewport, options));
     const stats: QueryStats = { footerReads: this.footerReads, rowGroupsTotal: 0,

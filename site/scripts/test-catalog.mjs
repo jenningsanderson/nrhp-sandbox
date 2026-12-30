@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { modelsFromRows } from '../src/geoparquet/catalog.ts';
-import { GeoParquetClient, GeoParquetSet, selectRowGroups } from '../src/geoparquet/client.ts';
+import { GeoParquetClient, GeoParquetSet, rowsInView, selectRowGroups } from '../src/geoparquet/client.ts';
 
 const row = { gers_id: 'g1', state: 'montana', publishable: true, lon: -112, lat: 46,
   name: 'Building', nrhp_refs: ['1', '2'], model_format: 'gltf', model_bytes: 100, model_blob: new Uint8Array([1]),
@@ -35,6 +35,27 @@ try {
 } finally {
   globalThis.fetch = originalFetch;
 }
+
+// With a building list, the map opens from it alone, and reads the file only for buildings in view.
+const urls = []; let listStatus = 200;
+globalThis.fetch = async url => { urls.push(String(url));
+  if (!String(url).endsWith('.json')) throw new Error('read the file');
+  return new Response(JSON.stringify({ url: 'https://example.invalid/mt/v1.parquet', bytes: 9, footerBytes: 9,
+    buildings: [row, { ...row, gers_id: 'g3', publishable: false }] }), { status: listStatus }); };
+try {
+  const listed = new GeoParquetClient('https://example.invalid/mt/latest.parquet');
+  assert.deepEqual((await listed.queryCatalog()).map(r => r.gers_id), ['g1']);
+  assert.deepEqual((await listed.queryViewport({ xmin: -111, xmax: -110, ymin: 46, ymax: 47 })).rows, []);
+  assert.deepEqual(urls, ['https://example.invalid/mt/latest-buildings.json']);
+  await assert.rejects(listed.queryViewport({ xmin: -113, xmax: -111, ymin: 45, ymax: 47 }), /read the file/);
+  assert.equal(listed.footerReads, 1);
+  // A state published before lists existed still works, from the file itself.
+  listStatus = 403;
+  await assert.rejects(new GeoParquetClient('https://example.invalid/or/latest.parquet').queryCatalog(), /read the file/);
+  assert.equal(urls.at(-1), 'https://example.invalid/or/latest.parquet');
+} finally { globalThis.fetch = originalFetch; }
+assert.deepEqual(rowsInView([{ lon: 1, lat: 1 }, { lon: 5, lat: 5 }, { lon: 2, lat: 2 }],
+  { xmin: 0, ymin: 0, xmax: 2, ymax: 2 }), [0, 2]);
 
 const file = (rows, total, fail) => ({ url: `https://example.invalid/${total}.parquet`, footerReads: 1,
   queryCatalog: async () => { if (fail) throw new Error('403'); return rows; },

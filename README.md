@@ -81,7 +81,8 @@ uv run build-mapping-tasks
 
 Run the [publish-parquet-s3](https://github.com/jenningsanderson/nrhp-sandbox/actions/workflows/publish-parquet-s3.yaml)
 workflow and pick a state. It rebuilds the state and uploads it to
-`https://nrhp.yetigeolabs.com/<state>/latest.parquet`, which the map reads.
+`https://nrhp.yetigeolabs.com/<state>/latest.parquet`, with a list of its
+buildings that the map opens from.
 
 To upload a file you built yourself, sign in to AWS and run this. Leave out
 `--execute` to check the file without uploading it.

@@ -59,18 +59,32 @@ class PublishStateParquet(unittest.TestCase):
         meta = pub.release(self.path, "montana", 1, now)
         pub.upload(S3(), self.path, "montana", meta)
         versioned = f"montana/v2026-12-29-{meta['sha256'][:8]}.parquet"
-        self.assertEqual([c[1] for c in calls], [versioned, "montana/latest.parquet", "montana/latest.json"])
+        self.assertEqual([c[1] for c in calls], [versioned, "montana/latest.parquet", "montana/latest.json",
+                                                  "montana/latest-buildings.json"])
         self.assertEqual({c[0] for c in calls}, {"yetigeolabs-nrhp-usw2"})
         self.assertEqual(calls[1][2]["CopySource"]["Key"], versioned)
         self.assertIn("immutable", calls[0][2]["CacheControl"])
         self.assertEqual(json.loads(calls[2][2]["Body"])["url"], f"https://nrhp.yetigeolabs.com/{versioned}")
+
+    def test_building_list_matches_the_file(self):
+        t = pa.table({"state": ["montana"] * 3, "gers_id": ["b", "a", "c"], "lon": [1.0, 2.0, 3.0],
+                      "model_blob": pa.array([b"x"] * 3, pa.binary())})
+        pq.write_table(t.replace_schema_metadata({b"geo": b"{}"}), self.path)
+        meta = pub.release(self.path, "montana", 3, datetime.datetime(2026, 12, 29, tzinfo=datetime.timezone.utc))
+        listed = pub.building_list(self.path, meta)
+        self.assertEqual([b["gers_id"] for b in listed["buildings"]], ["b", "a", "c"])  # file order
+        self.assertNotIn("model_blob", listed["buildings"][0])
+        self.assertEqual((listed["url"], listed["bytes"]), (meta["url"], self.path.stat().st_size))
+        # The map reads exactly this many bytes from the end to get the footer.
+        self.assertEqual(listed["footerBytes"], pq.read_metadata(self.path).serialized_size + 8)
 
     def test_clears_only_the_states_latest_files(self):
         cloudfront = mock.Mock(); cloudfront.create_invalidation.return_value = {"Invalidation": {"Id": "I1"}}
         with contextlib.redirect_stdout(io.StringIO()):
             pub.clear_cache(cloudfront, "montana", {"version": "v1", "publishedAt": "now"})
         batch = cloudfront.create_invalidation.call_args.kwargs["InvalidationBatch"]
-        self.assertEqual(batch["Paths"], {"Quantity": 2, "Items": ["/montana/latest.parquet", "/montana/latest.json"]})
+        self.assertEqual(batch["Paths"], {"Quantity": 3, "Items": [
+            "/montana/latest.parquet", "/montana/latest.json", "/montana/latest-buildings.json"]})
         self.assertEqual(cloudfront.get_waiter.return_value.wait.call_args.kwargs["Id"], "I1")
 
     def test_help_prints(self):
