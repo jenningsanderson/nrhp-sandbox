@@ -46,14 +46,17 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text + nomination
-        south-elevation photo hosted there, labeled
-      - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint unverified
+      - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana
+        sign text + nomination south-elevation photo hosted there, labeled
+      - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint
+        unverified
       - Heights by photo proportion + 17-ft ceiling note; Overture ML height 3.50m treated as eave-like
-      - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale trim
-      footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with straight south edge;
-        photo shows recessed south porch between projecting pavilions. Interpreted straight south edge as porch-roof aerial
-        outline, kept wing extents/rear recess, recessed porch 2.8m. Depth may be ML-inflated.'
+      - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale
+        trim
+      footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with
+        straight south edge; photo shows recessed south porch between projecting pavilions. Interpreted
+        straight south edge as porch-roof aerial outline, kept wing extents/rear recess, recessed porch
+        2.8m. Depth may be ML-inflated.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007197.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007197.pdf
@@ -64,8 +67,8 @@ models:
         - tongue-and-groove seventeen-foot ceilings, and a massive double river-rock fireplace
         - South elevation, view to the north (nomination photo caption)
         photoPages: []
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture;
+        unseen elevations inferred.'
     metadata:
       gersId: 011fe79d-1edc-457e-a769-bbbc407a0521
       nrhp:
@@ -93,8 +96,8 @@ models:
         buildingId: 011fe79d-1edc-457e-a769-bbbc407a0521
         eaveHeightM: 3.5
         totalHeightM: 5.82
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture;
+          unseen elevations inferred.'
         city: Boulder
         county: Jefferson
         address: 500 Lower Valley Rd.
@@ -111,14 +114,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/100007197.py
+          review: public/data/nrhp-enrich/manual-review/100007197-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 011fe79d-1edc-457e-a769-bbbc407a0521
           nrhpRef: '100007197'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007197
           materials:
             ref: '100007197'
@@ -132,12 +136,23 @@ models:
             eaveHeightM: 3.4
             totalHeightM: 5.82
             iterations: 3
+            review: public/data/nrhp-enrich/manual-review/100007197-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100007197-render1.png
+            - public/data/nrhp-enrich/manual-review/100007197-render1-se.png
+            - public/data/nrhp-enrich/manual-review/100007197-render2.png
+            - public/data/nrhp-enrich/manual-review/100007197-render2-se.png
+            - public/data/nrhp-enrich/manual-review/100007197-render3.png
+            - public/data/nrhp-enrich/manual-review/100007197-render3-se.png
+            - public/data/nrhp-enrich/manual-review/100007197-photo-vs-render.png
             gaps:
-            - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text
-              + nomination south-elevation photo hosted there, labeled
-            - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint unverified
+            - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic
+              Montana sign text + nomination south-elevation photo hosted there, labeled
+            - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML
+              footprint unverified
             - Heights by photo proportion + 17-ft ceiling note; Overture ML height 3.50m treated as eave-like
-            - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale trim
+            - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered
+              pale trim
             materials:
               nrhpRef: '100007197'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007197.pdf
@@ -145,7 +160,8 @@ models:
               nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007197
               textCache: .cache-nrhp-text/100007197.txt
               photosCache: .cache-nrhp-photos/100007197.pdf
-              npsPdfStatus: not digitized - both URLs returned 1965-byte PNG placeholder on 2026-12-17; no cache files written
+              npsPdfStatus: not digitized - both URLs returned 1965-byte PNG placeholder on 2026-12-17;
+                no cache files written
               photoPagesViewed: []
               substituteEvidence:
                 historicMontanaUrl: https://historicmt.org/items/show/3399
@@ -159,19 +175,30 @@ models:
               gersId: 011fe79d-1edc-457e-a769-bbbc407a0521
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/100007197.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100007197-render1.png
+              - public/data/nrhp-enrich/manual-review/100007197-render1-se.png
+              - public/data/nrhp-enrich/manual-review/100007197-render2.png
+              - public/data/nrhp-enrich/manual-review/100007197-render2-se.png
+              - public/data/nrhp-enrich/manual-review/100007197-render3.png
+              - public/data/nrhp-enrich/manual-review/100007197-render3-se.png
+              - public/data/nrhp-enrich/manual-review/100007197-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100007197-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with straight south
-              edge; photo shows recessed south porch between projecting pavilions. Interpreted straight south edge as porch-roof
-              aerial outline, kept wing extents/rear recess, recessed porch 2.8m. Depth may be ML-inflated.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north
+              with straight south edge; photo shows recessed south porch between projecting pavilions.
+              Interpreted straight south edge as porch-roof aerial outline, kept wing extents/rear recess,
+              recessed porch 2.8m. Depth may be ML-inflated.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 011fe79d-1edc-457e-a769-bbbc407a0521
         nrhpRef: '100007197'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007197
         materials:
           ref: '100007197'
@@ -185,12 +212,23 @@ models:
           eaveHeightM: 3.4
           totalHeightM: 5.82
           iterations: 3
+          review: public/data/nrhp-enrich/manual-review/100007197-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100007197-render1.png
+          - public/data/nrhp-enrich/manual-review/100007197-render1-se.png
+          - public/data/nrhp-enrich/manual-review/100007197-render2.png
+          - public/data/nrhp-enrich/manual-review/100007197-render2-se.png
+          - public/data/nrhp-enrich/manual-review/100007197-render3.png
+          - public/data/nrhp-enrich/manual-review/100007197-render3-se.png
+          - public/data/nrhp-enrich/manual-review/100007197-photo-vs-render.png
           gaps:
-          - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text +
-            nomination south-elevation photo hosted there, labeled
-          - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint unverified
+          - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic
+            Montana sign text + nomination south-elevation photo hosted there, labeled
+          - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint
+            unverified
           - Heights by photo proportion + 17-ft ceiling note; Overture ML height 3.50m treated as eave-like
-          - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale trim
+          - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale
+            trim
           materials:
             nrhpRef: '100007197'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007197.pdf
@@ -198,7 +236,8 @@ models:
             nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007197
             textCache: .cache-nrhp-text/100007197.txt
             photosCache: .cache-nrhp-photos/100007197.pdf
-            npsPdfStatus: not digitized - both URLs returned 1965-byte PNG placeholder on 2026-12-17; no cache files written
+            npsPdfStatus: not digitized - both URLs returned 1965-byte PNG placeholder on 2026-12-17;
+              no cache files written
             photoPagesViewed: []
             substituteEvidence:
               historicMontanaUrl: https://historicmt.org/items/show/3399
@@ -212,12 +251,23 @@ models:
             gersId: 011fe79d-1edc-457e-a769-bbbc407a0521
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/100007197.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100007197-render1.png
+            - public/data/nrhp-enrich/manual-review/100007197-render1-se.png
+            - public/data/nrhp-enrich/manual-review/100007197-render2.png
+            - public/data/nrhp-enrich/manual-review/100007197-render2-se.png
+            - public/data/nrhp-enrich/manual-review/100007197-render3.png
+            - public/data/nrhp-enrich/manual-review/100007197-render3-se.png
+            - public/data/nrhp-enrich/manual-review/100007197-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100007197-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with straight south edge;
-            photo shows recessed south porch between projecting pavilions. Interpreted straight south edge as porch-roof aerial
-            outline, kept wing extents/rear recess, recessed porch 2.8m. Depth may be ML-inflated.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with
+            straight south edge; photo shows recessed south porch between projecting pavilions. Interpreted
+            straight south edge as porch-roof aerial outline, kept wing extents/rear recess, recessed
+            porch 2.8m. Depth may be ML-inflated.'
       state: montana
       synthesis:
         name: Hall Bungalow
@@ -231,6 +281,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/100007197.py
+        review: public/data/nrhp-enrich/manual-review/100007197-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -240,14 +291,17 @@ models:
         triangles: 738
         iterations: 3
         gaps:
-        - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana sign text + nomination
-          south-elevation photo hosted there, labeled
-        - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint unverified
+        - NPS Text and Photos PDFs not digitized (1965-byte PNG placeholder); sculpted from Historic Montana
+          sign text + nomination south-elevation photo hosted there, labeled
+        - Rear/north courtyard elevations unseen; windows inferred; east wing longer north per ML footprint
+          unverified
         - Heights by photo proportion + 17-ft ceiling note; Overture ML height 3.50m treated as eave-like
-        - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale trim
-        footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with straight south edge;
-          photo shows recessed south porch between projecting pavilions. Interpreted straight south edge as porch-roof aerial
-          outline, kept wing extents/rear recess, recessed porch 2.8m. Depth may be ML-inflated.'
+        - Interior double river-rock fireplace not modeled (exterior only); chimney stone rendered pale
+          trim
+        footprintMismatch: 'Moderate/interpretive: ML polygon 19.0x21.7m is U-shaped opening north with
+          straight south edge; photo shows recessed south porch between projecting pavilions. Interpreted
+          straight south edge as porch-roof aerial outline, kept wing extents/rear recess, recessed porch
+          2.8m. Depth may be ML-inflated.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007197.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007197.pdf
@@ -258,9 +312,28 @@ models:
           - tongue-and-groove seventeen-foot ceilings, and a massive double river-rock fireplace
           - South elevation, view to the north (nomination photo caption)
           photoPages: []
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/100007197.py
+    anchor:
+      lon: -111.97302366666666
+      lat: 46.14709195555556
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -111.9731424
+      - 46.1469625
+      - -111.9728959
+      - 46.1471593
+      footprintWkbHex: 010300000001000000090000000069499146fe5bc05d82f865d5124740115bd5ed47fe5bc045402a6ad512474076960ff747fe5bc0a8188cb6cf12474060353bf743fe5bc0849ecdaacf124740663a2aed43fe5bc0c8a87c19d6124740d146095545fe5bc0b066ae1dd6124740eea4cf5845fe5bc0b75d68aed3124740bea7cd9346fe5bc00b5cc3b1d31247400069499146fe5bc05d82f865d5124740
+      indexAnchorOffsetM: 7.46
+      boundsCentreOffsetM: 4.68
+      widthRatio: 1.047
+      depthRatio: 1.057
+      nrhpRefs:
+      - '100007197'
+      name: Hall Bungalow
   20e658ce-fd8c-47de-8507-cbbb09c9b388:
     gersId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
     nrhpRefs:
@@ -302,9 +375,9 @@ models:
       - Clock faces modelled from photo though text says front clock removed
       - Roof upper hip form approximated from photo; quasi-mansard profile simplified
       - Stone lower tower is trim-material approximation, no rustication geometry
-      footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset and rear turret
-        placement interpreted from photo+text (turrets not in footprint). Eave 8.7m by photo proportion vs Overture 9.97m
-        (above eave); total 18.95m kept.'
+      footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset
+        and rear turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m by
+        photo proportion vs Overture 9.97m (above eave); total 18.95m kept.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002422.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002422.pdf
@@ -318,13 +391,14 @@ models:
         - tall square tower culminating in four gables and is capped by an octagonal spire
         - quasi-mansard roof with numerous dormer windows
         - Turrets with conical spires are found on the north or rear facade
-        - second floor windows have a stringer course of stone at the sill line and are topped with semi-circular arches of
-          brick
+        - second floor windows have a stringer course of stone at the sill line and are topped with semi-circular
+          arches of brick
         photoPages:
         - 1
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
-        ''mansard'', ''stories'': 2.5, ''feature:tower'': True, ''feature:tower-square'': True, ''feature:tower-spire'': True,
-        ''photoBays'': 7}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+        ''red'', ''roofForm'': ''mansard'', ''stories'': 2.5, ''feature:tower'': True, ''feature:tower-square'':
+        True, ''feature:tower-spire'': True, ''photoBays'': 7}. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
       nrhp:
@@ -352,9 +426,10 @@ models:
         buildingId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
         eaveHeightM: 9.97
         totalHeightM: 18.95
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'',
-          ''roofForm'': ''mansard'', ''stories'': 2.5, ''feature:tower'': True, ''feature:tower-square'': True, ''feature:tower-spire'':
-          True, ''photoBays'': 7}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'',
+          ''color'': ''red'', ''roofForm'': ''mansard'', ''stories'': 2.5, ''feature:tower'': True, ''feature:tower-square'':
+          True, ''feature:tower-spire'': True, ''photoBays'': 7}. Footprint/height Overture; unseen elevations
+          inferred.'
         city: Boulder
         county: Jefferson
         address: 200 Centennial Ave.
@@ -373,25 +448,27 @@ models:
             additions: null
             bays: 7
             disagree: null
-            notes: Corner view; arched entry at tower base; rusticated stone lower story, brick above; about 3 bays left of
-              tower and 4 on side elevation
+            notes: Corner view; arched entry at tower base; rusticated stone lower story, brick above;
+              about 3 bays left of tower and 4 on side elevation
             porch: null
-            roof: steep quasi-mansard/hip roof confirmed with numerous gabled dormers on front and side slopes
-            tower: tall square tower left-of-center with octagonal spire, clock faces, finial/weathervane; smaller conical-spired
-              turret at rear right
+            roof: steep quasi-mansard/hip roof confirmed with numerous gabled dormers on front and side
+              slopes
+            tower: tall square tower left-of-center with octagonal spire, clock faces, finial/weathervane;
+              smaller conical-spired turret at rear right
             usable: true
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/80002422.py
+          review: public/data/nrhp-enrich/manual-review/80002422-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
           nrhpRef: '80002422'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002422
           materials:
             ref: '80002422'
@@ -405,8 +482,16 @@ models:
             eaveHeightM: 8.7
             totalHeightM: 18.95
             iterations: 3
+            review: public/data/nrhp-enrich/manual-review/80002422-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/80002422-render1.png
+            - public/data/nrhp-enrich/manual-review/80002422-render2.png
+            - public/data/nrhp-enrich/manual-review/80002422-render3.png
+            - public/data/nrhp-enrich/manual-review/80002422-render3-north.png
+            - public/data/nrhp-enrich/manual-review/80002422-photo-vs-render.png
             gaps:
-            - Only one nomination photo (south front + east side); west/north fenestration inferred by symmetry/text
+            - Only one nomination photo (south front + east side); west/north fenestration inferred by
+              symmetry/text
             - Clock faces modelled from photo though text says front clock removed
             - Roof upper hip form approximated from photo; quasi-mansard profile simplified
             - Stone lower tower is trim-material approximation, no rustication geometry
@@ -430,25 +515,33 @@ models:
               - tall square tower culminating in four gables and is capped by an octagonal spire
               - quasi-mansard roof with numerous dormer windows
               - Turrets with conical spires are found on the north or rear facade
-              - second floor windows have a stringer course of stone at the sill line and are topped with semi-circular arches
-                of brick
+              - second floor windows have a stringer course of stone at the sill line and are topped with
+                semi-circular arches of brick
               overtureRelease: 2026-11-18.0
               gersId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/80002422.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/80002422-render1.png
+              - public/data/nrhp-enrich/manual-review/80002422-render2.png
+              - public/data/nrhp-enrich/manual-review/80002422-render3.png
+              - public/data/nrhp-enrich/manual-review/80002422-render3-north.png
+              - public/data/nrhp-enrich/manual-review/80002422-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/80002422-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset and rear
-              turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m by photo proportion vs Overture
-              9.97m (above eave); total 18.95m kept.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset
+              and rear turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m
+              by photo proportion vs Overture 9.97m (above eave); total 18.95m kept.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
         nrhpRef: '80002422'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/80002422
         materials:
           ref: '80002422'
@@ -462,6 +555,13 @@ models:
           eaveHeightM: 8.7
           totalHeightM: 18.95
           iterations: 3
+          review: public/data/nrhp-enrich/manual-review/80002422-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/80002422-render1.png
+          - public/data/nrhp-enrich/manual-review/80002422-render2.png
+          - public/data/nrhp-enrich/manual-review/80002422-render3.png
+          - public/data/nrhp-enrich/manual-review/80002422-render3-north.png
+          - public/data/nrhp-enrich/manual-review/80002422-photo-vs-render.png
           gaps:
           - Only one nomination photo (south front + east side); west/north fenestration inferred by symmetry/text
           - Clock faces modelled from photo though text says front clock removed
@@ -487,18 +587,26 @@ models:
             - tall square tower culminating in four gables and is capped by an octagonal spire
             - quasi-mansard roof with numerous dormer windows
             - Turrets with conical spires are found on the north or rear facade
-            - second floor windows have a stringer course of stone at the sill line and are topped with semi-circular arches
-              of brick
+            - second floor windows have a stringer course of stone at the sill line and are topped with
+              semi-circular arches of brick
             overtureRelease: 2026-11-18.0
             gersId: 20e658ce-fd8c-47de-8507-cbbb09c9b388
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/80002422.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/80002422-render1.png
+            - public/data/nrhp-enrich/manual-review/80002422-render2.png
+            - public/data/nrhp-enrich/manual-review/80002422-render3.png
+            - public/data/nrhp-enrich/manual-review/80002422-render3-north.png
+            - public/data/nrhp-enrich/manual-review/80002422-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/80002422-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset and rear
-            turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m by photo proportion vs Overture
-            9.97m (above eave); total 18.95m kept.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset
+            and rear turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m
+            by photo proportion vs Overture 9.97m (above eave); total 18.95m kept.'
       state: montana
       synthesis:
         name: Jefferson County Courthouse
@@ -528,6 +636,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/80002422.py
+        review: public/data/nrhp-enrich/manual-review/80002422-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -536,12 +645,13 @@ models:
           additions: null
           bays: 7
           disagree: null
-          notes: Corner view; arched entry at tower base; rusticated stone lower story, brick above; about 3 bays left of
-            tower and 4 on side elevation
+          notes: Corner view; arched entry at tower base; rusticated stone lower story, brick above; about
+            3 bays left of tower and 4 on side elevation
           porch: null
-          roof: steep quasi-mansard/hip roof confirmed with numerous gabled dormers on front and side slopes
-          tower: tall square tower left-of-center with octagonal spire, clock faces, finial/weathervane; smaller conical-spired
-            turret at rear right
+          roof: steep quasi-mansard/hip roof confirmed with numerous gabled dormers on front and side
+            slopes
+          tower: tall square tower left-of-center with octagonal spire, clock faces, finial/weathervane;
+            smaller conical-spired turret at rear right
           usable: true
       bestModel:
         kind: manual
@@ -554,9 +664,9 @@ models:
         - Clock faces modelled from photo though text says front clock removed
         - Roof upper hip form approximated from photo; quasi-mansard profile simplified
         - Stone lower tower is trim-material approximation, no rustication geometry
-        footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset and rear
-          turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m by photo proportion vs Overture
-          9.97m (above eave); total 18.95m kept.'
+        footprintMismatch: 'Minor: Overture rotated rectangle (20.85x17.95m) used as-is; tower projection/offset
+          and rear turret placement interpreted from photo+text (turrets not in footprint). Eave 8.7m
+          by photo proportion vs Overture 9.97m (above eave); total 18.95m kept.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002422.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002422.pdf
@@ -570,13 +680,32 @@ models:
           - tall square tower culminating in four gables and is capped by an octagonal spire
           - quasi-mansard roof with numerous dormer windows
           - Turrets with conical spires are found on the north or rear facade
-          - second floor windows have a stringer course of stone at the sill line and are topped with semi-circular arches
-            of brick
+          - second floor windows have a stringer course of stone at the sill line and are topped with
+            semi-circular arches of brick
           photoPages:
           - 1
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/80002422.py
+    anchor:
+      lon: -112.12182910000001
+      lat: 46.23623228
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -112.1220246
+      - 46.2361178
+      - -112.1216988
+      - 46.236326
+      footprintWkbHex: 01030000000100000005000000997dc3e9c9075cc0d43373373e1e4740fc1c1f2dce075cc0e5982cee3f1e4740ae934440cf075cc017a53ad33a1e474080947dfcca075cc07280aa1b391e4740997dc3e9c9075cc0d43373373e1e4740
+      indexAnchorOffsetM: 2.76
+      boundsCentreOffsetM: 2.82
+      widthRatio: 1.025
+      depthRatio: 1.039
+      nrhpRefs:
+      - '80002422'
+      name: Jefferson County Courthouse
   4872116e-28b0-40b0-9ff9-e69b3c832f15:
     gersId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
     nrhpRefs:
@@ -619,9 +748,9 @@ models:
       - Balcony ornament simplified to platform/brackets/balusters/posts; no carved detail
       - Rear fenestration from HABS east elevation only; interior stage/lodge rooms not modeled
       - Weathered wood colour inferred from B&W photo; no colour source
-      footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence width 8.6m centred
-        on footprint front edge, length 22.0m inward, side walls inside polygon. Overture ML height 4.01m rejected vs HABS
-        section dims (eave 7.4m, ridge 10.0m, false-front crest 10.4m).'
+      footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence
+        width 8.6m centred on footprint front edge, length 22.0m inward, side walls inside polygon. Overture
+        ML height 4.01m rejected vs HABS section dims (eave 7.4m, ridge 10.0m, false-front crest 10.4m).'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001084.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001084.pdf
@@ -629,16 +758,20 @@ models:
         evidence:
         - two-story frame building with false front and ornate balcony
         - overall dimensions are approximately 28 feet by 72 feet
-        - foundation is native stone, rubble construction and exterior walls are of lapped horizontal siding
-        - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above the eaves lines
+        - foundation is native stone, rubble construction and exterior walls are of lapped horizontal
+          siding
+        - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above the
+          eaves lines
         - band of vertical siding between the first and second floors
         - hip roof of hand split wood shakes is concealed behind the false front
-        - Paneled wood doors with transoms above framed the entries at the front and rear as well as the balcony
+        - Paneled wood doors with transoms above framed the entries at the front and rear as well as the
+          balcony
         photoPages:
         - 1
         - 3
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
-        ''stories'': 2.0, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'':
+        ''pitched'', ''stories'': 2.0, ''photoBays'': 3}. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
       nrhp:
@@ -666,8 +799,9 @@ models:
         buildingId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
         eaveHeightM: 4.01
         totalHeightM: 10.4
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
-          ''stories'': 2.0, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'',
+          ''roofForm'': ''pitched'', ''stories'': 2.0, ''photoBays'': 3}. Footprint/height Overture; unseen
+          elevations inferred.'
         city: Elkhorn
         county: Jefferson
         address: Main St.
@@ -686,8 +820,9 @@ models:
             additions: null
             bays: 3
             disagree: null
-            notes: 'NOT a photograph: HABS measured elevations/sections sheet (front 3 bays with false front and balcony,
-              side elevation 2 windows per floor, section showing stage); attributes read from drawing only'
+            notes: 'NOT a photograph: HABS measured elevations/sections sheet (front 3 bays with false
+              front and balcony, side elevation 2 windows per floor, section showing stage); attributes
+              read from drawing only'
             porch: central ornate balcony over front entry (per elevation drawing); no ground-floor porch
             roof: hip roof, wood shakes, behind false front (per drawing)
             tower: null
@@ -696,6 +831,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/75001084.py
+          review: public/data/nrhp-enrich/manual-review/75001084-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 2.0
@@ -707,8 +843,8 @@ models:
           gersId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
           nrhpRef: '75001084'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/75001084
           materials:
             ref: '75001084'
@@ -722,8 +858,16 @@ models:
             eaveHeightM: 7.4
             totalHeightM: 10.4
             iterations: 3
+            review: public/data/nrhp-enrich/manual-review/75001084-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/75001084-render1.png
+            - public/data/nrhp-enrich/manual-review/75001084-render2.png
+            - public/data/nrhp-enrich/manual-review/75001084-render2-front.png
+            - public/data/nrhp-enrich/manual-review/75001084-render3.png
+            - public/data/nrhp-enrich/manual-review/75001084-photo-vs-render.png
             gaps:
-            - Overture ML height 4.01m incompatible with two tall floors; HABS section dimensions used instead
+            - Overture ML height 4.01m incompatible with two tall floors; HABS section dimensions used
+              instead
             - Footprint wider than nominated dimensions (see footprintMismatch)
             - Balcony ornament simplified to platform/brackets/balusters/posts; no carved detail
             - Rear fenestration from HABS east elevation only; interior stage/lodge rooms not modeled
@@ -744,28 +888,40 @@ models:
               evidenceQuotes:
               - two-story frame building with false front and ornate balcony
               - overall dimensions are approximately 28 feet by 72 feet
-              - foundation is native stone, rubble construction and exterior walls are of lapped horizontal siding
-              - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above the eaves lines
+              - foundation is native stone, rubble construction and exterior walls are of lapped horizontal
+                siding
+              - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above
+                the eaves lines
               - band of vertical siding between the first and second floors
               - hip roof of hand split wood shakes is concealed behind the false front
-              - Paneled wood doors with transoms above framed the entries at the front and rear as well as the balcony
+              - Paneled wood doors with transoms above framed the entries at the front and rear as well
+                as the balcony
               overtureRelease: 2026-11-18.0
               gersId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/75001084.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/75001084-render1.png
+              - public/data/nrhp-enrich/manual-review/75001084-render2.png
+              - public/data/nrhp-enrich/manual-review/75001084-render2-front.png
+              - public/data/nrhp-enrich/manual-review/75001084-render3.png
+              - public/data/nrhp-enrich/manual-review/75001084-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/75001084-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence width 8.6m
-              centred on footprint front edge, length 22.0m inward, side walls inside polygon. Overture ML height 4.01m rejected
-              vs HABS section dims (eave 7.4m, ridge 10.0m, false-front crest 10.4m).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses
+              evidence width 8.6m centred on footprint front edge, length 22.0m inward, side walls inside
+              polygon. Overture ML height 4.01m rejected vs HABS section dims (eave 7.4m, ridge 10.0m,
+              false-front crest 10.4m).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
         nrhpRef: '75001084'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/75001084
         materials:
           ref: '75001084'
@@ -779,6 +935,13 @@ models:
           eaveHeightM: 7.4
           totalHeightM: 10.4
           iterations: 3
+          review: public/data/nrhp-enrich/manual-review/75001084-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/75001084-render1.png
+          - public/data/nrhp-enrich/manual-review/75001084-render2.png
+          - public/data/nrhp-enrich/manual-review/75001084-render2-front.png
+          - public/data/nrhp-enrich/manual-review/75001084-render3.png
+          - public/data/nrhp-enrich/manual-review/75001084-photo-vs-render.png
           gaps:
           - Overture ML height 4.01m incompatible with two tall floors; HABS section dimensions used instead
           - Footprint wider than nominated dimensions (see footprintMismatch)
@@ -801,21 +964,33 @@ models:
             evidenceQuotes:
             - two-story frame building with false front and ornate balcony
             - overall dimensions are approximately 28 feet by 72 feet
-            - foundation is native stone, rubble construction and exterior walls are of lapped horizontal siding
-            - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above the eaves lines
+            - foundation is native stone, rubble construction and exterior walls are of lapped horizontal
+              siding
+            - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above
+              the eaves lines
             - band of vertical siding between the first and second floors
             - hip roof of hand split wood shakes is concealed behind the false front
-            - Paneled wood doors with transoms above framed the entries at the front and rear as well as the balcony
+            - Paneled wood doors with transoms above framed the entries at the front and rear as well
+              as the balcony
             overtureRelease: 2026-11-18.0
             gersId: 4872116e-28b0-40b0-9ff9-e69b3c832f15
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/75001084.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/75001084-render1.png
+            - public/data/nrhp-enrich/manual-review/75001084-render2.png
+            - public/data/nrhp-enrich/manual-review/75001084-render2-front.png
+            - public/data/nrhp-enrich/manual-review/75001084-render3.png
+            - public/data/nrhp-enrich/manual-review/75001084-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/75001084-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence width 8.6m centred
-            on footprint front edge, length 22.0m inward, side walls inside polygon. Overture ML height 4.01m rejected vs
-            HABS section dims (eave 7.4m, ridge 10.0m, false-front crest 10.4m).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence
+            width 8.6m centred on footprint front edge, length 22.0m inward, side walls inside polygon.
+            Overture ML height 4.01m rejected vs HABS section dims (eave 7.4m, ridge 10.0m, false-front
+            crest 10.4m).'
       state: montana
       synthesis:
         name: Fraternity Hall
@@ -845,6 +1020,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/75001084.py
+        review: public/data/nrhp-enrich/manual-review/75001084-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 2.0
@@ -858,8 +1034,9 @@ models:
           additions: null
           bays: 3
           disagree: null
-          notes: 'NOT a photograph: HABS measured elevations/sections sheet (front 3 bays with false front and balcony, side
-            elevation 2 windows per floor, section showing stage); attributes read from drawing only'
+          notes: 'NOT a photograph: HABS measured elevations/sections sheet (front 3 bays with false front
+            and balcony, side elevation 2 windows per floor, section showing stage); attributes read from
+            drawing only'
           porch: central ornate balcony over front entry (per elevation drawing); no ground-floor porch
           roof: hip roof, wood shakes, behind false front (per drawing)
           tower: null
@@ -876,9 +1053,10 @@ models:
         - Balcony ornament simplified to platform/brackets/balusters/posts; no carved detail
         - Rear fenestration from HABS east elevation only; interior stage/lodge rooms not modeled
         - Weathered wood colour inferred from B&W photo; no colour source
-        footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence width 8.6m centred
-          on footprint front edge, length 22.0m inward, side walls inside polygon. Overture ML height 4.01m rejected vs HABS
-          section dims (eave 7.4m, ridge 10.0m, false-front crest 10.4m).'
+        footprintMismatch: 'OSM footprint 10.2x23.0m vs nominated 28x72ft (8.5x21.9m): model uses evidence
+          width 8.6m centred on footprint front edge, length 22.0m inward, side walls inside polygon.
+          Overture ML height 4.01m rejected vs HABS section dims (eave 7.4m, ridge 10.0m, false-front
+          crest 10.4m).'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001084.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001084.pdf
@@ -886,17 +1064,39 @@ models:
           evidence:
           - two-story frame building with false front and ornate balcony
           - overall dimensions are approximately 28 feet by 72 feet
-          - foundation is native stone, rubble construction and exterior walls are of lapped horizontal siding
-          - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above the eaves lines
+          - foundation is native stone, rubble construction and exterior walls are of lapped horizontal
+            siding
+          - ornate neo-classical cantilevered balcony and simulated pilaster and arch treatment above
+            the eaves lines
           - band of vertical siding between the first and second floors
           - hip roof of hand split wood shakes is concealed behind the false front
-          - Paneled wood doors with transoms above framed the entries at the front and rear as well as the balcony
+          - Paneled wood doors with transoms above framed the entries at the front and rear as well as
+            the balcony
           photoPages:
           - 1
           - 3
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/75001084.py
+    anchor:
+      lon: -111.94617559999999
+      lat: 46.275114759999994
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -111.9463118
+      - 46.2749827
+      - -111.9460319
+      - 46.2752001
+      footprintWkbHex: 01030000000100000005000000f365587b8efc5bc08fadc2c13923474069345e5f90fc5bc048ed8f4138234740dbf813958dfc5bc09fbb13a23223474041de61c98bfc5bc0fd19396634234740f365587b8efc5bc08fadc2c139234740
+      indexAnchorOffsetM: 2.16
+      boundsCentreOffsetM: 2.67
+      widthRatio: 0.893
+      depthRatio: 1.015
+      nrhpRefs:
+      - '75001084'
+      name: Fraternity Hall
   9f22a359-8f0a-4d8b-bdfd-435c032e6d83:
     gersId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
     nrhpRefs:
@@ -934,23 +1134,26 @@ models:
       manual: true
       iterations: 4
       gaps:
-      - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables east) appears systematically
-        mirrored vs photo captions (pp.3,9 north+east; p.5 north+west) and compositions; model follows captions/photos (original
-        east, tower NE corner of original, 1910 wing west) - needs coordinator/field check'
+      - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables
+        east) appears systematically mirrored vs photo captions (pp.3,9 north+east; p.5 north+west) and
+        compositions; model follows captions/photos (original east, tower NE corner of original, 1910
+        wing west) - needs coordinator/field check'
       - Modeled 1910 stucco form, not 1890s white clapboard pointed-spire form
       - Interior courtyard/fountain between blocks not modeled; L-plan simplified to two blocks + tower
-      - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded from total)
+      - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded from
+        total)
       - Rear/south fenestration inferred
       - Bath house, plunge, barn, stables, corral not modeled
-      footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel + bathhouse + grounds,
-        ML height 5.8m). Model is ~48m evidence form E-W centered in polygon; polygon extent/rotation not trusted. Bath house,
-        plunge, barn/stables contributing but not modeled.'
+      footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel
+        + bathhouse + grounds, ML height 5.8m). Model is ~48m evidence form E-W centered in polygon; polygon
+        extent/rotation not trusted. Bath house, plunge, barn/stables contributing but not modeled.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001403.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001403.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001403
         evidence:
-        - The east side contains four gables with four, two, two and four windows showing on the third floor
+        - The east side contains four gables with four, two, two and four windows showing on the third
+          floor
         - four story bell tower with squared pointed spire roof and balconies at each of the windows
         - The main floor is surrounded on the north and east sides by a long veranda
         - In 1909 and 1910 a second structure was erected to the east
@@ -967,9 +1170,9 @@ models:
         - 11
         - 13
         - 15
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''color'': ''white'',
-        ''roofForm'': ''pitched'', ''stories'': 3.0, ''feature:tower'': True, ''feature:tower-spire'': True, ''feature:porch'':
-        True}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'',
+        ''color'': ''white'', ''roofForm'': ''pitched'', ''stories'': 3.0, ''feature:tower'': True, ''feature:tower-spire'':
+        True, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
       nrhp:
@@ -1017,9 +1220,10 @@ models:
         buildingId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
         eaveHeightM: 5.8
         totalHeightM: 16.9
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'', ''color'': ''white'',
-          ''roofForm'': ''pitched'', ''stories'': 3.0, ''feature:tower'': True, ''feature:tower-spire'': True, ''feature:porch'':
-          True}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''clapboard'',
+          ''color'': ''white'', ''roofForm'': ''pitched'', ''stories'': 3.0, ''feature:tower'': True,
+          ''feature:tower-spire'': True, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
+          inferred.'
         city: Boulder
         county: Jefferson
         address: SE of Boulder on MT 281
@@ -1038,8 +1242,8 @@ models:
             additions: null
             bays: null
             disagree: null
-            notes: Distant valley landscape; hotel is a tiny cluster at center distance. Bell tower, veranda, gables and bays
-              cannot be verified from this photo.
+            notes: Distant valley landscape; hotel is a tiny cluster at center distance. Bell tower, veranda,
+              gables and bays cannot be verified from this photo.
             porch: null
             roof: null
             tower: null
@@ -1048,6 +1252,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/79001403.py
+          review: public/data/nrhp-enrich/manual-review/79001403-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 3.0
@@ -1059,8 +1264,8 @@ models:
           gersId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
           nrhpRef: '79001403'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001403
           materials:
             ref: '79001403'
@@ -1074,13 +1279,24 @@ models:
             eaveHeightM: 10.5
             totalHeightM: 16.9
             iterations: 4
+            review: public/data/nrhp-enrich/manual-review/79001403-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/79001403-render1.png
+            - public/data/nrhp-enrich/manual-review/79001403-render2.png
+            - public/data/nrhp-enrich/manual-review/79001403-render2-nw.png
+            - public/data/nrhp-enrich/manual-review/79001403-render3.png
+            - public/data/nrhp-enrich/manual-review/79001403-render3-ne.png
+            - public/data/nrhp-enrich/manual-review/79001403-photo-vs-render.png
             gaps:
-            - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables east) appears
-              systematically mirrored vs photo captions (pp.3,9 north+east; p.5 north+west) and compositions; model follows
-              captions/photos (original east, tower NE corner of original, 1910 wing west) - needs coordinator/field check'
+            - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four
+              gables east) appears systematically mirrored vs photo captions (pp.3,9 north+east; p.5 north+west)
+              and compositions; model follows captions/photos (original east, tower NE corner of original,
+              1910 wing west) - needs coordinator/field check'
             - Modeled 1910 stucco form, not 1890s white clapboard pointed-spire form
-            - Interior courtyard/fountain between blocks not modeled; L-plan simplified to two blocks + tower
-            - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded from total)
+            - Interior courtyard/fountain between blocks not modeled; L-plan simplified to two blocks
+              + tower
+            - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded
+              from total)
             - Rear/south fenestration inferred
             - Bath house, plunge, barn, stables, corral not modeled
             materials:
@@ -1106,7 +1322,8 @@ models:
               - 8
               - 10
               evidenceQuotes:
-              - The east side contains four gables with four, two, two and four windows showing on the third floor
+              - The east side contains four gables with four, two, two and four windows showing on the
+                third floor
               - four story bell tower with squared pointed spire roof and balconies at each of the windows
               - The main floor is surrounded on the north and east sides by a long veranda
               - In 1909 and 1910 a second structure was erected to the east
@@ -1118,19 +1335,29 @@ models:
               gersId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/79001403.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/79001403-render1.png
+              - public/data/nrhp-enrich/manual-review/79001403-render2.png
+              - public/data/nrhp-enrich/manual-review/79001403-render2-nw.png
+              - public/data/nrhp-enrich/manual-review/79001403-render3.png
+              - public/data/nrhp-enrich/manual-review/79001403-render3-ne.png
+              - public/data/nrhp-enrich/manual-review/79001403-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/79001403-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel + bathhouse
-              + grounds, ML height 5.8m). Model is ~48m evidence form E-W centered in polygon; polygon extent/rotation not
-              trusted. Bath house, plunge, barn/stables contributing but not modeled.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band
+              (hotel + bathhouse + grounds, ML height 5.8m). Model is ~48m evidence form E-W centered
+              in polygon; polygon extent/rotation not trusted. Bath house, plunge, barn/stables contributing
+              but not modeled.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
         nrhpRef: '79001403'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/79001403
         materials:
           ref: '79001403'
@@ -1144,13 +1371,24 @@ models:
           eaveHeightM: 10.5
           totalHeightM: 16.9
           iterations: 4
+          review: public/data/nrhp-enrich/manual-review/79001403-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/79001403-render1.png
+          - public/data/nrhp-enrich/manual-review/79001403-render2.png
+          - public/data/nrhp-enrich/manual-review/79001403-render2-nw.png
+          - public/data/nrhp-enrich/manual-review/79001403-render3.png
+          - public/data/nrhp-enrich/manual-review/79001403-render3-ne.png
+          - public/data/nrhp-enrich/manual-review/79001403-photo-vs-render.png
           gaps:
-          - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables east) appears systematically
-            mirrored vs photo captions (pp.3,9 north+east; p.5 north+west) and compositions; model follows captions/photos
-            (original east, tower NE corner of original, 1910 wing west) - needs coordinator/field check'
+          - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables
+            east) appears systematically mirrored vs photo captions (pp.3,9 north+east; p.5 north+west)
+            and compositions; model follows captions/photos (original east, tower NE corner of original,
+            1910 wing west) - needs coordinator/field check'
           - Modeled 1910 stucco form, not 1890s white clapboard pointed-spire form
-          - Interior courtyard/fountain between blocks not modeled; L-plan simplified to two blocks + tower
-          - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded from total)
+          - Interior courtyard/fountain between blocks not modeled; L-plan simplified to two blocks +
+            tower
+          - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded
+            from total)
           - Rear/south fenestration inferred
           - Bath house, plunge, barn, stables, corral not modeled
           materials:
@@ -1176,7 +1414,8 @@ models:
             - 8
             - 10
             evidenceQuotes:
-            - The east side contains four gables with four, two, two and four windows showing on the third floor
+            - The east side contains four gables with four, two, two and four windows showing on the third
+              floor
             - four story bell tower with squared pointed spire roof and balconies at each of the windows
             - The main floor is surrounded on the north and east sides by a long veranda
             - In 1909 and 1910 a second structure was erected to the east
@@ -1188,12 +1427,22 @@ models:
             gersId: 9f22a359-8f0a-4d8b-bdfd-435c032e6d83
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/79001403.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/79001403-render1.png
+            - public/data/nrhp-enrich/manual-review/79001403-render2.png
+            - public/data/nrhp-enrich/manual-review/79001403-render2-nw.png
+            - public/data/nrhp-enrich/manual-review/79001403-render3.png
+            - public/data/nrhp-enrich/manual-review/79001403-render3-ne.png
+            - public/data/nrhp-enrich/manual-review/79001403-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/79001403-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel + bathhouse +
-            grounds, ML height 5.8m). Model is ~48m evidence form E-W centered in polygon; polygon extent/rotation not trusted.
-            Bath house, plunge, barn/stables contributing but not modeled.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel
+            + bathhouse + grounds, ML height 5.8m). Model is ~48m evidence form E-W centered in polygon;
+            polygon extent/rotation not trusted. Bath house, plunge, barn/stables contributing but not
+            modeled.'
       state: montana
       synthesis:
         name: Boulder Hot Springs Hotel
@@ -1223,6 +1472,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/79001403.py
+        review: public/data/nrhp-enrich/manual-review/79001403-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 3.0
@@ -1236,8 +1486,8 @@ models:
           additions: null
           bays: null
           disagree: null
-          notes: Distant valley landscape; hotel is a tiny cluster at center distance. Bell tower, veranda, gables and bays
-            cannot be verified from this photo.
+          notes: Distant valley landscape; hotel is a tiny cluster at center distance. Bell tower, veranda,
+            gables and bays cannot be verified from this photo.
           porch: null
           roof: null
           tower: null
@@ -1249,23 +1499,26 @@ models:
         triangles: 1828
         iterations: 4
         gaps:
-        - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables east) appears systematically
-          mirrored vs photo captions (pp.3,9 north+east; p.5 north+west) and compositions; model follows captions/photos (original
-          east, tower NE corner of original, 1910 wing west) - needs coordinator/field check'
+        - 'Orientation conflict: nomination text east/west (tower NW corner, 1910 wing east, four gables
+          east) appears systematically mirrored vs photo captions (pp.3,9 north+east; p.5 north+west)
+          and compositions; model follows captions/photos (original east, tower NE corner of original,
+          1910 wing west) - needs coordinator/field check'
         - Modeled 1910 stucco form, not 1890s white clapboard pointed-spire form
         - Interior courtyard/fountain between blocks not modeled; L-plan simplified to two blocks + tower
-        - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded from total)
+        - Heights estimated from photo proportion (eave 10.5, dome 16.9; flagpole to ~18.5 excluded from
+          total)
         - Rear/south fenestration inferred
         - Bath house, plunge, barn, stables, corral not modeled
-        footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel + bathhouse + grounds,
-          ML height 5.8m). Model is ~48m evidence form E-W centered in polygon; polygon extent/rotation not trusted. Bath
-          house, plunge, barn/stables contributing but not modeled.'
+        footprintMismatch: 'MAJOR: Microsoft ML footprint 91.5x61.8m / 2623m2 diagonal merged band (hotel
+          + bathhouse + grounds, ML height 5.8m). Model is ~48m evidence form E-W centered in polygon;
+          polygon extent/rotation not trusted. Bath house, plunge, barn/stables contributing but not modeled.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001403.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001403.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001403
           evidence:
-          - The east side contains four gables with four, two, two and four windows showing on the third floor
+          - The east side contains four gables with four, two, two and four windows showing on the third
+            floor
           - four story bell tower with squared pointed spire roof and balconies at each of the windows
           - The main floor is surrounded on the north and east sides by a long veranda
           - In 1909 and 1910 a second structure was erected to the east
@@ -1282,9 +1535,28 @@ models:
           - 11
           - 13
           - 15
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/79001403.py
+    anchor:
+      lon: -112.09518855172414
+      lat: 46.19955565517241
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -112.095903
+      - 46.199345
+      - -112.094716
+      - 46.199904
+      footprintWkbHex: 0103000000010000001d0000005664744012065cc0e0f42ede8f1947408736001b10065cc0f850a2258f194740c8258e3c10065cc0b62dca6c901947408940f50f22065cc0772b4b7496194740a725564623065cc08d9aaf928f1947409cdf30d120065cc03483f8c08e194740a88dea7420065cc07afb73d190194740f1a1444b1e065cc09357e718901947407923f3c81f065cc0978fa4a48719474050c422861d065cc0df6fb4e3861947406eddcd531d065cc0eae923f0871947406ef7729f1c065cc0fc54151a88194740f209d9791b065cc0c30fcea78e1947400a80f10c1a065cc08ecef9298e194740c3d32b6519065cc0eae923f0871947406519e25817065cc07f33315d881947402444f98216065cc082548a1d8d1947400d1cd0d215065cc0d0f1d1e28c1947403c6c223317065cc04b5af10d851947402592e86514065cc081cf0f2384194740cc7a319413065cc04a26a776861947408736001b10065cc0fdbca948851947401c9ab2d30f065cc0afeb17ec86194740da907f6610065cc091d26c1e871947404b04aa7f10065cc0eb1d6e8786194740e5f0492712065cc0c156091687194740d942908312065cc066a3737e8a194740d828eb3713065cc024b4e55c8a1947405664744012065cc0e0f42ede8f194740
+      indexAnchorOffsetM: 10.56
+      boundsCentreOffsetM: 10.58
+      widthRatio: 0.536
+      depthRatio: 0.244
+      nrhpRefs:
+      - '79001403'
+      name: Boulder Hot Springs Hotel
   ac67d3c9-d6ca-46a4-b1e6-2682474693b3:
     gersId: ac67d3c9-d6ca-46a4-b1e6-2682474693b3
     nrhpRefs:
@@ -1321,11 +1593,13 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - 'COMPLEX: octagonal house/barn/cook house/granary/ice house NOT modelled - matched footprint is L-shaped shed only'
-      - Lean-to roof slope approximated by vertex heights; inner openings undocumented in nomination, kept sparse
+      - 'COMPLEX: octagonal house/barn/cook house/granary/ice house NOT modelled - matched footprint is
+        L-shaped shed only'
+      - Lean-to roof slope approximated by vertex heights; inner openings undocumented in nomination,
+        kept sparse
       - No Overture height; 8ft stone wall from text, lean-to top estimated
-      footprintMismatch: 'SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs matches text 230ft north
-        + 70ft east stone walls. Parent should not present this as the octagonal house.'
+      footprintMismatch: 'SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs matches
+        text 230ft north + 70ft east stone walls. Parent should not present this as the octagonal house.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000819.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000819.pdf
@@ -1363,21 +1637,25 @@ models:
         method: manual-bespoke-sculpted from nomination text+photos viewed; matched building only
         script: pipeline/manual/77000819.py
         iterations: 3
-        independentReview: 'render3 (independent): SHED-ONLY flag retained; inner walls/invented openings removed, open lean-to
-          on posts per text; openings quad fix via shared builder'
+        independentReview: 'render3 (independent): SHED-ONLY flag retained; inner walls/invented openings
+          removed, open lean-to on posts per text; openings quad fix via shared builder'
         verdict: flagged shed-only - not the octagonal house/barn complex
         gaps:
-        - 'COMPLEX: octagonal house/barn/cook house/granary/ice house NOT modelled - matched footprint is L-shaped shed only'
-        - Lean-to roof slope approximated by vertex heights; inner openings undocumented in nomination, kept sparse
+        - 'COMPLEX: octagonal house/barn/cook house/granary/ice house NOT modelled - matched footprint
+          is L-shaped shed only'
+        - Lean-to roof slope approximated by vertex heights; inner openings undocumented in nomination,
+          kept sparse
         - No Overture height; 8ft stone wall from text, lean-to top estimated
-        footprintMismatch: 'SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs matches text 230ft
-          north + 70ft east stone walls. Parent should not present this as the octagonal house.'
+        footprintMismatch: 'SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs
+          matches text 230ft north + 70ft east stone walls. Parent should not present this as the octagonal
+          house.'
       materials:
         textUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000819.pdf
         photosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000819.pdf
         assetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/77000819
         evidenceQuotes:
-        - native field stone wall, eight feet tall, runs north for 230 feet and from there runs east for 70 feet
+        - native field stone wall, eight feet tall, runs north for 230 feet and from there runs east for
+          70 feet
         - lean-to roof extends east and south of these walls respectively
         - originally had tin plate, standing seam roofing
       heights:
@@ -1386,6 +1664,25 @@ models:
         heightSource: nomination 8ft wall; lean-to top estimated
       bytes: 35966
       triangles: 224
+    anchor:
+      lon: -111.9126299
+      lat: 46.56813724285714
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -111.9128665
+      - 46.5677713
+      - -111.9122972
+      - 46.5684587
+      footprintWkbHex: 010300000001000000070000004cc79c676cfa5bc036621c12ad484740a5434c2e6bfa5bc0bf8ddebaac484740fa64202a68fa5bc0d943fb58c148474092f1834e63fa5bc07a6f0c01c0484740df8ecb1363fa5bc061270692c1484740ee85b82869fa5bc037d03241c34847404cc79c676cfa5bc036621c12ad484740
+      indexAnchorOffsetM: 17.78
+      boundsCentreOffsetM: 0.04
+      widthRatio: 1.003
+      depthRatio: 1.003
+      nrhpRefs:
+      - '77000819'
+      name: Child, W. C., Ranch
   1d73ca6e-0436-431b-aee1-d4a6937914ff:
     gersId: 1d73ca6e-0436-431b-aee1-d4a6937914ff
     nrhpRefs:
@@ -1453,11 +1750,11 @@ models:
         areaM2: 608.3
         assumptive: true
         evidence:
-        - 'Near-point Whitehall St houses (17-53m, 109-157m2) rejected: residential, NRHP point offset ~170m north of Legion/Main
-          corner'
-        - 'Reassigned 1d73ca6e (166.7m, 608.3m2 stepped polygon 37.0x25.0m, ML h6.11): NW corner Legion Ave/Main St, south
-          facade Legion, east facade Main, size vs ~10,000sqft 2-story hotel + 1919/29/41 additions; canted SE entry corner
-          not traced by ML'
+        - 'Near-point Whitehall St houses (17-53m, 109-157m2) rejected: residential, NRHP point offset
+          ~170m north of Legion/Main corner'
+        - 'Reassigned 1d73ca6e (166.7m, 608.3m2 stepped polygon 37.0x25.0m, ML h6.11): NW corner Legion
+          Ave/Main St, south facade Legion, east facade Main, size vs ~10,000sqft 2-story hotel + 1919/29/41
+          additions; canted SE entry corner not traced by ML'
         - 'f0c5ae09 (1314.6m2, contains 111-123 W Legion) rejected: merged Legion block west'
         candidates:
         - gers: 7e2748c0-6a09-4e7d-ac81-09524b4df4f5
@@ -1698,13 +1995,14 @@ models:
         materials: brick, concrete foundation, metal flashing parapet
         roof: flat, corbelled parapet south+east
         style: Western Commercial hotel 1913 + additions 1919/1929/1941
-        features: 45deg canted SE entry dogtooth brick, arched 1/1 windows triple rowlock arches, south 4 arched upper windows
-          + large storefront openings metal awnings, east 5 upper windows, additions north/west
+        features: 45deg canted SE entry dogtooth brick, arched 1/1 windows triple rowlock arches, south
+          4 arched upper windows + large storefront openings metal awnings, east 5 upper windows, additions
+          north/west
         quotes:
         - classic two-story, two-part Western Commercial brick building
         - northwest corner of Legion Avenue and Main Street
-        - 45-degree canted, dogtooth brick wall provides an interesting quality to the building's original main entrance at
-          the southeast corner
+        - 45-degree canted, dogtooth brick wall provides an interesting quality to the building's original
+          main entrance at the southeast corner
         materialsLinks:
         - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000951.pdf
         - https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000951.pdf
@@ -1712,7 +2010,8 @@ models:
         cache:
         - conflation/missoula-singles-churn/cache/11000951-Text.pdf
         - conflation/missoula-singles-churn/cache/11000951-Photos.pdf
-        label: Photos PDF not digitized (PNG placeholder); Text PDF historic/current photos viewed as substitute
+        label: Photos PDF not digitized (PNG placeholder); Text PDF historic/current photos viewed as
+          substitute
         readViewed: Section 7 text read (pdftotext) + photo pages viewed (pdftoppm contact sheets) 2026-12-28
       model:
         status: finished
@@ -1723,7 +2022,9 @@ models:
         eaveHeightM: 7.3
         totalHeightM: 8.4
         script: pipeline/manual/11000951.py
-        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT independent review)
+        review: pipeline/manual-review/11000951-REVIEW.md
+        reviewer: same-agent critical judge second pass (depth 2/2, cannot spawn separate reviewer; NOT
+          independent review)
         scores:
           massingRoof: 3.5
           openingsBays: 3.5
@@ -1732,15 +2033,39 @@ models:
           footprintFit: 3
         gaps: *id001
       provenance:
-        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture 2026-12-16.0
-          footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent critical judge; no generic generator,
-          no photo textures
+        method: MANUAL bespoke from nomination Section 7 read + photo pages viewed, rooted in latest Overture
+          2026-12-16.0 footprint (per-target 1km envelope), render-vs-photo iteration x3 incl same-agent
+          critical judge; no generic generator, no photo textures
         phase1: conflation/missoula-singles-churn/phase1.json
         phase1b: conflation/missoula-singles-churn/phase1b.json
         iterations:
         - render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
-        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+        - render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script
+          comments)
         - render3 same-agent critical judge pass fix applied; scores below
+        renders:
+        - pipeline/manual-review/11000951-render1.png
+        - pipeline/manual-review/11000951-render2.png
+        - pipeline/manual-review/11000951-render3.png
+    anchor:
+      lon: -112.09970357142856
+      lat: 45.870453714285716
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/missoula-singles-churn/phase1b.json
+      bbox:
+      - -112.099924
+      - 45.870333
+      - -112.099446
+      - 45.870559
+      footprintWkbHex: 01030000000100000007000000dee4b7e864065cc0861e317a6eef46407905a22765065cc0caa99d616aef4640ec2e505260065cc0f47002d369ef464016dc0f7860065cc0b9a6406667ef4640b83b6bb75d065cc096d05d1267ef4640f46dc1525d065cc0bc934f8f6def4640dee4b7e864065cc0861e317a6eef4640
+      indexAnchorOffsetM: 183.01
+      boundsCentreOffsetM: 0.94
+      widthRatio: 1.046
+      depthRatio: 1.07
+      nrhpRefs:
+      - '11000951'
+      name: Modern Hotel
   unmatched-85000994:
     gersId: null
     nrhpRefs:
@@ -1748,8 +2073,8 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0 1km envelope: nearest 254m/48m2 house vs 70x120ft
-      asylum. Held unmatched census entry, no model file.'
+    heldReason: 'No defensible footprint in latest Overture 2026-12-16.0 1km envelope: nearest 254m/48m2
+      house vs 70x120ft asylum. Held unmatched census entry, no model file.'
     heldRefs:
     - '85000994'
     staleHeldReason: null
@@ -1787,9 +2112,9 @@ models:
         areaM2: null
         assumptive: true
         evidence:
-        - Nearest 37eaa086 (254m,48m2) and all 16 buildings within 700m are house-scale Cattle Drive/Old Highway 91; no 780m2-max
-          asylum footprint in 1km envelope, NRHP point in open ground N of Boulder campus. Held unmatched, no model; do not
-          chase beyond envelope without corrected point evidence
+        - Nearest 37eaa086 (254m,48m2) and all 16 buildings within 700m are house-scale Cattle Drive/Old
+          Highway 91; no 780m2-max asylum footprint in 1km envelope, NRHP point in open ground N of Boulder
+          campus. Held unmatched, no model; do not chase beyond envelope without corrected point evidence
         candidates:
         - gers: 37eaa086-effe-44ba-a082-5900cba71304
           distanceM: 253.53
@@ -1975,8 +2300,9 @@ models:
         eaveHeightM: null
         totalHeightM: null
         script: null
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
-          review)
+        review: pipeline/manual-review/85000994-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
+          NOT independent review)
         scores:
           massingRoof: 0
           openingsBays: 0
@@ -1986,10 +2312,11 @@ models:
         gaps:
         - Held unmatched; needs corrected campus point/OSM verification in Boulder
       provenance:
-        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate rejection;
-          held unmatched, no sculpt (footprint not defensible)'
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target +1km envelope, latest Overture via STAC,
+          candidate rejection; held unmatched, no sculpt (footprint not defensible)'
         phase1: conflation/tierc-t3/phase1.json
         overtureRelease: 2026-12-16.0
+        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurn:
   missoulaSingles2026-12-28:
