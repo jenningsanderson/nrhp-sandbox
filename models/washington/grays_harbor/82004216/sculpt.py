@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d76639b1-b27e-4ac8-8aa0-1a80124683a5','version':1,
+  'outline':[[-123.8870284,46.9774119],[-123.8871961,46.9772984],[-123.8871246,46.9772492],[-123.8871554,46.9772283],[-123.8871858,46.9772491],[-123.8873157,46.9771612],[-123.8870814,46.977],[-123.8869543,46.9770861],[-123.886973,46.977099],[-123.8869448,46.9771181],[-123.8868842,46.9770765],[-123.8867132,46.9771922],[-123.886811,46.9772595],[-123.8867862,46.9772764],[-123.8869145,46.9773647],[-123.8869373,46.9773492],[-123.8870284,46.9774119]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='82004216'; NAME='Carnegie Library'; GERS='d76639b1-b27e-4ac8-8aa0-1a80124683a5'
 ANCHOR=(-123.8870004,46.9772137)  # footprint vertex-mean, never NRHP locator

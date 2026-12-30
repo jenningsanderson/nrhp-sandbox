@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1857c013-a4e2-4616-8acf-17517d2d8fe2','version':3,
+  'outline':[[-123.031119,44.9370776],[-123.0310359,44.9370556],[-123.0310093,44.9371093],[-123.0309379,44.9370915],[-123.0309082,44.9371511],[-123.0308816,44.9372062],[-123.0309526,44.9372224],[-123.0309253,44.9372736],[-123.0310895,44.9373151],[-123.0311105,44.9372689],[-123.031183,44.9372883],[-123.0312109,44.9372315],[-123.0312426,44.9371689],[-123.0311687,44.9371509],[-123.0311959,44.9370979],[-123.031119,44.9370776]]},
+]
+footprints.use(FOOTPRINTS, name='Waller Hall, Willamette University')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='75001593'; AZ=35

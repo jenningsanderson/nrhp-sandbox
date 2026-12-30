@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st L-plan wood Pickel rental, north principal steep gable, wrap hip porch north/west, rear ell, brick cold-store west; photo north.
 # Footprint-rooted on Overture GERS 218bc21e-b412-46e5-8396-6e1f21a363c9 (queue area 152 m2, height 5.216259479522705, floors None, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'218bc21e-b412-46e5-8396-6e1f21a363c9','version':3,
+  'outline':[[-122.881119,42.3234657],[-122.8811193,42.3235961],[-122.8811342,42.3235961],[-122.881152,42.323596],[-122.881235,42.3235959],[-122.8812349,42.3235511],[-122.8812348,42.3235421],[-122.8812347,42.3235028],[-122.8812766,42.3235027],[-122.8812765,42.3234654],[-122.8812242,42.3234655],[-122.8812086,42.3234655],[-122.881119,42.3234657]]},
+]
+footprints.use(FOOTPRINTS, name='Pickel, Dr. E. B., Rental House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

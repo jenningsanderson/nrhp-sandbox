@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 5d1de850-70dd-4e50-8cfd-3c78a405e748 (queue area 408 m2, height 11.7, floors 3, score 45.0). Front edge 1 (W, 31.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5d1de850-70dd-4e50-8cfd-3c78a405e748','version':1,
+  'outline':[[-122.6772265,45.5255541],[-122.6773917,45.5255518],[-122.6773837,45.5252673],[-122.6772184,45.5252696],[-122.6772265,45.5255541]]},
+]
+footprints.use(FOOTPRINTS, name='Sengstake Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

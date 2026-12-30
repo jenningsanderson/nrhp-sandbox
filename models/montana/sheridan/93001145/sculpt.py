@@ -26,6 +26,12 @@ import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7cac015b-0bba-433f-9015-497d60c61476','version':4,
+  'outline':[[-104.388737,48.881626],[-104.388536,48.881626],[-104.388536,48.881712],[-104.388737,48.881712],[-104.388737,48.881626]]},
+]
+footprints.use(FOOTPRINTS, name='Rocky Valley Lutheran Church')
 REF="93001145"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.55,0.47,0.38), roof=(0.32,0.28,0.24), trim=(0.72,0.66,0.55), accent=(0.30,0.24,0.18))
 EAVE,RIDGE=4.3,7.6

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a300a547-79e1-412c-844a-de82a89ebeaa','version':2,
+  'outline':[[-121.6396688,46.8259339],[-121.6397814,46.8259468],[-121.6397988,46.8258753],[-121.6396862,46.8258625],[-121.6396688,46.8259339]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000179'; GERS = 'a300a547-79e1-412c-844a-de82a89ebeaa'; NAME = 'Indian Bar Trail Shelter'

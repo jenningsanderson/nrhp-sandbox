@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # nearest two are oversize merged commercial blocks, rejected.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _flathead_churn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'16912760-fe3b-4e74-847e-8563b27576fc','version':2,
+  'outline':[[-114.3117543,48.1983277],[-114.3117269,48.198254],[-114.3115565,48.1982823],[-114.311583,48.198357],[-114.3117543,48.1983277]]},
+]
+footprints.use(FOOTPRINTS, name='Continental Oil Company Filling Station')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, win
 REF = '94000877'; GERS = '16912760-fe3b-4e74-847e-8563b27576fc'

@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 1637m2 bbox64x48m vs 40x195ft inn (~725m2); merges adjacent mass, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8f5b2254-1d61-4f2c-b24f-5706ffe9276e','version':3,
+  'outline':[[-124.0081799,44.9849928],[-124.0081851,44.9847987],[-124.007769,44.9847932],[-124.0076773,44.984792],[-124.0076764,44.9848256],[-124.0076236,44.9848249],[-124.0076245,44.9847899],[-124.0076289,44.9846246],[-124.0076292,44.9846129],[-124.0076166,44.9846127],[-124.007618,44.9845592],[-124.0074369,44.9845568],[-124.0074355,44.9846083],[-124.0074233,44.9846081],[-124.0073745,44.9846075],[-124.0073726,44.98468],[-124.0074231,44.9846807],[-124.0074203,44.9847864],[-124.0074159,44.9849491],[-124.0076138,44.9849518],[-124.0076135,44.9849637],[-124.0076689,44.9849644],[-124.007694,44.9849648],[-124.0076936,44.9849789],[-124.0077816,44.98498],[-124.0078645,44.9849811],[-124.0078643,44.9849886],[-124.0081799,44.9849928]]},
+]
+footprints.use(FOOTPRINTS, name='Dorchester House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

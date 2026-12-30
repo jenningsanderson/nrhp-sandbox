@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Colonial brick U-plan courtyard apartments, hip roof box cornice, pedimented attic dormers, 2st recessed portico paired Tuscan columns, shallow oriel bays; photo courtyard+street.
 # Footprint-rooted on Overture GERS e4b14377-b1c1-492a-be15-d728f638e8a9 (queue area 858 m2, height 7.5, floors None, score 78.7).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e4b14377-b1c1-492a-be15-d728f638e8a9','version':2,
+  'outline':[[-122.643613,45.5244107],[-122.6436114,45.5244861],[-122.6436409,45.5244864],[-122.6437469,45.5244875],[-122.643865,45.5244887],[-122.6438654,45.5244719],[-122.6440007,45.5244733],[-122.6440347,45.5244736],[-122.6440326,45.5245703],[-122.6440308,45.5246545],[-122.6439965,45.5246541],[-122.6438716,45.5246528],[-122.6438718,45.524642],[-122.6437538,45.5246408],[-122.6436385,45.5246396],[-122.6436116,45.5246393],[-122.6436101,45.5247109],[-122.6438498,45.5247134],[-122.6438493,45.5247343],[-122.6441049,45.524737],[-122.6441065,45.5246626],[-122.6441532,45.5246631],[-122.6441574,45.5244648],[-122.644107,45.5244643],[-122.6441084,45.5243993],[-122.6438484,45.5243965],[-122.643848,45.5244132],[-122.643613,45.5244107]]},
+]
+footprints.use(FOOTPRINTS, name='Senate Court Apartments')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

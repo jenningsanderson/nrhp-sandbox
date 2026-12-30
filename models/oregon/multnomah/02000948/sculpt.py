@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f7b5521e-ace8-4ed9-9ad3-d99eee3c964b','version':1,
+  'outline':[[-122.6181184,45.543409],[-122.6181244,45.5434197],[-122.6181561,45.5434113],[-122.6181501,45.5433996],[-122.6181832,45.5433912],[-122.6181727,45.5433708],[-122.6181975,45.5433645],[-122.6181448,45.5432588],[-122.61812,45.5432651],[-122.6181185,45.5432622],[-122.6180412,45.5432812],[-122.6180697,45.5433365],[-122.6180407,45.5433439],[-122.6180693,45.5434002],[-122.61809,45.5433949],[-122.6181004,45.5434133],[-122.6181184,45.543409]]},
+]
+footprints.use(FOOTPRINTS, name='Tannler--Armstrong House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

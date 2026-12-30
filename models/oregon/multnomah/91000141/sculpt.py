@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'42071a63-17cc-47eb-8cdd-f8aed9f51bdc','version':1,
+  'outline':[[-122.699081,45.5077281],[-122.6990742,45.5077529],[-122.6991467,45.5077693],[-122.6991532,45.5077363],[-122.6991728,45.50774],[-122.6991821,45.5077289],[-122.699245,45.5077455],[-122.6992738,45.5076848],[-122.6992463,45.5076798],[-122.6993116,45.5075583],[-122.6992134,45.5075328],[-122.6991754,45.507606],[-122.6991517,45.5075969],[-122.6991306,45.5076028],[-122.6991198,45.5076248],[-122.6990647,45.5076081],[-122.6990757,45.5075915],[-122.6990523,45.5075892],[-122.6990353,45.5076032],[-122.6989902,45.5075945],[-122.6989415,45.5076925],[-122.6990359,45.5077194],[-122.6990432,45.5077056],[-122.6990628,45.5077093],[-122.6990536,45.5077245],[-122.699081,45.5077281]]},
+]
+footprints.use(FOOTPRINTS, name='Zimmerman, Walter S., House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Arts&Crafts end-gabled rectangle ~30x45ft +1st hip kitchen, north gabled veranda arcaded railing tapered dwarf columns ashlar piers, SE radiused veranda balcony, drop siding ground/shingles above belt, pebble-dash/stickwork gables broad bracketed eaves, squared bays, large stone/brick chimney cross gable; photos north front stone ground, east, verandas
 # Footprint-rooted on Overture GERS 88d8f636-9c27-4f85-8178-8b1134a683c3 (queue area 209 m2, height 8.389620780944824, floors None, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'88d8f636-9c27-4f85-8178-8b1134a683c3','version':4,
+  'outline':[[-121.1830723,45.5969278],[-121.1831474,45.5967815],[-121.1829919,45.5967439],[-121.1829543,45.596819],[-121.1829704,45.5968228],[-121.1829382,45.5968978],[-121.1830723,45.5969278]]},
+]
+footprints.use(FOOTPRINTS, name='Reuter, Dr. J. A., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

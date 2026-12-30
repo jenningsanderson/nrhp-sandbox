@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ff286dee-5ea0-413e-a2d0-ca95be8aae7a','version':1,
+  'outline':[[-123.1042103,47.2130618],[-123.104327,47.2130719],[-123.1043782,47.2127972],[-123.1042616,47.2127871],[-123.1042103,47.2130618]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '83003348'; GERS = 'ff286dee-5ea0-413e-a2d0-ca95be8aae7a'; NAME = 'Shelton Public Library and Town Hall'

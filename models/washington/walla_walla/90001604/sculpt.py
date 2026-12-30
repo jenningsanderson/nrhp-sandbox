@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6a652a63-61d8-4924-b355-aea36f8b797e','version':4,
+  'outline':[[-118.3218368,46.0746929],[-118.3229244,46.0744642],[-118.3230174,46.0744348],[-118.3230867,46.0743891],[-118.3231239,46.0743503],[-118.3231442,46.0743011],[-118.3231561,46.0742436],[-118.3231476,46.0742002],[-118.3231324,46.0741673],[-118.3230698,46.074172],[-118.3230174,46.0739866],[-118.3226165,46.0740242],[-118.3226284,46.0740828],[-118.3225709,46.0740899],[-118.3225861,46.0741919],[-118.3226622,46.0741861],[-118.3226673,46.0742541],[-118.3222681,46.0743503],[-118.3222664,46.0743222],[-118.322077,46.0743515],[-118.3220178,46.0742295],[-118.321759,46.0742776],[-118.3217979,46.074375],[-118.3217337,46.0743926],[-118.3218368,46.0746929]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='90001604'; NAME='Green Park School'; GERS='6a652a63-61d8-4924-b355-aea36f8b797e'
 ANCHOR=(-118.3225962,46.0742721)  # footprint vertex-mean, never NRHP locator

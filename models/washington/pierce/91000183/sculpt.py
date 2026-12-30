@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'93188543-354f-4d9b-b838-2868e280aceb','version':1,
+  'outline':[[-121.8622899,46.9346349],[-121.8623254,46.9346883],[-121.862432,46.9346552],[-121.8623965,46.9346019],[-121.8622899,46.9346349]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000183'; GERS = '93188543-354f-4d9b-b838-2868e280aceb'; NAME = 'Mowich Lake Patrol Cabin'

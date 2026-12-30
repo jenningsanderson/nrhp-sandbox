@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 44583b6d-0c11-45b9-ac14-8f5911dd35cd (queue area 106 m2, height 7.3, floors 2, score 49.9). Front edge 1 (1deg, 7.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'44583b6d-0c11-45b9-ac14-8f5911dd35cd','version':1,
+  'outline':[[-122.7931681,45.4588903],[-122.7931924,45.4589399],[-122.7932884,45.458916],[-122.7932844,45.4589074],[-122.7933074,45.4589019],[-122.7932864,45.4588607],[-122.7932634,45.4588666],[-122.7932374,45.4588122],[-122.7931414,45.4588356],[-122.7931681,45.4588903]]},
+]
+footprints.use(FOOTPRINTS, name='Fanno, Augustus, Farmhouse')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

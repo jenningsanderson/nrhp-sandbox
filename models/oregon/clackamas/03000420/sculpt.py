@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS a44cccb8-30ad-4288-b0d1-8105364e38e8 (queue area 208 m2, height 10.6, floors None, score 60.8). Front edge 6 (S, 12.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a44cccb8-30ad-4288-b0d1-8105364e38e8','version':1,
+  'outline':[[-122.5476159,45.3956456],[-122.5477013,45.3956786],[-122.5477154,45.3956605],[-122.5477585,45.3956771],[-122.5477948,45.3956304],[-122.5477542,45.3956147],[-122.5477652,45.3956005],[-122.5476225,45.3955455],[-122.5476128,45.395558],[-122.5475723,45.3955424],[-122.5474998,45.3956356],[-122.5475951,45.3956723],[-122.5476159,45.3956456]]},
+]
+footprints.use(FOOTPRINTS, name='Rosenfeld, Walter, Estate')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='03000420'; AZ=10; EAVE=6.4; TOTAL=10.6; FRONT=6

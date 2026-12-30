@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4f9c4514-f938-4213-b1a6-007c1beb4ec5','version':2,
+  'outline':[[-123.0284828,44.9395549],[-123.0288649,44.9396523],[-123.0289218,44.9395404],[-123.0289341,44.9395435],[-123.02902,44.9393746],[-123.0291094,44.9391988],[-123.0290968,44.9391956],[-123.0291546,44.939082],[-123.0287683,44.9389836],[-123.0287098,44.9390986],[-123.0285575,44.9390597],[-123.0283824,44.9394039],[-123.0285392,44.9394439],[-123.0284828,44.9395549]]},
+]
+footprints.use(FOOTPRINTS, name='Oregon State Capitol')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

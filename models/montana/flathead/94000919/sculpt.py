@@ -28,6 +28,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f7734276-1175-4723-9594-1310f144b370','version':2,
+  'outline':[[-114.3162716,48.1961915],[-114.3168158,48.1961007],[-114.3167374,48.1958738],[-114.3167105,48.1958016],[-114.3165993,48.19582],[-114.3166168,48.195867],[-114.3163175,48.1959165],[-114.3163052,48.1958835],[-114.3162182,48.1958979],[-114.3162344,48.1959413],[-114.3161503,48.1959552],[-114.31623,48.1961726],[-114.3162716,48.1961915]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "94000919", "f7734276-1175-4723-9594-1310f144b370"
 EU = (0.971, 0.239); EV = (0.239, -0.971); ORIGIN = (-19.0, 8.5)  # front-west corner
 def T(u, v): return [ORIGIN[0] + u*EU[0] + v*EV[0], ORIGIN[1] + u*EU[1] + v*EV[1]]

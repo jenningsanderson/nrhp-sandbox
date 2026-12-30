@@ -20,7 +20,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 6ad7f5c6/2e2035c2 fragments rejected ancillary/split pieces.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t5_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d9896f9f-1d0f-466f-9b9b-d04f15424dba','version':4,
+  'outline':[[-105.4795097,48.8440872],[-105.4795075,48.8438101],[-105.4793814,48.8438105],[-105.4793836,48.8440876],[-105.4795097,48.8440872]]},
+]
+footprints.use(FOOTPRINTS, name='LaPierre Barn')
 from _big_horn_helpers import band, panels, win
 REF='05000279'; GERS='d9896f9f-1d0f-466f-9b9b-d04f15424dba'
 b=B(REF, wall=(0.60,0.52,0.42), roof=(0.42,0.38,0.33), trim=(0.78,0.72,0.62), accent=(0.50,0.43,0.35))

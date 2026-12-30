@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st 32x48ft Watson cottage truncated hip false monitor, east gable pavilion beveled bay offset, wrap porch gablet scroll brackets, corbelled chimneys; photo east.
 # Footprint-rooted on Overture GERS 6dc49b39-187e-4055-8088-a7fbf21337c9 (queue area 172 m2, height 5.63252592086792, floors None, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6dc49b39-187e-4055-8088-a7fbf21337c9','version':4,
+  'outline':[[-120.3486592,42.1897422],[-120.3487289,42.1897425],[-120.3487296,42.1896551],[-120.3487039,42.189655],[-120.3487042,42.1896172],[-120.348518,42.1896164],[-120.3485174,42.1896939],[-120.3486595,42.1896945],[-120.3486592,42.1897422]]},
+]
+footprints.use(FOOTPRINTS, name='Watson, John N. and Cornelia, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

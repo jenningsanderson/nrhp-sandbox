@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c5e14e83-6b0c-47d4-af4a-e773b107460f','version':1,
+  'outline':[[-121.6545936,45.4041335],[-121.6547281,45.4041002],[-121.6546856,45.4040157],[-121.6545648,45.4040457],[-121.6544224,45.4040019],[-121.6543698,45.4039043],[-121.6542562,45.4039344],[-121.6543174,45.404048],[-121.6543013,45.4040739],[-121.6545777,45.4041589],[-121.6545936,45.4041335]]},
+]
+footprints.use(FOOTPRINTS, name='Cloud Cap Inn')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

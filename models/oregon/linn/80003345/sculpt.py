@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 286m2 bbox24x18m vs T-plan wings 22x29ft+22x32ft (~111m2 plus woodshed); merges adjacent mass, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b000826a-9bb3-4904-84f1-d409d79bdf12','version':2,
+  'outline':[[-123.112759,44.461049],[-123.112763,44.461208],[-123.113066,44.461204],[-123.113064,44.461131],[-123.112882,44.461134],[-123.112879,44.461048],[-123.112759,44.461049]]},
+]
+footprints.use(FOOTPRINTS, name='Porter-Brasfield House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

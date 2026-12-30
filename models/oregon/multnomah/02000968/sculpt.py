@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS be9a03a9-0d02-4c7d-b4a5-c8c28a6abbd3 (queue area 438 m2, height 10.2, floors 3, score 74.6).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'be9a03a9-0d02-4c7d-b4a5-c8c28a6abbd3','version':1,
+  'outline':[[-122.649581,45.5363912],[-122.6497769,45.5363909],[-122.6497763,45.536116],[-122.6495799,45.5361163],[-122.6495802,45.5362422],[-122.6497144,45.536242],[-122.6497145,45.5362678],[-122.6495807,45.536268],[-122.649581,45.5363912]]},
+]
+footprints.use(FOOTPRINTS, name='Irvington Bowman Apartments')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='02000968'; AZ=90; EAVE=7.0; TOTAL=10.2; FRONT=3

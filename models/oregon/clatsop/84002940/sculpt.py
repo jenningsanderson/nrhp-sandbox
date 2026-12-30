@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1d0acf9d-6330-4d1d-938c-bc4ac98e57ba (queue area 597 m2, height 11.079014778137207, floors None, score 75.0). Front edge 10 (W, 12.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1d0acf9d-6330-4d1d-938c-bc4ac98e57ba','version':2,
+  'outline':[[-123.8252481,46.1882432],[-123.8252537,46.1883031],[-123.825267,46.188443],[-123.8252719,46.188495],[-123.8253662,46.1884907],[-123.8253652,46.1884797],[-123.8254683,46.188475],[-123.8254694,46.188486],[-123.8255619,46.1884818],[-123.8255548,46.1884068],[-123.8255391,46.1884075],[-123.8255281,46.1882912],[-123.8255437,46.1882905],[-123.825538,46.18823],[-123.8254387,46.1882345],[-123.8254396,46.1882433],[-123.8253493,46.1882474],[-123.8253485,46.1882386],[-123.8252481,46.1882432]]},
+]
+footprints.use(FOOTPRINTS, name='Astoria City Hall')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='84002940'; AZ=305; EAVE=8.8; TOTAL=11.6; FRONT=10

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st+attic Colonial Revival main 30x50ft +20x22 kitchen wing, symmetrical Montgomery facade, Doric portico, boxed eaves low roof, shutters; photo front.
 # Footprint-rooted on Overture GERS ee60d8bf-a57f-4752-9ca0-188e8f14e3e6 (queue area 227 m2, height 7.7, floors 2, score 78.5).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ee60d8bf-a57f-4752-9ca0-188e8f14e3e6','version':1,
+  'outline':[[-122.6996984,45.5118714],[-122.699593,45.5120607],[-122.6996932,45.5120861],[-122.6997203,45.5120337],[-122.6997595,45.5120425],[-122.6998224,45.5119087],[-122.6996984,45.5118714]]},
+]
+footprints.use(FOOTPRINTS, name='Kingsley, Edward D., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

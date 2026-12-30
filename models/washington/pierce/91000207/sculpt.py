@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4444ff95-e8aa-487d-9297-42696a547594','version':2,
+  'outline':[[-121.659898,46.9110651],[-121.6598765,46.9109764],[-121.6598038,46.9109846],[-121.6598253,46.9110733],[-121.659898,46.9110651]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000207'; GERS = '4444ff95-e8aa-487d-9297-42696a547594'; NAME = 'Sunrise Comfort Station'

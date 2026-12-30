@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7995faeb-c141-4f03-b8b4-fc57c603e336','version':1,
+  'outline':[[-120.6977652,48.3408771],[-120.6976765,48.3409836],[-120.6977413,48.3410075],[-120.69783,48.3409009],[-120.6977652,48.3408771]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '74000913'; GERS = '7995faeb-c141-4f03-b8b4-fc57c603e336'; NAME = 'Stehekin School'
 ANCHOR = (-120.6977533, 48.3409423)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 60.89  # local u axis, degrees from east

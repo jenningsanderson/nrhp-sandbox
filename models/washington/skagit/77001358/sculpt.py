@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'febf5d98-764c-48f8-9749-725a23164aff','version':2,
+  'outline':[[-122.3677755,48.3700254],[-122.3678324,48.370025],[-122.3678322,48.3700185],[-122.3678305,48.3699265],[-122.3675963,48.3699287],[-122.3676003,48.3700529],[-122.3676375,48.3700523],[-122.3676378,48.3700638],[-122.367686,48.3700634],[-122.3676858,48.3700519],[-122.3677191,48.3700509],[-122.3677181,48.3700259],[-122.3677755,48.3700254]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '77001358'; GERS = 'febf5d98-764c-48f8-9749-725a23164aff'; NAME = 'Skagit City School'
 ANCHOR = (-122.3677126, 48.3700238)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 0.79  # local u axis, degrees from east

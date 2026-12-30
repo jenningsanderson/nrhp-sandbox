@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d37d1345-6ea8-43ca-937d-6cdb301ed86e','version':3,
+  'outline':[[-122.4458455,47.2566778],[-122.446321,47.256626],[-122.4462953,47.2565174],[-122.4459883,47.2565508],[-122.4459295,47.256305],[-122.4458739,47.2560674],[-122.4462665,47.2560246],[-122.4462278,47.2558611],[-122.4458019,47.2559075],[-122.4458112,47.2559467],[-122.445608,47.2559689],[-122.4456386,47.2560981],[-122.4455942,47.256103],[-122.4457072,47.2565801],[-122.4456956,47.2565813],[-122.4457256,47.256708],[-122.4458494,47.2566945],[-122.4458455,47.2566778]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '13000998'; GERS = 'd37d1345-6ea8-43ca-937d-6cdb301ed86e'; NAME = 'Central Elementary School'

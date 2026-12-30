@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'51e68213-e7f4-4b5c-8d75-7079d71cc6df','version':2,
+  'outline':[[-122.4369963,47.2389044],[-122.4371077,47.2393877],[-122.437402,47.2393565],[-122.4372908,47.2388731],[-122.4369963,47.2389044]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '01000429'; GERS = '51e68213-e7f4-4b5c-8d75-7079d71cc6df'; NAME = 'Nisqually Power Substation'

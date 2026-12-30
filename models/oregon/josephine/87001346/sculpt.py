@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e24a691d-89cd-49f2-bf41-f77d40db07eb','version':1,
+  'outline':[[-123.4074322,42.0985156],[-123.4075871,42.0986606],[-123.4077591,42.0985933],[-123.4077169,42.0985515],[-123.4078107,42.0984343],[-123.4078686,42.0984401],[-123.4078858,42.0983241],[-123.4076168,42.0983067],[-123.4076168,42.0983902],[-123.407548,42.0984645],[-123.4074322,42.0985156]]},
+]
+footprints.use(FOOTPRINTS, name='Oregon Caves Chateau')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF = "87001346"; AZ = 8  # indep: gable fronts + balconies (was 60)

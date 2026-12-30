@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d3dd7efe-6f1c-4342-9664-94a55a9de404','version':2,
+  'outline':[[-122.446779,47.2555146],[-122.4467912,47.2555708],[-122.446943,47.2555557],[-122.4470077,47.2555492],[-122.4469955,47.255493],[-122.4469308,47.2554995],[-122.4469286,47.2554892],[-122.4469936,47.2554828],[-122.4469821,47.2554298],[-122.4469171,47.2554363],[-122.4467653,47.2554515],[-122.4467768,47.2555044],[-122.446779,47.2555146]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '95000229'; GERS = 'd3dd7efe-6f1c-4342-9664-94a55a9de404'; NAME = 'House at 802--804 South G Street'

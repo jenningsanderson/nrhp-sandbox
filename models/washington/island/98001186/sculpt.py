@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7e345305-bbb9-4f47-b625-81c95a2ed3dd','version':4,
+  'outline':[[-122.478315,48.2518299],[-122.4783022,48.2518152],[-122.4781463,48.2518759],[-122.4782199,48.2519598],[-122.4782679,48.2519411],[-122.4782831,48.2519584],[-122.478351,48.2519319],[-122.4783323,48.2519106],[-122.4783823,48.2518912],[-122.478401,48.2519125],[-122.4785169,48.2518673],[-122.4784409,48.2517808],[-122.478315,48.2518299]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '98001186'; GERS = '7e345305-bbb9-4f47-b625-81c95a2ed3dd'; NAME = 'Utsalady Ladies Aid Building'

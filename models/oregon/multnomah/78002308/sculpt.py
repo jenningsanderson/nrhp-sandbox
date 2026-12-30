@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 0bbc0403-34a0-4711-a695-c293edb5cdd5 (queue area 530 m2, height 12.8, floors 3, score 34.8). Front edge 5 (292deg, 28.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0bbc0403-34a0-4711-a695-c293edb5cdd5','version':1,
+  'outline':[[-122.6864055,45.5178129],[-122.6863625,45.5178015],[-122.6863015,45.5179142],[-122.6863415,45.5179248],[-122.6863043,45.5179933],[-122.6865109,45.5180483],[-122.6866396,45.5178106],[-122.686436,45.5177565],[-122.6864055,45.5178129]]},
+]
+footprints.use(FOOTPRINTS, name='Beth Israel School')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

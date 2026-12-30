@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1c54d89b-a495-429b-9dad-c1a2ee466f0c','version':3,
+  'outline':[[-122.331314,47.6129005],[-122.3313095,47.6129023],[-122.3312472,47.6128332],[-122.3309652,47.6129501],[-122.3309428,47.613055],[-122.3310027,47.6131252],[-122.3311037,47.6132363],[-122.3310621,47.6132536],[-122.3314398,47.613665],[-122.3318516,47.6134858],[-122.3315124,47.6131185],[-122.331314,47.6129005]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '74001959', '1c54d89b-a495-429b-9dad-c1a2ee466f0c', 'Paramount Theatre'

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ccabac0d-94bf-4666-98a9-6303c8538183','version':3,
+  'outline':[[-121.8286087,47.5285187],[-121.8283525,47.528521],[-121.8283543,47.5286097],[-121.8283221,47.52861],[-121.8283232,47.5286661],[-121.8283527,47.5286659],[-121.8283545,47.5287593],[-121.8286134,47.528757],[-121.8286087,47.5285187]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '89000209', 'ccabac0d-94bf-4666-98a9-6303c8538183', 'Snoqualmie School Campus'

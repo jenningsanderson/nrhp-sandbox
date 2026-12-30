@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Queen Anne wood frame 36x54ft daylight basement, steep hip composition roof front hip dormer, gable-capped projections, fishscale/weatherboard textures, front porch gable sunburst, 2-storey porch brackets, 3 corbeled chimneys; photos north front, east, south, porch detail
 # Footprint-rooted on Overture GERS e253f731-47ce-45da-b188-0cd2f07a8c68 (queue area 214 m2, height 7.9, floors 2, score 77.7); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e253f731-47ce-45da-b188-0cd2f07a8c68','version':1,
+  'outline':[[-122.6987431,45.5212137],[-122.6988211,45.5212134],[-122.6988208,45.5211748],[-122.6988921,45.5211745],[-122.698892,45.5211653],[-122.6989087,45.5211653],[-122.6989083,45.5211101],[-122.698922,45.52111],[-122.6989216,45.5210586],[-122.6988976,45.5210587],[-122.6988973,45.5210169],[-122.6987954,45.5210173],[-122.6987957,45.5210585],[-122.6987781,45.5210586],[-122.6987783,45.5210798],[-122.6987577,45.5210798],[-122.6987581,45.5211307],[-122.698777,45.5211306],[-122.6987772,45.5211562],[-122.6987426,45.5211563],[-122.6987431,45.5212137]]},
+]
+footprints.use(FOOTPRINTS, name='Hexter, Levi, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys,math; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'488a6843-6957-4814-815d-7a034edf161c','version':1,
+  'outline':[[-122.6207859,45.5356245],[-122.6208245,45.5355729],[-122.6208213,45.5355464],[-122.6207897,45.5355464],[-122.6207897,45.5353392],[-122.6208246,45.5353384],[-122.6208257,45.5352811],[-122.6207984,45.5352811],[-122.6207962,45.5352141],[-122.6204282,45.5352141],[-122.6204283,45.5357656],[-122.6207859,45.5356245]]},
+]
+footprints.use(FOOTPRINTS, name='Hollywood Theatre')
 from _oregon_helpers import finish,panels,band,T
 REF="83002172"; AZ=180
 # Text: 2-story concrete stucco rhomboid lot, diagonal N entrance pavilion

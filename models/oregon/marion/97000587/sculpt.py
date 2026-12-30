@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st English Cottage shingle siding main 34x32ft + polygonal west bay + south sunroom/sewing additions, high jerkinhead cross gables crockets, hip/shed dormers, multi-light casement banks, projecting gabled entrance/breakfast east offset braced hood stoop, garage separate; photos street facade, south sunroom, west bay, garage
 # Footprint-rooted on Overture GERS 70eab968-62f6-484a-91ce-225d8e2d3bd3 (queue area 164 m2, height 5.1328582763671875, floors None, score 77.7); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'70eab968-62f6-484a-91ce-225d8e2d3bd3','version':2,
+  'outline':[[-123.0249756,44.94725],[-123.025133,44.9472907],[-123.0251961,44.9471685],[-123.0250794,44.9471383],[-123.0250448,44.9472053],[-123.0250041,44.9471948],[-123.0249756,44.94725]]},
+]
+footprints.use(FOOTPRINTS, name='Nelson, Carl E., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

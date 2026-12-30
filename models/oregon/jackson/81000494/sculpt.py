@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS a4268b6d-ef3a-4287-a7a2-972b172c4f41 (queue area 252 m2, height None, floors None, score 77.2). Front edge 0 (S, 21.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a4268b6d-ef3a-4287-a7a2-972b172c4f41','version':2,
+  'outline':[[-122.8745148,42.3245634],[-122.8743059,42.3246735],[-122.8743891,42.3247612],[-122.8745986,42.3246518],[-122.8745148,42.3245634]]},
+]
+footprints.use(FOOTPRINTS, name='West Side Feed and Sale Stable')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='81000494'; AZ=35; EAVE=8.4; TOTAL=9.4; FRONT=0

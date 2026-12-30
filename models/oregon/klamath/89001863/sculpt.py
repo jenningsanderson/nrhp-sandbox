@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'20afedd2-932b-4ac3-a04f-92f0ace42631','version':2,
+  'outline':[[-121.782079,42.223501],[-121.782118,42.223462],[-121.781986,42.22339],[-121.781816,42.223561],[-121.782073,42.2237],[-121.782147,42.223625],[-121.782079,42.223588],[-121.782135,42.223532],[-121.782079,42.223501]]},
+]
+footprints.use(FOOTPRINTS, name='Klamath Falls City Library, Old')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="89001863"; AZ=215

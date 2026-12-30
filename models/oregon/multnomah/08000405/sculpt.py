@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e435142a-9591-4f8d-88e0-7603d5af7d12','version':1,
+  'outline':[[-122.7040536,45.5089971],[-122.7040656,45.5090194],[-122.7041345,45.5090004],[-122.7041091,45.5089559],[-122.7041229,45.5089527],[-122.7041124,45.5089333],[-122.7041868,45.5089133],[-122.7041539,45.5088542],[-122.7041236,45.5088626],[-122.7041056,45.5088297],[-122.7040601,45.5088423],[-122.7040571,45.5088355],[-122.7040639,45.5088334],[-122.704052,45.5088131],[-122.7040451,45.5088152],[-122.7040392,45.5088055],[-122.7039551,45.5088286],[-122.7039581,45.5088335],[-122.7039388,45.5088387],[-122.7039629,45.5088843],[-122.7039518,45.5088865],[-122.7039683,45.5089165],[-122.7039986,45.5089081],[-122.704,45.508909],[-122.704027,45.5089584],[-122.704016,45.5089616],[-122.7040204,45.5089684],[-122.7040122,45.5089705],[-122.7040302,45.5090034],[-122.7040536,45.5089971]]},
+]
+footprints.use(FOOTPRINTS, name='Jorgensen, Victor H. and Marta, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a9dc6e34-7efc-4003-bc38-ca920d231fab','version':2,
+  'outline':[[-118.7354856,48.6473188],[-118.7354751,48.6472424],[-118.7352806,48.6472541],[-118.7352911,48.6473305],[-118.7354856,48.6473188]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '82004211'; GERS = 'a9dc6e34-7efc-4003-bc38-ca920d231fab'; NAME = 'Creaser Hotel'

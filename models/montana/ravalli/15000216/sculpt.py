@@ -35,6 +35,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'88ad4d15-5888-4828-8c7b-b57d358d5189','version':1,
+  'outline':[[-114.2447896,46.0654478],[-114.2448171,46.0653714],[-114.2444946,46.0653155],[-114.2444724,46.0653769],[-114.244361,46.0654648],[-114.2444074,46.0654932],[-114.2444974,46.0654222],[-114.2446252,46.0654193],[-114.2447896,46.0654478]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "15000216", "88ad4d15-5888-4828-8c7b-b57d358d5189"
 C = (1.5, -1.5); S = 4.88  # hexagon centre, side (16ft)
 def add(a, b): return [a[0]+b[0], a[1]+b[1]]

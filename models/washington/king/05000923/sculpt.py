@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ae75d76c-92f3-405a-9232-12fc031b816e','version':2,
+  'outline':[[-122.2429473,47.5937053],[-122.2429473,47.5936565],[-122.2429152,47.5936312],[-122.2429447,47.5936167],[-122.24295,47.5935642],[-122.2429044,47.5935299],[-122.2428293,47.5935208],[-122.2427891,47.5935425],[-122.2427596,47.5935154],[-122.2426818,47.5935154],[-122.2425772,47.5935769],[-122.2427784,47.5937343],[-122.242891,47.5937415],[-122.2429473,47.5937053]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '05000923', 'ae75d76c-92f3-405a-9232-12fc031b816e', 'Keewaydin Clubhouse'

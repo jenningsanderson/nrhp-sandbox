@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'49367861-e9e4-472c-944b-db85bd119aaf','version':1,
+  'outline':[[-122.6190441,45.5363915],[-122.6198168,45.5360386],[-122.6198205,45.5359025],[-122.619345,45.5358961],[-122.6193438,45.5359402],[-122.6192668,45.5359392],[-122.6192644,45.5361188],[-122.6192626,45.5361365],[-122.619045,45.5361361],[-122.6190441,45.5363915]]},
+]
+footprints.use(FOOTPRINTS, name='Oregon State Bank Building')
 REF='00000801'; EAVE=8.4; TOTAL=9.2; AZ=315
 b=B(REF,wall=(0.80,0.66,0.48),roof=(0.42,0.40,0.38),trim=(0.92,0.87,0.74),accent=(0.55,0.38,0.26))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

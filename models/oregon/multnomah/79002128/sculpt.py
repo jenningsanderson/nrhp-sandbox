@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Italianate Villa 2.5st frame 36x40ft +4ft bays, hipped composition roof bracketed eaves, paired 2st slanted front bays, west square bay, roofed front porch deck/railings double doors, central hipped dormers front+west, east outside chimney +2 roof chimneys; colour photo east/north elevations blue-grey siding
 # Footprint-rooted on Overture GERS 293646c0-8c30-4e28-8ef1-8ba77e11082b (queue area 177 m2, height 11.5, floors 3, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'293646c0-8c30-4e28-8ef1-8ba77e11082b','version':1,
+  'outline':[[-122.60803,45.5172296],[-122.6080296,45.5173521],[-122.6080408,45.5173526],[-122.6080613,45.5173635],[-122.6081841,45.5173641],[-122.6081836,45.5173111],[-122.6081948,45.5173116],[-122.6081943,45.5172744],[-122.6081762,45.5172742],[-122.6081765,45.5172301],[-122.60803,45.5172296]]},
+]
+footprints.use(FOOTPRINTS, name='Brainard, William E., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

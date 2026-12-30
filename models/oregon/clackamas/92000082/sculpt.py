@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS e0526d53-11ec-438c-8931-169406acc76d (queue area 181 m2, height 9.1, floors None, score 34.8). Front edge 2 (S, 14.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e0526d53-11ec-438c-8931-169406acc76d','version':1,
+  'outline':[[-122.7085523,45.4037831],[-122.7087296,45.4038264],[-122.7087811,45.4037217],[-122.7086039,45.4036784],[-122.7085523,45.4037831]]},
+]
+footprints.use(FOOTPRINTS, name='Weinstein, Clara and Samuel B., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

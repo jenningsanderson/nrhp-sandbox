@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 3rd Ave/river; 7c158b77 W rejected (smaller, bridge-side).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _rosebud_chouteau_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0ffb28fa-debe-4d13-b94c-4a5a8202473a','version':1,
+  'outline':[[-106.6901465,46.266329],[-106.690044,46.2663731],[-106.6901237,46.2664617],[-106.6902262,46.2664176],[-106.6901465,46.266329]]},
+]
+footprints.use(FOOTPRINTS, name='Forsyth Water Pumping Station')
 from _big_horn_helpers import band,panels
 REF='90000087'; GERS='0ffb28fa-debe-4d13-b94c-4a5a8202473a'
 b=B(REF,wall=(0.58,0.30,0.22),roof=(0.30,0.28,0.26),trim=(0.82,0.78,0.70),accent=(0.45,0.22,0.16))

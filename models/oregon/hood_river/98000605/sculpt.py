@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'41f985af-689b-4f90-a81d-30a0a64cdfa1','version':2,
+  'outline':[[-121.5153721,45.7085053],[-121.5155786,45.7085058],[-121.5155791,45.7084182],[-121.5156451,45.7084183],[-121.5156455,45.708346],[-121.5155811,45.7083459],[-121.5155814,45.7083077],[-121.515369,45.7083072],[-121.5153539,45.7083071],[-121.5153537,45.7083403],[-121.514989,45.7083393],[-121.5149881,45.7084934],[-121.5151556,45.7084939],[-121.5151555,45.7085023],[-121.5152189,45.7085024],[-121.5152189,45.7084915],[-121.5152766,45.7084917],[-121.5153722,45.7084919],[-121.5153721,45.7085053]]},
+]
+footprints.use(FOOTPRINTS, name='Hood River County Library and Georgiana Smith Park')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

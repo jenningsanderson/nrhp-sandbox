@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6cb02763-7475-4b85-a462-bf733798d355','version':1,
+  'outline':[[-122.1407634,42.9096737],[-122.1408721,42.9095905],[-122.1407879,42.9095314],[-122.1406772,42.9096161],[-122.1406193,42.9095774],[-122.140526,42.9096522],[-122.140661,42.9097424],[-122.1406467,42.9097531],[-122.1407642,42.9098372],[-122.1411752,42.9101316],[-122.1412074,42.9101075],[-122.1412093,42.9101088],[-122.1412631,42.9100656],[-122.1414872,42.9100712],[-122.1414926,42.9099556],[-122.1411735,42.9099477],[-122.1409973,42.90983],[-122.1407634,42.9096737]]},
+]
+footprints.use(FOOTPRINTS, name='Crater Lake Lodge')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

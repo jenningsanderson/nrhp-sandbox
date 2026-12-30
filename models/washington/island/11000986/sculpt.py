@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d51cce97-cad6-477a-b128-4f74e9f77bf7','version':1,
+  'outline':[[-122.4808847,48.2238533],[-122.4808846,48.2242762],[-122.4810682,48.2242762],[-122.4810682,48.2238533],[-122.4808847,48.2238533]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '11000986'; GERS = 'd51cce97-cad6-477a-b128-4f74e9f77bf7'; NAME = 'Kristoferson Dairy'

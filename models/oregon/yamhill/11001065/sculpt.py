@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record
+from footprint_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'557f7f09-2c24-4293-be90-988466ef8163','version':2,
+  'outline':[[-123.1898791,45.2117172],[-123.1899548,45.2117168],[-123.1899534,45.2115222],[-123.1894273,45.2115243],[-123.1894279,45.2115857],[-123.1892895,45.2115865],[-123.1892915,45.2117734],[-123.1892337,45.2118264],[-123.1893133,45.2118695],[-123.1893391,45.2118803],[-123.1894315,45.2117951],[-123.1895172,45.2118403],[-123.1895622,45.2118039],[-123.1894785,45.211755],[-123.1894734,45.2117187],[-123.1897828,45.211714],[-123.189789,45.2117461],[-123.1898826,45.2117478],[-123.1898791,45.2117172]]},
+]
+footprints.use(FOOTPRINTS, name='Buchanan Cellers Mill')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="11001065"; AZ=28

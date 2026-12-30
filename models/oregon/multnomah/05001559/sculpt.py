@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 81e202c9-9ad2-456b-a93b-dca305781b30 (queue area 248 m2, height 11.3, floors 2, score 34.8). Front edge 0 (E, 5.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'81e202c9-9ad2-456b-a93b-dca305781b30','version':1,
+  'outline':[[-122.6233351,45.5251378],[-122.6233342,45.5251868],[-122.6233105,45.5251872],[-122.6232971,45.5252002],[-122.6232962,45.5252149],[-122.6233175,45.5252253],[-122.6233163,45.5252674],[-122.6234556,45.5252687],[-122.6234561,45.5253177],[-122.6235577,45.5253178],[-122.6235586,45.5252668],[-122.623482,45.5252663],[-122.6234841,45.525138],[-122.6234284,45.5251381],[-122.6234287,45.5251087],[-122.6233591,45.525108],[-122.6233588,45.5251384],[-122.6233351,45.5251378]]},
+]
+footprints.use(FOOTPRINTS, name='Ruby, Alfred C. and Nettie, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

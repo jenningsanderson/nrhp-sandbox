@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'291335b9-17ec-4fea-8225-f6d301782b05','version':1,
+  'outline':[[-122.3499763,47.6500944],[-122.349986,47.6502101],[-122.3499884,47.650229],[-122.3499946,47.6502475],[-122.3500043,47.6502653],[-122.3500174,47.6502821],[-122.3500337,47.6502975],[-122.3502218,47.6504322],[-122.3502875,47.6504792],[-122.3503201,47.6503829],[-122.3503296,47.6503573],[-122.3503522,47.6503568],[-122.3504172,47.6501646],[-122.3502595,47.6501395],[-122.3499763,47.6500944]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '92001587', '291335b9-17ec-4fea-8225-f6d301782b05', 'Fremont Building'

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 816410ac-18f7-4da9-af84-af412d613b32 (queue area 1016 m2, height 30.7, floors 9, score 50.0). Front edge 6 (W, 15.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'816410ac-18f7-4da9-af84-af412d613b32','version':1,
+  'outline':[[-122.6785307,45.5211082],[-122.6786022,45.5209781],[-122.6784414,45.5209348],[-122.6782165,45.5208741],[-122.6781299,45.5210318],[-122.6780712,45.5211387],[-122.6784569,45.5212427],[-122.6785307,45.5211082]]},
+]
+footprints.use(FOOTPRINTS, name='New Imperial Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='03001068'; AZ=270; EAVE=28.0; TOTAL=30.7; FRONT=6

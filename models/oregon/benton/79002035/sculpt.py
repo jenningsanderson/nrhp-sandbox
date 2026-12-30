@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'49568af9-4e75-4264-98de-4d0b1cb0bc68','version':1,
+  'outline':[[-123.2597927,44.5630714],[-123.2597226,44.5632089],[-123.2600899,44.5633039],[-123.2601599,44.5631663],[-123.2597927,44.5630714]]},
+]
+footprints.use(FOOTPRINTS, name='Benton County State Bank Building')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import *
 from _oregon_finish import finish

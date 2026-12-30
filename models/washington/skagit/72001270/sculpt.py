@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8524de9c-3fcc-436f-a5dc-22bfd2f6b1de','version':2,
+  'outline':[[-122.6091354,48.51631],[-122.6092294,48.516306],[-122.6092494,48.516236],[-122.6092214,48.5158528],[-122.6090864,48.5158566],[-122.6090941,48.5161572],[-122.6090974,48.5162427],[-122.6091354,48.51631]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '72001270'; GERS = '8524de9c-3fcc-436f-a5dc-22bfd2f6b1de'; NAME = 'W. T. PRESTON (snagboat)'
 ANCHOR = (-122.6091591, 48.5161373)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -87.22  # local u axis, degrees from east

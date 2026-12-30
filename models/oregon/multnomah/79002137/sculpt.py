@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b1917c69-5f30-4306-9448-c3b7f6c5c222','version':1,
+  'outline':[[-122.6971086,45.5121848],[-122.6971262,45.5121872],[-122.6971226,45.5121941],[-122.6971718,45.5122096],[-122.697159,45.5122304],[-122.6972082,45.5122445],[-122.6972351,45.5121865],[-122.6972155,45.5121828],[-122.6972243,45.512158],[-122.697236,45.5121592],[-122.6972998,45.5120486],[-122.6971856,45.5120138],[-122.6971891,45.5120042],[-122.6971067,45.5119839],[-122.6970762,45.5120501],[-122.6970899,45.5120539],[-122.697072,45.5120939],[-122.6970347,45.5120851],[-122.6970019,45.5121404],[-122.6969466,45.5121196],[-122.6969174,45.512168],[-122.6970079,45.512195],[-122.6970239,45.5121577],[-122.6970358,45.5121616],[-122.6970285,45.5121741],[-122.697105,45.5121917],[-122.6971086,45.5121848]]},
+]
+footprints.use(FOOTPRINTS, name='Nicholas-Lang House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import *

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'28b23d12-75d3-4029-88db-c733eba9ac20','version':1,
+  'outline':[[-122.6590059,45.4491497],[-122.6590061,45.4491555],[-122.6591751,45.4491387],[-122.6591748,45.4491308],[-122.6591887,45.4491296],[-122.6591802,45.4490886],[-122.6591663,45.4490899],[-122.6591628,45.4490713],[-122.6592571,45.4490617],[-122.6592434,45.4489954],[-122.659145,45.4490051],[-122.6591449,45.4490012],[-122.6590022,45.4490156],[-122.6589969,45.4489863],[-122.6589484,45.4489912],[-122.6589809,45.4491521],[-122.6590059,45.4491497]]},
+]
+footprints.use(FOOTPRINTS, name='Carey, Judge Charles Henry and Mary Bidwell, House')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="100008329";AZ=35

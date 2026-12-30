@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f8abac03-a7ef-4a9e-88a5-019a35717673','version':2,
+  'outline':[[-122.2485495,45.5329983],[-122.248689,45.5329969],[-122.2486972,45.532817],[-122.2486118,45.5328126],[-122.248611,45.5327851],[-122.2485131,45.5327898],[-122.2485188,45.5328229],[-122.2484853,45.5328218],[-122.2484874,45.5328518],[-122.2484597,45.5328522],[-122.2484536,45.5329155],[-122.2485055,45.5329163],[-122.2485044,45.5329917],[-122.2484514,45.5329933],[-122.2484536,45.5330637],[-122.2485514,45.5330598],[-122.2485495,45.5329983]]},
+]
+footprints.use(FOOTPRINTS, name='View Point Inn')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

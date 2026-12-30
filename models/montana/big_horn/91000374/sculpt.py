@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # longer than front, E sunroom projection; nearest 9adba5ae rejected).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _big_horn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0fdda678-7466-4b1a-85fa-10ea1d2ed626','version':4,
+  'outline':[[-107.6129352,45.7310485],[-107.612812,45.7310516],[-107.6128175,45.7311608],[-107.6128657,45.7311596],[-107.6128675,45.7311944],[-107.612941,45.7311926],[-107.6129392,45.7311578],[-107.6129713,45.731157],[-107.6129693,45.7311177],[-107.6129387,45.7311185],[-107.6129352,45.7310485]]},
+]
+footprints.use(FOOTPRINTS, name='Eder, Charles S., House')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, panels, shed_dormer, win
 REF='91000374'; GERS='0fdda678-7466-4b1a-85fa-10ea1d2ed626'

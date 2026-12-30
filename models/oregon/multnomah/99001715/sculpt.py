@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1a9f3921-f222-4d6f-bcfc-5216c099a6db','version':1,
+  'outline':[[-122.4305499,45.5004877],[-122.4305512,45.5005837],[-122.4305707,45.5005837],[-122.4305719,45.500619],[-122.4306305,45.5006191],[-122.4306309,45.5006328],[-122.4307811,45.5006326],[-122.4307808,45.5005658],[-122.4307945,45.5005659],[-122.4307962,45.5005019],[-122.4307747,45.5005019],[-122.4307745,45.5004376],[-122.4306282,45.5004375],[-122.4306286,45.50045],[-122.4305721,45.5004501],[-122.4305714,45.5004877],[-122.4305499,45.5004877]]},
+]
+footprints.use(FOOTPRINTS, name='Gresham Carnegie Library')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='99001715'; AZ=270

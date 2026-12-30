@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # nomination UTM, eb99ee1f CONTAINS exact 506 North Bozeman Avenue address point,
 # 135.9m2 square (L+porch+addition merged by OSM/ML). Not assumptive on identity.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca','version':2,
+  'outline':[[-111.0340392,45.6841807],[-111.0340335,45.6842863],[-111.0341822,45.6842901],[-111.0341878,45.6841847],[-111.0340392,45.6841807]]},
+]
+footprints.use(FOOTPRINTS, name='Johnson House')
 from _big_horn_helpers import band,panels,gable_dormer
 REF='87002321'; GERS='eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca'
 b=B(REF,wall=(0.58,0.34,0.26),roof=(0.24,0.28,0.36),trim=(0.88,0.84,0.76),accent=(0.72,0.60,0.46))

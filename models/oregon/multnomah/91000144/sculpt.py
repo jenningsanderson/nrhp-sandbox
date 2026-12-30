@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Jacobethan brick, ~62x100ft stated (footprint 604m2 incl side/rear additions), steep parapeted gables cast-stone coping, symmetrical east front twin end gables + central parapeted dormers, 8/8 sash, 5 tall diagonal brick chimneys, flat-roof side wings; photos east/south/north/entry
 # Footprint-rooted on Overture GERS 607531cd-0627-47f1-9a25-eb9772d1973f (queue area 604 m2, height 8.9, floors 2, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'607531cd-0627-47f1-9a25-eb9772d1973f','version':1,
+  'outline':[[-122.6908737,45.5288756],[-122.6911349,45.5288689],[-122.6911345,45.528862],[-122.6911254,45.5286867],[-122.6911862,45.5286852],[-122.6911816,45.5285959],[-122.6909471,45.5286019],[-122.6909499,45.5286557],[-122.690922,45.5286565],[-122.6908685,45.5286578],[-122.6908714,45.5287134],[-122.6908924,45.5287128],[-122.6908956,45.5287758],[-122.6908686,45.5287765],[-122.6908737,45.5288756]]},
+]
+footprints.use(FOOTPRINTS, name='Ayer, W. B., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS f00b5a28-bdc5-4b8c-adc1-9a442ff058cf (queue area 855 m2, height None, floors 2, score 55.0). Front edge 8 (156deg, 7.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f00b5a28-bdc5-4b8c-adc1-9a442ff058cf','version':3,
+  'outline':[[-123.8319792,46.1886942],[-123.832269,46.1886984],[-123.8324733,46.1887008],[-123.8325361,46.1887015],[-123.8325373,46.1886496],[-123.8324679,46.1886488],[-123.8324672,46.1885806],[-123.8322731,46.1885765],[-123.8322714,46.1885558],[-123.8321757,46.1885545],[-123.8321789,46.1886152],[-123.8321141,46.1886143],[-123.8321135,46.1886373],[-123.8319808,46.1886356],[-123.8319792,46.1886942]]},
+]
+footprints.use(FOOTPRINTS, name='US Post Office and Custom House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

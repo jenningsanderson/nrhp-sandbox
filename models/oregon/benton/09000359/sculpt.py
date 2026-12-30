@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'855733ac-9fa8-4fa4-9d49-ae25fe7664a2','version':2,
+  'outline':[[-123.2759793,44.4551638],[-123.2759785,44.4551728],[-123.2760564,44.455176],[-123.2760571,44.4551672],[-123.2760935,44.4551687],[-123.276097,44.455126],[-123.2761353,44.4551276],[-123.2761401,44.455068],[-123.2760889,44.4550659],[-123.2760897,44.4550566],[-123.2759862,44.4550523],[-123.2759856,44.4550599],[-123.2759372,44.4550579],[-123.275938,44.4550481],[-123.2758149,44.455043],[-123.2758057,44.4551561],[-123.2758239,44.4551568],[-123.2758234,44.4551638],[-123.2758975,44.4551669],[-123.275898,44.4551605],[-123.2759793,44.4551638]]},
+]
+footprints.use(FOOTPRINTS, name='Willamette Community and Grange Hall')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='09000359'; AZ=117

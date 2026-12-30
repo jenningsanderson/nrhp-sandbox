@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS e8294d35-dbf1-41ea-bec6-1a9176dd9c32 (queue area 175 m2, height None, floors None, score 40.0). Front edge 3 (88deg, 10.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e8294d35-dbf1-41ea-bec6-1a9176dd9c32','version':1,
+  'outline':[[-123.1284169,45.0127865],[-123.1286284,45.0127812],[-123.1286237,45.012687],[-123.1284122,45.0126923],[-123.1284169,45.0127865]]},
+]
+footprints.use(FOOTPRINTS, name='Spring Valley Presbyterian Church')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

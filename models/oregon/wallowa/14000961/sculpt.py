@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'faed6184-623f-422d-95b9-18e2cc5929ba','version':3,
+  'outline':[[-117.4323185,45.4881681],[-117.4323198,45.4882948],[-117.4325746,45.4882935],[-117.432575,45.4883323],[-117.4326206,45.4883321],[-117.4326204,45.4883121],[-117.4327491,45.4883114],[-117.4327483,45.4882362],[-117.4326142,45.4882369],[-117.4326144,45.4882531],[-117.4325581,45.4882534],[-117.4325572,45.4881669],[-117.4323185,45.4881681]]},
+]
+footprints.use(FOOTPRINTS, name='Lostine Pharmacy')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9215aa8c-1e76-49f1-a30a-5dc320de43da','version':4,
+  'outline':[[-117.9725732,46.3184048],[-117.9724639,46.3182636],[-117.9723679,46.3182991],[-117.9724772,46.3184403],[-117.9725732,46.3184048]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '86001519'; GERS = '9215aa8c-1e76-49f1-a30a-5dc320de43da'; NAME = 'Dexter House No. 1'
 ANCHOR = (-117.9724705, 46.318352)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -61.71  # local u axis, degrees from east

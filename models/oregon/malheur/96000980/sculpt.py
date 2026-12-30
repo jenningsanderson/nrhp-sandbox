@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cf4b3fca-150f-4278-839a-3674f11de340','version':2,
+  'outline':[[-116.9938098,43.8763331],[-116.9940131,43.8763334],[-116.9940134,43.8762518],[-116.9938101,43.8762514],[-116.9938098,43.8763331]]},
+]
+footprints.use(FOOTPRINTS, name='Green Lantern Saloon')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import *

@@ -20,6 +20,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'58e92662-6380-4c26-a3e4-d6da41c49941','version':2,
+  'outline':[[-111.1045983,45.5981305],[-111.1047713,45.5981279],[-111.1047684,45.5980316],[-111.1045953,45.5980343],[-111.1045983,45.5981305]]},
+]
+footprints.use(FOOTPRINTS, name='Anderson School')
 from _batch2_finish import finish, panels, gable_prism, hip_roof_bbox
 
 b = B("81000354", wall=(0.40, 0.26, 0.20), roof=(0.36, 0.34, 0.33),

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e852bdf1-eca1-40c3-bf4f-f071565afc99','version':3,
+  'outline':[[-123.1143398,44.0486884],[-123.1143398,44.0487054],[-123.1144168,44.0487054],[-123.1144168,44.0486995],[-123.1144398,44.0486995],[-123.1144397,44.0486418],[-123.1144471,44.0486417],[-123.114447,44.0485823],[-123.1143891,44.0485824],[-123.1143891,44.048572],[-123.1143304,44.0485721],[-123.1143304,44.0485811],[-123.114261,44.0485813],[-123.1142612,44.0486282],[-123.1142843,44.0486281],[-123.1142844,44.048667],[-123.1142722,44.048673],[-123.1142945,44.0486964],[-123.1143105,44.0486884],[-123.1143398,44.0486884]]},
+]
+footprints.use(FOOTPRINTS, name='Chambers, Frank L. and Ida H., House')
 from _oregon_helpers import T
 from _oregon_tranche1_helpers import cone,prism
 from _oregon_finish import finish

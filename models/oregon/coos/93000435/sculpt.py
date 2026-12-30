@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Colonial Revival stucco composition hip roof deep overhangs, 2 east hip dormers + west shed dormer, central east entrance porch balustrade quartet Tuscan columns, 6/2 double-hung larger main windows, stucco basement; photos east front, porch, north/south, dormers
 # Footprint-rooted on Overture GERS 2711258e-7a9a-48c2-b2a7-3e586b6b8595 (queue area 283 m2, height 6.101978302001953, floors None, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2711258e-7a9a-48c2-b2a7-3e586b6b8595','version':2,
+  'outline':[[-124.2178218,43.3589305],[-124.2180029,43.3589326],[-124.2180067,43.3587589],[-124.2178256,43.3587568],[-124.2178218,43.3589305]]},
+]
+footprints.use(FOOTPRINTS, name='Nerdrum, Hjalte, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

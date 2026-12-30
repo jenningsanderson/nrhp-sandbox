@@ -27,6 +27,12 @@ import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a27149ca-c0c8-434b-8cb3-e41d9ef192ec','version':1,
+  'outline':[[-113.3662111,48.4882585],[-113.3660842,48.4882052],[-113.3660395,48.4882575],[-113.3661665,48.4883108],[-113.3662111,48.4882585]]},
+]
+footprints.use(FOOTPRINTS, name="Two Medicine Campground Camptender's Cabin")
 REF="95001580"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.36,0.25,0.16), roof=(0.33,0.29,0.25), trim=(0.92,0.90,0.84), accent=(0.28,0.19,0.12))
 EAVE,RIDGE=2.9,5.9  # independent review: photo front-gable pitch steeper than render2

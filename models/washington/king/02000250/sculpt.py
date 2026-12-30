@@ -20,6 +20,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys; from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fc545f72-59a5-42db-b821-fd45bc2916ca','version':4,
+  'outline':[[-121.9489541,47.7513471],[-121.9490831,47.7513098],[-121.9490462,47.7512519],[-121.9489171,47.7512892],[-121.9489541,47.7513471]]},
+]
+footprints.use(FOOTPRINTS)
 REF="02000250"; GERS="fc545f72-59a5-42db-b821-fd45bc2916ca"
 f=Frame(GERS,67)
 # enclosed shed wings

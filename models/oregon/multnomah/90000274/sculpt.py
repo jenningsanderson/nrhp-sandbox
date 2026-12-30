@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Dutch Gambrel Colonial Revival weatherboard daylight basement, gambrel roof shed dormers pedimented wall dormers, segmental-arch front entry sidelights, large covered porch, south enclosed porch lattice, sleeping porches, cornice-head double-hung windows; historic photos hilltop SE elevation, rear porch (exterior distant - form from text+photo)
 # Footprint-rooted on Overture GERS ebebcc84-c0e0-4f09-85ce-706a7b545dc7 (queue area 203 m2, height 8.3, floors 2, score 77.4); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ebebcc84-c0e0-4f09-85ce-706a7b545dc7','version':1,
+  'outline':[[-122.7097572,45.5324259],[-122.7096864,45.5325389],[-122.7098485,45.5325886],[-122.7098839,45.5325321],[-122.7099078,45.5325385],[-122.7099419,45.5324821],[-122.7097572,45.5324259]]},
+]
+footprints.use(FOOTPRINTS, name='Lewis, William H., Model House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

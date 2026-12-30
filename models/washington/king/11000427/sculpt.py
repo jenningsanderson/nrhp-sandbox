@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2d98ab54-1a65-41ad-b9d4-12b8a578211e','version':1,
+  'outline':[[-122.3343616,47.599124],[-122.3348746,47.5991245],[-122.3348746,47.5989663],[-122.3348746,47.5989169],[-122.3348106,47.5989168],[-122.3343616,47.5989163],[-122.3343616,47.599124]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '11000427', '2d98ab54-1a65-41ad-b9d4-12b8a578211e', 'Queen Anne Post Office and Regional Headquarters'

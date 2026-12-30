@@ -24,6 +24,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'679a993b-4bf2-4c19-95c1-34c4e0b9a52b','version':1,
+  'outline':[[-114.1359226,48.8221649],[-114.1359181,48.8220936],[-114.1357525,48.8220981],[-114.135757,48.8221694],[-114.1359226,48.8221649]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "86000361", "679a993b-4bf2-4c19-95c1-34c4e0b9a52b"
 # footprint long axis direction approx (12.46,-7.38) normalized, porch to NE = -u end?
 # pts (-6.23,3.69)..(6.23,-3.69): NE end is (-6,3.7) side. u toward NE:

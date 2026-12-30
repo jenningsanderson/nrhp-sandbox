@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 93f0c0d1-034e-496c-ae5b-fe57e7993182 (queue area 66 m2, height None, floors None, score 34.1). Front edge 0 (360deg, 10.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'93f0c0d1-034e-496c-ae5b-fe57e7993182','version':2,
+  'outline':[[-119.1945944,45.7429712],[-119.1947243,45.7429705],[-119.1947236,45.7429121],[-119.1945937,45.7429129],[-119.1945944,45.7429712]]},
+]
+footprints.use(FOOTPRINTS, name='Echo Methodist Church')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

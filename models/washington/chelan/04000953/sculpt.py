@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'93b233f3-8d4b-46a5-b0a7-8d693ad6c995','version':2,
+  'outline':[[-120.312431,47.4213325],[-120.3124437,47.4213278],[-120.3123645,47.4212295],[-120.3120638,47.4213404],[-120.3121746,47.421478],[-120.3124627,47.4213717],[-120.312431,47.4213325]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '04000953'; GERS = '93b233f3-8d4b-46a5-b0a7-8d693ad6c995'; NAME = 'Wenatchee Fire Station #1'
 ANCHOR = (-120.3123234, 47.4213467)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 28.43  # local u axis, degrees from east

@@ -33,6 +33,12 @@ import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, ROOT, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4eca5637-8133-46dd-9259-db183c9e2db5','version':2,
+  'outline':[[-106.6760449,46.2675085],[-106.6762133,46.2677025],[-106.6762759,46.2676765],[-106.6762997,46.2677039],[-106.6763863,46.267668],[-106.6763619,46.2676398],[-106.6764236,46.2676143],[-106.6762558,46.267421],[-106.6760449,46.2675085]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "90000089", "4eca5637-8133-46dd-9259-db183c9e2db5"
 EAVE, TOTAL = 8.55, 12.3
 NOTE = ("Manual model from nomination Section 7 + photos pp.1,3; yellow-brick "

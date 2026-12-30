@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'295179c5-f571-4b44-96bc-889dd258596e','version':1,
+  'outline':[[-122.7045673,45.5366141],[-122.7043776,45.536617],[-122.7043818,45.5367496],[-122.7047762,45.5367434],[-122.7047584,45.5361823],[-122.7041671,45.5361915],[-122.7041716,45.5363319],[-122.7045452,45.5363261],[-122.7045467,45.5363733],[-122.7041792,45.5363791],[-122.704181,45.5364458],[-122.7041464,45.5364466],[-122.7041457,45.5363822],[-122.7040643,45.5363833],[-122.704061,45.5364738],[-122.7043773,45.5364699],[-122.7043802,45.5365652],[-122.7045657,45.5365623],[-122.7045673,45.5366141]]},
+]
+footprints.use(FOOTPRINTS, name='Fairmount Hotel')
 REF="00000448"; AZ=300  # indep: west main elevation as photo (was courtyard view)
 # Evidence: Fairmount Hotel, 2-story wood frame vernacular Colonial Revival,
 # E-shaped footprint (primary N-S wing + 3 east wings, 2 courtyards), flat

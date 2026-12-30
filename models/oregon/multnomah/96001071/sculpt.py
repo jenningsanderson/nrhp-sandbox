@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'be1284ea-a77f-493c-941c-78f5b917f820','version':1,
+  'outline':[[-122.68819,45.5361569],[-122.6885872,45.5362172],[-122.6885749,45.5357707],[-122.6880614,45.5357876],[-122.6880694,45.5361164],[-122.6881898,45.5361164],[-122.68819,45.5361569]]},
+]
+footprints.use(FOOTPRINTS, name='Spokane, Portland and Seattle Railroad Warehouse')
 from _oregon_helpers import T,panels,band
 from _oregon_finish import finish
 b=B('96001071',wall=(0.52,0.32,0.25),roof=(0.4,0.37,0.34),trim=(0.8,0.74,0.65),accent=(0.45,0.28,0.22))

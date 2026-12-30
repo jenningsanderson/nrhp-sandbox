@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 60m2 9.1x6.5m vs butterfly-plan house+garages; fragment (garage portion) only, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d188dd2b-9433-4aed-905e-8243e66890ab','version':1,
+  'outline':[[-122.7230166,45.40337],[-122.7230169,45.4033111],[-122.7229002,45.4033108],[-122.7228999,45.4033698],[-122.7230166,45.40337]]},
+]
+footprints.use(FOOTPRINTS, name='Bates, John M. and Elizabeth, House No. 2')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

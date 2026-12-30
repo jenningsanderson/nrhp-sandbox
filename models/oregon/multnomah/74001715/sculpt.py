@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'de187af9-f220-4027-8aef-2d40211ebac3','version':3,
+  'outline':[[-122.7277811,45.5153148],[-122.7278569,45.5153234],[-122.7278626,45.5153108],[-122.7281082,45.5153474],[-122.72815,45.5152058],[-122.7282761,45.5152218],[-122.7282894,45.515154],[-122.728075,45.5151254],[-122.7280845,45.5150856],[-122.7278351,45.5150557],[-122.7278219,45.5151008],[-122.7277412,45.5150915],[-122.7277223,45.5151713],[-122.7277555,45.5151753],[-122.7277223,45.5152896],[-122.7277858,45.5152962],[-122.7277811,45.5153148]]},
+]
+footprints.use(FOOTPRINTS, name='Watzek, Aubrey R., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF = "74001715"; AZ = 225  # indep: into courtyard/pool (was 140)

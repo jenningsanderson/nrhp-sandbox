@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8236f020-25bd-42bf-a612-0b0f33a43a87','version':2,
+  'outline':[[-117.8495052,44.7773891],[-117.8495077,44.777684],[-117.8487904,44.777687],[-117.848792,44.7778907],[-117.8491184,44.7778894],[-117.8491176,44.7778032],[-117.8491893,44.7778029],[-117.8491897,44.777854],[-117.8493199,44.7778535],[-117.8493194,44.7777999],[-117.8493844,44.7777996],[-117.8493851,44.7778848],[-117.8496762,44.7778835],[-117.8496755,44.7778012],[-117.8497555,44.7778008],[-117.8497521,44.7773881],[-117.8495052,44.7773891]]},
+]
+footprints.use(FOOTPRINTS, name='Churchill School')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

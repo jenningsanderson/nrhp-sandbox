@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'29d4d7b2-1328-4e42-bdab-b23df53a2846','version':2,
+  'outline':[[-119.071679,46.2282939],[-119.0719681,46.2282952],[-119.0719702,46.2280923],[-119.071681,46.2280909],[-119.071679,46.2282939]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100008226'; GERS = '29d4d7b2-1328-4e42-bdab-b23df53a2846'; NAME = 'Morningstar Baptist Church'

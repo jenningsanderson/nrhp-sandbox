@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'175f2eb6-9942-411d-869a-3111d90be7b4','version':1,
+  'outline':[[-122.6752288,45.5191689],[-122.675158,45.5192979],[-122.6755237,45.5193963],[-122.6755944,45.5192673],[-122.6752288,45.5191689]]},
+]
+footprints.use(FOOTPRINTS, name='Hamilton Building')
 from _oregon_helpers import T, panels, band
 from _oregon_finish import finish
 

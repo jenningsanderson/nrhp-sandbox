@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cedbe401-768a-47f6-a2be-de69fcd210e2','version':2,
+  'outline':[[-122.6848889,45.5224538],[-122.6849077,45.5224587],[-122.6848392,45.5225876],[-122.6848204,45.5225827],[-122.6847934,45.5226336],[-122.6851656,45.5227306],[-122.6853033,45.5224711],[-122.6849312,45.5223741],[-122.6848889,45.5224538]]},
+]
+footprints.use(FOOTPRINTS, name='Franklin Hotel')
 from _oregon_helpers import finish,panels,band,T
 REF="85003474"; AZ=290
 # Text: 4-story (5 rear) dark red rusticated brick, Chicago Commercial, sheet-metal

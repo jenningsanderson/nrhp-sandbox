@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c3529d9a-f3af-4c36-b312-8d49f914c155','version':1,
+  'outline':[[-120.8467289,44.302821],[-120.8469729,44.3028204],[-120.8469719,44.3027307],[-120.8467289,44.3027312],[-120.8467289,44.302821]]},
+]
+footprints.use(FOOTPRINTS, name='Crook County Bank Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

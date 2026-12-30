@@ -21,6 +21,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f6576a7b-257d-48bd-be4e-52b044282e6a','version':2,
+  'outline':[[-109.4293117,47.0637342],[-109.4292234,47.063669],[-109.4290305,47.0637901],[-109.4291188,47.0638553],[-109.4293117,47.0637342]]},
+]
+footprints.use(FOOTPRINTS, name='Culver Studio')
 from _batch2_finish import finish, panels
 
 def openings(b, edge_idx, count, h0, h1, w=0.9, arch=False, door_at=None):

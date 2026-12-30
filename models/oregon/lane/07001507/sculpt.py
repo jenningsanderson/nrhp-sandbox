@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st Classical Revival side-gable irregular plan rear additions, north full-width porch square posts shallow hip, lap siding wide entablature; historic photos front/side.
 # Footprint-rooted on Overture GERS 435d1c91-6375-43a5-8c61-ee1440c9482b (queue area 160 m2, height 6.040712356567383, floors None, score 78.6).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'435d1c91-6375-43a5-8c61-ee1440c9482b','version':2,
+  'outline':[[-123.09025,44.046498],[-123.090253,44.04634],[-123.090186,44.04634],[-123.090185,44.046366],[-123.090129,44.046365],[-123.090127,44.046496],[-123.09025,44.046498]]},
+]
+footprints.use(FOOTPRINTS, name='Christian, Daniel and Catherine, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

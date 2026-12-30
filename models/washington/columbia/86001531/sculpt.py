@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'198fdd5e-af59-43c4-8074-eb70d11acecd','version':3,
+  'outline':[[-117.9766137,46.3207923],[-117.9766519,46.3208337],[-117.9767244,46.3208018],[-117.976648,46.3207191],[-117.9767061,46.3206936],[-117.9766718,46.3206564],[-117.9766289,46.3206753],[-117.9765649,46.3206061],[-117.9765105,46.32063],[-117.9765376,46.3206595],[-117.9764864,46.320682],[-117.9765226,46.3207212],[-117.9765444,46.3207116],[-117.9765699,46.3207393],[-117.9765317,46.3207561],[-117.9765236,46.3207473],[-117.9764283,46.3207893],[-117.976501,46.3208681],[-117.9766047,46.3208224],[-117.9765875,46.3208038],[-117.9766137,46.3207923]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '86001531'; GERS = '198fdd5e-af59-43c4-8074-eb70d11acecd'; NAME = 'Pietrzycki, Dr. Marcel, House'
 ANCHOR = (-117.9765779, 46.3207354)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -57.29  # local u axis, degrees from east

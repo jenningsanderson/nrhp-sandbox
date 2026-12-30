@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS d3efee86-9ff9-4531-8d23-398c84729f33 (queue area 3331 m2, height 12.8, floors None, score 41.5). Front edge 7 (E, 15.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d3efee86-9ff9-4531-8d23-398c84729f33','version':2,
+  'outline':[[-122.6626137,45.5136],[-122.6627058,45.5136001],[-122.662707,45.5130577],[-122.6626284,45.5130576],[-122.6621094,45.513057],[-122.6619992,45.5130569],[-122.661999,45.5131391],[-122.6619988,45.5132575],[-122.6619985,45.5133928],[-122.6619982,45.5134962],[-122.661998,45.5135993],[-122.6620571,45.5135993],[-122.6623428,45.5135997],[-122.6626137,45.5136]]},
+]
+footprints.use(FOOTPRINTS, name='Italian Gardeners and Ranchers Association Market Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

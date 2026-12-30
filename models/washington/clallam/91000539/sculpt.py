@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a8fd4cbd-9b43-472b-ad0d-71651a1389a9','version':2,
+  'outline':[[-124.3020276,48.2629978],[-124.3019483,48.2629992],[-124.3019525,48.2631052],[-124.3020275,48.2631039],[-124.3020291,48.263145],[-124.3021872,48.2631423],[-124.3021853,48.2630933],[-124.3022416,48.2630923],[-124.3022364,48.2629567],[-124.3020261,48.2629604],[-124.3020276,48.2629978]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '91000539'; GERS = 'a8fd4cbd-9b43-472b-ad0d-71651a1389a9'; NAME = 'Sekiu School'
 ANCHOR = (-124.3020862, 48.2630596)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 1.51  # local u axis, degrees from east

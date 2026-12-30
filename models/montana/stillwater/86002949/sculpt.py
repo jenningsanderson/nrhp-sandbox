@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 86002949 Sandstone+Cobblestone Schools MANUAL Cobblestone main. Text+photos: Cobblestone 70x79ft 1st on 5ft raised cobble base+concrete band, central pavilion full height HIGH SCHOOL relief, paired doors, 5 1/1 +5 foundation fixed each side, end pavilions, brick diamonds, low gable (1975, orig flat), SE shed. Sandstone School (1910 hip, demolished 2025 per reports) not modeled. Match 483bca08 contains Cobblestone place 142 S Woodard; queue point 700m S erroneous; footprint merges complex, labelled.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'483bca08-7baa-41f4-994f-41ce8e4ff1ed','version':2,
+  'outline':[[-109.44565,45.516742],[-109.445797,45.516575],[-109.445515,45.516453],[-109.445355,45.516635],[-109.44567,45.516771],[-109.445683,45.516756],[-109.44565,45.516742]]},
+]
+footprints.use(FOOTPRINTS, name='Sandstone and Cobblestone Schools')
 from _big_horn_helpers import band,panels
 REF='86002949';GERS='483bca08-7baa-41f4-994f-41ce8e4ff1ed'
 b=B(REF,wall=(0.66,0.58,0.48),roof=(0.34,0.32,0.30),trim=(0.84,0.80,0.72),accent=(0.58,0.36,0.28))

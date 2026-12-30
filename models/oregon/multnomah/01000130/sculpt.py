@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7adde8a5-a976-4d23-95e3-b345efe2e741','version':1,
+  'outline':[[-122.6604301,45.5377358],[-122.6605211,45.5377358],[-122.6605211,45.5376997],[-122.6605422,45.5376997],[-122.6605421,45.5376105],[-122.6605026,45.5376105],[-122.6605026,45.5375783],[-122.6604399,45.5375784],[-122.6604399,45.5375956],[-122.6604301,45.5375956],[-122.6604301,45.5377358]]},
+]
+footprints.use(FOOTPRINTS, name='Ambruster, Frederick, Cottage')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import *
 from _oregon_finish import finish

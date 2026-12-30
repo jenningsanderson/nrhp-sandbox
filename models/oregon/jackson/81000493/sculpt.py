@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2c4f2dd9-68f3-4438-a988-3895bb70d311','version':4,
+  'outline':[[-122.8768668,42.3236448],[-122.8769393,42.3236064],[-122.8768462,42.3235104],[-122.8769401,42.3234606],[-122.8769264,42.3234466],[-122.8768194,42.3233362],[-122.876558,42.3234747],[-122.8766713,42.3235916],[-122.8766111,42.3236235],[-122.8767116,42.3237271],[-122.8767807,42.3236904],[-122.8768022,42.3237126],[-122.8768883,42.323667],[-122.8768668,42.3236448]]},
+]
+footprints.use(FOOTPRINTS, name='Medford Carnegie Library')
 from _oregon_helpers import T, panels, band
 import _oregon_tranche1_helpers as th
 from _oregon_finish import finish

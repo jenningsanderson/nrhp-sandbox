@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'78a4ae85-f02a-45d9-aa5e-7fc010299773','version':2,
+  'outline':[[-119.1087952,47.6863939],[-119.1090284,47.6863935],[-119.1090276,47.6861908],[-119.1092777,47.6861904],[-119.1092771,47.686028],[-119.1090163,47.6860284],[-119.1090156,47.685834],[-119.1087931,47.6858343],[-119.1087952,47.6863939]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '09001217'; GERS = '78a4ae85-f02a-45d9-aa5e-7fc010299773'; NAME = 'Hartline School'

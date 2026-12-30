@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'68d5a1d4-84b2-4066-83c7-e737251ffef8','version':1,
+  'outline':[[-117.182923,46.731414],[-117.1830707,46.731255],[-117.1828589,46.7311623],[-117.1824866,46.7309997],[-117.1823512,46.7311453],[-117.1826304,46.7312671],[-117.1826181,46.7312806],[-117.182923,46.731414]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='100012802'; NAME='Interstate Telephone Co. - Pullman'; GERS='68d5a1d4-84b2-4066-83c7-e737251ffef8'
 ANCHOR=(-117.1827056,46.7312177)  # footprint vertex-mean, never NRHP locator

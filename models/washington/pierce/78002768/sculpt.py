@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'363de942-6b8c-4388-bda0-d6e65b09f4d1','version':1,
+  'outline':[[-122.4376207,47.2379119],[-122.437623,47.2386083],[-122.4380153,47.2385782],[-122.4380246,47.2379537],[-122.4382661,47.2373826],[-122.4378729,47.2373041],[-122.4376985,47.2377245],[-122.4376207,47.2379119]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '78002768'; GERS = '363de942-6b8c-4388-bda0-d6e65b09f4d1'; NAME = 'Pacific Brewing and Malting Company'

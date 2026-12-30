@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Sharp ensemble 3 houses (Queen Anne cottage/Craftsman bungalow/Foursquare); matched footprint is one house, modelled Foursquare form hip+dormer+porch from photos.
 # Footprint-rooted on Overture GERS cd37c19a-2305-4be1-86fc-65bd9db21d06 (queue area 127 m2, height 5.458380222320557, floors None, score 78.7).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cd37c19a-2305-4be1-86fc-65bd9db21d06','version':2,
+  'outline':[[-121.1818742,45.5990891],[-121.1820373,45.5991628],[-121.1820956,45.5990996],[-121.1819325,45.5990259],[-121.1818742,45.5990891]]},
+]
+footprints.use(FOOTPRINTS, name='Sharp, Edward F., Residential Ensemble')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

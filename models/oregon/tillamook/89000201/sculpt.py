@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e2b21f4a-b431-4852-bbb6-90aafb873712','version':1,
+  'outline':[[-123.8039593,45.4217417],[-123.8065857,45.4195066],[-123.8056759,45.4189644],[-123.802998,45.4212176],[-123.8034709,45.4214807],[-123.8039593,45.4217417]]},
+]
+footprints.use(FOOTPRINTS, name='US Naval Air Station Dirigible Hangar B')
 from _oregon_tranche1_helpers import *
 from _oregon_helpers import T
 from _oregon_finish import finish

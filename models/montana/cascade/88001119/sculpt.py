@@ -24,6 +24,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9aba6d45-14a3-4c3a-9722-44220da5f294','version':2,
+  'outline':[[-111.3085732,47.507118],[-111.3085861,47.5071276],[-111.3083039,47.5073],[-111.3083965,47.5073692],[-111.3086787,47.5071968],[-111.3089919,47.5070054],[-111.3088864,47.5069267],[-111.3088458,47.5068963],[-111.3087951,47.5069273],[-111.3088357,47.5069577],[-111.3085732,47.507118]]},
+]
+footprints.use(FOOTPRINTS, name='Chicago, Milwaukee and St. Paul Passenger Depot')
 from _batch2_finish import finish, panels, gable_prism, hip_roof_bbox
 
 b = B("88001119", wall=(0.43, 0.25, 0.19), roof=(0.56, 0.33, 0.23),

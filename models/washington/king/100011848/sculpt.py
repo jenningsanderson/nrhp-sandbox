@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'84e32616-47ac-4b07-9c06-bb0b00ceb999','version':1,
+  'outline':[[-122.2983884,47.6182221],[-122.2983874,47.6181883],[-122.2982242,47.6181906],[-122.2982244,47.6181973],[-122.2982125,47.6181975],[-122.2982147,47.6182668],[-122.2982297,47.6182666],[-122.2982299,47.6182731],[-122.298387,47.6182709],[-122.2983869,47.6182686],[-122.2984091,47.6182683],[-122.2984077,47.6182218],[-122.2983884,47.6182221]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '100011848', '84e32616-47ac-4b07-9c06-bb0b00ceb999', 'Washington, James W. Jr. & Janie, Home & Studio'

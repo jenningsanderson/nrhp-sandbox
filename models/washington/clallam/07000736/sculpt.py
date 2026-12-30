@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4ea0e0b2-17ed-4b95-8363-de75cd646114','version':1,
+  'outline':[[-123.5098082,47.8740862],[-123.5098726,47.8740871],[-123.5098712,47.8740439],[-123.5098055,47.8740448],[-123.5098082,47.8740862]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '07000736'; GERS = '4ea0e0b2-17ed-4b95-8363-de75cd646114'; NAME = 'Dodger Point Fire Lookout'
 ANCHOR = (-123.5098394, 47.8740655)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 1.17  # local u axis, degrees from east

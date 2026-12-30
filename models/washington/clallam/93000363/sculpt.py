@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b6366024-d2c0-4b8a-a42d-7fa34b5cb3f3','version':2,
+  'outline':[[-123.2503444,48.1021152],[-123.2501692,48.1020432],[-123.2500447,48.1021784],[-123.2501304,48.1022135],[-123.2501663,48.1021746],[-123.2502558,48.1022113],[-123.2503444,48.1021152]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '93000363'; GERS = 'b6366024-d2c0-4b8a-a42d-7fa34b5cb3f3'; NAME = 'Aircraft Warning Service Observation Tower'
 ANCHOR = (-123.2501851, 48.102156)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 58.21  # local u axis, degrees from east

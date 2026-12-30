@@ -5,6 +5,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import polygon_walls, polygon_cap, rect_pts, onion_dome, ModelSpec, cli_main
+import footprints
+FOOTPRINTS=[
+ {'gersId':'291c1ad8-7d09-45c3-938e-b463e33a389c','version':2,
+  'outline':[[-112.6833345,46.9554931],[-112.6835436,46.9554967],[-112.6835436,46.955396],[-112.6836053,46.9553466],[-112.6836053,46.9552734],[-112.6835275,46.9552239],[-112.6834363,46.9552203],[-112.6833451,46.9552606],[-112.6833345,46.9554931]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from manual_lib import Builder, P
 # Footprint cache lives in sibling repo (restructured .cache-nrhp-match has no

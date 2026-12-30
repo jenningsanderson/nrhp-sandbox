@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS fd83ceb7-4c92-49e8-8112-b56645df890d (queue area 1778 m2, height 5.5317158699035645, floors None, score 34.1). Front edge 7 (24.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fd83ceb7-4c92-49e8-8112-b56645df890d','version':2,
+  'outline':[[-123.1869651,44.8499846],[-123.1872451,44.8499846],[-123.1872461,44.8499564],[-123.1872811,44.8499554],[-123.1872811,44.8498617],[-123.1873201,44.8498596],[-123.1873201,44.8497669],[-123.1873551,44.8497669],[-123.1873561,44.8495419],[-123.1873211,44.8495409],[-123.1873201,44.8494388],[-123.1871231,44.8494409],[-123.1871181,44.8494586],[-123.1870361,44.8494586],[-123.1870351,44.8494742],[-123.1870041,44.8494752],[-123.1869981,44.8495523],[-123.1869631,44.8495523],[-123.1869631,44.8496502],[-123.1869361,44.8496502],[-123.1869391,44.8498252],[-123.1868911,44.8498252],[-123.1868911,44.8498981],[-123.1869101,44.8498992],[-123.1869111,44.8499606],[-123.1869651,44.8499617],[-123.1869651,44.8499846]]},
+]
+footprints.use(FOOTPRINTS, name='Cooper, James S. and Jennie M., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

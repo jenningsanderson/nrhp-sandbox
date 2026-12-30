@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e8567578-a6bd-45b4-adf2-5546fab3c008','version':2,
+  'outline':[[-123.0971964,44.0513242],[-123.0971948,44.0510309],[-123.0969964,44.0510315],[-123.0969981,44.0513247],[-123.0971964,44.0513242]]},
+]
+footprints.use(FOOTPRINTS, name='Woodmen of the World Hall')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='96000618'; AZ=180

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'93a908c4-0d63-428c-9997-3296f50a538f','version':1,
+  'outline':[[-117.3649645,46.8807359],[-117.3649618,46.8808137],[-117.3652249,46.8808178],[-117.3652315,46.8806255],[-117.3652707,46.8806261],[-117.3652732,46.8805528],[-117.3649066,46.8805469],[-117.3649001,46.8807348],[-117.3649645,46.8807359]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='100006803'; NAME='Whitman County Library'; GERS='93a908c4-0d63-428c-9997-3296f50a538f'
 ANCHOR=(-117.3650917,46.8806817)  # footprint vertex-mean, never NRHP locator

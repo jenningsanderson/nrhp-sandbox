@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1ac6a91c-917b-4a50-bb43-c9496b366e78 (queue area 267 m2, height None, floors None, score 34.0). Front edge 4 (211deg, 4.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1ac6a91c-917b-4a50-bb43-c9496b366e78','version':1,
+  'outline':[[-122.7581667,42.6620333],[-122.7581741,42.6620494],[-122.7583673,42.6620012],[-122.7583444,42.6619512],[-122.7581917,42.6619892],[-122.7581752,42.6619532],[-122.7579434,42.6620111],[-122.7579757,42.6620817],[-122.7580184,42.6620711],[-122.7580258,42.6620872],[-122.7581546,42.6620551],[-122.7581343,42.6620106],[-122.7581476,42.6620072],[-122.7581603,42.6620349],[-122.7581667,42.6620333]]},
+]
+footprints.use(FOOTPRINTS, name='Rogue Elk Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

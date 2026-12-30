@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 0a670d11-87b2-4049-a821-fc7731831a1f (queue area 932 m2, height 9.948101043701172, floors 2, score 34.8). Front edge 1 (281deg, 45.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0a670d11-87b2-4049-a821-fc7731831a1f','version':2,
+  'outline':[[-124.2133819,43.3692693],[-124.2135823,43.3692711],[-124.2135911,43.3688636],[-124.2132203,43.3688593],[-124.2132179,43.368988],[-124.2133888,43.3689902],[-124.2133819,43.3692693]]},
+]
+footprints.use(FOOTPRINTS, name='Marshfield Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

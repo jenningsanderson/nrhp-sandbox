@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'393d9059-4e83-4cad-ae35-b8b54b486a11','version':1,
+  'outline':[[-124.2761518,43.3929874],[-124.2761395,43.3930075],[-124.2761963,43.393026],[-124.2761292,43.3931349],[-124.2762226,43.3931653],[-124.2763348,43.3929833],[-124.2762568,43.3929579],[-124.2762414,43.3929529],[-124.2761845,43.3929344],[-124.2761662,43.392964],[-124.2761472,43.3929578],[-124.2761327,43.3929811],[-124.2761518,43.3929874]]},
+]
+footprints.use(FOOTPRINTS, name='Tower-Flanagan House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

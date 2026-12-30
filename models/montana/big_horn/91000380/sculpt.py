@@ -17,7 +17,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 534m2 merged rejected, contains 214 N Crow).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _big_horn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ba3a2eb3-eeb2-415a-941b-2b11e08275e3','version':4,
+  'outline':[[-107.6099108,45.7310971],[-107.6099103,45.731081],[-107.609823,45.7310825],[-107.6098273,45.7312034],[-107.6099763,45.7312008],[-107.6099725,45.731096],[-107.6099108,45.7310971]]},
+]
+footprints.use(FOOTPRINTS, name='Sullivan, James J., House')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, panels, gable_dormer, screen_porch, win
 REF='91000380'; GERS='ba3a2eb3-eeb2-415a-941b-2b11e08275e3'

@@ -17,7 +17,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # only small long rectangle near museum; museum place inside 2c16562e 517m2 Crail
 # Ranch Dr condos rejected merged. Assumptive.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b02963a9-c090-4baa-8559-db3501a42edb','version':4,
+  'outline':[[-111.2954828,45.2693154],[-111.2956368,45.269313],[-111.2956352,45.269262],[-111.2954812,45.2692644],[-111.2954828,45.2693154]]},
+]
+footprints.use(FOOTPRINTS, name='Crail Ranch Buildings')
 from _big_horn_helpers import band,panels,shed_dormer
 REF='82003167'; GERS='b02963a9-c090-4baa-8559-db3501a42edb'
 b=B(REF,wall=(0.42,0.32,0.22),roof=(0.34,0.30,0.27),trim=(0.62,0.52,0.40),accent=(0.52,0.42,0.30))

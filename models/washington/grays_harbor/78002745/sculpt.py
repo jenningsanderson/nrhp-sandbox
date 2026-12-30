@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4ab2db27-d2d2-417f-ba88-b875714f9680','version':2,
+  'outline':[[-123.8001014,46.9771163],[-123.8001974,46.9771039],[-123.8001756,46.9770256],[-123.8001518,46.97694],[-123.800144,46.9769118],[-123.7997865,46.9769581],[-123.7998226,46.977088],[-123.7998428,46.9771606],[-123.7999366,46.9771485],[-123.7999523,46.9772052],[-123.8001201,46.9771835],[-123.8001014,46.9771163]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='78002745'; NAME='SIERRA (motor ship)'; GERS='4ab2db27-d2d2-417f-ba88-b875714f9680'
 ANCHOR=(-123.8000210,46.9770765)  # footprint vertex-mean, never NRHP locator

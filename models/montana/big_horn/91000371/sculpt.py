@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # rejected, contains 611 N Cody). Footprint 12.0x12.7m, h5.37 Overture.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _big_horn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'99c568ec-4dae-4231-bddb-1938cbab10ca','version':4,
+  'outline':[[-107.6102856,45.7345884],[-107.6102906,45.73448],[-107.610162,45.7344771],[-107.6101585,45.7345538],[-107.6101424,45.7345534],[-107.6101409,45.7345852],[-107.6102856,45.7345884]]},
+]
+footprints.use(FOOTPRINTS, name='Boyum, John, House')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, panels, shed_dormer, screen_porch, win
 REF='91000371'; GERS='99c568ec-4dae-4231-bddb-1938cbab10ca'

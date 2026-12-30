@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3077609b-42b6-46ca-9d52-998c5ee45390','version':2,
+  'outline':[[-120.0712988,47.6480345],[-120.0709916,47.6480321],[-120.0709907,47.6480863],[-120.0708152,47.648085],[-120.0708138,47.6481688],[-120.0712965,47.6481725],[-120.0712988,47.6480345]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '89000402'; GERS = '3077609b-42b6-46ca-9d52-998c5ee45390'; NAME = 'Smith Hospital and Douglas County Press Building'

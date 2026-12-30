@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a7df9007-5c4e-4871-bd7f-0011d647f7ef','version':2,
+  'outline':[[-118.3157258,46.7503589],[-118.3156468,46.7504372],[-118.3159286,46.7505707],[-118.3160076,46.7504924],[-118.3157258,46.7503589]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100007729'; GERS = 'a7df9007-5c4e-4871-bd7f-0011d647f7ef'; NAME = 'Bassett Hardware Co. Store'

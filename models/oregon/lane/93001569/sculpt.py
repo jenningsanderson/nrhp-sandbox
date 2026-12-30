@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st clapboard bungalow, north 3-bay facade, jerkinhead side-gable composition roof, central jerkinhead front dormer, rear shed dormer, boxed eaves, brick chimney by dormer valley; photos front/front-oblique/side
 # Footprint-rooted on Overture GERS 3c0a345a-a163-40a8-99ca-87ae2448c141 (queue area 160 m2, height 5.411159038543701, floors None, score 78.0); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3c0a345a-a163-40a8-99ca-87ae2448c141','version':3,
+  'outline':[[-123.0484555,43.7970502],[-123.0485418,43.79705],[-123.048541,43.7969424],[-123.048468,43.7969427],[-123.0483744,43.796943],[-123.0483756,43.7970504],[-123.0484555,43.7970502]]},
+]
+footprints.use(FOOTPRINTS, name='Stewart, LaSells D., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

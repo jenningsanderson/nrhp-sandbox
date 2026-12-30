@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 78b50d53-7aa6-4db3-9002-7ce5ba77ab26 (queue area 561 m2, height 17.6, floors None, score 45.0). Front edge 3 (E, 27.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'78b50d53-7aa6-4db3-9002-7ce5ba77ab26','version':1,
+  'outline':[[-122.6084334,45.3582326],[-122.6083973,45.3581957],[-122.6082316,45.3580261],[-122.6080194,45.3581285],[-122.6082211,45.358335],[-122.6084334,45.3582326]]},
+]
+footprints.use(FOOTPRINTS, name='Oregon City Masonic Lodge')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='14000200'; AZ=90; EAVE=14.8; TOTAL=17.2; FRONT=3

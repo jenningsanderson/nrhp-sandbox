@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e9906eac-78c7-4053-9d43-ea7018b94f7f','version':2,
+  'outline':[[-123.10265,48.0800072],[-123.1024893,48.0800069],[-123.1024847,48.0803195],[-123.1026027,48.0803201],[-123.1026048,48.0801463],[-123.1027952,48.0801473],[-123.1027968,48.0800165],[-123.1028144,48.0800166],[-123.1028169,48.0799049],[-123.10265,48.0799035],[-123.10265,48.0800072]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '91000632'; GERS = 'e9906eac-78c7-4053-9d43-ea7018b94f7f'; NAME = 'Sequim Opera House'
 ANCHOR = (-123.1026705, 48.0800789)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 89.42  # local u axis, degrees from east

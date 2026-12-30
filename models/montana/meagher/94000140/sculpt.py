@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # stucco west, south rear stair/chimney. Footprint 30538335 28x9.7, north=edge0.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'30538335-d35f-4914-a73b-45f4a9df0277','version':1,
+  'outline':[[-110.9006742,46.5480696],[-110.9008002,46.5480722],[-110.9008112,46.5478187],[-110.9006852,46.5478161],[-110.9006742,46.5480696]]},
+]
+footprints.use(FOOTPRINTS, name='Wellman Block')
 from _big_horn_helpers import band,panels,win
 from _oregon_tranche1_helpers import gable_prism
 REF='94000140'; GERS='30538335-d35f-4914-a73b-45f4a9df0277'

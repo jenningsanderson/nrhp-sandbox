@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 49784c1b-12a7-4217-91aa-d75da6793fc2 (queue area 207 m2, height 7.9, floors 2, score 34.3). Front edge 4 (13.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'49784c1b-12a7-4217-91aa-d75da6793fc2','version':1,
+  'outline':[[-122.6966273,45.5106874],[-122.696613,45.5107131],[-122.696665,45.5107258],[-122.6966741,45.510709],[-122.696736,45.5107245],[-122.6967955,45.5106088],[-122.6967435,45.5105951],[-122.6967357,45.5106109],[-122.6966767,45.5105954],[-122.6966689,45.5106112],[-122.696562,45.5105839],[-122.6965232,45.510661],[-122.6966273,45.5106874]]},
+]
+footprints.use(FOOTPRINTS, name='Spencer, Arthur Champlin, and Margaret Fenton Spencer House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

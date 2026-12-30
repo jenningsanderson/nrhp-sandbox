@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7785f31c-ecc1-45b9-b44f-0ea77bbca788','version':1,
+  'outline':[[-117.1241586,46.7044532],[-117.1242049,46.7044562],[-117.1242501,46.7044486],[-117.1242892,46.7044311],[-117.1243176,46.7044058],[-117.1243323,46.7043755],[-117.1243319,46.7043447],[-117.1243172,46.7043155],[-117.1242896,46.7042911],[-117.1242521,46.704274],[-117.1242087,46.7042659],[-117.1241637,46.7042679],[-117.124122,46.7042795],[-117.1240879,46.7042997],[-117.124065,46.7043263],[-117.1240556,46.7043575],[-117.1240617,46.7043892],[-117.1240827,46.7044177],[-117.1241163,46.7044398],[-117.1241586,46.7044532]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='86000963'; NAME='Leonard, T. A., Barn'; GERS='7785f31c-ecc1-45b9-b44f-0ea77bbca788'
 ANCHOR=(-117.1241951,46.7043600)  # footprint vertex-mean, never NRHP locator

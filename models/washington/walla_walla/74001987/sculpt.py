@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cabe1d52-a9a9-4b04-bc6f-ea636f755800','version':3,
+  'outline':[[-118.3292756,46.0709157],[-118.329275,46.0709742],[-118.32942,46.0709749],[-118.3294202,46.0709489],[-118.3297866,46.0709507],[-118.3297863,46.0709766],[-118.3299315,46.0709773],[-118.3299321,46.0709192],[-118.3299508,46.0709193],[-118.3299516,46.0708365],[-118.3299329,46.0708364],[-118.3299336,46.0707758],[-118.3297789,46.070775],[-118.3297787,46.0707939],[-118.3296472,46.0707932],[-118.3296476,46.0707524],[-118.3295502,46.070752],[-118.3295497,46.070794],[-118.3294198,46.0707933],[-118.32942,46.0707732],[-118.329277,46.0707726],[-118.3292764,46.0708378],[-118.3292561,46.0708377],[-118.3292554,46.0709156],[-118.3292756,46.0709157]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='74001987'; NAME='Memorial Building, Whitman College'; GERS='cabe1d52-a9a9-4b04-bc6f-ea636f755800'
 ANCHOR=(-118.3296022,46.0708582)  # footprint vertex-mean, never NRHP locator

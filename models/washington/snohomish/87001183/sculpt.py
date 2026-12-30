@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a161a775-72ca-49e2-9e79-299a80bd9025','version':2,
+  'outline':[[-121.0288691,48.2070288],[-121.0289493,48.2070284],[-121.0289487,48.2069784],[-121.0288685,48.2069789],[-121.0288691,48.2070288]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='87001183'; NAME='Miners Ridge Lookout'; GERS='a161a775-72ca-49e2-9e79-299a80bd9025'
 ANCHOR=(-121.0289089,48.2070036)  # footprint vertex-mean, never NRHP locator

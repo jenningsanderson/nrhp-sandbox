@@ -21,6 +21,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4df7ab9f-66e3-4068-a661-975fed883c89','version':4,
+  'outline':[[-107.6145645,45.731067],[-107.6145647,45.7309809],[-107.6144172,45.7309807],[-107.614417,45.7310631],[-107.614343,45.731063],[-107.6143427,45.7311753],[-107.6144247,45.7311754],[-107.6144246,45.7312091],[-107.614592,45.7312094],[-107.6145922,45.7311663],[-107.6147048,45.7311665],[-107.6147051,45.7310672],[-107.6145645,45.731067]]},
+]
+footprints.use(FOOTPRINTS, name='Haverfield Hospital')
 from _independent_review_helpers import *
 ROOT=_REPO
 REF="91000376"; EAVE=3.9; TOTAL=6.4; AZ=225

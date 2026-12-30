@@ -9,6 +9,12 @@ import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'583221d5-78f5-4024-9bf0-72e45c6f2c7a','version':4,
+  'outline':[[-114.020622,48.518107],[-114.020678,48.518107],[-114.020678,48.518067],[-114.020622,48.518067],[-114.020622,48.518107]]},
+]
+footprints.use(FOOTPRINTS, name="Heaven's Peak Fire Lookout")
 def finish(b,eave,total,evidence,gaps,mismatch=None):
  rec=record(REF); gers=rec["match"]["gers"]
  out=ROOT/"models/montana/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)

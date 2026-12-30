@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st English Cottage asymmetrical multi-gable wood shingle, half-timber/bay, hip dormers, 3 chimneys, integrated garage west; photo gateway/front.
 # Footprint-rooted on Overture GERS 8d85147f-b28b-42e1-bb57-eb55180228fb (queue area 377 m2, height 6.943459987640381, floors None, score 78.0).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8d85147f-b28b-42e1-bb57-eb55180228fb','version':2,
+  'outline':[[-123.040881,44.916934],[-123.040864,44.916863],[-123.040691,44.916884],[-123.040685,44.916861],[-123.040619,44.916869],[-123.04063,44.916917],[-123.04038,44.916947],[-123.040399,44.917025],[-123.040591,44.917001],[-123.040595,44.91702],[-123.040671,44.917011],[-123.040666,44.91699],[-123.040731,44.916982],[-123.040724,44.916953],[-123.040881,44.916934]]},
+]
+footprints.use(FOOTPRINTS, name='Lamport, Frederick S., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4538adef-50e9-44ca-becf-9b5201586f20','version':4,
+  'outline':[[-122.6016986,47.0971594],[-122.6017845,47.09718],[-122.6018433,47.0970663],[-122.6015379,47.096993],[-122.6015404,47.0969882],[-122.6014044,47.0969555],[-122.6013506,47.0970595],[-122.6014317,47.0970789],[-122.6014401,47.0970627],[-122.6017145,47.0971285],[-122.6016986,47.0971594]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '79002552'; GERS = '4538adef-50e9-44ca-becf-9b5201586f20'; NAME = 'Red Shield Inn'

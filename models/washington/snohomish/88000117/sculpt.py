@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'610aa956-dacc-4dc5-b023-a703795be42a','version':1,
+  'outline':[[-121.238627,48.2915187],[-121.2386284,48.2915578],[-121.2386859,48.291557],[-121.2386846,48.2915178],[-121.238627,48.2915187]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='88000117'; NAME='Green Mountain Lookout'; GERS='610aa956-dacc-4dc5-b023-a703795be42a'
 ANCHOR=(-121.2386565,48.2915378)  # footprint vertex-mean, never NRHP locator

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e71890ee-32f2-4139-b030-154ff6103e91','version':1,
+  'outline':[[-122.6811547,45.5168542],[-122.6811277,45.5169039],[-122.6813363,45.5169595],[-122.6813112,45.5170057],[-122.6813602,45.5170187],[-122.6812331,45.5172533],[-122.6811621,45.517384],[-122.6813115,45.5174238],[-122.6814328,45.5174561],[-122.6815535,45.5174883],[-122.681635,45.51751],[-122.6816625,45.5174593],[-122.6818872,45.5170454],[-122.6819129,45.5169982],[-122.6814978,45.5168875],[-122.6812953,45.5168335],[-122.6811823,45.5168034],[-122.6811547,45.5168542]]},
+]
+footprints.use(FOOTPRINTS, name='Paramount Theatre')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

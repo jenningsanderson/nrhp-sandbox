@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'048e15ad-c245-407c-a19a-815d55072b83','version':1,
+  'outline':[[-122.676317,45.5193086],[-122.6761754,45.5195708],[-122.6765381,45.5196669],[-122.6766797,45.5194047],[-122.676317,45.5193086]]},
+]
+footprints.use(FOOTPRINTS, name='Hotel Alder')
 from _oregon_helpers import finish,panels,band,T
 REF="04000831"; AZ=20
 # Text: 1911 Commercial, 4-story+mezzanine, quarter-block 100x100ft, primary

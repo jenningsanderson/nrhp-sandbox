@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 4394e353-c677-468e-8581-6994f4d371bb (queue area 806 m2, height 24.7, floors 6, score 60.0). Front edge 10 (S, 10.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4394e353-c677-468e-8581-6994f4d371bb','version':1,
+  'outline':[[-122.6825023,45.522194],[-122.6823008,45.5221419],[-122.6822419,45.52225],[-122.6826085,45.5223482],[-122.6826559,45.5222615],[-122.6826325,45.5222552],[-122.6827251,45.5220857],[-122.6826202,45.5220583],[-122.6825898,45.5220666],[-122.6824981,45.5220413],[-122.6825049,45.5220282],[-122.6823771,45.5219948],[-122.6823182,45.5221023],[-122.6825228,45.5221565],[-122.6825023,45.522194]]},
+]
+footprints.use(FOOTPRINTS, name='Clyde Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='93001498'; AZ=35; EAVE=15.0; TOTAL=16.2; FRONT=10

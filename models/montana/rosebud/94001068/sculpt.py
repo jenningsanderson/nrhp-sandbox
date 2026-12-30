@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 258fd211 house 501 First rejected, 59a416 NW = 1965 gymnasium excluded.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _rosebud_chouteau_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f0d646cb-9ecc-4372-9b73-6857ae054259','version':2,
+  'outline':[[-107.3727297,46.576763],[-107.372732,46.5769284],[-107.3729069,46.5769273],[-107.3729061,46.576873],[-107.3730481,46.5768721],[-107.3730465,46.5767609],[-107.3727297,46.576763]]},
+]
+footprints.use(FOOTPRINTS, name='Ingomar Public School')
 from _big_horn_helpers import band,panels,win
 from _oregon_tranche1_helpers import hip_prism
 REF='94001068'; GERS='f0d646cb-9ecc-4372-9b73-6857ae054259'

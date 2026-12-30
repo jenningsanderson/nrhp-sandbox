@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0319b817-ef6e-4731-b845-367436ef4bdc','version':2,
+  'outline':[[-114.0964751,46.5099268],[-114.0965261,46.5099324],[-114.0965445,46.5098524],[-114.0963391,46.50983],[-114.0963178,46.5099226],[-114.0964722,46.5099395],[-114.0964751,46.5099268]]},
+]
+footprints.use(FOOTPRINTS, name='Stevensville Mercantile Company Oil Storage Building')
 from _t4_helpers import F, finish
 # Stevensville Mercantile Oil Storage Building. Text: rectangular 1st
 # gabled, irregular random-course rubble stone very thick walls, NO door/

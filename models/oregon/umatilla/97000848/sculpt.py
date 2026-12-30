@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cba8aed0-6178-4f82-bf73-a389b8c213fb','version':3,
+  'outline':[[-118.7883771,45.6745645],[-118.7884026,45.6746226],[-118.7887728,45.6746161],[-118.7887741,45.6746236],[-118.7887969,45.6746292],[-118.7888653,45.6746001],[-118.7888693,45.6745758],[-118.7887258,45.6744399],[-118.7887258,45.6744324],[-118.7886373,45.6744244],[-118.788636,45.674431],[-118.7884315,45.6744999],[-118.7884328,45.6745069],[-118.7883912,45.6745182],[-118.7883818,45.6745331],[-118.7883778,45.6745467],[-118.7883771,45.6745645]]},
+]
+footprints.use(FOOTPRINTS, name='Umatilla County Library')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="97000848"; AZ=-115  # render1 viewed NE rear; west portico/south wing photo viewpoint

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st T-plan Queen Anne farmhouse, east entrance wrap veranda Tuscan columns, north polygonal bay, hip stem truncated corners, ell porch; farm outbuildings not modelled; photos house/outbuilding.
 # Footprint-rooted on Overture GERS ad81339c-34e1-45a8-98f7-c5174ff41f29 (queue area 108 m2, height 6.2, floors None, score 78.0).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ad81339c-34e1-45a8-98f7-c5174ff41f29','version':1,
+  'outline':[[-122.6555804,45.2955793],[-122.6555894,45.2956117],[-122.6556821,45.2955989],[-122.6556583,45.2955131],[-122.6554906,45.2955363],[-122.6555054,45.2955896],[-122.6555804,45.2955793]]},
+]
+footprints.use(FOOTPRINTS, name='Anthony, Herman, Farm')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

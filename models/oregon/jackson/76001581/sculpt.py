@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS d5958252-6a27-4294-86a8-ed28275f25f3 (queue area 613 m2, height 3.786994457244873, floors None, score 40.4). Front edge 4 (W, 36.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d5958252-6a27-4294-86a8-ed28275f25f3','version':3,
+  'outline':[[-122.7982341,42.4740981],[-122.7981304,42.4741822],[-122.7981398,42.4741885],[-122.7980714,42.4742441],[-122.7982152,42.4743479],[-122.7985189,42.4741135],[-122.7983671,42.4740109],[-122.798248,42.4741075],[-122.7982341,42.4740981]]},
+]
+footprints.use(FOOTPRINTS, name='Snowy Butte Flour Mill')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

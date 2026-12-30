@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 534.5m2, 3 floors h7.04, assumptive. Long axis N-S in footprint.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _flathead_churn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b5a98058-f105-4f04-972f-6d07de800cc7','version':3,
+  'outline':[[-113.6118157,48.2788397],[-113.6119613,48.2788518],[-113.6119842,48.2787297],[-113.6120103,48.2787319],[-113.6120205,48.2786771],[-113.6120376,48.2786786],[-113.6120678,48.2785181],[-113.6119168,48.2785056],[-113.6119138,48.2785215],[-113.6118784,48.2785185],[-113.6118646,48.2785921],[-113.611784,48.2785854],[-113.6117753,48.2786314],[-113.611767,48.2786759],[-113.6118452,48.2786824],[-113.6118157,48.2788397]]},
+]
+footprints.use(FOOTPRINTS, name='Izaak Walton Inn')
 from _oregon_tranche1_helpers import gable_prism, hip_prism
 from _big_horn_helpers import band, panels, win, shed_dormer
 REF = '85003235'; GERS = 'b5a98058-f105-4f04-972f-6d07de800cc7'

@@ -19,9 +19,15 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # two storeys + steep roof in photo => eave 6.2, ridge 9.0 by proportion.
 import sys
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _gallatin_churn_builder import B, finish, ROOT, FOOTPRINTS
+from _gallatin_churn_builder import B, finish, ROOT, PLANS
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f39e06c4-7b41-4a11-b705-5c771b370461','version':2,
+  'outline':[[-111.1714318,46.1076917],[-111.1715415,46.1076796],[-111.1715076,46.107559],[-111.1713956,46.1075736],[-111.1714318,46.1076917]]},
+]
+footprints.use(FOOTPRINTS)
 from _oregon_tranche1_helpers import panels, band, gable_prism
-REF='82003164'; GERS=FOOTPRINTS[REF][1]
+REF='82003164'; GERS=PLANS[REF][1]
 b=B(REF, wall=(0.92,0.90,0.84), roof=(0.30,0.27,0.24), trim=(0.96,0.95,0.90), accent=(0.16,0.20,0.24))
 b.colors['brick']=(0.55,0.30,0.22); b.colors['sign']=(0.12,0.12,0.12)
 EAVE,RIDGE=6.2,9.7  # render1 fix: roof too shallow vs photo

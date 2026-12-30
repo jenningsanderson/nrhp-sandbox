@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8d7f8ce4-5d61-4788-abfc-a4e066b981e8','version':2,
+  'outline':[[-122.7293377,45.4965081],[-122.7293635,45.4963476],[-122.7294626,45.4963555],[-122.7294731,45.4962905],[-122.7294628,45.4962897],[-122.7294819,45.496171],[-122.7294918,45.4961718],[-122.7295022,45.4961072],[-122.729328,45.4960935],[-122.7293176,45.496158],[-122.7293276,45.4961588],[-122.7293085,45.4962775],[-122.7292477,45.4962727],[-122.7292067,45.4962694],[-122.7291962,45.4963344],[-122.7292373,45.4963376],[-122.7292705,45.4963403],[-122.7292447,45.4965007],[-122.7291974,45.496497],[-122.7291899,45.4965441],[-122.7293301,45.4965552],[-122.7293377,45.4965081]]},
+]
+footprints.use(FOOTPRINTS, name='Wilcox, Theodore B., Country Estate')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

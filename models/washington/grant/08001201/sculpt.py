@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0edbb150-fd77-453d-a3f8-f7d3bdd87f42','version':2,
+  'outline':[[-119.8608447,47.2336715],[-119.8608883,47.2338458],[-119.8609692,47.2338364],[-119.860946,47.2337437],[-119.860993,47.2337383],[-119.8609738,47.2336614],[-119.8609514,47.233664],[-119.8609468,47.2336458],[-119.86087,47.2336547],[-119.8608734,47.2336682],[-119.8608447,47.2336715]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '08001201'; GERS = '0edbb150-fd77-453d-a3f8-f7d3bdd87f42'; NAME = 'Reiman, Samuel and Katherine, House'

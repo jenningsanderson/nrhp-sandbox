@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053','version':2,
+  'outline':[[-123.0815793,44.0488015],[-123.081843,44.048801],[-123.0818427,44.0487365],[-123.0818855,44.0487365],[-123.0818852,44.0486601],[-123.0818223,44.0486593],[-123.0818215,44.0486304],[-123.0817605,44.0485974],[-123.0817603,44.0485735],[-123.0814801,44.0485741],[-123.0814805,44.0486518],[-123.0816065,44.0486515],[-123.0816067,44.0487127],[-123.0814119,44.0487131],[-123.0814122,44.048784],[-123.0815792,44.0487837],[-123.0815793,44.0488015]]},
+]
+footprints.use(FOOTPRINTS, name='Gamma Phi Beta Sorority House')
 from _oregon_helpers import T, panels, band
 from _oregon_finish import finish
 

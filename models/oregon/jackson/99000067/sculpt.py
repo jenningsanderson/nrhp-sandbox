@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS b433bcfd-0b7b-48d0-8575-5108877d6aa5 (queue area 124 m2, height 5.5459675788879395, floors None, score 77.4). Front edge 1 (S, 13.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b433bcfd-0b7b-48d0-8575-5108877d6aa5','version':2,
+  'outline':[[-122.7930051,42.2342285],[-122.7929672,42.2341505],[-122.7928136,42.2341918],[-122.7928515,42.2342697],[-122.7930051,42.2342285]]},
+]
+footprints.use(FOOTPRINTS, name='Beeson--Foss Ranch')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='99000067'; AZ=35; EAVE=6.2; TOTAL=9.6; FRONT=1

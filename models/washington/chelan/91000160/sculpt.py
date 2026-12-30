@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'eda45cc5-afaf-4b12-a28f-480d3ed69f4e','version':3,
+  'outline':[[-120.5902043,48.2021333],[-120.5903935,48.2022035],[-120.5904476,48.2021386],[-120.5903349,48.2020969],[-120.5903498,48.2020791],[-120.5902732,48.2020507],[-120.5902043,48.2021333]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '91000160'; GERS = 'eda45cc5-afaf-4b12-a28f-480d3ed69f4e'; NAME = 'Lucerne Guard Station'
 ANCHOR = (-120.5903339, 48.202117)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -28.95  # local u axis, degrees from east

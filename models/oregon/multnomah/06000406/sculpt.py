@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'261a7531-dfab-4214-88bd-ff19f7d685be','version':1,
+  'outline':[[-122.6876094,45.5211038],[-122.6876198,45.5210845],[-122.687742,45.5211169],[-122.6877313,45.5211367],[-122.6877972,45.5211542],[-122.6878405,45.5211656],[-122.6878608,45.5211279],[-122.687834,45.5211208],[-122.6878723,45.5210499],[-122.6878991,45.521057],[-122.6879382,45.5209845],[-122.6879231,45.5209805],[-122.687968,45.5208973],[-122.6876079,45.520802],[-122.6875363,45.5209347],[-122.687462,45.5210725],[-122.6874708,45.5210748],[-122.6874909,45.5210801],[-122.6874946,45.5210734],[-122.6876094,45.5211038]]},
+]
+footprints.use(FOOTPRINTS, name='Mallory Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="06000406"; AZ=105

@@ -24,6 +24,12 @@ import sys, json, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'50e661fa-2b5b-42b5-9ac2-647c69b8e947','version':4,
+  'outline':[[-108.732086,46.043981],[-108.732086,46.043864],[-108.731765,46.043864],[-108.731765,46.043981],[-108.732086,46.043981]]},
+]
+footprints.use(FOOTPRINTS, name='Antelope Stage Station')
 ROOT = _REPO
 REF = "83001078"; rec = record(REF)
 b = B(REF, wall=(0.45,0.36,0.27), roof=(0.28,0.26,0.24), trim=(0.55,0.46,0.36), accent=(0.2,0.18,0.16))

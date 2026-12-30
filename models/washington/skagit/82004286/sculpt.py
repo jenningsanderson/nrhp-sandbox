@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2c0dbefd-8f7e-40ad-8430-380ddd036a40','version':2,
+  'outline':[[-122.3230725,48.4756371],[-122.3228809,48.4756349],[-122.3228788,48.4757174],[-122.3230704,48.4757195],[-122.3230725,48.4756371]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '82004286'; GERS = '2c0dbefd-8f7e-40ad-8430-380ddd036a40'; NAME = 'Burlington Carnegie Library'
 ANCHOR = (-122.3229757, 48.4756772)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -0.97  # local u axis, degrees from east

@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 10975 Buffalo Jump Rd, place Old Madisson Valley School House 0.9m): definite.
 # Nearest 32c2/d2c7 rejected: 10900 Buffalo Jump Rd farm cluster E.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9','version':4,
+  'outline':[[-111.4754383,45.7434104],[-111.4754394,45.7433487],[-111.4752517,45.743347],[-111.4752506,45.7434088],[-111.4754383,45.7434104]]},
+]
+footprints.use(FOOTPRINTS, name='Upper Madison School')
 from _big_horn_helpers import band,panels
 REF='83001068'; GERS='39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9'
 b=B(REF,wall=(0.90,0.87,0.80),roof=(0.30,0.31,0.33),trim=(0.95,0.93,0.88),accent=(0.74,0.70,0.62))

@@ -48,7 +48,11 @@ This one writes the Grand Union Hotel to `candidate.gltf` beside it:
 uv run python models/montana/chouteau/76001121/sculpt.py
 ```
 
-For a single Washington model, run `uv run refill-footprints washington` first.
+Each script holds its own Overture footprint, so it needs nothing else. To list buildings whose footprint has changed in Overture since:
+
+```bash
+uv run check-footprints
+```
 
 To rebuild a whole state into one GeoParquet file, `montana.parquet`:
 

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b7720e26-9f8f-4587-abf1-d9d5a7d97b8c','version':1,
+  'outline':[[-122.342379,47.5603822],[-122.3424816,47.5603818],[-122.3424829,47.5602008],[-122.3424715,47.5602007],[-122.3424735,47.5601756],[-122.3424557,47.5601779],[-122.3424094,47.5601789],[-122.3423696,47.5601763],[-122.3423669,47.5601998],[-122.3423186,47.5601994],[-122.342379,47.5603822]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '13000823', 'b7720e26-9f8f-4587-abf1-d9d5a7d97b8c', 'Ford Motor Company Assembly Plant'

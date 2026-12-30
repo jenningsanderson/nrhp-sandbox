@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 405 1st SW, 14.5x11.2; north front=edge1, east=edge0.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a43986e2-217a-42a3-8436-6520972b5171','version':4,
+  'outline':[[-108.9160382,45.6278804],[-108.9160641,45.6280102],[-108.9162062,45.6279964],[-108.9161803,45.6278665],[-108.9160382,45.6278804]]},
+]
+footprints.use(FOOTPRINTS, name='Stoltz House')
 from _big_horn_helpers import band,panels,win,gable_dormer
 from _oregon_tranche1_helpers import hip_prism,gable_prism
 REF='91000422'; GERS='a43986e2-217a-42a3-8436-6520972b5171'

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'423faf1a-97d4-4c75-9342-53f0f76a84e0','version':2,
+  'outline':[[-123.8230295,46.1886906],[-123.8232324,46.1886814],[-123.8232006,46.1883463],[-123.8229977,46.1883555],[-123.8230295,46.1886906]]},
+]
+footprints.use(FOOTPRINTS, name='Svenson Blacksmith Shop')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

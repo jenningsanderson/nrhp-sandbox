@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'29c4eb84-6595-462b-8eae-57be60f4852a','version':2,
+  'outline':[[-122.3103654,47.667234],[-122.3103639,47.6673163],[-122.3105839,47.6673181],[-122.3105854,47.6672331],[-122.3105131,47.6672325],[-122.3105133,47.6672198],[-122.3104652,47.6672194],[-122.310465,47.6672312],[-122.3103979,47.6672307],[-122.3103978,47.6672342],[-122.3103654,47.667234]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '02001487', '29c4eb84-6595-462b-8eae-57be60f4852a', 'Shuey, Henry Owen, House'

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0148cb9a-9115-472b-be9e-1c18eda85c97','version':2,
+  'outline':[[-122.4592431,47.2640999],[-122.4592728,47.2640592],[-122.4594013,47.2641023],[-122.4595146,47.2639426],[-122.4593858,47.2638995],[-122.4593564,47.2639399],[-122.4593213,47.2639277],[-122.4592822,47.2639817],[-122.4592544,47.263972],[-122.4591793,47.2640776],[-122.4592431,47.2640999]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '06000670'; GERS = '0148cb9a-9115-472b-be9e-1c18eda85c97'; NAME = 'Rhodes, Henry A. and Birdella, House'

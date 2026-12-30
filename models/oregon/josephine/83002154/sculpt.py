@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4803c941-7fa6-4c53-83b6-a3b7de1f31df','version':2,
+  'outline':[[-123.3238204,42.4454977],[-123.323741,42.4456421],[-123.3238861,42.4456856],[-123.3239655,42.4455411],[-123.3238204,42.4454977]]},
+]
+footprints.use(FOOTPRINTS, name='Ahlf, John and Susanna, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

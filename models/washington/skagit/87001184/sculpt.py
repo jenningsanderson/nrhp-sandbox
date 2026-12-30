@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f0e86f81-35d1-4a2a-aea3-a7dd740ef4d2','version':1,
+  'outline':[[-121.2051414,48.4954792],[-121.205214,48.4954619],[-121.2051919,48.4954213],[-121.2051193,48.4954386],[-121.2051414,48.4954792]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '87001184'; GERS = 'f0e86f81-35d1-4a2a-aea3-a7dd740ef4d2'; NAME = 'Hidden Lake Peak Lookout'
 ANCHOR = (-121.2051666, 48.4954502)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 19.65  # local u axis, degrees from east

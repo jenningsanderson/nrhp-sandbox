@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # at true 19x27ft size centred in footprint, excluded from manifest.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _flathead_churn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5e5cbbce-373a-4a8e-9880-85e03e1e822c','version':1,
+  'outline':[[-114.3244439,48.8087852],[-114.3244348,48.8087087],[-114.324223,48.8087148],[-114.3242317,48.808786],[-114.3244439,48.8087852]]},
+]
+footprints.use(FOOTPRINTS, name='Schoenberger, Charlie, Homestead')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import win, screen_porch
 REF = '88001093'; GERS = '5e5cbbce-373a-4a8e-9880-85e03e1e822c'

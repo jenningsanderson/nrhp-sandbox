@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Craftsman/Bungalow modified rectangle, low truncated hip composition roof wide eaves exposed rafters, partially enclosed porch across north facade wrapping east sunporch, 1/1 sash, stuccoed east exterior chimney, detached garage not in footprint; photo facade + garage
 # Footprint-rooted on Overture GERS b0b39f07-744e-497a-b2e9-cfc9cc9622df (queue area 122 m2, height 6.021563529968262, floors None, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b0b39f07-744e-497a-b2e9-cfc9cc9622df','version':2,
+  'outline':[[-123.9294938,45.9885504],[-123.9295243,45.988453],[-123.9293858,45.9884321],[-123.9293553,45.9885294],[-123.9294938,45.9885504]]},
+]
+footprints.use(FOOTPRINTS, name='Preston, Charles, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e6413ca8-3310-420a-a360-1d492db0de27','version':1,
+  'outline':[[-122.7523042,45.589216],[-122.7523755,45.5892391],[-122.7524183,45.5891743],[-122.7523349,45.5891473],[-122.7523009,45.5891989],[-122.7522848,45.5891888],[-122.7522609,45.5891912],[-122.7521959,45.5892424],[-122.7522378,45.5892684],[-122.7523042,45.589216]]},
+]
+footprints.use(FOOTPRINTS, name='St. Johns Signal Tower Gas Station')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 

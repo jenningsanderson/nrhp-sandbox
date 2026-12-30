@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c7fac7cb-e59c-464f-948f-38128b6bafce','version':1,
+  'outline':[[-122.4410243,47.254402],[-122.4409927,47.2542651],[-122.4405273,47.2543146],[-122.4405589,47.2544515],[-122.4410243,47.254402]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '85001811'; GERS = 'c7fac7cb-e59c-464f-948f-38128b6bafce'; NAME = 'Pythian Temple'

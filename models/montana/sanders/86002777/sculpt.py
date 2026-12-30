@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Assumptive: 916 has no address point in latest Overture.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fdd49909-8857-4d4a-9ccd-30358b692566','version':4,
+  'outline':[[-115.3527846,47.5972354],[-115.3528267,47.5971678],[-115.3526785,47.5971258],[-115.3526364,47.5971935],[-115.3527846,47.5972354]]},
+]
+footprints.use(FOOTPRINTS, name='House at 916 Preston Avenue')
 from _big_horn_helpers import band, panels, shed_dormer
 REF='86002777'; GERS='fdd49909-8857-4d4a-9ccd-30358b692566'
 b=B(REF, wall=(0.82,0.80,0.74), roof=(0.45,0.43,0.40), trim=(0.94,0.93,0.89), accent=(0.55,0.52,0.47))

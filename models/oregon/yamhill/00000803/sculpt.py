@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS eca8ea04-12f5-4105-8561-df45f888f5ba (queue area 25 m2, height 1.7862191200256348, floors None, score 56.9). Front edge 0 (359deg, 4.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'eca8ea04-12f5-4105-8561-df45f888f5ba','version':4,
+  'outline':[[-122.9266717,45.2881311],[-122.926728,45.2881301],[-122.9267262,45.2880792],[-122.9266699,45.2880802],[-122.9266717,45.2881311]]},
+]
+footprints.use(FOOTPRINTS, name='Parrish, William Albert and Anna May Bristow, Farmstead')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

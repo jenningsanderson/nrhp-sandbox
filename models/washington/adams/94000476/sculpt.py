@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c84fdaae-0b71-4b6e-9550-d971e87ce8a7','version':2,
+  'outline':[[-118.3717257,47.1229961],[-118.3714863,47.1231918],[-118.3715641,47.1232359],[-118.3714643,47.1233175],[-118.3715341,47.1233571],[-118.3715044,47.1233813],[-118.3715967,47.1234336],[-118.371793,47.1232732],[-118.3718338,47.1232963],[-118.3720064,47.1231551],[-118.3717257,47.1229961]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '94000476'; GERS = 'c84fdaae-0b71-4b6e-9550-d971e87ce8a7'; NAME = 'Ritzville High School'

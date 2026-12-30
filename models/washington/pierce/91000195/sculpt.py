@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1c39286f-579c-4c68-89ec-a16fb571d33c','version':1,
+  'outline':[[-121.8808934,46.9575877],[-121.8809582,46.9575594],[-121.8809198,46.9575184],[-121.880855,46.9575467],[-121.8808934,46.9575877]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000195'; GERS = '1c39286f-579c-4c68-89ec-a16fb571d33c'; NAME = 'Tolmie Peak Fire Lookout'

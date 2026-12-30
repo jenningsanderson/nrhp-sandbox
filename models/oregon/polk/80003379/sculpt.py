@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1535d1c2-50d5-43ea-b417-3a044f33d7d4','version':2,
+  'outline':[[-123.320315,44.925543],[-123.320348,44.925352],[-123.320261,44.925344],[-123.320246,44.92543],[-123.320136,44.925421],[-123.320124,44.925493],[-123.320212,44.9255],[-123.320206,44.925536],[-123.3203,44.925544],[-123.320294,44.925578],[-123.32037,44.925584],[-123.320377,44.925548],[-123.320315,44.925543]]},
+]
+footprints.use(FOOTPRINTS, name='Dallas Tannery')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="80003379";AZ=105

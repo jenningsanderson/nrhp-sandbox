@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'09fa0e6f-cd57-470b-8499-d2dfced32ce1','version':1,
+  'outline':[[-122.7065749,45.4128919],[-122.7059503,45.4129149],[-122.7059164,45.4129161],[-122.7059191,45.4129452],[-122.7050488,45.4129733],[-122.7050677,45.4132623],[-122.7060046,45.413232],[-122.7060013,45.4131813],[-122.7065948,45.4131594],[-122.7065826,45.4129953],[-122.7067675,45.4129885],[-122.7067604,45.412894],[-122.7065756,45.4129008],[-122.7065749,45.4128919]]},
+]
+footprints.use(FOOTPRINTS, name='Lake Oswego Hunt Club Ensemble')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='87002236'; AZ=180

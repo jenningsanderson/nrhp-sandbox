@@ -33,6 +33,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'31f895aa-dc58-45c5-9d8a-d600472146b5','version':1,
+  'outline':[[-113.992495,46.8754076],[-113.9927196,46.8755283],[-113.9928422,46.875339],[-113.9925999,46.8752665],[-113.9922849,46.8751732],[-113.9922341,46.8752517],[-113.9922437,46.8752817],[-113.992495,46.8754076]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "83001072", "31f895aa-dc58-45c5-9d8a-d600472146b5"
 EAVE = 9.6
 def lerp(a, b, t): return [a[0] + (b[0]-a[0])*t, a[1] + (b[1]-a[1])*t]

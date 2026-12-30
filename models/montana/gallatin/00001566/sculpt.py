@@ -23,9 +23,15 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # ridge 9.6, tower 11.2 by photo proportion + 30 ft sanctuary ceiling.
 import sys
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _gallatin_churn_builder import B, finish, ROOT, FOOTPRINTS
+from _gallatin_churn_builder import B, finish, ROOT, PLANS
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5c42edec-3647-4b58-8ded-75f5b3261573','version':2,
+  'outline':[[-111.5496274,45.8933088],[-111.54989,45.8933078],[-111.5498891,45.893205],[-111.549889,45.893193],[-111.5496265,45.893194],[-111.5496274,45.8933088]]},
+]
+footprints.use(FOOTPRINTS)
 from _oregon_tranche1_helpers import panels, band, gable_prism
-REF='00001566'; GERS=FOOTPRINTS[REF][1]
+REF='00001566'; GERS=PLANS[REF][1]
 b=B(REF, wall=(0.58,0.34,0.26), roof=(0.34,0.30,0.27), trim=(0.82,0.78,0.70), accent=(0.20,0.26,0.34))
 b.colors['brick']=(0.58,0.34,0.26); b.colors['stone']=(0.72,0.69,0.62)
 EAVE,RIDGE=5.4,9.6

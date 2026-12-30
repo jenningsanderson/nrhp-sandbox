@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # "Many Glacier Bunkhouse" -- concession bunkhouse excluded per text, ambiguous.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'41d8eed1-ec29-4a03-bdb2-2312329001cd','version':1,
+  'outline':[[-113.6437019,48.8015947],[-113.6436733,48.8015683],[-113.6435781,48.8015705],[-113.6435716,48.8017056],[-113.6437346,48.8016974],[-113.6437446,48.8016297],[-113.6437038,48.8016306],[-113.6437019,48.8015947]]},
+]
+footprints.use(FOOTPRINTS, name='Many Glacier Barn and Bunkhouse')
 from _big_horn_helpers import band, panels
 REF='95001570'; GERS='41d8eed1-ec29-4a03-bdb2-2312329001cd'
 b=B(REF, wall=(0.32,0.24,0.17), roof=(0.42,0.36,0.30), trim=(0.85,0.82,0.75), accent=(0.45,0.36,0.26))

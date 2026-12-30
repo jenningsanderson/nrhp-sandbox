@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6f5ba624-3418-4096-8ffc-6661167133b6','version':2,
+  'outline':[[-123.2850139,44.5714629],[-123.2850136,44.5714327],[-123.2849044,44.5714334],[-123.2849048,44.571465],[-123.2848952,44.571465],[-123.2848957,44.5715045],[-123.2848817,44.5715046],[-123.2848831,44.571619],[-123.2850407,44.571618],[-123.2850406,44.5716133],[-123.2851257,44.5716128],[-123.2851255,44.5715937],[-123.2851893,44.5715933],[-123.2851884,44.5715253],[-123.2851187,44.5715257],[-123.2851184,44.571503],[-123.2850247,44.5715036],[-123.2850242,44.5714629],[-123.2850139,44.5714629]]},
+]
+footprints.use(FOOTPRINTS, name='Pi Beta Phi Sorority House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

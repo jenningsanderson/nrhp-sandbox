@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'59ea9758-d73e-4561-84a8-3cdfb4a2e546','version':2,
+  'outline':[[-123.2613032,44.5755021],[-123.2613477,44.5754167],[-123.261337,44.5754139],[-123.2613391,44.5754099],[-123.2612918,44.5753974],[-123.2612886,44.5754036],[-123.2611806,44.575375],[-123.2611648,44.5754052],[-123.2611213,44.5753937],[-123.2610978,44.5754389],[-123.2610941,44.5754379],[-123.2610769,44.575471],[-123.2612205,44.575509],[-123.2612228,44.5755044],[-123.2612606,44.5755144],[-123.2612714,44.5754937],[-123.2613032,44.5755021]]},
+]
+footprints.use(FOOTPRINTS, name='Bosworth, Dr. Ralph Lyman, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

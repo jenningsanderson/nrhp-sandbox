@@ -10,6 +10,12 @@ import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9d090752-cfcd-41cc-9409-4613baf1fee0','version':2,
+  'outline':[[-108.5536827,45.7973396],[-108.553747,45.7973397],[-108.5537476,45.7971406],[-108.5535337,45.7971403],[-108.5535339,45.7971014],[-108.5533954,45.7971012],[-108.5533954,45.797121],[-108.5532292,45.7971207],[-108.5532291,45.797138],[-108.5530189,45.7971375],[-108.5530184,45.7972525],[-108.5531064,45.7972527],[-108.553106,45.797341],[-108.5530758,45.7973409],[-108.5530753,45.7974351],[-108.55311,45.7974351],[-108.5531092,45.7976246],[-108.5537419,45.797626],[-108.5537421,45.7975756],[-108.5536936,45.7975755],[-108.5536943,45.7974082],[-108.5536825,45.7974082],[-108.5536827,45.7973396]]},
+]
+footprints.use(FOOTPRINTS, name='Prescott Commons')
 def finish(b,eave,total,evidence,gaps,mismatch=None,held=None):
  rec=record(REF); gers=rec["match"]["gers"]
  out=ROOT/"models/montana/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)

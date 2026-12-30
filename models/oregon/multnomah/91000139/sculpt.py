@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Paradise Springs farmhouse two gables larger 16x31ft N-S + smaller 12x16ft E-W set back north, 1st rear additions c1900 lean-to porch, heavy timber balloon frame cedar shingle roof, plain tall sash, north elevation to Washington St, east gable end; photos north, north/east, west, east, south
 # Footprint-rooted on Overture GERS 341ffba5-fbb3-40be-88da-7f3e0b41aa4e (queue area 162 m2, height 7.1, floors 1, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'341ffba5-fbb3-40be-88da-7f3e0b41aa4e','version':1,
+  'outline':[[-122.617967,45.5184071],[-122.6179667,45.5184517],[-122.6180734,45.5184521],[-122.6180742,45.5183288],[-122.6181657,45.5183291],[-122.618166,45.5182863],[-122.6179678,45.5182856],[-122.6179675,45.5183285],[-122.6180056,45.5183286],[-122.6180051,45.5184072],[-122.617967,45.5184071]]},
+]
+footprints.use(FOOTPRINTS, name='Sheffield, John and Sarah, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

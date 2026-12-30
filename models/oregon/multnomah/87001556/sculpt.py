@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'30db8157-f530-41cc-95a7-594ab04c935d','version':1,
+  'outline':[[-122.495556,45.5280729],[-122.4955718,45.5280804],[-122.4955708,45.5280909],[-122.4955448,45.5280897],[-122.4955286,45.5282637],[-122.4955547,45.5282649],[-122.4955536,45.528277],[-122.4955385,45.5282822],[-122.4955494,45.5282977],[-122.4955086,45.5283117],[-122.4955234,45.5283327],[-122.4954545,45.5283564],[-122.4954838,45.5283981],[-122.4955638,45.5283704],[-122.4955538,45.5283562],[-122.4957383,45.5282924],[-122.4957941,45.5282949],[-122.4958128,45.5280935],[-122.4957784,45.5280919],[-122.4956129,45.5280138],[-122.495556,45.5280729]]},
+]
+footprints.use(FOOTPRINTS, name='Louise Home Hospital and Residence Hall')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

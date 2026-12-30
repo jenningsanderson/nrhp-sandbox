@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 3st Mediterranean Bowman/Alhambra poured concrete, north projecting wings garden court, steep cement-tile hips cross gables, arched multi-pane windows porticos; photo north.
 # Footprint-rooted on Overture GERS d3e381e5-8b6a-4e6f-8093-bb5d43873b3f (queue area 612 m2, height 7.830149173736572, floors 2, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d3e381e5-8b6a-4e6f-8093-bb5d43873b3f','version':2,
+  'outline':[[-122.6925638,45.5276479],[-122.6927645,45.5276442],[-122.6927626,45.5275936],[-122.6927322,45.5275942],[-122.6927316,45.5275763],[-122.6928407,45.5275743],[-122.6928414,45.5275911],[-122.6928172,45.5275916],[-122.6928193,45.5276451],[-122.6930167,45.5276415],[-122.6930106,45.5274809],[-122.6929666,45.5274818],[-122.6929662,45.5274712],[-122.692823,45.5274738],[-122.6928234,45.5274844],[-122.69274,45.527486],[-122.6927396,45.527475],[-122.692607,45.5274775],[-122.6926074,45.5274881],[-122.6925577,45.527489],[-122.6925638,45.5276479]]},
+]
+footprints.use(FOOTPRINTS, name='Irving Street Bowman Apartments')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

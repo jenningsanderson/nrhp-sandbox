@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st L-plan Minthorn/Hoover house low hip, frieze band, simple architraves, porch inside ell; photo NE.
 # Footprint-rooted on Overture GERS e039ddf0-f975-4bac-bb79-a775eed46a0f (queue area 136 m2, height 4.618467330932617, floors None, score 78.3).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e039ddf0-f975-4bac-bb79-a775eed46a0f','version':2,
+  'outline':[[-122.9688936,45.2995647],[-122.9688936,45.2996097],[-122.9687976,45.2996097],[-122.9687976,45.2996907],[-122.9689556,45.2996907],[-122.9689556,45.2995647],[-122.9688936,45.2995647]]},
+]
+footprints.use(FOOTPRINTS, name='Minthorn, Dr. Henry J., House (Herbert Hoover House)')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f9033584-5812-4be6-be54-eb89f233141e','version':3,
+  'outline':[[-122.2855145,48.0652932],[-122.2854746,48.0653946],[-122.2856717,48.0654292],[-122.2857089,48.0653346],[-122.2856613,48.0653262],[-122.2856639,48.0653195],[-122.2855145,48.0652932]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='76001912'; NAME='Tulalip Indian Agency Office'; GERS='f9033584-5812-4be6-be54-eb89f233141e'
 ANCHOR=(-122.2856158,48.0653496)  # footprint vertex-mean, never NRHP locator

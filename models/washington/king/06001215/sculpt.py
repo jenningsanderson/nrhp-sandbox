@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b09f6a53-cc74-4770-8c03-7694ab3f1375','version':3,
+  'outline':[[-122.3325034,47.6081363],[-122.3325076,47.6081408],[-122.3328027,47.608017],[-122.332948,47.6079561],[-122.3328335,47.607832],[-122.3326909,47.607677],[-122.3324999,47.6077571],[-122.3326334,47.6079021],[-122.3325259,47.6079472],[-122.3323959,47.6078063],[-122.3322693,47.6078594],[-122.3323976,47.6079983],[-122.3323928,47.6080003],[-122.3324906,47.6081063],[-122.3324799,47.6081108],[-122.3325034,47.6081363]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '06001215', 'b09f6a53-cc74-4770-8c03-7694ab3f1375', 'YWCA Building--Seattle'

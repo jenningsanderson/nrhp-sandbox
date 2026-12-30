@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'30269477-96b5-47af-b67f-535b07362ffd','version':2,
+  'outline':[[-123.1036806,44.0448573],[-123.1036798,44.0449257],[-123.1037486,44.0449259],[-123.1037494,44.0448575],[-123.1036806,44.0448573]]},
+]
+footprints.use(FOOTPRINTS, name="Lane County Clerk's Building")
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='83004174'; AZ=270

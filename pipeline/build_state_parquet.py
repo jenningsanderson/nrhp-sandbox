@@ -12,7 +12,6 @@ Packages/parquet are NOT committed to GitHub: zip download / S3 publish.
 import argparse, hashlib, json, math, os, subprocess, sys, tempfile, time
 from pathlib import Path
 import yaml
-from pipeline import footprints
 
 YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the C one is about 9x faster
 
@@ -65,7 +64,6 @@ class Progress:
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("state_dir"); ap.add_argument("--out"); ap.add_argument("--limit", type=int)
     a = ap.parse_args(); state = Path(a.state_dir); state = (state if state.is_dir() else Path("models") / a.state_dir).resolve(); out = Path(a.out or f"{state.name}.parquet")
-    footprints.ensure(state.name)
     repo_path = lambda p: p.relative_to(state.parents[1]).as_posix()  # the file is public: no local paths
     public = state.parents[1] / "public" / "models" / state.name
     public.mkdir(parents=True, exist_ok=True)  # older scripts write here without creating it

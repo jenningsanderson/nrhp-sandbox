@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'52681c20-c8d3-48bb-8a2f-bd541d859090','version':1,
+  'outline':[[-122.6770605,45.5412665],[-122.6770768,45.541266],[-122.6770775,45.5411191],[-122.6770386,45.5410951],[-122.6763719,45.5410936],[-122.6763662,45.5412649],[-122.6766447,45.5412655],[-122.6770605,45.5412665]]},
+]
+footprints.use(FOOTPRINTS, name='Smithson and McKay Brothers Blocks')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

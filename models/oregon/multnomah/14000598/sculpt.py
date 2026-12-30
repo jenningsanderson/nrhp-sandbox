@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'196edbb9-e48b-46ab-836f-da80b4bd6f94','version':1,
+  'outline':[[-122.7063001,45.5308758],[-122.7063261,45.5309023],[-122.7063651,45.5309177],[-122.7064158,45.5308898],[-122.7064218,45.5308964],[-122.7064965,45.5308424],[-122.7064767,45.5308279],[-122.7065122,45.530803],[-122.706451,45.5307583],[-122.7064415,45.5307625],[-122.7064099,45.5307375],[-122.7064025,45.5307444],[-122.7063712,45.5307301],[-122.7063507,45.5307454],[-122.7063213,45.5307311],[-122.7062278,45.5307922],[-122.7062318,45.5307962],[-122.7062036,45.5308129],[-122.7062037,45.5308156],[-122.7062218,45.5308369],[-122.7062611,45.530859],[-122.7062762,45.5308534],[-122.7063018,45.5308704],[-122.7063001,45.5308758]]},
+]
+footprints.use(FOOTPRINTS, name='Honeyman, Walter B. & Myrtle E., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='14000598'; AZ=35

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 6/6 sash pairs 1st/single 2nd, front/rear stoops, 1980 screen room+deck E (footprint 17.5m long
 # merges lodge+deck). Match f471e45e 38.7m, 10285 Inside North Fork Rd at edge; 116c privy-size rejected.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f471e45e-b9a2-4d1a-9ce4-b7c4369b159f','version':1,
+  'outline':[[-114.3183387,48.8042166],[-114.3183415,48.8041374],[-114.3181109,48.804134],[-114.3181081,48.8042132],[-114.3183387,48.8042166]]},
+]
+footprints.use(FOOTPRINTS, name="Walsh's, Johnnie, Guest Lodge")
 from _big_horn_helpers import band,panels,shed_dormer
 REF='88001096'; GERS='f471e45e-b9a2-4d1a-9ce4-b7c4369b159f'
 b=B(REF,wall=(0.36,0.27,0.18),roof=(0.55,0.56,0.54),trim=(0.75,0.70,0.60),accent=(0.45,0.35,0.24))

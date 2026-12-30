@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st Queen Anne 50x28ft hip volume cross gables dominant east front gable, partial wrap shed porch, cutaway bays, weatherboard+imbricated shingle; photo east.
 # Footprint-rooted on Overture GERS d727fbda-5b65-4b43-b003-6a1842ac868d (queue area 133 m2, height 9.8, floors 2, score 78.0).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d727fbda-5b65-4b43-b003-6a1842ac868d','version':1,
+  'outline':[[-122.6507624,45.5212848],[-122.6507641,45.5213616],[-122.6509644,45.5213631],[-122.6509628,45.5212863],[-122.6507624,45.5212848]]},
+]
+footprints.use(FOOTPRINTS, name='Nelson, Otto W. and Ida L., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

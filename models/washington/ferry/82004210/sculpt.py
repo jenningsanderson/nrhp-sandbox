@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'049d2916-e0a6-4b4d-93df-8a83626a8815','version':4,
+  'outline':[[-118.6002319,48.884795],[-118.6002375,48.8849096],[-118.6004116,48.8849059],[-118.6004061,48.8847914],[-118.6002319,48.884795]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '82004210'; GERS = '049d2916-e0a6-4b4d-93df-8a83626a8815'; NAME = 'Curlew Bridge'

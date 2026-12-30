@@ -27,6 +27,12 @@ import io, json, math, shutil, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'995c5d60-f733-4b3b-86a6-7f1177335d53','version':2,
+  'outline':[[-114.3365419,48.4095195],[-114.3365839,48.4094997],[-114.3365866,48.4093643],[-114.3363255,48.4093661],[-114.3363201,48.409339],[-114.3360835,48.409339],[-114.3360807,48.409525],[-114.3362358,48.409525],[-114.3362358,48.4095033],[-114.3363337,48.4095015],[-114.3363337,48.4095213],[-114.3365419,48.4095195]]},
+]
+footprints.use(FOOTPRINTS)
 from PIL import Image, ImageDraw
 
 ROOT = _REPO
@@ -46,27 +52,7 @@ def plain_brick(color):
 bm.facade_texture = plain_brick  # no baked generic window
 
 def footprint():
-    # 2026-12-29 redo: stdlib WKB polygon parse (shapely not installed in
-    # this environment); same exterior ring + area centroid shapely gave.
-    import struct
-    cache = json.loads((ROOT/".cache-nrhp-match/overture-montana.json").read_text())
-    b = [x for x in cache["buildings"] if x["id"] == GERS][0]
-    raw = bytes.fromhex(b["geometry_wkb_hex"])
-    endian = "<" if raw[0] == 1 else ">"
-    gtype = struct.unpack_from(endian + "I", raw, 1)[0] % 1000
-    off = 5
-    if gtype == 6:  # MultiPolygon: first polygon
-        off += 4 + 5
-    elif gtype != 3:
-        raise ValueError(f"04001085 footprint WKB type {gtype}, expected Polygon")
-    nrings = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
-    rings = []
-    for _ in range(nrings):
-        n = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(endian + "dd", raw, off + i * 16)
-                      for i in range(n)])
-        off += n * 16
-    ring = rings[0][:-1]  # exterior, drop closing point
+    ring = footprints.ring(GERS)
     # polygon area centroid (shapely .centroid equivalent for a simple ring)
     a2 = cx = cy = 0.0
     for (x1, y1), (x2, y2) in zip(ring, ring[1:] + ring[:1]):

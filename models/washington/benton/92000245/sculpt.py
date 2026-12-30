@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0823f504-f378-4767-ab77-61d2d79e8f57','version':1,
+  'outline':[[-119.6477805,46.630435],[-119.6478396,46.6304352],[-119.6478427,46.6299873],[-119.6474354,46.629986],[-119.6474347,46.6300946],[-119.6468041,46.6300926],[-119.6468018,46.6304283],[-119.6471393,46.6304294],[-119.6471381,46.6305966],[-119.6472127,46.6305968],[-119.6472124,46.6306473],[-119.6473721,46.6306478],[-119.6473725,46.6305804],[-119.6477796,46.6305817],[-119.6477805,46.630435]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '92000245'; GERS = '0823f504-f378-4767-ab77-61d2d79e8f57'; NAME = 'Hanford B Reactor'

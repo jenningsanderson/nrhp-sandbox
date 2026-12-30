@@ -25,6 +25,12 @@ HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
 from sculpt_lib import UVSculptor, footprint_from_wkb, uv_transform, ModelSpec, write_model, run_uv_stages
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4be19ac7-b0fa-476a-8d40-9d6b9a27ad06','version':2,
+  'outline':[[-112.069544,46.6064357],[-112.0694204,46.6064015],[-112.069362,46.6065013],[-112.0694856,46.6065355],[-112.069544,46.6064357]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 import render_gltf_png

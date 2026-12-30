@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2c9ddd32-5109-44c7-8945-12bf506b7ffa','version':2,
+  'outline':[[-122.3591764,47.6266476],[-122.3591786,47.6263643],[-122.3590607,47.6263639],[-122.3590605,47.6263858],[-122.3588057,47.626385],[-122.3588059,47.626368],[-122.3586812,47.6263675],[-122.3586791,47.626649],[-122.3588658,47.6266497],[-122.358867,47.6264936],[-122.3589953,47.626494],[-122.3589941,47.626647],[-122.3591764,47.6266476]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '80004001', '2c9ddd32-5109-44c7-8945-12bf506b7ffa', 'De La Mar Apartments'

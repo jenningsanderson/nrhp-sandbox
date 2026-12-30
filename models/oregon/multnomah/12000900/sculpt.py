@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 6b6270fd-6780-4e46-9aeb-96ac7bcfdefa (queue area 675 m2, height 6.2, floors None, score 53.0). Front edge 19 (252deg, 20.8 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6b6270fd-6780-4e46-9aeb-96ac7bcfdefa','version':1,
+  'outline':[[-122.5899449,45.5379059],[-122.5899258,45.5379176],[-122.5898707,45.5378735],[-122.5898137,45.5379085],[-122.5898688,45.5379526],[-122.5898258,45.5379789],[-122.5898476,45.5379964],[-122.5897735,45.5380419],[-122.5898721,45.5381209],[-122.589863,45.5381265],[-122.5899357,45.5381847],[-122.5899693,45.5381641],[-122.5900162,45.5382016],[-122.5900433,45.5381849],[-122.5900993,45.5382297],[-122.590184,45.5381779],[-122.5901966,45.538188],[-122.5902767,45.5381389],[-122.5902153,45.5380898],[-122.5901783,45.5381125],[-122.5900022,45.5379715],[-122.5900162,45.537963],[-122.5899449,45.5379059]]},
+]
+footprints.use(FOOTPRINTS, name='Rose City Golf Clubhouse')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

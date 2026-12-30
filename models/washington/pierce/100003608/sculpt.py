@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'647552e5-2f32-4214-a4c0-4719f5651d0c','version':2,
+  'outline':[[-122.4874541,47.2670611],[-122.487607,47.2670629],[-122.4876097,47.2669482],[-122.4874488,47.2669501],[-122.4874541,47.2670611]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100003608'; GERS = '647552e5-2f32-4214-a4c0-4719f5651d0c'; NAME = 'Cushman Substation (Boundary Increase and Decrease)'

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS e4e3d484-f798-4355-b9be-ff5a98ec4fa1 (queue area 206 m2, height 4.537694931030273, floors None, score 34.3). Front edge 7 (351deg, 10.8 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e4e3d484-f798-4355-b9be-ff5a98ec4fa1','version':2,
+  'outline':[[-123.115565,44.6272847],[-123.1155275,44.6271205],[-123.1154862,44.6271253],[-123.1154829,44.627111],[-123.1154349,44.6271166],[-123.1154382,44.6271309],[-123.1153927,44.6271361],[-123.1154303,44.6273003],[-123.115565,44.6272847]]},
+]
+footprints.use(FOOTPRINTS, name='First Evangelical Church of Albany')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'56479ea8-82a2-4978-8f41-0f0026ec543b','version':1,
+  'outline':[[-122.3157248,47.5987445],[-122.3157202,47.5984251],[-122.3155009,47.5984266],[-122.315501,47.5984323],[-122.3154794,47.5984324],[-122.3154807,47.5985268],[-122.3155402,47.5985264],[-122.3155406,47.5985477],[-122.3154798,47.598548],[-122.315481,47.5986318],[-122.3155437,47.5986314],[-122.3155439,47.598648],[-122.315481,47.5986484],[-122.3154824,47.5987461],[-122.3157248,47.5987445]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '90001864', '56479ea8-82a2-4978-8f41-0f0026ec543b', 'Victorian Apartments'

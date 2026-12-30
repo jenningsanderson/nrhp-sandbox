@@ -25,6 +25,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'50de6561-f772-4f9c-b888-01c3eed0ca24','version':4,
+  'outline':[[-106.365683,45.324783],[-106.365589,45.324783],[-106.365589,45.324853],[-106.365683,45.324853],[-106.365683,45.324783]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "100008167", "50de6561-f772-4f9c-b888-01c3eed0ca24"
 TOWER, CAB, EAVE, TOTAL = 9.14, 2.285, 12.0, 13.2  # total incl lightning rod; roof cap 12.55  # 30ft tower; cab half-width
 

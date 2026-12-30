@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2bbbaea5-3096-4338-b4b3-7f9932e199f8','version':4,
+  'outline':[[-111.9684189,45.3074951],[-111.9685177,45.307399],[-111.968463,45.3073712],[-111.9683643,45.3074673],[-111.9684189,45.3074951]]},
+]
+footprints.use(FOOTPRINTS, name='Byam, Dr. Don L., House')
 from _t4_helpers import F, finish
 # Dr Don L Byam House, Nevada City. Text: 2st frame, originally 1863
 # false-front 18x40ft, remodeled 1870s gable front remains, gable roof

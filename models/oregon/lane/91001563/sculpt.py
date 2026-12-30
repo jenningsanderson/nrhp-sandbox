@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'45a59029-20bc-4000-9851-5ea3b392544e','version':3,
+  'outline':[[-123.0824346,44.0486427],[-123.0826922,44.0486413],[-123.0826913,44.0485513],[-123.0825676,44.048552],[-123.0825671,44.0485058],[-123.0824887,44.0485062],[-123.0824889,44.0485321],[-123.0824447,44.0485323],[-123.0824449,44.0485517],[-123.0823408,44.0485523],[-123.0823417,44.0486364],[-123.0823085,44.0486366],[-123.0823088,44.0486679],[-123.082309,44.0486828],[-123.0823656,44.0486825],[-123.0823655,44.04867],[-123.0824348,44.0486697],[-123.0824346,44.0486427]]},
+]
+footprints.use(FOOTPRINTS, name='Chi Psi Fraternity House')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="91001563";AZ=28

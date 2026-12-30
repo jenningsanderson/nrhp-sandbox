@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5c32c872-80f5-480e-8af4-eea8966ffaf1','version':1,
+  'outline':[[-122.9493783,46.1341916],[-122.9494589,46.1342906],[-122.9498657,46.1341316],[-122.9498033,46.1340549],[-122.9498728,46.1340277],[-122.9498872,46.1340454],[-122.9499051,46.1340384],[-122.9499929,46.1341463],[-122.9500433,46.1341267],[-122.9501288,46.1342317],[-122.950086,46.1342484],[-122.9501232,46.1342941],[-122.950166,46.1342774],[-122.9502832,46.1342315],[-122.9502903,46.1342403],[-122.9503755,46.134207],[-122.9503272,46.1341477],[-122.9502623,46.134173],[-122.9501808,46.1340729],[-122.9502303,46.1340535],[-122.9501425,46.1339456],[-122.9501189,46.1339548],[-122.9500247,46.1338392],[-122.9498018,46.1339263],[-122.9497685,46.1338853],[-122.9496902,46.1339159],[-122.9497851,46.1340326],[-122.9493783,46.1341916]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='85003016'; NAME='Longview Community Church'; GERS='5c32c872-80f5-480e-8af4-eea8966ffaf1'
 ANCHOR=(-122.9499997,46.1341011)  # footprint vertex-mean, never NRHP locator

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'aa30599c-55b8-4627-9000-b18ccc676e46','version':2,
+  'outline':[[-123.0614819,43.7965706],[-123.0614822,43.7964736],[-123.0612085,43.7964732],[-123.061178,43.796451],[-123.0611476,43.7964724],[-123.0611171,43.7964939],[-123.0611394,43.7965104],[-123.0611433,43.7965131],[-123.0611425,43.796672],[-123.0611424,43.7967016],[-123.061142,43.7968279],[-123.061142,43.7968397],[-123.061144,43.7968397],[-123.0612891,43.7968399],[-123.0612889,43.7968915],[-123.061358,43.7968916],[-123.0614247,43.7968917],[-123.0614248,43.7968409],[-123.0614812,43.7968409],[-123.0614819,43.7965706]]},
+]
+footprints.use(FOOTPRINTS, name='Cottage Grove Armory')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

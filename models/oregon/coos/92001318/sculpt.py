@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ef12cdef-6ffb-4541-a152-d506d81f684d','version':1,
+  'outline':[[-124.1881516,43.1757912],[-124.1884688,43.1757917],[-124.1884738,43.1756516],[-124.1881165,43.1756495],[-124.1881127,43.1757658],[-124.1881516,43.1757912]]},
+]
+footprints.use(FOOTPRINTS, name='Coquille City Hall')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="92001318";AZ=145

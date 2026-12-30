@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6beb0cb1-2448-403d-a3cc-79498d8995d4','version':2,
+  'outline':[[-122.4584918,47.2587617],[-122.4585329,47.258699],[-122.4585049,47.2586905],[-122.4585338,47.2586463],[-122.4584737,47.2586281],[-122.4584675,47.2586376],[-122.4583875,47.2586135],[-122.4583433,47.258681],[-122.4583032,47.2586689],[-122.4582504,47.2587496],[-122.4583827,47.2587895],[-122.4584018,47.2587604],[-122.4584602,47.258778],[-122.4584743,47.2587565],[-122.4584918,47.2587617]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '85001810'; GERS = '6beb0cb1-2448-403d-a3cc-79498d8995d4'; NAME = 'Murray, Frederick H., House'

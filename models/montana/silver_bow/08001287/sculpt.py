@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 08001287 Wold Barn Melrose MANUAL text-only photos not digitized. Text: 2st front-gabled main + 2st front-gable S addition + 1st shed E, log 1st square-hewn cement chink, board-batten frame 2nd, corrugated metal roofs, N double barn doors+hayloft door+diamond window, E 4 square loft windows, S paired doors. Match 3e3cd3b9 S of Melrose School W Hecla assumptive; queue lon -106.687 erroneous (Melrose -112.687).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3e3cd3b9-410f-4191-b12f-564c41d8ea39','version':2,
+  'outline':[[-112.6872895,45.6303911],[-112.6871675,45.6304076],[-112.6872065,45.6305478],[-112.6873285,45.6305313],[-112.6872895,45.6303911]]},
+]
+footprints.use(FOOTPRINTS, name='Wold Barn')
 from _big_horn_helpers import band,panels
 REF='08001287';GERS='3e3cd3b9-410f-4191-b12f-564c41d8ea39'
 b=B(REF,wall=(0.55,0.42,0.30),roof=(0.55,0.56,0.55),trim=(0.85,0.80,0.70),accent=(0.45,0.34,0.24))

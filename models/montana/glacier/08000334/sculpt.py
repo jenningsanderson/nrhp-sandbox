@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # parallel gable + 1985 office addition. Match d34187a3 named Logan Pass Visitor
 # Center 211m (point at pass/parking), footprint = upper+canopy+lower complex.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d34187a3-eec7-4654-9f1d-9404fdb90495','version':1,
+  'outline':[[-113.718117,48.6953409],[-113.7181523,48.6953338],[-113.7180843,48.6951855],[-113.717866,48.6952291],[-113.7179155,48.6953372],[-113.7177712,48.695366],[-113.7177552,48.6953313],[-113.7177972,48.6953113],[-113.7177044,48.6951089],[-113.7175326,48.6951432],[-113.7175663,48.6952167],[-113.7176325,48.6952035],[-113.717677,48.6953005],[-113.7177432,48.6954448],[-113.7177793,48.6954376],[-113.7178045,48.6954326],[-113.7177922,48.6954058],[-113.718117,48.6953409]]},
+]
+footprints.use(FOOTPRINTS, name='Logan Pass Visitor Center')
 from _big_horn_helpers import band,panels,win
 REF='08000334'; GERS='d34187a3-eec7-4654-9f1d-9404fdb90495'
 b=B(REF,wall=(0.58,0.52,0.44),roof=(0.36,0.30,0.24),trim=(0.30,0.24,0.18),accent=(0.48,0.40,0.32))

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'26278455-0894-4845-bf3f-bb6a8c67dc79','version':2,
+  'outline':[[-117.179371,46.7317531],[-117.1794733,46.7317499],[-117.1794643,46.7316098],[-117.1794758,46.7316074],[-117.1794529,46.7315428],[-117.1794736,46.7315389],[-117.1794013,46.7313496],[-117.1793811,46.7313529],[-117.1793446,46.7312499],[-117.1792129,46.7312719],[-117.1792502,46.7313755],[-117.1792308,46.7313791],[-117.1793011,46.7315705],[-117.1793219,46.7315662],[-117.179346,46.7316297],[-117.1793611,46.731628],[-117.179371,46.7317531]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='100004328'; NAME='Northern Pacific Railway Depot - Pullman'; GERS='26278455-0894-4845-bf3f-bb6a8c67dc79'
 ANCHOR=(-117.1793664,46.7315110)  # footprint vertex-mean, never NRHP locator

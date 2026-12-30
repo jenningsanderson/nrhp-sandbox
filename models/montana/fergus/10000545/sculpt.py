@@ -24,6 +24,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8108a610-72e3-4c33-80e9-91dc6257dab1','version':2,
+  'outline':[[-109.424025,47.058016],[-109.42405,47.057998],[-109.423945,47.057931],[-109.423861,47.057993],[-109.424009,47.058086],[-109.424068,47.058043],[-109.424025,47.058016]]},
+]
+footprints.use(FOOTPRINTS, name="Reed's Fort Post Office")
 from _batch2_finish import finish, panels
 
 def openings(b, edge_idx, count, h0, h1, w=0.9, arch=False, door_at=None):

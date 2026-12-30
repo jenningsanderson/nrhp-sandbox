@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'159bf39e-8b1d-4c33-a663-b7a8f81ed91b','version':2,
+  'outline':[[-122.5845712,45.5141843],[-122.5845746,45.514341],[-122.5846437,45.5143402],[-122.5846442,45.5143641],[-122.5847168,45.5143633],[-122.5847163,45.51434],[-122.5847577,45.5143395],[-122.5847587,45.5143844],[-122.5848914,45.514383],[-122.5848896,45.5143003],[-122.5848516,45.5143007],[-122.5848512,45.5142831],[-122.5848308,45.5142833],[-122.584829,45.5141975],[-122.5849651,45.5141961],[-122.5849628,45.5140874],[-122.584832,45.5140888],[-122.5848299,45.5139894],[-122.5848946,45.5139887],[-122.5848928,45.5139006],[-122.5848614,45.5139009],[-122.5848608,45.513871],[-122.5848927,45.5138707],[-122.584891,45.5137925],[-122.584781,45.5137936],[-122.5847838,45.5139252],[-122.5847362,45.5139257],[-122.5847366,45.5139418],[-122.5847262,45.5139419],[-122.5847258,45.5139206],[-122.5845124,45.5139229],[-122.5845131,45.513956],[-122.5845223,45.5139559],[-122.5845662,45.5139555],[-122.5845712,45.5141843]]},
+]
+footprints.use(FOOTPRINTS, name='Monastery of the Precious Blood')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_finish import finish

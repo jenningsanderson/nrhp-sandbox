@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 7st Roesch brick/concrete frame, ground 14ft +12ft stories, tripartite street facades, parapet, retail storefronts; photo NW/SW.
 # Footprint-rooted on Overture GERS db4e0acd-d414-48da-970c-c54b34443dc0 (queue area 784 m2, height None, floors 7, score 78.4).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'db4e0acd-d414-48da-970c-c54b34443dc0','version':1,
+  'outline':[[-118.0927413,45.3268112],[-118.0928718,45.3268895],[-118.0931628,45.3266496],[-118.092837,45.3264542],[-118.092709,45.3265598],[-118.0929043,45.3266768],[-118.0927413,45.3268112]]},
+]
+footprints.use(FOOTPRINTS, name='Roesch Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d7a64ace-f292-4baa-b40b-320cb11c34dc','version':2,
+  'outline':[[-122.4463343,47.2638952],[-122.4463535,47.2639175],[-122.4465428,47.2638425],[-122.4465304,47.2638281],[-122.4465478,47.2638212],[-122.4465111,47.2637785],[-122.446458,47.2637995],[-122.4464497,47.2637899],[-122.4462805,47.2638569],[-122.4463187,47.2639013],[-122.4463343,47.2638952]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '77001351'; GERS = 'd7a64ace-f292-4baa-b40b-320cb11c34dc'; NAME = 'Drum, Henry, House'

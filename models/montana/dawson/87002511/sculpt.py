@@ -25,6 +25,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f4115b12-cf63-48b1-a159-77ef7e9054a2','version':4,
+  'outline':[[-104.717751,47.104763],[-104.717754,47.104868],[-104.718081,47.104864],[-104.718078,47.104759],[-104.717751,47.104763]]},
+]
+footprints.use(FOOTPRINTS, name='Glendive Heat, Light and Power Company Power Plant')
 from _batch2_finish import finish, panels, gable_prism, hip_roof_bbox
 
 b = B("87002511", wall=(0.71, 0.59, 0.47), roof=(0.35, 0.33, 0.31),

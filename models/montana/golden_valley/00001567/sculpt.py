@@ -40,6 +40,12 @@ import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, write_model, ROOT, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'95f828d2-5249-4367-a090-a53e082d9952','version':4,
+  'outline':[[-108.9384006,46.2946763],[-108.9381549,46.2946787],[-108.9381578,46.294825],[-108.9384008,46.2948228],[-108.9384023,46.2948987],[-108.938464,46.2948981],[-108.9384632,46.2948574],[-108.9384712,46.2948573],[-108.9384703,46.2948091],[-108.9386376,46.2948076],[-108.9386358,46.2947149],[-108.9384014,46.2947171],[-108.9384006,46.2946763]]},
+]
+footprints.use(FOOTPRINTS)
 
 REF, GERS = "00001567", "95f828d2-5249-4367-a090-a53e082d9952"
 # front mass (east), rear mass (west); x east, y north

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Tudor Revival/Arts&Crafts irregular plan (footprint rectangle caveat), white-painted brick 1st floor, half-timbered upper + projecting east gable over 2st bowed bay, multiple composition gables, east portico/terrace, double-gable north dormer, 2 chimneys; photos east front, north, south, west
 # Footprint-rooted on Overture GERS 25de9797-c86c-4558-9579-324dc1b983f4 (queue area 230 m2, height 11.6, floors 3, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'25de9797-c86c-4558-9579-324dc1b983f4','version':1,
+  'outline':[[-122.6447757,45.5403671],[-122.6447746,45.5402384],[-122.6445683,45.5402392],[-122.6445695,45.540368],[-122.6447757,45.5403671]]},
+]
+footprints.use(FOOTPRINTS, name='Miller, Henry B., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 5st Police Block 95x100ft steel/concrete brick+limestone, south monumental entry rusticated base, 3st shaft arched windows quoins cornice; historic+later photos.
 # Footprint-rooted on Overture GERS 8fd27f9e-1bb5-4ff3-a6d3-0eff29105187 (queue area 906 m2, height 29.2, floors 5, score 78.3).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8fd27f9e-1bb5-4ff3-a6d3-0eff29105187','version':1,
+  'outline':[[-122.6732107,45.5207649],[-122.6730677,45.5210271],[-122.6734153,45.5211202],[-122.6735583,45.520858],[-122.6732107,45.5207649]]},
+]
+footprints.use(FOOTPRINTS, name='Portland Police Block')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

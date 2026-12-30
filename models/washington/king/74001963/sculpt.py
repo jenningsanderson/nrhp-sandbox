@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c5ca9026-4b83-48cd-9b9c-768fb88d3c1b','version':2,
+  'outline':[[-121.8254159,47.5283257],[-121.82562,47.5286107],[-121.8256399,47.5286237],[-121.8256645,47.5286323],[-121.8256917,47.5286359],[-121.8257194,47.528634],[-121.825745,47.528627],[-121.8257667,47.5286152],[-121.8257824,47.5285998],[-121.825791,47.5285819],[-121.8257917,47.5285632],[-121.8257845,47.5285451],[-121.8255903,47.5282677],[-121.8254159,47.5283257]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '74001963', 'c5ca9026-4b83-48cd-9b9c-768fb88d3c1b', 'Snoqualmie Depot'

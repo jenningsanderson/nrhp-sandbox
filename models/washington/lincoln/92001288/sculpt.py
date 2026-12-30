@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'afc5a19c-3ccc-4c4f-8f02-324cbea0b045','version':2,
+  'outline':[[-118.2547641,47.4799585],[-118.2547626,47.4801564],[-118.2551393,47.4801577],[-118.2551408,47.4799598],[-118.2547641,47.4799585]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '92001288'; GERS = 'afc5a19c-3ccc-4c4f-8f02-324cbea0b045'; NAME = 'Harrington Bank Block and Opera House'

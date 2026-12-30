@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5ac97082-596a-461c-807d-a02911ec802a','version':1,
+  'outline':[[-121.4734381,46.7631714],[-121.4734377,46.7632367],[-121.4735519,46.763237],[-121.4735522,46.7631718],[-121.4734381,46.7631714]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='91000189'; NAME='Three Lakes Patrol Cabin'; GERS='5ac97082-596a-461c-807d-a02911ec802a'
 ANCHOR=(-121.4734950,46.7632042)  # footprint vertex-mean, never NRHP locator

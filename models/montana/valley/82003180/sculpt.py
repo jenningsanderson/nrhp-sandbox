@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'47a586be-b34e-4f6a-ae5e-6382b05cd627','version':2,
+  'outline':[[-106.3552588,48.1322189],[-106.3554461,48.1322329],[-106.3554653,48.1321187],[-106.355455,48.132118],[-106.355458,48.1321004],[-106.3554093,48.1320967],[-106.3554066,48.1321128],[-106.3553557,48.132109],[-106.3553593,48.1320873],[-106.3552925,48.1320824],[-106.3552892,48.132102],[-106.3552776,48.1321012],[-106.3552703,48.1321448],[-106.3552554,48.1321437],[-106.3552464,48.1321972],[-106.3552622,48.1321984],[-106.3552588,48.1322189]]},
+]
+footprints.use(FOOTPRINTS, name='Sargent, Charles C., House')
 from _t4_helpers import F, finish
 # Sargent House, Nashua. Text: 1.5st Arts&Crafts bungalow, frame, shingle
 # siding, concrete foundation, 31x42ft excl porches, gable roof projecting

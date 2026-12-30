@@ -26,6 +26,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'00e6a772-ab44-488e-bdc1-eaca2910f9bc','version':4,
+  'outline':[[-114.8629724,48.7091802],[-114.8628904,48.7091068],[-114.8627496,48.7091753],[-114.8628316,48.7092487],[-114.8629724,48.7091802]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "100011583", "00e6a772-ab44-488e-bdc1-eaca2910f9bc"
 EU=(0.596,-0.803); EV=(0.803,0.596); ORIGIN=(-5.17,-3.79)  # front edge midpoint
 def T(u,v): return [ORIGIN[0]+u*EU[0]+v*EV[0], ORIGIN[1]+u*EU[1]+v*EV[1]]

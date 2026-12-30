@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 75d04cb3-2a69-4bf8-918d-267753814935 (queue area 697 m2, height 5.0859375, floors None, score 45.0). Front edge 2 (S, 50.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'75d04cb3-2a69-4bf8-918d-267753814935','version':1,
+  'outline':[[-123.3677498,43.2138694],[-123.3679812,43.2138163],[-123.3679194,43.2137036],[-123.3673384,43.213863],[-123.3674002,43.2139741],[-123.3676117,43.2139105],[-123.3676245,43.2139403],[-123.3677689,43.2139073],[-123.3677498,43.2138694]]},
+]
+footprints.use(FOOTPRINTS, name="Oregon State Soldier's Home Hospital")
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='12000079'; AZ=0; EAVE=5.6; TOTAL=8.8; FRONT=2

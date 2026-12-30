@@ -23,6 +23,12 @@ import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'840fedb8-684a-4b15-bf1b-0986a3533ff1','version':4,
+  'outline':[[-114.4779513,47.0036632],[-114.477997,47.0035559],[-114.4779228,47.0035412],[-114.477877,47.0036485],[-114.4779513,47.0036632]]},
+]
+footprints.use(FOOTPRINTS, name="Bestwick's Market")
 ROOT = _REPO
 REF = "96001600"; rec = record(REF)
 b = B(REF, wall=(0.92,0.90,0.85), roof=(0.58,0.58,0.55), trim=(0.92,0.90,0.84), accent=(0.25,0.32,0.28))

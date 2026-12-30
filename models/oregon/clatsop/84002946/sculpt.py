@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS e469ae10-b8ae-4269-ac97-5d5c926285c8 (queue area 403 m2, height 6.698513031005859, floors None, score 45.0). Front edge 6 (S, 14.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e469ae10-b8ae-4269-ac97-5d5c926285c8','version':2,
+  'outline':[[-123.8111033,46.190403],[-123.8110086,46.1904454],[-123.811111,46.190555],[-123.8112057,46.1905126],[-123.811227,46.1905353],[-123.8113841,46.1904649],[-123.8112488,46.1903203],[-123.8110917,46.1903906],[-123.8111033,46.190403]]},
+]
+footprints.use(FOOTPRINTS, name='Astoria Fire House No. 2')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='84002946'; AZ=0; EAVE=12.6; TOTAL=13.3; FRONT=6

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a3577a8e-cb61-4388-b78a-018f17a6eca3','version':2,
+  'outline':[[-122.2061596,47.9772205],[-122.2061631,47.9773112],[-122.2060482,47.9773132],[-122.2060568,47.9775367],[-122.2062524,47.9775334],[-122.2062536,47.9775659],[-122.2062335,47.9775662],[-122.2062364,47.9776409],[-122.2063188,47.9776394],[-122.2063246,47.9777913],[-122.2065565,47.9777873],[-122.2065463,47.977522],[-122.2070008,47.9775142],[-122.2069924,47.9772969],[-122.2063478,47.977308],[-122.2063443,47.9772173],[-122.2064301,47.9772159],[-122.2064127,47.9767637],[-122.205928,47.9767721],[-122.2059454,47.9772242],[-122.2061596,47.9772205]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='75001870'; NAME='Snohomish County Courthouse'; GERS='a3577a8e-cb61-4388-b78a-018f17a6eca3'
 ANCHOR=(-122.2063276,47.9773870)  # footprint vertex-mean, never NRHP locator

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st Queen Anne 35x56ft crossed gables 45deg L open NW octagonal cupola over recessed porch, west principal facade, greenish-gold two shades white trim reddish sashes, shingle gables, hip bays south/east, rear kitchen/bedroom wings, basalt foundation, slender corbelled chimney; photos west facade, upper west/north/south, east rear
 # Footprint-rooted on Overture GERS 5e88509c-721e-4575-ac8f-9e4ec257d916 (queue area 192 m2, height 6.132861614227295, floors None, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5e88509c-721e-4575-ac8f-9e4ec257d916','version':2,
+  'outline':[[-118.7845757,45.6719324],[-118.7845283,45.6718582],[-118.7844415,45.6718852],[-118.7844352,45.6718752],[-118.7843672,45.6718964],[-118.7843728,45.6719052],[-118.7843304,45.6719184],[-118.7843893,45.6720107],[-118.7845623,45.6719568],[-118.7845757,45.6719324]]},
+]
+footprints.use(FOOTPRINTS, name='Johnson--Ellis House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

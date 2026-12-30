@@ -19,7 +19,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 7.8x17.8m/131m2 vs 6.1x15.85m/97m2 text: oversize, labelled, fit judge >=2.5.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t5_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f79c2b2b-2712-4c88-a49f-5f8f616fd04a','version':1,
+  'outline':[[-110.1698819,47.8858097],[-110.1699811,47.8858088],[-110.1699779,47.8856498],[-110.1698787,47.8856507],[-110.1698819,47.8858097]]},
+]
+footprints.use(FOOTPRINTS, name='Eagle Butte School')
 from _big_horn_helpers import band, panels, win
 REF='08001383'; GERS='f79c2b2b-2712-4c88-a49f-5f8f616fd04a'
 b=B(REF, wall=(0.70,0.63,0.52), roof=(0.30,0.27,0.24), trim=(0.85,0.82,0.74), accent=(0.55,0.48,0.38))

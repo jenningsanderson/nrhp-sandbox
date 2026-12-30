@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 0b877c17-db6d-4777-bcd2-0ac57567450d (queue area 116 m2, height 10.3, floors 3, score 34.3). Front edge 3 (11.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0b877c17-db6d-4777-bcd2-0ac57567450d','version':1,
+  'outline':[[-122.6520841,45.5373452],[-122.6521687,45.5373444],[-122.6521682,45.5373158],[-122.652189,45.5373156],[-122.6521871,45.5372105],[-122.6521261,45.537211],[-122.6521263,45.5372258],[-122.6520827,45.5372262],[-122.6520835,45.5372687],[-122.6520706,45.5372688],[-122.6520715,45.5373167],[-122.6520835,45.5373166],[-122.6520841,45.5373452]]},
+]
+footprints.use(FOOTPRINTS, name='Povey, John E. G., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

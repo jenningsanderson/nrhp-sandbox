@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 86000891 Southern Hotel Joliet MANUAL TierC t4. Text+photos read/viewed: 2st common-bond brick, sandstone ashlar foundation, flat roof decorated cornice, facade symmetrical centered door+porch redwood posts flat hip porch roof, 2nd door to porch flanked tall 1/1, sidewalls row of 10 segmental-arch 1/1, concrete stucco garage addition end. Match 7866c7ba S of Central/202 S Main assumptive; fbcc Fire Hall claimed rejected, 3eede/dfc6 N-side rejected.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7866c7ba-23a3-4950-8ed5-3b61450d99da','version':2,
+  'outline':[[-108.969789,45.484497],[-108.970147,45.484353],[-108.970079,45.48427],[-108.969721,45.484414],[-108.969789,45.484497]]},
+]
+footprints.use(FOOTPRINTS, name='Southern Hotel')
 from _big_horn_helpers import band,panels
 REF='86000891';GERS='7866c7ba-23a3-4950-8ed5-3b61450d99da'
 b=B(REF,wall=(0.62,0.36,0.28),roof=(0.35,0.33,0.32),trim=(0.82,0.76,0.66),accent=(0.5,0.3,0.24))

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 637b8976-752b-4ceb-b407-263cbece3058 (queue area 595 m2, height 6.723823547363281, floors 2, score 51.7). Front edge 2 (356deg, 15.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'637b8976-752b-4ceb-b407-263cbece3058','version':2,
+  'outline':[[-123.0902409,44.0494922],[-123.0902162,44.0494921],[-123.0902146,44.049824],[-123.0904137,44.0498242],[-123.0904149,44.0494922],[-123.0902986,44.0494922],[-123.0902986,44.0494768],[-123.090241,44.0494768],[-123.0902409,44.0494922]]},
+]
+footprints.use(FOOTPRINTS, name='Quackenbush Hardware Store')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # corrected point 7m from footprint. Identity certain, footprint merged complex.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t3_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ea16349d-f215-428b-a0e4-2ee1abc7eb04','version':3,
+  'outline':[[-114.8904787,47.1950498],[-114.8905085,47.1945804],[-114.8903731,47.1945765],[-114.8903751,47.1945455],[-114.8900779,47.1945368],[-114.8900671,47.1947078],[-114.8902464,47.1947131],[-114.8902337,47.1949132],[-114.8902004,47.1949122],[-114.8902027,47.1948758],[-114.8901358,47.1948739],[-114.8901312,47.1949467],[-114.8902276,47.1949495],[-114.8902218,47.1950404],[-114.8902765,47.195042],[-114.8902721,47.1951112],[-114.8899925,47.195103],[-114.8899825,47.1952613],[-114.8902754,47.1952698],[-114.8902732,47.1953044],[-114.8904568,47.1953098],[-114.890471,47.195087],[-114.8904079,47.1950851],[-114.8904102,47.1950478],[-114.8904787,47.1950498]]},
+]
+footprints.use(FOOTPRINTS, name='Superior School')
 from _big_horn_helpers import band,panels,shed_dormer
 REF='97000253'; GERS='ea16349d-f215-428b-a0e4-2ee1abc7eb04'
 b=B(REF,wall=(0.55,0.33,0.26),roof=(0.32,0.30,0.29),trim=(0.88,0.84,0.76),accent=(0.62,0.42,0.33))

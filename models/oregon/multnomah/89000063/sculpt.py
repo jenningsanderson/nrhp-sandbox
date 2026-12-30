@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS d14dcd45-7f13-4842-b044-9827c628e40c (queue area 280 m2, height 8.5, floors 2, score 45.0). Front edge 9 (S, 6.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d14dcd45-7f13-4842-b044-9827c628e40c','version':1,
+  'outline':[[-122.6424285,45.5407968],[-122.6424287,45.5408312],[-122.6425625,45.5408309],[-122.6425623,45.5407928],[-122.6426657,45.5407925],[-122.6426651,45.5406914],[-122.6425868,45.5406916],[-122.6425869,45.5407107],[-122.6425175,45.5407109],[-122.6425173,45.5406808],[-122.6424345,45.540681],[-122.6424345,45.5406862],[-122.6423955,45.5406863],[-122.642396,45.5407968],[-122.6424285,45.5407968]]},
+]
+footprints.use(FOOTPRINTS, name='Gilliland, Lewis T., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='89000063'; AZ=0; EAVE=5.0; TOTAL=8.6; FRONT=9

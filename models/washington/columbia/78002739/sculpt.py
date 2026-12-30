@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'53723b24-3983-4b26-a91b-8ea8a2cbd251','version':2,
+  'outline':[[-118.1275146,46.5194897],[-118.127512,46.5194204],[-118.1273615,46.519423],[-118.1273641,46.5194924],[-118.1275146,46.5194897]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '78002739'; GERS = '53723b24-3983-4b26-a91b-8ea8a2cbd251'; NAME = 'Bank of Starbuck'
 ANCHOR = (-118.127438, 46.5194564)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 1.49  # local u axis, degrees from east

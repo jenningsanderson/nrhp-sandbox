@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS aa98abd9-ec7f-45f4-beff-7d6b795eadb1 (queue area 438 m2, height 7.732974529266357, floors None, score 34.4). Front edge 3 (29.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'aa98abd9-ec7f-45f4-beff-7d6b795eadb1','version':2,
+  'outline':[[-124.2181407,43.3678595],[-124.2183231,43.3678614],[-124.2183284,43.3675943],[-124.2181461,43.3675924],[-124.2181407,43.3678595]]},
+]
+footprints.use(FOOTPRINTS, name='Myrtle Arms Apartment Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

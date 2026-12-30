@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st balloon-frame weatherboard Rural Gothic, east front two doors, full-width east porch 5 beams, 8/12 split-shake gable, single-hung sash; photo east+side.
 # Footprint-rooted on Overture GERS 79a06443-db89-43cb-84f4-72734e5e5904 (queue area 90 m2, height 4.756575584411621, floors None, score 78.9).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'79a06443-db89-43cb-84f4-72734e5e5904','version':2,
+  'outline':[[-123.2397648,43.9181733],[-123.2396736,43.9181723],[-123.2396712,43.9182824],[-123.2397624,43.9182834],[-123.2397648,43.9181733]]},
+]
+footprints.use(FOOTPRINTS, name='Sutherland, John, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

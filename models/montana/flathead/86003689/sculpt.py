@@ -26,6 +26,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'59c17a82-8ef5-42e3-ad5a-de099bf16902','version':1,
+  'outline':[[-113.9071808,48.8960727],[-113.9073174,48.8960723],[-113.9073144,48.8960213],[-113.907178,48.8960248],[-113.9071808,48.8960727]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "86003689", "59c17a82-8ef5-42e3-ad5a-de099bf16902"
 # cabin body x[-3.95,1.55] (5.5m), porch x[1.55,3.95] (2.4m); width y[-3.05,3.05]
 X0, XW, X1, Y0, Y1, EAVE, RIDGE = -3.95, 1.55, 3.95, -3.05, 3.05, 2.6, 4.3

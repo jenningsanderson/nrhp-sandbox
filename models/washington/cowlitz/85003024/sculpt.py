@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7d0d1b88-36d3-42f0-bcb3-89fca190589f','version':1,
+  'outline':[[-122.9349955,46.1352025],[-122.9350482,46.1350662],[-122.9347559,46.1350118],[-122.9347375,46.1350595],[-122.9346879,46.1350503],[-122.9346743,46.1350855],[-122.9347242,46.1350948],[-122.9347039,46.1351441],[-122.9348772,46.1351804],[-122.9349955,46.1352025]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='85003024'; NAME='Tyni Building'; GERS='7d0d1b88-36d3-42f0-bcb3-89fca190589f'
 ANCHOR=(-122.9348005,46.1350995)  # footprint vertex-mean, never NRHP locator

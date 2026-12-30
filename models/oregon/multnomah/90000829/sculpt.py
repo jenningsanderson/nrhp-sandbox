@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Colonial Revival L-plan weatherboard, north facade central Tuscan portico, Palladian window, 3 dormers centre arched, boxed eaves returns, shutters; photo north.
 # Footprint-rooted on Overture GERS 34d3113f-cc00-40c8-a431-d2887cf8b4bd (queue area 275 m2, height 6.5, floors 2, score 78.7).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'34d3113f-cc00-40c8-a431-d2887cf8b4bd','version':1,
+  'outline':[[-122.6973413,45.5134831],[-122.6974246,45.5135034],[-122.6974585,45.5134589],[-122.6974888,45.5133784],[-122.6974458,45.513362],[-122.6973876,45.5133553],[-122.6973686,45.5133807],[-122.6972717,45.5133544],[-122.6972655,45.5133655],[-122.6972271,45.5133521],[-122.6971791,45.5134376],[-122.6972873,45.51347],[-122.6972769,45.5134874],[-122.6973243,45.5135038],[-122.6973413,45.5134831]]},
+]
+footprints.use(FOOTPRINTS, name='Nichols, Dr. Herbert S., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

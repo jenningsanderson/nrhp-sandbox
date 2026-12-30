@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st wood Queen Anne/Foursquare, wrap porch turned posts around corner bay, intersecting hips, ornamental gabled dormers patterned shingles, drop siding; photo front/corner.
 # Footprint-rooted on Overture GERS f95e6994-d980-4163-b568-f8db4d3bb687 (queue area 187 m2, height 6.232443809509277, floors None, score 78.7).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f95e6994-d980-4163-b568-f8db4d3bb687','version':2,
+  'outline':[[-122.7948121,44.7981952],[-122.7948133,44.7981216],[-122.7947679,44.7981212],[-122.7947685,44.7980822],[-122.7946303,44.798081],[-122.7946095,44.798103],[-122.7946131,44.7981156],[-122.7946129,44.7981265],[-122.7945948,44.7981263],[-122.7945943,44.7981557],[-122.7946109,44.7981558],[-122.7946103,44.7981882],[-122.7946915,44.798189],[-122.7946913,44.7982001],[-122.7947699,44.7982008],[-122.79477,44.7981949],[-122.7948121,44.7981952]]},
+]
+footprints.use(FOOTPRINTS, name='Brown, Charles and Martha, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

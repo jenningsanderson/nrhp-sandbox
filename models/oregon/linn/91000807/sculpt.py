@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'282a47b1-6637-4611-8b73-c50b1da981e4','version':2,
+  'outline':[[-122.9848014,44.3953731],[-122.9846137,44.3953724],[-122.9846127,44.3955238],[-122.9846636,44.395524],[-122.9846635,44.395547],[-122.9847681,44.3955474],[-122.9847682,44.3955263],[-122.984854,44.3955266],[-122.9848548,44.3954116],[-122.9848012,44.3954114],[-122.9848014,44.3953731]]},
+]
+footprints.use(FOOTPRINTS, name='First Baptist Church of Brownsville')
 REF="91000807"; AZ=20  # indep: tower+front gable as photo
 # Evidence: Brownsville Baptist 1906-07, Late Gothic Revival wood frame,
 # weatherboard + shingle, cross-gabled steeply pitched wood-shingle roof,

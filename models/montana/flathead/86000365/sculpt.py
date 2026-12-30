@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Queue lon -108 = UTM zone mislabel; corrected -114.202,48.831: 336e7434 named
 # Bowman Ranger Station 42.6m, 5738 Bowman Lake Rd at edge.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'336e7434-0c2c-4959-a067-cb957e01c9c2','version':1,
+  'outline':[[-114.2021196,48.8307686],[-114.2022519,48.830784],[-114.2023005,48.8306031],[-114.2021682,48.8305877],[-114.2021196,48.8307686]]},
+]
+footprints.use(FOOTPRINTS, name='Skyland Camp--Bowman Lake Ranger Station')
 from _big_horn_helpers import band,panels
 REF='86000365'; GERS='336e7434-0c2c-4959-a067-cb957e01c9c2'
 b=B(REF,wall=(0.39,0.30,0.20),roof=(0.38,0.34,0.30),trim=(0.34,0.26,0.18),accent=(0.50,0.40,0.28))

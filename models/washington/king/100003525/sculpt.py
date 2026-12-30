@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'185260f6-370f-430b-9bd3-a945e0455bf9','version':1,
+  'outline':[[-122.3222026,47.6252467],[-122.3218813,47.6252442],[-122.3218797,47.6253387],[-122.3218537,47.6253385],[-122.3218526,47.6254015],[-122.3219775,47.6254025],[-122.3219778,47.625385],[-122.3222002,47.6253868],[-122.3222026,47.6252467]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '100003525', '185260f6-370f-430b-9bd3-a945e0455bf9', 'Daughters of the American Revolution-Rainier Chapter House'

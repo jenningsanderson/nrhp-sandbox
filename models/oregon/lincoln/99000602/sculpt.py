@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3cb32198-0d40-4590-aca6-9aa1adb4e710','version':3,
+  'outline':[[-123.9384196,44.6250742],[-123.9384227,44.6249379],[-123.9382859,44.6249364],[-123.9382829,44.6250726],[-123.9384196,44.6250742]]},
+]
+footprints.use(FOOTPRINTS, name='Pacific Spruce Saw Mill Tenant Houses')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_finish import finish

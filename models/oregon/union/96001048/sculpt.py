@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'46695797-63aa-4529-9c2b-c26d8cf551ab','version':4,
+  'outline':[[-118.1048504,45.3264644],[-118.1048516,45.3262935],[-118.104696,45.326293],[-118.1046949,45.3264658],[-118.104719,45.3264658],[-118.1047187,45.3265062],[-118.1048233,45.3265065],[-118.1048236,45.3264643],[-118.1048504,45.3264644]]},
+]
+footprints.use(FOOTPRINTS, name='Stange, August J., House')
 from _oregon_helpers import T,panels,band
 from _oregon_finish import finish
 def dormer(b,x,y,yaw):

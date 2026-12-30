@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dfe690d9-cff7-463d-afc7-17f4acb70f03','version':1,
+  'outline':[[-121.6186991,46.9948214],[-121.618806,46.9948193],[-121.6187966,46.9947302],[-121.618686,46.9947327],[-121.6186991,46.9948214]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000178'; GERS = 'dfe690d9-cff7-463d-afc7-17f4acb70f03'; NAME = 'Huckleberry Creek Patrol Cabin'

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fcb63cf8-e14a-4895-b979-4b0024207db9','version':2,
+  'outline':[[-118.736048,48.6446945],[-118.7359927,48.6446983],[-118.736005,48.6447765],[-118.7362266,48.6447614],[-118.7362175,48.6447031],[-118.7361481,48.6447078],[-118.7361397,48.6446541],[-118.7360427,48.6446607],[-118.736048,48.6446945]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '11000279'; GERS = 'fcb63cf8-e14a-4895-b979-4b0024207db9'; NAME = 'Slagle, Jesse W. & Elizabeth, House'

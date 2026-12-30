@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st+attic red-brick Queen Anne/Eastlake, 33x44ft widest, irregular cross plan (footprint rectangle fills notches - caveat), steep mixed roof central A-roof ridge 13ft above attic floor +5 gables/hips, front slanted bay, east square bays, NW 2nd-floor balcony over entry, front porch tapered columns, 3 chimneys; photos NW/SE corners, east bay, balcony (front obscured by trees)
 # Footprint-rooted on Overture GERS 1b205872-4ecd-4519-916c-a131f8934c93 (queue area 182 m2, height 11.0, floors 2, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1b205872-4ecd-4519-916c-a131f8934c93','version':1,
+  'outline':[[-122.6420152,45.5039701],[-122.642016,45.50384],[-122.6418548,45.5038395],[-122.641854,45.5039696],[-122.6420152,45.5039701]]},
+]
+footprints.use(FOOTPRINTS, name='Buckler-Henry House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

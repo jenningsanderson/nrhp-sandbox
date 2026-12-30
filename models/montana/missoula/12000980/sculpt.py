@@ -21,6 +21,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f248d1ee-be9e-4726-b7a7-22e8f85f118f','version':4,
+  'outline':[[-114.62628,47.21928],[-114.626166,47.219239],[-114.626128,47.219289],[-114.626242,47.219329],[-114.62628,47.21928]]},
+]
+footprints.use(FOOTPRINTS, name='Ressler, Guy, Homestead House')
 from _batch2_finish import finish, panels
 
 def openings(b, edge_idx, count, h0, h1, w=0.9, arch=False, door_at=None):

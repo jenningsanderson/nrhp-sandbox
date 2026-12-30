@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 8289af05-00d9-44cf-92ce-596b11215b06 (queue area 445 m2, height 6.262899875640869, floors None, score 37.2). Front edge 7 (S, 13.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8289af05-00d9-44cf-92ce-596b11215b06','version':2,
+  'outline':[[-123.370534,44.541276],[-123.370535,44.541331],[-123.370712,44.54133],[-123.370711,44.541275],[-123.370843,44.541274],[-123.370842,44.541202],[-123.370711,44.541203],[-123.370711,44.541155],[-123.370536,44.541156],[-123.370537,44.541185],[-123.370423,44.541185],[-123.370424,44.541277],[-123.370534,44.541276]]},
+]
+footprints.use(FOOTPRINTS, name='Philomath College')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

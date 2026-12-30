@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'13e32769-c15d-4c3f-ac38-2ddb6f4d3cfb','version':4,
+  'outline':[[-121.344052,44.1854265],[-121.3440543,44.1853695],[-121.3439244,44.1853669],[-121.3439212,44.1854469],[-121.343952,44.1854476],[-121.3439503,44.1854898],[-121.3440629,44.1854921],[-121.3440609,44.1855402],[-121.3440034,44.185539],[-121.3439999,44.1856262],[-121.3440535,44.1856273],[-121.344053,44.18564],[-121.3441415,44.1856418],[-121.3441436,44.1855868],[-121.3441972,44.1855879],[-121.3442035,44.1854296],[-121.344052,44.1854265]]},
+]
+footprints.use(FOOTPRINTS, name='Gerking, Jonathan N.B., Homestead')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

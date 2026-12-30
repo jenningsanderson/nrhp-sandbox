@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 757ca535-1eab-4e03-a41d-ad25665554a2 (queue area 1352 m2, height 6.528492450714111, floors None, score 34.5). Front edge 10 (34.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'757ca535-1eab-4e03-a41d-ad25665554a2','version':2,
+  'outline':[[-121.785251,42.224192],[-121.784912,42.224015],[-121.784831,42.2241],[-121.784963,42.224169],[-121.784922,42.224213],[-121.78478,42.224139],[-121.784694,42.22423],[-121.784823,42.224297],[-121.784778,42.224345],[-121.784636,42.224271],[-121.784547,42.224365],[-121.784889,42.224544],[-121.784975,42.224454],[-121.784828,42.224377],[-121.784873,42.224329],[-121.785031,42.224411],[-121.785122,42.224316],[-121.784997,42.22425],[-121.785032,42.224213],[-121.785165,42.224282],[-121.785251,42.224192]]},
+]
+footprints.use(FOOTPRINTS, name='Valley Hospital')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

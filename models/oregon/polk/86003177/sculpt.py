@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st vernacular/Italianate balloon frame, south front, intersecting gable boxed cornice, 2st polygonal front bay, two corner porches, lap siding; SW tower lost 1962 not modelled; photo south.
 # Footprint-rooted on Overture GERS 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4 (queue area 205 m2, height 3.402059555053711, floors None, score 78.9).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4','version':2,
+  'outline':[[-123.1886756,44.851412],[-123.1887668,44.8514125],[-123.1887679,44.8513232],[-123.1886579,44.8513225],[-123.1886577,44.8513396],[-123.1885919,44.8513392],[-123.188591,44.8514153],[-123.188528,44.8514149],[-123.1885274,44.8514662],[-123.1885984,44.8514666],[-123.1885983,44.8514788],[-123.1886748,44.8514793],[-123.1886756,44.851412]]},
+]
+footprints.use(FOOTPRINTS, name='Wheeler, J. A., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

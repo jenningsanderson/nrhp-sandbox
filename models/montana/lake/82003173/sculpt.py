@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # 8.6x6.0 oversize vs nominal - labelled. East front=edge3, west=edge1.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f335be51-a1d9-4cfd-a0c6-c22a6251e647','version':4,
+  'outline':[[-114.0879488,47.4056261],[-114.0880238,47.4056453],[-114.0880647,47.4055723],[-114.0879896,47.4055531],[-114.0879488,47.4056261]]},
+]
+footprints.use(FOOTPRINTS, name='Fort Connah Site')
 from _big_horn_helpers import band,panels
 from _oregon_tranche1_helpers import gable_prism
 REF='82003173'; GERS='f335be51-a1d9-4cfd-a0c6-c22a6251e647'

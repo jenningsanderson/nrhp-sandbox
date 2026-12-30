@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'067c50c2-ee60-4f99-91fc-48c9a60cb346','version':3,
+  'outline':[[-123.0771377,44.0440218],[-123.0771377,44.0440528],[-123.0771378,44.0440893],[-123.076882,44.0440894],[-123.076882,44.0440223],[-123.0767214,44.0440223],[-123.0767214,44.0440657],[-123.0767214,44.0441308],[-123.0767214,44.0444052],[-123.0767216,44.0444672],[-123.0767214,44.0445151],[-123.0767214,44.0445212],[-123.0768802,44.0445208],[-123.0768799,44.0444531],[-123.077132,44.044453],[-123.0771322,44.0445208],[-123.0772935,44.0445205],[-123.0772928,44.0443184],[-123.0772929,44.0442756],[-123.0772935,44.0440217],[-123.0771377,44.0440218]]},
+]
+footprints.use(FOOTPRINTS, name='University of Oregon Museum of Art')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='86001224'; AZ=270

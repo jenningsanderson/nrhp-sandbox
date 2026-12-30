@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e7eab61e-2af8-48af-be5a-456961ef47d0','version':1,
+  'outline':[[-122.3467692,47.614081],[-122.3468921,47.6141529],[-122.3471899,47.6139214],[-122.347067,47.6138495],[-122.3467692,47.614081]]},
+]
+footprints.use(FOOTPRINTS, name='Barnes Building')
 REF='75001853'; EAVE=17.5
 b=B(REF,wall=(0.52,0.30,0.22),roof=(0.30,0.27,0.25),trim=(0.62,0.42,0.32),accent=(0.16,0.20,0.24))
 b.walls(EAVE); b.flat_roof(EAVE)

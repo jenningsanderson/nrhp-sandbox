@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 2cf6c8c1-c0aa-4b4a-aacd-f6bff5e120ab (queue area 186 m2, height 5.102479934692383, floors None, score 76.2). Front edge 7 (E, 9.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2cf6c8c1-c0aa-4b4a-aacd-f6bff5e120ab','version':2,
+  'outline':[[-123.0296781,44.928644],[-123.0297522,44.9286435],[-123.0297512,44.9285646],[-123.0296794,44.9285651],[-123.0296793,44.9285577],[-123.0295507,44.9285586],[-123.0295509,44.928569],[-123.0294768,44.9285695],[-123.0294778,44.9286505],[-123.0295434,44.9286501],[-123.0295433,44.928638],[-123.0296379,44.9286374],[-123.0296377,44.928622],[-123.0296778,44.9286218],[-123.0296781,44.928644]]},
+]
+footprints.use(FOOTPRINTS, name='Burggraf-Burt-Webster House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='80003349'; AZ=90; EAVE=5.0; TOTAL=8.8; FRONT=7

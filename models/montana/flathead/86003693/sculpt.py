@@ -27,6 +27,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c82beaa9-d4c8-4ba6-b75b-d22085221cd2','version':1,
+  'outline':[[-113.8337227,48.6288303],[-113.8337835,48.6288287],[-113.8337813,48.6287884],[-113.8337181,48.62879],[-113.8337204,48.6288303],[-113.8337227,48.6288303]]},
+]
+footprints.use(FOOTPRINTS)
 REF,GERS="86003693","c82beaa9-d4c8-4ba6-b75b-d22085221cd2"
 # footprint nearly axis-aligned; slight rotation from polygon long edge
 EU=(0.995,0.10); EV=(-0.10,0.995)

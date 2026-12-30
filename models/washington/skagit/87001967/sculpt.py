@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'90097079-d2ca-4833-9e14-800a1f1c8af8','version':2,
+  'outline':[[-122.6104073,48.5184155],[-122.6102967,48.5184149],[-122.6102954,48.5185326],[-122.6103158,48.5185327],[-122.6103154,48.5185713],[-122.6103894,48.5185716],[-122.6103896,48.5185564],[-122.6104057,48.5185565],[-122.6104073,48.5184155]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '87001967'; GERS = '90097079-d2ca-4833-9e14-800a1f1c8af8'; NAME = 'Semar Block'
 ANCHOR = (-122.6103519, 48.5185189)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 89.6  # local u axis, degrees from east

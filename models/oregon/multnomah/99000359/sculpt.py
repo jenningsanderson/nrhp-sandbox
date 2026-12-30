@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1bbce657-34e3-492e-9afb-be44d4f2c042 (queue area 237 m2, height 8.0, floors 2, score 60.2). Front edge 3 (W, 9.8 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1bbce657-34e3-492e-9afb-be44d4f2c042','version':1,
+  'outline':[[-122.7216058,45.5394769],[-122.7217444,45.53953],[-122.7217564,45.5395141],[-122.7217889,45.5395262],[-122.7218499,45.5394487],[-122.7216349,45.5393657],[-122.7216176,45.5393866],[-122.7215865,45.5393745],[-122.7215401,45.5394341],[-122.7216165,45.539464],[-122.7216058,45.5394769]]},
+]
+footprints.use(FOOTPRINTS, name='McDougall, Alexander D., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='99000359'; AZ=270; EAVE=8.0; TOTAL=11.2; FRONT=3

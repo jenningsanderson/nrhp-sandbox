@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'33eb1589-fbd4-4810-8c53-f237046725e5','version':2,
+  'outline':[[-122.3566955,47.6333834],[-122.3567805,47.6333841],[-122.3567842,47.6331695],[-122.3568182,47.6331698],[-122.3568191,47.6331159],[-122.3567369,47.6331152],[-122.3567372,47.6330984],[-122.3564973,47.6330965],[-122.3564944,47.6332644],[-122.3563932,47.6332636],[-122.3563911,47.6333862],[-122.3564949,47.633387],[-122.3564942,47.6334262],[-122.3566947,47.6334278],[-122.3566955,47.6333834]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '83003344', '33eb1589-fbd4-4810-8c53-f237046725e5', 'Queen Anne Club'

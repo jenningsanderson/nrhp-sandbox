@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st frame farmhouse rectangular shiplap, double piazza across north front (east ground enclosed kitchen), upper porch roof under gable eaves turned balusters chamfered posts Tuscan capitals, rear lean-tos shingled upper rear, tall narrow 1/1 sash, stone foundation, end chimneys; photos north front historic+1979, west/south lean-to
 # Footprint-rooted on Overture GERS 5948062d-8462-42ef-a104-d4d9d71cf5a1 (queue area 110 m2, height 3.5776422023773193, floors None, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5948062d-8462-42ef-a104-d4d9d71cf5a1','version':2,
+  'outline':[[-122.927166,44.884851],[-122.927161,44.884961],[-122.927274,44.884964],[-122.92728,44.884854],[-122.927166,44.884851]]},
+]
+footprints.use(FOOTPRINTS, name='Witzel, Robert, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

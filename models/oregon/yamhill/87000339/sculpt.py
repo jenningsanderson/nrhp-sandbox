@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7e9a8eb1-7304-47a5-81cc-876b138fe7c3','version':3,
+  'outline':[[-123.0843472,45.216262],[-123.0840572,45.2164183],[-123.0841179,45.2164742],[-123.084023,45.2165244],[-123.0843468,45.2168283],[-123.0847773,45.2166006],[-123.0845346,45.2163728],[-123.0846508,45.2163067],[-123.0849115,45.2165326],[-123.0851024,45.216433],[-123.08469,45.2160681],[-123.0844929,45.2161783],[-123.0843472,45.216262]]},
+]
+footprints.use(FOOTPRINTS, name='Dayton High School')
 from _oregon_tranche1_helpers import panels, band
 from _oregon_finish import finish
 REF="87000339"; AZ=340

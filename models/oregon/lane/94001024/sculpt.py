@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Craftsman four-plex clapboard rectangular, low intersecting hip roof east gable dormer, north/south bay gables, exposed rafter tails, full-width east two-tier porch 5 bays posts/balconies, symmetrical picture/casement fenestration, concrete block foundation; photos east front, NE/SW corners, south facade
 # Footprint-rooted on Overture GERS 6d56da37-712c-46ae-9ea1-81df324aec2e (queue area 302 m2, height 5.3184814453125, floors 2, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6d56da37-712c-46ae-9ea1-81df324aec2e','version':3,
+  'outline':[[-123.0991756,44.0530952],[-123.0992614,44.0530948],[-123.09926,44.0529461],[-123.0991236,44.0529468],[-123.0991237,44.0529534],[-123.0990289,44.0529538],[-123.0990302,44.0530938],[-123.0991162,44.0530933],[-123.0991163,44.0531028],[-123.0991757,44.0531025],[-123.0991756,44.0530952]]},
+]
+footprints.use(FOOTPRINTS, name='Working, James W., Flats')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

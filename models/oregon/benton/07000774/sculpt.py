@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st airplane Craftsman bungalow, east 3 stacked gables, low crossing gables pagoda eaves, wrap porch river-rock columns/chimney, taupe cedar lap; SUBSTITUTE Commons photo (Photos PDF map only) viewed.
 # Footprint-rooted on Overture GERS ff1b5d72-b130-4e37-b588-c6dfae0a74a7 (queue area 214 m2, height 5.567148208618164, floors None, score 78.5).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ff1b5d72-b130-4e37-b588-c6dfae0a74a7','version':2,
+  'outline':[[-123.2669131,44.5628152],[-123.2669875,44.5628338],[-123.2670428,44.5627213],[-123.2669665,44.5627023],[-123.2669595,44.5627164],[-123.2669503,44.562714],[-123.2669563,44.5627017],[-123.266871,44.5626805],[-123.2668645,44.5626938],[-123.2668512,44.5626905],[-123.2668399,44.5627134],[-123.2668093,44.5627058],[-123.2667759,44.5627738],[-123.2669163,44.5628088],[-123.2669131,44.5628152]]},
+]
+footprints.use(FOOTPRINTS, name='Whiteside, Charles and Ibby, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

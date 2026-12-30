@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'957a0910-dc8d-4f76-a19d-2e296a72b48d','version':2,
+  'outline':[[-123.885088,46.977363],[-123.8855358,46.9776581],[-123.885578,46.9776303],[-123.88565,46.9775824],[-123.885711,46.9775417],[-123.8857813,46.9774949],[-123.8858233,46.9774669],[-123.8853783,46.9771724],[-123.885088,46.977363]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='87001334'; NAME='Seventh Street Theater'; GERS='957a0910-dc8d-4f76-a19d-2e296a72b48d'
 ANCHOR=(-123.8855682,46.9774887)  # footprint vertex-mean, never NRHP locator

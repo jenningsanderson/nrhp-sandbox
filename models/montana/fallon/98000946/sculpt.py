@@ -34,15 +34,16 @@ import io, json, math, struct, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ba819061-68a4-42b4-8746-8dbf6938593d','version':2,
+  'outline':[[-104.2763227,46.3607835],[-104.2767268,46.3607843],[-104.2767183,46.3605332],[-104.2767621,46.3605315],[-104.2767657,46.3603274],[-104.2766964,46.3603274],[-104.2766891,46.3600006],[-104.2765966,46.3600015],[-104.2765966,46.3600141],[-104.2765637,46.3600141],[-104.2765552,46.3603282],[-104.2763958,46.3603265],[-104.276397,46.3604996],[-104.2763264,46.3604979],[-104.2763276,46.3605399],[-104.2759394,46.3605365],[-104.2759394,46.3605533],[-104.2756862,46.3605516],[-104.2756898,46.3607297],[-104.2759394,46.3607289],[-104.2759381,46.3607499],[-104.2763239,46.3607482],[-104.2763227,46.3607835]]},
+]
+footprints.use(FOOTPRINTS)
 from PIL import Image, ImageDraw
 ROOT = _REPO
 def footprint(gers):
-    cache = json.loads((ROOT/".cache-nrhp-match/overture-montana.json").read_text())
-    b = [x for x in cache["buildings"] if x["id"] == gers][0]
-    raw = bytes.fromhex(b["geometry_wkb_hex"]); en = "<" if raw[0] == 1 else ">"
-    assert struct.unpack_from(en+"I", raw, 1)[0] == 3, "polygon expected"
-    n = struct.unpack_from(en+"I", raw, 9)[0]
-    coords = [struct.unpack_from(en+"dd", raw, 13+i*16) for i in range(n)][:-1]
+    coords = footprints.ring(gers)
     # polygon area centroid (lon/lat, small extent)
     ox, oy = coords[0]  # offset first: raw lon/lat cross terms cancel catastrophically
     rel = [(x-ox, y-oy) for x,y in coords]

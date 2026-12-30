@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7d527cef-12e4-43f6-beea-6cd65a13fd90','version':2,
+  'outline':[[-122.94763,46.131904],[-122.947583,46.132065],[-122.947697,46.13208],[-122.947714,46.13202],[-122.947774,46.132028],[-122.947793,46.131962],[-122.947754,46.131956],[-122.94776,46.131935],[-122.947804,46.131941],[-122.947823,46.131877],[-122.947786,46.131872],[-122.947796,46.131838],[-122.947613,46.131812],[-122.947588,46.131898],[-122.94763,46.131904]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='85003018'; NAME="Longview Women's Clubhouse"; GERS='7d527cef-12e4-43f6-beea-6cd65a13fd90'
 ANCHOR=(-122.9477225,46.1319420)  # footprint vertex-mean, never NRHP locator

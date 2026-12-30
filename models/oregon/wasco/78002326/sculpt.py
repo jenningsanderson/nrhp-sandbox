@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'18291b6e-06aa-4ccb-8353-ea7f4446eb7c','version':2,
+  'outline':[[-121.1817479,45.5998056],[-121.1822724,45.6000529],[-121.1824968,45.5998199],[-121.1825105,45.5998057],[-121.181986,45.5995584],[-121.1817479,45.5998056]]},
+]
+footprints.use(FOOTPRINTS, name='The Dalles Civic Auditorium')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='78002326'; AZ=214

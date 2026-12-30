@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS b09fbef6-3be5-416c-aa1d-527612f39998 (queue area 256 m2, height 2.5109546184539795, floors None, score 45.0). Front edge 1 (S, 9.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b09fbef6-3be5-416c-aa1d-527612f39998','version':2,
+  'outline':[[-122.6916139,45.391733],[-122.6916175,45.3916688],[-122.6914971,45.3916657],[-122.6914981,45.3916474],[-122.6915094,45.3916478],[-122.6915132,45.3915788],[-122.6914093,45.3915759],[-122.691409,45.3915805],[-122.6913531,45.3915791],[-122.6913492,45.3916569],[-122.6913852,45.3916578],[-122.6913831,45.391695],[-122.6914065,45.3916954],[-122.6914054,45.3917122],[-122.6914201,45.3917126],[-122.6914191,45.3917297],[-122.6915356,45.3917326],[-122.6915339,45.3917662],[-122.6915906,45.3917675],[-122.6915922,45.3917324],[-122.6916139,45.391733]]},
+]
+footprints.use(FOOTPRINTS, name='Shipley--Cook Farmstead')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

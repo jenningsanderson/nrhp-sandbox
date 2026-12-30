@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d14a9499-8261-4bde-a697-2b5c92750c8e','version':3,
+  'outline':[[-122.7122121,42.1947529],[-122.7121779,42.1947899],[-122.7121151,42.1947578],[-122.7120984,42.194776],[-122.7120672,42.19476],[-122.7120369,42.1947923],[-122.7119957,42.1948364],[-122.7120513,42.1948648],[-122.7120455,42.1948711],[-122.7121082,42.1949031],[-122.7121137,42.1948972],[-122.7121781,42.1949301],[-122.7121648,42.1949444],[-122.7122384,42.194982],[-122.7123408,42.1948711],[-122.7122767,42.1948384],[-122.7123097,42.1948027],[-122.7122121,42.1947529]]},
+]
+footprints.use(FOOTPRINTS, name='Roper, Fordyce, House--Southern Oregon Hospital')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='85003075'; AZ=90

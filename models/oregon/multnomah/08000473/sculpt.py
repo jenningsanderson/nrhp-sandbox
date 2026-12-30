@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5e2c6560-6e2f-4a89-8e31-a05376d6cb66','version':3,
+  'outline':[[-122.6724287,45.5636375],[-122.6723841,45.5636373],[-122.6723826,45.5636373],[-122.6723832,45.56354],[-122.6722245,45.5635396],[-122.6722234,45.5637232],[-122.6719565,45.5637225],[-122.6719554,45.5638996],[-122.6719512,45.5638996],[-122.6719506,45.5639949],[-122.6723607,45.5639961],[-122.6723611,45.5639327],[-122.672379,45.5639328],[-122.6723789,45.5639544],[-122.6724166,45.5639545],[-122.6724168,45.5639234],[-122.6724673,45.5639235],[-122.6724677,45.5638665],[-122.6727883,45.5638675],[-122.6727934,45.5638675],[-122.6727937,45.5638079],[-122.6728165,45.5637852],[-122.6728143,45.5637019],[-122.6728142,45.5636964],[-122.6728138,45.5636808],[-122.6724693,45.5636811],[-122.6724692,45.5636942],[-122.672442,45.5636941],[-122.6724283,45.5636941],[-122.6724287,45.5636375]]},
+]
+footprints.use(FOOTPRINTS, name='Mount Hood Masonic Temple')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

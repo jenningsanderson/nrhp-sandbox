@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS fb454b96-371c-4e32-8171-b2764101a6f6 (queue area 240 m2, height 5.9843034744262695, floors None, score 35.0). Front edge 2 (268deg, 9.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fb454b96-371c-4e32-8171-b2764101a6f6','version':3,
+  'outline':[[-124.1980363,43.6638715],[-124.1980683,43.6638784],[-124.1980862,43.6638339],[-124.1981205,43.6637515],[-124.1981102,43.6637493],[-124.1980982,43.6637467],[-124.1981142,43.6637078],[-124.19804,43.6636919],[-124.1980229,43.6637336],[-124.1979847,43.6637253],[-124.1979739,43.6637515],[-124.197954,43.6637472],[-124.1979411,43.6637781],[-124.1979283,43.6638097],[-124.1979435,43.6638129],[-124.1979303,43.6638449],[-124.1979632,43.6638519],[-124.1979428,43.6639016],[-124.1980173,43.6639177],[-124.1980363,43.6638715]]},
+]
+footprints.use(FOOTPRINTS, name='US Coast Guard Station--Umpqua River, Administration and Equipment Buildings')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

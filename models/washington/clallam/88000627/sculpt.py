@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8c21eaa8-9dd9-43d9-8d45-e942f0506585','version':4,
+  'outline':[[-123.1284246,48.1427911],[-123.12852,48.1427923],[-123.128523,48.1426817],[-123.1284779,48.1426811],[-123.1284785,48.1426627],[-123.1282673,48.1426601],[-123.1282633,48.1428044],[-123.1284241,48.1428064],[-123.1284246,48.1427911]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '88000627'; GERS = '8c21eaa8-9dd9-43d9-8d45-e942f0506585'; NAME = 'Dungeness School'
 ANCHOR = (-123.1284223, 48.142735)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 88.96  # local u axis, degrees from east

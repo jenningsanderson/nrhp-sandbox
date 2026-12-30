@@ -38,6 +38,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'87b60244-0823-408e-a320-15f0bcc2c8d6','version':4,
+  'outline':[[-112.959407,46.129644],[-112.959668,46.129671],[-112.959692,46.129558],[-112.95943,46.129532],[-112.959407,46.129644]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "98001300", "87b60244-0823-408e-a320-15f0bcc2c8d6"
 # south edge of ML polygon: (-11,-4.78)->(9.22,-7.65); street direction EU
 EU = (0.990, -0.140); EV = (0.140, 0.990)

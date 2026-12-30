@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 01000921 Torgrimson Place MANUAL log house only. Text+photos: 1st hewn log half-dovetail mortar chink, L 33x40ft, steep hipped asphalt extended eaves, brick chimney each ridge, S entry porch frame slab-log hip 9/9 slider, paired 2/2, root cellar/bunkhouse/machine shed/dairy barn not modeled. Match 3c17fb29 contains 467 W Rosebud assumptive; fb32 N ag building rejected.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3c17fb29-52c3-484c-b25c-cca07736ceea','version':4,
+  'outline':[[-109.5474166,45.3947532],[-109.5474459,45.3946578],[-109.5472857,45.3946336],[-109.5472564,45.394729],[-109.5474166,45.3947532]]},
+]
+footprints.use(FOOTPRINTS, name='Torgrimson Place')
 from _big_horn_helpers import band,panels
 REF='01000921';GERS='3c17fb29-52c3-484c-b25c-cca07736ceea'
 b=B(REF,wall=(0.48,0.36,0.25),roof=(0.32,0.30,0.28),trim=(0.85,0.80,0.70),accent=(0.38,0.28,0.20))

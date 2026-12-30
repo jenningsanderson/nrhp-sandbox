@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS b2249e61-4fbe-4aee-921f-170f9ec208e6 (queue area 509 m2, height 7.3, floors 2, score 74.3).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b2249e61-4fbe-4aee-921f-170f9ec208e6','version':1,
+  'outline':[[-122.6602953,45.4508348],[-122.6602954,45.4508387],[-122.6605581,45.4508328],[-122.6605579,45.4508269],[-122.6606079,45.450826],[-122.6606052,45.4507545],[-122.660551,45.4507556],[-122.6605463,45.4506313],[-122.6604573,45.450633],[-122.6604585,45.4506633],[-122.6603806,45.4506648],[-122.6603803,45.450656],[-122.6602399,45.4506586],[-122.6602423,45.4507212],[-122.660291,45.4507203],[-122.660294,45.4507643],[-122.6602398,45.4507653],[-122.6602425,45.4508358],[-122.6602953,45.4508348]]},
+]
+footprints.use(FOOTPRINTS, name='Waverley Country Club Clubhouse')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='13000118'; AZ=90; EAVE=5.2; TOTAL=8.2; FRONT=16

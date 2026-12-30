@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a0b54dbb-23e3-4911-8289-7d2154ace94b','version':2,
+  'outline':[[-121.5356433,46.9895037],[-121.5356675,46.9893043],[-121.5355623,46.9892984],[-121.5355381,46.9894978],[-121.5356433,46.9895037]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000707'; GERS = 'a0b54dbb-23e3-4911-8289-7d2154ace94b'; NAME = 'Silver Creek Ranger Station'

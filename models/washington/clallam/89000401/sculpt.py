@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'da0b6fbe-150a-4e0f-9620-aa9fff36ee69','version':2,
+  'outline':[[-122.920649,48.094328],[-122.920935,48.094282],[-122.920902,48.094189],[-122.920983,48.094176],[-122.920961,48.094115],[-122.920593,48.094174],[-122.920649,48.094328]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '89000401'; GERS = 'da0b6fbe-150a-4e0f-9620-aa9fff36ee69'; NAME = "US Quarantine Station Surgeon's Residence"
 ANCHOR = (-122.9208372, 48.0942107)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 13.4  # local u axis, degrees from east

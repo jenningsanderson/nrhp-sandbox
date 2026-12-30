@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 74431d78-a9b0-4951-b0d3-6a2cef61a52e (queue area 178 m2, height 4.802867412567139, floors None, score 34.6). Front edge 1 (270deg, 13.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'74431d78-a9b0-4951-b0d3-6a2cef61a52e','version':2,
+  'outline':[[-123.10995,44.460526],[-123.110119,44.460526],[-123.110119,44.460407],[-123.10995,44.460407],[-123.10995,44.460526]]},
+]
+footprints.use(FOOTPRINTS, name='United Presbyterian Church of Shedd')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6e625bf1-e917-4f3d-a263-506353b334ce','version':1,
+  'outline':[[-122.6794501,45.5193763],[-122.6790857,45.5192822],[-122.6787013,45.519183],[-122.6785983,45.5193788],[-122.6788751,45.5194502],[-122.6791276,45.5195154],[-122.6793472,45.5195721],[-122.6794501,45.5193763]]},
+]
+footprints.use(FOOTPRINTS, name='Northwestern National Bank Building')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

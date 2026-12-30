@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'68d7f632-e25d-454b-a507-bb2d2384c703','version':2,
+  'outline':[[-122.3158007,47.5476943],[-122.3159719,47.5476926],[-122.315971,47.5474117],[-122.3157159,47.5474142],[-122.3157173,47.5474805],[-122.315703,47.5474806],[-122.3157035,47.5475078],[-122.3157162,47.5475076],[-122.3157164,47.5475194],[-122.3156869,47.5475197],[-122.3156882,47.5475789],[-122.3157586,47.5475783],[-122.3157602,47.547657],[-122.3158007,47.5476943]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '83003342', '68d7f632-e25d-454b-a507-bb2d2384c703', 'Old Georgetown City Hall'

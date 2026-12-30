@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'23c3446b-c9db-47d4-87ce-6f89096a818d','version':1,
+  'outline':[[-120.0174778,47.8403485],[-120.0174912,47.8400623],[-120.0173741,47.8400598],[-120.0173607,47.840346],[-120.0174778,47.8403485]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '91001495'; GERS = '23c3446b-c9db-47d4-87ce-6f89096a818d'; NAME = 'Ruby Theater'
 ANCHOR = (-120.0174259, 47.8402041)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 88.17  # local u axis, degrees from east

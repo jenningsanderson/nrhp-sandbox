@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS e726023f-f950-45bd-a5ad-3758f901aac6 (queue area 214 m2, height 5.537668228149414, floors 2, score 54.3). Front edge 3 (E, 13.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e726023f-f950-45bd-a5ad-3758f901aac6','version':2,
+  'outline':[[-123.828484,46.1838551],[-123.8285581,46.1838534],[-123.8285533,46.1837552],[-123.8283325,46.1837605],[-123.8283387,46.1838864],[-123.8284284,46.1838843],[-123.8284277,46.1838689],[-123.8284846,46.1838675],[-123.828484,46.1838551]]},
+]
+footprints.use(FOOTPRINTS, name='Staples, Norris, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='84000126'; AZ=100; EAVE=6.2; TOTAL=9.0; FRONT=3

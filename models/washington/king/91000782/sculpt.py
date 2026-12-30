@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'17eafe0a-af0d-426c-97f1-ef6f62ffa69d','version':2,
+  'outline':[[-122.3218067,47.6446484],[-122.3217854,47.6446448],[-122.3216155,47.6446463],[-122.3216171,47.6447023],[-122.3216049,47.6447026],[-122.3216083,47.6447913],[-122.3216899,47.6447912],[-122.3218371,47.6447897],[-122.3218344,47.6446959],[-122.3218203,47.6446965],[-122.3218187,47.6446622],[-122.3218067,47.6446484]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '91000782', '17eafe0a-af0d-426c-97f1-ef6f62ffa69d', 'Parsons, William, House'

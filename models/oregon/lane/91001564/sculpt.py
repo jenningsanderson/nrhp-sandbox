@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Norman farmhouse L-plan daylight basement, stucco 1st/gable ends wood bevel siding upper flared overhang, steep main gable N-S intersecting gables, east projecting entry gable + larger south gable, multipane casements, 2 interior chimneys, 1957 south addition; photos east front, north, west, south steep gables
 # Footprint-rooted on Overture GERS c9d07887-e743-4804-a032-1187e3683a02 (queue area 686 m2, height 7.420253276824951, floors None, score 77.4); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c9d07887-e743-4804-a032-1187e3683a02','version':2,
+  'outline':[[-123.0823169,44.0483142],[-123.0825477,44.0483126],[-123.0825456,44.0481527],[-123.0824678,44.0481533],[-123.0824661,44.0480254],[-123.0824894,44.0480252],[-123.0824882,44.0479308],[-123.0823031,44.047932],[-123.0823063,44.048175],[-123.0822898,44.0481751],[-123.0822907,44.0482461],[-123.082316,44.048246],[-123.0823169,44.0483142]]},
+]
+footprints.use(FOOTPRINTS, name='Alpha Phi Sorority House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

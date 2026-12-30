@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4c654177-c1b5-4e01-863e-da8503195dfa','version':2,
+  'outline':[[-122.287916,47.5779502],[-122.288198,47.577946],[-122.2881933,47.5778015],[-122.2881631,47.577802],[-122.2881625,47.5777827],[-122.2881297,47.5777831],[-122.2881302,47.5777997],[-122.2879049,47.5778031],[-122.2879052,47.5778128],[-122.2877526,47.577815],[-122.2877568,47.5779438],[-122.2879157,47.5779414],[-122.287916,47.5779502]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '16000855', '4c654177-c1b5-4e01-863e-da8503195dfa', 'Mount Baker Park Improvement Club Clubhouse'

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Classic Revival/Eastlake farmhouse L-plan, 1st east kitchen wing, gable ends south(front)+west, expanded front porch turned posts/scroll brackets, slanted south bay, cedar-shingle gable, 1/1 sash, bargeboards; photos south front c1905+1985, east wing, west gable
 # Footprint-rooted on Overture GERS 9437f5ef-02c5-4a56-9195-7102501649e1 (queue area 213 m2, height 11.4, floors None, score 78.0); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9437f5ef-02c5-4a56-9195-7102501649e1','version':1,
+  'outline':[[-122.4870309,45.5485905],[-122.4870181,45.5486735],[-122.4871188,45.5486812],[-122.4871239,45.5486488],[-122.4872399,45.5486577],[-122.4872593,45.5485319],[-122.4871255,45.5485217],[-122.4871139,45.5485968],[-122.4870309,45.5485905]]},
+]
+footprints.use(FOOTPRINTS, name='Zimmerman, Jacob, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

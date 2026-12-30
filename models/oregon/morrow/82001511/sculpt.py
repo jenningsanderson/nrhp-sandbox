@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'72dc4a2e-0147-44ee-a9e4-cc741b625bcd','version':1,
+  'outline':[[-119.5528015,45.3540061],[-119.5533324,45.3540127],[-119.5533432,45.3535883],[-119.5528762,45.3535824],[-119.5528333,45.3536125],[-119.5528278,45.3538273],[-119.552806,45.353827],[-119.5528015,45.3540061]]},
+]
+footprints.use(FOOTPRINTS, name='Heppner Hotel')
 from _oregon_helpers import finish,T
 REF="82001511"; AZ=225
 # Text: Mediterranean 3-story, 62x126ft rectangular, U upper floors, principal W

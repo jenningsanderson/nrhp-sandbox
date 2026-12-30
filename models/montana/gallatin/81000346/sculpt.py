@@ -20,9 +20,15 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # text square plan: main block north, L porch fills south/west of footprint.
 import sys
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _gallatin_churn_builder import B, finish, ROOT, FOOTPRINTS
+from _gallatin_churn_builder import B, finish, ROOT, PLANS
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d9619cbd-7a66-454b-9ff0-b47ddf9f0391','version':1,
+  'outline':[[-111.12485,45.671972],[-111.124735,45.671972],[-111.124735,45.672094],[-111.12485,45.672094],[-111.12485,45.671972]]},
+]
+footprints.use(FOOTPRINTS)
 from _oregon_tranche1_helpers import panels, band, hip_prism, dormer
-REF='81000346'; GERS=FOOTPRINTS[REF][1]
+REF='81000346'; GERS=PLANS[REF][1]
 b=B(REF, wall=(0.90,0.88,0.80), roof=(0.32,0.28,0.24), trim=(0.95,0.94,0.88), accent=(0.16,0.20,0.24))
 b.colors['brick']=(0.55,0.32,0.24)
 EAVE,RIDGE=3.7,6.1

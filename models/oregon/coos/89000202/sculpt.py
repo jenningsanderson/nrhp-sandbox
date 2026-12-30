@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6cce6b60-053c-4a49-a46a-2bf8f19a45e9','version':4,
+  'outline':[[-124.2658043,43.3888169],[-124.2658809,43.3888705],[-124.2660623,43.3887334],[-124.2659732,43.3886711],[-124.2659901,43.3886583],[-124.2659065,43.3885999],[-124.2657242,43.3887376],[-124.2658204,43.3888047],[-124.2658043,43.3888169]]},
+]
+footprints.use(FOOTPRINTS, name='Tribal Hall of the Confederated Tribes of Coos, Lower Umpqua and Siuslaw Indians')
 from _oregon_helpers import T,panels,band
 from _oregon_finish import finish
 

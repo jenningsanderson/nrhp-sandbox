@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c9a59524-9f39-4d18-8d32-cd9f4533b2cb','version':3,
+  'outline':[[-117.9785916,46.3212914],[-117.9786344,46.3213356],[-117.9788432,46.3212394],[-117.9788053,46.3212002],[-117.9788373,46.3211854],[-117.9787498,46.321095],[-117.9787168,46.3211102],[-117.9786676,46.3210592],[-117.9784599,46.321155],[-117.9785077,46.3212044],[-117.9784829,46.3212159],[-117.9785669,46.3213027],[-117.9785916,46.3212914]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '75001845'; GERS = 'c9a59524-9f39-4d18-8d32-cd9f4533b2cb'; NAME = 'Columbia County Courthouse'
 ANCHOR = (-117.9786553, 46.3211995)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 33.5  # local u axis, degrees from east

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'42d9da67-6203-48fc-9d53-6fb9cf17d131','version':2,
+  'outline':[[-118.7062345,44.4580108],[-118.7063097,44.4580101],[-118.7063081,44.457924],[-118.7060609,44.4579262],[-118.7060624,44.4580104],[-118.7061411,44.4580097],[-118.7061413,44.4580223],[-118.7062347,44.4580214],[-118.7062345,44.4580108]]},
+]
+footprints.use(FOOTPRINTS, name='Sumpter Valley Railway Passenger Station')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='81000483'; AZ=180

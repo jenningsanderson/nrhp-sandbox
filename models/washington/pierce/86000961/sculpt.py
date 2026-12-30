@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a01a9a31-79b4-43fa-a0c6-8ce7a0101a14','version':4,
+  'outline':[[-122.3965916,47.2754658],[-122.3967755,47.2755787],[-122.3968621,47.2755133],[-122.3968522,47.2755072],[-122.3969363,47.2754438],[-122.3968643,47.2753996],[-122.3968617,47.2754016],[-122.3967691,47.2753448],[-122.396698,47.2753984],[-122.3966743,47.2753839],[-122.3966462,47.2754051],[-122.3966605,47.2754138],[-122.3965916,47.2754658]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '86000961'; GERS = 'a01a9a31-79b4-43fa-a0c6-8ce7a0101a14'; NAME = 'Fire Station No. 15'

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6ccfe381-b0dc-49ab-9cf4-d123a58fd4ab','version':2,
+  'outline':[[-122.227072,47.2407449],[-122.2270702,47.2405919],[-122.2264292,47.2405954],[-122.2264301,47.2406727],[-122.2265363,47.2406721],[-122.2265365,47.2406913],[-122.2267039,47.2406904],[-122.2267056,47.2408394],[-122.2265294,47.2408403],[-122.2265296,47.2408607],[-122.2264312,47.2408612],[-122.2264321,47.2409413],[-122.2270704,47.2409379],[-122.2270686,47.2407813],[-122.2271035,47.2407812],[-122.2271031,47.2407447],[-122.227072,47.2407449]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '97000324'; GERS = '6ccfe381-b0dc-49ab-9cf4-d123a58fd4ab'; NAME = 'Dieringer School'

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'07c8a12d-0ca1-4bb3-922e-bfec1f15efcd','version':4,
+  'outline':[[-124.2156361,43.3678231],[-124.2159741,43.3678244],[-124.2159758,43.3675915],[-124.2156379,43.3675901],[-124.2156361,43.3678231]]},
+]
+footprints.use(FOOTPRINTS, name='Marshfield City Hall')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

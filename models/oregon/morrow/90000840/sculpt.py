@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a64f93a8-74ce-4397-a5f2-070c4e472b4b','version':1,
+  'outline':[[-119.5530114,45.353382],[-119.5533497,45.3533889],[-119.5533659,45.3529944],[-119.5530765,45.3529885],[-119.5530694,45.3531611],[-119.5530205,45.3531601],[-119.5530114,45.353382]]},
+]
+footprints.use(FOOTPRINTS, name='Gilliam and Bisbee Building')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

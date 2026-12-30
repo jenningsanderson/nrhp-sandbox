@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'004e3f16-5a40-4eea-8905-fe9405555a45','version':2,
+  'outline':[[-122.2408351,47.6195591],[-122.2408313,47.6196462],[-122.2407733,47.619715],[-122.2408249,47.6197338],[-122.2408163,47.6197478],[-122.2408704,47.6197685],[-122.240904,47.6197286],[-122.2409477,47.6196843],[-122.2410415,47.6196861],[-122.2410463,47.6195738],[-122.2410227,47.6195736],[-122.2410224,47.6195539],[-122.2408351,47.6195591]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '82004226', '004e3f16-5a40-4eea-8905-fe9405555a45', 'Eddy, James G., House and Grounds'

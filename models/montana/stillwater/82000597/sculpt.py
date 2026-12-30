@@ -34,6 +34,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fa0c2d6d-f0c9-4a25-b19a-8b9430468138','version':2,
+  'outline':[[-109.2536889,45.6410768],[-109.2537795,45.6410986],[-109.2538524,45.6409437],[-109.2537098,45.6409109],[-109.2537178,45.640894],[-109.2536197,45.6408714],[-109.2536125,45.6408868],[-109.2535245,45.6408665],[-109.2534509,45.6410231],[-109.2534558,45.6410248],[-109.2536889,45.6410768]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "82000597", "fa0c2d6d-f0c9-4a25-b19a-8b9430468138"
 EU = (0.949, -0.314)   # house east (ESE, courthouse grid)
 EV = (0.314, 0.949)    # house north (NNE)

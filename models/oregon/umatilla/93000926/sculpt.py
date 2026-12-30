@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9cd9000d-da25-480e-9c4f-09021d2b43d5','version':4,
+  'outline':[[-118.3961882,45.9406158],[-118.3962686,45.9406165],[-118.3962725,45.9404002],[-118.396058,45.9403983],[-118.3960561,45.9405046],[-118.3961231,45.9405052],[-118.3961226,45.9405369],[-118.3961896,45.9405375],[-118.3961882,45.9406158]]},
+]
+footprints.use(FOOTPRINTS, name='Walla Walla Valley Traction Company Passenger Station and Powerhouse')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='93000926'; AZ=270

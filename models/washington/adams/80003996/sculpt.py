@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'70273679-da4a-4cf1-a162-141b2ede98e1','version':2,
+  'outline':[[-118.3760221,47.1228225],[-118.3761001,47.122753],[-118.3759231,47.1226611],[-118.3758805,47.1226992],[-118.3759138,47.1227164],[-118.3758234,47.1227921],[-118.3758703,47.122818],[-118.375875,47.1228376],[-118.3758892,47.1228526],[-118.3759156,47.1228632],[-118.3759573,47.1228659],[-118.3759888,47.1228558],[-118.3760068,47.1228369],[-118.3760098,47.1228161],[-118.3760221,47.1228225]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '80003996'; GERS = '70273679-da4a-4cf1-a162-141b2ede98e1'; NAME = 'Greene, Nelson H., House'

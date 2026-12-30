@@ -32,6 +32,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'06fbd80c-76b6-4e78-a6da-a09af08095a3','version':4,
+  'outline':[[-105.4205837,48.7907495],[-105.4206002,48.7907945],[-105.4203848,48.7908288],[-105.4204338,48.7909624],[-105.4207709,48.7909088],[-105.4207598,48.7908787],[-105.4208384,48.7908662],[-105.420806,48.7907777],[-105.4207375,48.7907886],[-105.4207155,48.7907285],[-105.4205837,48.7907495]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "95000535", "06fbd80c-76b6-4e78-a6da-a09af08095a3"
 EU = (-0.24, 0.97); EV = (-0.97, -0.24); ORIGIN = (11.5, 2.0)  # porch-front centre
 def T(u, v): return [ORIGIN[0] + u * EU[0] + v * EV[0], ORIGIN[1] + u * EU[1] + v * EV[1]]

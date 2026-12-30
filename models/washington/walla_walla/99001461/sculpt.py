@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f9cb0732-6806-4379-ad37-2bf58db93960','version':2,
+  'outline':[[-118.3411365,46.0679275],[-118.3416746,46.0677097],[-118.3415746,46.0675909],[-118.341553,46.0675651],[-118.3410358,46.0677745],[-118.3408739,46.0675821],[-118.3409687,46.0675437],[-118.3410009,46.0675306],[-118.3409464,46.0674657],[-118.3409133,46.0674792],[-118.3408209,46.0675165],[-118.3407871,46.0674763],[-118.3407419,46.0674946],[-118.3406837,46.0674254],[-118.340251,46.0676006],[-118.3407506,46.0681946],[-118.340816,46.0681682],[-118.3408535,46.0682128],[-118.3411558,46.0680904],[-118.3411992,46.068142],[-118.3412616,46.0681167],[-118.3412061,46.0680507],[-118.3412315,46.0680404],[-118.3411365,46.0679275]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='99001461'; NAME='Marcus Whitman Hotel'; GERS='f9cb0732-6806-4379-ad37-2bf58db93960'
 ANCHOR=(-118.3410190,46.0677695)  # footprint vertex-mean, never NRHP locator

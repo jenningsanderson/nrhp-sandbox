@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'74769ac7-bd98-4978-a8a7-43f9d811b15c','version':1,
+  'outline':[[-122.6299013,45.5350514],[-122.6305536,45.5350514],[-122.6305536,45.534847],[-122.6304599,45.5348674],[-122.630357,45.5348862],[-122.6302107,45.5349117],[-122.6300767,45.5349304],[-122.6299013,45.5349512],[-122.6299013,45.5350514]]},
+]
+footprints.use(FOOTPRINTS, name='O.K. Jeffery Aircraft Factory')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import *

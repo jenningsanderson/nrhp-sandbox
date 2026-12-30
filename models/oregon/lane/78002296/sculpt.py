@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'05422a50-12ee-4dfe-9000-066698eff10c','version':1,
+  'outline':[[-124.1282049,44.1373932],[-124.1282022,44.1373932],[-124.1281857,44.1373982],[-124.1281732,44.1374074],[-124.1281665,44.1374193],[-124.1281666,44.1374248],[-124.1281667,44.1374322],[-124.1281737,44.137444],[-124.1281865,44.137453],[-124.1282031,44.1374578],[-124.128221,44.1374577],[-124.1282375,44.1374527],[-124.12825,44.1374435],[-124.1282567,44.1374316],[-124.1282565,44.1374187],[-124.1282495,44.1374069],[-124.1282367,44.1373979],[-124.1282201,44.1373931],[-124.1282049,44.1373932]]},
+]
+footprints.use(FOOTPRINTS, name='Heceta Head Lighthouse and Keepers Quarters')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='78002296'; AZ=270

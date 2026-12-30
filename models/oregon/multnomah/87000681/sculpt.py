@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2bf3b348-ec0c-4490-9730-3a97ad98c3e5','version':1,
+  'outline':[[-122.732591,45.5018527],[-122.7325589,45.5019209],[-122.7326446,45.5019407],[-122.7327051,45.5018162],[-122.7327923,45.501837],[-122.7327808,45.5018627],[-122.7328328,45.5018754],[-122.7328457,45.5018487],[-122.7328989,45.5018584],[-122.7329668,45.5019198],[-122.7330105,45.5018993],[-122.73298,45.5018667],[-122.7330469,45.501834],[-122.7329962,45.5017821],[-122.7329839,45.5017883],[-122.7327787,45.5017394],[-122.7327656,45.5017249],[-122.7326801,45.5017452],[-122.7326847,45.5017559],[-122.7325867,45.5017784],[-122.7326126,45.5018346],[-122.7326037,45.5018554],[-122.732591,45.5018527]]},
+]
+footprints.use(FOOTPRINTS, name='Kistner, Dr. Frank B., House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

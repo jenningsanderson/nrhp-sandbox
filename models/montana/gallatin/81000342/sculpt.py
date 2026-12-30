@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # place Reese Creek Community Center 26.9m): name/use convergence. Nearest 53be
 # rejected: Touch of Health place inside, house/business. Assumptive (point offset).
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'97b650fc-683d-442c-950d-b1b2fee2aac0','version':4,
+  'outline':[[-111.0799584,45.8757178],[-111.0799612,45.8758242],[-111.0800711,45.8758228],[-111.0800683,45.8757164],[-111.0799584,45.8757178]]},
+]
+footprints.use(FOOTPRINTS, name='Reese Creek School')
 from _big_horn_helpers import band,panels
 REF='81000342'; GERS='97b650fc-683d-442c-950d-b1b2fee2aac0'
 b=B(REF,wall=(0.91,0.89,0.83),roof=(0.44,0.42,0.40),trim=(0.96,0.95,0.91),accent=(0.76,0.72,0.64))

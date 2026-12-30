@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Tudor roughcast stucco RC armory: south 2st front 35x88.7ft, massive segmental-arch entry portal, castellated octagonal towers flanking + smaller corner towers, cast-stone belt/label trim, north drill hall bow-string/barrel roof buttresses segmental windows; photos south front, east, north drill hall
 # Footprint-rooted on Overture GERS 940d76b4-ceef-4c24-b8f2-556064310d79 (queue area 997 m2, height None, floors None, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'940d76b4-ceef-4c24-b8f2-556064310d79','version':2,
+  'outline':[[-123.3427557,43.2085159],[-123.3426866,43.2084802],[-123.3426234,43.2085717],[-123.3426516,43.2085834],[-123.3424882,43.2087959],[-123.3425349,43.2088244],[-123.3425255,43.2088322],[-123.3426583,43.2088835],[-123.3426663,43.2088728],[-123.342749,43.2088991],[-123.3429771,43.2086037],[-123.342899,43.2085688],[-123.3429057,43.208557],[-123.3428965,43.2085442],[-123.3428802,43.208537],[-123.3428628,43.2085443],[-123.3428051,43.2085233],[-123.3428026,43.208506],[-123.3427798,43.2084983],[-123.3427557,43.2085159]]},
+]
+footprints.use(FOOTPRINTS, name='Roseburg, Oregon, National Guard Armory')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

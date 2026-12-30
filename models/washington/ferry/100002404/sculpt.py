@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a5d9e823-3785-4e9d-8cbb-6221f07b042a','version':2,
+  'outline':[[-118.7343224,48.6493493],[-118.7344068,48.6493435],[-118.734385,48.6492052],[-118.7340877,48.6492255],[-118.7341284,48.6494846],[-118.7343784,48.6494675],[-118.7343644,48.6493785],[-118.7343274,48.649381],[-118.7343224,48.6493493]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100002404'; GERS = 'a5d9e823-3785-4e9d-8cbb-6221f07b042a'; NAME = 'Ferry County Courthouse'

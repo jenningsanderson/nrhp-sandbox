@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS b7281648-b382-4aa8-a991-d2118ca783d5 (queue area 342 m2, height 3.1676149368286133, floors None, score 34.3). Front edge 6 (25.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b7281648-b382-4aa8-a991-d2118ca783d5','version':2,
+  'outline':[[-121.793611,42.2230811],[-121.7937593,42.2230019],[-121.7936474,42.2228868],[-121.793688,42.2228652],[-121.7937308,42.2229092],[-121.7938385,42.2228517],[-121.7937724,42.2227837],[-121.7935251,42.2229155],[-121.7936108,42.2230037],[-121.7935614,42.2230301],[-121.793611,42.2230811]]},
+]
+footprints.use(FOOTPRINTS, name='Richardson--Ulrich House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

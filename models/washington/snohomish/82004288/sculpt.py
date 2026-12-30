@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c5c13ee4-5968-4081-aebe-0da046ab4026','version':1,
+  'outline':[[-122.1808967,48.0510458],[-122.1806913,48.0510458],[-122.180694,48.0513175],[-122.1808994,48.0513166],[-122.1808967,48.0510458]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='82004288'; NAME='Marysville Opera House'; GERS='c5c13ee4-5968-4081-aebe-0da046ab4026'
 ANCHOR=(-122.1807954,48.0511814)  # footprint vertex-mean, never NRHP locator

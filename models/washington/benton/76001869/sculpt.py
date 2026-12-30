@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'071cb8fc-8b1b-4438-96e4-04af7ec7686d','version':1,
+  'outline':[[-119.7704116,46.2033829],[-119.7704116,46.2035813],[-119.7707952,46.2035813],[-119.7707952,46.2033829],[-119.7704116,46.2033829]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '76001869'; GERS = '071cb8fc-8b1b-4438-96e4-04af7ec7686d'; NAME = 'Benton County Courthouse'

@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'85c7a44c-fbb3-47b6-b945-cd1199fc850f','version':2,
+  'outline':[[-122.2583813,48.5583727],[-122.2585452,48.5583794],[-122.2585569,48.5582521],[-122.2583752,48.5582447],[-122.2583698,48.5583028],[-122.2583877,48.5583035],[-122.2583813,48.5583727]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '100010917'; GERS = '85c7a44c-fbb3-47b6-b945-cd1199fc850f'; NAME = 'Hoogdal School'
 ANCHOR = (-122.258436, 48.5583092)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 86.46  # local u axis, degrees from east

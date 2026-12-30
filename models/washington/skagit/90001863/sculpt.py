@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c6f4ac83-c2d3-4728-8600-e106562d4d02','version':2,
+  'outline':[[-122.4435591,48.3912717],[-122.4436331,48.3912716],[-122.4436329,48.3912244],[-122.443598,48.3912244],[-122.4435979,48.3911941],[-122.4435219,48.3911942],[-122.443522,48.3912163],[-122.443412,48.3912165],[-122.443412,48.3912202],[-122.4434123,48.3913063],[-122.4434124,48.3913132],[-122.4435365,48.391313],[-122.4435364,48.3912899],[-122.4435592,48.3912899],[-122.4435591,48.3912717]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '90001863'; GERS = 'c6f4ac83-c2d3-4728-8600-e106562d4d02'; NAME = 'Bethsaida Swedish Evangelical Lutheran Church Parsonage'
 ANCHOR = (-122.4435247, 48.3912533)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -89.88  # local u axis, degrees from east

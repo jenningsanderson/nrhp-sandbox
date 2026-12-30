@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Tudor/English Cottage stucco+weatherboard, steep front+perpendicular gables, half-timber gable, grouped dormers, massive brick chimney, lava foundation; photo front entry.
 # Footprint-rooted on Overture GERS 535cef6c-b732-46cf-9438-710df56c7e3b (queue area 127 m2, height None, floors None, score 78.7).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'535cef6c-b732-46cf-9438-710df56c7e3b','version':1,
+  'outline':[[-121.318502,44.06099],[-121.318553,44.060907],[-121.318409,44.060862],[-121.318358,44.060945],[-121.318502,44.06099]]},
+]
+footprints.use(FOOTPRINTS, name='Stover, B. A. and Ruth, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

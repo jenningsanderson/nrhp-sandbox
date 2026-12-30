@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6b6bd3c3-57ed-4c65-b8dc-f9dc702b1f02','version':1,
+  'outline':[[-122.6788915,45.5215297],[-122.6786678,45.5214694],[-122.6783831,45.5219872],[-122.6787386,45.5220831],[-122.6788026,45.5219668],[-122.6788829,45.5218206],[-122.6790233,45.5215653],[-122.6788915,45.5215297]]},
+]
+footprints.use(FOOTPRINTS, name='Benson Hotel')
 REF='86003175'; EAVE=38.0; TOTAL=47.0; AZ=125
 b=B(REF,wall=(0.55,0.34,0.28),roof=(0.30,0.42,0.36),trim=(0.90,0.86,0.76),accent=(0.28,0.30,0.32))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

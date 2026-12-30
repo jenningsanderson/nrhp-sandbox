@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 6ff6efce-ee2d-483b-87b5-a18321882fb4 (queue area 246 m2, height 6.5, floors 2, score 34.7). Front edge 9 (14.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6ff6efce-ee2d-483b-87b5-a18321882fb4','version':1,
+  'outline':[[-122.7133997,45.5280553],[-122.7134013,45.5280971],[-122.7133342,45.5280984],[-122.7133338,45.5281361],[-122.7133453,45.5281373],[-122.713344,45.5281521],[-122.7133464,45.5281642],[-122.7133675,45.5281652],[-122.7133705,45.5281934],[-122.7135241,45.5281945],[-122.7135249,45.5280664],[-122.7134999,45.5280668],[-122.7134973,45.5279981],[-122.7133879,45.5279989],[-122.7133863,45.5280556],[-122.7133997,45.5280553]]},
+]
+footprints.use(FOOTPRINTS, name='Swigert, Ernest G., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

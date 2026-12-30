@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e230b87c-58c5-4f46-a0bb-c84ee32acde5','version':2,
+  'outline':[[-123.8873043,46.983731],[-123.8874127,46.9838389],[-123.8874482,46.9838223],[-123.8875097,46.9838834],[-123.8874813,46.9838967],[-123.8875079,46.9839232],[-123.887583,46.9838881],[-123.8875837,46.9838675],[-123.8876224,46.9838494],[-123.8875819,46.9838091],[-123.8875499,46.983824],[-123.8875186,46.9837929],[-123.8875378,46.9837839],[-123.8874098,46.9836565],[-123.8873339,46.983692],[-123.8873511,46.9837092],[-123.8873043,46.983731]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='05000365'; NAME='Hodgdon, Judge Charles W., House'; GERS='e230b87c-58c5-4f46-a0bb-c84ee32acde5'
 ANCHOR=(-123.8874835,46.9838105)  # footprint vertex-mean, never NRHP locator

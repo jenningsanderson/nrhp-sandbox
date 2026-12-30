@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4bd46967-fd6b-4779-8860-1dbba51cd3f3','version':2,
+  'outline':[[-120.346414,42.1890678],[-120.3464954,42.1890661],[-120.3464938,42.1889621],[-120.3461277,42.1889651],[-120.3461292,42.1890696],[-120.346414,42.1890678]]},
+]
+footprints.use(FOOTPRINTS, name='Alger Theatre')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF = "100010118"; AZ = 262  # indep: facade-front oblique (was 212, facade compressed at edge)

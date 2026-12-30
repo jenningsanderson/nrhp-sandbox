@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # chimneys, rubble stone foundation. Footprint bf5198c5 12.3x11.9 OSM.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bf5198c5-d22a-4b76-ad72-fa055368118f','version':1,
+  'outline':[[-113.290138,46.327901],[-113.290136,46.328009],[-113.290296,46.32801],[-113.290298,46.327902],[-113.290138,46.327901]]},
+]
+footprints.use(FOOTPRINTS, name='Ringeling House')
 from _big_horn_helpers import band,panels,win,screen_porch,gable_dormer
 from _oregon_tranche1_helpers import hip_prism,gable_prism
 REF='86002787'; GERS='bf5198c5-d22a-4b76-ad72-fa055368118f'

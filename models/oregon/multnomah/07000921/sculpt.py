@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Flat-Roofed Contemporary Modern 1st over daylight basement, 3 levels conforming to slope, strong horizontal roofline 20ft, centre butterfly roof + lower outer roofs, 16ft window, corner windows, elevated porches iron railings, brick/wood, greenhouse addition; photos front, elevated porch side, rear wing
 # Footprint-rooted on Overture GERS 38d7318b-63df-437c-a1ff-481f005931f4 (queue area 315 m2, height 6.2, floors None, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'38d7318b-63df-437c-a1ff-481f005931f4','version':1,
+  'outline':[[-122.4336671,45.4916066],[-122.433702,45.4916591],[-122.4339218,45.4915838],[-122.4338459,45.4914746],[-122.4337842,45.4914955],[-122.4337965,45.4915125],[-122.4337078,45.4915424],[-122.4336607,45.4914752],[-122.4336684,45.4914723],[-122.4336458,45.4914384],[-122.4335648,45.4914661],[-122.4336509,45.4915911],[-122.4336394,45.4915954],[-122.4336516,45.4916116],[-122.4336671,45.4916066]]},
+]
+footprints.use(FOOTPRINTS, name='Olson, Charles and Fae, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9c38fed4-f3e9-4aa5-8da1-7688042df797','version':3,
+  'outline':[[-122.3377722,47.66125],[-122.3378587,47.6612502],[-122.337862,47.6610133],[-122.3375957,47.6610117],[-122.3375957,47.66125],[-122.3376529,47.66125],[-122.3376529,47.6612577],[-122.3377722,47.6612579],[-122.3377722,47.66125]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '83003347', '9c38fed4-f3e9-4aa5-8da1-7688042df797', 'Wallingford Fire and Police Station'

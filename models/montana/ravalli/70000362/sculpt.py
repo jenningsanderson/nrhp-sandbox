@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Assumptive: no lab name/address point on footprint; proportions+nearest+Ricketts converge.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t3_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f4973c5b-cb7e-4753-aeac-a1a27dc37354','version':2,
+  'outline':[[-114.1811092,46.2534896],[-114.1809815,46.2535278],[-114.1811303,46.2537651],[-114.181258,46.2537268],[-114.1811092,46.2534896]]},
+]
+footprints.use(FOOTPRINTS, name='Canyon Creek Laboratory of the U.S. Public Health Service')
 from _big_horn_helpers import band,panels
 REF='70000362'; GERS='f4973c5b-cb7e-4753-aeac-a1a27dc37354'
 b=B(REF,wall=(0.58,0.36,0.28),roof=(0.38,0.34,0.30),trim=(0.85,0.80,0.72),accent=(0.50,0.32,0.25))

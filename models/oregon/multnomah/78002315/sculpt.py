@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'edf14c65-4e5f-4688-99bc-a0b31fcf019a','version':1,
+  'outline':[[-122.6854595,45.5185298],[-122.6857952,45.518619],[-122.6858825,45.5184578],[-122.6858936,45.5184372],[-122.6858413,45.5184233],[-122.6858678,45.5183743],[-122.685605,45.5183045],[-122.6855507,45.5184047],[-122.6855324,45.5183998],[-122.6855148,45.5184323],[-122.6854857,45.5184246],[-122.6854608,45.5184706],[-122.6854877,45.5184778],[-122.6854595,45.5185298]]},
+]
+footprints.use(FOOTPRINTS, name='First Unitarian Church of Portland')
 REF="78002315"; AZ=112
 # Evidence: First Unitarian Portland 1924 Jamieson Parker, Georgian Colonial
 # patterned on Christ Church Philadelphia/Alexandria, red brick + cast stone

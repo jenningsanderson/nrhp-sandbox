@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 850a84b5-dd8f-407e-8453-d18b1f106f05 (queue area 1844 m2, height 18.1, floors None, score 45.0). Front edge 3 (E, 60.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'850a84b5-dd8f-407e-8453-d18b1f106f05','version':1,
+  'outline':[[-122.6628517,45.5242809],[-122.6632375,45.5242814],[-122.6632429,45.5237332],[-122.6628532,45.523733],[-122.6628517,45.5242809]]},
+]
+footprints.use(FOOTPRINTS, name='Powers, Ira F., Warehouse and Factory')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

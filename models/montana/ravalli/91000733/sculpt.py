@@ -11,6 +11,12 @@ import sys, shutil
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8f83a4ff-0692-4d7e-a812-2674c50b4f5b','version':2,
+  'outline':[[-114.0835486,46.5130536],[-114.0836689,46.5130551],[-114.0836702,46.5130047],[-114.0837193,46.5130053],[-114.0837218,46.512911],[-114.0836777,46.5129104],[-114.0836782,46.5128892],[-114.0835867,46.5128881],[-114.0835861,46.5129093],[-114.0835434,46.5129087],[-114.0835409,46.5130056],[-114.0835498,46.5130057],[-114.0835486,46.5130536]]},
+]
+footprints.use(FOOTPRINTS)
 REF,GERS="91000733","8f83a4ff-0692-4d7e-a812-2674c50b4f5b"
 def block(B,x0,x1,y0,y1,h,mat="wall",h0=0):
     B.c=((x0+x1)/2,(y0+y1)/2); c=[[x0,y0],[x1,y0],[x1,y1],[x0,y1]]

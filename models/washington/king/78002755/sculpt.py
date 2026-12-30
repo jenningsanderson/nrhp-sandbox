@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c5421a4e-36f5-431d-b8fb-caefb889dffc','version':1,
+  'outline':[[-122.3176598,47.5413796],[-122.3176699,47.5413879],[-122.3169849,47.5417675],[-122.317026,47.5418015],[-122.3170089,47.541811],[-122.3170219,47.5418217],[-122.3170347,47.5418146],[-122.3170424,47.5418209],[-122.317031,47.5418273],[-122.3170806,47.5418684],[-122.3176019,47.5415795],[-122.3176125,47.5415882],[-122.317665,47.5415591],[-122.3176543,47.5415502],[-122.3178146,47.5414615],[-122.3176933,47.5413611],[-122.3176598,47.5413796]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '78002755', 'c5421a4e-36f5-431d-b8fb-caefb889dffc', 'Seattle Electric Company Georgetown Steam Plant'

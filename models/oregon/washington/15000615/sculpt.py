@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'69ddcec4-e3ff-4f95-957f-51200e96a562','version':2,
+  'outline':[[-122.8895905,45.4888627],[-122.889748,45.4888609],[-122.8897476,45.4888468],[-122.8897572,45.4888467],[-122.8897544,45.4887293],[-122.8896535,45.4887304],[-122.8896547,45.4887815],[-122.8895886,45.4887822],[-122.8895905,45.4888627]]},
+]
+footprints.use(FOOTPRINTS, name='Masters, Andrew Jackson and Sarah Jane, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import *

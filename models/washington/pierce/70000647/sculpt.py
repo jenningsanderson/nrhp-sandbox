@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cdd0c6c2-80f4-438a-887d-00c557d63ee8','version':2,
+  'outline':[[-122.5324156,47.3035623],[-122.5326734,47.3036212],[-122.5327334,47.3035005],[-122.5324756,47.3034416],[-122.5324156,47.3035623]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '70000647'; GERS = 'cdd0c6c2-80f4-438a-887d-00c557d63ee8'; NAME = "Fort Nisqually Granary and Factor's House"

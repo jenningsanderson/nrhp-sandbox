@@ -18,20 +18,8 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parents[2]
 
 def footprint(gers):
-    footprints.ensure("montana", gers)
-    cache = json.loads((ROOT / ".cache-nrhp-match/overture-montana.json").read_text())
-    b = [x for x in cache["buildings"] if x["id"] == gers][0]
-    raw = bytes.fromhex(b["geometry_wkb_hex"])
-    e = "<" if raw[0] == 1 else ">"
-    assert struct.unpack_from(e + "I", raw, 1)[0] == 3, "polygon WKB expected"
-    off = 5
-    nr = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-    rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e + "dd", raw, off + i * 16) for i in range(n)])
-        off += n * 16
-    ring = rings[0][:-1]
+    b = footprints.get(gers)
+    ring = footprints.ring(gers)
     # area centroid (translate first: raw lon/lat cross products cancel catastrophically)
     ox, oy = ring[0]
     A = cx = cy = 0.0

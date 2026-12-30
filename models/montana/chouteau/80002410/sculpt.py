@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # nearest 1a68b677 61m2 cabin-scale, 88349361 S = barn, aaca17 N = cabin/spring.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _rosebud_chouteau_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b1b182d8-0f33-4bc8-a6eb-53faacdc4cd7','version':4,
+  'outline':[[-110.290284,47.5438743],[-110.2903442,47.5438142],[-110.2901916,47.5437444],[-110.2901314,47.5438045],[-110.290284,47.5438743]]},
+]
+footprints.use(FOOTPRINTS, name='Lonetree')
 from _big_horn_helpers import band,panels,win
 REF='80002410'; GERS='b1b182d8-0f33-4bc8-a6eb-53faacdc4cd7'
 b=B(REF,wall=(0.72,0.62,0.48),roof=(0.55,0.57,0.58),trim=(0.90,0.86,0.76),accent=(0.78,0.72,0.60))

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'007cb6d2-54f6-465f-b225-ee7a037a6f78','version':2,
+  'outline':[[-123.121709,46.1904854],[-123.1217852,46.1905382],[-123.1218429,46.1904982],[-123.1217667,46.1904455],[-123.121709,46.1904854]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='85003204'; NAME='Stella Blacksmith Shop'; GERS='007cb6d2-54f6-465f-b225-ee7a037a6f78'
 ANCHOR=(-123.1217759,46.1904918)  # footprint vertex-mean, never NRHP locator

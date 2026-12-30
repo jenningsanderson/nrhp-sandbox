@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'63902120-3620-4eae-8f6a-93b3a37f1828','version':1,
+  'outline':[[-124.2143103,43.3678605],[-124.2146272,43.3678605],[-124.2146272,43.3677221],[-124.2142273,43.3677221],[-124.2142273,43.3678123],[-124.2142301,43.3678275],[-124.2142377,43.3678368],[-124.2142453,43.367844],[-124.214255,43.3678502],[-124.2142709,43.3678568],[-124.2142885,43.3678592],[-124.2143103,43.3678605]]},
+]
+footprints.use(FOOTPRINTS, name='Coos Bay National Bank Building')
 from _oregon_helpers import T
 from _oregon_tranche1_helpers import prism,cone
 from _oregon_finish import finish

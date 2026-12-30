@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 461m2 33.5x13.7m rectangle vs 24x38ft house (85m2); merges neighbouring mass, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'057de844-4259-46d6-8d37-7079cfa4b765','version':3,
+  'outline':[[-122.7182725,42.1991667],[-122.717911,42.1993055],[-122.7179877,42.1994152],[-122.7183492,42.1992763],[-122.7182725,42.1991667]]},
+]
+footprints.use(FOOTPRINTS, name='Campbell, Richard Posey, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

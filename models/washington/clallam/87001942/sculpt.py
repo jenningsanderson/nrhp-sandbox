@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'27e72adc-ee37-459c-8fc3-f5630ad05086','version':2,
+  'outline':[[-123.4298517,48.115803],[-123.4297803,48.1157742],[-123.4296284,48.1157129],[-123.4295084,48.1158453],[-123.4296603,48.1159066],[-123.4296761,48.1158892],[-123.4297475,48.1159181],[-123.4298517,48.115803]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '87001942'; GERS = '27e72adc-ee37-459c-8fc3-f5630ad05086'; NAME = "St. Andrew's Episcopal Church"
 ANCHOR = (-123.4296932, 48.1158356)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 58.63  # local u axis, degrees from east

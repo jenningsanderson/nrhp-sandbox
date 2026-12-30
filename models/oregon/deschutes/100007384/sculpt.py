@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: SUBSTITUTE text-only: NPS Text/Photos not digitized (placeholder PNG); Oregon Heritage summary: 1966 Contemporary, Balzhiser Seder Rhodes, local natural materials, low-pitch gable broad eaves, large windows blending interior/exterior; NO photo viewed.
 # Footprint-rooted on Overture GERS 1eeffa43-df6f-47d1-96a5-cd1cedd3d245 (queue area 163 m2, height 4.42958927154541, floors None, score 78.9).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1eeffa43-df6f-47d1-96a5-cd1cedd3d245','version':2,
+  'outline':[[-121.182262,44.278933],[-121.182421,44.278827],[-121.182341,44.278765],[-121.182181,44.278871],[-121.182262,44.278933]]},
+]
+footprints.use(FOOTPRINTS, name='Swanson, Norman and Frances, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

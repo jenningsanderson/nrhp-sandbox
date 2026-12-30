@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ea386a7e-1650-4238-8ce4-7288660fce90','version':2,
+  'outline':[[-122.4438686,47.2523965],[-122.4439327,47.2526651],[-122.4439704,47.252661],[-122.444215,47.2526341],[-122.4440521,47.2519514],[-122.4438705,47.2519714],[-122.4438966,47.2520809],[-122.4438301,47.2520882],[-122.443814,47.2520203],[-122.443575,47.2520465],[-122.4436017,47.2521585],[-122.4436875,47.252149],[-122.4437497,47.2524096],[-122.4438686,47.2523965]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '07001458'; GERS = 'ea386a7e-1650-4238-8ce4-7288660fce90'; NAME = 'Auditorium Dance Hall, The'

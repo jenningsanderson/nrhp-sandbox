@@ -31,6 +31,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder,footprint,write_model,P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ed8c5e30-0f4e-4892-be61-8751d17c960e','version':2,
+  'outline':[[-108.532624,45.797192],[-108.532624,45.797072],[-108.532501,45.797072],[-108.532501,45.797192],[-108.532624,45.797192]]},
+]
+footprints.use(FOOTPRINTS)
 REF,GERS="15000160","ed8c5e30-0f4e-4892-be61-8751d17c960e"
 EAVE,RIDGE=3.3,6.9
 def build():

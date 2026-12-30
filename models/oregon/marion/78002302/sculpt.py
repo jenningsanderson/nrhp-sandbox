@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 9ec17e05-e5be-49bf-9d35-0c13729af53a (queue area 1074 m2, height None, floors 4, score 42.4). Front edge 6 (E, 13.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9ec17e05-e5be-49bf-9d35-0c13729af53a','version':1,
+  'outline':[[-123.0389369,44.941116],[-123.0391496,44.9411664],[-123.0392489,44.9409679],[-123.0390017,44.9409067],[-123.0389829,44.9409493],[-123.0386181,44.9408532],[-123.0385907,44.940907],[-123.0385329,44.9410203],[-123.0388518,44.9410959],[-123.0389369,44.941116]]},
+]
+footprints.use(FOOTPRINTS, name='Reed Opera House and McCornack Block Addition')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

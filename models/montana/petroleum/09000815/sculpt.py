@@ -35,6 +35,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fb6fa8b8-077a-43a6-8569-d630b5add3a6','version':2,
+  'outline':[[-108.3489944,47.0044403],[-108.3489978,47.0042344],[-108.3487178,47.0042323],[-108.3487144,47.0044382],[-108.3489944,47.0044403]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "09000815", "fb6fa8b8-077a-43a6-8569-d630b5add3a6"
 PARAPET = 8.15      # Overture height, kept
 CORNICE = 7.35      # entablature base

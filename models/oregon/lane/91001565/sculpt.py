@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS c67b0fd6-f440-4f4d-aa49-83a9d1711352 (queue area 333 m2, height 4.404013633728027, floors None, score 73.5).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c67b0fd6-f440-4f4d-aa49-83a9d1711352','version':2,
+  'outline':[[-123.0846873,44.0493266],[-123.0847976,44.0493267],[-123.0847976,44.049299],[-123.0848091,44.049299],[-123.0848092,44.049253],[-123.0847972,44.049253],[-123.0847972,44.0492269],[-123.0848088,44.0492269],[-123.084809,44.0491002],[-123.0847939,44.0491002],[-123.0847939,44.0490696],[-123.0848037,44.0490696],[-123.0848037,44.0490265],[-123.0847851,44.0490265],[-123.0847851,44.0490041],[-123.0846902,44.0490041],[-123.0846903,44.0491867],[-123.0846793,44.0491867],[-123.0846792,44.0492609],[-123.0846874,44.0492609],[-123.0846873,44.0493266]]},
+]
+footprints.use(FOOTPRINTS, name='Dorris Apartments')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='91001565'; AZ=270; EAVE=6.4; TOTAL=10.2; FRONT=7

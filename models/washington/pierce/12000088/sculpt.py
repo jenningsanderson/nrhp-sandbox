@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7c2cfd6e-80ca-4bce-8d72-7486f144fbb0','version':1,
+  'outline':[[-122.5609377,47.2215995],[-122.5609447,47.2215699],[-122.5608472,47.2215592],[-122.5608401,47.2215892],[-122.5608518,47.2215905],[-122.5608488,47.2216029],[-122.5608614,47.2216043],[-122.5608584,47.2216167],[-122.5609074,47.2216221],[-122.5609094,47.2216139],[-122.5609235,47.2216155],[-122.5609275,47.2215984],[-122.5609377,47.2215995]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '12000088'; GERS = '7c2cfd6e-80ca-4bce-8d72-7486f144fbb0'; NAME = 'Curran, Charles and Mary Louise, House'

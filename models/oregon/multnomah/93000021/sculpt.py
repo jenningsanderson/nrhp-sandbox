@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a642bd55-152c-4c07-bd34-667d8854df8c','version':2,
+  'outline':[[-122.7074431,45.534753],[-122.7074434,45.5347923],[-122.7074231,45.5348074],[-122.707424,45.5348333],[-122.7074447,45.5348458],[-122.7074463,45.5348813],[-122.7074783,45.5348805],[-122.7074789,45.5349474],[-122.7075706,45.5349428],[-122.7075689,45.5348695],[-122.7075313,45.5348706],[-122.7075301,45.5348399],[-122.7075709,45.5348391],[-122.7075672,45.5347911],[-122.7075416,45.5347916],[-122.7075383,45.5347521],[-122.7074988,45.5347512],[-122.7074912,45.5347424],[-122.7074655,45.5347425],[-122.7074539,45.5347527],[-122.7074431,45.534753]]},
+]
+footprints.use(FOOTPRINTS, name='Hamilton, Alexander B. and Anna Balch, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

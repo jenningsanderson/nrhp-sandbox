@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b5529c68-2492-4ea4-8741-d8061e5cf01a','version':2,
+  'outline':[[-123.0215965,46.642625],[-123.0217349,46.6426241],[-123.021734,46.6425601],[-123.0215957,46.642561],[-123.0215965,46.642625]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='73001882'; NAME='Claquato Church'; GERS='b5529c68-2492-4ea4-8741-d8061e5cf01a'
 ANCHOR=(-123.0216653,46.6425926)  # footprint vertex-mean, never NRHP locator

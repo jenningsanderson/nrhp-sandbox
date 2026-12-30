@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dca1a881-5e74-4c17-978b-0c3e35b99bae','version':2,
+  'outline':[[-123.2596907,44.5698021],[-123.259669,44.5697964],[-123.2596846,44.5697659],[-123.2595874,44.5697406],[-123.2595869,44.5697416],[-123.2595655,44.5697361],[-123.2595257,44.5698137],[-123.2595549,44.5698212],[-123.2595415,44.5698474],[-123.2595371,44.5698462],[-123.259482,44.5699536],[-123.2597171,44.5700148],[-123.2597513,44.5699481],[-123.2596682,44.5699265],[-123.2596578,44.5699467],[-123.2595683,44.5699234],[-123.2595963,44.5698688],[-123.2596494,44.5698826],[-123.2596907,44.5698021]]},
+]
+footprints.use(FOOTPRINTS, name='Caton, Jesse H., House')
 from _t10_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import arch_front,gablet

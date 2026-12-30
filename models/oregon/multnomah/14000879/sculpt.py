@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'36a7cf7f-1f31-450b-9022-6f8531127017','version':1,
+  'outline':[[-122.6815593,45.5176643],[-122.6811903,45.5175662],[-122.681051,45.5178234],[-122.681229,45.5178708],[-122.6813234,45.5178959],[-122.6814199,45.5179216],[-122.6815593,45.5176643]]},
+]
+footprints.use(FOOTPRINTS, name='Heathman Hotel')
 from _oregon_helpers import finish,panels,band,T
 REF="14000879"; AZ=290
 # Text: 11-story, U plan from 3rd (N lightwell), S facade Salmon 9 bays, W Park

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0ed20dfe-7cf2-4cbb-a886-f6596565819b','version':2,
+  'outline':[[-123.0312404,44.9396712],[-123.0312495,44.9396538],[-123.0309028,44.9395667],[-123.0308663,44.9396396],[-123.0308517,44.939636],[-123.0307928,44.9397543],[-123.0307624,44.9398155],[-123.0307315,44.9398775],[-123.0306762,44.9399887],[-123.0306896,44.9399919],[-123.0306524,44.9400664],[-123.0309424,44.9401389],[-123.0310008,44.9401536],[-123.031038,44.9400791],[-123.0310528,44.9400827],[-123.031229,44.9397307],[-123.031213,44.9397267],[-123.0312214,44.9397087],[-123.0312404,44.9396712]]},
+]
+footprints.use(FOOTPRINTS, name='State Library of Oregon')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="100007638"; AZ=100

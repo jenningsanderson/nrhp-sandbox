@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Nearest 5f8c (1525 Dry Creek School Rd near) rejected: no place, house-scale
 # cluster W. Assumptive on point offset only.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c8abf2d5-f5b5-4761-8182-891cabc2731c','version':4,
+  'outline':[[-111.218004,45.8748269],[-111.2178405,45.8748299],[-111.2178439,45.8749176],[-111.2180074,45.8749146],[-111.218004,45.8748269]]},
+]
+footprints.use(FOOTPRINTS, name='Dry Creek School')
 from _big_horn_helpers import band,panels
 REF='81000360'; GERS='c8abf2d5-f5b5-4761-8182-891cabc2731c'
 b=B(REF,wall=(0.90,0.87,0.80),roof=(0.42,0.40,0.37),trim=(0.95,0.93,0.88),accent=(0.74,0.70,0.62))

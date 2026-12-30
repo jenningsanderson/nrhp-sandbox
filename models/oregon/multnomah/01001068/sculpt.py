@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Arts&Crafts rough stone+stucco cross gables multiple dormers, gable ends E/W, south gables over bay/tripartite; photo front.
 # Footprint-rooted on Overture GERS 46074345-551d-4911-b1f9-d6b23abe6b2d (queue area 248 m2, height 11.5, floors 3, score 78.5).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'46074345-551d-4911-b1f9-d6b23abe6b2d','version':1,
+  'outline':[[-122.6447605,45.5377134],[-122.64477,45.5377133],[-122.644769,45.5376011],[-122.6447,45.5376014],[-122.6446998,45.5375864],[-122.6446517,45.5375866],[-122.6446519,45.5376093],[-122.6445854,45.5376096],[-122.6445868,45.5377718],[-122.6446845,45.5377714],[-122.6446842,45.5377423],[-122.6447607,45.5377419],[-122.6447605,45.5377134]]},
+]
+footprints.use(FOOTPRINTS, name='Costello, James C. and Mary A., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

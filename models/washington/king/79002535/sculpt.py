@@ -18,21 +18,17 @@ import json, math, struct, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual'))); sys.path.insert(0, str((_REPO / 'pipeline')))
 from manual_lib import Builder, plain_texture, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'05b4b333-f193-4ca3-a354-4a4978b78ddc','version':3,
+  'outline':[[-122.3835326,47.6690062],[-122.3835371,47.6689936],[-122.3835824,47.6689931],[-122.3835851,47.6688815],[-122.3835121,47.6688815],[-122.3835108,47.6688615],[-122.3834253,47.6688603],[-122.3833681,47.6688621],[-122.3833674,47.6688835],[-122.3833002,47.6688854],[-122.3832985,47.6689916],[-122.3833406,47.6689929],[-122.3833445,47.6690036],[-122.3833531,47.6690148],[-122.3833679,47.6690266],[-122.3833923,47.6690383],[-122.3834228,47.6690461],[-122.3834544,47.6690461],[-122.3834779,47.6690414],[-122.3834954,47.6690351],[-122.3835128,47.6690262],[-122.3835237,47.6690154],[-122.3835326,47.6690062]]},
+]
+footprints.use(FOOTPRINTS)
 import build_nrhp_models as bm
 ROOT = _REPO
 REF, GERS = "79002535", "05b4b333-f193-4ca3-a354-4a4978b78ddc"
 def wa_footprint(gers):
-    data = json.loads((ROOT/".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json").read_text())
-    b = [x for x in data if x["id"] == gers][0]; raw = bytes.fromhex(b["geometry_wkb_hex"])
-    e = "<" if raw[0] == 1 else ">"; assert struct.unpack_from(e+"I", raw, 1)[0] == 3
-    off = 5; nr = struct.unpack_from(e+"I", raw, off)[0]; off += 4; rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e+"I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e+"dd", raw, off+i*16) for i in range(n)]); off += n*16
-    ring = rings[0][:-1]
-    lon0 = sum(p[0] for p in ring)/len(ring); lat0 = sum(p[1] for p in ring)/len(ring)
-    print("ANCHOR", round(lon0, 7), round(lat0, 7))
-    return [[(lo-lon0)*111320*math.cos(math.radians(lat0)), (la-lat0)*110540] for lo, la in ring], b
+    return footprints.metres(gers), footprints.get(gers)
 def finish(B, wall, roof, accent, eave, total, note, tex):
     bm.facade_texture = plain_texture(tex); bm.OUT = ROOT/"models/washington/king/models-by-gers"
     bm.OUT.mkdir(parents=True, exist_ok=True)

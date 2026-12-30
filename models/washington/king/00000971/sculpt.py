@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d2e8953e-2e9d-4e95-9031-f5872f612ed2','version':1,
+  'outline':[[-122.4606315,47.4471475],[-122.4608077,47.4471472],[-122.4608077,47.447049],[-122.460633,47.4470468],[-122.4606315,47.4471475]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '00000971', 'd2e8953e-2e9d-4e95-9031-f5872f612ed2', 'Vashon Hardware Store'

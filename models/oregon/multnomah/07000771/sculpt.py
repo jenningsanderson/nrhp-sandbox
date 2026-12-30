@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st Northwest Regional plywood house, rectangular+garage L footprint, hip asphalt roof wide eaves, continuous window bands with louvers below glass, 16ft 8-pane living-room bank to courtyard, plywood panel cladding/fence, attached garage east; photos courtyard, fence/garage, window bands
 # Footprint-rooted on Overture GERS 75427ce4-70f4-4849-a550-824e3584b9c6 (queue area 163 m2, height 5.0, floors 1, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'75427ce4-70f4-4849-a550-824e3584b9c6','version':1,
+  'outline':[[-122.7076566,45.5769036],[-122.7074512,45.5769031],[-122.7074511,45.5769327],[-122.7073854,45.5769326],[-122.7073851,45.5769972],[-122.7074536,45.5769973],[-122.7074537,45.5769739],[-122.7076562,45.5769744],[-122.7076566,45.5769036]]},
+]
+footprints.use(FOOTPRINTS, name='Yeon, John, Speculative House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

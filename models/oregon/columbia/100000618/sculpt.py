@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f9aa9cec-ebbe-4d78-a8d3-86813f254fe1','version':2,
+  'outline':[[-122.8785963,45.7594892],[-122.8787882,45.759481],[-122.8787845,45.7594385],[-122.8787837,45.7594298],[-122.8787749,45.7593305],[-122.8788581,45.759327],[-122.8788495,45.7592301],[-122.8787607,45.7592339],[-122.8785195,45.7592443],[-122.8785353,45.7594229],[-122.8785375,45.7594478],[-122.8785925,45.7594455],[-122.8785963,45.7594892]]},
+]
+footprints.use(FOOTPRINTS, name='United States Post Office (Scappoose)')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_finish import finish

@@ -22,6 +22,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5a8b41df-3ec6-452b-b9c7-ddb12061d276','version':4,
+  'outline':[[-108.9074323,45.3930408],[-108.9074302,45.392956],[-108.9072667,45.392958],[-108.9072728,45.3932059],[-108.9074391,45.3932039],[-108.907435,45.3930407],[-108.9074323,45.3930408]]},
+]
+footprints.use(FOOTPRINTS, name='Fromberg Opera House')
 from _batch2_finish import finish, panels, gable_prism, hip_roof_bbox
 
 b = B("92001779", wall=(0.90, 0.87, 0.80), roof=(0.40, 0.42, 0.43),

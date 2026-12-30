@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS abe53cc7-fd63-479d-88ff-148c05a54de8 (queue area 152 m2, height 5.095313549041748, floors None, score 38.0). Front edge 9 (E, 16.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'abe53cc7-fd63-479d-88ff-148c05a54de8','version':2,
+  'outline':[[-123.1102532,44.635887],[-123.1104096,44.6358699],[-123.1103942,44.6357984],[-123.1103122,44.6358073],[-123.1103102,44.6357981],[-123.1103195,44.6357971],[-123.1103161,44.6357811],[-123.1103067,44.6357821],[-123.1102962,44.6357332],[-123.1102217,44.6357413],[-123.1102532,44.635887]]},
+]
+footprints.use(FOOTPRINTS, name='Monteith,Thomas and Walter,House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

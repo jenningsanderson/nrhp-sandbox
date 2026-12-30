@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'08829649-6a5c-466f-b91f-70ec54c0ae7b','version':3,
+  'outline':[[-122.7128877,42.198686],[-122.7133663,42.1988433],[-122.7134065,42.1987737],[-122.7134333,42.1987678],[-122.7134682,42.1987081],[-122.7134601,42.1986903],[-122.7135135,42.1985974],[-122.7130349,42.1984401],[-122.7128877,42.198686]]},
+]
+footprints.use(FOOTPRINTS, name='Ashland Oregon National Guard Armory')
 from _oregon_helpers import T, panels, band
 import _oregon_tranche1_helpers as H
 from _oregon_finish import finish

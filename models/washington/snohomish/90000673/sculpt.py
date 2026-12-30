@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1d203fbb-f699-4c05-aa53-5ed82230868f','version':2,
+  'outline':[[-122.2038822,47.9804576],[-122.2042122,47.9804618],[-122.2042168,47.9803001],[-122.2038418,47.9802954],[-122.2038407,47.980336],[-122.2038856,47.9803366],[-122.203885,47.9803434],[-122.2038822,47.9804576]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='90000673'; NAME='Everett Fire Station No. 2'; GERS='1d203fbb-f699-4c05-aa53-5ed82230868f'
 ANCHOR=(-122.2039663,47.9803616)  # footprint vertex-mean, never NRHP locator

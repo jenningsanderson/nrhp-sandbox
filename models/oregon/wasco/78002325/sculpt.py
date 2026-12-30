@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 2cfb2087-5a56-44d4-88d7-7c160ef0d214 (queue area 307 m2, height 4.806330680847168, floors None, score 34.2). Front edge 1 (33deg, 23.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2cfb2087-5a56-44d4-88d7-7c160ef0d214','version':2,
+  'outline':[[-121.1837761,45.6000888],[-121.1836843,45.6001876],[-121.1839361,45.6003021],[-121.184028,45.6002033],[-121.1837761,45.6000888]]},
+]
+footprints.use(FOOTPRINTS, name='Dalles Carnegie Library')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

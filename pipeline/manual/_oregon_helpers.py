@@ -5,34 +5,11 @@ Overture footprint (queue geometry) via _oregon_builder."""
 import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
 
 def finish(ref, az, b, eave, total, evidence, gaps, mismatch=None, held=None):
-    rec = record(ref); gers = rec["gers"]
-    out = ROOT/"models/oregon/by-gers"/gers; out.mkdir(parents=True, exist_ok=True)
-    res = b.write(out/"model.gltf")
-    meta = {"gersId": gers,
-      "nrhp": {"ref": ref, "name": rec["name"], "city": rec["city"], "county": rec["county"],
-               "address": rec.get("address"), "contributingBuildings": rec.get("contributingBuildings")},
-      "model": {"slug": ref, "name": rec["name"], "nrhpRef": ref, "buildingId": gers,
-                "eaveHeightM": eave, "totalHeightM": total, "bytes": res["bytes"],
-                "triangles": res["triangles"], "path": f"models/oregon/by-gers/{gers}/model.gltf",
-                "applied": {"manual": True, "method": "manual-bespoke-sculpted",
-                            "script": f"pipeline/manual/{ref}.py"}},
-      "provenance": {"method": "MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration (2); Overture footprint/GERS roots/orients it; no generic generator, no photo textures",
-                "nominationTextUrl": rec["nominationTextUrl"], "nominationPhotosUrl": rec["nominationPhotosUrl"],
-                "nrhpUrl": rec["nrhpUrl"],
-                "match": {"confidence": rec.get("confidence"), "score": rec.get("score"),
-                          "distanceM": rec.get("distanceM"), "areaM2": rec.get("areaM2"),
-                          "heightM": rec.get("heightM"), "floors": rec.get("floors"),
-                          "evidence": rec.get("evidence")},
-                "evidence": evidence, "gaps": gaps, "footprintMismatch": mismatch,
-                "iterations": 2}}
-    if held:
-        meta["held"] = True; meta["heldReason"] = held
-        meta["provenance"]["held"] = True; meta["provenance"]["heldReason"] = held
-    (out/"metadata.json").write_text(json.dumps(meta, indent=1))
-    print(ref, gers, res, "HELD" if held else "publishable")
+    gers = record(ref)["gers"]
+    print(ref, gers, b.write(ROOT/"models/oregon/by-gers"/gers/"model.gltf"), "HELD" if held else "publishable")
 
 def panels(b, edge_idx, count, h0, h1, w=0.9, mat="glass", arch=False, doors=(), ts=None):
     a, c = b.edges()[edge_idx]; n, L = b.outward(a, c)

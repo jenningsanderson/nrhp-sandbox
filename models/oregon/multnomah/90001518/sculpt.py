@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Colonial Revival weatherboard rectangular + south rear wing, side gable dormers (3 east round-arch), east formal facade central Doric portico pediment fanlight, Palladian stair window, pedimented gable ends, dentil entablature, north side porch full length, 2 chimneys; photos east front, north porch/gable, west/south
 # Footprint-rooted on Overture GERS 523ff2c4-751d-48bc-ad92-4376fd3ab95f (queue area 228 m2, height 5.879735946655273, floors 1, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'523ff2c4-751d-48bc-ad92-4376fd3ab95f','version':2,
+  'outline':[[-122.6955242,45.5086781],[-122.6954711,45.5088117],[-122.6955852,45.5088464],[-122.6956171,45.5087665],[-122.6956624,45.5087807],[-122.6956823,45.508742],[-122.6957018,45.508743],[-122.6957089,45.5087265],[-122.6957265,45.5087289],[-122.6957446,45.5086943],[-122.6957131,45.5086854],[-122.6957167,45.5086771],[-122.6956304,45.5086582],[-122.695605,45.5087039],[-122.6955242,45.5086781]]},
+]
+footprints.use(FOOTPRINTS, name='Wheeler, James E., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

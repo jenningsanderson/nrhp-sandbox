@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d5998155-6fe3-4b88-8679-697e8e430018','version':2,
+  'outline':[[-124.2274399,43.3734056],[-124.2275307,43.373419],[-124.227564,43.3734592],[-124.2276082,43.3734399],[-124.2275888,43.3734164],[-124.2276194,43.373307],[-124.2276533,43.3732931],[-124.2276263,43.3732584],[-124.2275633,43.3732843],[-124.2274775,43.3732716],[-124.2274399,43.3734056]]},
+]
+footprints.use(FOOTPRINTS, name='Mingus Park Community Building')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_finish import finish

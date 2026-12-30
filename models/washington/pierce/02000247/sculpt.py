@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b6389bdf-564c-4733-a497-a4aee021da13','version':3,
+  'outline':[[-122.4337124,47.2452379],[-122.4339661,47.2452125],[-122.4339086,47.2449478],[-122.4338279,47.2449559],[-122.4338117,47.2448815],[-122.4334554,47.2449171],[-122.4335192,47.2452112],[-122.4335616,47.245207],[-122.4335677,47.2452351],[-122.4337088,47.245221],[-122.4337124,47.2452379]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '02000247'; GERS = 'b6389bdf-564c-4733-a497-a4aee021da13'; NAME = 'Albers Brothers Mill'

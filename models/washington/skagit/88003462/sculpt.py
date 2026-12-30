@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'11046ae5-1b88-42ea-a49f-60e03a447954','version':1,
+  'outline':[[-121.4498489,48.5401295],[-121.4500634,48.5401473],[-121.4500738,48.5400922],[-121.4498593,48.5400745],[-121.4498489,48.5401295]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '88003462'; GERS = '11046ae5-1b88-42ea-a49f-60e03a447954'; NAME = 'Backus--Marblemount Ranger Station House No. 1009'
 ANCHOR = (-121.4499613, 48.5401109)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -7.1  # local u axis, degrees from east

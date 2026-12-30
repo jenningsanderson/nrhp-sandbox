@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st+attic brick Craftsman/Classical, east front massive gable portico balcony, wrap porch classical columns solid rail, modillions, intersecting gables; photo NE.
 # Footprint-rooted on Overture GERS 21bd66a3-072c-495c-912e-121731861e03 (queue area 201 m2, height 5.739013195037842, floors None, score 78.6).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'21bd66a3-072c-495c-912e-121731861e03','version':4,
+  'outline':[[-120.3462989,42.1885149],[-120.3464249,42.1885132],[-120.3464223,42.1884079],[-120.3462266,42.1884105],[-120.3462281,42.1884721],[-120.3462308,42.1884721],[-120.3462324,42.1885368],[-120.3462994,42.1885359],[-120.3462989,42.1885149]]},
+]
+footprints.use(FOOTPRINTS, name='Heryford, William P., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

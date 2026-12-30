@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS b844b87c-adc6-4aec-863c-c9cfb7f8f5f6 (queue area 360 m2, height 9.2, floors None, score 34.0). Front edge 14 (15.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b844b87c-adc6-4aec-863c-c9cfb7f8f5f6','version':1,
+  'outline':[[-122.6467984,45.448946],[-122.646793,45.4489862],[-122.6468098,45.4489878],[-122.6467961,45.4490694],[-122.6468854,45.4490765],[-122.6468934,45.4490303],[-122.6468878,45.4490295],[-122.6468935,45.4489951],[-122.6468879,45.4489942],[-122.6468924,45.4489667],[-122.6469008,45.4489675],[-122.6469018,45.4489577],[-122.6469171,45.4489584],[-122.6469248,45.4489035],[-122.6469136,45.4489027],[-122.6469349,45.4487662],[-122.6468774,45.4487174],[-122.6467985,45.4487629],[-122.6467908,45.4488169],[-122.6467671,45.4488154],[-122.6467521,45.4488235],[-122.6467476,45.4488529],[-122.6467591,45.4488615],[-122.6467828,45.448864],[-122.6467751,45.448918],[-122.6467933,45.4489196],[-122.6467886,45.4489442],[-122.6467984,45.448946]]},
+]
+footprints.use(FOOTPRINTS, name='Hall--Chaney House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

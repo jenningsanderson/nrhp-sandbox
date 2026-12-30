@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dbaf1593-1c69-4f9a-a443-442e88fe8d98','version':1,
+  'outline':[[-121.9142552,46.7941509],[-121.9141677,46.7941528],[-121.9141706,46.7942165],[-121.9142581,46.7942146],[-121.9142552,46.7941509]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000191'; GERS = 'dbaf1593-1c69-4f9a-a443-442e88fe8d98'; NAME = "Gobbler's Knob Fire Lookout"

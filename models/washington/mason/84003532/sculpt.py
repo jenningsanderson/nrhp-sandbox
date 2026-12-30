@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2ecae1ab-20df-4874-8e3d-9468f6c8a3bb','version':2,
+  'outline':[[-123.1020353,47.2128737],[-123.1024163,47.2129076],[-123.1024685,47.2126367],[-123.1020875,47.2126028],[-123.1020353,47.2128737]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '84003532'; GERS = '2ecae1ab-20df-4874-8e3d-9468f6c8a3bb'; NAME = 'Simpson Logging Company Locomotive No. 7 and Peninsular Railway Caboose No. 700'

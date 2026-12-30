@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'def663b8-687e-4f19-bfad-b3d6863ec530','version':2,
+  'outline':[[-122.6017457,45.5158444],[-122.6017483,45.5159513],[-122.6018969,45.515948],[-122.6019013,45.5156274],[-122.601765,45.5156287],[-122.6017659,45.5156783],[-122.601268,45.5156829],[-122.6012703,45.5158067],[-122.6017703,45.515802],[-122.6017711,45.5158441],[-122.6017457,45.5158444]]},
+]
+footprints.use(FOOTPRINTS, name="Portland Sanitarium Nurses' Quarters")
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_finish import finish

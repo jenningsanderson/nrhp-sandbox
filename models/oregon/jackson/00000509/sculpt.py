@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'068bfe4b-9600-4c9c-aa54-fb6bcd2783c3','version':1,
+  'outline':[[-122.8908885,42.0436138],[-122.8908881,42.0435667],[-122.8908245,42.043567],[-122.8908249,42.0436142],[-122.8908885,42.0436138]]},
+]
+footprints.use(FOOTPRINTS, name='Dutchman Peak Lookout')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f2d6dc64-2e6e-4f57-8723-8587ca48b6fb','version':1,
+  'outline':[[-121.6878289,48.1699346],[-121.6878839,48.1699087],[-121.687853,48.1698792],[-121.687794,48.1699051],[-121.6878289,48.1699346]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='87001190'; NAME='Three Fingers Lookout'; GERS='f2d6dc64-2e6e-4f57-8723-8587ca48b6fb'
 ANCHOR=(-121.6878399,48.1699069)  # footprint vertex-mean, never NRHP locator

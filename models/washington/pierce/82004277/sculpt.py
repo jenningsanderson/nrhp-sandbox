@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'001df56b-2104-42e1-8586-b9d64ce86209','version':2,
+  'outline':[[-122.5169616,47.1553603],[-122.5169403,47.155286],[-122.516818,47.1553023],[-122.5168385,47.1553737],[-122.5168043,47.1553783],[-122.5168198,47.1554321],[-122.5169001,47.1554213],[-122.5169045,47.1554368],[-122.5169526,47.1554303],[-122.516949,47.1554177],[-122.5170305,47.1554068],[-122.5170151,47.1553531],[-122.5169616,47.1553603]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '82004277'; GERS = '001df56b-2104-42e1-8586-b9d64ce86209'; NAME = 'Boatman-Ainsworth Hose'

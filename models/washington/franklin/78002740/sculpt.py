@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'29781709-49be-4d82-a7ff-5022bcdf9c9f','version':1,
+  'outline':[[-119.0958279,46.2371196],[-119.0961873,46.2371203],[-119.0961877,46.2370119],[-119.0963317,46.2370122],[-119.0963327,46.2367298],[-119.0959078,46.2367291],[-119.0959068,46.2369963],[-119.0958284,46.2369961],[-119.0958288,46.2368866],[-119.0954917,46.236886],[-119.095491,46.2370649],[-119.0954904,46.2372277],[-119.0958275,46.2372283],[-119.0958277,46.2371622],[-119.0958279,46.2371196]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '78002740'; GERS = '29781709-49be-4d82-a7ff-5022bcdf9c9f'; NAME = 'Franklin County Courthouse'

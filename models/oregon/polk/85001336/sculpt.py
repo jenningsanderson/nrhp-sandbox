@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS c3b62fc5-55b6-4dee-acc2-982da48236b3 (queue area 197 m2, height 4.667654991149902, floors None, score 34.6). Front edge 1 (15.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c3b62fc5-55b6-4dee-acc2-982da48236b3','version':2,
+  'outline':[[-123.2321643,44.8492792],[-123.2319911,44.8492819],[-123.2319954,44.8494207],[-123.231997,44.8494207],[-123.2319982,44.8494579],[-123.2320984,44.8494563],[-123.2320973,44.8494191],[-123.2321134,44.8494188],[-123.2321103,44.8493219],[-123.2321656,44.849321],[-123.2321643,44.8492792]]},
+]
+footprints.use(FOOTPRINTS, name='Graves-Fisher-Strong House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

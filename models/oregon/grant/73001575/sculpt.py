@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bf60c903-db79-4a04-a8a0-8b5a0a79e810','version':3,
+  'outline':[[-118.9568808,44.4187557],[-118.9569888,44.4187323],[-118.9569338,44.4186035],[-118.9568258,44.4186269],[-118.9568528,44.4186912],[-118.9568298,44.4186963],[-118.9568388,44.4187188],[-118.9568628,44.4187137],[-118.9568808,44.4187557]]},
+]
+footprints.use(FOOTPRINTS, name='Kam Wah Chung Company Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF = "73001575"; AZ = 85  # indep: east front stair/balcony (was 130, rear)

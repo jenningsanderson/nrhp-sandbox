@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b15a412c-40e2-4be5-803a-8dd8aef805bb','version':1,
+  'outline':[[-121.1494382,44.6659527],[-121.1494819,44.6659527],[-121.1494809,44.665533],[-121.1494373,44.665533],[-121.1494374,44.6655664],[-121.1491205,44.6655668],[-121.1491206,44.6656154],[-121.149067,44.6656155],[-121.1490677,44.6658607],[-121.1491273,44.6658606],[-121.1491275,44.6659149],[-121.1494382,44.6659145],[-121.1494382,44.6659527]]},
+]
+footprints.use(FOOTPRINTS, name='Madras Army Air Field North Hanger')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish
