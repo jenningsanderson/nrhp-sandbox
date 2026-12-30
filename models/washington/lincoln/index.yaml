@@ -5,29 +5,66 @@ countySlug: lincoln
 overtureRelease: 2026-12-16.0
 counts:
   entries: 8
-  finished: 0
+  finished: 4
   held: 0
-  queued: 4
+  queued: 0
   unmatched: 4
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   69c52452-9117-4c8a-ae84-113ea8f92eca:
     gersId: 69c52452-9117-4c8a-ae84-113ea8f92eca
     nrhpRefs:
     - '06000137'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 06000137/candidate.gltf
+    modelPath: models/washington/lincoln/06000137/candidate.gltf
+    bytes: 257100
+    sha256: a917a6afaa9759e2041b20a9f3472f05ff76bea8b519138ed176059ba8deb480
+    web:
+    - ref: '06000137'
+      name: Almira Hotel
+      city: Almira
+      county: Lincoln
+      address: 3 N. Third Ave.
+      lon: -118.9414274
+      lat: 47.7112272
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 69c52452-9117-4c8a-ae84-113ea8f92eca
+      confidence: medium
+      provisional: true
+      bytes: 257100
+      path: models/washington/lincoln/06000137/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Footprint merges joined buildings 1889m2; hotel block modelled centred, fit low
+      - Eave overhang simplified
+      footprintMismatch: Merged joined commercial buildings.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000137.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000137.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000137
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 2.0
+      judgeMean: 3.1
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '06000137'
@@ -71,10 +108,26 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000137.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000137.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000137
+      materials: *id001
+      model:
+        slug: '06000137'
+        name: Almira Hotel
+        nrhpRef: '06000137'
+        buildingId: 69c52452-9117-4c8a-ae84-113ea8f92eca
+        eaveHeightM: 11.4
+        totalHeightM: 11.4
+        lon: -118.9414274
+        lat: 47.7112272
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/lincoln/06000137/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.1
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 3-story unreinforced brick SRO hotel 1917, flat roof metal parapet wide eaves, symmetrical
+          fenestration, street storefronts, joined 2-story brick north + 1-story west. Photo distant: long 3-story
+          brick block.'
+        gaps: *id003
   unmatched-09000579:
     gersId: null
     nrhpRefs:
@@ -195,19 +248,55 @@ models:
     gersId: afc5a19c-3ccc-4c4f-8f02-324cbea0b045
     nrhpRefs:
     - '92001288'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92001288/candidate.gltf
+    modelPath: models/washington/lincoln/92001288/candidate.gltf
+    bytes: 144356
+    sha256: 9de7a29b5d81c62a421f284c68854a62d22bc27471d1a131f20d3c691b11dd8b
+    web:
+    - ref: '92001288'
+      name: Harrington Bank Block and Opera House
+      city: Harrington
+      county: Lincoln
+      address: Jct. of Third and Willis Sts., NW corner
+      lon: -118.2549517
+      lat: 47.4800581
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: afc5a19c-3ccc-4c4f-8f02-324cbea0b045
+      confidence: medium
+      provisional: false
+      bytes: 144356
+      path: models/washington/lincoln/92001288/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Pediments/lettering simplified; two-unit roofline unified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001288.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001288.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001288
+      matchEvidence:
+      - NRHP point 6.6 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 4.5
+      judgeMean: 3.7
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '92001288'
@@ -250,27 +339,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001288.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001288.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001288
+      materials: *id004
+      model:
+        slug: '92001288'
+        name: Harrington Bank Block and Opera House
+        nrhpRef: '92001288'
+        buildingId: afc5a19c-3ccc-4c4f-8f02-324cbea0b045
+        eaveHeightM: 8.6
+        totalHeightM: 12.8
+        lon: -118.2549517
+        lat: 47.4800581
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/lincoln/92001288/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.7
+          verdict: PASS
+        evidence: 'S7: 2-story brick bank/opera, 50x40ft, steep hip over auditorium, pediments stone lintels arched
+          entry, cornice dentil frieze, stringcourse, storefronts transoms, three hipped dormers south slope. Photo:
+          brick block steep roof dormers storefronts.'
+        gaps: *id006
   9faeb1bd-821e-4552-a360-56e80ebf56d4:
     gersId: 9faeb1bd-821e-4552-a360-56e80ebf56d4
     nrhpRefs:
     - '10001044'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 10001044/candidate.gltf
+    modelPath: models/washington/lincoln/10001044/candidate.gltf
+    bytes: 153397
+    sha256: 51edbdc173330214aae76a5d9ce7cdeac8bb255b8ca6409faad6980ac64afbef
+    web:
+    - ref: '10001044'
+      name: Lincoln Hotel
+      city: Harrington
+      county: Lincoln
+      address: 301 W Sherlock St
+      lon: -118.2549135
+      lat: 47.479091
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 9faeb1bd-821e-4552-a360-56e80ebf56d4
+      confidence: medium
+      provisional: false
+      bytes: 153397
+      path: models/washington/lincoln/10001044/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Photos not digitized; text-only
+      - Grade slope simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001044.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001044.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001044
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact address 4.4 m from footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.5
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '10001044'
@@ -313,27 +455,79 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001044.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001044.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001044
+      materials: *id007
+      model:
+        slug: '10001044'
+        name: Lincoln Hotel
+        nrhpRef: '10001044'
+        buildingId: 9faeb1bd-821e-4552-a360-56e80ebf56d4
+        eaveHeightM: 8.4
+        totalHeightM: 8.4
+        lon: -118.2549135
+        lat: 47.479091
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/lincoln/10001044/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.5
+          verdict: PASS
+        evidence: 'S7 text-only: 2-story south/3-story north brick SRO hotel, basalt foundation, flat roof ornate
+          brick parapet perimeter chimneys, symmetrical south/east, centre recessed entry, storefront, 1/1 sash
+          brick arches.'
+        gaps: *id009
   e877aaf6-83aa-4aa8-aa95-a4365dbfe733:
     gersId: e877aaf6-83aa-4aa8-aa95-a4365dbfe733
     nrhpRefs:
     - '90000675'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000675/candidate.gltf
+    modelPath: models/washington/lincoln/90000675/candidate.gltf
+    bytes: 98326
+    sha256: a6bdd6857f81230981522df9a4e7495597de5151d181888788be7ef2514379ae
+    web:
+    - ref: '90000675'
+      name: Mary Queen of Heaven Roman Catholic Church
+      city: Sprague
+      county: Lincoln
+      address: N. First and B St.
+      lon: -117.9759709
+      lat: 47.3024711
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e877aaf6-83aa-4aa8-aa95-a4365dbfe733
+      confidence: medium
+      provisional: false
+      bytes: 98326
+      path: models/washington/lincoln/90000675/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Footprint includes parsonage/lot; nave centred, fit down
+      - Cross/rose window simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000675.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000675.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000675
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '90000675'
@@ -373,10 +567,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000675.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000675.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000675
+      materials: *id010
+      model:
+        slug: '90000675'
+        name: Mary Queen of Heaven Roman Catholic Church
+        nrhpRef: '90000675'
+        buildingId: e877aaf6-83aa-4aa8-aa95-a4365dbfe733
+        eaveHeightM: 6.4
+        totalHeightM: 10.2
+        lon: -117.9759709
+        lat: 47.3024711
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/lincoln/90000675/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: masonry Gothic Revival brick, arched fenestration, stout buttresses, engaged steeple wooden
+          spire well above, stone foundation. Photo: brick nave, white spire tower, arched side windows, buttresses.'
+        gaps: *id012
   unmatched-95000261:
     gersId: null
     nrhpRefs:

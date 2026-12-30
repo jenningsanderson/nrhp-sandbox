@@ -5,11 +5,11 @@ countySlug: klickitat
 overtureRelease: 2026-12-16.0
 counts:
   entries: 9
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   unmatched-92001294:
     gersId: null
@@ -73,8 +73,8 @@ models:
     gersId: ac6e81f1-6b0b-41c9-9b62-b75b8b3d1b41
     nrhpRefs:
     - '91001439'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -83,9 +83,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 68955
+    sha256: eec1cd48c9e33009dda28d5d5740218923015b80413795e084e3552d7f904bd4
+    web:
+    - ref: '91001439'
+      name: First Day Advent Christian Church
+      city: Maryhill
+      county: Klickitat
+      address: Jct. of Maryhill Hwy. and Stonehenge Ave.
+      lon: -120.8142915
+      lat: 45.6870947
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ac6e81f1-6b0b-41c9-9b62-b75b8b3d1b41
+      confidence: medium
+      provisional: false
+      bytes: 68955
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001439.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001439.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001439
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.98
+        mean: 4.12
+      independentReview: false
+      quality_score: 4.12
+      footprint_fit: 4.98
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '91001439'
@@ -127,16 +160,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001439.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001439.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001439
+      materials: *id001
+      model:
+        slug: '91001439'
+        name: First Day Advent Christian Church
+        nrhpRef: '91001439'
+        buildingId: ac6e81f1-6b0b-41c9-9b62-b75b8b3d1b41
+        eaveHeightM: 3.0
+        totalHeightM: 6.25
+        lon: -120.8142915
+        lat: 45.6870947
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 68955
+        sha256: eec1cd48c9e33009dda28d5d5740218923015b80413795e084e3552d7f904bd4
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/klickitat/91001439/sculpt.py
+          judge: models/washington/klickitat/91001439/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 4.12
+        footprint_fit: 4.98
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 1 stories gable_x roof brick walls
   5cea7d8e-7440-4714-8bbd-217c98682f19:
     gersId: 5cea7d8e-7440-4714-8bbd-217c98682f19
     nrhpRefs:
     - '82004259'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -145,9 +204,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 76159
+    sha256: 264a9789c1bd4d733d7bf9538541e26d625b2fa2f42b5eed82d91ad5624dd5e0
+    web:
+    - ref: '82004259'
+      name: Goldendale Free Public Library
+      city: Goldendale
+      county: Klickitat
+      address: 131 W. Burgen
+      lon: -120.8243438
+      lat: 45.8202261
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5cea7d8e-7440-4714-8bbd-217c98682f19
+      confidence: medium
+      provisional: false
+      bytes: 76159
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004259.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004259.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004259
+      judgeSelfCheck: &id005
+        massing: 4.1
+        openings: 3.8
+        features: 3.5
+        materials: 3.7
+        footprint: 3.99
+        mean: 3.82
+      independentReview: false
+      quality_score: 3.82
+      footprint_fit: 3.99
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '82004259'
@@ -191,16 +283,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004259.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004259.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004259
+      materials: *id004
+      model:
+        slug: '82004259'
+        name: Goldendale Free Public Library
+        nrhpRef: '82004259'
+        buildingId: 5cea7d8e-7440-4714-8bbd-217c98682f19
+        eaveHeightM: 4.5
+        totalHeightM: 8.7
+        lon: -120.8243438
+        lat: 45.8202261
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 76159
+        sha256: 264a9789c1bd4d733d7bf9538541e26d625b2fa2f42b5eed82d91ad5624dd5e0
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/klickitat/82004259/sculpt.py
+          judge: models/washington/klickitat/82004259/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 3.82
+        footprint_fit: 3.99
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 1.5 stories gable_x roof brick walls
   b6a9aba8-7759-4375-81fb-cf01ceabdbc8:
     gersId: b6a9aba8-7759-4375-81fb-cf01ceabdbc8
     nrhpRefs:
     - '14000613'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -209,9 +327,44 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 243803
+    sha256: 132c1a80bbe059b4b5bc124e192c629acb8111382afee5da86eaddc4d6f3839b
+    web:
+    - ref: '14000613'
+      name: Klickitat County Courthouse
+      city: Goldendale
+      county: Klickitat
+      address: 205 S. Columbus Ave.
+      lon: -120.8242296
+      lat: 45.8210506
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b6a9aba8-7759-4375-81fb-cf01ceabdbc8
+      confidence: high
+      provisional: false
+      bytes: 243803
+      manual: true
+      iterations: 6
+      gaps: &id009
+      - Nomination photos not digitized; not photo-reviewed
+      - Footprint fill 0.69 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000613.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000613.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000613
+      judgeSelfCheck: &id008
+        massing: 3.55
+        openings: 3.55
+        features: 3.56
+        materials: 3.2
+        footprint: 3.78
+        mean: 3.53
+      independentReview: false
+      quality_score: 3.53
+      footprint_fit: 3.78
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '14000613'
@@ -255,16 +408,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000613.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000613.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000613
+      materials: *id007
+      model:
+        slug: '14000613'
+        name: Klickitat County Courthouse
+        nrhpRef: '14000613'
+        buildingId: b6a9aba8-7759-4375-81fb-cf01ceabdbc8
+        eaveHeightM: 6.0
+        totalHeightM: 9.2
+        lon: -120.8242296
+        lat: 45.8210506
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 243803
+        sha256: 132c1a80bbe059b4b5bc124e192c629acb8111382afee5da86eaddc4d6f3839b
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/klickitat/14000613/sculpt.py
+          judge: models/washington/klickitat/14000613/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 3.53
+        footprint_fit: 3.78
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 6
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof brick walls
   f88b49c6-6daf-4190-8e49-44cc0c5a15ed:
     gersId: f88b49c6-6daf-4190-8e49-44cc0c5a15ed
     nrhpRefs:
     - '74001966'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -273,9 +452,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 185046
+    sha256: a9da6013d9baf8538ec09ff1cdc2e26e0cf1a91c99ace5433ae22c1bf443c939
+    web:
+    - ref: '74001966'
+      name: Maryhill
+      city: Goldendale
+      county: Klickitat
+      address: SW of Goldendale on U.S. 197
+      lon: -120.8647438
+      lat: 45.6774931
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f88b49c6-6daf-4190-8e49-44cc0c5a15ed
+      confidence: medium
+      provisional: false
+      bytes: 185046
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001966.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001966.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001966
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.3
+        mean: 3.98
+      independentReview: false
+      quality_score: 3.98
+      footprint_fit: 4.3
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '74001966'
@@ -317,10 +529,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001966.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001966.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001966
+      materials: *id010
+      model:
+        slug: '74001966'
+        name: Maryhill
+        nrhpRef: '74001966'
+        buildingId: f88b49c6-6daf-4190-8e49-44cc0c5a15ed
+        eaveHeightM: 10.2
+        totalHeightM: 10.7
+        lon: -120.8647438
+        lat: 45.6774931
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 185046
+        sha256: a9da6013d9baf8538ec09ff1cdc2e26e0cf1a91c99ace5433ae22c1bf443c939
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/klickitat/74001966/sculpt.py
+          judge: models/washington/klickitat/74001966/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 3.98
+        footprint_fit: 4.3
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 3 stories flat roof stucco walls
   unmatched-77001344:
     gersId: null
     nrhpRefs:
@@ -441,8 +679,8 @@ models:
     gersId: 4816aaa4-3a5a-4a4d-9cf8-98c4ea48b743
     nrhpRefs:
     - '05001063'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -451,9 +689,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 114340
+    sha256: a1d893eecfecbd3577c1853e7e84d6872f30e5d1727d73929bd87e81a8d63c66
+    web:
+    - ref: '05001063'
+      name: Trout Lake Tourist Club
+      city: Trout Lake
+      county: Klickitat
+      address: 15 Guler Rd.
+      lon: -121.5394943
+      lat: 46.0021272
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4816aaa4-3a5a-4a4d-9cf8-98c4ea48b743
+      confidence: medium
+      provisional: true
+      bytes: 114340
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001063.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001063.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001063
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 4.34
+        mean: 3.97
+      independentReview: false
+      quality_score: 3.97
+      footprint_fit: 4.34
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '05001063'
@@ -497,16 +768,42 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001063.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001063.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001063
+      materials: *id013
+      model:
+        slug: '05001063'
+        name: Trout Lake Tourist Club
+        nrhpRef: '05001063'
+        buildingId: 4816aaa4-3a5a-4a4d-9cf8-98c4ea48b743
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -121.5394943
+        lat: 46.0021272
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 114340
+        sha256: a1d893eecfecbd3577c1853e7e84d6872f30e5d1727d73929bd87e81a8d63c66
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/klickitat/05001063/sculpt.py
+          judge: models/washington/klickitat/05001063/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 3.97
+        footprint_fit: 4.34
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof clapboard walls
   dfea5311-116d-4137-8eb8-22e5f9686586:
     gersId: dfea5311-116d-4137-8eb8-22e5f9686586
     nrhpRefs:
     - '75001860'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -515,9 +812,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 48028
+    sha256: c1f46a420a79f4ffa3cb60ca80e1aea669237631e6f909e7e12aea3bff450bb2
+    web:
+    - ref: '75001860'
+      name: Whitcomb Cabin
+      city: Glenwood
+      county: Klickitat
+      address: 100 Wildlife Refuge Rd., 6 mi. W of Glenwood
+      lon: -121.3437161
+      lat: 45.963215
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: dfea5311-116d-4137-8eb8-22e5f9686586
+      confidence: low
+      provisional: true
+      bytes: 48028
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001860.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001860.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001860
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.1
+      independentReview: false
+      quality_score: 4.1
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '75001860'
@@ -560,7 +890,33 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001860.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001860.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001860
+      materials: *id016
+      model:
+        slug: '75001860'
+        name: Whitcomb Cabin
+        nrhpRef: '75001860'
+        buildingId: dfea5311-116d-4137-8eb8-22e5f9686586
+        eaveHeightM: 3.0
+        totalHeightM: 5.72
+        lon: -121.3437161
+        lat: 45.963215
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 48028
+        sha256: c1f46a420a79f4ffa3cb60ca80e1aea669237631e6f909e7e12aea3bff450bb2
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/klickitat/75001860/sculpt.py
+          judge: models/washington/klickitat/75001860/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.1
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 1 stories gable_x roof log walls

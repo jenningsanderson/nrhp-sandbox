@@ -5,11 +5,11 @@ countySlug: skamania
 overtureRelease: 2026-12-16.0
 counts:
   entries: 4
-  finished: 0
+  finished: 2
   held: 0
-  queued: 2
+  queued: 0
   unmatched: 2
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   unmatched-100001939:
     gersId: null
@@ -131,19 +131,55 @@ models:
     gersId: 83ac3864-06c6-4743-b739-d6106cf29198
     nrhpRefs:
     - 07000895
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skamania
     countySlug: skamania
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 07000895/candidate.gltf
+    modelPath: models/washington/skamania/07000895/candidate.gltf
+    bytes: 157824
+    sha256: add0d921a05e7937508800424174e41c1ebd21b9129c2ba601a7a3f4bf83c6c4
+    web:
+    - ref: 07000895
+      name: Region Six Personnel Training Station
+      city: Gifford Pinchot National Forest
+      county: Skamania
+      address: Wind River Work Center, 1262 Hemlock Rd.
+      lon: -121.9292009
+      lat: 45.8021339
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 83ac3864-06c6-4743-b739-d6106cf29198
+      confidence: low
+      provisional: true
+      bytes: 157824
+      path: models/washington/skamania/07000895/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Square footprint vs S7 rectangle (merged complex); fit scored down
+      - Bellcast/clipped gable simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000895.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000895.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000895
+      matchEvidence:
+      - NRHP point 1.0 m from footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: 07000895
@@ -186,27 +222,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000895.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000895.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000895
+      materials: *id001
+      model:
+        slug: 07000895
+        name: Region Six Personnel Training Station
+        nrhpRef: 07000895
+        buildingId: 83ac3864-06c6-4743-b739-d6106cf29198
+        eaveHeightM: 5.6
+        totalHeightM: 8.2
+        lon: -121.9292009
+        lat: 45.8021339
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/skamania/07000895/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: Rustic two-story wood frame 29x41ft, concrete basement, clapboard + board-and-batten gables,
+          clipped bellcast cedar-shake gable lengthwise, cross-gable dormers, full-length covered porch square posts,
+          massive stone chimney north. Photo viewed.'
+        gaps: *id003
   b203f667-2b6d-47e8-8124-480f35bcd3ee:
     gersId: b203f667-2b6d-47e8-8124-480f35bcd3ee
     nrhpRefs:
     - 07001387
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skamania
     countySlug: skamania
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 07001387/candidate.gltf
+    modelPath: models/washington/skamania/07001387/candidate.gltf
+    bytes: 104910
+    sha256: 89be4f75a5a11f4587d6e98b2923b13367b81aff9924afcab64d28d3d3621cf3
+    web:
+    - ref: 07001387
+      name: Underwood, Edward and Isabelle, Farm--Five Oaks Farm
+      city: Underwood
+      county: Skamania
+      address: 851 Orchard Ln.
+      lon: -121.5316441
+      lat: 45.7447942
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b203f667-2b6d-47e8-8124-480f35bcd3ee
+      confidence: high
+      provisional: false
+      bytes: 104910
+      path: models/washington/skamania/07001387/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Footprint 4x5.9m outbuilding-sized vs S7 house; evidence form centred, fit low
+      - Fenestration inferred from S7
+      footprintMismatch: Footprint far smaller than S7 house.
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001387.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001387.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001387
+      matchEvidence:
+      - NRHP point 33.5 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact address 13.0 m from footprint
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 1.5
+      judgeMean: 2.9
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: 07001387
@@ -250,7 +340,22 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001387.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001387.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001387
+      materials: *id004
+      model:
+        slug: 07001387
+        name: Underwood, Edward and Isabelle, Farm--Five Oaks Farm
+        nrhpRef: 07001387
+        buildingId: b203f667-2b6d-47e8-8124-480f35bcd3ee
+        eaveHeightM: 4.6
+        totalHeightM: 7.4
+        lon: -121.5316441
+        lat: 45.7447942
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/skamania/07001387/sculpt.py
+        quality:
+          scores: *id005
+          mean: 2.9
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 1.5-story house, steep side gables, composition shingles, gable/shed dormers, central chimney,
+          wood shingle siding, raised concrete foundation, two south doors. Photo p1 landscape, house distant.'
+        gaps: *id006

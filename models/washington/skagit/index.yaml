@@ -5,29 +5,63 @@ countySlug: skagit
 overtureRelease: 2026-12-16.0
 counts:
   entries: 31
-  finished: 0
-  held: 0
-  queued: 16
+  finished: 14
+  held: 2
+  queued: 0
   unmatched: 15
-  publishableRefs: 0
+  publishableRefs: 14
 models:
   c22802a2-3d67-4186-ac28-411a70fef855:
     gersId: c22802a2-3d67-4186-ac28-411a70fef855
     nrhpRefs:
     - '77001357'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.2 footprint 2.5: Merged footprint core only; Skylight/lettering omitted'
+    heldRefs:
+    - '77001357'
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/77001357/candidate.gltf
+    bytes: 52366
+    sha256: d23defde1edbf0f9e24e96e948d95b3ff290b40f165d5e5c13a70962e6a9d390
+    web:
+    - ref: '77001357'
+      name: Anacortes Public Library
+      city: Anacortes
+      county: Skagit
+      address: 1305 8th St.
+      lon: -122.6177335
+      lat: 48.5153334
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: c22802a2-3d67-4186-ac28-411a70fef855
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Merged footprint core only
+      - Skylight/lettering omitted
+      footprintMismatch: true
+      materials: &id002
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001357.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001357.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001357
+      matchEvidence: &id001
+      - NRHP point inside footprint
+      judge:
+        scores: &id004
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '77001357'
@@ -51,8 +85,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id001
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -69,27 +102,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001357.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001357.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001357
+      materials: *id002
+      model:
+        eaveM: 7.6
+        totalM: 8.6
+        texture: brick
+      evidence: 'S7: Greek cross 2-story basement buff brick flat skylight portico Ionic entablature high parapet
+        pilaster wings. Photo classical Carnegie arched entry steps. Footprint 1121m2 Westminster Presbyterian merged;
+        library core E sub-rect.'
+      gaps: *id003
+      iterations: 5
+      judge:
+        scores: *id004
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -122.6177335
+        lat: 48.5153334
+        method: footprint vertex-mean
   11046ae5-1b88-42ea-a49f-60e03a447954:
     gersId: 11046ae5-1b88-42ea-a49f-60e03a447954
     nrhpRefs:
     - '88003462'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/88003462/candidate.gltf
+    bytes: 60034
+    sha256: 4d24e95a48564c986fbb54474a2e2008be02c74edbe6548d20378ccf95acaffa
+    web:
+    - ref: '88003462'
+      name: Backus--Marblemount Ranger Station House No. 1009
+      city: Marblemount
+      county: Skagit
+      address: Ranger Station Rd., 1 mi. N of WA 20
+      lon: -121.4499613
+      lat: 48.5401109
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 11046ae5-1b88-42ea-a49f-60e03a447954
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Batten simplified
+      - W portico inferred
+      footprintMismatch: false
+      materials: &id006
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003462.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003462.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003462
+      matchEvidence: &id005
+      - NRHP point 1.6 m from footprint
+      judge:
+        scores: &id008
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '88003462'
@@ -114,8 +196,7 @@ models:
         distanceM: 1.6
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 1.6 m from footprint
+        evidence: *id005
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -131,27 +212,75 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003462.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003462.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003462
+      materials: *id006
+      model:
+        eaveM: 3.6
+        totalM: 6.0
+        texture: clapboard
+      evidence: 'S7: 19x40 3bay 1.5 shingle board-batten gables shake gable porticos. Photo steep cabin portico.'
+      gaps: *id007
+      iterations: 5
+      judge:
+        scores: *id008
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -121.4499613
+        lat: 48.5401109
+        method: footprint vertex-mean
   ee5f21e3-2456-4629-bacf-4845bac70188:
     gersId: ee5f21e3-2456-4629-bacf-4845bac70188
     nrhpRefs:
     - '88003463'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/88003463/candidate.gltf
+    bytes: 66238
+    sha256: 85b51b1d51e863ffd7f344fad92bea74e30dda3f78c35ad8e87555341b3566ff
+    web:
+    - ref: '88003463'
+      name: Backus--Marblemount Ranger Station House No. 1010
+      city: Marblemount
+      county: Skagit
+      address: Ranger Station Rd., 1 mi. N of WA 20
+      lon: -121.4492627
+      lat: 48.5409453
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: ee5f21e3-2456-4629-bacf-4845bac70188
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Stickwork simplified
+      - N porch inferred
+      footprintMismatch: false
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003463.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003463.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003463
+      matchEvidence: &id009
+      - NRHP point 38.4 m from footprint
+      - name similarity 0.57
+      judge:
+        scores: &id012
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '88003463'
@@ -176,9 +305,7 @@ models:
         distanceM: 38.4
         addressDistanceM: null
         nameSimilarity: 0.57
-        evidence:
-        - NRHP point 38.4 m from footprint
-        - name similarity 0.57
+        evidence: *id009
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -194,10 +321,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003463.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003463.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003463
+      materials: *id010
+      model:
+        eaveM: 3.5
+        totalM: 5.8
+        texture: clapboard
+      evidence: 'S7: 28x34 shed porch 3bay 1.5 cedar shingle shake gable center entry porticos dormer. Photo dark
+        cabin center door.'
+      gaps: *id011
+      iterations: 5
+      judge:
+        scores: *id012
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -121.4492627
+        lat: 48.5409453
+        method: footprint vertex-mean
   unmatched-76001906:
     gersId: null
     nrhpRefs:
@@ -256,23 +398,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001906.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001906.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001906
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 8.0
   c6f4ac83-c2d3-4728-8600-e106562d4d02:
     gersId: c6f4ac83-c2d3-4728-8600-e106562d4d02
     nrhpRefs:
     - '90001863'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/90001863/candidate.gltf
+    bytes: 79611
+    sha256: fce21501a744cdda0b0dc2b7b1b3d4f89c053c071f2fa0baee81f8c7bade32eb
+    web:
+    - ref: '90001863'
+      name: Bethsaida Swedish Evangelical Lutheran Church Parsonage
+      city: La Conner
+      county: Skagit
+      address: 1754 Chilberg Rd., Pleasant Ridge
+      lon: -122.4435247
+      lat: 48.3912533
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: c6f4ac83-c2d3-4728-8600-e106562d4d02
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Wing junction approx
+      - Lattice simplified
+      footprintMismatch: false
+      materials: &id014
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001863.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001863.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001863
+      matchEvidence: &id013
+      - NRHP point 2.0 m from footprint
+      judge:
+        scores: &id016
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '90001863'
@@ -297,8 +477,7 @@ models:
         distanceM: 2.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 2.0 m from footprint
+        evidence: *id013
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -315,27 +494,75 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001863.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001863.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001863
+      materials: *id014
+      model:
+        eaveM: 6.4
+        totalM: 8.8
+        texture: clapboard
+      evidence: 'S7: 2-story 32x26 granite hip wing L sunroom drop siding 2 chimneys paired. Photo 2-story porch
+        hip dormer lattice.'
+      gaps: *id015
+      iterations: 5
+      judge:
+        scores: *id016
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.4435247
+        lat: 48.3912533
+        method: footprint vertex-mean
   2c0dbefd-8f7e-40ad-8430-380ddd036a40:
     gersId: 2c0dbefd-8f7e-40ad-8430-380ddd036a40
     nrhpRefs:
     - '82004286'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/82004286/candidate.gltf
+    bytes: 56611
+    sha256: c4c27aa6c3dcc858740399bd3baca1648e819445d63365ac9bc6e8234017e2d7
+    web:
+    - ref: '82004286'
+      name: Burlington Carnegie Library
+      city: Burlington
+      county: Skagit
+      address: 901 Fairhaven St.
+      lon: -122.3229757
+      lat: 48.4756772
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 2c0dbefd-8f7e-40ad-8430-380ddd036a40
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Spandrel simplified
+      - Basement inferred
+      footprintMismatch: false
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004286.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004286.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004286
+      matchEvidence: &id017
+      - NRHP point 0.0 m from footprint
+      judge:
+        scores: &id020
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '82004286'
@@ -360,8 +587,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.0 m from footprint
+        evidence: *id017
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -378,10 +604,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004286.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004286.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004286
+      materials: *id018
+      model:
+        eaveM: 5.4
+        totalM: 7.6
+        texture: ashlar
+      evidence: 'S7: hip 1+basement stucco brick spandrel central gable entry trios. Photo stucco Carnegie arched
+        entry hip.'
+      gaps: *id019
+      iterations: 5
+      judge:
+        scores: *id020
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.3229757
+        lat: 48.4756772
+        method: footprint vertex-mean
   unmatched-100010694:
     gersId: null
     nrhpRefs:
@@ -440,6 +681,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010694.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010694.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010694
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-87001949:
     gersId: null
     nrhpRefs:
@@ -498,6 +744,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001949.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001949.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001949
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 33.2
   unmatched-81000589:
     gersId: null
     nrhpRefs:
@@ -556,6 +807,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000589.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000589.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000589
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 21.4
   unmatched-82004285:
     gersId: null
     nrhpRefs:
@@ -614,23 +870,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004285.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004285.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004285
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   66418501-2750-4dc5-b0b4-d1855d8dae14:
     gersId: 66418501-2750-4dc5-b0b4-d1855d8dae14
     nrhpRefs:
     - '100004790'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/100004790/candidate.gltf
+    bytes: 73104
+    sha256: 48cff889b3ae7b2f200903652f45d86e0f20caf1679caedfc940fd6aeb54ea0d
+    web:
+    - ref: '100004790'
+      name: Fraternal Order of Eagles Hall-Anacortes
+      city: Anacortes
+      county: Skagit
+      address: 901 Seventh St.
+      lon: -122.611306
+      lat: 48.5164602
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 66418501-2750-4dc5-b0b4-d1855d8dae14
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Text-only
+      - Plywood windows glazed
+      footprintMismatch: false
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004790.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004790.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004790
+      matchEvidence: &id021
+      - NRHP point inside footprint
+      judge:
+        scores: &id024
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.5
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '100004790'
@@ -654,8 +948,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.2
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id021
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -672,10 +965,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004790.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004790.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004790
+      materials: *id022
+      model:
+        eaveM: 9.0
+        totalM: 10.4
+        texture: brick
+      evidence: 'S7 text-only Photos not digitized: 60x100 2-story basement ragged brick flat parapet modillion
+        cornice arch entry fan paired windows.'
+      gaps: *id023
+      iterations: 5
+      judge:
+        scores: *id024
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.611306
+        lat: 48.5164602
+        method: footprint vertex-mean
   unmatched-88003453:
     gersId: null
     nrhpRefs:
@@ -734,23 +1042,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003453.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003453.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003453
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   39bf1f07-9542-465b-82ee-ea5857efbd01:
     gersId: 39bf1f07-9542-465b-82ee-ea5857efbd01
     nrhpRefs:
     - '87001935'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/87001935/candidate.gltf
+    bytes: 53325
+    sha256: e933ecb86ce25f8bd2670debf9b580eedea499eae1917cf81df894ffcb29a06a
+    web:
+    - ref: '87001935'
+      name: Great Northern Depot
+      city: Anacortes
+      county: Skagit
+      address: R Ave. & Seventh St.
+      lon: -122.6091154
+      lat: 48.5167524
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 39bf1f07-9542-465b-82ee-ea5857efbd01
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Bay/timber simplified
+      - Outbuildings omitted
+      footprintMismatch: false
+      materials: &id026
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001935.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001935.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001935
+      matchEvidence: &id025
+      - NRHP point 2.1 m from footprint
+      judge:
+        scores: &id028
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001935'
@@ -775,8 +1121,7 @@ models:
         distanceM: 2.1
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 2.1 m from footprint
+        evidence: *id025
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -793,33 +1138,84 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001935.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001935.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001935
+      materials: *id026
+      model:
+        eaveM: 4.6
+        totalM: 7.4
+        texture: clapboard
+      evidence: 'S7: 1911 1-story depot deep eaves N gable higher hip brick 4ft water table windows bay. Photo long
+        depot gable half-timber.'
+      gaps: *id027
+      iterations: 5
+      judge:
+        scores: *id028
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.6091154
+        lat: 48.5167524
+        method: footprint vertex-mean
   f0e86f81-35d1-4a2a-aea3-a7dd740ef4d2:
     gersId: f0e86f81-35d1-4a2a-aea3-a7dd740ef4d2
     nrhpRefs:
     - '87001184'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/87001184/candidate.gltf
+    bytes: 54433
+    sha256: c6bb3fb23712255eff6a14b38f765e238e903abf3a6bfe9dca613a1010413c5e
+    web:
+    - ref: '87001184'
+      name: Hidden Lake Peak Lookout
+      city: Marblemount
+      county: Skagit
+      address: Mt. Baker Ranger District, Southernmost peak of Hidden Lake Peaks near North Cascades National Park
+        boundary
+      lon: -121.2051666
+      lat: 48.4954502
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: f0e86f81-35d1-4a2a-aea3-a7dd740ef4d2
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Rock/guy omitted
+      - Shutters open
+      footprintMismatch: false
+      materials: &id030
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001184.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001184.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001184
+      matchEvidence: &id029
+      - NRHP point 15.9 m from footprint
+      - name similarity 0.75
+      judge:
+        scores: &id032
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001184'
         name: Hidden Lake Peak Lookout
         resourceType: structure
-        address: Mt. Baker Ranger District, Southernmost peak of Hidden Lake Peaks near North Cascades National Park boundary
+        address: Mt. Baker Ranger District, Southernmost peak of Hidden Lake Peaks near North Cascades National
+          Park boundary
         city: Marblemount
         county: Skagit
         certDate: 1987-07-
@@ -837,9 +1233,7 @@ models:
         distanceM: 15.9
         addressDistanceM: null
         nameSimilarity: 0.75
-        evidence:
-        - NRHP point 15.9 m from footprint
-        - name similarity 0.75
+        evidence: *id029
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -855,27 +1249,75 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001184.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001184.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001184
+      materials: *id030
+      model:
+        eaveM: 3.4
+        totalM: 5.2
+        texture: clapboard
+      evidence: 'S7: 14x14 lookout gable cedar band five sash shutters. Photo tiny cabin rock.'
+      gaps: *id031
+      iterations: 5
+      judge:
+        scores: *id032
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -121.2051666
+        lat: 48.4954502
+        method: footprint vertex-mean
   85c7a44c-fbb3-47b6-b945-cd1199fc850f:
     gersId: 85c7a44c-fbb3-47b6-b945-cd1199fc850f
     nrhpRefs:
     - '100010917'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/100010917/candidate.gltf
+    bytes: 61080
+    sha256: a75593c77e064313fb4c92a60326a851fdfae94e55fe7f22acbc6ea601642ec4
+    web:
+    - ref: '100010917'
+      name: Hoogdal School
+      city: Sedro Woolley
+      county: Skagit
+      address: 22159 Grip Road
+      lon: -122.258436
+      lat: 48.5583092
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 85c7a44c-fbb3-47b6-b945-cd1199fc850f
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Substitute fenestration inferred
+      - Outhouses omitted
+      footprintMismatch: false
+      materials: &id034
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010917.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010917.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010917
+      matchEvidence: &id033
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id036
+          massing: 4.0
+          openings: 3.0
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.5
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '100010917'
@@ -899,9 +1341,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id033
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -918,10 +1358,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010917.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010917.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010917
+      materials: *id034
+      model:
+        eaveM: 4.4
+        totalM: 6.6
+        texture: clapboard
+      evidence: 'NPS not digitized. Substitute DAHP: 1916 1-story Craftsman 1350sqft concrete weatherboard asphalt
+        brick. Bell inferred.'
+      gaps: *id035
+      iterations: 5
+      judge:
+        scores: *id036
+        mean: 3.5
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.258436
+        lat: 48.5583092
+        method: footprint vertex-mean
   unmatched-90000588:
     gersId: null
     nrhpRefs:
@@ -980,6 +1435,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000588.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000588.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000588
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-74001977:
     gersId: null
     nrhpRefs:
@@ -1038,23 +1498,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001977.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001977.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001977
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   cebb2602-1fc3-4a72-9229-ddb936894291:
     gersId: cebb2602-1fc3-4a72-9229-ddb936894291
     nrhpRefs:
     - '87001987'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/87001987/candidate.gltf
+    bytes: 51907
+    sha256: 0ec017f778a07c18e5a30c7c8c2a878cfca74641b5cbabd69a11c494d93f3244
+    web:
+    - ref: '87001987'
+      name: Lincoln Theater and Commercial Block
+      city: Mt. Vernon
+      county: Skagit
+      address: 301--329 Kincaid St. & 710--740 First St.
+      lon: -122.3382332
+      lat: 48.4176791
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: cebb2602-1fc3-4a72-9229-ddb936894291
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Marquee simplified
+      - Basketweave simplified
+      footprintMismatch: false
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001987.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001987.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001987
+      matchEvidence: &id037
+      - NRHP point inside footprint
+      judge:
+        scores: &id040
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001987'
@@ -1078,8 +1576,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id037
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1095,10 +1592,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001987.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001987.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001987
+      materials: *id038
+      model:
+        eaveM: 5.2
+        totalM: 12.6
+        texture: brick
+      evidence: 'S7: 2.5 Mediterranean theater +1 storefronts brick terra-cotta 3panel arch casements crenelated
+        parapet storefront piers. Photo theater storefront curve. Merged block two masses.'
+      gaps: *id039
+      iterations: 5
+      judge:
+        scores: *id040
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.3382332
+        lat: 48.4176791
+        method: footprint vertex-mean
   unmatched-88002736:
     gersId: null
     nrhpRefs:
@@ -1157,6 +1669,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002736.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002736.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002736
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-87001943:
     gersId: null
     nrhpRefs:
@@ -1215,6 +1732,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001943.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001943.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001943
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 33.9
   unmatched-88002745:
     gersId: null
     nrhpRefs:
@@ -1273,6 +1795,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002745.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002745.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002745
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 33.8
   unmatched-10001043:
     gersId: null
     nrhpRefs:
@@ -1295,8 +1822,8 @@ models:
         ref: '10001043'
         name: Northern State Hospital
         resourceType: district
-        address: Roughly bounded by Thompson Dr to the S, Hemlick Dr to the E, Hub Dr to the W, and 1/4 mi S of Mosier Rd
-          to the N
+        address: Roughly bounded by Thompson Dr to the S, Hemlick Dr to the E, Hub Dr to the W, and 1/4 mi S of
+          Mosier Rd to the N
         city: Sedro Woolley
         county: Skagit
         certDate: 2010-12-
@@ -1332,23 +1859,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001043.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001043.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001043
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   e0f7e5a2-d950-495f-a950-382965702e0c:
     gersId: e0f7e5a2-d950-495f-a950-382965702e0c
     nrhpRefs:
     - '10001021'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/10001021/candidate.gltf
+    bytes: 152779
+    sha256: 05db465ec1b3aa0e151153d5fd58b8a4fc0ac49ce75447829b489755c53c0416
+    web:
+    - ref: '10001021'
+      name: President Hotel
+      city: Mount Vernon
+      county: Skagit
+      address: 310 Myrtle St
+      lon: -122.3379558
+      lat: 48.4185888
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: e0f7e5a2-d950-495f-a950-382965702e0c
+      confidence: medium
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Text-only
+      - Lightwell not cut bay inferred
+      footprintMismatch: false
+      materials: &id042
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001021.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001021.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001021
+      matchEvidence: &id041
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judge:
+        scores: &id044
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '10001021'
@@ -1373,9 +1939,7 @@ models:
         distanceM: 205.5
         addressDistanceM: 0.0
         nameSimilarity: 0.33
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.33
+        evidence: *id041
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1391,10 +1955,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001021.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001021.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001021
+      materials: *id042
+      model:
+        eaveM: 16.4
+        totalM: 17.6
+        texture: brick
+      evidence: 'S7 text-only: 5+basement 93x76 U above lightwell brick cream flat penthouses quoins cornice. Footprint
+        fits dims.'
+      gaps: *id043
+      iterations: 5
+      judge:
+        scores: *id044
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.3379558
+        lat: 48.4185888
+        method: footprint vertex-mean
   unmatched-88003457:
     gersId: null
     nrhpRefs:
@@ -1453,23 +2032,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003457.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003457.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003457
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   90097079-d2ca-4833-9e14-800a1f1c8af8:
     gersId: 90097079-d2ca-4833-9e14-800a1f1c8af8
     nrhpRefs:
     - '87001967'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/87001967/candidate.gltf
+    bytes: 56373
+    sha256: a2edf4328c77c5d9eb65fb80272be52e51ef678a7a4c0c90352be53e78a6a58d
+    web:
+    - ref: '87001967'
+      name: Semar Block
+      city: Anacortes
+      county: Skagit
+      address: 501 Q Ave.
+      lon: -122.6103519
+      lat: 48.5185189
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 90097079-d2ca-4833-9e14-800a1f1c8af8
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id047
+      - Pots/lettering omitted
+      - Stick doors simplified
+      footprintMismatch: false
+      materials: &id046
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001967.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001967.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001967
+      matchEvidence: &id045
+      - NRHP point 0.1 m from footprint
+      judge:
+        scores: &id048
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001967'
@@ -1495,8 +2112,7 @@ models:
         distanceM: 0.1
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.1 m from footprint
+        evidence: *id045
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1513,27 +2129,76 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001967.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001967.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001967
+      materials: *id046
+      model:
+        eaveM: 7.4
+        totalM: 8.4
+        texture: brick
+      evidence: 'S7: 2 brick 50x70 flat parapet chimney pots ornamental entry sash stick doors belt rounded bay.
+        Photo brick bay doors. Overture h rejected.'
+      gaps: *id047
+      iterations: 5
+      judge:
+        scores: *id048
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.6103519
+        lat: 48.5185189
+        method: footprint vertex-mean
   febf5d98-764c-48f8-9749-725a23164aff:
     gersId: febf5d98-764c-48f8-9749-725a23164aff
     nrhpRefs:
     - '77001358'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/77001358/candidate.gltf
+    bytes: 63706
+    sha256: a6e8676d1fc5cdccb9443a023fe3e659ae45663170ca9b2d289164f178c07bdf
+    web:
+    - ref: '77001358'
+      name: Skagit City School
+      city: Mount Vernon
+      county: Skagit
+      address: 3.5 mi. S of Mount Vernon on Moore Rd.
+      lon: -122.3677126
+      lat: 48.3700238
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: febf5d98-764c-48f8-9749-725a23164aff
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id051
+      - Bell missing
+      - Posts base
+      footprintMismatch: false
+      materials: &id050
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001358.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001358.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001358
+      matchEvidence: &id049
+      - NRHP point 11.8 m from footprint
+      - name similarity 1.00
+      judge:
+        scores: &id052
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '77001358'
@@ -1557,9 +2222,7 @@ models:
         distanceM: 11.8
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 11.8 m from footprint
-        - name similarity 1.00
+        evidence: *id049
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1576,10 +2239,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001358.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001358.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001358
+      materials: *id050
+      model:
+        eaveM: 4.2
+        totalM: 9.2
+        texture: clapboard
+      evidence: 'S7: 1 L steep gables piers crawl addition shiplap belfry 30ft hipped porch ribbon. Photo gable
+        belfry porch.'
+      gaps: *id051
+      iterations: 5
+      judge:
+        scores: *id052
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.3677126
+        lat: 48.3700238
+        method: footprint vertex-mean
   unmatched-88003456:
     gersId: null
     nrhpRefs:
@@ -1638,6 +2316,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003456.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003456.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003456
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88003455:
     gersId: null
     nrhpRefs:
@@ -1696,23 +2379,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003455.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003455.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003455
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   ade9a455-b4d1-43c0-823b-f822ff8e9b6f:
     gersId: ade9a455-b4d1-43c0-823b-f822ff8e9b6f
     nrhpRefs:
     - '91000655'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/91000655/candidate.gltf
+    bytes: 51213
+    sha256: f5bca92e6991c47e76633005a7ce8436e8e0939c0f1796dd23a895ad8ecf7831
+    web:
+    - ref: '91000655'
+      name: US Post Office--Sedro Woolley Main
+      city: Sedro Woolley
+      county: Skagit
+      address: 111 Woodworth St.
+      lon: -122.2396154
+      lat: 48.5042685
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: ade9a455-b4d1-43c0-823b-f822ff8e9b6f
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id055
+      - Eagle/lettering omitted
+      - Dock inferred
+      footprintMismatch: false
+      materials: &id054
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000655.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000655.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000655
+      matchEvidence: &id053
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.67
+      judge:
+        scores: &id056
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '91000655'
@@ -1736,10 +2459,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.67
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.67
+        evidence: *id053
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1756,27 +2476,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000655.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000655.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000655
+      materials: *id054
+      model:
+        eaveM: 5.6
+        totalM: 6.3
+        texture: brick
+      evidence: 'S7: 1 red brick raised basement Starved Classicism center entry 2 bays granite steps triple sash
+        frieze coping. Photo low brick flat entry. Rear loading sub-rect.'
+      gaps: *id055
+      iterations: 5
+      judge:
+        scores: *id056
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.2396154
+        lat: 48.5042685
+        method: footprint vertex-mean
   8524de9c-3fcc-436f-a5dc-22bfd2f6b1de:
     gersId: 8524de9c-3fcc-436f-a5dc-22bfd2f6b1de
     nrhpRefs:
     - '72001270'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.2 footprint 2.5: Hull/boom simplified; Not building'
+    heldRefs:
+    - '72001270'
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/72001270/candidate.gltf
+    bytes: 73811
+    sha256: 4034d4bd891a37c3d49ac51806857d5949d35e878ede428654d36d37944dd5a5
+    web:
+    - ref: '72001270'
+      name: W. T. PRESTON (snagboat)
+      city: Anacortes
+      county: Skagit
+      address: Anacortes waterfront, R Ave., at foot of 7th St.
+      lon: -122.6091591
+      lat: 48.5161373
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 8524de9c-3fcc-436f-a5dc-22bfd2f6b1de
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id059
+      - Hull/boom simplified
+      - Not building
+      footprintMismatch: true
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001270.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001270.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001270
+      matchEvidence: &id057
+      - NRHP polygon overlap 0.98
+      - name similarity 0.60
+      judge:
+        scores: &id060
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '72001270'
@@ -1800,9 +2570,7 @@ models:
         distanceM: 95782.3
         addressDistanceM: null
         nameSimilarity: 0.6
-        evidence:
-        - NRHP polygon overlap 0.98
-        - name similarity 0.60
+        evidence: *id057
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1819,27 +2587,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001270.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001270.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001270
+      materials: *id058
+      model:
+        eaveM: 5.2
+        totalM: 17.4
+        texture: clapboard
+      evidence: 'S7: steel sternwheel snagboat 163.6x34.8 17ft wheel boom 57ft. Photo white decks crane stack. Vessel
+        structure.'
+      gaps: *id059
+      iterations: 5
+      judge:
+        scores: *id060
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -122.6091591
+        lat: 48.5161373
+        method: footprint vertex-mean
   e72b0154-f23a-4a54-844a-883ac25d73ff:
     gersId: e72b0154-f23a-4a54-844a-883ac25d73ff
     nrhpRefs:
     - 04001369
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Skagit
     countySlug: skagit
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/skagit/04001369/candidate.gltf
+    bytes: 100564
+    sha256: 228bf28802b026b042ffc15b6a610bbc0dac5fa200b7fde59526275fb37c57cd
+    web:
+    - ref: 04001369
+      name: Wilson Hotel
+      city: Anacortes
+      county: Skagit
+      address: 804 Commercial Ave.
+      lon: -122.6130304
+      lat: 48.5156089
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: e72b0154-f23a-4a54-844a-883ac25d73ff
+      confidence: high
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id063
+      - Mural simplified
+      - Bay inferred
+      footprintMismatch: false
+      materials: &id062
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001369.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001369.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001369
+      matchEvidence: &id061
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judge:
+        scores: &id064
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: 04001369
@@ -1864,9 +2681,7 @@ models:
         distanceM: 200.4
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id061
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1883,7 +2698,22 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001369.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001369.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001369
+      materials: *id062
+      model:
+        eaveM: 11.2
+        totalM: 12.4
+        texture: brick
+      evidence: 'S7: 3 Romanesque L painted brick mural S E 5bay arch entry repeated. Photo streetscape brick hotel.
+        Overture h rejected.'
+      gaps: *id063
+      iterations: 5
+      judge:
+        scores: *id064
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.6130304
+        lat: 48.5156089
+        method: footprint vertex-mean

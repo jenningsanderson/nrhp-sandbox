@@ -5,11 +5,11 @@ countySlug: cowlitz
 overtureRelease: 2026-12-16.0
 counts:
   entries: 29
-  finished: 0
-  held: 0
-  queued: 22
+  finished: 13
+  held: 9
+  queued: 0
   unmatched: 7
-  publishableRefs: 0
+  publishableRefs: 13
 models:
   unmatched-10000416:
     gersId: null
@@ -73,19 +73,55 @@ models:
     gersId: 94bf3665-b77b-4d7b-bc8d-24a9f948e629
     nrhpRefs:
     - '85003013'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003013/candidate.gltf
+    modelPath: models/washington/cowlitz/85003013/candidate.gltf
+    bytes: 107352
+    sha256: af1348f47c3031bb7d4a0126a2ba0ff4181093bde7e915d38be6c95014377f07
+    web:
+    - ref: '85003013'
+      name: Big Four Furniture Building
+      city: Longview
+      county: Cowlitz
+      address: 1329 Commerce Ave.
+      lon: -122.9345828
+      lat: 46.1377694
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 94bf3665-b77b-4d7b-bc8d-24a9f948e629
+      confidence: high
+      provisional: true
+      bytes: 107352
+      path: models/washington/cowlitz/85003013/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Rear addition roofed at main eave
+      - Sign lettering not fabricated
+      footprintMismatch: Rear addition roofed at main eave; Sign lettering not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003013.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003013.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003013
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003013'
@@ -132,23 +168,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003013.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003013.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003013
+      model:
+        slug: '85003013'
+        name: Big Four Furniture Building
+        nrhpRef: '85003013'
+        buildingId: 94bf3665-b77b-4d7b-bc8d-24a9f948e629
+        eaveHeightM: 11.5
+        totalHeightM: 12.2
+        lon: -122.9345828
+        lat: 46.1377694
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003013/candidate.gltf
+        bytes: 107352
+        sha256: af1348f47c3031bb7d4a0126a2ba0ff4181093bde7e915d38be6c95014377f07
+        triangles: 707
+        boundsM:
+        - 41.68
+        - 11.95
+        - 26.87
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003013/sculpt.py
+          review: models/washington/cowlitz/85003013/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Commercial building appearing three stories but two + mezzanine, vertical spandreled openings combining
+        mezzanine/second windows, ground belt course/lintel spanning 50 ft, paneled entrance + central glazed store
+        entrance, rear one-story addition; photo east elevation light stucco, tall narrow windows, storefront/sign
+        band.'
+      - 'Photos p.1 viewed: east elevation, tall spandrel windows, storefront.'
+      - Overture 2026-12-16.0 footprint 36.8 x 23.1 m, fill 0.81, area 686 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Rear addition roofed at main eave; Sign lettering not fabricated
+      anchor:
+        lon: -122.9345828
+        lat: 46.1377694
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id002
+        largestFix: vertical pilaster/spandrel rhythm missing; added bay pilasters, tall openings unchanged.
+        regressionCheck: Stage 3 611 tris bounds [41.68, 11.95, 26.87]; stage 5 707 tris bounds [41.68, 11.95, 26.87];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a8f4d9ca-1e4c-4e25-92cb-05a26d06e465:
     gersId: a8f4d9ca-1e4c-4e25-92cb-05a26d06e465
     nrhpRefs:
     - '94001434'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 94001434/candidate.gltf
+    modelPath: models/washington/cowlitz/94001434/candidate.gltf
+    bytes: 170204
+    sha256: 436bc3d897f91bcb12c1129875690d60d36a79da63829c60c34b71a91a0bb052
+    web:
+    - ref: '94001434'
+      name: Catlin, Adam, House
+      city: Kelso
+      county: Cowlitz
+      address: 202 NW. Second Ave.
+      lon: -122.916536
+      lat: 46.146769
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a8f4d9ca-1e4c-4e25-92cb-05a26d06e465
+      confidence: high
+      provisional: false
+      bytes: 170204
+      path: models/washington/cowlitz/94001434/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Skylight not modelled
+      - Rear elongation in footprint rectangle
+      footprintMismatch: Skylight not modelled; Rear elongation in footprint rectangle
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001434.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001434.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001434
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '94001434'
@@ -195,23 +329,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001434.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001434.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001434
+      model:
+        slug: '94001434'
+        name: Catlin, Adam, House
+        nrhpRef: '94001434'
+        buildingId: a8f4d9ca-1e4c-4e25-92cb-05a26d06e465
+        eaveHeightM: 6.8
+        totalHeightM: 9.4
+        lon: -122.916536
+        lat: 46.146769
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/94001434/candidate.gltf
+        bytes: 170204
+        sha256: 436bc3d897f91bcb12c1129875690d60d36a79da63829c60c34b71a91a0bb052
+        triangles: 1120
+        boundsM:
+        - 21.02
+        - 9.4
+        - 14.56
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/94001434/sculpt.py
+          review: models/washington/cowlitz/94001434/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Classic Box full two-story wood house, elongated hip roof to rear, concrete/brick foundation/basement,
+        plain corner trim/window casings, hip-roof porch, skylight deck roof 1993; photo east view: hip roof/dormer,
+        full porch columns, symmetric windows, steps.'
+      - 'Photos p.1 viewed: east view, hip roof, porch, dormer.'
+      - Overture 2026-12-16.0 footprint 18.5 x 9.5 m, fill 1.00, area 176 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: Skylight not modelled; Rear elongation in footprint rectangle
+      anchor:
+        lon: -122.916536
+        lat: 46.146769
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id004
+        largestFix: porch rail missing; added rail, Classic Box rhythm unchanged.
+        regressionCheck: Stage 3 962 tris bounds [21.02, 9.4, 14.56]; stage 5 1120 tris bounds [21.02, 9.4, 14.56];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   439ce086-bc52-41c9-b57c-90f083f1febc:
     gersId: 439ce086-bc52-41c9-b57c-90f083f1febc
     nrhpRefs:
     - '85003014'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '85003014'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003014/candidate.gltf
+    modelPath: models/washington/cowlitz/85003014/candidate.gltf
+    bytes: 374041
+    sha256: 0852ee871249dfe6afca1fd62ce10cc6d2d1bda74ecf833299fa3dcc0e8579ed
+    web:
+    - ref: '85003014'
+      name: Columbia Theater
+      city: Longview
+      county: Cowlitz
+      address: 1225 Vandercook Way
+      lon: -122.9324568
+      lat: 46.1405783
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 439ce086-bc52-41c9-b57c-90f083f1febc
+      confidence: medium
+      provisional: false
+      bytes: 374041
+      path: models/washington/cowlitz/85003014/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Complex fill 0.65, curved corner in footprint polygon
+      - Ticket booth/sign lettering simplified/not fabricated
+      - Auditorium volume not separate
+      footprintMismatch: Complex fill 0.65, curved corner in footprint polygon; Ticket booth/sign lettering simplified/not
+        fabricated; Auditorium volume not separate
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003014.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003014.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003014
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id006
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '85003014'
@@ -256,23 +491,126 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003014.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003014.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003014
+      model:
+        slug: '85003014'
+        name: Columbia Theater
+        nrhpRef: '85003014'
+        buildingId: 439ce086-bc52-41c9-b57c-90f083f1febc
+        eaveHeightM: 14.5
+        totalHeightM: 15.3
+        lon: -122.9324568
+        lat: 46.1405783
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003014/candidate.gltf
+        bytes: 374041
+        sha256: 0852ee871249dfe6afca1fd62ce10cc6d2d1bda74ecf833299fa3dcc0e8579ed
+        triangles: 2559
+        boundsM:
+        - 50.93
+        - 14.95
+        - 50.57
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003014/sculpt.py
+          review: models/washington/cowlitz/85003014/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Theater symmetrical central entry/auditorium axis, columnar ground story supporting planar upper stories,
+        projecting belt course at second sill, 35 ft entry bay semioctagonal ticket booth/doors, stores/apartments
+        wings, accoladed cornice sign, 1940s marquee; photo curved corner block 4 stories storefronts.'
+      - 'Photos p.1 viewed: NW/west elevations, curved corner, marquee, upper window grid.'
+      - Overture 2026-12-16.0 footprint 46.3 x 49.1 m, fill 0.65, area 1477 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Complex fill 0.65, curved corner in footprint polygon; Ticket booth/sign lettering simplified/not
+        fabricated; Auditorium volume not separate
+      anchor:
+        lon: -122.9324568
+        lat: 46.1405783
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id006
+        largestFix: columnar ground pilasters missing; added bay pilasters, upper grid/marquee unchanged.
+        regressionCheck: Stage 3 2415 tris bounds [50.93, 14.95, 50.57]; stage 5 2559 tris bounds [50.93, 14.95,
+          50.57]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4f7d38d1-bf81-4cc7-a7b6-0ce7cb91432b:
     gersId: 4f7d38d1-bf81-4cc7-a7b6-0ce7cb91432b
     nrhpRefs:
     - '85003015'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex T-plan church/hall footprint fill 0.60; ships held, quality noted.'
+    heldRefs:
+    - '85003015'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003015/candidate.gltf
+    modelPath: models/washington/cowlitz/85003015/candidate.gltf
+    bytes: 85775
+    sha256: 44e5209662b8929ab3f5a5e1d7260f03e7db4812e4ba92a51d286e5ca884be7a
+    web:
+    - ref: '85003015'
+      name: First Christian Church
+      city: Longview
+      county: Cowlitz
+      address: 2000 E. Kessler Blvd.
+      lon: -122.9468959
+      lat: 46.1311806
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4f7d38d1-bf81-4cc7-a7b6-0ce7cb91432b
+      confidence: high
+      provisional: false
+      bytes: 85775
+      path: models/washington/cowlitz/85003015/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Complex fill 0.60 T-plan/hall as one gable mass
+      - Half-timber wing simplified brick
+      - Photo distant
+      footprintMismatch: Complex fill 0.60 T-plan/hall as one gable mass; Half-timber wing simplified brick; Photo
+        distant
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003015.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003015.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003015
+      matchEvidence:
+      - NRHP point 2.9 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id008
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex T-plan church/hall footprint fill 0.60; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '85003015'
@@ -320,6 +658,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003015.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003015.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003015
+      model:
+        slug: '85003015'
+        name: First Christian Church
+        nrhpRef: '85003015'
+        buildingId: 4f7d38d1-bf81-4cc7-a7b6-0ce7cb91432b
+        eaveHeightM: 8.5
+        totalHeightM: 12.5
+        lon: -122.9468959
+        lat: 46.1311806
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003015/candidate.gltf
+        bytes: 85775
+        sha256: 44e5209662b8929ab3f5a5e1d7260f03e7db4812e4ba92a51d286e5ca884be7a
+        triangles: 538
+        boundsM:
+        - 63.25
+        - 13.4
+        - 55.92
+        held: true
+        heldReason: 'Footprint fit 2.5: complex T-plan church/hall footprint fill 0.60; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003015/sculpt.py
+          review: models/washington/cowlitz/85003015/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Brick church concrete foundation, parapeted gables stone trim/crosses apex, T plan nave + two-story
+        clerical wing half-timbered brick infill hipped end, recreational hall 1945, square chimney decorative brick
+        corbeled pot, entrance vestibule double door strap hinges.'
+      - 'Photos p.1 viewed: west elevation across lake, distant gabled church/annex among trees; detail S7-led.'
+      - Overture 2026-12-16.0 footprint 55.6 x 28.9 m, fill 0.60, area 971 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Complex fill 0.60 T-plan/hall as one gable mass; Half-timber wing simplified brick; Photo
+        distant
+      anchor:
+        lon: -122.9468959
+        lat: 46.1311806
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id008
+        largestFix: parapet sign/cross band emphasis added as band (cross not fabricated as statue), Gothic rhythm
+          unchanged.
+        regressionCheck: Stage 3 536 tris bounds [63.25, 13.4, 55.92]; stage 5 538 tris bounds [63.25, 13.4, 55.92];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-95000258:
     gersId: null
     nrhpRefs:
@@ -382,19 +783,57 @@ models:
     gersId: a08968f8-5f57-4b04-a56c-4b11593e8ccf
     nrhpRefs:
     - '75001847'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: 30 m2 footprint cannot represent house/barn/gardens; ships held pending rematch.'
+    heldRefs:
+    - '75001847'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001847/candidate.gltf
+    modelPath: models/washington/cowlitz/75001847/candidate.gltf
+    bytes: 50822
+    sha256: 02a5f90efb762179a1618ab9b01da0dc220255a00be0a6c1798a185939f7f2ac
+    web:
+    - ref: '75001847'
+      name: Klager, Hulda, Lilac Gardens
+      city: Woodland
+      county: Cowlitz
+      address: 115 S. Pekin Rd.
+      lon: -122.7533259
+      lat: 45.8972037
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a08968f8-5f57-4b04-a56c-4b11593e8ccf
+      confidence: medium
+      provisional: false
+      bytes: 50822
+      path: models/washington/cowlitz/75001847/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - 'Footprint identity uncertain: house/barn/windmill/tower separate'
+      - Garden landscape not modelled
+      footprintMismatch: 'Footprint identity uncertain: house/barn/windmill/tower separate; Garden landscape not
+        modelled'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001847.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001847.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001847
+      matchEvidence:
+      - NRHP point 9.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id010
+        massing: 2.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.0
+        mean: 2.8
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: 30 m2 footprint cannot represent house/barn/gardens; ships held pending rematch.'
     metadata:
       nrhp:
         ref: '75001847'
@@ -441,6 +880,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001847.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001847.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001847
+      model:
+        slug: '75001847'
+        name: Klager, Hulda, Lilac Gardens
+        nrhpRef: '75001847'
+        buildingId: a08968f8-5f57-4b04-a56c-4b11593e8ccf
+        eaveHeightM: 3.4
+        totalHeightM: 5.2
+        lon: -122.7533259
+        lat: 45.8972037
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/75001847/candidate.gltf
+        bytes: 50822
+        sha256: 02a5f90efb762179a1618ab9b01da0dc220255a00be0a6c1798a185939f7f2ac
+        triangles: 294
+        boundsM:
+        - 6.02
+        - 5.2
+        - 6.42
+        held: true
+        heldReason: 'Footprint fit 2.0: 30 m2 footprint cannot represent house/barn/gardens; ships held pending
+          rematch.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/75001847/sculpt.py
+          review: models/washington/cowlitz/75001847/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Lilac Gardens property: two-story frame house, small barn 15x30 ft, windmill 60 ft, water tower 40
+        ft, outbuildings; matched footprint 30 m2 small square, likely outbuilding/pump structure, not house/barn.
+        Photo shows barn, windmill, water tower.'
+      - 'Photos p.1 viewed: barn, windmill, water tower from north.'
+      - Overture 2026-12-16.0 footprint 5.7 x 5.3 m, fill 1.00, area 30 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: 'Footprint identity uncertain: house/barn/windmill/tower separate; Garden landscape not
+        modelled'
+      anchor:
+        lon: -122.7533259
+        lat: 45.8972037
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.0
+          features: 2.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 2.7
+        finalScores: *id010
+        largestFix: eave brackets added; small outbuilding rhythm unchanged. Windmill/tower not fabricated on footprint.
+        regressionCheck: Stage 3 186 tris bounds [6.02, 5.2, 6.42]; stage 5 294 tris bounds [6.02, 5.2, 6.42]; opening
+          rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-85003011:
     gersId: null
     nrhpRefs:
@@ -561,19 +1063,59 @@ models:
     gersId: ceab024b-7efa-4568-8c78-fd29173e5b77
     nrhpRefs:
     - '85003010'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: campus-scale complex footprint; ships held, quality noted.'
+    heldRefs:
+    - '85003010'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003010/candidate.gltf
+    modelPath: models/washington/cowlitz/85003010/candidate.gltf
+    bytes: 604502
+    sha256: 8010cb4ff636ab5aab20635a9424d43d038461346d0aeb6b53935ec82b1b6bfd
+    web:
+    - ref: '85003010'
+      name: Long, Robert Alexander, High School
+      city: Longview
+      county: Cowlitz
+      address: 2903 Nichols Blvd.
+      lon: -122.9558909
+      lat: 46.1405758
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: ceab024b-7efa-4568-8c78-fd29173e5b77
+      confidence: high
+      provisional: false
+      bytes: 604502
+      path: models/washington/cowlitz/85003010/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Huge complex footprint 5977 m2 fill 0.63, additions as one mass
+      - Octagonal pavilion simplified cone tower
+      footprintMismatch: Huge complex footprint 5977 m2 fill 0.63, additions as one mass; Octagonal pavilion simplified
+        cone tower
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003010.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003010.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003010
+      matchEvidence:
+      - NRHP point 11.1 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      - name similarity 0.43
+      judgeSelfCheck: &id012
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: campus-scale complex footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '85003010'
@@ -622,6 +1164,70 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003010.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003010.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003010
+      model:
+        slug: '85003010'
+        name: Long, Robert Alexander, High School
+        nrhpRef: '85003010'
+        buildingId: ceab024b-7efa-4568-8c78-fd29173e5b77
+        eaveHeightM: 11.5
+        totalHeightM: 15.0
+        lon: -122.9558909
+        lat: 46.1405758
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003010/candidate.gltf
+        bytes: 604502
+        sha256: 8010cb4ff636ab5aab20635a9424d43d038461346d0aeb6b53935ec82b1b6bfd
+        triangles: 4140
+        boundsM:
+        - 103.73
+        - 23.0
+        - 100.58
+        held: true
+        heldReason: 'Footprint fit 2.5: campus-scale complex footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003010/sculpt.py
+          review: models/washington/cowlitz/85003010/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Masonry high school steel/concrete basement, frontal/library wing taller second openings stone keys,
+        central bell tower inset at portico gable: brick base, receding stone pedestal/lighted pavilion, octagonal
+        pavilion/cupola, brick quoining, boxed eaves pilaster returns, slate roof, gym/science/vocational additions.'
+      - 'Photos p.1 viewed: south/east elevations, central clock/bell tower, portico columns, brick wings slate
+        hip roofs.'
+      - Overture 2026-12-16.0 footprint 99.7 x 95.1 m, fill 0.63, area 5977 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: Huge complex footprint 5977 m2 fill 0.63, additions as one mass; Octagonal pavilion simplified
+        cone tower
+      anchor:
+        lon: -122.9558909
+        lat: 46.1405758
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id012
+        largestFix: bell tower openings missing; added tower windows, school grid unchanged. Clock face not fabricated
+          in detail.
+        regressionCheck: Stage 3 4068 tris bounds [103.73, 23.0, 100.58]; stage 5 4140 tris bounds [103.73, 23.0,
+          100.58]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004208:
     gersId: null
     nrhpRefs:
@@ -742,19 +1348,59 @@ models:
     gersId: 5c32c872-80f5-480e-8af4-eea8966ffaf1
     nrhpRefs:
     - '85003016'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: complex footprint fill 0.41; ships held, quality noted.'
+    heldRefs:
+    - '85003016'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003016/candidate.gltf
+    modelPath: models/washington/cowlitz/85003016/candidate.gltf
+    bytes: 169905
+    sha256: 489d1103968d6912578f93b844a813b141132933c4dbd5e4faf0a5c44f8fc202
+    web:
+    - ref: '85003016'
+      name: Longview Community Church
+      city: Longview
+      county: Cowlitz
+      address: 2323 Washington Way
+      lon: -122.9499997
+      lat: 46.1341011
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 5c32c872-80f5-480e-8af4-eea8966ffaf1
+      confidence: high
+      provisional: false
+      bytes: 169905
+      path: models/washington/cowlitz/85003016/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Footprint fill 0.41 complex/campus
+      - Photo distant, detail S7-limited
+      - Truss roof interior not modelled
+      footprintMismatch: Footprint fill 0.41 complex/campus; Photo distant, detail S7-limited; Truss roof interior
+        not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003016.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003016.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003016
+      matchEvidence:
+      - NRHP point 4.3 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id014
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: complex footprint fill 0.41; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '85003016'
@@ -801,6 +1447,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003016.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003016.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003016
+      model:
+        slug: '85003016'
+        name: Longview Community Church
+        nrhpRef: '85003016'
+        buildingId: 5c32c872-80f5-480e-8af4-eea8966ffaf1
+        eaveHeightM: 7.5
+        totalHeightM: 11.5
+        lon: -122.9499997
+        lat: 46.1341011
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003016/candidate.gltf
+        bytes: 169905
+        sha256: 489d1103968d6912578f93b844a813b141132933c4dbd5e4faf0a5c44f8fc202
+        triangles: 1141
+        boundsM:
+        - 85.15
+        - 12.4
+        - 80.4
+        held: true
+        heldReason: 'Footprint fit 2.0: complex footprint fill 0.41; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003016/sculpt.py
+          review: models/washington/cowlitz/85003016/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Community church auditorium 800 seats unfinished basement, concrete perimeter walls steel trusses wood
+        purlins roof; photo distant across lake: low gabled auditorium/church among trees, annexes. Footprint complex
+        fill 0.41.'
+      - 'Photos p.1 viewed: north/west elevations across lake, distant low church mass.'
+      - Overture 2026-12-16.0 footprint 66.3 x 53.9 m, fill 0.41, area 1455 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Footprint fill 0.41 complex/campus; Photo distant, detail S7-limited; Truss roof interior
+        not modelled
+      anchor:
+        lon: -122.9499997
+        lat: 46.1341011
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.0
+        finalScores: *id014
+        largestFix: entrance sign/frieze band missing; added band, arch rhythm unchanged.
+        regressionCheck: Stage 3 1139 tris bounds [85.15, 12.4, 80.4]; stage 5 1141 tris bounds [85.15, 12.4, 80.4];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-85003017:
     gersId: null
     nrhpRefs:
@@ -863,19 +1571,54 @@ models:
     gersId: e3e1af84-ef19-4ccf-84e8-3b1c731bfb1d
     nrhpRefs:
     - '85003027'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003027/candidate.gltf
+    modelPath: models/washington/cowlitz/85003027/candidate.gltf
+    bytes: 133142
+    sha256: 743f3083923465c3cddc638b137d813fb2e168d365769153a4a7fafcf0335906
+    web:
+    - ref: '85003027'
+      name: Longview Community Store
+      city: Longview
+      county: Cowlitz
+      address: 421 Twentieth Ave.
+      lon: -122.9526156
+      lat: 46.1245079
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e3e1af84-ef19-4ccf-84e8-3b1c731bfb1d
+      confidence: medium
+      provisional: false
+      bytes: 133142
+      path: models/washington/cowlitz/85003027/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Transverse gable orientation approximate
+      - Sign lettering not fabricated
+      footprintMismatch: Transverse gable orientation approximate; Sign lettering not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003027.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003027.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003027
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id016
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003027'
@@ -921,23 +1664,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003027.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003027.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003027
+      model:
+        slug: '85003027'
+        name: Longview Community Store
+        nrhpRef: '85003027'
+        buildingId: e3e1af84-ef19-4ccf-84e8-3b1c731bfb1d
+        eaveHeightM: 5.8
+        totalHeightM: 9.0
+        lon: -122.9526156
+        lat: 46.1245079
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003027/candidate.gltf
+        bytes: 133142
+        sha256: 743f3083923465c3cddc638b137d813fb2e168d365769153a4a7fafcf0335906
+        triangles: 886
+        boundsM:
+        - 29.93
+        - 9.9
+        - 28.26
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003027/sculpt.py
+          review: models/washington/cowlitz/85003027/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Community store/grocery: stucco building transverse gable, asymmetric concrete/stucco chimneys in ridge/end
+        wall, storefront bays transomed/sidelighted windows, sign; photo east/north: steep gable roof, dormer-like
+        upper windows, ground storefronts/awnings, chimneys.'
+      - 'Photos p.1 viewed: east/north elevations, grocery storefront, steep roof, chimneys.'
+      - Overture 2026-12-16.0 footprint 23.4 x 16.3 m, fill 1.00, area 380 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Transverse gable orientation approximate; Sign lettering not fabricated
+      anchor:
+        lon: -122.9526156
+        lat: 46.1245079
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id016
+        largestFix: storefront transom row missing; added transoms, gable rhythm unchanged.
+        regressionCheck: Stage 3 766 tris bounds [29.93, 9.9, 28.26]; stage 5 886 tris bounds [29.93, 9.9, 28.26];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   7d527cef-12e4-43f6-beea-6cd65a13fd90:
     gersId: 7d527cef-12e4-43f6-beea-6cd65a13fd90
     nrhpRefs:
     - '85003018'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '85003018'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003018/candidate.gltf
+    modelPath: models/washington/cowlitz/85003018/candidate.gltf
+    bytes: 136856
+    sha256: 512a6d93b6edf13098934fa13ec71d43c7ef7ead34e45de7243c961639856c20
+    web:
+    - ref: '85003018'
+      name: Longview Women's Clubhouse
+      city: Longview
+      county: Cowlitz
+      address: 835 Twenty-first Ave.
+      lon: -122.9477225
+      lat: 46.131942
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 7d527cef-12e4-43f6-beea-6cd65a13fd90
+      confidence: medium
+      provisional: false
+      bytes: 136856
+      path: models/washington/cowlitz/85003018/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Projecting fireside wing in footprint polygon fill 0.75
+      - Stone chimney approximated
+      footprintMismatch: Projecting fireside wing in footprint polygon fill 0.75; Stone chimney approximated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003018.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003018.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003018
+      matchEvidence:
+      - NRHP point 38.9 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id018
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '85003018'
@@ -984,23 +1827,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003018.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003018.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003018
+      model:
+        slug: '85003018'
+        name: Longview Women's Clubhouse
+        nrhpRef: '85003018'
+        buildingId: 7d527cef-12e4-43f6-beea-6cd65a13fd90
+        eaveHeightM: 4.2
+        totalHeightM: 7.0
+        lon: -122.9477225
+        lat: 46.131942
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003018/candidate.gltf
+        bytes: 136856
+        sha256: 512a6d93b6edf13098934fa13ec71d43c7ef7ead34e45de7243c961639856c20
+        triangles: 890
+        boundsM:
+        - 23.34
+        - 7.9
+        - 31.61
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003018/sculpt.py
+          review: models/washington/cowlitz/85003018/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story wood frame clubhouse, concrete foundation partial basement, larger wing + projecting fireside
+        room, stone chimney breaks ridge at collar-truss room end; photo east/north: low gabled wings, shingle/wood
+        walls, stone chimney, cottage windows.'
+      - 'Photos p.1 viewed: east/north elevations, gabled clubhouse, chimney.'
+      - Overture 2026-12-16.0 footprint 27.9 x 17.3 m, fill 0.75, area 364 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Projecting fireside wing in footprint polygon fill 0.75; Stone chimney approximated
+      anchor:
+        lon: -122.9477225
+        lat: 46.131942
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id018
+        largestFix: porch rail missing; added rail, cottage rhythm unchanged.
+        regressionCheck: Stage 3 732 tris bounds [23.34, 7.9, 31.61]; stage 5 890 tris bounds [23.34, 7.9, 31.61];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   3c4312d4-bf0c-453d-b282-a2e168d63d03:
     gersId: 3c4312d4-bf0c-453d-b282-a2e168d63d03
     nrhpRefs:
     - '85003019'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003019/candidate.gltf
+    modelPath: models/washington/cowlitz/85003019/candidate.gltf
+    bytes: 160901
+    sha256: 4085e1f05cff4f898a69cef06f03e6eee417dc71ad9b82859f5e0d317a81092a
+    web:
+    - ref: '85003019'
+      name: Mills Building
+      city: Longview
+      county: Cowlitz
+      address: 1239 Commerce Ave.
+      lon: -122.9351356
+      lat: 46.1364161
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 3c4312d4-bf0c-453d-b282-a2e168d63d03
+      confidence: high
+      provisional: false
+      bytes: 160901
+      path: models/washington/cowlitz/85003019/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Rear addition roofed at main eave
+      - Terra cotta tile approximated
+      footprintMismatch: Rear addition roofed at main eave; Terra cotta tile approximated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003019.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003019.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003019
+      matchEvidence:
+      - NRHP point 23.0 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id020
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003019'
@@ -1047,23 +1989,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003019.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003019.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003019
+      model:
+        slug: '85003019'
+        name: Mills Building
+        nrhpRef: '85003019'
+        buildingId: 3c4312d4-bf0c-453d-b282-a2e168d63d03
+        eaveHeightM: 9.5
+        totalHeightM: 10.2
+        lon: -122.9351356
+        lat: 46.1364161
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003019/candidate.gltf
+        bytes: 160901
+        sha256: 4085e1f05cff4f898a69cef06f03e6eee417dc71ad9b82859f5e0d317a81092a
+        triangles: 1058
+        boundsM:
+        - 39.03
+        - 9.95
+        - 25.05
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003019/sculpt.py
+          review: models/washington/cowlitz/85003019/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Commercial building cream terra cotta glazed tile column pedestals/skeletal ribs/parapet frieze, horizontal
+        banding at ground ceiling and second sill/lintel, rear one-story addition 40 ft; photo east: brick upper,
+        band windows, storefront awnings, parapet.'
+      - 'Photos p.1 viewed: east elevation, terra cotta ribs, storefronts.'
+      - Overture 2026-12-16.0 footprint 36.4 x 14.2 m, fill 1.00, area 518 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: Rear addition roofed at main eave; Terra cotta tile approximated
+      anchor:
+        lon: -122.9351356
+        lat: 46.1364161
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id020
+        largestFix: skeletal rib pilasters missing; added bay pilasters, band-window rhythm unchanged.
+        regressionCheck: Stage 3 914 tris bounds [39.03, 9.95, 25.05]; stage 5 1058 tris bounds [39.03, 9.95, 25.05];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   e191aa3f-de33-4e48-8d61-280551825de4:
     gersId: e191aa3f-de33-4e48-8d61-280551825de4
     nrhpRefs:
     - '85003020'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003020/candidate.gltf
+    modelPath: models/washington/cowlitz/85003020/candidate.gltf
+    bytes: 154822
+    sha256: 12a82c8d3d7477e1fe14f66a750385912d844e73a130ddda7a3870fba8be0a47
+    web:
+    - ref: '85003020'
+      name: Pacific Telephone and Telegraph Building
+      city: Longview
+      county: Cowlitz
+      address: 1304 Vandercook Way
+      lon: -122.9337441
+      lat: 46.1406919
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e191aa3f-de33-4e48-8d61-280551825de4
+      confidence: high
+      provisional: false
+      bytes: 154822
+      path: models/washington/cowlitz/85003020/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Rear addition as main mass
+      - Metal door/grates simplified
+      footprintMismatch: Rear addition as main mass; Metal door/grates simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003020.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003020.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003020
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id022
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003020'
@@ -1110,23 +2150,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003020.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003020.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003020
+      model:
+        slug: '85003020'
+        name: Pacific Telephone and Telegraph Building
+        nrhpRef: '85003020'
+        buildingId: e191aa3f-de33-4e48-8d61-280551825de4
+        eaveHeightM: 12.5
+        totalHeightM: 13.2
+        lon: -122.9337441
+        lat: 46.1406919
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003020/candidate.gltf
+        bytes: 154822
+        sha256: 12a82c8d3d7477e1fe14f66a750385912d844e73a130ddda7a3870fba8be0a47
+        triangles: 1016
+        boundsM:
+        - 28.61
+        - 12.95
+        - 29.91
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003020/sculpt.py
+          review: models/washington/cowlitz/85003020/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Art Deco telephone building, vertical double-story spandreled openings between brick walls on smooth
+        ashlar base, entry/stairhall side bay setback simple brick/tile lintel openings, rear light-court one-story
+        brick addition; photo: tall brick block, vertical window strips, stone base, parapet.'
+      - 'Photos p.1 viewed: SE/NW elevations, vertical spandrels, ashlar base.'
+      - Overture 2026-12-16.0 footprint 23.6 x 19.0 m, fill 0.99, area 444 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Rear addition as main mass; Metal door/grates simplified
+      anchor:
+        lon: -122.9337441
+        lat: 46.1406919
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id022
+        largestFix: vertical pier rhythm missing; added bay pilasters, spandrel strips unchanged.
+        regressionCheck: Stage 3 920 tris bounds [28.61, 12.95, 29.91]; stage 5 1016 tris bounds [28.61, 12.95,
+          29.91]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   aeb5102b-c169-48fa-9431-7f1a061c47fc:
     gersId: aeb5102b-c169-48fa-9431-7f1a061c47fc
     nrhpRefs:
     - '85003021'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003021/candidate.gltf
+    modelPath: models/washington/cowlitz/85003021/candidate.gltf
+    bytes: 147216
+    sha256: 8d1a11580d0f7ac4bd06619ba119e5811809c60b5bc9b12f8bac23021b11368d
+    web:
+    - ref: '85003021'
+      name: Pounder Building
+      city: Longview
+      county: Cowlitz
+      address: 1208 Commerce Ave.
+      lon: -122.9346338
+      lat: 46.135682
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: aeb5102b-c169-48fa-9431-7f1a061c47fc
+      confidence: high
+      provisional: false
+      bytes: 147216
+      path: models/washington/cowlitz/85003021/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - S7 sparse, form photo-led
+      - Ornate stucco simplified
+      footprintMismatch: S7 sparse, form photo-led; Ornate stucco simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003021.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003021.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003021
+      matchEvidence:
+      - NRHP point 20.8 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id024
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003021'
@@ -1173,23 +2311,119 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003021.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003021.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003021
+      model:
+        slug: '85003021'
+        name: Pounder Building
+        nrhpRef: '85003021'
+        buildingId: aeb5102b-c169-48fa-9431-7f1a061c47fc
+        eaveHeightM: 9.8
+        totalHeightM: 10.6
+        lon: -122.9346338
+        lat: 46.135682
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003021/candidate.gltf
+        bytes: 147216
+        sha256: 8d1a11580d0f7ac4bd06619ba119e5811809c60b5bc9b12f8bac23021b11368d
+        triangles: 984
+        boundsM:
+        - 28.82
+        - 11.2
+        - 21.52
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003021/sculpt.py
+          review: models/washington/cowlitz/85003021/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Rectangular two-story commercial 50x80 ft; photo west elevation: ornate stucco facade, central parapet
+        gable, three arched upper windows, Gothic-arched storefront transoms/awnings, pilasters, sign band.'
+      - 'Photos p.1 viewed: west elevation, arched windows/storefronts, parapet gable.'
+      - Overture 2026-12-16.0 footprint 25.5 x 15.5 m, fill 0.96, area 381 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: S7 sparse, form photo-led; Ornate stucco simplified
+      anchor:
+        lon: -122.9346338
+        lat: 46.135682
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id024
+        largestFix: storefront transom arches missing; added transom row, upper arch rhythm unchanged.
+        regressionCheck: Stage 3 884 tris bounds [28.82, 11.2, 21.52]; stage 5 984 tris bounds [28.82, 11.2, 21.52];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   76e206d7-0d98-42c8-a56a-e3cbb07bd1eb:
     gersId: 76e206d7-0d98-42c8-a56a-e3cbb07bd1eb
     nrhpRefs:
     - '85003022'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003022/candidate.gltf
+    modelPath: models/washington/cowlitz/85003022/candidate.gltf
+    bytes: 163027
+    sha256: ffa5bd0a47d72a4f9638264b5a17ff292939df05952e06527b46c5cb81410a17
+    web:
+    - ref: '85003022'
+      name: Schumann Building
+      city: Longview
+      county: Cowlitz
+      address: 1233 Commerce Ave.
+      lon: -122.9350966
+      lat: 46.1362768
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 76e206d7-0d98-42c8-a56a-e3cbb07bd1eb
+      confidence: high
+      provisional: true
+      bytes: 163027
+      path: models/washington/cowlitz/85003022/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Medallion/terra cotta simplified
+      - Abutted side walls still fenestrated in model
+      footprintMismatch: Medallion/terra cotta simplified; Abutted side walls still fenestrated in model
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003022.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003022.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003022
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id026
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003022'
@@ -1236,23 +2470,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003022.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003022.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003022
+      model:
+        slug: '85003022'
+        name: Schumann Building
+        nrhpRef: '85003022'
+        buildingId: 76e206d7-0d98-42c8-a56a-e3cbb07bd1eb
+        eaveHeightM: 10.5
+        totalHeightM: 11.2
+        lon: -122.9350966
+        lat: 46.1362768
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003022/candidate.gltf
+        bytes: 163027
+        sha256: ffa5bd0a47d72a4f9638264b5a17ff292939df05952e06527b46c5cb81410a17
+        triangles: 1074
+        boundsM:
+        - 33.84
+        - 10.95
+        - 23.25
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003022/sculpt.py
+          review: models/washington/cowlitz/85003022/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story commercial 45x80 ft abutted long sides, alley rear, deed minimum two stories/17.5 ft ground
+        story; photo east: brick facade, large arched storefront openings awnings, upper windows terra cotta surrounds,
+        parapet/frieze, central medallion.'
+      - 'Photos p.1 viewed: east elevation, arched storefronts, brick upper, parapet.'
+      - Overture 2026-12-16.0 footprint 30.7 x 13.9 m, fill 1.00, area 427 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Medallion/terra cotta simplified; Abutted side walls still fenestrated in model
+      anchor:
+        lon: -122.9350966
+        lat: 46.1362768
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id026
+        largestFix: bay pilasters missing; added pilasters, arch storefront rhythm unchanged.
+        regressionCheck: Stage 3 978 tris bounds [33.84, 10.95, 23.25]; stage 5 1074 tris bounds [33.84, 10.95,
+          23.25]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a38e0f2f-62e4-401b-8d24-6411f74f7b30:
     gersId: a38e0f2f-62e4-401b-8d24-6411f74f7b30
     nrhpRefs:
     - '85003023'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003023/candidate.gltf
+    modelPath: models/washington/cowlitz/85003023/candidate.gltf
+    bytes: 149950
+    sha256: a9e9811c02c40d47e956e28b49483cd2ad0c45fe9d01defbfce005ad3518757f
+    web:
+    - ref: '85003023'
+      name: Sevier and Weed Building
+      city: Longview
+      county: Cowlitz
+      address: 1266 Twelfth Ave.
+      lon: -122.9328435
+      lat: 46.136438
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a38e0f2f-62e4-401b-8d24-6411f74f7b30
+      confidence: medium
+      provisional: false
+      bytes: 149950
+      path: models/washington/cowlitz/85003023/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Large footprint may include rear additions
+      - Stucco lintels simplified to bands
+      footprintMismatch: Large footprint may include rear additions; Stucco lintels simplified to bands
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003023.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003023.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003023
+      matchEvidence:
+      - NRHP point 5.8 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id028
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003023'
@@ -1299,23 +2630,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003023.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003023.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003023
+      model:
+        slug: '85003023'
+        name: Sevier and Weed Building
+        nrhpRef: '85003023'
+        buildingId: a38e0f2f-62e4-401b-8d24-6411f74f7b30
+        eaveHeightM: 8.8
+        totalHeightM: 9.5
+        lon: -122.9328435
+        lat: 46.136438
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003023/candidate.gltf
+        bytes: 149950
+        sha256: a9e9811c02c40d47e956e28b49483cd2ad0c45fe9d01defbfce005ad3518757f
+        triangles: 983
+        boundsM:
+        - 44.71
+        - 9.25
+        - 39.96
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003023/sculpt.py
+          review: models/washington/cowlitz/85003023/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story Classical Revival commercial, arcaded ground story post/lintel, second-story apartments horizontal
+        sill/lintel/cornice, stucco panelized lintels/kickplates brick trim, plate glass store windows metal mullions;
+        photo corner block brick, storefronts, upper band windows.'
+      - 'Photos p.1 viewed: north/west elevations, corner storefronts, upper windows.'
+      - Overture 2026-12-16.0 footprint 37.8 x 31.1 m, fill 1.00, area 1170 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Large footprint may include rear additions; Stucco lintels simplified to bands
+      anchor:
+        lon: -122.9328435
+        lat: 46.136438
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id028
+        largestFix: arcade pilasters missing; added bay pilasters, apartment grid unchanged.
+        regressionCheck: Stage 3 839 tris bounds [44.71, 9.25, 39.96]; stage 5 983 tris bounds [44.71, 9.25, 39.96];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   02ca3e50-22c7-4f46-b9b5-0fbe04ed8ae4:
     gersId: 02ca3e50-22c7-4f46-b9b5-0fbe04ed8ae4
     nrhpRefs:
     - '75001846'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001846/candidate.gltf
+    modelPath: models/washington/cowlitz/75001846/candidate.gltf
+    bytes: 186348
+    sha256: e160b98742a876be0f0b6401eed40a5d8e1cf988947cef43a10c6c79ad09ec93
+    web:
+    - ref: '75001846'
+      name: Smith, Nat, House
+      city: Kelso
+      county: Cowlitz
+      address: 110 W. Grant St.
+      lon: -122.9165945
+      lat: 46.1463077
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 02ca3e50-22c7-4f46-b9b5-0fbe04ed8ae4
+      confidence: medium
+      provisional: false
+      bytes: 186348
+      path: models/washington/cowlitz/75001846/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Hip/gable wings simplified to pyramid + dormer
+      - Turnings/shingle patterns simplified
+      footprintMismatch: Hip/gable wings simplified to pyramid + dormer; Turnings/shingle patterns simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001846.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001846.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001846
+      matchEvidence:
+      - NRHP point 11.2 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id030
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '75001846'
@@ -1361,23 +2789,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001846.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001846.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001846
+      model:
+        slug: '75001846'
+        name: Smith, Nat, House
+        nrhpRef: '75001846'
+        buildingId: 02ca3e50-22c7-4f46-b9b5-0fbe04ed8ae4
+        eaveHeightM: 7.2
+        totalHeightM: 11.2
+        lon: -122.9165945
+        lat: 46.1463077
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/75001846/candidate.gltf
+        bytes: 186348
+        sha256: e160b98742a876be0f0b6401eed40a5d8e1cf988947cef43a10c6c79ad09ec93
+        triangles: 1232
+        boundsM:
+        - 15.39
+        - 12.1
+        - 20.38
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/75001846/sculpt.py
+          review: models/washington/cowlitz/75001846/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Full two-story balloon frame on fieldstone, central 25 ft cube high pyramidal roof, projecting hip/gable
+        wings, decorated gable ends shingle patterns/apex embellishments/brackets, bevelled bay, intricate porch
+        turnings/posts/brackets, rear hip addition; photo south facade ornate gable, porch, bay window.'
+      - 'Photos p.1 viewed: south facade, decorated gable, porch, bay.'
+      - Overture 2026-12-16.0 footprint 17.7 x 10.8 m, fill 0.94, area 179 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Hip/gable wings simplified to pyramid + dormer; Turnings/shingle patterns simplified
+      anchor:
+        lon: -122.9165945
+        lat: 46.1463077
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id030
+        largestFix: porch rail missing; added rail, ornate rhythm unchanged.
+        regressionCheck: Stage 3 1074 tris bounds [15.39, 12.1, 20.38]; stage 5 1232 tris bounds [15.39, 12.1, 20.38];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   007cb6d2-54f6-465f-b225-ee7a037a6f78:
     gersId: 007cb6d2-54f6-465f-b225-ee7a037a6f78
     nrhpRefs:
     - '85003204'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence/smaller footprint; ships held, quality noted.'
+    heldRefs:
+    - '85003204'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003204/candidate.gltf
+    modelPath: models/washington/cowlitz/85003204/candidate.gltf
+    bytes: 51321
+    sha256: 7a2ee4408be94f5f50aa63eed83ba0368010479db363a76efce9fa1449194c22
+    web:
+    - ref: '85003204'
+      name: Stella Blacksmith Shop
+      city: Stella
+      county: Cowlitz
+      address: 8530 Ocean Beach Hwy.
+      lon: -123.1217759
+      lat: 46.1904918
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 007cb6d2-54f6-465f-b225-ee7a037a6f78
+      confidence: low
+      provisional: true
+      bytes: 51321
+      path: models/washington/cowlitz/85003204/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Low-confidence match, footprint smaller than nomination dimensions
+      - Forge interior not modelled
+      footprintMismatch: Low-confidence match, footprint smaller than nomination dimensions; Forge interior not
+        modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003204.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003204.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003204
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id032
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence/smaller footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '85003204'
@@ -1425,23 +2951,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003204.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003204.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003204
+      model:
+        slug: '85003204'
+        name: Stella Blacksmith Shop
+        nrhpRef: '85003204'
+        buildingId: 007cb6d2-54f6-465f-b225-ee7a037a6f78
+        eaveHeightM: 3.6
+        totalHeightM: 5.6
+        lon: -123.1217759
+        lat: 46.1904918
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003204/candidate.gltf
+        bytes: 51321
+        sha256: 7a2ee4408be94f5f50aa63eed83ba0368010479db363a76efce9fa1449194c22
+        triangles: 294
+        boundsM:
+        - 11.32
+        - 6.5
+        - 11.31
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence/smaller footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003204/sculpt.py
+          review: models/washington/cowlitz/85003204/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story wood frame blacksmith shop horizontal drop siding, rectangular 36x26 ft, gable roof false-front
+        parapet east facade; photo: white board walls, dark windows, false front/sign, chimney. Matched footprint
+        52 m2 smaller than 36x26 ft, low-confidence.'
+      - 'Photos p.1 viewed: toward southeast, false front, gable roof, board siding.'
+      - Overture 2026-12-16.0 footprint 8.3 x 6.3 m, fill 0.99, area 52 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Low-confidence match, footprint smaller than nomination dimensions; Forge interior not
+        modelled
+      anchor:
+        lon: -123.1217759
+        lat: 46.1904918
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id032
+        largestFix: false-front sign band weak; added band (lettering not fabricated), shop rhythm unchanged.
+        regressionCheck: Stage 3 292 tris bounds [11.32, 6.5, 11.31]; stage 5 294 tris bounds [11.32, 6.5, 11.31];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   9a33474b-2469-4815-8661-f6c179427666:
     gersId: 9a33474b-2469-4815-8661-f6c179427666
     nrhpRefs:
     - '84003461'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84003461/candidate.gltf
+    modelPath: models/washington/cowlitz/84003461/candidate.gltf
+    bytes: 477578
+    sha256: e90fa09b206ec149fe082c816167c63ae6e8ab0307aba3964075daf27f870f41
+    web:
+    - ref: '84003461'
+      name: Tennant, J. D., House
+      city: Longview
+      county: Cowlitz
+      address: 420 Rutherglen Rd.
+      lon: -122.99282
+      lat: 46.1515373
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 9a33474b-2469-4815-8661-f6c179427666
+      confidence: high
+      provisional: false
+      bytes: 477578
+      path: models/washington/cowlitz/84003461/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id033
+      - Porte cochere/solarium in footprint rectangle
+      - Palladian windows simplified arch
+      footprintMismatch: Porte cochere/solarium in footprint rectangle; Palladian windows simplified arch
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003461.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003461.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003461
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '84003461'
@@ -1488,23 +3112,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003461.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003461.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003461
+      model:
+        slug: '84003461'
+        name: Tennant, J. D., House
+        nrhpRef: '84003461'
+        buildingId: 9a33474b-2469-4815-8661-f6c179427666
+        eaveHeightM: 9.8
+        totalHeightM: 13.5
+        lon: -122.99282
+        lat: 46.1515373
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/84003461/candidate.gltf
+        bytes: 477578
+        sha256: e90fa09b206ec149fe082c816167c63ae6e8ab0307aba3964075daf27f870f41
+        triangles: 3254
+        boundsM:
+        - 28.59
+        - 14.4
+        - 33.22
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/84003461/sculpt.py
+          review: models/washington/cowlitz/84003461/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Three-story mansion ~115x45 ft rectangular, rough-cut stone foundation/basement, porte cochere north,
+        one-story solarium west, broad south veranda, Palladian windows in four third-story gable ends, three hip
+        dormers south slope, lapped cedar siding, stone chimney, classical details.'
+      - 'Photos p.1 viewed: southeast facade, white mansion, veranda columns, dormers/gables.'
+      - Overture 2026-12-16.0 footprint 29.8 x 13.5 m, fill 1.00, area 400 m2; anchor footprint vertex-mean.
+      gaps: *id033
+      iterations: 5
+      judgeSelfCheck: *id034
+      footprintMismatch: Porte cochere/solarium in footprint rectangle; Palladian windows simplified arch
+      anchor:
+        lon: -122.99282
+        lat: 46.1515373
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id034
+        largestFix: veranda rail missing; added rail, Palladian/dormer rhythm unchanged.
+        regressionCheck: Stage 3 3096 tris bounds [28.59, 14.4, 33.22]; stage 5 3254 tris bounds [28.59, 14.4, 33.22];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   7d0d1b88-36d3-42f0-bcb3-89fca190589f:
     gersId: 7d0d1b88-36d3-42f0-bcb3-89fca190589f
     nrhpRefs:
     - '85003024'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003024/candidate.gltf
+    modelPath: models/washington/cowlitz/85003024/candidate.gltf
+    bytes: 130709
+    sha256: 38aece2507923b113cc81b5a7c278af3fa465661ed61d78174eb0bc2d9a28e44
+    web:
+    - ref: '85003024'
+      name: Tyni Building
+      city: Longview
+      county: Cowlitz
+      address: 1166 Commerce Ave.
+      lon: -122.9348005
+      lat: 46.1350995
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 7d0d1b88-36d3-42f0-bcb3-89fca190589f
+      confidence: high
+      provisional: true
+      bytes: 130709
+      path: models/washington/cowlitz/85003024/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Multi-pane transom simplified
+      - Recessed entries simplified
+      footprintMismatch: Multi-pane transom simplified; Recessed entries simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003024.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003024.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003024
+      matchEvidence:
+      - NRHP point 55.4 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id036
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003024'
@@ -1552,23 +3274,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003024.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003024.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003024
+      model:
+        slug: '85003024'
+        name: Tyni Building
+        nrhpRef: '85003024'
+        buildingId: 7d0d1b88-36d3-42f0-bcb3-89fca190589f
+        eaveHeightM: 9.5
+        totalHeightM: 10.2
+        lon: -122.9348005
+        lat: 46.1350995
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003024/candidate.gltf
+        bytes: 130709
+        sha256: 38aece2507923b113cc81b5a7c278af3fa465661ed61d78174eb0bc2d9a28e44
+        triangles: 849
+        boundsM:
+        - 28.99
+        - 9.95
+        - 21.22
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003024/sculpt.py
+          review: models/washington/cowlitz/85003024/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story commercial 50x76 ft, concrete second belt course/continuous sill/projecting cornice, ground
+        transom windows large central 14-pane sash flanked 6-pane, recessed shop entries; photo brick upper band
+        windows, storefronts/transoms, parapet.'
+      - 'Photos p.1 viewed: north/west elevations, brick commercial, transom storefronts.'
+      - Overture 2026-12-16.0 footprint 27.3 x 15.6 m, fill 0.88, area 377 m2; anchor footprint vertex-mean.
+      gaps: *id035
+      iterations: 5
+      judgeSelfCheck: *id036
+      footprintMismatch: Multi-pane transom simplified; Recessed entries simplified
+      anchor:
+        lon: -122.9348005
+        lat: 46.1350995
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id036
+        largestFix: ground transom row missing; added transoms, upper rhythm unchanged.
+        regressionCheck: Stage 3 669 tris bounds [28.99, 9.95, 21.22]; stage 5 849 tris bounds [28.99, 9.95, 21.22];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   633e45d7-147d-419c-89ab-7e220c1aec33:
     gersId: 633e45d7-147d-419c-89ab-7e220c1aec33
     nrhpRefs:
     - '91000646'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000646/candidate.gltf
+    modelPath: models/washington/cowlitz/91000646/candidate.gltf
+    bytes: 189228
+    sha256: 9fdacd3272f6063b3d06b9520712f3fdb536ab805cc4d60bb765b5f7695c188e
+    web:
+    - ref: '91000646'
+      name: US Post Office--Kelso Main
+      city: Kelso
+      county: Cowlitz
+      address: 304 Academy St.
+      lon: -122.9098005
+      lat: 46.1452063
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 633e45d7-147d-419c-89ab-7e220c1aec33
+      confidence: high
+      provisional: false
+      bytes: 189228
+      path: models/washington/cowlitz/91000646/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id037
+      - Rear platform/loading simplified canopy
+      - Mural interior not modelled
+      footprintMismatch: Rear platform/loading simplified canopy; Mural interior not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000646.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000646.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000646
+      matchEvidence:
+      - NRHP point 5.0 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id038
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000646'
@@ -1616,23 +3436,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000646.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000646.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000646
+      model:
+        slug: '91000646'
+        name: US Post Office--Kelso Main
+        nrhpRef: '91000646'
+        buildingId: 633e45d7-147d-419c-89ab-7e220c1aec33
+        eaveHeightM: 6.2
+        totalHeightM: 6.9
+        lon: -122.9098005
+        lat: 46.1452063
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/91000646/candidate.gltf
+        bytes: 189228
+        sha256: 9fdacd3272f6063b3d06b9520712f3fdb536ab805cc4d60bb765b5f7695c188e
+        triangles: 1256
+        boundsM:
+        - 38.47
+        - 7.8
+        - 27.83
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/91000646/sculpt.py
+          review: models/washington/cowlitz/91000646/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Post office symmetrical horizontal facade recessed five-bay centre + single-bay wings, Tuscan architrave
+        entry, semicircular arched window bays 8/8 sash fan/brick arch, brick basement, flat metal platform roof
+        rear loading doors/windows, chimney.'
+      - 'Photos p.1 viewed: brick horizontal block, arched windows, flat roof, platform canopy left.'
+      - Overture 2026-12-16.0 footprint 34.5 x 17.5 m, fill 1.00, area 603 m2; anchor footprint vertex-mean.
+      gaps: *id037
+      iterations: 5
+      judgeSelfCheck: *id038
+      footprintMismatch: Rear platform/loading simplified canopy; Mural interior not modelled
+      anchor:
+        lon: -122.9098005
+        lat: 46.1452063
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id038
+        largestFix: bay pilasters missing; added pilasters, arched seven-bay rhythm unchanged.
+        regressionCheck: Stage 3 1160 tris bounds [38.47, 7.8, 27.83]; stage 5 1256 tris bounds [38.47, 7.8, 27.83];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   17f8bda2-2776-4628-937d-46c2e169256e:
     gersId: 17f8bda2-2776-4628-937d-46c2e169256e
     nrhpRefs:
     - '91000647'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '91000647'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000647/candidate.gltf
+    modelPath: models/washington/cowlitz/91000647/candidate.gltf
+    bytes: 388880
+    sha256: 9a02127372f73509da74e78a4925f86d4f3f0b79d917c6280888905d68825466
+    web:
+    - ref: '91000647'
+      name: US Post Office--Longview Main
+      city: Longview
+      county: Cowlitz
+      address: 1603 Larch St.
+      lon: -122.939009
+      lat: 46.1378886
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 17f8bda2-2776-4628-937d-46c2e169256e
+      confidence: high
+      provisional: false
+      bytes: 388880
+      path: models/washington/cowlitz/91000647/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Large footprint includes rear/addition mass
+      - Flat rear roof under front gable
+      footprintMismatch: Large footprint includes rear/addition mass; Flat rear roof under front gable
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000647.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000647.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000647
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.29
+      judgeSelfCheck: &id040
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '91000647'
@@ -1680,23 +3601,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000647.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000647.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000647
+      model:
+        slug: '91000647'
+        name: US Post Office--Longview Main
+        nrhpRef: '91000647'
+        buildingId: 17f8bda2-2776-4628-937d-46c2e169256e
+        eaveHeightM: 9.5
+        totalHeightM: 12.5
+        lon: -122.939009
+        lat: 46.1378886
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/91000647/candidate.gltf
+        bytes: 388880
+        sha256: 9a02127372f73509da74e78a4925f86d4f3f0b79d917c6280888905d68825466
+        triangles: 2642
+        boundsM:
+        - 55.91
+        - 12.5
+        - 58.06
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/91000647/sculpt.py
+          review: models/washington/cowlitz/91000647/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story brick/sandstone post office raised basement, green tile gable roof front/flat rear, symmetrical
+        eight window bays flanked brick corners, sandstone basement/parapet coping, mailing platform, rear paired
+        bays; photo colonnaded front, gable roof, brick wings.'
+      - 'Photos p.1 viewed: front/side, columns, tile gable roof, brick facade.'
+      - Overture 2026-12-16.0 footprint 47.0 x 44.1 m, fill 0.90, area 1870 m2; anchor footprint vertex-mean.
+      gaps: *id039
+      iterations: 5
+      judgeSelfCheck: *id040
+      footprintMismatch: Large footprint includes rear/addition mass; Flat rear roof under front gable
+      anchor:
+        lon: -122.939009
+        lat: 46.1378886
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id040
+        largestFix: colonnade pilasters missing; added bay pilasters, eight-bay grid unchanged.
+        regressionCheck: Stage 3 2498 tris bounds [55.91, 12.5, 58.06]; stage 5 2642 tris bounds [55.91, 12.5, 58.06];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   ee691944-9cb7-4dd0-afa6-17ac167a6ef8:
     gersId: ee691944-9cb7-4dd0-afa6-17ac167a6ef8
     nrhpRefs:
     - '85003025'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '85003025'
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003025/candidate.gltf
+    modelPath: models/washington/cowlitz/85003025/candidate.gltf
+    bytes: 234376
+    sha256: 3006a36466403cd1c0fe8a0617473b932ef324348980153c564987fe4029a867
+    web:
+    - ref: '85003025'
+      name: Washington Gas and Electric Building
+      city: Longview
+      county: Cowlitz
+      address: 1346 Fourteenth Ave.
+      lon: -122.9348576
+      lat: 46.1382993
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: ee691944-9cb7-4dd0-afa6-17ac167a6ef8
+      confidence: medium
+      provisional: false
+      bytes: 234376
+      path: models/washington/cowlitz/85003025/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id041
+      - S7 sparse, form photo-led
+      - Match name differs (General Mortgage) medium confidence
+      footprintMismatch: S7 sparse, form photo-led; Match name differs (General Mortgage) medium confidence
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003025.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003025.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003025
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id042
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '85003025'
@@ -1742,23 +3763,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003025.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003025.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003025
+      model:
+        slug: '85003025'
+        name: Washington Gas and Electric Building
+        nrhpRef: '85003025'
+        buildingId: ee691944-9cb7-4dd0-afa6-17ac167a6ef8
+        eaveHeightM: 12.5
+        totalHeightM: 13.2
+        lon: -122.9348576
+        lat: 46.1382993
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003025/candidate.gltf
+        bytes: 234376
+        sha256: 3006a36466403cd1c0fe8a0617473b932ef324348980153c564987fe4029a867
+        triangles: 1589
+        boundsM:
+        - 40.58
+        - 12.95
+        - 26.69
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003025/sculpt.py
+          review: models/washington/cowlitz/85003025/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Poured concrete frame utility/office building, retail entry southern bay; photo north/west: light concrete
+        3-story block, vertical window strips/pilasters, ground storefront/entrance awning, flat parapet cornice.'
+      - 'Photos p.1 viewed: north/west elevations, concrete frame, window grid.'
+      - Overture 2026-12-16.0 footprint 37.2 x 15.7 m, fill 1.00, area 584 m2; anchor footprint vertex-mean.
+      gaps: *id041
+      iterations: 5
+      judgeSelfCheck: *id042
+      footprintMismatch: S7 sparse, form photo-led; Match name differs (General Mortgage) medium confidence
+      anchor:
+        lon: -122.9348576
+        lat: 46.1382993
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id042
+        largestFix: frame pilasters missing; added bay pilasters, window grid unchanged.
+        regressionCheck: Stage 3 1445 tris bounds [40.58, 12.95, 26.69]; stage 5 1589 tris bounds [40.58, 12.95,
+          26.69]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   be7a01c8-edf8-4c38-a0f5-ca4e1edb046b:
     gersId: be7a01c8-edf8-4c38-a0f5-ca4e1edb046b
     nrhpRefs:
     - '85003026'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Cowlitz
     countySlug: cowlitz
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85003026/candidate.gltf
+    modelPath: models/washington/cowlitz/85003026/candidate.gltf
+    bytes: 156945
+    sha256: 8e75a6a485c8654cb9760e40bf6e9852f374c5bc18fcd457f0333763e9c31603
+    web:
+    - ref: '85003026'
+      name: Willard Building
+      city: Longview
+      county: Cowlitz
+      address: 1403 Twelfth Ave.
+      lon: -122.9328756
+      lat: 46.1383634
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: be7a01c8-edf8-4c38-a0f5-ca4e1edb046b
+      confidence: medium
+      provisional: false
+      bytes: 156945
+      path: models/washington/cowlitz/85003026/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Fluted corner column simplified
+      - Panel bank simplified to band
+      footprintMismatch: Fluted corner column simplified; Panel bank simplified to band
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003026.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003026.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003026
+      matchEvidence:
+      - NRHP point 11.9 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id044
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '85003026'
@@ -1804,3 +3922,64 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003026.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003026.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003026
+      model:
+        slug: '85003026'
+        name: Willard Building
+        nrhpRef: '85003026'
+        buildingId: be7a01c8-edf8-4c38-a0f5-ca4e1edb046b
+        eaveHeightM: 9.8
+        totalHeightM: 10.5
+        lon: -122.9328756
+        lat: 46.1383634
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/cowlitz/85003026/candidate.gltf
+        bytes: 156945
+        sha256: 8e75a6a485c8654cb9760e40bf6e9852f374c5bc18fcd457f0333763e9c31603
+        triangles: 1033
+        boundsM:
+        - 40.32
+        - 10.25
+        - 25.34
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/cowlitz/85003026/sculpt.py
+          review: models/washington/cowlitz/85003026/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story corner commercial, planar second wall ordered rhythm three openings per ground bay, 17.5
+        ft ground story, transom beam small projecting wood cornice/panel bank under windows, original shop doors/soffits,
+        fluted corner column, stucco brick parapet; photo dark brick corner, storefronts, upper windows.'
+      - 'Photos p.1 viewed: south/east elevations, corner column, storefront/upper grid.'
+      - Overture 2026-12-16.0 footprint 37.3 x 16.3 m, fill 1.00, area 606 m2; anchor footprint vertex-mean.
+      gaps: *id043
+      iterations: 5
+      judgeSelfCheck: *id044
+      footprintMismatch: Fluted corner column simplified; Panel bank simplified to band
+      anchor:
+        lon: -122.9328756
+        lat: 46.1383634
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id044
+        largestFix: shop transom row missing; added transoms, three-per-bay rhythm unchanged.
+        regressionCheck: Stage 3 793 tris bounds [40.32, 10.25, 25.34]; stage 5 1033 tris bounds [40.32, 10.25,
+          25.34]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.

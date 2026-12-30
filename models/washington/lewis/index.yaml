@@ -5,29 +5,64 @@ countySlug: lewis
 overtureRelease: 2026-12-16.0
 counts:
   entries: 33
-  finished: 0
-  held: 0
-  queued: 16
+  finished: 6
+  held: 10
+  queued: 0
   unmatched: 17
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   60417f48-2f59-4d0d-9b82-29d07e774ef8:
     gersId: 60417f48-2f59-4d0d-9b82-29d07e774ef8
     nrhpRefs:
     - '86003375'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 86003375/candidate.gltf
+    modelPath: models/washington/lewis/86003375/candidate.gltf
+    bytes: 185389
+    sha256: 350bb1e73bed69cea93c533438dc914be585d480a01cf878171c1a628a4dc726
+    web:
+    - ref: '86003375'
+      name: Birge, George E., House
+      city: Centralia
+      county: Lewis
+      address: 715 E St.
+      lon: -122.9567383
+      lat: 46.7235922
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 60417f48-2f59-4d0d-9b82-29d07e774ef8
+      confidence: medium
+      provisional: false
+      bytes: 185389
+      path: models/washington/lewis/86003375/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Fishscale/curvilinear ornament simplified
+      - Rear additions in footprint
+      footprintMismatch: Fishscale/curvilinear ornament simplified; Rear additions in footprint
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003375.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003375.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003375
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '86003375'
@@ -73,6 +108,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003375.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003375.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003375
+      model:
+        slug: '86003375'
+        name: Birge, George E., House
+        nrhpRef: '86003375'
+        buildingId: 60417f48-2f59-4d0d-9b82-29d07e774ef8
+        eaveHeightM: 8.2
+        totalHeightM: 11.5
+        lon: -122.9567383
+        lat: 46.7235922
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/86003375/candidate.gltf
+        bytes: 185389
+        sha256: 350bb1e73bed69cea93c533438dc914be585d480a01cf878171c1a628a4dc726
+        triangles: 1226
+        boundsM:
+        - 15.71
+        - 12.8
+        - 10.48
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/86003375/sculpt.py
+          review: models/washington/lewis/86003375/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Queen Anne 2.5-story wood frame rectangular Tenino sandstone foundation partial basement, clapboard
+        endboards fishscale shingles decorative porch gables/posts curvilinear arches, pedimented entry porch stairs,
+        small turret room trap door balcony, secondary gable bullseye, rear porch additions, spindle balustrade.'
+      - 'Photos p.1 viewed: east facade, turret, porch arches, gables.'
+      - Overture 2026-12-16.0 footprint 14.7 x 8.7 m, fill 0.92, area 118 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Fishscale/curvilinear ornament simplified; Rear additions in footprint
+      anchor:
+        lon: -122.9567383
+        lat: 46.7235922
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id002
+        largestFix: porch spindle rail missing; added rail, Queen Anne rhythm unchanged.
+        regressionCheck: Stage 3 1068 tris bounds [15.71, 12.8, 10.48]; stage 5 1226 tris bounds [15.71, 12.8, 10.48];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-87001335:
     gersId: null
     nrhpRefs:
@@ -135,19 +231,56 @@ models:
     gersId: 44192601-1426-43d3-ac0b-7ac445adfb1b
     nrhpRefs:
     - '77001345'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '77001345'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 77001345/candidate.gltf
+    modelPath: models/washington/lewis/77001345/candidate.gltf
+    bytes: 172853
+    sha256: d77f3c36be28bfa64f22e4821b4fb9a4cd889923bcac0d89e65c54ccf039dd70
+    web:
+    - ref: '77001345'
+      name: Borst, Joseph, House
+      city: Centralia
+      county: Lewis
+      address: 302 Bryden Ave.
+      lon: -122.9834712
+      lat: 46.7197843
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 44192601-1426-43d3-ac0b-7ac445adfb1b
+      confidence: low
+      provisional: true
+      bytes: 172853
+      path: models/washington/lewis/77001345/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Low-confidence match
+      - Kitchen wing in footprint fill 0.81
+      footprintMismatch: Low-confidence match; Kitchen wing in footprint fill 0.81
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001345.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001345.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001345
+      matchEvidence:
+      - NRHP point 18.9 m from footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '77001345'
@@ -194,6 +327,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001345.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001345.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001345
+      model:
+        slug: '77001345'
+        name: Borst, Joseph, House
+        nrhpRef: '77001345'
+        buildingId: 44192601-1426-43d3-ac0b-7ac445adfb1b
+        eaveHeightM: 8.0
+        totalHeightM: 11.2
+        lon: -122.9834712
+        lat: 46.7197843
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/77001345/candidate.gltf
+        bytes: 172853
+        sha256: d77f3c36be28bfa64f22e4821b4fb9a4cd889923bcac0d89e65c54ccf039dd70
+        triangles: 1138
+        boundsM:
+        - 17.62
+        - 12.1
+        - 14.78
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/77001345/sculpt.py
+          review: models/washington/lewis/77001345/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Frame house 2.5-story, 1.5-story kitchen wing rear west, shed porch/deck front substitute verandah,
+        south porch kitchen entrance; photo east/north elevations white clapboard gable house, balcony/porch, regular
+        windows, chimney.'
+      - 'Photos p.1 viewed: east front/north elevations, gable house, porch/balcony.'
+      - Overture 2026-12-16.0 footprint 16.1 x 12.7 m, fill 0.81, area 165 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: Low-confidence match; Kitchen wing in footprint fill 0.81
+      anchor:
+        lon: -122.9834712
+        lat: 46.7197843
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id004
+        largestFix: porch/balcony rail missing; added rail, farmhouse rhythm unchanged.
+        regressionCheck: Stage 3 980 tris bounds [17.62, 12.1, 14.78]; stage 5 1138 tris bounds [17.62, 12.1, 14.78];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-74001967:
     gersId: null
     nrhpRefs:
@@ -256,19 +450,59 @@ models:
     gersId: b6d21810-bce0-4747-951c-19df35f9e1cf
     nrhpRefs:
     - '100012691'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: No digitized nomination sources; inferred school massing ships held pending source review.
+    heldRefs:
+    - '100012691'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100012691/candidate.gltf
+    modelPath: models/washington/lewis/100012691/candidate.gltf
+    bytes: 341835
+    sha256: c063c2a902e5c167edbecd8da9b88a84fcda373928c623c2019ed6d10a66bd6e
+    web:
+    - ref: '100012691'
+      name: Cascade School
+      city: Chehalis
+      county: Lewis
+      address: 101 SW 2nd Street
+      lon: -122.9633308
+      lat: 46.6590295
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: b6d21810-bce0-4747-951c-19df35f9e1cf
+      confidence: high
+      provisional: false
+      bytes: 341835
+      path: models/washington/lewis/100012691/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Text/photos not digitized
+      - Facade/material/roof inferred from footprint only
+      - Campus-scale footprint
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint only; Campus-scale
+        footprint
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012691.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012691.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012691
+      matchEvidence:
+      - NRHP point inside footprint
+      - NRHP polygon overlap 1.00
+      - name similarity 1.00
+      judgeSelfCheck: &id006
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.0
+        mean: 2.6
+      independentReview: false
+      verdict: HELD
+      heldReason: No digitized nomination sources; inferred school massing ships held pending source review.
     metadata:
       nrhp:
         ref: '100012691'
@@ -316,6 +550,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012691.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012691.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012691
+      model:
+        slug: '100012691'
+        name: Cascade School
+        nrhpRef: '100012691'
+        buildingId: b6d21810-bce0-4747-951c-19df35f9e1cf
+        eaveHeightM: 9.5
+        totalHeightM: 10.3
+        lon: -122.9633308
+        lat: 46.6590295
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/100012691/candidate.gltf
+        bytes: 341835
+        sha256: c063c2a902e5c167edbecd8da9b88a84fcda373928c623c2019ed6d10a66bd6e
+        triangles: 2312
+        boundsM:
+        - 88.19
+        - 9.95
+        - 87.51
+        held: true
+        heldReason: No digitized nomination sources; inferred school massing ships held pending source review.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/100012691/sculpt.py
+          review: models/washington/lewis/100012691/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Nomination Text/Photos not digitized; no S7 evidence. High-confidence named school match, footprint
+        3164 m2 fill 0.82, Overture height 5.6 m. Model footprint massing + classroom bay rhythm inferred, explicitly
+        labelled.'
+      - Not digitized; not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 63.3 x 61.3 m, fill 0.82, area 3164 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint only; Campus-scale
+        footprint
+      anchor:
+        lon: -122.9633308
+        lat: 46.6590295
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.0
+          materials: 2.5
+          footprint: 3.0
+          mean: 2.5
+        finalScores: *id006
+        largestFix: entrance steps emphasis added; classroom grid unchanged. Still inferred.
+        regressionCheck: Stage 3 2264 tris bounds [88.19, 9.95, 87.51]; stage 5 2312 tris bounds [88.19, 9.95, 87.51];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-03000164:
     gersId: null
     nrhpRefs:
@@ -378,19 +674,55 @@ models:
     gersId: 67e4b4f8-4d9f-40d2-b2c9-0a4cf9a59ecf
     nrhpRefs:
     - '88000608'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000608/candidate.gltf
+    modelPath: models/washington/lewis/88000608/candidate.gltf
+    bytes: 284563
+    sha256: 8809d1c7b610a03465e717d4c850eb7c7c093df88571526c36db2376e0cde850
+    web:
+    - ref: '88000608'
+      name: Centralia Union Depot
+      city: Centralia
+      county: Lewis
+      address: 210 Railroad St.
+      lon: -122.9533694
+      lat: 46.7174544
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 67e4b4f8-4d9f-40d2-b2c9-0a4cf9a59ecf
+      confidence: medium
+      provisional: false
+      bytes: 284563
+      path: models/washington/lewis/88000608/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Annexes/terminal as one mass
+      - Flared eaves simplified
+      footprintMismatch: Annexes/terminal as one mass; Flared eaves simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000608.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000608.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000608
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '88000608'
@@ -437,23 +769,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000608.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000608.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000608
+      model:
+        slug: '88000608'
+        name: Centralia Union Depot
+        nrhpRef: '88000608'
+        buildingId: 67e4b4f8-4d9f-40d2-b2c9-0a4cf9a59ecf
+        eaveHeightM: 6.5
+        totalHeightM: 9.5
+        lon: -122.9533694
+        lat: 46.7174544
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/88000608/candidate.gltf
+        bytes: 284563
+        sha256: 8809d1c7b610a03465e717d4c850eb7c7c093df88571526c36db2376e0cde850
+        triangles: 1918
+        boundsM:
+        - 57.5
+        - 13.5
+        - 84.13
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/88000608/sculpt.py
+          review: models/washington/lewis/88000608/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Union depot concrete foundation Tenino sandstone base pressed brick, massive hip/gable roof flared
+        overhanging eaves, central two-story cross-gabled pavilion 1.5 stories above perpendicular main roof, one-story
+        side-gable terminal 160x40 ft ticket/waiting/baggage, hip annexes 60x30 ft.'
+      - 'Photos p.1 viewed: looking SW, long depot, central pavilion, hip/gable roofs.'
+      - Overture 2026-12-16.0 footprint 76.5 x 34.6 m, fill 0.89, area 2351 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Annexes/terminal as one mass; Flared eaves simplified
+      anchor:
+        lon: -122.9533694
+        lat: 46.7174544
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id008
+        largestFix: central pavilion windows missing; added tower windows, depot rhythm unchanged.
+        regressionCheck: Stage 3 1846 tris bounds [57.5, 13.5, 84.13]; stage 5 1918 tris bounds [57.5, 13.5, 84.13];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   65e1ea52-6393-4279-913b-8384d988f4b8:
     gersId: 65e1ea52-6393-4279-913b-8384d988f4b8
     nrhpRefs:
     - '97001407'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'District entry: matched building identity unconfirmed; ships held, quality noted.'
+    heldRefs:
+    - '97001407'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 97001407/candidate.gltf
+    modelPath: models/washington/lewis/97001407/candidate.gltf
+    bytes: 114812
+    sha256: c56bae90138147f51deaa5cad27f95538c6720b699cc643cf345e41ff0d74fc0
+    web:
+    - ref: '97001407'
+      name: Chehalis Downtown Historic District
+      city: Chehalis
+      county: Lewis
+      address: Roughly bounded by Park, and Front Sts., Washington and Cascade Aves.
+      lon: -122.9703701
+      lat: 46.6651681
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 65e1ea52-6393-4279-913b-8384d988f4b8
+      confidence: high
+      provisional: true
+      bytes: 114812
+      path: models/washington/lewis/97001407/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - 'District: matched contributing building unidentified'
+      - Other district buildings not modelled
+      footprintMismatch: 'District: matched contributing building unidentified; Other district buildings not modelled'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001407.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001407.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001407
+      matchEvidence:
+      - NRHP point 18.4 m from footprint
+      - NRHP polygon overlap 1.00
+      - name similarity 0.33
+      judgeSelfCheck: &id010
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'District entry: matched building identity unconfirmed; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '97001407'
@@ -501,23 +932,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001407.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001407.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001407
+      model:
+        slug: '97001407'
+        name: Chehalis Downtown Historic District
+        nrhpRef: '97001407'
+        buildingId: 65e1ea52-6393-4279-913b-8384d988f4b8
+        eaveHeightM: 9.5
+        totalHeightM: 10.2
+        lon: -122.9703701
+        lat: 46.6651681
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/97001407/candidate.gltf
+        bytes: 114812
+        sha256: c56bae90138147f51deaa5cad27f95538c6720b699cc643cf345e41ff0d74fc0
+        triangles: 737
+        boundsM:
+        - 29.04
+        - 9.95
+        - 26.94
+        held: true
+        heldReason: 'District entry: matched building identity unconfirmed; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/97001407/sculpt.py
+          review: models/washington/lewis/97001407/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Historic district, not single building: brick/concrete commercial buildings brick/stone veneers cement
+        detailing flat parapets cornices piers, storefronts, some stucco/pressed metal. Matched footprint is one
+        unidentified contributing commercial building 267 m2; model that footprint only, district identity flagged.'
+      - 'Photos p.1 viewed: 583-595 N Market Blvd district building storefront/upper windows facing W; matched building
+        identity not confirmed.'
+      - Overture 2026-12-16.0 footprint 30.9 x 8.7 m, fill 1.00, area 267 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: 'District: matched contributing building unidentified; Other district buildings not modelled'
+      anchor:
+        lon: -122.9703701
+        lat: 46.6651681
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id010
+        largestFix: storefront transom row missing; added transoms, district commercial rhythm unchanged.
+        regressionCheck: Stage 3 557 tris bounds [29.04, 9.95, 26.94]; stage 5 737 tris bounds [29.04, 9.95, 26.94];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   b5529c68-2492-4ea4-8741-d8061e5cf01a:
     gersId: b5529c68-2492-4ea4-8741-d8061e5cf01a
     nrhpRefs:
     - '73001882'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001882/candidate.gltf
+    modelPath: models/washington/lewis/73001882/candidate.gltf
+    bytes: 78573
+    sha256: 9e77185c192cd30decbca478ac095b29d7d133747b3aa8a0cc3d4d2784abd866
+    web:
+    - ref: '73001882'
+      name: Claquato Church
+      city: Claquato
+      county: Lewis
+      address: Off WA 12
+      lon: -123.0216653
+      lat: 46.6425926
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: b5529c68-2492-4ea4-8741-d8061e5cf01a
+      confidence: medium
+      provisional: false
+      bytes: 78573
+      path: models/washington/lewis/73001882/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - S7 sparse, form photo-led
+      footprintMismatch: S7 sparse, form photo-led
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001882.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001882.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001882
+      matchEvidence:
+      - NRHP point 38.0 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id012
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '73001882'
@@ -564,6 +1092,66 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001882.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001882.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001882
+      model:
+        slug: '73001882'
+        name: Claquato Church
+        nrhpRef: '73001882'
+        buildingId: b5529c68-2492-4ea4-8741-d8061e5cf01a
+        eaveHeightM: 4.8
+        totalHeightM: 7.2
+        lon: -123.0216653
+        lat: 46.6425926
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/73001882/candidate.gltf
+        bytes: 78573
+        sha256: 9e77185c192cd30decbca478ac095b29d7d133747b3aa8a0cc3d4d2784abd866
+        triangles: 484
+        boundsM:
+        - 11.34
+        - 10.2
+        - 8.6
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/73001882/sculpt.py
+          review: models/washington/lewis/73001882/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Small wood church; S7 digest sparse. Photo NE view: white clapboard nave gable roof, entry vestibule,
+        square belfry/cupola with arched openings pyramidal cap, tall narrow windows, chimney.'
+      - 'Photos p.1 viewed: looking NE, church nave, belfry, entry.'
+      - Overture 2026-12-16.0 footprint 10.6 x 7.1 m, fill 1.00, area 75 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: S7 sparse, form photo-led
+      anchor:
+        lon: -123.0216653
+        lat: 46.6425926
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id012
+        largestFix: belfry openings missing; added tower windows, nave rhythm unchanged.
+        regressionCheck: Stage 3 456 tris bounds [11.34, 10.2, 8.6]; stage 5 484 tris bounds [11.34, 10.2, 8.6];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-91001781:
     gersId: null
     nrhpRefs:
@@ -800,19 +1388,55 @@ models:
     gersId: cff7cc8d-940f-4308-bd1b-bf484f78019d
     nrhpRefs:
     - 05000922
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence complex footprint; ships held, quality noted.'
+    heldRefs:
+    - 05000922
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 05000922/candidate.gltf
+    modelPath: models/washington/lewis/05000922/candidate.gltf
+    bytes: 269934
+    sha256: f7406d41ecce04df5107da826e76f1e82aa53c730fb281f0b69602fe5ab2a2f0
+    web:
+    - ref: 05000922
+      name: Hubbard Bungalow
+      city: Centralia
+      county: Lewis
+      address: 717 N. Washington Ave.
+      lon: -122.9621566
+      lat: 46.7247336
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: cff7cc8d-940f-4308-bd1b-bf484f78019d
+      confidence: low
+      provisional: true
+      bytes: 269934
+      path: models/washington/lewis/05000922/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Low-confidence complex footprint fill 0.57
+      - Octagonal bay simplified tower
+      footprintMismatch: Low-confidence complex footprint fill 0.57; Octagonal bay simplified tower
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000922.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000922.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000922
+      matchEvidence:
+      - NRHP point 1.9 m from footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence complex footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: 05000922
@@ -860,6 +1484,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000922.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000922.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000922
+      model:
+        slug: 05000922
+        name: Hubbard Bungalow
+        nrhpRef: 05000922
+        buildingId: cff7cc8d-940f-4308-bd1b-bf484f78019d
+        eaveHeightM: 6.2
+        totalHeightM: 9.0
+        lon: -122.9621566
+        lat: 46.7247336
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/05000922/candidate.gltf
+        bytes: 269934
+        sha256: f7406d41ecce04df5107da826e76f1e82aa53c730fb281f0b69602fe5ab2a2f0
+        triangles: 1812
+        boundsM:
+        - 17.81
+        - 10.0
+        - 30.07
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence complex footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/05000922/sculpt.py
+          review: models/washington/lewis/05000922/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Craftsman bungalow side gable roof three gable dormers main, shed dormer rear, second octagonal bay
+        conical roof, wood frame concrete foundation sandstone trim, rusticated stone/brick chimneys, broad eaves
+        braces exposed rafter tails, weatherboard/shingle.'
+      - 'Photos p.1 viewed: street facade through trees, bungalow dormers/porch.'
+      - Overture 2026-12-16.0 footprint 16.8 x 28.6 m, fill 0.57, area 274 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Low-confidence complex footprint fill 0.57; Octagonal bay simplified tower
+      anchor:
+        lon: -122.9621566
+        lat: 46.7247336
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id014
+        largestFix: porch rail missing; added rail, dormer/bay rhythm unchanged.
+        regressionCheck: Stage 3 1654 tris bounds [17.81, 10.0, 30.07]; stage 5 1812 tris bounds [17.81, 10.0, 30.07];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-74001968:
     gersId: null
     nrhpRefs:
@@ -980,19 +1665,56 @@ models:
     gersId: 5f8bec6e-00aa-415b-a3e8-d0fef32ca37d
     nrhpRefs:
     - '14000501'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14000501/candidate.gltf
+    modelPath: models/washington/lewis/14000501/candidate.gltf
+    bytes: 491359
+    sha256: 6d9f47d9580b205232e2037efd826dc0e08fefc08e3295110f8b0c377d8bc5e5
+    web:
+    - ref: '14000501'
+      name: Lewis County Courthouse
+      city: Chehalis
+      county: Lewis
+      address: 351 NW. North St.
+      lon: -122.9693262
+      lat: 46.6617227
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 5f8bec6e-00aa-415b-a3e8-d0fef32ca37d
+      confidence: medium
+      provisional: false
+      bytes: 491359
+      path: models/washington/lewis/14000501/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Photos not digitized
+      - Relief sculpture not fabricated
+      - Mezzanine/atrium interior not modelled
+      footprintMismatch: Photos not digitized; Relief sculpture not fabricated; Mezzanine/atrium interior not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000501.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000501.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000501
+      matchEvidence:
+      - NRHP point 3.2 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id016
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '14000501'
@@ -1039,23 +1761,119 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000501.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000501.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000501
+      model:
+        slug: '14000501'
+        name: Lewis County Courthouse
+        nrhpRef: '14000501'
+        buildingId: 5f8bec6e-00aa-415b-a3e8-d0fef32ca37d
+        eaveHeightM: 17.5
+        totalHeightM: 18.3
+        lon: -122.9693262
+        lat: 46.6617227
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/14000501/candidate.gltf
+        bytes: 491359
+        sha256: 6d9f47d9580b205232e2037efd826dc0e08fefc08e3295110f8b0c377d8bc5e5
+        triangles: 3350
+        boundsM:
+        - 51.0
+        - 17.95
+        - 31.86
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/14000501/sculpt.py
+          review: models/washington/lewis/14000501/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Beaux Arts courthouse concrete foundation/piers basement walls, brick/stone granite bronze/aluminum,
+        multiple street entrances steps, floors/mezzanine, relief sculpture; inferred 4-story civic block from footprint/S7.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 48.3 x 26.7 m, fill 1.00, area 1289 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Photos not digitized; Relief sculpture not fabricated; Mezzanine/atrium interior not modelled
+      anchor:
+        lon: -122.9693262
+        lat: 46.6617227
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id016
+        largestFix: bay pilasters missing; added pilasters, civic grid unchanged. Sculpture not fabricated.
+        regressionCheck: Stage 3 3182 tris bounds [51.0, 17.95, 31.86]; stage 5 3350 tris bounds [51.0, 17.95, 31.86];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   7c3542d3-1184-42e2-bfb4-1a9d99ac9d0d:
     gersId: 7c3542d3-1184-42e2-bfb4-1a9d99ac9d0d
     nrhpRefs:
     - '75001861'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '75001861'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001861/candidate.gltf
+    modelPath: models/washington/lewis/75001861/candidate.gltf
+    bytes: 205908
+    sha256: b45c7c340428156cdb8ce14c4b7e65b68c08943b6799392cc488fe73df442144
+    web:
+    - ref: '75001861'
+      name: McFadden, O. B., House
+      city: Chehalis
+      county: Lewis
+      address: 1639 Chehalis Ave.
+      lon: -122.96637
+      lat: 46.6578965
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 7c3542d3-1184-42e2-bfb4-1a9d99ac9d0d
+      confidence: low
+      provisional: true
+      bytes: 205908
+      path: models/washington/lewis/75001861/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Low-confidence match
+      - Log coursing approximated
+      footprintMismatch: Low-confidence match; Log coursing approximated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001861.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001861.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001861
+      matchEvidence:
+      - NRHP point 1.2 m from footprint
+      judgeSelfCheck: &id018
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.0
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '75001861'
@@ -1102,6 +1920,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001861.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001861.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001861
+      model:
+        slug: '75001861'
+        name: McFadden, O. B., House
+        nrhpRef: '75001861'
+        buildingId: 7c3542d3-1184-42e2-bfb4-1a9d99ac9d0d
+        eaveHeightM: 5.8
+        totalHeightM: 8.8
+        lon: -122.96637
+        lat: 46.6578965
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/75001861/candidate.gltf
+        bytes: 205908
+        sha256: b45c7c340428156cdb8ce14c4b7e65b68c08943b6799392cc488fe73df442144
+        triangles: 1378
+        boundsM:
+        - 34.39
+        - 9.7
+        - 34.62
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/75001861/sculpt.py
+          review: models/washington/lewis/75001861/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Large simple rectangular log cabin gable roof ridge parallel road, remodel shed dormer front, foundation
+        posts, replaced windows/doors, full-width front veranda rear porch; photo NW/SW facades log walls, gable/dormer,
+        veranda.'
+      - 'Photos p.1 viewed: NW/SW back facades east, log house.'
+      - Overture 2026-12-16.0 footprint 31.7 x 15.8 m, fill 0.89, area 446 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Low-confidence match; Log coursing approximated
+      anchor:
+        lon: -122.96637
+        lat: 46.6578965
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.0
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id018
+        largestFix: veranda rail missing; added rail, log rhythm unchanged.
+        regressionCheck: Stage 3 1220 tris bounds [34.39, 9.7, 34.62]; stage 5 1378 tris bounds [34.39, 9.7, 34.62];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-75001862:
     gersId: null
     nrhpRefs:
@@ -1164,19 +2043,58 @@ models:
     gersId: 052efa42-b11c-4e3d-921b-7989dc398a89
     nrhpRefs:
     - '86000815'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '86000815'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 86000815/candidate.gltf
+    modelPath: models/washington/lewis/86000815/candidate.gltf
+    bytes: 116164
+    sha256: 403228c1a27d63de4804952bcf4413f2b08421cbb594d61a67eda411b687bd01
+    web:
+    - ref: '86000815'
+      name: North Fork Guard Station No. 1142
+      city: Randle
+      county: Lewis
+      address: Randle Ranger Station, Gifford Pinchot National Forest
+      lon: -121.7865887
+      lat: 46.4534867
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 052efa42-b11c-4e3d-921b-7989dc398a89
+      confidence: medium
+      provisional: false
+      bytes: 116164
+      path: models/washington/lewis/86000815/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Complex buildings as one footprint
+      - Garage/station identity merged
+      footprintMismatch: Complex buildings as one footprint; Garage/station identity merged
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000815.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000815.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000815
+      matchEvidence:
+      - NRHP point 10.1 m from footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id020
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '86000815'
@@ -1222,6 +2140,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000815.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000815.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000815
+      model:
+        slug: '86000815'
+        name: North Fork Guard Station No. 1142
+        nrhpRef: '86000815'
+        buildingId: 052efa42-b11c-4e3d-921b-7989dc398a89
+        eaveHeightM: 4.2
+        totalHeightM: 6.8
+        lon: -121.7865887
+        lat: 46.4534867
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/86000815/candidate.gltf
+        bytes: 116164
+        sha256: 403228c1a27d63de4804952bcf4413f2b08421cbb594d61a67eda411b687bd01
+        triangles: 746
+        boundsM:
+        - 19.27
+        - 7.7
+        - 19.24
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/86000815/sculpt.py
+          review: models/washington/lewis/86000815/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Guard station complex; garage 16x18 ft rectangular wood frame two-bay concrete foundation wood-shingle
+        medium gable, vertical board doors hinged south gable; photo main facade/east gable rustic station cabin/garage,
+        gable roofs, chimney, board siding.'
+      - 'Photos p.1 viewed: north main facade/east gable, guard station buildings.'
+      - Overture 2026-12-16.0 footprint 13.1 x 12.9 m, fill 0.97, area 164 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: Complex buildings as one footprint; Garage/station identity merged
+      anchor:
+        lon: -121.7865887
+        lat: 46.4534867
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id020
+        largestFix: porch rail missing; added rail, rustic rhythm unchanged.
+        regressionCheck: Stage 3 588 tris bounds [19.27, 7.7, 19.24]; stage 5 746 tris bounds [19.27, 7.7, 19.24];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-91000203:
     gersId: null
     nrhpRefs:
@@ -1342,19 +2322,55 @@ models:
     gersId: 2378ff52-8280-43be-80c2-436212a5343b
     nrhpRefs:
     - '76001897'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001897/candidate.gltf
+    modelPath: models/washington/lewis/76001897/candidate.gltf
+    bytes: 216895
+    sha256: dd85be7d086638e401807e432ca6f7761a4633cf60608d43c97311fa9c281bea
+    web:
+    - ref: '76001897'
+      name: Olsen, Ben, House
+      city: Vader
+      county: Lewis
+      address: S end of D St.
+      lon: -122.9558931
+      lat: 46.3965943
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 2378ff52-8280-43be-80c2-436212a5343b
+      confidence: medium
+      provisional: false
+      bytes: 216895
+      path: models/washington/lewis/76001897/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Three gable wings simplified
+      - Polygonal bay simplified tower
+      footprintMismatch: Three gable wings simplified; Polygonal bay simplified tower
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001897.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001897.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001897
+      matchEvidence:
+      - NRHP point 11.4 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id022
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '76001897'
@@ -1401,23 +2417,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001897.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001897.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001897
+      model:
+        slug: '76001897'
+        name: Olsen, Ben, House
+        nrhpRef: '76001897'
+        buildingId: 2378ff52-8280-43be-80c2-436212a5343b
+        eaveHeightM: 8.5
+        totalHeightM: 12.0
+        lon: -122.9558931
+        lat: 46.3965943
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/76001897/candidate.gltf
+        bytes: 216895
+        sha256: dd85be7d086638e401807e432ca6f7761a4633cf60608d43c97311fa9c281bea
+        triangles: 1444
+        boundsM:
+        - 16.71
+        - 14.5
+        - 11.86
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/76001897/sculpt.py
+          review: models/washington/lewis/76001897/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Queen Anne irregular balanced asymmetrical three gable wings, one-story polygonal bay corner turret
+        pyramidal spire finial octagonal, shiplap corner boards shingle belt second floor, long veranda/balcony
+        three sides; photo west front turret, gables, bay, porch.'
+      - 'Photos p.1 viewed: west front elevation, turret/gables.'
+      - Overture 2026-12-16.0 footprint 15.6 x 10.7 m, fill 0.81, area 135 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Three gable wings simplified; Polygonal bay simplified tower
+      anchor:
+        lon: -122.9558931
+        lat: 46.3965943
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id022
+        largestFix: veranda rail missing; added rail, turret/gable rhythm unchanged.
+        regressionCheck: Stage 3 1286 tris bounds [16.71, 14.5, 11.86]; stage 5 1444 tris bounds [16.71, 14.5, 11.86];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   7b3ff8da-96fd-4ef9-a862-6fb4614f1e8c:
     gersId: 7b3ff8da-96fd-4ef9-a862-6fb4614f1e8c
     nrhpRefs:
     - '80004006'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: merged block footprint far larger than saloon; ships held, quality noted.'
+    heldRefs:
+    - '80004006'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 80004006/candidate.gltf
+    modelPath: models/washington/lewis/80004006/candidate.gltf
+    bytes: 187658
+    sha256: 3c79fa43045aafc670983123b592613061df0ab8e953a3257e62a11587e88f74
+    web:
+    - ref: '80004006'
+      name: Olympic Club Saloon
+      city: Centralia
+      county: Lewis
+      address: 112 N. Tower St.
+      lon: -122.9536954
+      lat: 46.7166019
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 7b3ff8da-96fd-4ef9-a862-6fb4614f1e8c
+      confidence: high
+      provisional: false
+      bytes: 187658
+      path: models/washington/lewis/80004006/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Footprint 2004 m2 merged downtown block vs 30x90 ft saloon
+      - Neon/pediment lettering not fabricated
+      footprintMismatch: Footprint 2004 m2 merged downtown block vs 30x90 ft saloon; Neon/pediment lettering not
+        fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004006.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004006.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004006
+      matchEvidence:
+      - NRHP point 47.5 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id024
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: merged block footprint far larger than saloon; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '80004006'
@@ -1465,6 +2581,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004006.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004006.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004006
+      model:
+        slug: '80004006'
+        name: Olympic Club Saloon
+        nrhpRef: '80004006'
+        buildingId: 7b3ff8da-96fd-4ef9-a862-6fb4614f1e8c
+        eaveHeightM: 6.5
+        totalHeightM: 7.8
+        lon: -122.9536954
+        lat: 46.7166019
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/80004006/candidate.gltf
+        bytes: 187658
+        sha256: 3c79fa43045aafc670983123b592613061df0ab8e953a3257e62a11587e88f74
+        triangles: 1248
+        boundsM:
+        - 55.59
+        - 7.6
+        - 78.84
+        held: true
+        heldReason: 'Footprint fit 2.0: merged block footprint far larger than saloon; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/80004006/sculpt.py
+          review: models/washington/lewis/80004006/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Olympic Club saloon single-story dark clinker brick 30 ft wide 90 ft deep L rear room, decorative brick
+        parapet stucco pediment fan ornament scrollwork, neon sign perpendicular, awning/marquee fenestration; footprint
+        huge merged block.'
+      - 'Photos p.1 viewed: west facade east, parapet pediment, storefront/awning, sign.'
+      - Overture 2026-12-16.0 footprint 72.2 x 34.4 m, fill 0.81, area 2004 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: Footprint 2004 m2 merged downtown block vs 30x90 ft saloon; Neon/pediment lettering not
+        fabricated
+      anchor:
+        lon: -122.9536954
+        lat: 46.7166019
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.1
+        finalScores: *id024
+        largestFix: parapet sign band weak; added band (lettering not fabricated), storefront rhythm unchanged.
+        regressionCheck: Stage 3 1246 tris bounds [55.59, 7.6, 78.84]; stage 5 1248 tris bounds [55.59, 7.6, 78.84];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-86001067:
     gersId: null
     nrhpRefs:
@@ -1701,19 +2879,58 @@ models:
     gersId: 9293d417-be05-41fa-8a8d-42935e6d772b
     nrhpRefs:
     - '91001497'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '91001497'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91001497/candidate.gltf
+    modelPath: models/washington/lewis/91001497/candidate.gltf
+    bytes: 439760
+    sha256: bc3194f94c3cecec320cc81d152ee29f407c302783b9489d27db7a9983609b41
+    web:
+    - ref: '91001497'
+      name: St. Helens Hotel
+      city: Chehalis
+      county: Lewis
+      address: 440 N. Market Blvd.
+      lon: -122.968417
+      lat: 46.6647779
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 9293d417-be05-41fa-8a8d-42935e6d772b
+      confidence: medium
+      provisional: false
+      bytes: 439760
+      path: models/washington/lewis/91001497/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Complex footprint fill 0.68 two units
+      - Sign lettering not fabricated
+      footprintMismatch: Complex footprint fill 0.68 two units; Sign lettering not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001497.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001497.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001497
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id026
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '91001497'
@@ -1759,6 +2976,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001497.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001497.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001497
+      model:
+        slug: '91001497'
+        name: St. Helens Hotel
+        nrhpRef: '91001497'
+        buildingId: 9293d417-be05-41fa-8a8d-42935e6d772b
+        eaveHeightM: 17.5
+        totalHeightM: 18.3
+        lon: -122.968417
+        lat: 46.6647779
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/91001497/candidate.gltf
+        bytes: 439760
+        sha256: bc3194f94c3cecec320cc81d152ee29f407c302783b9489d27db7a9983609b41
+        triangles: 2994
+        boundsM:
+        - 46.42
+        - 17.95
+        - 64.2
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/91001497/sculpt.py
+          review: models/washington/lewis/91001497/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Classical Revival hotel cured concrete brick tar roof, second matching unit 1918 four-story brick facade
+        half block Market Blvd, annex rectangular windows transom lights; photo front facade NE long 5-story hotel,
+        regular windows, corner sign, storefront base.'
+      - 'Photos p.1 viewed: front facade NE, long hotel block.'
+      - Overture 2026-12-16.0 footprint 56.5 x 35.7 m, fill 0.68, area 1374 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Complex footprint fill 0.68 two units; Sign lettering not fabricated
+      anchor:
+        lon: -122.968417
+        lat: 46.6647779
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id026
+        largestFix: bay pilasters missing; added pilasters, hotel grid unchanged.
+        regressionCheck: Stage 3 2802 tris bounds [46.42, 17.95, 64.2]; stage 5 2994 tris bounds [46.42, 17.95,
+          64.2]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-91001782:
     gersId: null
     nrhpRefs:
@@ -1821,19 +3100,56 @@ models:
     gersId: 5ac97082-596a-461c-807d-a02911ec802a
     nrhpRefs:
     - '91000189'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Sparse sources + low-confidence match; inferred cabin ships held.
+    heldRefs:
+    - '91000189'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000189/candidate.gltf
+    modelPath: models/washington/lewis/91000189/candidate.gltf
+    bytes: 92007
+    sha256: 4d5847497d735e92023c19abd7538b13d14436874078df0bf5bae2d9901ac120
+    web:
+    - ref: '91000189'
+      name: Three Lakes Patrol Cabin
+      city: Ohanapecosh
+      county: Lewis
+      address: Mt. Rainier National Park
+      lon: -121.473495
+      lat: 46.7632042
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 5ac97082-596a-461c-807d-a02911ec802a
+      confidence: low
+      provisional: true
+      bytes: 92007
+      path: models/washington/lewis/91000189/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Text sparse/photos not digitized
+      - Low-confidence match
+      - Facade/material inferred
+      footprintMismatch: Text sparse/photos not digitized; Low-confidence match; Facade/material inferred
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000189.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000189.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000189
+      matchEvidence:
+      - name similarity 1.00
+      judgeSelfCheck: &id028
+        massing: 2.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.5
+        mean: 2.8
+      independentReview: false
+      verdict: HELD
+      heldReason: Sparse sources + low-confidence match; inferred cabin ships held.
     metadata:
       nrhp:
         ref: '91000189'
@@ -1879,23 +3195,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000189.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000189.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000189
+      model:
+        slug: '91000189'
+        name: Three Lakes Patrol Cabin
+        nrhpRef: '91000189'
+        buildingId: 5ac97082-596a-461c-807d-a02911ec802a
+        eaveHeightM: 3.4
+        totalHeightM: 5.4
+        lon: -121.473495
+        lat: 46.7632042
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/91000189/candidate.gltf
+        bytes: 92007
+        sha256: 4d5847497d735e92023c19abd7538b13d14436874078df0bf5bae2d9901ac120
+        triangles: 586
+        boundsM:
+        - 9.43
+        - 6.3
+        - 8.7
+        held: true
+        heldReason: Sparse sources + low-confidence match; inferred cabin ships held.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/91000189/sculpt.py
+          review: models/washington/lewis/91000189/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Patrol cabin; Text extract almost empty, Photos not digitized. Low-confidence named match footprint
+        63 m2. Rustic cabin massing inferred from name/footprint only, explicitly labelled.'
+      - Photos PDF not digitized placeholder; not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 8.7 x 7.2 m, fill 1.00, area 63 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Text sparse/photos not digitized; Low-confidence match; Facade/material inferred
+      anchor:
+        lon: -121.473495
+        lat: 46.7632042
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.0
+          features: 2.5
+          materials: 3.0
+          footprint: 2.5
+          mean: 2.7
+        finalScores: *id028
+        largestFix: porch rail missing; added rail, cabin rhythm unchanged. Still inferred.
+        regressionCheck: Stage 3 428 tris bounds [9.43, 6.3, 8.7]; stage 5 586 tris bounds [9.43, 6.3, 8.7]; opening
+          rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   de4f58eb-0caa-491b-891a-2890ab64c3d4:
     gersId: de4f58eb-0caa-491b-891a-2890ab64c3d4
     nrhpRefs:
     - '91000640'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '91000640'
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000640/candidate.gltf
+    modelPath: models/washington/lewis/91000640/candidate.gltf
+    bytes: 147662
+    sha256: a821b8de0d24d37f313e07ee6e49d306abd670f982a05d4ee67a3f23fb12fbbe
+    web:
+    - ref: '91000640'
+      name: US Post Office--Centralia Main
+      city: Centralia
+      county: Lewis
+      address: 214 W. Locust
+      lon: -122.9569387
+      lat: 46.7154379
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: de4f58eb-0caa-491b-891a-2890ab64c3d4
+      confidence: low
+      provisional: true
+      bytes: 147662
+      path: models/washington/lewis/91000640/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Low-confidence match
+      - Mailing platform simplified
+      - Mural interior not modelled
+      footprintMismatch: Low-confidence match; Mailing platform simplified; Mural interior not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000640.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000640.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000640
+      matchEvidence:
+      - NRHP point 0.9 m from footprint
+      judgeSelfCheck: &id030
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '91000640'
@@ -1942,23 +3355,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000640.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000640.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000640
+      model:
+        slug: '91000640'
+        name: US Post Office--Centralia Main
+        nrhpRef: '91000640'
+        buildingId: de4f58eb-0caa-491b-891a-2890ab64c3d4
+        eaveHeightM: 7.2
+        totalHeightM: 7.9
+        lon: -122.9569387
+        lat: 46.7154379
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/91000640/candidate.gltf
+        bytes: 147662
+        sha256: a821b8de0d24d37f313e07ee6e49d306abd670f982a05d4ee67a3f23fb12fbbe
+        triangles: 968
+        boundsM:
+        - 28.51
+        - 7.65
+        - 35.78
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/91000640/sculpt.py
+          review: models/washington/lewis/91000640/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Single-story red brick post office raised basement, sandstone surrounds/panels/lintels/belt courses,
+        plain brick parapet sandstone coping flat tar roof, five-bay south facade centred entry, Tenino sandstone
+        basement, side/rear bays mailing platform.'
+      - 'Photos p.1 viewed: brick block, tall windows, parapet, entry.'
+      - Overture 2026-12-16.0 footprint 29.2 x 27.7 m, fill 0.78, area 631 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Low-confidence match; Mailing platform simplified; Mural interior not modelled
+      anchor:
+        lon: -122.9569387
+        lat: 46.7154379
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id030
+        largestFix: bay pilasters missing; added pilasters, five-bay rhythm redistributed unchanged.
+        regressionCheck: Stage 3 872 tris bounds [28.51, 7.65, 35.78]; stage 5 968 tris bounds [28.51, 7.65, 35.78];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4ef26f33-1f43-4bc4-b0b2-bf8c362d65f0:
     gersId: 4ef26f33-1f43-4bc4-b0b2-bf8c362d65f0
     nrhpRefs:
     - '91000641'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Lewis
     countySlug: lewis
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000641/candidate.gltf
+    modelPath: models/washington/lewis/91000641/candidate.gltf
+    bytes: 168091
+    sha256: 2bbfe9b1a3c4bb7f133fe9e407b26e58123028d579f1534fc42a096d6398c6d4
+    web:
+    - ref: '91000641'
+      name: US Post Office--Chehalis Main
+      city: Chehalis
+      county: Lewis
+      address: 1031 NW. Cascade
+      lon: -122.9675796
+      lat: 46.6629699
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4ef26f33-1f43-4bc4-b0b2-bf8c362d65f0
+      confidence: medium
+      provisional: false
+      bytes: 168091
+      path: models/washington/lewis/91000641/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Second story dormers simplified
+      - Rear platform simplified canopy
+      footprintMismatch: Second story dormers simplified; Rear platform simplified canopy
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000641.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000641.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000641
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id032
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000641'
@@ -2005,3 +3515,64 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000641.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000641.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000641
+      model:
+        slug: '91000641'
+        name: US Post Office--Chehalis Main
+        nrhpRef: '91000641'
+        buildingId: 4ef26f33-1f43-4bc4-b0b2-bf8c362d65f0
+        eaveHeightM: 8.5
+        totalHeightM: 11.5
+        lon: -122.9675796
+        lat: 46.6629699
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/lewis/91000641/candidate.gltf
+        bytes: 168091
+        sha256: 2bbfe9b1a3c4bb7f133fe9e407b26e58123028d579f1534fc42a096d6398c6d4
+        triangles: 1110
+        boundsM:
+        - 35.65
+        - 11.5
+        - 22.62
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/lewis/91000641/sculpt.py
+          review: models/washington/lewis/91000641/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Georgian Revival two-story red brick post office raised basement, low brick parapet cornice, three
+        triangular pedimented dormers copper hip roof, symmetrical east facade two window bays each side centred
+        entry, terra cotta, rear flat roof marquee platform.'
+      - 'Photos p.1 viewed: brick facade arched windows, hip roof, cornice.'
+      - Overture 2026-12-16.0 footprint 33.7 x 18.0 m, fill 1.00, area 605 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Second story dormers simplified; Rear platform simplified canopy
+      anchor:
+        lon: -122.9675796
+        lat: 46.6629699
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id032
+        largestFix: bay pilasters missing; added pilasters, symmetrical rhythm unchanged.
+        regressionCheck: Stage 3 1014 tris bounds [35.65, 11.5, 22.62]; stage 5 1110 tris bounds [35.65, 11.5, 22.62];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.

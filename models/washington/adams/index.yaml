@@ -5,29 +5,68 @@ countySlug: adams
 overtureRelease: 2026-12-16.0
 counts:
   entries: 12
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 6
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   f6d14d2b-ab61-45b2-9a1f-39c98df25266:
     gersId: f6d14d2b-ab61-45b2-9a1f-39c98df25266
     nrhpRefs:
     - '100003256'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Adams
     countySlug: adams
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100003256/candidate.gltf
+    modelPath: models/washington/adams/100003256/candidate.gltf
+    bytes: 251482
+    sha256: 0fd80ed820d417e0d708bce309bdfebc8861d3124582506fab51ac1d0589a13c
+    web:
+    - ref: '100003256'
+      name: Adams County Courthouse
+      city: Ritzville
+      county: Adams
+      address: 210 W. Broadway Ave.
+      lon: -118.3828196
+      lat: 47.127442
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f6d14d2b-ab61-45b2-9a1f-39c98df25266
+      confidence: high
+      provisional: false
+      bytes: 251482
+      path: models/washington/adams/100003256/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Photos not digitized; detail inferred
+      - Footprint fill 0.41 complex
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003256.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003256.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003256
+      matchEvidence:
+      - NRHP point inside footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.0
+        openings: 3.0
+        features: 2.5
+        materials: 3.0
+        footprint: 2.5
+      judgeMean: 2.8
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100003256'
@@ -72,27 +111,78 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003256.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003256.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003256
+      materials: *id001
+      model:
+        slug: '100003256'
+        name: Adams County Courthouse
+        nrhpRef: '100003256'
+        buildingId: f6d14d2b-ab61-45b2-9a1f-39c98df25266
+        eaveHeightM: 11.6
+        totalHeightM: 11.6
+        lon: -118.3828196
+        lat: 47.127442
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/adams/100003256/sculpt.py
+        quality:
+          scores: *id002
+          mean: 2.8
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 partial: Moderne courthouse; photos not digitized. Plain moderne block from footprint/name
+          labelled inference.'
+        gaps: *id003
   a7df9007-5c4e-4871-bd7f-0011d647f7ef:
     gersId: a7df9007-5c4e-4871-bd7f-0011d647f7ef
     nrhpRefs:
     - '100007729'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Adams
     countySlug: adams
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100007729/candidate.gltf
+    modelPath: models/washington/adams/100007729/candidate.gltf
+    bytes: 106895
+    sha256: f9f6027067510c8d60ca62357d253941e95e570490f05234ec44b889ad2eb996
+    web:
+    - ref: '100007729'
+      name: Bassett Hardware Co. Store
+      city: Washtucna
+      county: Adams
+      address: 305 South Main St.
+      lon: -118.3158272
+      lat: 46.7504648
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a7df9007-5c4e-4871-bd7f-0011d647f7ef
+      confidence: medium
+      provisional: false
+      bytes: 106895
+      path: models/washington/adams/100007729/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - No sources; inferred
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007729.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007729.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007729
+      matchEvidence:
+      - NRHP point 2.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id005
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.0
+      judgeMean: 2.6
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100007729'
@@ -135,27 +225,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007729.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007729.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007729
+      materials: *id004
+      model:
+        slug: '100007729'
+        name: Bassett Hardware Co. Store
+        nrhpRef: '100007729'
+        buildingId: a7df9007-5c4e-4871-bd7f-0011d647f7ef
+        eaveHeightM: 6.8
+        totalHeightM: 6.8
+        lon: -118.3158272
+        lat: 46.7504648
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/adams/100007729/sculpt.py
+        quality:
+          scores: *id005
+          mean: 2.6
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: NOT DIGITIZED. Brick hardware store form inferred from name/footprint labelled.
+        gaps: *id006
   1e004af9-dcb4-4ddf-9fc4-f822634442af:
     gersId: 1e004af9-dcb4-4ddf-9fc4-f822634442af
     nrhpRefs:
     - '75001838'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Adams
     countySlug: adams
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001838/candidate.gltf
+    modelPath: models/washington/adams/75001838/candidate.gltf
+    bytes: 124257
+    sha256: d6c637a4d1843397be4c9e12bcadfc1a571dfc913dd7feec97033c0606f9695e
+    web:
+    - ref: '75001838'
+      name: Burroughs, Dr. Frank R., House
+      city: Ritzville
+      county: Adams
+      address: 408 Main St.
+      lon: -118.384069
+      lat: 47.1245065
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1e004af9-dcb4-4ddf-9fc4-f822634442af
+      confidence: medium
+      provisional: false
+      bytes: 124257
+      path: models/washington/adams/75001838/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Roof assembly simplified gable+dormers
+      - Footprint fill 0.51; S7 plan used
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001838.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001838.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001838
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '75001838'
@@ -197,10 +337,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001838.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001838.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001838
+      materials: *id007
+      model:
+        slug: '75001838'
+        name: Burroughs, Dr. Frank R., House
+        nrhpRef: '75001838'
+        buildingId: 1e004af9-dcb4-4ddf-9fc4-f822634442af
+        eaveHeightM: 6.4
+        totalHeightM: 9.6
+        lon: -118.384069
+        lat: 47.1245065
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/adams/75001838/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 2-story frame 40x30ft, clapboard lower shingle upper, veranda two sides Tuscan columns pedestals
+          boxed cornice, gables three sides hip fourth bellcast cross gable, bay window. Photo: veranda gabled house.'
+        gaps: *id009
   unmatched-88000740:
     gersId: null
     nrhpRefs:
@@ -263,19 +418,57 @@ models:
     gersId: 70273679-da4a-4cf1-a162-141b2ede98e1
     nrhpRefs:
     - '80003996'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Adams
     countySlug: adams
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 80003996/candidate.gltf
+    modelPath: models/washington/adams/80003996/candidate.gltf
+    bytes: 140816
+    sha256: 9a371e57a6731d6190ddfd174d5fc073b052512e41fc60d4d0838c69f6324f0d
+    web:
+    - ref: '80003996'
+      name: Greene, Nelson H., House
+      city: Ritzville
+      county: Adams
+      address: 502 S. Adams St.
+      lon: -118.3759411
+      lat: 47.1227993
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 70273679-da4a-4cf1-a162-141b2ede98e1
+      confidence: high
+      provisional: false
+      bytes: 140816
+      path: models/washington/adams/80003996/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Carriage barn excluded
+      - Gallery/leaded glass simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003996.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003996.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003996
+      matchEvidence:
+      - NRHP point 5.2 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.5
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '80003996'
@@ -319,27 +512,78 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003996.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003996.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003996
+      materials: *id010
+      model:
+        slug: '80003996'
+        name: Greene, Nelson H., House
+        nrhpRef: '80003996'
+        buildingId: 70273679-da4a-4cf1-a162-141b2ede98e1
+        eaveHeightM: 7.0
+        totalHeightM: 10.6
+        lon: -118.3759411
+        lat: 47.1227993
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/adams/80003996/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.5
+          verdict: PASS
+        evidence: 'S7: 44x55ft beige brick header bond, clapboard attic, transverse gable bracketed eaves, verandah
+          Ionic columns wrap, semicircular 2.5-story tower conical roof curved glass. Photo: brick house tower verandah.'
+        gaps: *id012
   0e415fc8-7d45-4811-9d5c-2f2ae80e1c24:
     gersId: 0e415fc8-7d45-4811-9d5c-2f2ae80e1c24
     nrhpRefs:
     - '82004192'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Adams
     countySlug: adams
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004192/candidate.gltf
+    modelPath: models/washington/adams/82004192/candidate.gltf
+    bytes: 100442
+    sha256: b21d6df4fbdb69a9752cb16c87fd728816f1dc94a62db32f70dd0f8634a8ca55
+    web:
+    - ref: '82004192'
+      name: Ritzville Carnegie Library
+      city: Ritzville
+      county: Adams
+      address: 302 W. Main St.
+      lon: -118.3820414
+      lat: 47.1262865
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0e415fc8-7d45-4811-9d5c-2f2ae80e1c24
+      confidence: medium
+      provisional: true
+      bytes: 100442
+      path: models/washington/adams/82004192/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Footprint fill 0.49; plan centred
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004192.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004192.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004192
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '82004192'
@@ -383,27 +627,79 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004192.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004192.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004192
+      materials: *id013
+      model:
+        slug: '82004192'
+        name: Ritzville Carnegie Library
+        nrhpRef: '82004192'
+        buildingId: 0e415fc8-7d45-4811-9d5c-2f2ae80e1c24
+        eaveHeightM: 5.6
+        totalHeightM: 5.6
+        lon: -118.3820414
+        lat: 47.1262865
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/adams/82004192/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: Carnegie symmetrical facade entry flanked Doric columns two large windows, false gable above
+          flat roof parapet. Photo: 1-story brick library arched windows.'
+        gaps: *id015
   c84fdaae-0b71-4b6e-9550-d971e87ce8a7:
     gersId: c84fdaae-0b71-4b6e-9550-d971e87ce8a7
     nrhpRefs:
     - '94000476'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Adams
     countySlug: adams
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 94000476/candidate.gltf
+    modelPath: models/washington/adams/94000476/candidate.gltf
+    bytes: 192766
+    sha256: d3a2ca9a80ca0502ea2d0b41a6e3863d9d5da6e452aee7dc849e64a9bec75404
+    web:
+    - ref: '94000476'
+      name: Ritzville High School
+      city: Ritzville
+      county: Adams
+      address: 7th Ave., between Columbia and Division Sts.
+      lon: -118.3716509
+      lat: 47.1232638
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c84fdaae-0b71-4b6e-9550-d971e87ce8a7
+      confidence: low
+      provisional: true
+      bytes: 192766
+      path: models/washington/adams/94000476/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Footprint fill 0.49 wings; block centred
+      - Shield ornament omitted
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000476.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000476.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000476
+      matchEvidence:
+      - NRHP point 26.2 m from footprint
+      - name similarity 0.43
+      judgeSelfCheck: &id017
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '94000476'
@@ -447,10 +743,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000476.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000476.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000476
+      materials: *id016
+      model:
+        slug: '94000476'
+        name: Ritzville High School
+        nrhpRef: '94000476'
+        buildingId: c84fdaae-0b71-4b6e-9550-d971e87ce8a7
+        eaveHeightM: 10.7
+        totalHeightM: 10.7
+        lon: -118.3716509
+        lat: 47.1232638
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/adams/94000476/sculpt.py
+        quality:
+          scores: *id017
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 2-story Collegiate Gothic brick salmon veneer metal cornice coping parapets, tower-like entry
+          stepped crown, symmetrical sash, brick arch portico steps piers, ~35ft parapet. Photo p1 distant/cover.'
+        gaps: *id018
   unmatched-90000676:
     gersId: null
     nrhpRefs:

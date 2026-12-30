@@ -5,29 +5,65 @@ countySlug: grant
 overtureRelease: 2026-12-16.0
 counts:
   entries: 8
-  finished: 0
+  finished: 5
   held: 0
-  queued: 5
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 5
 models:
   1822c129-d5bb-4401-b189-e3ddfdb4a7bf:
     gersId: 1822c129-d5bb-4401-b189-e3ddfdb4a7bf
     nrhpRefs:
     - '97001082'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 97001082/candidate.gltf
+    modelPath: models/washington/grant/97001082/candidate.gltf
+    bytes: 203669
+    sha256: bb5b67ed0597748f2bc50f343c079077923c45a222bb8fdb627b6d1400e495a9
+    web:
+    - ref: '97001082'
+      name: Bell Hotel
+      city: Ephrata
+      county: Grant
+      address: 210 W. Division St.
+      lon: -119.5521776
+      lat: 47.3205667
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1822c129-d5bb-4401-b189-e3ddfdb4a7bf
+      confidence: medium
+      provisional: false
+      bytes: 203669
+      path: models/washington/grant/97001082/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - U courtyard simplified solid; footprint fill 0.51
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001082.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001082.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001082
+      matchEvidence:
+      - NRHP point 0.3 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.0
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.2
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '97001082'
@@ -69,10 +105,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001082.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001082.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001082
+      materials: *id001
+      model:
+        slug: '97001082'
+        name: Bell Hotel
+        nrhpRef: '97001082'
+        buildingId: 1822c129-d5bb-4401-b189-e3ddfdb4a7bf
+        eaveHeightM: 10.2
+        totalHeightM: 12.4
+        lon: -119.5521776
+        lat: 47.3205667
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/grant/97001082/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.2
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 3-story U-plan brick hotel low hip shingle roof, wings courtyard arcade entry, 1947 1-story
+          stucco commercial additions parapet. Photo: two hip wings additions street.'
+        gaps: *id003
   unmatched-82004214:
     gersId: null
     nrhpRefs:
@@ -135,19 +186,55 @@ models:
     gersId: b1e52263-e0e7-4aad-9cb0-0116d3b70ac7
     nrhpRefs:
     - '100004099'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100004099/candidate.gltf
+    modelPath: models/washington/grant/100004099/candidate.gltf
+    bytes: 287872
+    sha256: 6a7b745047e8463e4023b011bfb9913e4724922f77a73606d5844a006168309b
+    web:
+    - ref: '100004099'
+      name: Columbia Basin Project Irrigation Division Headquarters Office
+      city: Ephrata
+      county: Grant
+      address: 32 C St. NW
+      lon: -119.5523719
+      lat: 47.3213097
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b1e52263-e0e7-4aad-9cb0-0116d3b70ac7
+      confidence: medium
+      provisional: false
+      bytes: 287872
+      path: models/washington/grant/100004099/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Text-only
+      - Footprint complex fill 0.46; block centred
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004099.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004099.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004099
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.2
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100004099'
@@ -189,27 +276,79 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004099.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004099.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004099
+      materials: *id004
+      model:
+        slug: '100004099'
+        name: Columbia Basin Project Irrigation Division Headquarters Office
+        nrhpRef: '100004099'
+        buildingId: b1e52263-e0e7-4aad-9cb0-0116d3b70ac7
+        eaveHeightM: 11.4
+        totalHeightM: 11.4
+        lon: -119.5523719
+        lat: 47.3213097
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/grant/100004099/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.2
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 text-only: Modern Stripped Classical brick/concrete, raised concrete foundation, racked brick
+          veneer horizontal bands Flemish/common, projecting header wraps. Photos not digitized.'
+        gaps: *id006
   9577d1c9-175b-4ef0-8149-a68b1a67227d:
     gersId: 9577d1c9-175b-4ef0-8149-a68b1a67227d
     nrhpRefs:
     - '75001850'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001850/candidate.gltf
+    modelPath: models/washington/grant/75001850/candidate.gltf
+    bytes: 206985
+    sha256: 87ab3188df3b622e178f57ed394e321da2e41d631e0048280494da3d345bfc14
+    web:
+    - ref: '75001850'
+      name: Grant County Courthouse
+      city: Ephrata
+      county: Grant
+      address: C St., NW
+      lon: -119.5534559
+      lat: 47.3219108
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 9577d1c9-175b-4ef0-8149-a68b1a67227d
+      confidence: high
+      provisional: false
+      bytes: 206985
+      path: models/washington/grant/75001850/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint merges annex; historic block centred
+      - Pediment simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001850.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001850.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001850
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '75001850'
@@ -251,27 +390,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001850.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001850.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001850
+      materials: *id007
+      model:
+        slug: '75001850'
+        name: Grant County Courthouse
+        nrhpRef: '75001850'
+        buildingId: 9577d1c9-175b-4ef0-8149-a68b1a67227d
+        eaveHeightM: 11.8
+        totalHeightM: 11.8
+        lon: -119.5534559
+        lat: 47.3219108
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/grant/75001850/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 1917 2-story flat brick/terra cotta daylight basement neoclassical symmetrical, pedimented
+          portico 4 Corinthian columns full stairs, pilaster bays entablature parapet. Photo: courthouse portico
+          + annex.'
+        gaps: *id009
   78a4ae85-f02a-45d9-aa5e-7fc010299773:
     gersId: 78a4ae85-f02a-45d9-aa5e-7fc010299773
     nrhpRefs:
     - 09001217
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 09001217/candidate.gltf
+    modelPath: models/washington/grant/09001217/candidate.gltf
+    bytes: 216446
+    sha256: 537465ac7ab2c7f1a10c34149e4878d6f9ff1456d509d24762462ff2f854a700
+    web:
+    - ref: 09001217
+      name: Hartline School
+      city: Hartline
+      county: Grant
+      address: 92 Chelan St.
+      lon: -119.1090289
+      lat: 47.6861117
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 78a4ae85-f02a-45d9-aa5e-7fc010299773
+      confidence: high
+      provisional: false
+      bytes: 216446
+      path: models/washington/grant/09001217/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Text-only photos
+      - 264ft arm scaled to footprint centre
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001217.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001217.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001217
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: 09001217
@@ -315,27 +508,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001217.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001217.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001217
+      materials: *id010
+      model:
+        slug: 09001217
+        name: Hartline School
+        nrhpRef: 09001217
+        buildingId: 78a4ae85-f02a-45d9-aa5e-7fc010299773
+        eaveHeightM: 7.6
+        totalHeightM: 7.6
+        lon: -119.1090289
+        lat: 47.6861117
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/grant/09001217/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: Colonial Revival brick school T-plan, raised basement, central Doric portico, repeated windows
+          symmetry, gym/auditorium rear leg hip roof. Photos not digitized.'
+        gaps: *id012
   0edbb150-fd77-453d-a3f8-f7d3bdd87f42:
     gersId: 0edbb150-fd77-453d-a3f8-f7d3bdd87f42
     nrhpRefs:
     - 08001201
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 08001201/candidate.gltf
+    modelPath: models/washington/grant/08001201/candidate.gltf
+    bytes: 103233
+    sha256: 32b0a0e1a6b7ba360ced56a2b6c2119a6649f537a6319442afd2a777c9cf86d8
+    web:
+    - ref: 08001201
+      name: Reiman, Samuel and Katherine, House
+      city: Quincy
+      county: Grant
+      address: 415 F. St. SW.
+      lon: -119.8609257
+      lat: 47.233713
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0edbb150-fd77-453d-a3f8-f7d3bdd87f42
+      confidence: low
+      provisional: true
+      bytes: 103233
+      path: models/washington/grant/08001201/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Footprint includes addition; house centred
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001201.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001201.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001201
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: 08001201
@@ -379,10 +622,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001201.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001201.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001201
+      materials: *id013
+      model:
+        slug: 08001201
+        name: Reiman, Samuel and Katherine, House
+        nrhpRef: 08001201
+        buildingId: 0edbb150-fd77-453d-a3f8-f7d3bdd87f42
+        eaveHeightM: 6.0
+        totalHeightM: 8.4
+        lon: -119.8609257
+        lat: 47.233713
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/grant/08001201/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 2-story wood Late Victorian weatherboard raised foundation six steps. Photo: hip roof house
+          bay entry porch side addition windmill excluded.'
+        gaps: *id015
   unmatched-90001606:
     gersId: null
     nrhpRefs:

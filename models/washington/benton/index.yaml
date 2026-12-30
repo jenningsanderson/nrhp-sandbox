@@ -5,29 +5,65 @@ countySlug: benton
 overtureRelease: 2026-12-16.0
 counts:
   entries: 7
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   071cb8fc-8b1b-4438-96e4-04af7ec7686d:
     gersId: 071cb8fc-8b1b-4438-96e4-04af7ec7686d
     nrhpRefs:
     - '76001869'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Benton
     countySlug: benton
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001869/candidate.gltf
+    modelPath: models/washington/benton/76001869/candidate.gltf
+    bytes: 235714
+    sha256: bdf27b894752bc5033fda4b65189b8e3831e5555edd3b0bdd37269dab3105b0d
+    web:
+    - ref: '76001869'
+      name: Benton County Courthouse
+      city: Prosser
+      county: Benton
+      address: Dudley Ave. and Market St.
+      lon: -119.7706034
+      lat: 46.2034821
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 071cb8fc-8b1b-4438-96e4-04af7ec7686d
+      confidence: medium
+      provisional: false
+      bytes: 235714
+      path: models/washington/benton/76001869/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Pediment/terra cotta simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001869.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001869.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001869
+      matchEvidence:
+      - NRHP point 1.4 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 4.0
+        features: 3.5
+        materials: 3.5
+        footprint: 4.5
+      judgeMean: 3.8
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '76001869'
@@ -69,27 +105,79 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001869.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001869.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001869
+      materials: *id001
+      model:
+        slug: '76001869'
+        name: Benton County Courthouse
+        nrhpRef: '76001869'
+        buildingId: 071cb8fc-8b1b-4438-96e4-04af7ec7686d
+        eaveHeightM: 12.8
+        totalHeightM: 12.8
+        lon: -119.7706034
+        lat: 46.2034821
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/benton/76001869/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.8
+          verdict: PASS
+        evidence: 'S7: reinforced concrete striated brick, white terra cotta classical, 90x70ft rectangle, 7 bays
+          north, daylight basement belt course, brick parapet flat roof, central portico Ionic columns balcony.
+          Photo: brick courthouse portico pediment.'
+        gaps: *id003
   6c956e03-6ac7-42df-9ed8-65854e7409b0:
     gersId: 6c956e03-6ac7-42df-9ed8-65854e7409b0
     nrhpRefs:
     - '89002096'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Benton
     countySlug: benton
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 89002096/candidate.gltf
+    modelPath: models/washington/benton/89002096/candidate.gltf
+    bytes: 115294
+    sha256: 85213397c23f7e18326d3a1d1df3d81add9d37b5fe54fc916795a8bdbe867d5f
+    web:
+    - ref: '89002096'
+      name: Carey, J. W., House
+      city: Prosser
+      county: Benton
+      address: Byron Rd., W of Prosser
+      lon: -119.8025258
+      lat: 46.1956192
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 6c956e03-6ac7-42df-9ed8-65854e7409b0
+      confidence: medium
+      provisional: false
+      bytes: 115294
+      path: models/washington/benton/89002096/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Footprint narrow 6.5x18m vs cross plan; evidence form centred, fit down
+      - Spindlework/balconies omitted
+      footprintMismatch: Footprint shape vs cross plan.
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002096.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002096.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002096
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '89002096'
@@ -129,10 +217,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002096.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002096.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002096
+      materials: *id004
+      model:
+        slug: '89002096'
+        name: Carey, J. W., House
+        nrhpRef: '89002096'
+        buildingId: 6c956e03-6ac7-42df-9ed8-65854e7409b0
+        eaveHeightM: 6.2
+        totalHeightM: 9.0
+        lon: -119.8025258
+        lat: 46.1956192
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/benton/89002096/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 2-story Queen Anne cross plan intersecting gables, square tower pyramidal flared roof, clapboard,
+          cedar shingles, tall narrow sash, two chimneys, wrap porch tower base, cutaway bays balconies. Photo:
+          tower house porch.'
+        gaps: *id006
   unmatched-04000315:
     gersId: null
     nrhpRefs:
@@ -195,19 +299,56 @@ models:
     gersId: 0823f504-f378-4767-ab77-61d2d79e8f57
     nrhpRefs:
     - '92000245'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Benton
     countySlug: benton
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92000245/candidate.gltf
+    modelPath: models/washington/benton/92000245/candidate.gltf
+    bytes: 185052
+    sha256: 7f61a0a9cd992b2ab1ae21221bf902b9fb4822379faedd92acf81c653fa291cd
+    web:
+    - ref: '92000245'
+      name: Hanford B Reactor
+      city: Richland
+      county: Benton
+      address: Near jct. of WA 24 and WA 240, Hanford Site
+      lon: -119.647369
+      lat: 46.6303956
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0823f504-f378-4767-ab77-61d2d79e8f57
+      confidence: high
+      provisional: false
+      bytes: 185052
+      path: models/washington/benton/92000245/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint 4236m2 complex; reactor block+stack modelled centred, fit down
+      - Industrial detail simplified; stack height inferred
+      footprintMismatch: Complex footprint.
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000245.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000245.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000245
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 2.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.1
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '92000245'
@@ -249,27 +390,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000245.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000245.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000245
+      materials: *id007
+      model:
+        slug: '92000245'
+        name: Hanford B Reactor
+        nrhpRef: '92000245'
+        buildingId: 0823f504-f378-4767-ab77-61d2d79e8f57
+        eaveHeightM: 18.0
+        totalHeightM: 62.0
+        lon: -119.647369
+        lat: 46.6303956
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/benton/92000245/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.1
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 105-B light-gray building-block industrial reinforced concrete/block/steel, concrete roof,
+          large concrete work area west. Photo 1944: reactor block + tall stack.'
+        gaps: *id009
   bc5f0847-9bc4-48d8-86f7-30d5ca70bcf8:
     gersId: bc5f0847-9bc4-48d8-86f7-30d5ca70bcf8
     nrhpRefs:
     - '100011980'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Benton
     countySlug: benton
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100011980/candidate.gltf
+    modelPath: models/washington/benton/100011980/candidate.gltf
+    bytes: 75347
+    sha256: 5013ff522d87d5730f27e711ce24345a48bc6441fa97d086e5b7a67db2d596a2
+    web:
+    - ref: '100011980'
+      name: Kennewick Fruit & Produce Company Building
+      city: Kennewick
+      county: Benton
+      address: 215 West Canal Drive
+      lon: -119.1208007
+      lat: 46.2099014
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bc5f0847-9bc4-48d8-86f7-30d5ca70bcf8
+      confidence: medium
+      provisional: false
+      bytes: 75347
+      path: models/washington/benton/100011980/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - No sources; inferred
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011980.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011980.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011980
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id011
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 4.0
+      judgeMean: 2.8
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100011980'
@@ -311,27 +502,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011980.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011980.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011980
+      materials: *id010
+      model:
+        slug: '100011980'
+        name: Kennewick Fruit & Produce Company Building
+        nrhpRef: '100011980'
+        buildingId: bc5f0847-9bc4-48d8-86f7-30d5ca70bcf8
+        eaveHeightM: 6.4
+        totalHeightM: 6.4
+        lon: -119.1208007
+        lat: 46.2099014
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/benton/100011980/sculpt.py
+        quality:
+          scores: *id011
+          mean: 2.8
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: NOT DIGITIZED. Footprint long warehouse 36x16m, brick commercial form inferred labelled.
+        gaps: *id012
   ec7e101a-461d-4780-a3e1-2867883a642f:
     gersId: ec7e101a-461d-4780-a3e1-2867883a642f
     nrhpRefs:
     - '100010893'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Benton
     countySlug: benton
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100010893/candidate.gltf
+    modelPath: models/washington/benton/100010893/candidate.gltf
+    bytes: 284922
+    sha256: e078e7587d1c47537156e4cd1940c919e22fdcb13755e27a56521381aabf9ca5
+    web:
+    - ref: '100010893'
+      name: Post Office and Federal Office Building
+      city: Richland
+      county: Benton
+      address: 825 Jadwin Avenue
+      lon: -119.2759719
+      lat: 46.2775882
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ec7e101a-461d-4780-a3e1-2867883a642f
+      confidence: high
+      provisional: false
+      bytes: 284922
+      path: models/washington/benton/100010893/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - No sources; merged footprint fit low
+      - Form inferred
+      footprintMismatch: Merged complex footprint.
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010893.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010893.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010893
+      matchEvidence:
+      - NRHP point 5.5 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id014
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 1.5
+      judgeMean: 2.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100010893'
@@ -376,27 +620,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010893.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010893.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010893
+      materials: *id013
+      model:
+        slug: '100010893'
+        name: Post Office and Federal Office Building
+        nrhpRef: '100010893'
+        buildingId: ec7e101a-461d-4780-a3e1-2867883a642f
+        eaveHeightM: 11.0
+        totalHeightM: 11.0
+        lon: -119.2759719
+        lat: 46.2775882
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/benton/100010893/sculpt.py
+        quality:
+          scores: *id014
+          mean: 2.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: NOT DIGITIZED. Footprint huge merged federal complex 7815m2; plain federal office block modelled
+          centred labelled inference.
+        gaps: *id015
   31b1c5c4-a5db-40bb-add3-09cf5861a5ef:
     gersId: 31b1c5c4-a5db-40bb-add3-09cf5861a5ef
     nrhpRefs:
     - '91000653'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Benton
     countySlug: benton
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000653/candidate.gltf
+    modelPath: models/washington/benton/91000653/candidate.gltf
+    bytes: 87529
+    sha256: 5057a34ca1a0f97e8dba5e4824c6dfd06fb880592917783b432e4cbaec5f86cc
+    web:
+    - ref: '91000653'
+      name: US Post Office--Prosser Main
+      city: Prosser
+      county: Benton
+      address: 1103 Meade Ave.
+      lon: -119.7703941
+      lat: 46.2042088
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 31b1c5c4-a5db-40bb-add3-09cf5861a5ef
+      confidence: high
+      provisional: false
+      bytes: 87529
+      path: models/washington/benton/91000653/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Footprint fill 0.5; rectangular S7 plan used
+      - Pediment simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000653.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000653.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000653
+      matchEvidence:
+      - NRHP point 1.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id017
+        massing: 3.5
+        openings: 4.0
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.5
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '91000653'
@@ -440,7 +737,23 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000653.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000653.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000653
+      materials: *id016
+      model:
+        slug: '91000653'
+        name: US Post Office--Prosser Main
+        nrhpRef: '91000653'
+        buildingId: 31b1c5c4-a5db-40bb-add3-09cf5861a5ef
+        eaveHeightM: 5.8
+        totalHeightM: 5.8
+        lon: -119.7703941
+        lat: 46.2042088
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/benton/91000653/sculpt.py
+        quality:
+          scores: *id017
+          mean: 3.5
+          verdict: PASS
+        evidence: 'S7: 1-story raised basement brick Starved Classicism, five bays entry east end, pedimented architrave,
+          water table/belt course, 12-over-12 sash, six bays sides, square brick chimney east corner, loading rear.
+          Photo: brick post office chimney entry arch.'
+        gaps: *id018

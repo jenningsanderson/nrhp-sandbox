@@ -5,29 +5,63 @@ countySlug: clallam
 overtureRelease: 2026-12-16.0
 counts:
   entries: 43
-  finished: 0
-  held: 0
-  queued: 16
+  finished: 10
+  held: 6
+  queued: 0
   unmatched: 27
-  publishableRefs: 0
+  publishableRefs: 10
 models:
   b6366024-d2c0-4b8a-a42d-7fa34b5cb3f3:
     gersId: b6366024-d2c0-4b8a-a42d-7fa34b5cb3f3
     nrhpRefs:
     - '93000363'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 2.9 footprint 2.0: Merged core only; Stair simplified'
+    heldRefs:
+    - '93000363'
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/93000363/candidate.gltf
+    bytes: 44165
+    sha256: 7c0726528b2ed7232e3f6377573adc1289265c6eb808913e16a5cf5c2ab343ce
+    web:
+    - ref: '93000363'
+      name: Aircraft Warning Service Observation Tower
+      city: Agnew
+      county: Clallam
+      address: 216 Spring Rd.
+      lon: -123.2501851
+      lat: 48.102156
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: b6366024-d2c0-4b8a-a42d-7fa34b5cb3f3
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Merged core only
+      - Stair simplified
+      footprintMismatch: true
+      materials: &id002
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000363.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000363.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000363
+      matchEvidence: &id001
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id004
+          massing: 2.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.0
+        mean: 2.9
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '93000363'
@@ -53,8 +87,7 @@ models:
         distanceM: 143.1
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id001
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -71,10 +104,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000363.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000363.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000363
+      materials: *id002
+      model:
+        eaveM: 8.8
+        totalM: 10.6
+        texture: clapboard
+      evidence: 'S7: 8.5sq 3stage plank battens shingle top gable glazed top stair. Photo tall tower deck gable.
+        Footprint 230 merged; tower center.'
+      gaps: *id003
+      iterations: 5
+      judge:
+        scores: *id004
+        mean: 2.9
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -123.2501851
+        lat: 48.102156
+        method: footprint vertex-mean
   unmatched-07000732:
     gersId: null
     nrhpRefs:
@@ -133,6 +181,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000732.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000732.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000732
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 24.0
   unmatched-92001591:
     gersId: null
     nrhpRefs:
@@ -191,6 +244,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001591.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001591.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001591
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-87001938:
     gersId: null
     nrhpRefs:
@@ -249,6 +307,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001938.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001938.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001938
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-07000712:
     gersId: null
     nrhpRefs:
@@ -307,23 +370,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000712.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000712.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000712
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   11b21084-cbed-4ce7-a0b0-f3a26a1e01cb:
     gersId: 11b21084-cbed-4ce7-a0b0-f3a26a1e01cb
     nrhpRefs:
     - '87001459'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 2.7 footprint 1.5: Complex core siting approx; Clock simplified'
+    heldRefs:
+    - '87001459'
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/87001459/candidate.gltf
+    bytes: 80038
+    sha256: 651274ac987e79f527347e71745a5fd31a175e0045b6c0387d58c449bb81db0c
+    web:
+    - ref: '87001459'
+      name: Clallam County Courthouse
+      city: Port Angeles
+      county: Clallam
+      address: 319 Lincoln St.
+      lon: -123.4325335
+      lat: 48.1159548
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 11b21084-cbed-4ce7-a0b0-f3a26a1e01cb
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Complex core siting approx
+      - Clock simplified
+      footprintMismatch: true
+      materials: &id006
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001459.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001459.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001459
+      matchEvidence: &id005
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judge:
+        scores: &id008
+          massing: 2.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 1.5
+        mean: 2.7
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001459'
@@ -347,9 +450,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id005
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -366,27 +467,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001459.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001459.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001459
+      materials: *id006
+      model:
+        eaveM: 10.6
+        totalM: 19.5
+        texture: brick
+      evidence: 'S7: 90x65 2+basement attic red brick clock cupola pavilion Ionic sash. Photo brick clock tower.
+        Footprint 6637 complex; historic core sub-rect.'
+      gaps: *id007
+      iterations: 5
+      judge:
+        scores: *id008
+        mean: 2.7
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -123.4325335
+        lat: 48.1159548
+        method: footprint vertex-mean
   4ea0e0b2-17ed-4b95-8363-de75cd646114:
     gersId: 4ea0e0b2-17ed-4b95-8363-de75cd646114
     nrhpRefs:
     - '07000736'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/07000736/candidate.gltf
+    bytes: 59654
+    sha256: 6226d55b0c346a47bd5922b0de60fedc9cc1914ff27627d9b416be55f5cb157c
+    web:
+    - ref: '07000736'
+      name: Dodger Point Fire Lookout
+      city: Port Angeles
+      county: Clallam
+      address: Approx. 13 mi. along Dodger Point Trail starting at the Whiskey Bend Trail
+      lon: -123.5098394
+      lat: 47.8740655
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 4ea0e0b2-17ed-4b95-8363-de75cd646114
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Shutters band
+      - Interior omitted
+      footprintMismatch: false
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000736.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000736.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000736
+      matchEvidence: &id009
+      - NRHP point 49.5 m from footprint
+      - name similarity 1.00
+      judge:
+        scores: &id012
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.5
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '07000736'
@@ -410,9 +560,7 @@ models:
         distanceM: 49.5
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 49.5 m from footprint
-        - name similarity 1.00
+        evidence: *id009
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -428,10 +576,24 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000736.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000736.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000736
+      materials: *id010
+      model:
+        eaveM: 3.3
+        totalM: 5.1
+        texture: clapboard
+      evidence: 'S7: 15sq clapboard shake gable stone 5win/elev NW door shutters. Photo white cabin shutter stone.'
+      gaps: *id011
+      iterations: 5
+      judge:
+        scores: *id012
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.5098394
+        lat: 47.8740655
+        method: footprint vertex-mean
   unmatched-82004201:
     gersId: null
     nrhpRefs:
@@ -490,23 +652,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004201.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004201.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004201
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 8.0
   8c21eaa8-9dd9-43d9-8d45-e942f0506585:
     gersId: 8c21eaa8-9dd9-43d9-8d45-e942f0506585
     nrhpRefs:
     - '88000627'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/88000627/candidate.gltf
+    bytes: 87859
+    sha256: 4202543378c7a6538697026b4933ab73c86deb4ff7e32c5af3ee6389ca959518
+    web:
+    - ref: '88000627'
+      name: Dungeness School
+      city: Dungeness
+      county: Clallam
+      address: 657 Towne Rd.
+      lon: -123.1284223
+      lat: 48.142735
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 8c21eaa8-9dd9-43d9-8d45-e942f0506585
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Dome pyramid
+      - Junction approx
+      footprintMismatch: false
+      materials: &id014
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000627.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000627.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000627
+      matchEvidence: &id013
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judge:
+        scores: &id016
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '88000627'
@@ -530,9 +731,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id013
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -549,10 +748,24 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000627.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000627.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000627
+      materials: *id014
+      model:
+        eaveM: 7.0
+        totalM: 11.8
+        texture: clapboard
+      evidence: 'S7: 2 frame drop L orig+wing gable porch banks 6/6 belfry. Photo white school belfry banks.'
+      gaps: *id015
+      iterations: 5
+      judge:
+        scores: *id016
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.1284223
+        lat: 48.142735
+        method: footprint vertex-mean
   unmatched-07000713:
     gersId: null
     nrhpRefs:
@@ -611,6 +824,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000713.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000713.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000713
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000714:
     gersId: null
     nrhpRefs:
@@ -669,6 +887,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000714.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000714.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000714
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000735:
     gersId: null
     nrhpRefs:
@@ -727,6 +950,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000735.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000735.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000735
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000716:
     gersId: null
     nrhpRefs:
@@ -785,6 +1013,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000716.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000716.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000716
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-82004200:
     gersId: null
     nrhpRefs:
@@ -843,6 +1076,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004200.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004200.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004200
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88002741:
     gersId: null
     nrhpRefs:
@@ -901,6 +1139,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002741.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002741.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002741
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88002746:
     gersId: null
     nrhpRefs:
@@ -959,6 +1202,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002746.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002746.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002746
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 34.0
   unmatched-07000715:
     gersId: null
     nrhpRefs:
@@ -1017,6 +1265,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000715.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000715.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000715
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88002742:
     gersId: null
     nrhpRefs:
@@ -1075,6 +1328,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002742.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002742.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002742
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-77001332:
     gersId: null
     nrhpRefs:
@@ -1133,23 +1391,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001332.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001332.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001332
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   610d79fd-23cd-40b5-a925-7e9350ad5c22:
     gersId: 610d79fd-23cd-40b5-a925-7e9350ad5c22
     nrhpRefs:
     - '07000731'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/07000731/candidate.gltf
+    bytes: 58728
+    sha256: 6de85353e3ea2b891a6ccf99fa84478c4e317ccde17005f797b802e45492068d
+    web:
+    - ref: '07000731'
+      name: Humes Ranch Cabin (Boundary Increase)
+      city: Port Angeles
+      county: Clallam
+      address: 2.5 mi. from the Whiskey Bend Trailhead
+      lon: -123.5467116
+      lat: 47.9495978
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 610d79fd-23cd-40b5-a925-7e9350ad5c22
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Log texture
+      - Junction approx
+      footprintMismatch: false
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000731
+      matchEvidence: &id017
+      - NRHP point 9.8 m from footprint
+      - name similarity 0.40
+      judge:
+        scores: &id020
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '07000731'
@@ -1174,9 +1471,7 @@ models:
         distanceM: 9.8
         addressDistanceM: null
         nameSimilarity: 0.4
-        evidence:
-        - NRHP point 9.8 m from footprint
-        - name similarity 0.40
+        evidence: *id017
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1192,10 +1487,24 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000731.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000731.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000731
+      materials: *id018
+      model:
+        eaveM: 2.9
+        totalM: 4.9
+        texture: stone
+      evidence: 'S7: 15x18 log stone intersecting gables hip porch addition. Photo long log shake porch.'
+      gaps: *id019
+      iterations: 5
+      judge:
+        scores: *id020
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.5467116
+        lat: 47.9495978
+        method: footprint vertex-mean
   unmatched-07000721:
     gersId: null
     nrhpRefs:
@@ -1254,23 +1563,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000721.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000721.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000721
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   8d1711bb-c277-4439-bd81-a8db5ecaa3f0:
     gersId: 8d1711bb-c277-4439-bd81-a8db5ecaa3f0
     nrhpRefs:
     - '89000400'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/89000400/candidate.gltf
+    bytes: 113046
+    sha256: b7c27e14c88d3d4845b650167d8d8186b0ab52c59ca0943a019fab8f9021b4d0
+    web:
+    - ref: '89000400'
+      name: Masonic Temple
+      city: Port Angeles
+      county: Clallam
+      address: 622 S. Lincoln St.
+      lon: -123.4364843
+      lat: 48.1134301
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 8d1711bb-c277-4439-bd81-a8db5ecaa3f0
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Capitals simplified
+      - Terrace omitted
+      footprintMismatch: false
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000400.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000400.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000400
+      matchEvidence: &id021
+      - NRHP point 14.3 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.40
+      judge:
+        scores: &id024
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '89000400'
@@ -1294,10 +1643,7 @@ models:
         distanceM: 14.3
         addressDistanceM: 0.0
         nameSimilarity: 0.4
-        evidence:
-        - NRHP point 14.3 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.40
+        evidence: *id021
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1314,10 +1660,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000400.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000400.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000400
+      materials: *id022
+      model:
+        eaveM: 11.6
+        totalM: 16.8
+        texture: ashlar
+      evidence: 'S7: Neoclassical rusticated block 55ft 100x80 shallow hip round casements entablature portico Corinthian.
+        Photo temple portico ashlar. Main sub-rect.'
+      gaps: *id023
+      iterations: 5
+      judge:
+        scores: *id024
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.4364843
+        lat: 48.1134301
+        method: footprint vertex-mean
   unmatched-76001879:
     gersId: null
     nrhpRefs:
@@ -1376,23 +1737,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001879.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001879.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001879
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   c1f4bd6f-fcc5-41e4-95f1-35b3dd9981d4:
     gersId: c1f4bd6f-fcc5-41e4-95f1-35b3dd9981d4
     nrhpRefs:
     - '07000733'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/07000733/candidate.gltf
+    bytes: 56683
+    sha256: 4a5cf9619c91fba0bc372d78b52a28573a824cef16cd70b267d9b0ed2b7bba5b
+    web:
+    - ref: '07000733'
+      name: Michael's Cabin
+      city: Port Angeles
+      county: Clallam
+      address: Along Elwha River Trail; approx 2 mi. from Whiskey Bend Trailhead
+      lon: -123.5542518
+      lat: 47.9531427
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: c1f4bd6f-fcc5-41e4-95f1-35b3dd9981d4
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Log texture
+      - Rear inferred
+      footprintMismatch: false
+      materials: &id026
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000733.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000733.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000733
+      matchEvidence: &id025
+      - NRHP point 0.3 m from footprint
+      - name similarity 1.00
+      judge:
+        scores: &id028
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '07000733'
@@ -1416,9 +1816,7 @@ models:
         distanceM: 0.3
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 0.3 m from footprint
-        - name similarity 1.00
+        evidence: *id025
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1434,27 +1832,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000733.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000733.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000733
+      materials: *id026
+      model:
+        eaveM: 3.0
+        totalM: 5.3
+        texture: stone
+      evidence: 'S7: log saddle shake gable shed porch peeled logs rear porch centered door. Photo log steep shake
+        porch.'
+      gaps: *id027
+      iterations: 5
+      judge:
+        scores: *id028
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.5542518
+        lat: 47.9531427
+        method: footprint vertex-mean
   2aafb56f-62ba-416c-a7fa-b84b6563ea05:
     gersId: 2aafb56f-62ba-416c-a7fa-b84b6563ea05
     nrhpRefs:
     - '86000956'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/86000956/candidate.gltf
+    bytes: 112944
+    sha256: 6cdb3ea3e19892b76e0e5c4182ed93e19ba22dce94aacd6e3d0da44eff7dd59e
+    web:
+    - ref: '86000956'
+      name: Naval Lodge Elks Building
+      city: Port Angeles
+      county: Clallam
+      address: 131 E. First St.
+      lon: -123.4318155
+      lat: 48.118585
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 2aafb56f-62ba-416c-a7fa-b84b6563ea05
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Balconettes simplified
+      - Mezzanine inferred
+      footprintMismatch: false
+      materials: &id030
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000956.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000956.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000956
+      matchEvidence: &id029
+      - NRHP point 13.9 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judge:
+        scores: &id032
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86000956'
@@ -1478,10 +1926,7 @@ models:
         distanceM: 13.9
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 13.9 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id029
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1497,10 +1942,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000956.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000956.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000956
+      materials: *id030
+      model:
+        eaveM: 17.8
+        totalM: 19.0
+        texture: brick
+      evidence: 'S7: 5 concrete brick Renaissance tripartite storefront mezzanine S8bay E4 semicircular top lintels.
+        Photo brick corner arched E.'
+      gaps: *id031
+      iterations: 5
+      judge:
+        scores: *id032
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.4318155
+        lat: 48.118585
+        method: footprint vertex-mean
   unmatched-93001338:
     gersId: null
     nrhpRefs:
@@ -1559,6 +2019,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001338.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001338.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001338
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000725:
     gersId: null
     nrhpRefs:
@@ -1617,6 +2082,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000725.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000725.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000725
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000720:
     gersId: null
     nrhpRefs:
@@ -1675,23 +2145,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000720.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000720.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000720
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   7735a84c-5481-4e21-9cae-88463958466c:
     gersId: 7735a84c-5481-4e21-9cae-88463958466c
     nrhpRefs:
     - '87001939'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/87001939/candidate.gltf
+    bytes: 68917
+    sha256: 160e66eca804b45267d4b91d8fb37403701bb703c7d9bf7b5526dae630c03913
+    web:
+    - ref: '87001939'
+      name: Paris, Joseph, House
+      city: Port Angeles
+      county: Clallam
+      address: 101 E. Fifth St.
+      lon: -123.4363151
+      lat: 48.115637
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 7735a84c-5481-4e21-9cae-88463958466c
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Flared peaks approx
+      - Purlins simplified
+      footprintMismatch: false
+      materials: &id034
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001939.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001939.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001939
+      matchEvidence: &id033
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judge:
+        scores: &id036
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001939'
@@ -1715,10 +2225,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id033
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1735,10 +2242,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001939.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001939.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001939
+      materials: *id034
+      model:
+        eaveM: 3.7
+        totalM: 7.6
+        texture: clapboard
+      evidence: 'S7: Craftsman airplane upper room ribbon 50x30 intersecting low gables cross porch tiered. Photo
+        bungalow upper chimney.'
+      gaps: *id035
+      iterations: 5
+      judge:
+        scores: *id036
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.4363151
+        lat: 48.115637
+        method: footprint vertex-mean
   unmatched-11000259:
     gersId: null
     nrhpRefs:
@@ -1797,6 +2319,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000259.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000259.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000259
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000726:
     gersId: null
     nrhpRefs:
@@ -1855,6 +2382,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000726.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000726.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000726
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-07000723:
     gersId: null
     nrhpRefs:
@@ -1913,23 +2445,64 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000723.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000723.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000723
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   db01d072-f24c-475c-b95d-973dbef26cf8:
     gersId: db01d072-f24c-475c-b95d-973dbef26cf8
     nrhpRefs:
     - '79001033'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.2 footprint 2.5: Merged core only; Arch/cabins omitted; Photo entrance not lodge'
+    heldRefs:
+    - '79001033'
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/79001033/candidate.gltf
+    bytes: 95082
+    sha256: f26e5303e9872be646931fd829895b58adfb4ff84388bd6ec9bd5d45fefc839d
+    web:
+    - ref: '79001033'
+      name: Rosemary Inn
+      city: Port Angeles
+      county: Clallam
+      address: SW of Port Angeles on Barnes Point
+      lon: -123.7940383
+      lat: 48.0595026
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: db01d072-f24c-475c-b95d-973dbef26cf8
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Merged core only
+      - Arch/cabins omitted
+      - Photo entrance not lodge
+      footprintMismatch: true
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001033.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001033.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001033
+      matchEvidence: &id037
+      - NRHP point 19.0 m from footprint
+      - NRHP polygon overlap 1.00
+      judge:
+        scores: &id040
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '79001033'
@@ -1953,9 +2526,7 @@ models:
         distanceM: 19.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 19.0 m from footprint
-        - NRHP polygon overlap 1.00
+        evidence: *id037
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1971,27 +2542,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001033.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001033.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001033
+      materials: *id038
+      model:
+        eaveM: 4.6
+        totalM: 8.0
+        texture: clapboard
+      evidence: 'S7: lodge 110x45 1.5 shingle medium gable porches veranda stone fireplace 76win. Photo entrance
+        arch. Footprint merged cabins; lodge sub-rect.'
+      gaps: *id039
+      iterations: 5
+      judge:
+        scores: *id040
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -123.7940383
+        lat: 48.0595026
+        method: footprint vertex-mean
   a8fd4cbd-9b43-472b-ad0d-71651a1389a9:
     gersId: a8fd4cbd-9b43-472b-ad0d-71651a1389a9
     nrhpRefs:
     - '91000539'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/91000539/candidate.gltf
+    bytes: 90467
+    sha256: 12c8c168a6b852d3e36a95e2faef2a675933d83ec825aa85f80a8da22d48fec0
+    web:
+    - ref: '91000539'
+      name: Sekiu School
+      city: Sekiu
+      county: Clallam
+      address: Rice St.
+      lon: -124.3020862
+      lat: 48.2630596
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: a8fd4cbd-9b43-472b-ad0d-71651a1389a9
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Truss simplified
+      - Basement inferred
+      footprintMismatch: false
+      materials: &id042
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000539.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000539.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000539
+      matchEvidence: &id041
+      - NRHP point 3.1 m from footprint
+      - name similarity 0.25
+      judge:
+        scores: &id044
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '91000539'
@@ -2016,9 +2636,7 @@ models:
         distanceM: 3.1
         addressDistanceM: null
         nameSimilarity: 0.25
-        evidence:
-        - NRHP point 3.1 m from footprint
-        - name similarity 0.25
+        evidence: *id041
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2035,27 +2653,77 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000539.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000539.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000539
+      materials: *id042
+      model:
+        eaveM: 4.3
+        totalM: 7.0
+        texture: clapboard
+      evidence: 'S7: Craftsman cruciform front bay wings raised basement clapboard cross-gable casements porch truss.
+        Photo porch stair gable wings.'
+      gaps: *id043
+      iterations: 5
+      judge:
+        scores: *id044
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -124.3020862
+        lat: 48.2630596
+        method: footprint vertex-mean
   e9906eac-78c7-4053-9d43-ea7018b94f7f:
     gersId: e9906eac-78c7-4053-9d43-ea7018b94f7f
     nrhpRefs:
     - '91000632'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.2 footprint 2.5: Merged core only; Hip/gable layered'
+    heldRefs:
+    - '91000632'
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/91000632/candidate.gltf
+    bytes: 61878
+    sha256: 0a0fc238eb494ea4915e4d62eeb60a648ac4f21e2248ecf3b01244e7b8facabb
+    web:
+    - ref: '91000632'
+      name: Sequim Opera House
+      city: Sequim
+      county: Clallam
+      address: 119 N. Sequim Ave.
+      lon: -123.1026705
+      lat: 48.0800789
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: e9906eac-78c7-4053-9d43-ea7018b94f7f
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id047
+      - Merged core only
+      - Hip/gable layered
+      footprintMismatch: true
+      materials: &id046
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000632.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000632.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000632
+      matchEvidence: &id045
+      - NRHP point 7.7 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id048
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '91000632'
@@ -2079,9 +2747,7 @@ models:
         distanceM: 7.7
         addressDistanceM: 0.0
         nameSimilarity: 0.17
-        evidence:
-        - NRHP point 7.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id045
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2098,10 +2764,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000632.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000632.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000632
+      materials: *id046
+      model:
+        eaveM: 7.2
+        totalM: 9.8
+        texture: clapboard
+      evidence: 'S7: 2 wood 60x110 hip pent clapboard paired upper storefront. Photo clapboard gable storefront.
+        Footprint merged; core sub-rect layered roof.'
+      gaps: *id047
+      iterations: 5
+      judge:
+        scores: *id048
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -123.1026705
+        lat: 48.0800789
+        method: footprint vertex-mean
   unmatched-07000724:
     gersId: null
     nrhpRefs:
@@ -2160,23 +2841,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000724.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000724.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000724
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   27e72adc-ee37-459c-8fc3-f5630ad05086:
     gersId: 27e72adc-ee37-459c-8fc3-f5630ad05086
     nrhpRefs:
     - '87001942'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/87001942/candidate.gltf
+    bytes: 88351
+    sha256: c49766481269b1ad34b2e08ac98fd2a538bfcac36c7c61c5a2ac19f3040e8923
+    web:
+    - ref: '87001942'
+      name: St. Andrew's Episcopal Church
+      city: Port Angeles
+      county: Clallam
+      address: 206 S. Peabody St.
+      lon: -123.4296932
+      lat: 48.1158356
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 27e72adc-ee37-459c-8fc3-f5630ad05086
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id051
+      - Buttresses omitted masses
+      - Stained plain
+      footprintMismatch: false
+      materials: &id050
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001942.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001942.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001942
+      matchEvidence: &id049
+      - NRHP point 13.7 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id052
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '87001942'
@@ -2200,9 +2920,7 @@ models:
         distanceM: 13.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 13.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id049
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2219,27 +2937,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001942.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001942.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001942
+      materials: *id050
+      model:
+        eaveM: 4.6
+        totalM: 9.2
+        texture: clapboard
+      evidence: 'S7: Gothic wood steep gable pointed stained buttresses shingle L chapel choir narthex paired. Photo
+        dark shingle pointed gable wing. Arch approx pointed.'
+      gaps: *id051
+      iterations: 5
+      judge:
+        scores: *id052
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.4296932
+        lat: 48.1158356
+        method: footprint vertex-mean
   47135019-60ad-463e-a190-8c6e737ce568:
     gersId: 47135019-60ad-463e-a190-8c6e737ce568
     nrhpRefs:
     - '07000730'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/07000730/candidate.gltf
+    bytes: 70299
+    sha256: 2c183bce485d6d44f21769d5c29913bffb9b0e6a98624fe7a28b1ab91bc600b7
+    web:
+    - ref: '07000730'
+      name: Storm King Ranger Station
+      city: Port Angeles
+      county: Clallam
+      address: Barnes Pt., S side of Lake Crescent off US 101
+      lon: -123.7885574
+      lat: 48.0578777
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 47135019-60ad-463e-a190-8c6e737ce568
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id055
+      - Log texture
+      - Dormer sash simplified
+      footprintMismatch: false
+      materials: &id054
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000730.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000730.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000730
+      matchEvidence: &id053
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judge:
+        scores: &id056
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '07000730'
@@ -2263,9 +3030,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id053
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2281,27 +3046,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000730.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000730.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000730
+      materials: *id054
+      model:
+        eaveM: 3.4
+        totalM: 6.6
+        texture: stone
+      evidence: 'S7: 30x26 1.5 3bay logs steep shake porch dormers stone fireplace. Photo log stone chimney steep.'
+      gaps: *id055
+      iterations: 5
+      judge:
+        scores: *id056
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -123.7885574
+        lat: 48.0578777
+        method: footprint vertex-mean
   7b5d9832-99a5-43e1-8e38-0f2319f84cfa:
     gersId: 7b5d9832-99a5-43e1-8e38-0f2319f84cfa
     nrhpRefs:
     - '72001267'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.4 footprint 3.0: Distant photo keeper inferred; Other buildings omitted'
+    heldRefs:
+    - '72001267'
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/72001267/candidate.gltf
+    bytes: 47002
+    sha256: 08ba749d963cd8376c9667ae7851a608fed2e4d62cfe4fb42c400d01ab6cd30a
+    web:
+    - ref: '72001267'
+      name: Tatoosh Island
+      city: Olympic Peninsula
+      county: Clallam
+      address: NW of Cape Flattery
+      lon: -124.7356273
+      lat: 48.3915362
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 7b5d9832-99a5-43e1-8e38-0f2319f84cfa
+      confidence: medium
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id059
+      - Distant photo keeper inferred
+      - Other buildings omitted
+      footprintMismatch: false
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001267.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001267.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001267
+      matchEvidence: &id057
+      - NRHP point 36.9 m from footprint
+      - NRHP polygon overlap 1.00
+      judge:
+        scores: &id060
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '72001267'
@@ -2326,9 +3140,7 @@ models:
         distanceM: 36.9
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 36.9 m from footprint
-        - NRHP polygon overlap 1.00
+        evidence: *id057
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2344,10 +3156,24 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001267.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001267.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001267
+      materials: *id058
+      model:
+        eaveM: 6.0
+        totalM: 21.5
+        texture: ashlar
+      evidence: 'S7: white conical 64ft grey stone Fresnel. Photo distant island. Keeper footprint tower center.'
+      gaps: *id059
+      iterations: 5
+      judge:
+        scores: *id060
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -124.7356273
+        lat: 48.3915362
+        method: footprint vertex-mean
   unmatched-07000728:
     gersId: null
     nrhpRefs:
@@ -2406,6 +3232,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000728.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000728.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000728
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-83003321:
     gersId: null
     nrhpRefs:
@@ -2464,23 +3295,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003321.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003321.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003321
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 31.9
   da0b6fbe-150a-4e0f-9620-aa9fff36ee69:
     gersId: da0b6fbe-150a-4e0f-9620-aa9fff36ee69
     nrhpRefs:
     - '89000401'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.4 footprint 3.0: Merged core; Lattice simplified'
+    heldRefs:
+    - '89000401'
     county: Clallam
     countySlug: clallam
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/clallam/89000401/candidate.gltf
+    bytes: 114452
+    sha256: ec91cc093e0b41df6d06dffc168f8b1417d843795e9bded7b7413fa6e580515f
+    web:
+    - ref: '89000401'
+      name: US Quarantine Station Surgeon's Residence
+      city: Sequim
+      county: Clallam
+      address: 101 Discovery Way, Diamond Point
+      lon: -122.9208372
+      lat: 48.0942107
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: da0b6fbe-150a-4e0f-9620-aa9fff36ee69
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id063
+      - Merged core
+      - Lattice simplified
+      footprintMismatch: false
+      materials: &id062
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000401.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000401.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000401
+      matchEvidence: &id061
+      - NRHP point 0.2 m from footprint
+      judge:
+        scores: &id064
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '89000401'
@@ -2505,8 +3375,7 @@ models:
         distanceM: 0.2
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.2 m from footprint
+        evidence: *id061
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2523,10 +3392,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000401.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000401.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000401
+      materials: *id062
+      model:
+        eaveM: 4.4
+        totalM: 8.2
+        texture: clapboard
+      evidence: 'S7: square 40 piers lattice massive hip veranda 4 sides dormers chimneys paired. Photo hip veranda
+        dormer chimney. Merged core.'
+      gaps: *id063
+      iterations: 5
+      judge:
+        scores: *id064
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -122.9208372
+        lat: 48.0942107
+        method: footprint vertex-mean
   unmatched-07000739:
     gersId: null
     nrhpRefs:
@@ -2585,3 +3469,8 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000739.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000739.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000739
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 33.0

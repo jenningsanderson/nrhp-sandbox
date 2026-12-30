@@ -5,29 +5,66 @@ countySlug: clark
 overtureRelease: 2026-12-16.0
 counts:
   entries: 43
-  finished: 0
-  held: 0
-  queued: 29
+  finished: 10
+  held: 19
+  queued: 0
   unmatched: 14
-  publishableRefs: 0
+  publishableRefs: 10
 models:
   0d7cbe6b-15e2-4784-a577-cd63e27a36c9:
     gersId: 0d7cbe6b-15e2-4784-a577-cd63e27a36c9
     nrhpRefs:
     - 08001184
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 08001184/candidate.gltf
+    modelPath: models/washington/clark/08001184/candidate.gltf
+    bytes: 88986
+    sha256: d1868f838490d63349b625a7ec050f9e3908c85929fb2e178ba3837cf80a403b
+    web:
+    - ref: 08001184
+      name: Amboy United Brethren Church
+      city: Amboy
+      county: Clark
+      address: 21416 NE 399th St.
+      lon: -122.4532968
+      lat: 45.9103662
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0d7cbe6b-15e2-4784-a577-cd63e27a36c9
+      confidence: high
+      provisional: true
+      bytes: 88986
+      path: models/washington/clark/08001184/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Photos not digitized
+      - Bellcast steeple cap simplified to hip
+      - Basement shown as foundation
+      footprintMismatch: Photos not digitized; Bellcast steeple cap simplified to hip; Basement shown as foundation
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001184.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001184.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001184
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: 08001184
@@ -75,6 +112,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001184.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001184.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001184
+      model:
+        slug: 08001184
+        name: Amboy United Brethren Church
+        nrhpRef: 08001184
+        buildingId: 0d7cbe6b-15e2-4784-a577-cd63e27a36c9
+        eaveHeightM: 5.2
+        totalHeightM: 8.4
+        lon: -122.4532968
+        lat: 45.9103662
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/08001184/candidate.gltf
+        bytes: 88986
+        sha256: d1868f838490d63349b625a7ec050f9e3908c85929fb2e178ba3837cf80a403b
+        triangles: 556
+        boundsM:
+        - 18.47
+        - 11.2
+        - 16.82
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/08001184/sculpt.py
+          review: models/washington/clark/08001184/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Late Gothic Revival wood shiplap church, concrete basement (raised 4 ft), cedar shingle roof, pointed
+        triangular Gothic windows, replaced steeple with coursed shingle siding, louvered belfry, bellcast hip cap,
+        north porch/stairs.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 17.8 x 15.3 m, fill 0.86, area 235 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Photos not digitized; Bellcast steeple cap simplified to hip; Basement shown as foundation
+      anchor:
+        lon: -122.4532968
+        lat: 45.9103662
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id002
+        largestFix: belfry openings missing; added tower Gothic windows, nave rhythm unchanged.
+        regressionCheck: Stage 3 528 tris bounds [18.47, 11.2, 16.82]; stage 5 556 tris bounds [18.47, 11.2, 16.82];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-86001100:
     gersId: null
     nrhpRefs:
@@ -137,19 +235,58 @@ models:
     gersId: 6e09eb03-a77f-4218-9a75-7c3de8e389f5
     nrhpRefs:
     - '79002527'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '79002527'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002527/candidate.gltf
+    modelPath: models/washington/clark/79002527/candidate.gltf
+    bytes: 57542
+    sha256: 2d61f7e277d464db045df87fbcdf09ee07e8d646b4e4a042ce19b05d39eb2d99
+    web:
+    - ref: '79002527'
+      name: Arndt Prune Dryer
+      city: Ridgefield
+      county: Clark
+      address: SE of Ridgefield at 2109 NW 219th St.
+      lon: -122.6935509
+      lat: 45.7786374
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 6e09eb03-a77f-4218-9a75-7c3de8e389f5
+      confidence: medium
+      provisional: false
+      bytes: 57542
+      path: models/washington/clark/79002527/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Drying tunnels/furnace interior not modelled
+      - Slope/lean-to simplified
+      footprintMismatch: Drying tunnels/furnace interior not modelled; Slope/lean-to simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002527.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002527.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002527
+      matchEvidence:
+      - NRHP point 20.4 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '79002527'
@@ -195,6 +332,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002527.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002527.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002527
+      model:
+        slug: '79002527'
+        name: Arndt Prune Dryer
+        nrhpRef: '79002527'
+        buildingId: 6e09eb03-a77f-4218-9a75-7c3de8e389f5
+        eaveHeightM: 3.2
+        totalHeightM: 5.6
+        lon: -122.6935509
+        lat: 45.7786374
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/79002527/candidate.gltf
+        bytes: 57542
+        sha256: 2d61f7e277d464db045df87fbcdf09ee07e8d646b4e4a042ce19b05d39eb2d99
+        triangles: 342
+        boundsM:
+        - 10.28
+        - 8.25
+        - 17.5
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/79002527/sculpt.py
+          review: models/washington/clark/79002527/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Natural-draft prune dryer: simple one-story wood-frame building on slope, narrow north door/stairs
+        to furnace under building, thermometer in tunnel door; photo shows weathered board walls, broad low gable/shed
+        roof planes, small roof vent/cupola, lean-to side.'
+      - 'Photos p.1 viewed: south/east elevations, dilapidated wood dryer, vent on ridge.'
+      - Overture 2026-12-16.0 footprint 16.7 x 8.8 m, fill 0.94, area 138 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: Drying tunnels/furnace interior not modelled; Slope/lean-to simplified
+      anchor:
+        lon: -122.6935509
+        lat: 45.7786374
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id004
+        largestFix: roof vent cap detail missing; added finial at cupola, wall rhythm unchanged.
+        regressionCheck: Stage 3 294 tris bounds [10.28, 7.25, 17.5]; stage 5 342 tris bounds [10.28, 8.25, 17.5];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-81000587:
     gersId: null
     nrhpRefs:
@@ -257,19 +456,58 @@ models:
     gersId: 490af31d-76c5-41d5-b8c7-691e1b8f4747
     nrhpRefs:
     - '75001844'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '75001844'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001844/candidate.gltf
+    modelPath: models/washington/clark/75001844/candidate.gltf
+    bytes: 81683
+    sha256: dd2e1072134df1f3f4d538d86f45ec78afddfaf18b96784aa9c432f3c4adba6a
+    web:
+    - ref: '75001844'
+      name: Cedar Creek Grist Mill
+      city: Woodland
+      county: Clark
+      address: 9 mi. E of Woodland on Cedar Creek
+      lon: -122.583247
+      lat: 45.9384107
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 490af31d-76c5-41d5-b8c7-691e1b8f4747
+      confidence: medium
+      provisional: false
+      bytes: 81683
+      path: models/washington/clark/75001844/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Waterwheel/turbine/flume not modelled
+      - Creek slope/stilts simplified to foundation
+      footprintMismatch: Waterwheel/turbine/flume not modelled; Creek slope/stilts simplified to foundation
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001844.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001844.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001844
+      matchEvidence:
+      - NRHP point 41.6 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id006
+        massing: 3.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '75001844'
@@ -316,23 +554,126 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001844.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001844.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001844
+      model:
+        slug: '75001844'
+        name: Cedar Creek Grist Mill
+        nrhpRef: '75001844'
+        buildingId: 490af31d-76c5-41d5-b8c7-691e1b8f4747
+        eaveHeightM: 6.8
+        totalHeightM: 9.2
+        lon: -122.583247
+        lat: 45.9384107
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/75001844/candidate.gltf
+        bytes: 81683
+        sha256: dd2e1072134df1f3f4d538d86f45ec78afddfaf18b96784aa9c432f3c4adba6a
+        triangles: 508
+        boundsM:
+        - 25.69
+        - 9.2
+        - 16.83
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/75001844/sculpt.py
+          review: models/washington/clark/75001844/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Wood grist mill on creek: tall board-sided mill block with gable roof, half-story 14x16 ft addition
+        same material, square window creek side, turbine shaft below main floors; photo shows weathered vertical
+        boards, small square windows, stilted lower level over creek.'
+      - 'Photos p.1 viewed: south side, tall wood mill, gable roof, lower turbine level.'
+      - Overture 2026-12-16.0 footprint 23.2 x 8.9 m, fill 0.89, area 183 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Waterwheel/turbine/flume not modelled; Creek slope/stilts simplified to foundation
+      anchor:
+        lon: -122.583247
+        lat: 45.9384107
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.2
+        finalScores: *id006
+        largestFix: mill sign/frieze band missing; added band under eave (lettering not fabricated), square-window
+          rhythm unchanged.
+        regressionCheck: Stage 3 506 tris bounds [25.69, 9.2, 16.83]; stage 5 508 tris bounds [25.69, 9.2, 16.83];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   fc63e3b3-59a4-44bd-830d-2da9f1cdd6b6:
     gersId: fc63e3b3-59a4-44bd-830d-2da9f1cdd6b6
     nrhpRefs:
     - '98000282'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '98000282'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 98000282/candidate.gltf
+    modelPath: models/washington/clark/98000282/candidate.gltf
+    bytes: 180147
+    sha256: b76bbedff53fc7cdc271fe0b8fd487df5246e3ae957bf1aebb574a2f3396284a
+    web:
+    - ref: '98000282'
+      name: Chumasero--Smith House
+      city: Vancouver
+      county: Clark
+      address: 310 W. 11th St.
+      lon: -122.6744593
+      lat: 45.6298063
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: fc63e3b3-59a4-44bd-830d-2da9f1cdd6b6
+      confidence: low
+      provisional: true
+      bytes: 180147
+      path: models/washington/clark/98000282/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Low-confidence match (exact address far point)
+      - Bellcast pyramid simplified to straight pyramid
+      - Dormer in pyramid slope approximate
+      footprintMismatch: Low-confidence match (exact address far point); Bellcast pyramid simplified to straight
+        pyramid; Dormer in pyramid slope approximate
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000282.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000282.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000282
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '98000282'
@@ -380,23 +721,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000282.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000282.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000282
+      model:
+        slug: '98000282'
+        name: Chumasero--Smith House
+        nrhpRef: '98000282'
+        buildingId: fc63e3b3-59a4-44bd-830d-2da9f1cdd6b6
+        eaveHeightM: 6.6
+        totalHeightM: 9.8
+        lon: -122.6744593
+        lat: 45.6298063
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/98000282/candidate.gltf
+        bytes: 180147
+        sha256: b76bbedff53fc7cdc271fe0b8fd487df5246e3ae957bf1aebb574a2f3396284a
+        triangles: 1190
+        boundsM:
+        - 15.49
+        - 10.7
+        - 20.6
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/98000282/sculpt.py
+          review: models/washington/clark/98000282/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Rectangular house, horizontal bevel siding/corner boards, bellcast pyramidal roof; photo: 2.5-story,
+        full-width porch with columns/rail, central dormer/gable in pyramid roof, symmetric windows, steps.'
+      - 'Photos p.1 viewed: south facade, pyramid roof/dormer, wrap porch.'
+      - Overture 2026-12-16.0 footprint 20.0 x 14.1 m, fill 1.00, area 282 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Low-confidence match (exact address far point); Bellcast pyramid simplified to straight
+        pyramid; Dormer in pyramid slope approximate
+      anchor:
+        lon: -122.6744593
+        lat: 45.6298063
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id008
+        largestFix: porch rail missing; added rail, symmetric rhythm unchanged.
+        regressionCheck: Stage 3 1032 tris bounds [15.49, 10.7, 20.6]; stage 5 1190 tris bounds [15.49, 10.7, 20.6];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4f26528d-8e8d-47cd-8ec1-f410319c5be3:
     gersId: 4f26528d-8e8d-47cd-8ec1-f410319c5be3
     nrhpRefs:
     - '14000165'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14000165/candidate.gltf
+    modelPath: models/washington/clark/14000165/candidate.gltf
+    bytes: 373185
+    sha256: 08857b1d5b114d4806186ba987254179751b7ee53f26d3924f7f616ebf7bb5df
+    web:
+    - ref: '14000165'
+      name: Clark County Courthouse
+      city: Vancouver
+      county: Clark
+      address: 1200 Franklin St.
+      lon: -122.6776922
+      lat: 45.630371
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4f26528d-8e8d-47cd-8ec1-f410319c5be3
+      confidence: high
+      provisional: false
+      bytes: 373185
+      path: models/washington/clark/14000165/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Photos not digitized
+      - Bronze sculpture/lanterns/lettering not fabricated
+      - Light well/fire stair simplified
+      footprintMismatch: Photos not digitized; Bronze sculpture/lanterns/lettering not fabricated; Light well/fire
+        stair simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000165.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000165.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000165
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact address 24.2 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id010
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '14000165'
@@ -443,6 +885,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000165.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000165.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000165
+      model:
+        slug: '14000165'
+        name: Clark County Courthouse
+        nrhpRef: '14000165'
+        buildingId: 4f26528d-8e8d-47cd-8ec1-f410319c5be3
+        eaveHeightM: 18.5
+        totalHeightM: 19.2
+        lon: -122.6776922
+        lat: 45.630371
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/14000165/candidate.gltf
+        bytes: 373185
+        sha256: 08857b1d5b114d4806186ba987254179751b7ee53f26d3924f7f616ebf7bb5df
+        triangles: 2553
+        boundsM:
+        - 30.84
+        - 18.95
+        - 60.01
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/14000165/sculpt.py
+          review: models/washington/clark/14000165/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: PWA Moderne/Art Deco five-story concrete courthouse + raised basement, flat built-up roof, plain concrete
+        with vertical angular spandrel panels, bronze lanterns/transom/sculpture over east entrance, enclosed portal,
+        concrete steps/wing walls, bas-relief lettering north/south.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 30.3 x 57.9 m, fill 0.87, area 1522 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: Photos not digitized; Bronze sculpture/lanterns/lettering not fabricated; Light well/fire
+        stair simplified
+      anchor:
+        lon: -122.6776922
+        lat: 45.630371
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id010
+        largestFix: vertical spandrel/pilaster rhythm missing; added bay pilasters, window grid unchanged. Sculpture
+          not fabricated.
+        regressionCheck: Stage 3 2409 tris bounds [30.84, 18.95, 60.01]; stage 5 2553 tris bounds [30.84, 18.95,
+          60.01]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-12001159:
     gersId: null
     nrhpRefs:
@@ -505,19 +1010,57 @@ models:
     gersId: b727fffc-f70b-443d-8f91-56f4628cfb31
     nrhpRefs:
     - '72001268'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '72001268'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 72001268/candidate.gltf
+    modelPath: models/washington/clark/72001268/candidate.gltf
+    bytes: 77621
+    sha256: 2a42d34b832977a28605b3f65c27bdcad938d465a2f75cdb209d39e800407010
+    web:
+    - ref: '72001268'
+      name: Covington House
+      city: Vancouver
+      county: Clark
+      address: 4208 Main St.
+      lon: -122.6663152
+      lat: 45.6522899
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: b727fffc-f70b-443d-8f91-56f4628cfb31
+      confidence: low
+      provisional: true
+      bytes: 77621
+      path: models/washington/clark/72001268/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Low-confidence match
+      - Log coursing approximated
+      - Rear wing in footprint rectangle
+      footprintMismatch: Low-confidence match; Log coursing approximated; Rear wing in footprint rectangle
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001268.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001268.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001268
+      matchEvidence:
+      - NRHP point 46.3 m from footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id012
+        massing: 3.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.0
+        footprint: 2.5
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '72001268'
@@ -565,23 +1108,119 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001268.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001268.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001268
+      model:
+        slug: '72001268'
+        name: Covington House
+        nrhpRef: '72001268'
+        buildingId: b727fffc-f70b-443d-8f91-56f4628cfb31
+        eaveHeightM: 3.6
+        totalHeightM: 6.0
+        lon: -122.6663152
+        lat: 45.6522899
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/72001268/candidate.gltf
+        bytes: 77621
+        sha256: 2a42d34b832977a28605b3f65c27bdcad938d465a2f75cdb209d39e800407010
+        triangles: 488
+        boundsM:
+        - 21.4
+        - 7.02
+        - 12.42
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/72001268/sculpt.py
+          review: models/washington/clark/72001268/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Log house rectangle with rear wing, simple gable cedar-shake roof, clapboard gable ends, large chimney
+        at one end; photo: horizontal logs, small porch/awning, stone chimney left, few windows.'
+      - 'Photos p.1 viewed: looking east, log walls, gable roof, chimney.'
+      - Overture 2026-12-16.0 footprint 20.6 x 10.8 m, fill 1.00, area 223 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: Low-confidence match; Log coursing approximated; Rear wing in footprint rectangle
+      anchor:
+        lon: -122.6663152
+        lat: 45.6522899
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.0
+          materials: 3.0
+          footprint: 2.5
+          mean: 3.0
+        finalScores: *id012
+        largestFix: chimney cap missing; added cap, log rhythm unchanged.
+        regressionCheck: Stage 3 476 tris bounds [21.4, 6.9, 12.42]; stage 5 488 tris bounds [21.4, 7.02, 12.42];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   daddcba3-d0ea-4388-a859-b2d4cac4d30d:
     gersId: daddcba3-d0ea-4388-a859-b2d4cac4d30d
     nrhpRefs:
     - '83003322'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003322/candidate.gltf
+    modelPath: models/washington/clark/83003322/candidate.gltf
+    bytes: 318518
+    sha256: c2697ff429e65d9d46c2ad42bb83a578cf2b58dc7f13284baa2e73ab5b44c3d5
+    web:
+    - ref: '83003322'
+      name: Elks Building
+      city: Vancouver
+      county: Clark
+      address: 916 Main St.
+      lon: -122.6718927
+      lat: 45.6286189
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: daddcba3-d0ea-4388-a859-b2d4cac4d30d
+      confidence: medium
+      provisional: false
+      bytes: 318518
+      path: models/washington/clark/83003322/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Oriel/urns simplified
+      - One-story addition roofed at main eave
+      footprintMismatch: Oriel/urns simplified; One-story addition roofed at main eave
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003322.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003322.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003322
+      matchEvidence:
+      - NRHP point 20.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '83003322'
@@ -627,23 +1266,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003322.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003322.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003322
+      model:
+        slug: '83003322'
+        name: Elks Building
+        nrhpRef: '83003322'
+        buildingId: daddcba3-d0ea-4388-a859-b2d4cac4d30d
+        eaveHeightM: 11.5
+        totalHeightM: 12.2
+        lon: -122.6718927
+        lat: 45.6286189
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/83003322/candidate.gltf
+        bytes: 318518
+        sha256: c2697ff429e65d9d46c2ad42bb83a578cf2b58dc7f13284baa2e73ab5b44c3d5
+        triangles: 2154
+        boundsM:
+        - 30.88
+        - 11.95
+        - 18.53
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/83003322/sculpt.py
+          review: models/washington/clark/83003322/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Three-story brick Elks lodge rectangular, one-story south addition, storefronts/awnings Main St, corbelled
+        arch door, concrete cornice, pavilion bay with quoined surround/spandrel/urns, third-floor oriel window,
+        bracketed cornice/parapet.'
+      - 'Photos p.1 viewed: east/north facades, corner pavilion/oriel, awnings, parapet.'
+      - Overture 2026-12-16.0 footprint 30.6 x 16.5 m, fill 0.97, area 490 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Oriel/urns simplified; One-story addition roofed at main eave
+      anchor:
+        lon: -122.6718927
+        lat: 45.6286189
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id014
+        largestFix: pavilion pilaster rhythm missing; added bay pilasters, arch rhythm unchanged.
+        regressionCheck: Stage 3 2034 tris bounds [30.88, 11.95, 18.53]; stage 5 2154 tris bounds [30.88, 11.95,
+          18.53]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   eb209632-ede8-4929-80e9-f854426ee01d:
     gersId: eb209632-ede8-4929-80e9-f854426ee01d
     nrhpRefs:
     - '79002529'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002529/candidate.gltf
+    modelPath: models/washington/clark/79002529/candidate.gltf
+    bytes: 821412
+    sha256: c657c107cc8b09d98fd3d6b1bfb4752dfae12893d0e1047586456a5c16c80d69
+    web:
+    - ref: '79002529'
+      name: Evergreen Hotel
+      city: Vancouver
+      county: Clark
+      address: 500 Main St.
+      lon: -122.6721057
+      lat: 45.6252229
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: eb209632-ede8-4929-80e9-f854426ee01d
+      confidence: high
+      provisional: false
+      bytes: 821412
+      path: models/washington/clark/79002529/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Balconies/projecting tile roofs simplified to bands
+      - Corner bay massing in footprint polygon
+      footprintMismatch: Balconies/projecting tile roofs simplified to bands; Corner bay massing in footprint polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002529.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002529.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002529
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id016
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '79002529'
@@ -691,23 +1428,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002529.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002529.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002529
+      model:
+        slug: '79002529'
+        name: Evergreen Hotel
+        nrhpRef: '79002529'
+        buildingId: eb209632-ede8-4929-80e9-f854426ee01d
+        eaveHeightM: 19.0
+        totalHeightM: 20.4
+        lon: -122.6721057
+        lat: 45.6252229
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/79002529/candidate.gltf
+        bytes: 821412
+        sha256: c657c107cc8b09d98fd3d6b1bfb4752dfae12893d0e1047586456a5c16c80d69
+        triangles: 5666
+        boundsM:
+        - 32.9
+        - 20.4
+        - 46.48
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/79002529/sculpt.py
+          review: models/washington/clark/79002529/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Multi-story hotel (photo 6 stories), Spanish-tile projecting roof forms at fifth story, round-arch
+        window/balcony motifs, regular hotel windows, ground storefront/entrance, flat/hipped tile roofline, light
+        stucco/brick walls.'
+      - 'Photos p.1 viewed: southeast view Fifth/Main, tall hotel block, tile roof accents, corner tower-like bay.'
+      - Overture 2026-12-16.0 footprint 45.6 x 30.5 m, fill 0.90, area 1249 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Balconies/projecting tile roofs simplified to bands; Corner bay massing in footprint polygon
+      anchor:
+        lon: -122.6721057
+        lat: 45.6252229
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id016
+        largestFix: belt course at tile-roof story missing; added band, arch grid unchanged.
+        regressionCheck: Stage 3 5650 tris bounds [32.9, 20.4, 46.48]; stage 5 5666 tris bounds [32.9, 20.4, 46.48];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   d711d548-ef7e-478e-949d-356f9dd00254:
     gersId: d711d548-ef7e-478e-949d-356f9dd00254
     nrhpRefs:
     - '06000135'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 06000135/candidate.gltf
+    modelPath: models/washington/clark/06000135/candidate.gltf
+    bytes: 145505
+    sha256: cb1ed60cadd1badf07342669dc72aef74d2a7c518ffc52d041d2869646128a9a
+    web:
+    - ref: '06000135'
+      name: Farrell Building
+      city: Camas
+      county: Clark
+      address: 305 NE 4th Ave.
+      lon: -122.4049854
+      lat: 45.5856791
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d711d548-ef7e-478e-949d-356f9dd00254
+      confidence: high
+      provisional: true
+      bytes: 145505
+      path: models/washington/clark/06000135/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Angled storefront simplified
+      - Awnings as canopy slab
+      footprintMismatch: Angled storefront simplified; Awnings as canopy slab
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000135.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000135.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000135
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id018
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '06000135'
@@ -754,6 +1588,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000135.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000135.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000135
+      model:
+        slug: '06000135'
+        name: Farrell Building
+        nrhpRef: '06000135'
+        buildingId: d711d548-ef7e-478e-949d-356f9dd00254
+        eaveHeightM: 7.6
+        totalHeightM: 8.3
+        lon: -122.4049854
+        lat: 45.5856791
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/06000135/candidate.gltf
+        bytes: 145505
+        sha256: cb1ed60cadd1badf07342669dc72aef74d2a7c518ffc52d041d2869646128a9a
+        triangles: 972
+        boundsM:
+        - 32.61
+        - 8.05
+        - 34.97
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/06000135/sculpt.py
+          review: models/washington/clark/06000135/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story Commercial Style concrete building, flat built-up roof behind simple parapet, angled western
+        storefront, recessed aluminum storefront bays with transoms, upper windows; photo shows awnings and shingled
+        upper walls at SW corner.'
+      - 'Photos p.1 viewed: SW corner, storefront awnings, upper windows, parapet.'
+      - Overture 2026-12-16.0 footprint 30.7 x 15.8 m, fill 1.00, area 482 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Angled storefront simplified; Awnings as canopy slab
+      anchor:
+        lon: -122.4049854
+        lat: 45.5856791
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id018
+        largestFix: storefront transom row missing; added transoms, upper rhythm unchanged.
+        regressionCheck: Stage 3 812 tris bounds [32.61, 8.05, 34.97]; stage 5 972 tris bounds [32.61, 8.05, 34.97];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-66000370:
     gersId: null
     nrhpRefs:
@@ -816,19 +1711,56 @@ models:
     gersId: 29bbc3f4-30a4-43b7-8511-a25571e9d61d
     nrhpRefs:
     - '92000697'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 1.5: matched footprint far smaller than nomination school; ships held pending rematch.'
+    heldRefs:
+    - '92000697'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92000697/candidate.gltf
+    modelPath: models/washington/clark/92000697/candidate.gltf
+    bytes: 77326
+    sha256: 871054dd7e79f55b6223f400e16b67489add808546bcb56bb54b29d56b76b7a2
+    web:
+    - ref: '92000697'
+      name: Glenwood School
+      city: Glenwood
+      county: Clark
+      address: Jct. of NE. 87th Ave. and NE. 134th St., SE corner
+      lon: -122.583035
+      lat: 45.7181799
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 29bbc3f4-30a4-43b7-8511-a25571e9d61d
+      confidence: low
+      provisional: true
+      bytes: 77326
+      path: models/washington/clark/92000697/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - 'Footprint 25 m2 vs 40x50 ft T school: wrong/partial footprint'
+      - T-plan wings cannot be read at this footprint scale
+      footprintMismatch: 'Footprint 25 m2 vs 40x50 ft T school: wrong/partial footprint; T-plan wings cannot be
+        read at this footprint scale'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000697.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000697.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000697
+      matchEvidence:
+      - NRHP point 1.9 m from footprint
+      judgeSelfCheck: &id020
+        massing: 2.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 1.5
+        mean: 2.8
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 1.5: matched footprint far smaller than nomination school; ships held pending rematch.'
     metadata:
       nrhp:
         ref: '92000697'
@@ -875,23 +1807,128 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000697.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000697.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000697
+      model:
+        slug: '92000697'
+        name: Glenwood School
+        nrhpRef: '92000697'
+        buildingId: 29bbc3f4-30a4-43b7-8511-a25571e9d61d
+        eaveHeightM: 4.4
+        totalHeightM: 7.0
+        lon: -122.583035
+        lat: 45.7181799
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/92000697/candidate.gltf
+        bytes: 77326
+        sha256: 871054dd7e79f55b6223f400e16b67489add808546bcb56bb54b29d56b76b7a2
+        triangles: 476
+        boundsM:
+        - 6.27
+        - 9.55
+        - 6.11
+        held: true
+        heldReason: 'Footprint fit 1.5: matched footprint far smaller than nomination school; ships held pending
+          rematch.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/92000697/sculpt.py
+          review: models/washington/clark/92000697/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Classical Revival T-shaped school ~40x50 ft, two gabled classroom wings at right angles, drop siding/cornerboards,
+        tall banded windows with hoods, open porch shed roof knee braces, square bay, pedimented gables, belfry.
+        Matched footprint is only 25 m2, far smaller than school.'
+      - 'Photos p.1 viewed: T school, gable wings, belfry, porch, tall windows.'
+      - Overture 2026-12-16.0 footprint 5.6 x 4.7 m, fill 0.96, area 25 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: 'Footprint 25 m2 vs 40x50 ft T school: wrong/partial footprint; T-plan wings cannot be
+        read at this footprint scale'
+      anchor:
+        lon: -122.583035
+        lat: 45.7181799
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.0
+          features: 3.5
+          materials: 3.5
+          footprint: 1.5
+          mean: 2.8
+        finalScores: *id020
+        largestFix: belfry finial missing; added finial, window rhythm unchanged.
+        regressionCheck: Stage 3 428 tris bounds [6.27, 8.5, 6.11]; stage 5 476 tris bounds [6.27, 9.55, 6.11];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   35883f9d-af51-4592-a547-7e73506b5270:
     gersId: 35883f9d-af51-4592-a547-7e73506b5270
     nrhpRefs:
     - '82004202'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '82004202'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004202/candidate.gltf
+    modelPath: models/washington/clark/82004202/candidate.gltf
+    bytes: 190404
+    sha256: cd03557505936a5a6b66901be9afc0ebb89eb35403fc1e99c4a9c305cb1e59a1
+    web:
+    - ref: '82004202'
+      name: Green, Albert and Letha, House and Barn
+      city: Battle Ground
+      county: Clark
+      address: 25716 NE Lewisville Hwy.
+      lon: -122.5479241
+      lat: 45.8091095
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 35883f9d-af51-4592-a547-7e73506b5270
+      confidence: high
+      provisional: false
+      bytes: 190404
+      path: models/washington/clark/82004202/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Third-story pavilion simplified to cupola mass
+      - Barn not modelled (matched house)
+      - T-plan additions in footprint polygon
+      footprintMismatch: Third-story pavilion simplified to cupola mass; Barn not modelled (matched house); T-plan
+        additions in footprint polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004202.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004202.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004202
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact address 8.0 m from footprint
+      - name similarity 0.40
+      judgeSelfCheck: &id022
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '82004202'
@@ -939,23 +1976,125 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004202.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004202.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004202
+      model:
+        slug: '82004202'
+        name: Green, Albert and Letha, House and Barn
+        nrhpRef: '82004202'
+        buildingId: 35883f9d-af51-4592-a547-7e73506b5270
+        eaveHeightM: 6.8
+        totalHeightM: 9.6
+        lon: -122.5479241
+        lat: 45.8091095
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/82004202/candidate.gltf
+        bytes: 190404
+        sha256: cd03557505936a5a6b66901be9afc0ebb89eb35403fc1e99c4a9c305cb1e59a1
+        triangles: 1260
+        boundsM:
+        - 21.56
+        - 13.55
+        - 21.17
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/82004202/sculpt.py
+          review: models/washington/clark/82004202/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story woodframe farmhouse T-plan gable roofs, kitchen wing replaced by two-story west addition/screened
+        porch, north upper gabled bay over porch, wide veranda west/south, third-story open pavilion with gable-on-hip
+        roof; barn 60x60 ft separate.'
+      - 'Photos p.1 viewed: south elevation, pagoda-like third-story pavilion, veranda, gable wings.'
+      - Overture 2026-12-16.0 footprint 14.1 x 15.3 m, fill 0.82, area 177 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Third-story pavilion simplified to cupola mass; Barn not modelled (matched house); T-plan
+        additions in footprint polygon
+      anchor:
+        lon: -122.5479241
+        lat: 45.8091095
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id022
+        largestFix: veranda rail missing; added rail, pavilion/window rhythm unchanged.
+        regressionCheck: Stage 3 1102 tris bounds [21.56, 13.55, 21.17]; stage 5 1260 tris bounds [21.56, 13.55,
+          21.17]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   f3b969a7-f4c9-4bf6-81b6-bd63670da99c:
     gersId: f3b969a7-f4c9-4bf6-81b6-bd63670da99c
     nrhpRefs:
     - '79002526'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '79002526'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002526/candidate.gltf
+    modelPath: models/washington/clark/79002526/candidate.gltf
+    bytes: 148107
+    sha256: bf009c5a164fbab176e8e85ff73bef93ccca2655c0d01bab1418dbf30005d004
+    web:
+    - ref: '79002526'
+      name: Heisen, Henry, House
+      city: Heisson
+      county: Clark
+      address: 27904 NE 174th Ave.
+      lon: -122.49382
+      lat: 45.8248244
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f3b969a7-f4c9-4bf6-81b6-bd63670da99c
+      confidence: medium
+      provisional: false
+      bytes: 148107
+      path: models/washington/clark/79002526/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Decorative gable screen simplified to brackets
+      - Porch enclosure simplified
+      footprintMismatch: Decorative gable screen simplified to brackets; Porch enclosure simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002526.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002526.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002526
+      matchEvidence:
+      - NRHP point 3.1 m from footprint
+      - exact address 16.7 m from footprint
+      judgeSelfCheck: &id024
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '79002526'
@@ -1002,23 +2141,125 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002526.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002526.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002526
+      model:
+        slug: '79002526'
+        name: Heisen, Henry, House
+        nrhpRef: '79002526'
+        buildingId: f3b969a7-f4c9-4bf6-81b6-bd63670da99c
+        eaveHeightM: 6.4
+        totalHeightM: 9.4
+        lon: -122.49382
+        lat: 45.8248244
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/79002526/candidate.gltf
+        bytes: 148107
+        sha256: bf009c5a164fbab176e8e85ff73bef93ccca2655c0d01bab1418dbf30005d004
+        triangles: 972
+        boundsM:
+        - 14.34
+        - 10.3
+        - 20.49
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/79002526/sculpt.py
+          review: models/washington/clark/79002526/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story wood-frame house, concrete foundation replacing timber posts, shiplap/cedar siding, west
+        porch partly enclosed, low porch railings, one remaining chimney; photo: narrow front gable with decorative
+        Stick gable screen, paired windows, side porch.'
+      - 'Photos p.1 viewed: west elevation, steep gable, decorative gable, porch right.'
+      - Overture 2026-12-16.0 footprint 19.5 x 12.7 m, fill 0.78, area 194 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: Decorative gable screen simplified to brackets; Porch enclosure simplified
+      anchor:
+        lon: -122.49382
+        lat: 45.8248244
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id024
+        largestFix: porch rail missing; added rail, gable/window rhythm unchanged.
+        regressionCheck: Stage 3 814 tris bounds [14.34, 10.3, 20.49]; stage 5 972 tris bounds [14.34, 10.3, 20.49];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   3c2e2e91-bcaa-4626-a4e1-a91ac461a999:
     gersId: 3c2e2e91-bcaa-4626-a4e1-a91ac461a999
     nrhpRefs:
     - '78002737'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '78002737'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002737/candidate.gltf
+    modelPath: models/washington/clark/78002737/candidate.gltf
+    bytes: 168718
+    sha256: e20b4ec5c20c40b5b1e98c677d28cdbdc290184b9f8c6474e4f4d4ab4fba5a0c
+    web:
+    - ref: '78002737'
+      name: Hidden Houses
+      city: Vancouver
+      county: Clark
+      address: 100 and 110 W. 13th St.
+      lon: -122.672443
+      lat: 45.6312693
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 3c2e2e91-bcaa-4626-a4e1-a91ac461a999
+      confidence: medium
+      provisional: false
+      bytes: 168718
+      path: models/washington/clark/78002737/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Only matched house modelled; second house/barn/shed separate
+      - Which Hidden house footprint represents is inferred
+      footprintMismatch: Only matched house modelled; second house/barn/shed separate; Which Hidden house footprint
+        represents is inferred
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002737.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002737.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002737
+      matchEvidence:
+      - NRHP point 1.4 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id026
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '78002737'
@@ -1065,24 +2306,125 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002737.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002737.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002737
+      model:
+        slug: '78002737'
+        name: Hidden Houses
+        nrhpRef: '78002737'
+        buildingId: 3c2e2e91-bcaa-4626-a4e1-a91ac461a999
+        eaveHeightM: 7.0
+        totalHeightM: 10.6
+        lon: -122.672443
+        lat: 45.6312693
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/78002737/candidate.gltf
+        bytes: 168718
+        sha256: e20b4ec5c20c40b5b1e98c677d28cdbdc290184b9f8c6474e4f4d4ab4fba5a0c
+        triangles: 1112
+        boundsM:
+        - 12.48
+        - 11.5
+        - 12.54
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/78002737/sculpt.py
+          review: models/washington/clark/78002737/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two Hidden houses + brick barn/buggy shed; matched footprint is one essentially square two-story house
+        with steeply pitched pyramidal roof, asymmetrical plan/roof, porch on short wood columns/brick piers, chimneys,
+        dormers.'
+      - 'Photos p.1 viewed: Foster house left, Lowell house right from 13th/Main, porches, steep roofs, chimneys.'
+      - Overture 2026-12-16.0 footprint 11.8 x 11.1 m, fill 1.00, area 130 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Only matched house modelled; second house/barn/shed separate; Which Hidden house footprint
+        represents is inferred
+      anchor:
+        lon: -122.672443
+        lat: 45.6312693
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id026
+        largestFix: porch rail missing; added rail, square rhythm unchanged.
+        regressionCheck: Stage 3 954 tris bounds [12.48, 11.5, 12.54]; stage 5 1112 tris bounds [12.48, 11.5, 12.54];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   0a065856-18c6-4076-98d5-f533c71ca518:
     gersId: 0a065856-18c6-4076-98d5-f533c71ca518
     nrhpRefs:
     - '78002738'
     - '95000804'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex academy footprint with additions; ships held, quality noted.'
+    heldRefs:
+    - '78002738'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002738/candidate.gltf
+    modelPath: models/washington/clark/78002738/candidate.gltf
+    bytes: 552555
+    sha256: 6f119f4e291becb6a706fbeab7079d8f9cdfb2fb4b2d70fd0c67d79d4642c25e
+    web:
+    - ref: '78002738'
+      name: House of Providence
+      city: Vancouver
+      county: Clark
+      address: 400 E. Evergreen Blvd.
+      lon: -122.6683351
+      lat: 45.629383
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0a065856-18c6-4076-98d5-f533c71ca518
+      confidence: high
+      provisional: false
+      bytes: 552555
+      path: models/washington/clark/78002738/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Complex footprint fill 0.57, wings roofed as one hip
+      - Pediment/hood mould ornament simplified
+      footprintMismatch: Complex footprint fill 0.57, wings roofed as one hip; Pediment/hood mould ornament simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002738.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002738.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002738
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id028
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex academy footprint with additions; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '78002738'
@@ -1208,23 +2550,126 @@ models:
         lat: 45.6294692
         addressKeys:
         - 411 e evergreen
+      model:
+        slug: '78002738'
+        name: House of Providence
+        nrhpRef: '78002738'
+        buildingId: 0a065856-18c6-4076-98d5-f533c71ca518
+        eaveHeightM: 12.5
+        totalHeightM: 15.5
+        lon: -122.6683351
+        lat: 45.629383
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/78002738/candidate.gltf
+        bytes: 552555
+        sha256: 6f119f4e291becb6a706fbeab7079d8f9cdfb2fb4b2d70fd0c67d79d4642c25e
+        triangles: 3780
+        boundsM:
+        - 75.18
+        - 20.5
+        - 50.33
+        held: true
+        heldReason: 'Footprint fit 2.5: complex academy footprint with additions; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/78002738/sculpt.py
+          review: models/washington/clark/78002738/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Three-story brick academy + full basement, west wing/kitchen/service additions, central pedimented
+        south entrance bay with corbelled hood moulds/keystones, regular windows, hip roof and central cupola/belfry
+        in photo, symmetrical wings.'
+      - 'Photos p.1 viewed: south elevation Evergreen Blvd, central tower/cupola, brick wings, hip roof.'
+      - Overture 2026-12-16.0 footprint 50.1 x 74.2 m, fill 0.57, area 2122 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Complex footprint fill 0.57, wings roofed as one hip; Pediment/hood mould ornament simplified
+      anchor:
+        lon: -122.6683351
+        lat: 45.629383
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id028
+        largestFix: cupola/belfry openings missing; added tower windows, facade grid unchanged.
+        regressionCheck: Stage 3 3708 tris bounds [75.18, 20.5, 50.33]; stage 5 3780 tris bounds [75.18, 20.5, 50.33];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a1f919af-beb5-4663-8965-d9823238e958:
     gersId: a1f919af-beb5-4663-8965-d9823238e958
     nrhpRefs:
     - '12000421'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '12000421'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 12000421/candidate.gltf
+    modelPath: models/washington/clark/12000421/candidate.gltf
+    bytes: 116973
+    sha256: 975cf4a4f4fdff950cae84aa349e1f96cfc2ff571dcb7aa3d243ceca1e3e4c43
+    web:
+    - ref: '12000421'
+      name: Kiggins Theater
+      city: Vancouver
+      county: Clark
+      address: 1011 Main St.
+      lon: -122.6712908
+      lat: 45.6292422
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a1f919af-beb5-4663-8965-d9823238e958
+      confidence: high
+      provisional: false
+      bytes: 116973
+      path: models/washington/clark/12000421/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Photos not digitized
+      - Auditorium/lobby parapet levels simplified to one eave
+      - Marquee lettering not fabricated
+      footprintMismatch: Photos not digitized; Auditorium/lobby parapet levels simplified to one eave; Marquee lettering
+        not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000421.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000421.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000421
+      matchEvidence:
+      - NRHP point 8.2 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id030
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '12000421'
@@ -1271,6 +2716,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000421.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000421.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000421
+      model:
+        slug: '12000421'
+        name: Kiggins Theater
+        nrhpRef: '12000421'
+        buildingId: a1f919af-beb5-4663-8965-d9823238e958
+        eaveHeightM: 10.5
+        totalHeightM: 11.2
+        lon: -122.6712908
+        lat: 45.6292422
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/12000421/candidate.gltf
+        bytes: 116973
+        sha256: 975cf4a4f4fdff950cae84aa349e1f96cfc2ff571dcb7aa3d243ceca1e3e4c43
+        triangles: 774
+        boundsM:
+        - 37.54
+        - 10.95
+        - 31.2
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/12000421/sculpt.py
+          review: models/washington/clark/12000421/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Art Deco/Moderne two-story theater, nearly square L footprint built to corner by one-story retail,
+        flat roof low parapet at three levels, four storefronts defined by full-height pilasters cast-stone bases
+        to parapet, angled storefront/transom, triangular marquee sign, concrete/stucco/terra cotta/brick.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 30.9 x 35.2 m, fill 0.64, area 696 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Photos not digitized; Auditorium/lobby parapet levels simplified to one eave; Marquee lettering
+        not fabricated
+      anchor:
+        lon: -122.6712908
+        lat: 45.6292422
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id030
+        largestFix: full-height storefront pilasters missing; added bay pilasters, marquee unchanged.
+        regressionCheck: Stage 3 678 tris bounds [37.54, 10.95, 31.2]; stage 5 774 tris bounds [37.54, 10.95, 31.2];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-89000216:
     gersId: null
     nrhpRefs:
@@ -1333,19 +2841,58 @@ models:
     gersId: ff0a8250-d260-4265-9fae-3701e20cb74c
     nrhpRefs:
     - '75001843'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '75001843'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001843/candidate.gltf
+    modelPath: models/washington/clark/75001843/candidate.gltf
+    bytes: 142055
+    sha256: 830370c43337a96a80624d7618144298633e28747e3b7b5126c39d6e6a036936
+    web:
+    - ref: '75001843'
+      name: Lancaster, Judge Columbia, House
+      city: Ridgefield
+      county: Clark
+      address: N of Ridgefield on Lancaster Rd.
+      lon: -122.7490736
+      lat: 45.8631302
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: ff0a8250-d260-4265-9fae-3701e20cb74c
+      confidence: medium
+      provisional: false
+      bytes: 142055
+      path: models/washington/clark/75001843/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Two-story portico simplified to one-story porch + balcony rail
+      - South wing addition in footprint polygon
+      footprintMismatch: Two-story portico simplified to one-story porch + balcony rail; South wing addition in
+        footprint polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001843.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001843.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001843
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id032
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '75001843'
@@ -1391,6 +2938,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001843.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001843.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001843
+      model:
+        slug: '75001843'
+        name: Lancaster, Judge Columbia, House
+        nrhpRef: '75001843'
+        buildingId: ff0a8250-d260-4265-9fae-3701e20cb74c
+        eaveHeightM: 7.2
+        totalHeightM: 10.0
+        lon: -122.7490736
+        lat: 45.8631302
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/75001843/candidate.gltf
+        bytes: 142055
+        sha256: 830370c43337a96a80624d7618144298633e28747e3b7b5126c39d6e6a036936
+        triangles: 924
+        boundsM:
+        - 19.4
+        - 10.9
+        - 26.9
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/75001843/sculpt.py
+          review: models/washington/clark/75001843/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: House main wing medium gable cedar roof east-west, centred north two-story portico four wood box columns
+        each floor supporting full-width second balcony and gable roof, main entrance + balcony door/transom, perpendicular
+        south wing/addition, fanlight, shed kitchen addition, chimney.'
+      - 'Photos p.1 viewed: north facade, two-story portico/balcony, gable roof, chimney.'
+      - Overture 2026-12-16.0 footprint 23.5 x 13.0 m, fill 0.83, area 254 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Two-story portico simplified to one-story porch + balcony rail; South wing addition in
+        footprint polygon
+      anchor:
+        lon: -122.7490736
+        lat: 45.8631302
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id032
+        largestFix: balcony rail missing; added rail at porch edge, portico rhythm unchanged.
+        regressionCheck: Stage 3 766 tris bounds [19.4, 10.9, 26.9]; stage 5 924 tris bounds [19.4, 10.9, 26.9];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-86001202:
     gersId: null
     nrhpRefs:
@@ -1453,19 +3063,60 @@ models:
     gersId: 350f7204-19d2-4422-94b7-a6f5d964cd36
     nrhpRefs:
     - '16000293'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex two-stage footprint fill 0.54; ships held, quality noted.'
+    heldRefs:
+    - '16000293'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 16000293/candidate.gltf
+    modelPath: models/washington/clark/16000293/candidate.gltf
+    bytes: 140739
+    sha256: b8cc42ec75c12680cd187523a2bac1a0ae9861e541bd5732b40695baada4f37c
+    web:
+    - ref: '16000293'
+      name: Luepke Florist
+      city: Vancouver
+      county: Clark
+      address: 1300 Washington St.
+      lon: -122.672964
+      lat: 45.6312382
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 350f7204-19d2-4422-94b7-a6f5d964cd36
+      confidence: high
+      provisional: false
+      bytes: 140739
+      path: models/washington/clark/16000293/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id033
+      - Photos not digitized
+      - Complex fill 0.54, two-stage addition as one mass
+      - Curving display window simplified flat
+      - Neon lettering not fabricated
+      footprintMismatch: Photos not digitized; Complex fill 0.54, two-stage addition as one mass; Curving display
+        window simplified flat; Neon lettering not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000293.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000293.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000293
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id034
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex two-stage footprint fill 0.54; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '16000293'
@@ -1513,23 +3164,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000293.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000293.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000293
+      model:
+        slug: '16000293'
+        name: Luepke Florist
+        nrhpRef: '16000293'
+        buildingId: 350f7204-19d2-4422-94b7-a6f5d964cd36
+        eaveHeightM: 5.6
+        totalHeightM: 6.3
+        lon: -122.672964
+        lat: 45.6312382
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/16000293/candidate.gltf
+        bytes: 140739
+        sha256: b8cc42ec75c12680cd187523a2bac1a0ae9861e541bd5732b40695baada4f37c
+        triangles: 939
+        boundsM:
+        - 26.91
+        - 6.15
+        - 31.69
+        held: true
+        heldReason: 'Footprint fit 2.5: complex two-stage footprint fill 0.54; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/16000293/sculpt.py
+          review: models/washington/clark/16000293/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Moderne 1.5-story concrete florist built 1937 + c.1945 west addition 106x27 ft, flat asphalt roof,
+        curving angled display window, recessed 1.5-story entrance projecting above roof, central display bay surmounted
+        by nine glass-block windows, entry doors, neon signage (lettering not fabricated).'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 31.3 x 25.8 m, fill 0.54, area 438 m2; anchor footprint vertex-mean.
+      gaps: *id033
+      iterations: 5
+      judgeSelfCheck: *id034
+      footprintMismatch: Photos not digitized; Complex fill 0.54, two-stage addition as one mass; Curving display
+        window simplified flat; Neon lettering not fabricated
+      anchor:
+        lon: -122.672964
+        lat: 45.6312382
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id034
+        largestFix: glass-block transom row missing; added transoms over storefronts, display rhythm unchanged.
+        regressionCheck: Stage 3 759 tris bounds [26.91, 6.15, 31.69]; stage 5 939 tris bounds [26.91, 6.15, 31.69];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   d923625d-e367-4a97-8fc3-1148132d8ca8:
     gersId: d923625d-e367-4a97-8fc3-1148132d8ca8
     nrhpRefs:
     - '14001142'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence farmstead house match; ships held, quality noted.'
+    heldRefs:
+    - '14001142'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14001142/candidate.gltf
+    modelPath: models/washington/clark/14001142/candidate.gltf
+    bytes: 161614
+    sha256: 944008b094834e80139f9f529305c5fe78d6b0289417fc7655c4c96c4de90a25
+    web:
+    - ref: '14001142'
+      name: Meyer, Heye H. and Eva, Farmstead
+      city: Vancouver
+      county: Clark
+      address: 13705 NE. 50th Ave.
+      lon: -122.6197519
+      lat: 45.7211571
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d923625d-e367-4a97-8fc3-1148132d8ca8
+      confidence: low
+      provisional: true
+      bytes: 161614
+      path: models/washington/clark/14001142/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Photos not digitized
+      - Low-confidence match, farm buildings separate
+      - Enclosed porch simplified open
+      footprintMismatch: Photos not digitized; Low-confidence match, farm buildings separate; Enclosed porch simplified
+        open
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001142.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001142.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001142
+      matchEvidence:
+      - NRHP point 21.5 m from footprint
+      - exact address 25.0 m from footprint
+      judgeSelfCheck: &id036
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence farmstead house match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '14001142'
@@ -1577,23 +3329,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001142.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001142.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001142
+      model:
+        slug: '14001142'
+        name: Meyer, Heye H. and Eva, Farmstead
+        nrhpRef: '14001142'
+        buildingId: d923625d-e367-4a97-8fc3-1148132d8ca8
+        eaveHeightM: 4.0
+        totalHeightM: 6.6
+        lon: -122.6197519
+        lat: 45.7211571
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/14001142/candidate.gltf
+        bytes: 161614
+        sha256: 944008b094834e80139f9f529305c5fe78d6b0289417fc7655c4c96c4de90a25
+        triangles: 1060
+        boundsM:
+        - 11.22
+        - 7.5
+        - 10.24
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence farmstead house match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/14001142/sculpt.py
+          review: models/washington/clark/14001142/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Craftsman farmstead: 1.5-story rectangular weatherboard/shingle house, brick chimney, enclosed full-width
+        porch low gable roof brackets, shed dormer west slope, rear/side additions; gambrel barn, garage, pump house
+        separate. Matched footprint 90 m2 likely house only, low-confidence.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 10.4 x 8.7 m, fill 1.00, area 90 m2; anchor footprint vertex-mean.
+      gaps: *id035
+      iterations: 5
+      judgeSelfCheck: *id036
+      footprintMismatch: Photos not digitized; Low-confidence match, farm buildings separate; Enclosed porch simplified
+        open
+      anchor:
+        lon: -122.6197519
+        lat: 45.7211571
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id036
+        largestFix: porch brackets emphasis added; Craftsman rhythm unchanged.
+        regressionCheck: Stage 3 952 tris bounds [11.22, 7.5, 10.24]; stage 5 1060 tris bounds [11.22, 7.5, 10.24];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   166287b4-b149-46b7-bd29-c8b308ed998b:
     gersId: 166287b4-b149-46b7-bd29-c8b308ed998b
     nrhpRefs:
     - '100008454'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: No digitized nomination sources; inferred school massing ships held pending source review.
+    heldRefs:
+    - '100008454'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100008454/candidate.gltf
+    modelPath: models/washington/clark/100008454/candidate.gltf
+    bytes: 224970
+    sha256: 502393f8aa737f268dc8817c2c83e9ed48e0158a327a85963862d9657a43c636
+    web:
+    - ref: '100008454'
+      name: Northrop Primary School
+      city: Vancouver
+      county: Clark
+      address: 611 Grand Blvd.
+      lon: -122.6379255
+      lat: 45.6242809
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 166287b4-b149-46b7-bd29-c8b308ed998b
+      confidence: medium
+      provisional: false
+      bytes: 224970
+      path: models/washington/clark/100008454/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id037
+      - Text/photos not digitized
+      - Facade/material/roof inferred from footprint+height only
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint+height only
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008454.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008454.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008454
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id038
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.0
+        mean: 2.6
+      independentReview: false
+      verdict: HELD
+      heldReason: No digitized nomination sources; inferred school massing ships held pending source review.
     metadata:
       nrhp:
         ref: '100008454'
@@ -1639,6 +3489,66 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008454.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008454.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008454
+      model:
+        slug: '100008454'
+        name: Northrop Primary School
+        nrhpRef: '100008454'
+        buildingId: 166287b4-b149-46b7-bd29-c8b308ed998b
+        eaveHeightM: 8.2
+        totalHeightM: 8.9
+        lon: -122.6379255
+        lat: 45.6242809
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/100008454/candidate.gltf
+        bytes: 224970
+        sha256: 502393f8aa737f268dc8817c2c83e9ed48e0158a327a85963862d9657a43c636
+        triangles: 1500
+        boundsM:
+        - 19.78
+        - 8.65
+        - 85.42
+        held: true
+        heldReason: No digitized nomination sources; inferred school massing ships held pending source review.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/100008454/sculpt.py
+          review: models/washington/clark/100008454/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Nomination Text/Photos not digitized; no S7 evidence. Long school footprint 85x18 m fill 0.98, Overture
+        height 8.9 m, medium match. Model is footprint massing + classroom bay rhythm inferred, explicitly labelled.'
+      - Not digitized; not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 85.2 x 18.0 m, fill 0.98, area 1507 m2; anchor footprint vertex-mean.
+      gaps: *id037
+      iterations: 5
+      judgeSelfCheck: *id038
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint+height only
+      anchor:
+        lon: -122.6379255
+        lat: 45.6242809
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.0
+          materials: 2.5
+          footprint: 3.0
+          mean: 2.5
+        finalScores: *id038
+        largestFix: entrance steps emphasis added; classroom grid unchanged. Still inferred.
+        regressionCheck: Stage 3 1452 tris bounds [19.45, 8.65, 85.42]; stage 5 1500 tris bounds [19.78, 8.65, 85.42];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-74001948:
     gersId: null
     nrhpRefs:
@@ -1759,19 +3669,58 @@ models:
     gersId: 36b485a1-723c-4d43-b9dc-d9b5d346ec25
     nrhpRefs:
     - '87000413'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: oversize/long farm footprint vs log house; ships held, quality noted.'
+    heldRefs:
+    - '87000413'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000413/candidate.gltf
+    modelPath: models/washington/clark/87000413/candidate.gltf
+    bytes: 173606
+    sha256: ec11b86b8d26d031a0bc77b9764d1566feb1f26e2b0f37b62fb35857cbd6fea4
+    web:
+    - ref: '87000413'
+      name: Pomeroy Farm
+      city: Yacolt
+      county: Clark
+      address: 20902 N.E. Lucia Falls Rd.
+      lon: -122.4595664
+      lat: 45.8408642
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 36b485a1-723c-4d43-b9dc-d9b5d346ec25
+      confidence: medium
+      provisional: false
+      bytes: 173606
+      path: models/washington/clark/87000413/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Footprint long rectangle may merge farm structures
+      - Log first story approximated
+      - Barn/other buildings not modelled
+      footprintMismatch: Footprint long rectangle may merge farm structures; Log first story approximated; Barn/other
+        buildings not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000413.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000413.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000413
+      matchEvidence:
+      - NRHP point 22.8 m from footprint
+      - NRHP polygon overlap 1.00
+      judgeSelfCheck: &id040
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: oversize/long farm footprint vs log house; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '87000413'
@@ -1818,23 +3767,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000413.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000413.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000413
+      model:
+        slug: '87000413'
+        name: Pomeroy Farm
+        nrhpRef: '87000413'
+        buildingId: 36b485a1-723c-4d43-b9dc-d9b5d346ec25
+        eaveHeightM: 6.4
+        totalHeightM: 9.4
+        lon: -122.4595664
+        lat: 45.8408642
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/87000413/candidate.gltf
+        bytes: 173606
+        sha256: ec11b86b8d26d031a0bc77b9764d1566feb1f26e2b0f37b62fb35857cbd6fea4
+        triangles: 1148
+        boundsM:
+        - 33.85
+        - 10.3
+        - 19.19
+        held: true
+        heldReason: 'Footprint fit 2.5: oversize/long farm footprint vs log house; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/87000413/sculpt.py
+          review: models/washington/clark/87000413/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Farm log house: two-story side-gable rectangle, first story logs, frame second story drop siding, shed
+        porch across facade interrupted by central gable, shed wall dormer, regular double-hung/casement fenestration;
+        barn and other farm buildings separate. Matched footprint 403 m2 long rectangle may include more than house.'
+      - 'Photos p.1 viewed: southern facade log house, broad gable roof, porch/central gable, dormer.'
+      - Overture 2026-12-16.0 footprint 31.3 x 12.9 m, fill 1.00, area 403 m2; anchor footprint vertex-mean.
+      gaps: *id039
+      iterations: 5
+      judgeSelfCheck: *id040
+      footprintMismatch: Footprint long rectangle may merge farm structures; Log first story approximated; Barn/other
+        buildings not modelled
+      anchor:
+        lon: -122.4595664
+        lat: 45.8408642
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id040
+        largestFix: porch rail missing; added rail, log/frame rhythm unchanged.
+        regressionCheck: Stage 3 990 tris bounds [33.85, 10.3, 19.19]; stage 5 1148 tris bounds [33.85, 10.3, 19.19];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   f644bc4f-a542-4312-939e-657ad5fae95b:
     gersId: f644bc4f-a542-4312-939e-657ad5fae95b
     nrhpRefs:
     - '93000368'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '93000368'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 93000368/candidate.gltf
+    modelPath: models/washington/clark/93000368/candidate.gltf
+    bytes: 176502
+    sha256: 8c780c0651f06ff5dffd932ca9084f90f6f0bc7cae3fa3152fd3eb37f3aab5c2
+    web:
+    - ref: '93000368'
+      name: Roffler, John, House
+      city: Camas
+      county: Clark
+      address: 1437 NE. Everett St.
+      lon: -122.4058723
+      lat: 45.5904779
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f644bc4f-a542-4312-939e-657ad5fae95b
+      confidence: medium
+      provisional: false
+      bytes: 176502
+      path: models/washington/clark/93000368/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id041
+      - L-plan wings in footprint polygon fill 0.77
+      - Cutaway bays simplified
+      footprintMismatch: L-plan wings in footprint polygon fill 0.77; Cutaway bays simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000368.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000368.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000368
+      matchEvidence:
+      - NRHP point 23.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id042
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '93000368'
@@ -1880,6 +3930,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000368.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000368.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000368
+      model:
+        slug: '93000368'
+        name: Roffler, John, House
+        nrhpRef: '93000368'
+        buildingId: f644bc4f-a542-4312-939e-657ad5fae95b
+        eaveHeightM: 7.0
+        totalHeightM: 10.2
+        lon: -122.4058723
+        lat: 45.5904779
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/93000368/candidate.gltf
+        bytes: 176502
+        sha256: 8c780c0651f06ff5dffd932ca9084f90f6f0bc7cae3fa3152fd3eb37f3aab5c2
+        triangles: 1163
+        boundsM:
+        - 13.61
+        - 12.0
+        - 12.52
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/93000368/sculpt.py
+          review: models/washington/clark/93000368/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Queen Anne two-story wood frame, L wings, open porch wraps facade between wings sheltering square entry
+        bay, engaged turret rises through eaves above roof, drop siding first story/shingles upper, brick chimney
+        at wing juncture, cutaway/box bays tall double-hung windows.'
+      - 'Photos p.1 viewed: looking SW, conical turret centre, gable wings, wraparound porch.'
+      - Overture 2026-12-16.0 footprint 11.3 x 11.8 m, fill 0.77, area 103 m2; anchor footprint vertex-mean.
+      gaps: *id041
+      iterations: 5
+      judgeSelfCheck: *id042
+      footprintMismatch: L-plan wings in footprint polygon fill 0.77; Cutaway bays simplified
+      anchor:
+        lon: -122.4058723
+        lat: 45.5904779
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id042
+        largestFix: turret windows missing; added tower windows, porch rhythm unchanged.
+        regressionCheck: Stage 3 1131 tris bounds [13.61, 12.0, 12.52]; stage 5 1163 tris bounds [13.61, 12.0, 12.52];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-95000304:
     gersId: null
     nrhpRefs:
@@ -2000,19 +4112,56 @@ models:
     gersId: 30b3ea99-5e0b-46a2-ae6f-d75b17bdada8
     nrhpRefs:
     - '73001867'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: footprint far larger than historic house; ships held pending rematch.'
+    heldRefs:
+    - '73001867'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001867/candidate.gltf
+    modelPath: models/washington/clark/73001867/candidate.gltf
+    bytes: 426178
+    sha256: 9cbcbbf66b946f78157cd186c9ff3384de7a48fda88e1199c39eb6c2fa662ac7
+    web:
+    - ref: '73001867'
+      name: Slocum House
+      city: Vancouver
+      county: Clark
+      address: 605 Esther St.
+      lon: -122.6756145
+      lat: 45.635273
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 30b3ea99-5e0b-46a2-ae6f-d75b17bdada8
+      confidence: medium
+      provisional: false
+      bytes: 426178
+      path: models/washington/clark/73001867/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Footprint 1054 m2 merges house with larger complex
+      - Octagonal projection simplified to cupola
+      footprintMismatch: Footprint 1054 m2 merges house with larger complex; Octagonal projection simplified to
+        cupola
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001867.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001867.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001867
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id044
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: footprint far larger than historic house; ships held pending rematch.'
     metadata:
       nrhp:
         ref: '73001867'
@@ -2057,23 +4206,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001867.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001867.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001867
+      model:
+        slug: '73001867'
+        name: Slocum House
+        nrhpRef: '73001867'
+        buildingId: 30b3ea99-5e0b-46a2-ae6f-d75b17bdada8
+        eaveHeightM: 8.2
+        totalHeightM: 11.0
+        lon: -122.6756145
+        lat: 45.635273
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/73001867/candidate.gltf
+        bytes: 426178
+        sha256: 9cbcbbf66b946f78157cd186c9ff3384de7a48fda88e1199c39eb6c2fa662ac7
+        triangles: 2898
+        boundsM:
+        - 32.15
+        - 15.2
+        - 38.89
+        held: true
+        heldReason: 'Footprint fit 2.0: footprint far larger than historic house; ships held pending rematch.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/73001867/sculpt.py
+          review: models/washington/clark/73001867/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Multi-story wood frame residence hip+gable roof, veranda porch around half perimeter, asymmetrical
+        plan/elevation, octagonal corner projection forming octagonal cupola; photo: Italianate bracketed eaves,
+        tall windows, wraparound porch columns, cupola, gable wing. Footprint 1054 m2 far larger than house.'
+      - 'Photos p.1 viewed: from south, wraparound porch, cupola, bracketed hip/gable roof.'
+      - Overture 2026-12-16.0 footprint 31.5 x 37.3 m, fill 0.90, area 1054 m2; anchor footprint vertex-mean.
+      gaps: *id043
+      iterations: 5
+      judgeSelfCheck: *id044
+      footprintMismatch: Footprint 1054 m2 merges house with larger complex; Octagonal projection simplified to
+        cupola
+      anchor:
+        lon: -122.6756145
+        lat: 45.635273
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.1
+        finalScores: *id044
+        largestFix: porch rail missing; added rail, Italianate rhythm unchanged.
+        regressionCheck: Stage 3 2740 tris bounds [32.15, 15.2, 38.89]; stage 5 2898 tris bounds [32.15, 15.2, 38.89];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   0b812929-0a0b-410f-a25b-ab6e5f0ee7b9:
     gersId: 0b812929-0a0b-410f-a25b-ab6e5f0ee7b9
     nrhpRefs:
     - '90000785'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '90000785'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000785/candidate.gltf
+    modelPath: models/washington/clark/90000785/candidate.gltf
+    bytes: 102045
+    sha256: 37dbec59d9579af4dd1066dbf4c07fed24374cb8c8557e7ea369a1ef480699c0
+    web:
+    - ref: '90000785'
+      name: Stanger, John, House
+      city: Vancouver
+      county: Clark
+      address: 9213 Evergreen Hwy.
+      lon: -122.5783936
+      lat: 45.6065598
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0b812929-0a0b-410f-a25b-ab6e5f0ee7b9
+      confidence: low
+      provisional: true
+      bytes: 102045
+      path: models/washington/clark/90000785/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id045
+      - Low-confidence match
+      - Rear kitchen wing in footprint
+      - Scroll brackets simplified
+      footprintMismatch: Low-confidence match; Rear kitchen wing in footprint; Scroll brackets simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000785.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000785.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000785
+      matchEvidence:
+      - NRHP point 21.3 m from footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id046
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '90000785'
@@ -2121,23 +4370,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000785.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000785.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000785
+      model:
+        slug: '90000785'
+        name: Stanger, John, House
+        nrhpRef: '90000785'
+        buildingId: 0b812929-0a0b-410f-a25b-ab6e5f0ee7b9
+        eaveHeightM: 4.2
+        totalHeightM: 6.8
+        lon: -122.5783936
+        lat: 45.6065598
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/90000785/candidate.gltf
+        bytes: 102045
+        sha256: 37dbec59d9579af4dd1066dbf4c07fed24374cb8c8557e7ea369a1ef480699c0
+        triangles: 648
+        boundsM:
+        - 17.36
+        - 7.7
+        - 15.88
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/90000785/sculpt.py
+          review: models/washington/clark/90000785/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Vernacular plank/weatherboard house 1.5 stories, brick foundation/piers, wood shake gable roof, central
+        brick chimney corbelled cap, paneled door, one-over-one sash, open hip-roof facade porch square posts/scroll
+        brackets, rear kitchen wing drop siding gable.'
+      - 'Photos p.1 viewed: south/east facades, porch across front, gable roof, chimney.'
+      - Overture 2026-12-16.0 footprint 13.6 x 9.1 m, fill 0.99, area 123 m2; anchor footprint vertex-mean.
+      gaps: *id045
+      iterations: 5
+      judgeSelfCheck: *id046
+      footprintMismatch: Low-confidence match; Rear kitchen wing in footprint; Scroll brackets simplified
+      anchor:
+        lon: -122.5783936
+        lat: 45.6065598
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id046
+        largestFix: porch rail missing; added rail, vernacular rhythm unchanged.
+        regressionCheck: Stage 3 490 tris bounds [17.36, 7.7, 15.88]; stage 5 648 tris bounds [17.36, 7.7, 15.88];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4491bedc-ed42-49cd-9a48-74efe001d89b:
     gersId: 4491bedc-ed42-49cd-9a48-74efe001d89b
     nrhpRefs:
     - '84004010'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84004010/candidate.gltf
+    modelPath: models/washington/clark/84004010/candidate.gltf
+    bytes: 245583
+    sha256: 6553cba76936d985a420ab40f61f0efdfc306432cb34c3da2ad2ea1e7b8dbc62
+    web:
+    - ref: '84004010'
+      name: U.S. National Bank Building
+      city: Vancouver
+      county: Clark
+      address: 601 Main St.
+      lon: -122.671357
+      lat: 45.6258578
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4491bedc-ed42-49cd-9a48-74efe001d89b
+      confidence: high
+      provisional: false
+      bytes: 245583
+      path: models/washington/clark/84004010/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id047
+      - Terra cotta ornament simplified
+      - Corner chamfer in footprint only if present
+      footprintMismatch: Terra cotta ornament simplified; Corner chamfer in footprint only if present
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84004010.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84004010.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84004010
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id048
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '84004010'
@@ -2183,23 +4529,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84004010.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84004010.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84004010
+      model:
+        slug: '84004010'
+        name: U.S. National Bank Building
+        nrhpRef: '84004010'
+        buildingId: 4491bedc-ed42-49cd-9a48-74efe001d89b
+        eaveHeightM: 17.5
+        totalHeightM: 18.3
+        lon: -122.671357
+        lat: 45.6258578
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/84004010/candidate.gltf
+        bytes: 245583
+        sha256: 6553cba76936d985a420ab40f61f0efdfc306432cb34c3da2ad2ea1e7b8dbc62
+        triangles: 1642
+        boundsM:
+        - 30.97
+        - 17.95
+        - 17.37
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/84004010/sculpt.py
+          review: models/washington/clark/84004010/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Steel-frame bank/office clad cream brick, cast stone/terra cotta, storefront base, repetitive office
+        stories, attic story with brick frieze/projected cast-stone cornice, narrow centre bay paired sash; photo:
+        5-story corner block, regular windows, ground banking/storefronts, cornice.'
+      - 'Photos p.1 viewed: west/south facades facing NE, corner entrance, cornice, window grid.'
+      - Overture 2026-12-16.0 footprint 30.7 x 16.0 m, fill 1.00, area 492 m2; anchor footprint vertex-mean.
+      gaps: *id047
+      iterations: 5
+      judgeSelfCheck: *id048
+      footprintMismatch: Terra cotta ornament simplified; Corner chamfer in footprint only if present
+      anchor:
+        lon: -122.671357
+        lat: 45.6258578
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id048
+        largestFix: bay pilaster rhythm missing; added pilasters, office grid unchanged.
+        regressionCheck: Stage 3 1522 tris bounds [30.97, 17.95, 17.37]; stage 5 1642 tris bounds [30.97, 17.95,
+          17.37]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a91889f9-f58d-4d5b-b0c5-b38a10f6311c:
     gersId: a91889f9-f58d-4d5b-b0c5-b38a10f6311c
     nrhpRefs:
     - '91000639'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000639/candidate.gltf
+    modelPath: models/washington/clark/91000639/candidate.gltf
+    bytes: 128392
+    sha256: bc454a5fbc421f06e7a5c4abb10e1263639b3311624e87e11b731884e79fefdf
+    web:
+    - ref: '91000639'
+      name: US Post Office--Camas Main
+      city: Camas
+      county: Clark
+      address: 440 NE. Fifth Ave.
+      lon: -122.4039668
+      lat: 45.5865018
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a91889f9-f58d-4d5b-b0c5-b38a10f6311c
+      confidence: medium
+      provisional: true
+      bytes: 128392
+      path: models/washington/clark/91000639/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id049
+      - Flat rear roof simplified under front gable
+      - Sculpted eagle not fabricated
+      footprintMismatch: Flat rear roof simplified under front gable; Sculpted eagle not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000639.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000639.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000639
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id050
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000639'
@@ -2246,23 +4689,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000639.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000639.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000639
+      model:
+        slug: '91000639'
+        name: US Post Office--Camas Main
+        nrhpRef: '91000639'
+        buildingId: a91889f9-f58d-4d5b-b0c5-b38a10f6311c
+        eaveHeightM: 5.4
+        totalHeightM: 8.0
+        lon: -122.4039668
+        lat: 45.5865018
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/91000639/candidate.gltf
+        bytes: 128392
+        sha256: bc454a5fbc421f06e7a5c4abb10e1263639b3311624e87e11b731884e79fefdf
+        triangles: 834
+        boundsM:
+        - 33.12
+        - 10.79
+        - 34.8
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/91000639/sculpt.py
+          review: models/washington/clark/91000639/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Colonial Revival one-story red brick post office on raised basement, five-bay facade two flat-arched
+        window bays each side of centred round-arched entry, stone lintels/sills, 12/12 sash, copper gable roof
+        front with square wood cupola, flat rear roof behind parapet, stone watertable, frieze/dentil cornice, chimney,
+        loading vestibule rear.'
+      - 'Photos p.1 viewed: brick facade, arched entry, cupola, hip/gable roof, flagpole.'
+      - Overture 2026-12-16.0 footprint 27.8 x 19.3 m, fill 0.84, area 453 m2; anchor footprint vertex-mean.
+      gaps: *id049
+      iterations: 5
+      judgeSelfCheck: *id050
+      footprintMismatch: Flat rear roof simplified under front gable; Sculpted eagle not fabricated
+      anchor:
+        lon: -122.4039668
+        lat: 45.5865018
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id050
+        largestFix: cupola openings missing; added tower/cupola windows via tower-win fix proxy, five-bay rhythm
+          unchanged.
+        regressionCheck: Stage 3 762 tris bounds [33.12, 10.55, 34.8]; stage 5 834 tris bounds [33.12, 10.79, 34.8];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   3f5cbe8c-804f-44e5-93eb-a60b4ec2a64c:
     gersId: 3f5cbe8c-804f-44e5-93eb-a60b4ec2a64c
     nrhpRefs:
     - '91000659'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000659/candidate.gltf
+    modelPath: models/washington/clark/91000659/candidate.gltf
+    bytes: 298148
+    sha256: f3d210bf40fe67f98d7a4588b67bdf8c71348890bbcf6fe0abe73f0e7161fd9b
+    web:
+    - ref: '91000659'
+      name: US Post Office--Vancouver Main
+      city: Vancouver
+      county: Clark
+      address: 1211 Daniels
+      lon: -122.6746305
+      lat: 45.6307189
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 3f5cbe8c-804f-44e5-93eb-a60b4ec2a64c
+      confidence: high
+      provisional: false
+      bytes: 298148
+      path: models/washington/clark/91000659/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id051
+      - One-story wings roofed at main eave
+      - Fanlight/bas-relief simplified
+      footprintMismatch: One-story wings roofed at main eave; Fanlight/bas-relief simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000659.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000659.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000659
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id052
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000659'
@@ -2310,6 +4853,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000659.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000659.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000659
+      model:
+        slug: '91000659'
+        name: US Post Office--Vancouver Main
+        nrhpRef: '91000659'
+        buildingId: 3f5cbe8c-804f-44e5-93eb-a60b4ec2a64c
+        eaveHeightM: 9.8
+        totalHeightM: 10.5
+        lon: -122.6746305
+        lat: 45.6307189
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/91000659/candidate.gltf
+        bytes: 298148
+        sha256: f3d210bf40fe67f98d7a4588b67bdf8c71348890bbcf6fe0abe73f0e7161fd9b
+        triangles: 2008
+        boundsM:
+        - 24.22
+        - 10.25
+        - 31.91
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/91000659/sculpt.py
+          review: models/washington/clark/91000659/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story buff brick post office raised basement, symmetrical seven-bay two-story central salient flanked
+        by single-bay one-story wings, dentil frieze/cornice, fanlight stilted arch entry, brick pilasters/arch,
+        8/8 sash, sandstone panels, mail platform rear; photo shows colonnaded central block flat roof.'
+      - 'Photos p.1 viewed: central colonnade, wings, flat roof, buff brick.'
+      - Overture 2026-12-16.0 footprint 31.7 x 23.0 m, fill 0.89, area 653 m2; anchor footprint vertex-mean.
+      gaps: *id051
+      iterations: 5
+      judgeSelfCheck: *id052
+      footprintMismatch: One-story wings roofed at main eave; Fanlight/bas-relief simplified
+      anchor:
+        lon: -122.6746305
+        lat: 45.6307189
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id052
+        largestFix: central pilaster/colonnade rhythm missing; added bay pilasters, seven-bay grid unchanged.
+        regressionCheck: Stage 3 1888 tris bounds [24.22, 10.25, 31.91]; stage 5 2008 tris bounds [24.22, 10.25,
+          31.91]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-06001216:
     gersId: null
     nrhpRefs:
@@ -2372,19 +4976,58 @@ models:
     gersId: 4e9ec95c-bfa3-42e7-8661-26a7957bcf27
     nrhpRefs:
     - '82004204'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004204/candidate.gltf
+    modelPath: models/washington/clark/82004204/candidate.gltf
+    bytes: 105893
+    sha256: 30dacee52f308abf1d56f35e0a51b3c99ffde41c302a73ab90b8c86a1c3b08e6
+    web:
+    - ref: '82004204'
+      name: Vancouver Public Library
+      city: Vancouver
+      county: Clark
+      address: 1511 Main St.
+      lon: -122.671203
+      lat: 45.6331084
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4e9ec95c-bfa3-42e7-8661-26a7957bcf27
+      confidence: high
+      provisional: false
+      bytes: 105893
+      path: models/washington/clark/82004204/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id053
+      - S7 sparse; form photo-led
+      - Cast concrete ornament simplified
+      - Overture height 15.9 m rejected vs photo scale
+      footprintMismatch: S7 sparse; form photo-led; Cast concrete ornament simplified; Overture height 15.9 m rejected
+        vs photo scale
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004204.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004204.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004204
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id054
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '82004204'
@@ -2432,23 +5075,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004204.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004204.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004204
+      model:
+        slug: '82004204'
+        name: Vancouver Public Library
+        nrhpRef: '82004204'
+        buildingId: 4e9ec95c-bfa3-42e7-8661-26a7957bcf27
+        eaveHeightM: 5.8
+        totalHeightM: 8.8
+        lon: -122.671203
+        lat: 45.6331084
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/82004204/candidate.gltf
+        bytes: 105893
+        sha256: 30dacee52f308abf1d56f35e0a51b3c99ffde41c302a73ab90b8c86a1c3b08e6
+        triangles: 678
+        boundsM:
+        - 23.16
+        - 9.7
+        - 24.55
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/82004204/sculpt.py
+          review: models/washington/clark/82004204/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Carnegie library rectangular brick, concrete foundation, metal eaves, cast concrete details, large
+        parapet above main entrance; photo small: one-story brick block, hip/pyramid roof, chimney, arched windows,
+        entrance bay.'
+      - 'Photos p.1 viewed: SE view, brick library, pyramid/hip roof, chimney.'
+      - Overture 2026-12-16.0 footprint 23.5 x 21.5 m, fill 0.80, area 404 m2; anchor footprint vertex-mean.
+      gaps: *id053
+      iterations: 5
+      judgeSelfCheck: *id054
+      footprintMismatch: S7 sparse; form photo-led; Cast concrete ornament simplified; Overture height 15.9 m rejected
+        vs photo scale
+      anchor:
+        lon: -122.671203
+        lat: 45.6331084
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id054
+        largestFix: entrance parapet/sign band weak; added band above entry, arch rhythm unchanged.
+        regressionCheck: Stage 3 676 tris bounds [23.16, 9.7, 24.55]; stage 5 678 tris bounds [23.16, 9.7, 24.55];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   89ca8962-da82-4d53-aa24-d5cc0f2ce0e8:
     gersId: 89ca8962-da82-4d53-aa24-d5cc0f2ce0e8
     nrhpRefs:
     - '86003092'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 86003092/candidate.gltf
+    modelPath: models/washington/clark/86003092/candidate.gltf
+    bytes: 192494
+    sha256: c8fea2fa10330c53f40246618b341ecbac583e070e366babc72059a12b57d52a
+    web:
+    - ref: '86003092'
+      name: Vancouver Telephone Building
+      city: Vancouver
+      county: Clark
+      address: 112 W. Eleventh
+      lon: -122.6724005
+      lat: 45.6298119
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 89ca8962-da82-4d53-aa24-d5cc0f2ce0e8
+      confidence: high
+      provisional: false
+      bytes: 192494
+      path: models/washington/clark/86003092/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id055
+      - Terra cotta acanthus ornament simplified
+      - Lead came casements as single panes
+      footprintMismatch: Terra cotta acanthus ornament simplified; Lead came casements as single panes
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003092.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003092.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003092
+      matchEvidence:
+      - NRHP point 0.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id056
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '86003092'
@@ -2496,6 +5238,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003092.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003092.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003092
+      model:
+        slug: '86003092'
+        name: Vancouver Telephone Building
+        nrhpRef: '86003092'
+        buildingId: 89ca8962-da82-4d53-aa24-d5cc0f2ce0e8
+        eaveHeightM: 9.2
+        totalHeightM: 9.9
+        lon: -122.6724005
+        lat: 45.6298119
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/86003092/candidate.gltf
+        bytes: 192494
+        sha256: c8fea2fa10330c53f40246618b341ecbac583e070e366babc72059a12b57d52a
+        triangles: 1274
+        boundsM:
+        - 20.85
+        - 9.65
+        - 23.9
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/86003092/sculpt.py
+          review: models/washington/clark/86003092/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story telephone exchange reinforced concrete, buff brick veneer, terra cotta ornament/cornice,
+        piers rise uninterrupted foundation to cornice like colossal fluted columns (south 5 piers/4 bays, west
+        6/5, east 4/5), paired casements lead cames, south entrance terra cotta acanthus surround/transom.'
+      - 'Photos p.1 viewed: south facade, four arched upper bays, piers, central entrance, patterned parapet.'
+      - Overture 2026-12-16.0 footprint 23.6 x 19.6 m, fill 0.91, area 420 m2; anchor footprint vertex-mean.
+      gaps: *id055
+      iterations: 5
+      judgeSelfCheck: *id056
+      footprintMismatch: Terra cotta acanthus ornament simplified; Lead came casements as single panes
+      anchor:
+        lon: -122.6724005
+        lat: 45.6298119
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id056
+        largestFix: colossal pier rhythm missing; added bay pilasters, four-bay grid unchanged.
+        regressionCheck: Stage 3 1214 tris bounds [20.85, 9.65, 23.9]; stage 5 1274 tris bounds [20.85, 9.65, 23.9];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004205:
     gersId: null
     nrhpRefs:
@@ -2558,19 +5361,57 @@ models:
     gersId: d8945f32-7f94-4945-98ce-cc13503691dc
     nrhpRefs:
     - '89000215'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '89000215'
     county: Clark
     countySlug: clark
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 89000215/candidate.gltf
+    modelPath: models/washington/clark/89000215/candidate.gltf
+    bytes: 83056
+    sha256: a59c1ee78b092d845ddbb0e1d4745fb11d13b1e8dda85b50fd017c76b8853eaa
+    web:
+    - ref: '89000215'
+      name: Venersborg School
+      city: Battle Ground
+      county: Clark
+      address: NE 209th St at NE 242nd Ave.
+      lon: -122.4235721
+      lat: 45.773196
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d8945f32-7f94-4945-98ce-cc13503691dc
+      confidence: medium
+      provisional: false
+      bytes: 83056
+      path: models/washington/clark/89000215/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id057
+      - Shed addition/privies simplified or separate
+      - Open belfry simplified solid cupola
+      footprintMismatch: Shed addition/privies simplified or separate; Open belfry simplified solid cupola
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000215.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000215.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000215
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id058
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '89000215'
@@ -2616,6 +5457,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000215.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000215.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000215
+      model:
+        slug: '89000215'
+        name: Venersborg School
+        nrhpRef: '89000215'
+        buildingId: d8945f32-7f94-4945-98ce-cc13503691dc
+        eaveHeightM: 4.4
+        totalHeightM: 7.2
+        lon: -122.4235721
+        lat: 45.773196
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/clark/89000215/candidate.gltf
+        bytes: 83056
+        sha256: a59c1ee78b092d845ddbb0e1d4745fb11d13b1e8dda85b50fd017c76b8853eaa
+        triangles: 520
+        boundsM:
+        - 11.69
+        - 9.75
+        - 12.31
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/clark/89000215/sculpt.py
+          review: models/washington/clark/89000215/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-room 1.5-story wood frame gabled schoolhouse rectangular, weatherboard/shingle, asphalt roof, shed
+        addition along gable, square hip-roof open belfry straddling ridge north, brick chimney east slope, enclosed
+        porch double doors north, irregular fenestration, privies separate.'
+      - 'Photos p.1 viewed: north elevation, dark weatherboard, gable, double doors, paired windows.'
+      - Overture 2026-12-16.0 footprint 10.8 x 10.8 m, fill 1.00, area 116 m2; anchor footprint vertex-mean.
+      gaps: *id057
+      iterations: 5
+      judgeSelfCheck: *id058
+      footprintMismatch: Shed addition/privies simplified or separate; Open belfry simplified solid cupola
+      anchor:
+        lon: -122.4235721
+        lat: 45.773196
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id058
+        largestFix: belfry finial missing; added finial, school rhythm unchanged.
+        regressionCheck: Stage 3 472 tris bounds [11.69, 8.93, 12.31]; stage 5 520 tris bounds [11.69, 9.75, 12.31];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-93000370:
     gersId: null
     nrhpRefs:

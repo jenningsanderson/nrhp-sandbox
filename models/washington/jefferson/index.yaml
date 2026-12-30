@@ -6,28 +6,65 @@ overtureRelease: 2026-12-16.0
 counts:
   entries: 74
   finished: 0
-  held: 0
-  queued: 40
+  held: 40
+  queued: 0
   unmatched: 34
   publishableRefs: 0
 models:
   3b39960f-238a-4125-a4ae-7bcf06f4d9fe:
     gersId: 3b39960f-238a-4125-a4ae-7bcf06f4d9fe
-    nrhpRefs:
+    nrhpRefs: &id001
     - '73001870'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id001
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001870/candidate.gltf
+    modelPath: models/washington/jefferson/73001870/candidate.gltf
+    bytes: 171309
+    sha256: 6396b960d6fcae64706d35d93d5698e4dfa5f288947bfce3fb4167c99b1b8b68
+    web:
+    - ref: '73001870'
+      name: Bartlett, Frank, House
+      city: Port Townsend
+      county: Jefferson
+      address: 314 Polk St.
+      lon: -122.7591326
+      lat: 48.1146312
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3b39960f-238a-4125-a4ae-7bcf06f4d9fe
+      confidence: high
+      provisional: false
+      bytes: 171309
+      path: models/washington/jefferson/73001870/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id005
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id003
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001870.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001870.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001870
+      matchEvidence: &id002
+      - NRHP point 14.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '73001870'
@@ -51,10 +88,7 @@ models:
         distanceM: 14.6
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point 14.6 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id002
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -71,27 +105,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001870.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001870.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001870
+      materials: *id003
+      model:
+        slug: '73001870'
+        name: Bartlett, Frank, House
+        nrhpRef: '73001870'
+        buildingId: 3b39960f-238a-4125-a4ae-7bcf06f4d9fe
+        eaveHeightM: 6.6
+        totalHeightM: 9.6
+        lon: -122.7591326
+        lat: 48.1146312
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/73001870/sculpt.py
+        quality:
+          scores: *id004
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id005
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/73001870/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   b395a410-0a22-4d6f-b1eb-27ba867b6ab9:
     gersId: b395a410-0a22-4d6f-b1eb-27ba867b6ab9
-    nrhpRefs:
+    nrhpRefs: &id006
     - '85001099'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id006
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001099/candidate.gltf
+    modelPath: models/washington/jefferson/85001099/candidate.gltf
+    bytes: 140702
+    sha256: fc6cdec17eecb5ff3a385f54ff04017002c3adc007dbbad05a059026a8b9383a
+    web:
+    - ref: '85001099'
+      name: Bash, Henry, House
+      city: Port Townsend
+      county: Jefferson
+      address: 718 F St.
+      lon: -122.7704435
+      lat: 48.1212542
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b395a410-0a22-4d6f-b1eb-27ba867b6ab9
+      confidence: medium
+      provisional: false
+      bytes: 140702
+      path: models/washington/jefferson/85001099/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id010
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id008
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001099.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001099.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001099
+      matchEvidence: &id007
+      - NRHP point 4.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id009
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001099'
@@ -115,9 +203,7 @@ models:
         distanceM: 4.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 4.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id007
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -133,10 +219,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001099.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001099.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001099
+      materials: *id008
+      model:
+        slug: '85001099'
+        name: Bash, Henry, House
+        nrhpRef: '85001099'
+        buildingId: b395a410-0a22-4d6f-b1eb-27ba867b6ab9
+        eaveHeightM: 6.4
+        totalHeightM: 9.0
+        lon: -122.7704435
+        lat: 48.1212542
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001099/sculpt.py
+        quality:
+          scores: *id009
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id010
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001099/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-84000099:
     gersId: null
     nrhpRefs:
@@ -313,21 +418,59 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003323
   8c4bdbfe-3e0f-41ef-8b68-af76385f5a56:
     gersId: 8c4bdbfe-3e0f-41ef-8b68-af76385f5a56
-    nrhpRefs:
+    nrhpRefs: &id011
     - '100006061'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Nomination text not digitized.
+    heldRefs: *id011
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100006061/candidate.gltf
+    modelPath: models/washington/jefferson/100006061/candidate.gltf
+    bytes: 61806
+    sha256: b869038a33ba1160122001a2c9f8a28b11d7efb21d0cba363f055348a1d3d268
+    web:
+    - ref: '100006061'
+      name: Christian Congregation Church of Port Ludlow
+      city: Port Ludlow
+      county: Jefferson
+      address: 11 Werner Rd.
+      lon: -122.7004732
+      lat: 47.9368139
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8c4bdbfe-3e0f-41ef-8b68-af76385f5a56
+      confidence: high
+      provisional: false
+      bytes: 61806
+      path: models/washington/jefferson/100006061/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id015
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Nomination Text PDF not digitized; form inferred from footprint/photo/name
+      - Nomination text not digitized.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Nomination text not digitized.
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006061.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006061.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006061
+      matchEvidence: &id012
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.8
+      judgeMean: 2.96
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100006061'
@@ -351,9 +494,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id012
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -370,27 +511,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006061.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006061.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006061
+      materials: *id013
+      model:
+        slug: '100006061'
+        name: Christian Congregation Church of Port Ludlow
+        nrhpRef: '100006061'
+        buildingId: 8c4bdbfe-3e0f-41ef-8b68-af76385f5a56
+        eaveHeightM: 4.2
+        totalHeightM: 7.0
+        lon: -122.7004732
+        lat: 47.9368139
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/100006061/sculpt.py
+        quality:
+          scores: *id014
+          mean: 2.96
+          verdict: HELD
+        evidence: text+photos not digitized; footprint/name only
+        gaps: *id015
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/100006061/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   c0115d4d-15e6-4abb-bb20-98da1b14f6c9:
     gersId: c0115d4d-15e6-4abb-bb20-98da1b14f6c9
-    nrhpRefs:
+    nrhpRefs: &id016
     - '71000868'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id016
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 71000868/candidate.gltf
+    modelPath: models/washington/jefferson/71000868/candidate.gltf
+    bytes: 322616
+    sha256: a691062ebe205910c561e6e9d2a38f0d919ad2d6a06e6b16c99ee19312d4899e
+    web:
+    - ref: '71000868'
+      name: City Hall
+      city: Port Townsend
+      county: Jefferson
+      address: Water and Madison Sts.
+      lon: -122.7535278
+      lat: 48.116154
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c0115d4d-15e6-4abb-bb20-98da1b14f6c9
+      confidence: high
+      provisional: false
+      bytes: 322616
+      path: models/washington/jefferson/71000868/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id020
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000868.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000868.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000868
+      matchEvidence: &id017
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id019
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '71000868'
@@ -414,9 +609,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id017
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -432,27 +625,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000868.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000868.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000868
+      materials: *id018
+      model:
+        slug: '71000868'
+        name: City Hall
+        nrhpRef: '71000868'
+        buildingId: c0115d4d-15e6-4abb-bb20-98da1b14f6c9
+        eaveHeightM: 8.2
+        totalHeightM: 8.8
+        lon: -122.7535278
+        lat: 48.116154
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/71000868/sculpt.py
+        quality:
+          scores: *id019
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id020
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/71000868/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   14a1a3f2-a8a1-4f02-80dd-a06beacc26f6:
     gersId: 14a1a3f2-a8a1-4f02-80dd-a06beacc26f6
-    nrhpRefs:
+    nrhpRefs: &id021
     - '85001100'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id021
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001100/candidate.gltf
+    modelPath: models/washington/jefferson/85001100/candidate.gltf
+    bytes: 118012
+    sha256: ee95a773e5c1ddd94568746c999592d296d4c43671d952c313c048947495b1c8
+    web:
+    - ref: '85001100'
+      name: Coleman-Furlong House
+      city: Port Townsend
+      county: Jefferson
+      address: 1253 Umatilla Ave.
+      lon: -122.7910398
+      lat: 48.1248538
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 14a1a3f2-a8a1-4f02-80dd-a06beacc26f6
+      confidence: medium
+      provisional: false
+      bytes: 118012
+      path: models/washington/jefferson/85001100/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id025
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id023
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001100.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001100.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001100
+      matchEvidence: &id022
+      - NRHP point 16.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id024
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001100'
@@ -476,9 +723,7 @@ models:
         distanceM: 16.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 16.0 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id022
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -495,10 +740,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001100.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001100.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001100
+      materials: *id023
+      model:
+        slug: '85001100'
+        name: Coleman-Furlong House
+        nrhpRef: '85001100'
+        buildingId: 14a1a3f2-a8a1-4f02-80dd-a06beacc26f6
+        eaveHeightM: 4.8
+        totalHeightM: 7.8
+        lon: -122.7910398
+        lat: 48.1248538
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001100/sculpt.py
+        quality:
+          scores: *id024
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id025
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001100/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-82004219:
     gersId: null
     nrhpRefs:
@@ -733,21 +997,58 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000737
   9dd2ce49-6af6-4b07-baa1-755005c82a3f:
     gersId: 9dd2ce49-6af6-4b07-baa1-755005c82a3f
-    nrhpRefs:
+    nrhpRefs: &id026
     - '100000990'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Boat, footprint is building polygon; vessel sculpt only.
+    heldRefs: *id026
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100000990/candidate.gltf
+    modelPath: models/washington/jefferson/100000990/candidate.gltf
+    bytes: 20427
+    sha256: 21e448838d235331515538692c8da262d085c9ce121d628cd0d1ac1594fc3e35
+    web:
+    - ref: '100000990'
+      name: F/V WESTERN FLYER (purse seiner)
+      city: Port Townsend
+      county: Jefferson
+      address: 919 Haines Pl.
+      lon: -122.7809961
+      lat: 48.1065418
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 9dd2ce49-6af6-4b07-baa1-755005c82a3f
+      confidence: high
+      provisional: false
+      bytes: 20427
+      path: models/washington/jefferson/100000990/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id030
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Boat, footprint is building polygon; vessel sculpt only.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Boat, footprint is building polygon; vessel sculpt only.
+      materials: &id028
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000990.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000990.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000990
+      matchEvidence: &id027
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id029
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 1.0
+      judgeMean: 2.6
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100000990'
@@ -771,9 +1072,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id027
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -789,27 +1088,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000990.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000990.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000990
+      materials: *id028
+      model:
+        slug: '100000990'
+        name: F/V WESTERN FLYER (purse seiner)
+        nrhpRef: '100000990'
+        buildingId: 9dd2ce49-6af6-4b07-baa1-755005c82a3f
+        eaveHeightM: 2.2
+        totalHeightM: 3.2
+        lon: -122.7809961
+        lat: 48.1065418
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/100000990/sculpt.py
+        quality:
+          scores: *id029
+          mean: 2.6
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id030
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/100000990/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   e0e79ac2-06cd-44c8-ba47-ebe6530874c8:
     gersId: e0e79ac2-06cd-44c8-ba47-ebe6530874c8
-    nrhpRefs:
+    nrhpRefs: &id031
     - '85001102'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id031
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001102/candidate.gltf
+    modelPath: models/washington/jefferson/85001102/candidate.gltf
+    bytes: 109910
+    sha256: bdbce4d85feed66f3b3f256514a40921f706899b9559a97109a21b1e023cba9a
+    web:
+    - ref: '85001102'
+      name: Fitzgerald, Thomas, House
+      city: Port Townsend
+      county: Jefferson
+      address: 832 T St.
+      lon: -122.7692106
+      lat: 48.1303902
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e0e79ac2-06cd-44c8-ba47-ebe6530874c8
+      confidence: low
+      provisional: true
+      bytes: 109910
+      path: models/washington/jefferson/85001102/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id035
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id033
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001102.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001102.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001102
+      matchEvidence: &id032
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001102'
@@ -835,8 +1187,7 @@ models:
         distanceM: 307.4
         addressDistanceM: 0.2
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id032
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -852,10 +1203,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001102.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001102.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001102
+      materials: *id033
+      model:
+        slug: '85001102'
+        name: Fitzgerald, Thomas, House
+        nrhpRef: '85001102'
+        buildingId: e0e79ac2-06cd-44c8-ba47-ebe6530874c8
+        eaveHeightM: 6.2
+        totalHeightM: 9.2
+        lon: -122.7692106
+        lat: 48.1303902
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001102/sculpt.py
+        quality:
+          scores: *id034
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id035
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001102/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-76001882:
     gersId: null
     nrhpRefs:
@@ -1032,21 +1402,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000635
   879516b1-a41c-4053-97ad-afb3fb1f257f:
     gersId: 879516b1-a41c-4053-97ad-afb3fb1f257f
-    nrhpRefs:
+    nrhpRefs: &id036
     - '82004220'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id036
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004220/candidate.gltf
+    modelPath: models/washington/jefferson/82004220/candidate.gltf
+    bytes: 128900
+    sha256: e36b7c1cada486e5255670c8174d48eb062f653bd8516c0454a41a29c07f7ddc
+    web:
+    - ref: '82004220'
+      name: Gagen-Sherlock House
+      city: Port Townsend
+      county: Jefferson
+      address: 1906 Cherry St.
+      lon: -122.7694023
+      lat: 48.1296928
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 879516b1-a41c-4053-97ad-afb3fb1f257f
+      confidence: high
+      provisional: false
+      bytes: 128900
+      path: models/washington/jefferson/82004220/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id040
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004220.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004220.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004220
+      matchEvidence: &id037
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id039
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '82004220'
@@ -1070,9 +1475,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id037
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1089,27 +1492,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004220.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004220.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004220
+      materials: *id038
+      model:
+        slug: '82004220'
+        name: Gagen-Sherlock House
+        nrhpRef: '82004220'
+        buildingId: 879516b1-a41c-4053-97ad-afb3fb1f257f
+        eaveHeightM: 6.4
+        totalHeightM: 9.4
+        lon: -122.7694023
+        lat: 48.1296928
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/82004220/sculpt.py
+        quality:
+          scores: *id039
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id040
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/82004220/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   85ee5e89-469e-485a-8016-9563fc840e21:
     gersId: 85ee5e89-469e-485a-8016-9563fc840e21
-    nrhpRefs:
+    nrhpRefs: &id041
     - '83003325'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id041
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003325/candidate.gltf
+    modelPath: models/washington/jefferson/83003325/candidate.gltf
+    bytes: 95492
+    sha256: d7952e3d144ae393e7e030418fe988ca1bc08fff551c9ea09bf2df51eff0a3e7
+    web:
+    - ref: '83003325'
+      name: Galster House
+      city: Lower Hadlock
+      county: Jefferson
+      address: Water St.
+      lon: -122.7528297
+      lat: 48.0335575
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 85ee5e89-469e-485a-8016-9563fc840e21
+      confidence: medium
+      provisional: false
+      bytes: 95492
+      path: models/washington/jefferson/83003325/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id045
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id043
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003325.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003325.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003325
+      matchEvidence: &id042
+      - NRHP point inside footprint
+      judgeSelfCheck: &id044
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003325'
@@ -1133,8 +1589,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id042
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1150,10 +1605,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003325.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003325.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003325
+      materials: *id043
+      model:
+        slug: '83003325'
+        name: Galster House
+        nrhpRef: '83003325'
+        buildingId: 85ee5e89-469e-485a-8016-9563fc840e21
+        eaveHeightM: 6.2
+        totalHeightM: 9.0
+        lon: -122.7528297
+        lat: 48.0335575
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/83003325/sculpt.py
+        quality:
+          scores: *id044
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id045
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/83003325/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-07000717:
     gersId: null
     nrhpRefs:
@@ -1214,21 +1688,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000717
   93de9877-2f37-4db3-b350-fb5d4707978a:
     gersId: 93de9877-2f37-4db3-b350-fb5d4707978a
-    nrhpRefs:
+    nrhpRefs: &id046
     - '85001103'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id046
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001103/candidate.gltf
+    modelPath: models/washington/jefferson/85001103/candidate.gltf
+    bytes: 128976
+    sha256: f0c38433ad3bb3bcff7da260ca66985c98d40b2c000f326e96c9d5bdc6ef5d87
+    web:
+    - ref: '85001103'
+      name: Griffiths, J. W., House
+      city: Port Townsend
+      county: Jefferson
+      address: 2030 Monroe St.
+      lon: -122.7618286
+      lat: 48.1259611
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 93de9877-2f37-4db3-b350-fb5d4707978a
+      confidence: medium
+      provisional: false
+      bytes: 128976
+      path: models/washington/jefferson/85001103/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id050
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id048
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001103.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001103.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001103
+      matchEvidence: &id047
+      - NRHP point 11.8 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id049
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001103'
@@ -1252,9 +1761,7 @@ models:
         distanceM: 11.8
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 11.8 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id047
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1270,27 +1777,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001103.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001103.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001103
+      materials: *id048
+      model:
+        slug: '85001103'
+        name: Griffiths, J. W., House
+        nrhpRef: '85001103'
+        buildingId: 93de9877-2f37-4db3-b350-fb5d4707978a
+        eaveHeightM: 7.2
+        totalHeightM: 10.2
+        lon: -122.7618286
+        lat: 48.1259611
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001103/sculpt.py
+        quality:
+          scores: *id049
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id050
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001103/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   36624eaf-8b8d-4639-af6b-2210da43a8f5:
     gersId: 36624eaf-8b8d-4639-af6b-2210da43a8f5
-    nrhpRefs:
+    nrhpRefs: &id051
     - '14000849'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id051
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14000849/candidate.gltf
+    modelPath: models/washington/jefferson/14000849/candidate.gltf
+    bytes: 129765
+    sha256: 3df888a1e46f1171f7d1431da302a32999ae45cfad2a2f7ff85603a80a5954a5
+    web:
+    - ref: '14000849'
+      name: Hamilton-Worthington House
+      city: Quilcene
+      county: Jefferson
+      address: 101 E. Columbia St.
+      lon: -122.8776973
+      lat: 47.8283847
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 36624eaf-8b8d-4639-af6b-2210da43a8f5
+      confidence: medium
+      provisional: false
+      bytes: 129765
+      path: models/washington/jefferson/14000849/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id055
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id053
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000849.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000849.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000849
+      matchEvidence: &id052
+      - NRHP point 0.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id054
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '14000849'
@@ -1314,9 +1876,7 @@ models:
         distanceM: 0.7
         addressDistanceM: 1.5
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id052
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1332,10 +1892,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000849.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000849.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000849
+      materials: *id053
+      model:
+        slug: '14000849'
+        name: Hamilton-Worthington House
+        nrhpRef: '14000849'
+        buildingId: 36624eaf-8b8d-4639-af6b-2210da43a8f5
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -122.8776973
+        lat: 47.8283847
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/14000849/sculpt.py
+        quality:
+          scores: *id054
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id055
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/14000849/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-07000719:
     gersId: null
     nrhpRefs:
@@ -1396,21 +1975,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000719
   038fe27d-46b2-4886-a677-47d4339906d6:
     gersId: 038fe27d-46b2-4886-a677-47d4339906d6
-    nrhpRefs:
+    nrhpRefs: &id056
     - '85001104'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id056
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001104/candidate.gltf
+    modelPath: models/washington/jefferson/85001104/candidate.gltf
+    bytes: 128373
+    sha256: 43eebeb2d3c474ad81439336aa8e707032967ead24ecfe56b01dc9f2f66231e0
+    web:
+    - ref: '85001104'
+      name: Harper, F. C., House
+      city: Port Townsend
+      county: Jefferson
+      address: 502 Reed St.
+      lon: -122.76258
+      lat: 48.1261008
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 038fe27d-46b2-4886-a677-47d4339906d6
+      confidence: high
+      provisional: false
+      bytes: 128373
+      path: models/washington/jefferson/85001104/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id060
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001104.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001104.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001104
+      matchEvidence: &id057
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id059
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001104'
@@ -1434,9 +2048,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id057
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1452,10 +2064,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001104.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001104.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001104
+      materials: *id058
+      model:
+        slug: '85001104'
+        name: Harper, F. C., House
+        nrhpRef: '85001104'
+        buildingId: 038fe27d-46b2-4886-a677-47d4339906d6
+        eaveHeightM: 6.4
+        totalHeightM: 9.4
+        lon: -122.76258
+        lat: 48.1261008
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001104/sculpt.py
+        quality:
+          scores: *id059
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id060
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001104/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-07000738:
     gersId: null
     nrhpRefs:
@@ -1516,21 +2147,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000738
   c1298463-059e-4b9e-9840-bd09bbb20ff4:
     gersId: c1298463-059e-4b9e-9840-bd09bbb20ff4
-    nrhpRefs:
+    nrhpRefs: &id061
     - '85001105'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id061
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001105/candidate.gltf
+    modelPath: models/washington/jefferson/85001105/candidate.gltf
+    bytes: 83407
+    sha256: e5be8b410d05c3c888387f82e82539fc7a358c0db733c7e3dd973d734a0ef122
+    web:
+    - ref: '85001105'
+      name: House at 1723 Holcomb Street
+      city: Port Townsend
+      county: Jefferson
+      address: 1723 Holcomb St.
+      lon: -122.786351
+      lat: 48.1126848
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c1298463-059e-4b9e-9840-bd09bbb20ff4
+      confidence: medium
+      provisional: false
+      bytes: 83407
+      path: models/washington/jefferson/85001105/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id065
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id063
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001105.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001105.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001105
+      matchEvidence: &id062
+      - NRHP point 13.5 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id064
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001105'
@@ -1554,9 +2220,7 @@ models:
         distanceM: 13.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 13.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id062
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1573,10 +2237,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001105.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001105.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001105
+      materials: *id063
+      model:
+        slug: '85001105'
+        name: House at 1723 Holcomb Street
+        nrhpRef: '85001105'
+        buildingId: c1298463-059e-4b9e-9840-bd09bbb20ff4
+        eaveHeightM: 4.6
+        totalHeightM: 7.4
+        lon: -122.786351
+        lat: 48.1126848
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001105/sculpt.py
+        quality:
+          scores: *id064
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id065
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001105/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-85001106:
     gersId: null
     nrhpRefs:
@@ -1637,21 +2320,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001106
   149632eb-2473-4ef3-a82a-a891f25f1dee:
     gersId: 149632eb-2473-4ef3-a82a-a891f25f1dee
-    nrhpRefs:
+    nrhpRefs: &id066
     - '85001107'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id066
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001107/candidate.gltf
+    modelPath: models/washington/jefferson/85001107/candidate.gltf
+    bytes: 85700
+    sha256: 67115a3d15b144c36655360d107a2f23d0519f5c2f7c53dbae8af7f4b159d133
+    web:
+    - ref: '85001107'
+      name: House at 503 Fir Street
+      city: Port Townsend
+      county: Jefferson
+      address: 503 Fir St.
+      lon: -122.7695355
+      lat: 48.119512
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 149632eb-2473-4ef3-a82a-a891f25f1dee
+      confidence: low
+      provisional: true
+      bytes: 85700
+      path: models/washington/jefferson/85001107/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id070
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id068
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001107.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001107.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001107
+      matchEvidence: &id067
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id069
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001107'
@@ -1677,8 +2394,7 @@ models:
         distanceM: 1979.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id067
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1694,10 +2410,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001107.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001107.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001107
+      materials: *id068
+      model:
+        slug: '85001107'
+        name: House at 503 Fir Street
+        nrhpRef: '85001107'
+        buildingId: 149632eb-2473-4ef3-a82a-a891f25f1dee
+        eaveHeightM: 4.6
+        totalHeightM: 7.6
+        lon: -122.7695355
+        lat: 48.119512
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001107/sculpt.py
+        quality:
+          scores: *id069
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id070
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001107/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-13000506:
     gersId: null
     nrhpRefs:
@@ -1816,21 +2551,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003326
   16e1e6ff-0775-4fc9-99d3-23923cce8fed:
     gersId: 16e1e6ff-0775-4fc9-99d3-23923cce8fed
-    nrhpRefs:
+    nrhpRefs: &id071
     - '83003327'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint oversize vs 10x20ft jail; inset.
+    heldRefs: *id071
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003327/candidate.gltf
+    modelPath: models/washington/jefferson/83003327/candidate.gltf
+    bytes: 46103
+    sha256: 9681a9da14a998f34affce921283e0c56c41e6d591fb2fa36184b16486877038
+    web:
+    - ref: '83003327'
+      name: Irondale Jail
+      city: Irondale
+      county: Jefferson
+      address: Moore St.
+      lon: -122.7690504
+      lat: 48.0447526
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 16e1e6ff-0775-4fc9-99d3-23923cce8fed
+      confidence: medium
+      provisional: false
+      bytes: 46103
+      path: models/washington/jefferson/83003327/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id075
+      - Footprint oversize vs 10x20ft jail; inset.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint oversize vs 10x20ft jail; inset.
+      materials: &id073
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003327.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003327.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003327
+      matchEvidence: &id072
+      - NRHP point inside footprint
+      judgeSelfCheck: &id074
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.2
+      judgeMean: 2.94
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003327'
@@ -1854,8 +2624,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id072
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1872,10 +2641,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003327.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003327.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003327
+      materials: *id073
+      model:
+        slug: '83003327'
+        name: Irondale Jail
+        nrhpRef: '83003327'
+        buildingId: 16e1e6ff-0775-4fc9-99d3-23923cce8fed
+        eaveHeightM: 3.0
+        totalHeightM: 4.6
+        lon: -122.7690504
+        lat: 48.0447526
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/83003327/sculpt.py
+        quality:
+          scores: *id074
+          mean: 2.94
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id075
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/83003327/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-70000636:
     gersId: null
     nrhpRefs:
@@ -1936,21 +2724,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000636
   0f45f8d1-a932-49ce-be2f-783edd6ef879:
     gersId: 0f45f8d1-a932-49ce-be2f-783edd6ef879
-    nrhpRefs:
+    nrhpRefs: &id076
     - '73001871'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id076
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001871/candidate.gltf
+    modelPath: models/washington/jefferson/73001871/candidate.gltf
+    bytes: 578687
+    sha256: 042b2fc3beeff6b3f78ae33d862cc74f1aa66541e6d428fffb1ea5e8630181dd
+    web:
+    - ref: '73001871'
+      name: Jefferson County Courthouse
+      city: Port Townsend
+      county: Jefferson
+      address: Jefferson and Case Sts.
+      lon: -122.7677197
+      lat: 48.1121156
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0f45f8d1-a932-49ce-be2f-783edd6ef879
+      confidence: high
+      provisional: false
+      bytes: 578687
+      path: models/washington/jefferson/73001871/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id080
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id078
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001871.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001871.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001871
+      matchEvidence: &id077
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id079
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '73001871'
@@ -1974,9 +2797,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id077
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1993,10 +2814,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001871.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001871.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001871
+      materials: *id078
+      model:
+        slug: '73001871'
+        name: Jefferson County Courthouse
+        nrhpRef: '73001871'
+        buildingId: 0f45f8d1-a932-49ce-be2f-783edd6ef879
+        eaveHeightM: 11.0
+        totalHeightM: 14.0
+        lon: -122.7677197
+        lat: 48.1121156
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/73001871/sculpt.py
+        quality:
+          scores: *id079
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id080
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/73001871/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-83003328:
     gersId: null
     nrhpRefs:
@@ -2057,21 +2897,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003328
   013607cb-e31a-4aa9-898c-17d4e4c3177e:
     gersId: 013607cb-e31a-4aa9-898c-17d4e4c3177e
-    nrhpRefs:
+    nrhpRefs: &id081
     - '85001108'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id081
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001108/candidate.gltf
+    modelPath: models/washington/jefferson/85001108/candidate.gltf
+    bytes: 113023
+    sha256: b6fd31fe62eed12d9127ed36aa7729b6815c6b6fa7ef98b8ec551215415457ac
+    web:
+    - ref: '85001108'
+      name: Lake-Little House
+      city: Port Townsend
+      county: Jefferson
+      address: 1607 Sheridan St.
+      lon: -122.7908419
+      lat: 48.1116658
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 013607cb-e31a-4aa9-898c-17d4e4c3177e
+      confidence: medium
+      provisional: false
+      bytes: 113023
+      path: models/washington/jefferson/85001108/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id085
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id083
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001108.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001108.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001108
+      matchEvidence: &id082
+      - NRHP point 0.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id084
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001108'
@@ -2095,9 +2970,7 @@ models:
         distanceM: 0.6
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.6 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id082
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2114,27 +2987,84 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001108.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001108.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001108
+      materials: *id083
+      model:
+        slug: '85001108'
+        name: Lake-Little House
+        nrhpRef: '85001108'
+        buildingId: 013607cb-e31a-4aa9-898c-17d4e4c3177e
+        eaveHeightM: 4.8
+        totalHeightM: 7.8
+        lon: -122.7908419
+        lat: 48.1116658
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001108/sculpt.py
+        quality:
+          scores: *id084
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id085
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001108/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   9d0d2283-f51d-4b7c-a362-c4286509c50c:
     gersId: 9d0d2283-f51d-4b7c-a362-c4286509c50c
-    nrhpRefs:
+    nrhpRefs: &id086
     - '100006702'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Nomination text not digitized.
+    heldRefs: *id086
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100006702/candidate.gltf
+    modelPath: models/washington/jefferson/100006702/candidate.gltf
+    bytes: 133303
+    sha256: de5a6510e41fcc542cea8ba7bb0f9471920ee66ab17ba35007b05773d89a8c0b
+    web:
+    - ref: '100006702'
+      name: Landes, Colonel Henry, House
+      city: Port Townsend
+      county: Jefferson
+      address: 1034 Franklin St.
+      lon: -122.7605046
+      lat: 48.1161509
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 9d0d2283-f51d-4b7c-a362-c4286509c50c
+      confidence: high
+      provisional: false
+      bytes: 133303
+      path: models/washington/jefferson/100006702/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id090
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Nomination Text PDF not digitized; form inferred from footprint/photo/name
+      - Nomination text not digitized.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Nomination text not digitized.
+      materials: &id088
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006702.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006702.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006702
+      matchEvidence: &id087
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id089
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.8
+      judgeMean: 2.96
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100006702'
@@ -2158,9 +3088,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id087
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2176,27 +3104,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006702.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006702.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006702
+      materials: *id088
+      model:
+        slug: '100006702'
+        name: Landes, Colonel Henry, House
+        nrhpRef: '100006702'
+        buildingId: 9d0d2283-f51d-4b7c-a362-c4286509c50c
+        eaveHeightM: 6.4
+        totalHeightM: 9.2
+        lon: -122.7605046
+        lat: 48.1161509
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/100006702/sculpt.py
+        quality:
+          scores: *id089
+          mean: 2.96
+          verdict: HELD
+        evidence: text+photos not digitized; footprint/name only
+        gaps: *id090
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/100006702/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   ef6d73c2-8668-464f-b92f-17f44f9ed53c:
     gersId: ef6d73c2-8668-464f-b92f-17f44f9ed53c
-    nrhpRefs:
+    nrhpRefs: &id091
     - '85001109'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id091
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001109/candidate.gltf
+    modelPath: models/washington/jefferson/85001109/candidate.gltf
+    bytes: 94072
+    sha256: a31733feccf38f5bff99c283f4afabdb4edc632e3e6ede48f9552b2fd1f1834f
+    web:
+    - ref: '85001109'
+      name: Laubach, J. N., House
+      city: Port Townsend
+      county: Jefferson
+      address: 613 F St.
+      lon: -122.7693202
+      lat: 48.120538
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ef6d73c2-8668-464f-b92f-17f44f9ed53c
+      confidence: high
+      provisional: false
+      bytes: 94072
+      path: models/washington/jefferson/85001109/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id095
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id093
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001109.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001109.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001109
+      matchEvidence: &id092
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id094
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001109'
@@ -2220,9 +3202,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id092
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2238,27 +3218,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001109.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001109.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001109
+      materials: *id093
+      model:
+        slug: '85001109'
+        name: Laubach, J. N., House
+        nrhpRef: '85001109'
+        buildingId: ef6d73c2-8668-464f-b92f-17f44f9ed53c
+        eaveHeightM: 3.8
+        totalHeightM: 6.2
+        lon: -122.7693202
+        lat: 48.120538
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001109/sculpt.py
+        quality:
+          scores: *id094
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id095
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001109/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   edba5aea-30c8-4f32-98a2-a4c61c40b668:
     gersId: edba5aea-30c8-4f32-98a2-a4c61c40b668
-    nrhpRefs:
+    nrhpRefs: &id096
     - '70000637'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id096
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 70000637/candidate.gltf
+    modelPath: models/washington/jefferson/70000637/candidate.gltf
+    bytes: 111416
+    sha256: ba90e5770df81aa99fc93332cc91a92fc8aa6b94fdce79aab4d7de2483f2a1f4
+    web:
+    - ref: '70000637'
+      name: Leader Building
+      city: Port Townsend
+      county: Jefferson
+      address: 226 Adams St.
+      lon: -122.7555609
+      lat: 48.1153342
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: edba5aea-30c8-4f32-98a2-a4c61c40b668
+      confidence: high
+      provisional: false
+      bytes: 111416
+      path: models/washington/jefferson/70000637/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id100
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id098
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000637.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000637.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000637
+      matchEvidence: &id097
+      - NRHP point 23.0 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id099
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '70000637'
@@ -2282,10 +3317,7 @@ models:
         distanceM: 23.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 23.0 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id097
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2301,27 +3333,83 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000637.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000637.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000637
+      materials: *id098
+      model:
+        slug: '70000637'
+        name: Leader Building
+        nrhpRef: '70000637'
+        buildingId: edba5aea-30c8-4f32-98a2-a4c61c40b668
+        eaveHeightM: 7.4
+        totalHeightM: 8.0
+        lon: -122.7555609
+        lat: 48.1153342
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/70000637/sculpt.py
+        quality:
+          scores: *id099
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id100
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/70000637/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   bb7cc943-b8d7-4b23-a751-ba131e680dbe:
     gersId: bb7cc943-b8d7-4b23-a751-ba131e680dbe
-    nrhpRefs:
+    nrhpRefs: &id101
     - '100001596'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id101
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100001596/candidate.gltf
+    modelPath: models/washington/jefferson/100001596/candidate.gltf
+    bytes: 246060
+    sha256: f60b9f0e0e0cf46cbe7142bc66e8a31186dff1677ad5306a1659f74a064e9136
+    web:
+    - ref: '100001596'
+      name: Lincoln School
+      city: Port Townsend
+      county: Jefferson
+      address: 450 Fir St.
+      lon: -122.7689179
+      lat: 48.1187865
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bb7cc943-b8d7-4b23-a751-ba131e680dbe
+      confidence: high
+      provisional: false
+      bytes: 246060
+      path: models/washington/jefferson/100001596/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id105
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id103
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001596.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001596.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001596
+      matchEvidence: &id102
+      - NRHP point 29.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id104
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100001596'
@@ -2345,10 +3433,7 @@ models:
         distanceM: 29.6
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point 29.6 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id102
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2364,27 +3449,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001596.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001596.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001596
+      materials: *id103
+      model:
+        slug: '100001596'
+        name: Lincoln School
+        nrhpRef: '100001596'
+        buildingId: bb7cc943-b8d7-4b23-a751-ba131e680dbe
+        eaveHeightM: 8.4
+        totalHeightM: 9.2
+        lon: -122.7689179
+        lat: 48.1187865
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/100001596/sculpt.py
+        quality:
+          scores: *id104
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id105
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/100001596/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   73137dee-4656-417e-8350-c2b2cfc798d7:
     gersId: 73137dee-4656-417e-8350-c2b2cfc798d7
-    nrhpRefs:
+    nrhpRefs: &id106
     - '70000638'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint rect0.39 merged/long; bounds model.
+    heldRefs: *id106
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 70000638/candidate.gltf
+    modelPath: models/washington/jefferson/70000638/candidate.gltf
+    bytes: 261998
+    sha256: 10f5ab1550147b1a2080e9ed624d23f6510281406f6a78c27640425e500025fb
+    web:
+    - ref: '70000638'
+      name: Manresa Hall
+      city: Port Townsend
+      county: Jefferson
+      address: Sheridan St.
+      lon: -122.7900997
+      lat: 48.1046439
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 73137dee-4656-417e-8350-c2b2cfc798d7
+      confidence: medium
+      provisional: false
+      bytes: 261998
+      path: models/washington/jefferson/70000638/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id110
+      - Footprint rect0.39 merged/long; bounds model.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint rect0.39 merged/long; bounds model.
+      materials: &id108
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000638.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000638.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000638
+      matchEvidence: &id107
+      - NRHP point inside footprint
+      judgeSelfCheck: &id109
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.4
+      judgeMean: 2.98
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '70000638'
@@ -2408,8 +3547,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id107
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2425,10 +3563,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000638.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000638.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000638
+      materials: *id108
+      model:
+        slug: '70000638'
+        name: Manresa Hall
+        nrhpRef: '70000638'
+        buildingId: 73137dee-4656-417e-8350-c2b2cfc798d7
+        eaveHeightM: 10.0
+        totalHeightM: 13.0
+        lon: -122.7900997
+        lat: 48.1046439
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/70000638/sculpt.py
+        quality:
+          scores: *id109
+          mean: 2.98
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id110
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/70000638/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-83003329:
     gersId: null
     nrhpRefs:
@@ -2489,21 +3646,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003329
   b947e98f-d8c2-4784-921c-3c9f4266ad30:
     gersId: b947e98f-d8c2-4784-921c-3c9f4266ad30
-    nrhpRefs:
+    nrhpRefs: &id111
     - '85001110'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id111
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001110/candidate.gltf
+    modelPath: models/washington/jefferson/85001110/candidate.gltf
+    bytes: 128112
+    sha256: 74e84a9f00049f5ccdc0e07302b1989645043c0a6493b5318f0950863aed4ff8
+    web:
+    - ref: '85001110'
+      name: Morgan, O. L. and Josephine, House
+      city: Port Townsend
+      county: Jefferson
+      address: 1033 Pierce St.
+      lon: -122.7682039
+      lat: 48.1173776
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b947e98f-d8c2-4784-921c-3c9f4266ad30
+      confidence: medium
+      provisional: false
+      bytes: 128112
+      path: models/washington/jefferson/85001110/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id115
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id113
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001110.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001110.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001110
+      matchEvidence: &id112
+      - NRHP point 3.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id114
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001110'
@@ -2527,9 +3719,7 @@ models:
         distanceM: 3.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 3.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id112
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2545,10 +3735,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001110.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001110.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001110
+      materials: *id113
+      model:
+        slug: '85001110'
+        name: Morgan, O. L. and Josephine, House
+        nrhpRef: '85001110'
+        buildingId: b947e98f-d8c2-4784-921c-3c9f4266ad30
+        eaveHeightM: 6.4
+        totalHeightM: 9.2
+        lon: -122.7682039
+        lat: 48.1173776
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001110/sculpt.py
+        quality:
+          scores: *id114
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id115
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001110/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-84000101:
     gersId: null
     nrhpRefs:
@@ -2725,21 +3934,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003330
   42181d67-63b8-4b86-92d6-06e0b27828db:
     gersId: 42181d67-63b8-4b86-92d6-06e0b27828db
-    nrhpRefs:
+    nrhpRefs: &id116
     - '71000869'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id116
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 71000869/candidate.gltf
+    modelPath: models/washington/jefferson/71000869/candidate.gltf
+    bytes: 157754
+    sha256: 3a4ec98f3401c6728f670cc11d52e4b1c5edbe43df2207b99923bd2c28005bd0
+    web:
+    - ref: '71000869'
+      name: Old German Consulate
+      city: Port Townsend
+      county: Jefferson
+      address: 313 Walker St.
+      lon: -122.7678315
+      lat: 48.1109133
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 42181d67-63b8-4b86-92d6-06e0b27828db
+      confidence: high
+      provisional: false
+      bytes: 157754
+      path: models/washington/jefferson/71000869/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id120
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id118
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000869.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000869.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000869
+      matchEvidence: &id117
+      - NRHP point 17.1 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id119
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '71000869'
@@ -2763,10 +4008,7 @@ models:
         distanceM: 17.1
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point 17.1 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id117
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2782,10 +4024,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000869.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000869.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000869
+      materials: *id118
+      model:
+        slug: '71000869'
+        name: Old German Consulate
+        nrhpRef: '71000869'
+        buildingId: 42181d67-63b8-4b86-92d6-06e0b27828db
+        eaveHeightM: 7.4
+        totalHeightM: 10.6
+        lon: -122.7678315
+        lat: 48.1109133
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/71000869/sculpt.py
+        quality:
+          scores: *id119
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id120
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/71000869/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-07000722:
     gersId: null
     nrhpRefs:
@@ -3020,21 +4281,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001112
   b23cfa22-0795-48ff-b747-2356bfb54a28:
     gersId: b23cfa22-0795-48ff-b747-2356bfb54a28
-    nrhpRefs:
+    nrhpRefs: &id121
     - '85002662'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id121
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85002662/candidate.gltf
+    modelPath: models/washington/jefferson/85002662/candidate.gltf
+    bytes: 138764
+    sha256: 610e6d9b7c3c3651f1250f6a860c7101fd2ef64c8202e0f2c4856226c726cde5
+    web:
+    - ref: '85002662'
+      name: Pettygrove, Benjamin S., House
+      city: Port Townsend
+      county: Jefferson
+      address: 1000 G St.
+      lon: -122.7730511
+      lat: 48.1222298
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b23cfa22-0795-48ff-b747-2356bfb54a28
+      confidence: medium
+      provisional: false
+      bytes: 138764
+      path: models/washington/jefferson/85002662/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id125
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id123
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002662.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002662.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002662
+      matchEvidence: &id122
+      - NRHP point 3.5 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id124
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85002662'
@@ -3058,9 +4354,7 @@ models:
         distanceM: 3.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 3.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id122
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3076,27 +4370,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002662.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002662.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002662
+      materials: *id123
+      model:
+        slug: '85002662'
+        name: Pettygrove, Benjamin S., House
+        nrhpRef: '85002662'
+        buildingId: b23cfa22-0795-48ff-b747-2356bfb54a28
+        eaveHeightM: 7.2
+        totalHeightM: 10.4
+        lon: -122.7730511
+        lat: 48.1222298
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85002662/sculpt.py
+        quality:
+          scores: *id124
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id125
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85002662/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   124561ee-84a2-43f9-a2b0-ed71595fb728:
     gersId: 124561ee-84a2-43f9-a2b0-ed71595fb728
-    nrhpRefs:
+    nrhpRefs: &id126
     - '71000870'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id126
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 71000870/candidate.gltf
+    modelPath: models/washington/jefferson/71000870/candidate.gltf
+    bytes: 83389
+    sha256: a35fbe6ccaf7967f2ca56ee4dde663d5bc2e082270b5aca50493e1ee4683b414
+    web:
+    - ref: '71000870'
+      name: Point Wilson Lighthouse
+      city: Port Townsend
+      county: Jefferson
+      address: On a point of land between Juan de Fuca Strait and Admiralty Inlet
+      lon: -122.7547455
+      lat: 48.144173
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 124561ee-84a2-43f9-a2b0-ed71595fb728
+      confidence: medium
+      provisional: false
+      bytes: 83389
+      path: models/washington/jefferson/71000870/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id130
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id128
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000870.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000870.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000870
+      matchEvidence: &id127
+      - NRHP point 32.9 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id129
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '71000870'
@@ -3120,9 +4468,7 @@ models:
         distanceM: 32.9
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 32.9 m from footprint
-        - name similarity 1.00
+        evidence: *id127
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3138,27 +4484,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000870.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000870.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000870
+      materials: *id128
+      model:
+        slug: '71000870'
+        name: Point Wilson Lighthouse
+        nrhpRef: '71000870'
+        buildingId: 124561ee-84a2-43f9-a2b0-ed71595fb728
+        eaveHeightM: 6.2
+        totalHeightM: 8.6
+        lon: -122.7547455
+        lat: 48.144173
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/71000870/sculpt.py
+        quality:
+          scores: *id129
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id130
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/71000870/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   e79c3c6d-eb12-4ade-b59e-b853c299629c:
     gersId: e79c3c6d-eb12-4ade-b59e-b853c299629c
-    nrhpRefs:
+    nrhpRefs: &id131
     - '82004908'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id131
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004908/candidate.gltf
+    modelPath: models/washington/jefferson/82004908/candidate.gltf
+    bytes: 183985
+    sha256: 32c73d5ec92ed53edbecc3fe51e2c07fb624b6c1cf901778bdf03a95c5f10d8e
+    web:
+    - ref: '82004908'
+      name: Port Townsend Carnegie Library
+      city: Port Townsend
+      county: Jefferson
+      address: 1220 Lawrence
+      lon: -122.7635653
+      lat: 48.1165713
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e79c3c6d-eb12-4ade-b59e-b853c299629c
+      confidence: high
+      provisional: false
+      bytes: 183985
+      path: models/washington/jefferson/82004908/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id135
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id133
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004908.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004908.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004908
+      matchEvidence: &id132
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id134
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '82004908'
@@ -3182,10 +4583,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.6
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.60
+        evidence: *id132
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3201,10 +4599,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004908.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004908.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004908
+      materials: *id133
+      model:
+        slug: '82004908'
+        name: Port Townsend Carnegie Library
+        nrhpRef: '82004908'
+        buildingId: e79c3c6d-eb12-4ade-b59e-b853c299629c
+        eaveHeightM: 7.2
+        totalHeightM: 10.0
+        lon: -122.7635653
+        lat: 48.1165713
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/82004908/sculpt.py
+        quality:
+          scores: *id134
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id135
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/82004908/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-76001883:
     gersId: null
     nrhpRefs:
@@ -3323,21 +4740,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000162
   95e9e772-5d4f-4086-994c-dcb011969c84:
     gersId: 95e9e772-5d4f-4086-994c-dcb011969c84
-    nrhpRefs:
+    nrhpRefs: &id136
     - '85001113'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id136
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001113/candidate.gltf
+    modelPath: models/washington/jefferson/85001113/candidate.gltf
+    bytes: 154000
+    sha256: 982b761fdee4797489887a82ae85a74934080de52e109f0350f9be8e52366171
+    web:
+    - ref: '85001113'
+      name: Ralston, Judge, House
+      city: Port Townsend
+      county: Jefferson
+      address: 1523 Madison St.
+      lon: -122.76208
+      lat: 48.1240746
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 95e9e772-5d4f-4086-994c-dcb011969c84
+      confidence: medium
+      provisional: false
+      bytes: 154000
+      path: models/washington/jefferson/85001113/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id140
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id138
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001113.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001113.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001113
+      matchEvidence: &id137
+      - NRHP point 11.3 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id139
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001113'
@@ -3361,9 +4813,7 @@ models:
         distanceM: 11.3
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 11.3 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id137
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3379,10 +4829,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001113.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001113.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001113
+      materials: *id138
+      model:
+        slug: '85001113'
+        name: Ralston, Judge, House
+        nrhpRef: '85001113'
+        buildingId: 95e9e772-5d4f-4086-994c-dcb011969c84
+        eaveHeightM: 6.4
+        totalHeightM: 9.2
+        lon: -122.76208
+        lat: 48.1240746
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001113/sculpt.py
+        quality:
+          scores: *id139
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id140
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001113/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-70000639:
     gersId: null
     nrhpRefs:
@@ -3443,21 +4912,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000639
   8920b2e9-7b65-4f0c-b8ad-94bce543d2f8:
     gersId: 8920b2e9-7b65-4f0c-b8ad-94bce543d2f8
-    nrhpRefs:
+    nrhpRefs: &id141
     - '83003331'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id141
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003331/candidate.gltf
+    modelPath: models/washington/jefferson/83003331/candidate.gltf
+    bytes: 112822
+    sha256: dfdbd81c1298842eb16a52ee0a2ad7c5b2e8648d329e02d383bc110c403c5845
+    web:
+    - ref: '83003331'
+      name: Rover, Hanna, House
+      city: Center
+      county: Jefferson
+      address: Chimacum-Center Rd.
+      lon: -122.7710755
+      lat: 47.972924
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8920b2e9-7b65-4f0c-b8ad-94bce543d2f8
+      confidence: medium
+      provisional: false
+      bytes: 112822
+      path: models/washington/jefferson/83003331/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id145
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id143
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003331.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003331.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003331
+      matchEvidence: &id142
+      - NRHP point inside footprint
+      judgeSelfCheck: &id144
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003331'
@@ -3481,8 +4984,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id142
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -3497,27 +4999,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003331.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003331.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003331
+      materials: *id143
+      model:
+        slug: '83003331'
+        name: Rover, Hanna, House
+        nrhpRef: '83003331'
+        buildingId: 8920b2e9-7b65-4f0c-b8ad-94bce543d2f8
+        eaveHeightM: 6.2
+        totalHeightM: 9.2
+        lon: -122.7710755
+        lat: 47.972924
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/83003331/sculpt.py
+        quality:
+          scores: *id144
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id145
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/83003331/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   39492584-7d1f-4e8d-8bdb-c94969610ae3:
     gersId: 39492584-7d1f-4e8d-8bdb-c94969610ae3
-    nrhpRefs:
+    nrhpRefs: &id146
     - '83003332'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.1; shipped quality noted
+    heldRefs: *id146
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003332/candidate.gltf
+    modelPath: models/washington/jefferson/83003332/candidate.gltf
+    bytes: 158110
+    sha256: 91f0ce174b0833e7dfaf086241f4b466872c2bebdcdede8d9bbde03dd6e1acc1
+    web:
+    - ref: '83003332'
+      name: Saint's Rest, Tukey's Pioneer Cabin and Homestead House
+      city: Port Townsend
+      county: Jefferson
+      address: Chevy Chase Rd.
+      lon: -122.8436068
+      lat: 48.0527559
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 39492584-7d1f-4e8d-8bdb-c94969610ae3
+      confidence: medium
+      provisional: false
+      bytes: 158110
+      path: models/washington/jefferson/83003332/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id150
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id148
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003332
+      matchEvidence: &id147
+      - NRHP point 25.6 m from footprint
+      - NRHP polygon overlap 1.00
+      judgeSelfCheck: &id149
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003332'
@@ -3541,9 +5097,7 @@ models:
         distanceM: 25.6
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 25.6 m from footprint
-        - NRHP polygon overlap 1.00
+        evidence: *id147
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -3558,10 +5112,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003332.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003332.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003332
+      materials: *id148
+      model:
+        slug: '83003332'
+        name: Saint's Rest, Tukey's Pioneer Cabin and Homestead House
+        nrhpRef: '83003332'
+        buildingId: 39492584-7d1f-4e8d-8bdb-c94969610ae3
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -122.8436068
+        lat: 48.0527559
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/83003332/sculpt.py
+        quality:
+          scores: *id149
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id150
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/83003332/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-77001335:
     gersId: null
     nrhpRefs:
@@ -3622,21 +5195,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001335
   f4fa5713-cb02-48cd-a14e-b037822c93e5:
     gersId: f4fa5713-cb02-48cd-a14e-b037822c93e5
-    nrhpRefs:
+    nrhpRefs: &id151
     - '85001114'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id151
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001114/candidate.gltf
+    modelPath: models/washington/jefferson/85001114/candidate.gltf
+    bytes: 158873
+    sha256: 6431bd5abbbebb245d8d722416229afe67fedff950011ab3a5dfe598fad98509
+    web:
+    - ref: '85001114'
+      name: Schlager, Ferdinand, House
+      city: Port Townsend
+      county: Jefferson
+      address: 810 Rose St.
+      lon: -122.7704889
+      lat: 48.1218598
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f4fa5713-cb02-48cd-a14e-b037822c93e5
+      confidence: medium
+      provisional: false
+      bytes: 158873
+      path: models/washington/jefferson/85001114/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id155
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id153
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001114.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001114.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001114
+      matchEvidence: &id152
+      - NRHP point 0.1 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id154
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001114'
@@ -3660,9 +5268,7 @@ models:
         distanceM: 0.1
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.1 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id152
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3678,10 +5284,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001114.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001114.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001114
+      materials: *id153
+      model:
+        slug: '85001114'
+        name: Schlager, Ferdinand, House
+        nrhpRef: '85001114'
+        buildingId: f4fa5713-cb02-48cd-a14e-b037822c93e5
+        eaveHeightM: 6.4
+        totalHeightM: 9.2
+        lon: -122.7704889
+        lat: 48.1218598
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001114/sculpt.py
+        quality:
+          scores: *id154
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id155
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001114/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-83003333:
     gersId: null
     nrhpRefs:
@@ -3800,21 +5425,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003334
   7b63f3c9-739d-4708-8102-2b0c853af013:
     gersId: 7b63f3c9-739d-4708-8102-2b0c853af013
-    nrhpRefs:
+    nrhpRefs: &id156
     - '70000640'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id156
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 70000640/candidate.gltf
+    modelPath: models/washington/jefferson/70000640/candidate.gltf
+    bytes: 66399
+    sha256: cb625786e8611e5dbb53323f0b36cb7f4512b4ec61f01aa04ea6833b3d024760
+    web:
+    - ref: '70000640'
+      name: St. Paul's Episcopal Church
+      city: Port Townsend
+      county: Jefferson
+      address: Corner of Jefferson and Tyler Sts.
+      lon: -122.7591843
+      lat: 48.1154772
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7b63f3c9-739d-4708-8102-2b0c853af013
+      confidence: medium
+      provisional: false
+      bytes: 66399
+      path: models/washington/jefferson/70000640/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id160
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id158
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000640.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000640.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000640
+      matchEvidence: &id157
+      - NRHP point 3.1 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id159
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '70000640'
@@ -3838,9 +5498,7 @@ models:
         distanceM: 3.1
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 3.1 m from footprint
-        - name similarity 1.00
+        evidence: *id157
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3856,27 +5514,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000640.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000640.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000640
+      materials: *id158
+      model:
+        slug: '70000640'
+        name: St. Paul's Episcopal Church
+        nrhpRef: '70000640'
+        buildingId: 7b63f3c9-739d-4708-8102-2b0c853af013
+        eaveHeightM: 4.6
+        totalHeightM: 8.6
+        lon: -122.7591843
+        lat: 48.1154772
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/70000640/sculpt.py
+        quality:
+          scores: *id159
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id160
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/70000640/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   6bf63991-824c-40bd-93b9-a67681cf5a86:
     gersId: 6bf63991-824c-40bd-93b9-a67681cf5a86
-    nrhpRefs:
+    nrhpRefs: &id161
     - '70000641'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id161
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 70000641/candidate.gltf
+    modelPath: models/washington/jefferson/70000641/candidate.gltf
+    bytes: 135263
+    sha256: fb36fef95541f6d43856108a53cb515d56f68fb891d09d774a9eb201b2d943dd
+    web:
+    - ref: '70000641'
+      name: Starrett House
+      city: Port Townsend
+      county: Jefferson
+      address: 744 Clay St.
+      lon: -122.7579653
+      lat: 48.117826
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 6bf63991-824c-40bd-93b9-a67681cf5a86
+      confidence: high
+      provisional: false
+      bytes: 135263
+      path: models/washington/jefferson/70000641/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id165
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id163
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000641.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000641.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000641
+      matchEvidence: &id162
+      - NRHP point 9.8 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id164
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '70000641'
@@ -3900,10 +5613,7 @@ models:
         distanceM: 9.8
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 9.8 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id162
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3919,27 +5629,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000641.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000641.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000641
+      materials: *id163
+      model:
+        slug: '70000641'
+        name: Starrett House
+        nrhpRef: '70000641'
+        buildingId: 6bf63991-824c-40bd-93b9-a67681cf5a86
+        eaveHeightM: 7.2
+        totalHeightM: 10.4
+        lon: -122.7579653
+        lat: 48.117826
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/70000641/sculpt.py
+        quality:
+          scores: *id164
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id165
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/70000641/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   6bd441ff-dbad-48b3-9437-872af58711c2:
     gersId: 6bd441ff-dbad-48b3-9437-872af58711c2
-    nrhpRefs:
+    nrhpRefs: &id166
     - '85001115'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id166
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001115/candidate.gltf
+    modelPath: models/washington/jefferson/85001115/candidate.gltf
+    bytes: 100116
+    sha256: cc24072ef5f5e404afc58cd93ba3159d3824bb1400ed801783fe64678e6ca31e
+    web:
+    - ref: '85001115'
+      name: Stegerwald, Andrew, House
+      city: Port Townsend
+      county: Jefferson
+      address: 1710 Fir St.
+      lon: -122.7666317
+      lat: 48.1279181
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 6bd441ff-dbad-48b3-9437-872af58711c2
+      confidence: medium
+      provisional: false
+      bytes: 100116
+      path: models/washington/jefferson/85001115/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id170
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id168
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001115.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001115.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001115
+      matchEvidence: &id167
+      - NRHP point 1.3 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id169
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001115'
@@ -3963,9 +5727,7 @@ models:
         distanceM: 1.3
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 1.3 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id167
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3981,27 +5743,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001115.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001115.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001115
+      materials: *id168
+      model:
+        slug: '85001115'
+        name: Stegerwald, Andrew, House
+        nrhpRef: '85001115'
+        buildingId: 6bd441ff-dbad-48b3-9437-872af58711c2
+        eaveHeightM: 4.8
+        totalHeightM: 7.8
+        lon: -122.7666317
+        lat: 48.1279181
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001115/sculpt.py
+        quality:
+          scores: *id169
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id170
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001115/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   bd538b7e-39eb-4755-9ff3-ad56fe1df85b:
     gersId: bd538b7e-39eb-4755-9ff3-ad56fe1df85b
-    nrhpRefs:
+    nrhpRefs: &id171
     - '83003335'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id171
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003335/candidate.gltf
+    modelPath: models/washington/jefferson/83003335/candidate.gltf
+    bytes: 122043
+    sha256: cd7480611f727479ffbe8a8b6fae7f5722ae2cc4ff74d7efec38bed5f0919b91
+    web:
+    - ref: '83003335'
+      name: Swanson, Hans, House
+      city: Port Ludlow
+      county: Jefferson
+      address: Swansonville Rd.
+      lon: -122.7053356
+      lat: 47.9386303
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bd538b7e-39eb-4755-9ff3-ad56fe1df85b
+      confidence: low
+      provisional: true
+      bytes: 122043
+      path: models/washington/jefferson/83003335/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id175
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id173
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003335.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003335.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003335
+      matchEvidence: &id172
+      - NRHP point 1.0 m from footprint
+      judgeSelfCheck: &id174
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003335'
@@ -4026,8 +5841,7 @@ models:
         distanceM: 1.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 1.0 m from footprint
+        evidence: *id172
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4044,27 +5858,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003335.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003335.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003335
+      materials: *id173
+      model:
+        slug: '83003335'
+        name: Swanson, Hans, House
+        nrhpRef: '83003335'
+        buildingId: bd538b7e-39eb-4755-9ff3-ad56fe1df85b
+        eaveHeightM: 6.2
+        totalHeightM: 9.2
+        lon: -122.7053356
+        lat: 47.9386303
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/83003335/sculpt.py
+        quality:
+          scores: *id174
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id175
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/83003335/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   86dbf4e4-69ce-4b7b-bb28-93188d729a6e:
     gersId: 86dbf4e4-69ce-4b7b-bb28-93188d729a6e
-    nrhpRefs:
+    nrhpRefs: &id176
     - '85001116'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id176
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001116/candidate.gltf
+    modelPath: models/washington/jefferson/85001116/candidate.gltf
+    bytes: 99567
+    sha256: eba27808a68bd39f6a72af2b863c54f7b44c94b78d7f8212e14e5644317e9efe
+    web:
+    - ref: '85001116'
+      name: Trumbull, John, House
+      city: Port Townsend
+      county: Jefferson
+      address: 925 Wilson St.
+      lon: -122.7884798
+      lat: 48.1068528
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 86dbf4e4-69ce-4b7b-bb28-93188d729a6e
+      confidence: medium
+      provisional: false
+      bytes: 99567
+      path: models/washington/jefferson/85001116/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id180
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id178
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001116.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001116.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001116
+      matchEvidence: &id177
+      - NRHP point 13.9 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id179
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001116'
@@ -4088,9 +5956,7 @@ models:
         distanceM: 13.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 13.9 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id177
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -4106,27 +5972,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001116.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001116.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001116
+      materials: *id178
+      model:
+        slug: '85001116'
+        name: Trumbull, John, House
+        nrhpRef: '85001116'
+        buildingId: 86dbf4e4-69ce-4b7b-bb28-93188d729a6e
+        eaveHeightM: 4.8
+        totalHeightM: 7.8
+        lon: -122.7884798
+        lat: 48.1068528
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001116/sculpt.py
+        quality:
+          scores: *id179
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id180
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001116/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   4939954c-025e-4451-bf9a-94dc43c554dc:
     gersId: 4939954c-025e-4451-bf9a-94dc43c554dc
-    nrhpRefs:
+    nrhpRefs: &id181
     - '73001872'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id181
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001872/candidate.gltf
+    modelPath: models/washington/jefferson/73001872/candidate.gltf
+    bytes: 125836
+    sha256: 18c7ecfda5266260906ba678f0d467543ef6ff2b54d57edd0d4568e5142cfb74
+    web:
+    - ref: '73001872'
+      name: Tucker, Horace, House
+      city: Port Townsend
+      county: Jefferson
+      address: 706 Franklin St.
+      lon: -122.7568027
+      lat: 48.1174574
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4939954c-025e-4451-bf9a-94dc43c554dc
+      confidence: medium
+      provisional: false
+      bytes: 125836
+      path: models/washington/jefferson/73001872/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id185
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id183
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001872.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001872.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001872
+      matchEvidence: &id182
+      - NRHP point 6.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id184
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '73001872'
@@ -4150,9 +6070,7 @@ models:
         distanceM: 6.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 6.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id182
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -4168,10 +6086,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001872.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001872.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001872
+      materials: *id183
+      model:
+        slug: '73001872'
+        name: Tucker, Horace, House
+        nrhpRef: '73001872'
+        buildingId: 4939954c-025e-4451-bf9a-94dc43c554dc
+        eaveHeightM: 6.2
+        totalHeightM: 9.0
+        lon: -122.7568027
+        lat: 48.1174574
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/73001872/sculpt.py
+        quality:
+          scores: *id184
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id185
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/73001872/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-91000652:
     gersId: null
     nrhpRefs:
@@ -4232,21 +6169,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000652
   ef526aab-a03d-476f-b086-7886c35abbd3:
     gersId: ef526aab-a03d-476f-b086-7886c35abbd3
-    nrhpRefs:
+    nrhpRefs: &id186
     - '87000025'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id186
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000025/candidate.gltf
+    modelPath: models/washington/jefferson/87000025/candidate.gltf
+    bytes: 101215
+    sha256: 7297489353f9c8fe6094ec122d9e2140861432c71ec63a75849965ae6ce05d23
+    web:
+    - ref: '87000025'
+      name: Uncas School
+      city: Discovery
+      county: Jefferson
+      address: E. Uncas
+      lon: -122.883527
+      lat: 47.9835147
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ef526aab-a03d-476f-b086-7886c35abbd3
+      confidence: medium
+      provisional: false
+      bytes: 101215
+      path: models/washington/jefferson/87000025/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id190
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id188
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000025.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000025.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000025
+      matchEvidence: &id187
+      - NRHP point inside footprint
+      judgeSelfCheck: &id189
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000025'
@@ -4270,8 +6241,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id187
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4288,27 +6258,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000025.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000025.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000025
+      materials: *id188
+      model:
+        slug: '87000025'
+        name: Uncas School
+        nrhpRef: '87000025'
+        buildingId: ef526aab-a03d-476f-b086-7886c35abbd3
+        eaveHeightM: 4.4
+        totalHeightM: 7.0
+        lon: -122.883527
+        lat: 47.9835147
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/87000025/sculpt.py
+        quality:
+          scores: *id189
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id190
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/87000025/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   5b0a5490-517f-4ca9-886a-e5aff1045594:
     gersId: 5b0a5490-517f-4ca9-886a-e5aff1045594
-    nrhpRefs:
+    nrhpRefs: &id191
     - '84000100'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id191
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84000100/candidate.gltf
+    modelPath: models/washington/jefferson/84000100/candidate.gltf
+    bytes: 86018
+    sha256: 8c3461bca080c346b5d4ba8290e5536a4d45591429c07b7d506cebd6cd1c6255
+    web:
+    - ref: '84000100'
+      name: Van Trojen House
+      city: Chimacum
+      county: Jefferson
+      address: Van Trojen Rd.
+      lon: -122.8118712
+      lat: 47.9949453
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5b0a5490-517f-4ca9-886a-e5aff1045594
+      confidence: medium
+      provisional: false
+      bytes: 86018
+      path: models/washington/jefferson/84000100/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id195
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id193
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000100.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000100.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000100
+      matchEvidence: &id192
+      - NRHP point inside footprint
+      judgeSelfCheck: &id194
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '84000100'
@@ -4332,8 +6355,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id192
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -4348,27 +6370,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000100.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000100.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000100
+      materials: *id193
+      model:
+        slug: '84000100'
+        name: Van Trojen House
+        nrhpRef: '84000100'
+        buildingId: 5b0a5490-517f-4ca9-886a-e5aff1045594
+        eaveHeightM: 4.4
+        totalHeightM: 7.2
+        lon: -122.8118712
+        lat: 47.9949453
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/84000100/sculpt.py
+        quality:
+          scores: *id194
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id195
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/84000100/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   0c776e1b-eddb-4f9f-9aea-e846125b0b69:
     gersId: 0c776e1b-eddb-4f9f-9aea-e846125b0b69
-    nrhpRefs:
+    nrhpRefs: &id196
     - '85001117'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id196
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001117/candidate.gltf
+    modelPath: models/washington/jefferson/85001117/candidate.gltf
+    bytes: 93762
+    sha256: 09ac0403da0e3b34687d9c7db6fdf9c9f79b1b798ce61d3d424fba1b73497415
+    web:
+    - ref: '85001117'
+      name: Ward, Milo P., House
+      city: Port Townsend
+      county: Jefferson
+      address: 1707 Jackson St.
+      lon: -122.7611195
+      lat: 48.1258609
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0c776e1b-eddb-4f9f-9aea-e846125b0b69
+      confidence: medium
+      provisional: false
+      bytes: 93762
+      path: models/washington/jefferson/85001117/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id200
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id198
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001117.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001117.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001117
+      matchEvidence: &id197
+      - NRHP point 3.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id199
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001117'
@@ -4392,9 +6468,7 @@ models:
         distanceM: 3.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 3.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id197
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4411,10 +6485,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001117.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001117.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001117
+      materials: *id198
+      model:
+        slug: '85001117'
+        name: Ward, Milo P., House
+        nrhpRef: '85001117'
+        buildingId: 0c776e1b-eddb-4f9f-9aea-e846125b0b69
+        eaveHeightM: 3.9
+        totalHeightM: 6.4
+        lon: -122.7611195
+        lat: 48.1258609
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/jefferson/85001117/sculpt.py
+        quality:
+          scores: *id199
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id200
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/jefferson/85001117/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-83003336:
     gersId: null
     nrhpRefs:

@@ -5,11 +5,11 @@ countySlug: san_juan
 overtureRelease: 2026-12-16.0
 counts:
   entries: 21
-  finished: 0
-  held: 0
-  queued: 9
+  finished: 7
+  held: 2
+  queued: 0
   unmatched: 12
-  publishableRefs: 0
+  publishableRefs: 7
 models:
   unmatched-85002919:
     gersId: null
@@ -131,19 +131,57 @@ models:
     gersId: a492ce8a-3691-410c-bf19-3b14700470d6
     nrhpRefs:
     - '100007711'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: "Nomination text not digitized; form inferred from footprint/Overture/name \u2014 text-only gap; Nomination\
+      \ photos not digitized; not photo-reviewed; Unseen elevations inferred plain; ornament simplified"
+    heldRefs:
+    - '100007711'
     county: San Juan
     countySlug: san_juan
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 93300
+    sha256: 5c126f7aa90c67c4aeda599c5e0b5b2a9a66aa9bc515a6e832e99a02ee8ecbac
+    web:
+    - ref: '100007711'
+      name: Center School
+      city: Lopez Island
+      county: San Juan
+      address: 452 Richardson Rd.
+      lon: -122.9031755
+      lat: 48.4675958
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a492ce8a-3691-410c-bf19-3b14700470d6
+      confidence: medium
+      provisional: false
+      bytes: 93300
+      manual: true
+      iterations: 6
+      gaps: &id003
+      - "Nomination text not digitized; form inferred from footprint/Overture/name \u2014 text-only gap"
+      - Nomination photos not digitized; not photo-reviewed
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: "Nomination text not digitized; form inferred from footprint/Overture/name \u2014 text-only gap;\
+        \ Nomination photos not digitized; not photo-reviewed; Unseen elevations inferred plain; ornament simplified"
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007711.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007711.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007711
+      judgeSelfCheck: &id002
+        massing: 3.0
+        openings: 3.1
+        features: 2.95
+        materials: 2.7
+        footprint: 4.45
+        mean: 3.24
+      independentReview: false
+      quality_score: 3.24
+      footprint_fit: 4.45
+      verdict: held
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '100007711'
@@ -185,16 +223,43 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007711.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007711.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007711
+      materials: *id001
+      model:
+        slug: '100007711'
+        name: Center School
+        nrhpRef: '100007711'
+        buildingId: a492ce8a-3691-410c-bf19-3b14700470d6
+        eaveHeightM: 6.0
+        totalHeightM: 9.2
+        lon: -122.9031755
+        lat: 48.4675958
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 93300
+        sha256: 5c126f7aa90c67c4aeda599c5e0b5b2a9a66aa9bc515a6e832e99a02ee8ecbac
+        held: true
+        heldReason: "Nomination text not digitized; form inferred from footprint/Overture/name \u2014 text-only gap; Nomination\
+          \ photos not digitized; not photo-reviewed; Unseen elevations inferred plain; ornament simplified"
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/100007711/sculpt.py
+          judge: models/washington/san_juan/100007711/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 3.24
+        footprint_fit: 4.45
+        verdict: held
+        review_status: same-agent second pass (not independent)
+        iterations: 6
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 2.0 stories hip roof clapboard walls
   95cf65fd-e38a-402f-99b7-9aa8cfbe1fd0:
     gersId: 95cf65fd-e38a-402f-99b7-9aa8cfbe1fd0
     nrhpRefs:
     - '87001457'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -203,9 +268,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 48199
+    sha256: f86cf224c80e60bf06a2102afbb243d9c1f0cb19e5b842ba21e9b2583f0f5f85
+    web:
+    - ref: '87001457'
+      name: Crow Valley School
+      city: Eastsound
+      county: San Juan
+      address: Crow Valley Rd.
+      lon: -122.9466726
+      lat: 48.6676757
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 95cf65fd-e38a-402f-99b7-9aa8cfbe1fd0
+      confidence: medium
+      provisional: false
+      bytes: 48199
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001457.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001457.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001457
+      judgeSelfCheck: &id005
+        massing: 3.8
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 4.94
+        mean: 4.0
+      independentReview: false
+      quality_score: 4.0
+      footprint_fit: 4.94
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '87001457'
@@ -247,16 +345,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001457.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001457.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001457
+      materials: *id004
+      model:
+        slug: '87001457'
+        name: Crow Valley School
+        nrhpRef: '87001457'
+        buildingId: 95cf65fd-e38a-402f-99b7-9aa8cfbe1fd0
+        eaveHeightM: 3.0
+        totalHeightM: 6.33
+        lon: -122.9466726
+        lat: 48.6676757
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 48199
+        sha256: f86cf224c80e60bf06a2102afbb243d9c1f0cb19e5b842ba21e9b2583f0f5f85
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/87001457/sculpt.py
+          judge: models/washington/san_juan/87001457/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 4.0
+        footprint_fit: 4.94
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 1 stories gable_y roof brick walls
   736182cc-308c-48fd-ae58-53ef73e616c3:
     gersId: 736182cc-308c-48fd-ae58-53ef73e616c3
     nrhpRefs:
     - '86001017'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -265,9 +389,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 81224
+    sha256: 920cc043322290c8b8da912f2566831ea5df18d182d840e0103b56cbf0c7b2fb
+    web:
+    - ref: '86001017'
+      name: Doe Bay General Store and Post Office
+      city: Doe Bay, Orcas Island
+      county: San Juan
+      address: End of County Rd.
+      lon: -122.7809071
+      lat: 48.6411928
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 736182cc-308c-48fd-ae58-53ef73e616c3
+      confidence: medium
+      provisional: false
+      bytes: 81224
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001017.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001017.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001017
+      judgeSelfCheck: &id008
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.62
+        mean: 4.05
+      independentReview: false
+      quality_score: 4.05
+      footprint_fit: 4.62
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '86001017'
@@ -310,10 +467,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001017.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001017.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001017
+      materials: *id007
+      model:
+        slug: '86001017'
+        name: Doe Bay General Store and Post Office
+        nrhpRef: '86001017'
+        buildingId: 736182cc-308c-48fd-ae58-53ef73e616c3
+        eaveHeightM: 4.5
+        totalHeightM: 5.0
+        lon: -122.7809071
+        lat: 48.6411928
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 81224
+        sha256: 920cc043322290c8b8da912f2566831ea5df18d182d840e0103b56cbf0c7b2fb
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/86001017/sculpt.py
+          judge: models/washington/san_juan/86001017/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 4.05
+        footprint_fit: 4.62
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 1.5 stories flat roof brick walls
   unmatched-12001161:
     gersId: null
     nrhpRefs:
@@ -376,8 +559,8 @@ models:
     gersId: ed93017d-f6b2-443c-8838-86b0fe24fee3
     nrhpRefs:
     - '94001431'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -386,9 +569,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 103598
+    sha256: 9c7b98c44544e6f92b707d1f855abe9261890299da3c5ab5f0a3fa7da775db49
+    web:
+    - ref: '94001431'
+      name: Emmanuel Episcopal Church
+      city: Eastsound
+      county: San Juan
+      address: Main St.
+      lon: -122.9076166
+      lat: 48.694293
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ed93017d-f6b2-443c-8838-86b0fe24fee3
+      confidence: high
+      provisional: false
+      bytes: 103598
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Footprint fill 0.61 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001431.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001431.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001431
+      judgeSelfCheck: &id011
+        massing: 3.8
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 3.44
+        mean: 3.73
+      independentReview: false
+      quality_score: 3.73
+      footprint_fit: 3.44
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '94001431'
@@ -430,10 +647,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001431.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001431.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001431
+      materials: *id010
+      model:
+        slug: '94001431'
+        name: Emmanuel Episcopal Church
+        nrhpRef: '94001431'
+        buildingId: ed93017d-f6b2-443c-8838-86b0fe24fee3
+        eaveHeightM: 3.0
+        totalHeightM: 7.2
+        lon: -122.9076166
+        lat: 48.694293
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 103598
+        sha256: 9c7b98c44544e6f92b707d1f855abe9261890299da3c5ab5f0a3fa7da775db49
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/94001431/sculpt.py
+          judge: models/washington/san_juan/94001431/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 3.73
+        footprint_fit: 3.44
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 1 stories gable_y roof shingle walls
   unmatched-93000367:
     gersId: null
     nrhpRefs:
@@ -612,8 +855,8 @@ models:
     gersId: aaaa3010-1f09-40b1-a56d-b61f54697640
     nrhpRefs:
     - '82004284'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -622,9 +865,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 114762
+    sha256: fcf7725b350d3969d9e3340e11b25b695efbefff4dc822097d9b862a3296bccb
+    web:
+    - ref: '82004284'
+      name: Orcas Hotel
+      city: Orcas
+      county: San Juan
+      address: In Orcas
+      lon: -122.9448152
+      lat: 48.5981886
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: aaaa3010-1f09-40b1-a56d-b61f54697640
+      confidence: high
+      provisional: false
+      bytes: 114762
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Footprint fill 0.71 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004284.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004284.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004284
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 3.82
+        mean: 3.86
+      independentReview: false
+      quality_score: 3.86
+      footprint_fit: 3.82
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '82004284'
@@ -667,10 +944,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004284.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004284.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004284
+      materials: *id013
+      model:
+        slug: '82004284'
+        name: Orcas Hotel
+        nrhpRef: '82004284'
+        buildingId: aaaa3010-1f09-40b1-a56d-b61f54697640
+        eaveHeightM: 10.2
+        totalHeightM: 14.4
+        lon: -122.9448152
+        lat: 48.5981886
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 114762
+        sha256: fcf7725b350d3969d9e3340e11b25b695efbefff4dc822097d9b862a3296bccb
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/82004284/sculpt.py
+          judge: models/washington/san_juan/82004284/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 3.86
+        footprint_fit: 3.82
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 3 stories gable_x roof clapboard walls
   unmatched-77001355:
     gersId: null
     nrhpRefs:
@@ -733,8 +1036,8 @@ models:
     gersId: 41fbf313-96f6-4c23-a203-507390fed2e2
     nrhpRefs:
     - '94001437'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -743,9 +1046,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 52827
+    sha256: ee124f7b653f7aa383afdaa50a07d68b2742909d33ee94c7f833944bcc804b8e
+    web:
+    - ref: '94001437'
+      name: Port Stanley School
+      city: Lopez Island
+      county: San Juan
+      address: Port Stanley Rd.
+      lon: -122.8776865
+      lat: 48.5252975
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 41fbf313-96f6-4c23-a203-507390fed2e2
+      confidence: medium
+      provisional: false
+      bytes: 52827
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001437.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001437.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001437
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.07
+      independentReview: false
+      quality_score: 4.07
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '94001437'
@@ -788,10 +1124,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001437.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001437.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001437
+      materials: *id016
+      model:
+        slug: '94001437'
+        name: Port Stanley School
+        nrhpRef: '94001437'
+        buildingId: 41fbf313-96f6-4c23-a203-507390fed2e2
+        eaveHeightM: 3.0
+        totalHeightM: 6.91
+        lon: -122.8776865
+        lat: 48.5252975
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 52827
+        sha256: ee124f7b653f7aa383afdaa50a07d68b2742909d33ee94c7f833944bcc804b8e
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/94001437/sculpt.py
+          judge: models/washington/san_juan/94001437/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.07
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 1 stories gable_x roof brick walls
   unmatched-77001356:
     gersId: null
     nrhpRefs:
@@ -854,8 +1216,8 @@ models:
     gersId: 23ff7716-68be-461e-b9d2-858f18dbd96c
     nrhpRefs:
     - '78002772'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -864,9 +1226,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 86776
+    sha256: 01c05e427efac02622c27f92f89d12045252f997dab5ac7d8fbd676a7cba34e7
+    web:
+    - ref: '78002772'
+      name: Rosario
+      city: Orcas Island
+      county: San Juan
+      address: S of East Sound on Orcas Island
+      lon: -122.8738349
+      lat: 48.6466394
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 23ff7716-68be-461e-b9d2-858f18dbd96c
+      confidence: medium
+      provisional: false
+      bytes: 86776
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id019
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002772.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002772.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002772
+      judgeSelfCheck: &id020
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.98
+        mean: 4.12
+      independentReview: false
+      quality_score: 4.12
+      footprint_fit: 4.98
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '78002772'
@@ -907,16 +1302,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002772.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002772.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002772
+      materials: *id019
+      model:
+        slug: '78002772'
+        name: Rosario
+        nrhpRef: '78002772'
+        buildingId: 23ff7716-68be-461e-b9d2-858f18dbd96c
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -122.8738349
+        lat: 48.6466394
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 86776
+        sha256: 01c05e427efac02622c27f92f89d12045252f997dab5ac7d8fbd676a7cba34e7
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/78002772/sculpt.py
+          judge: models/washington/san_juan/78002772/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id020
+        mean: 4.12
+        footprint_fit: 4.98
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id021
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof brick walls
   7f6112e1-f250-4eed-981e-c86124a2138b:
     gersId: 7f6112e1-f250-4eed-981e-c86124a2138b
     nrhpRefs:
     - '84003603'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -925,9 +1346,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 127544
+    sha256: 7c4b380682378ebabd149739069531ef5251a40f54ecbc23eb00e4e9c6ba47c0
+    web:
+    - ref: '84003603'
+      name: San Juan County Courthouse
+      city: Friday Harbor
+      county: San Juan
+      address: 350 N. Court St.
+      lon: -123.0188144
+      lat: 48.5359328
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7f6112e1-f250-4eed-981e-c86124a2138b
+      confidence: medium
+      provisional: false
+      bytes: 127544
+      manual: true
+      iterations: 5
+      gaps: &id024
+      - Footprint fill 0.57 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003603.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003603.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003603
+      judgeSelfCheck: &id023
+        massing: 4.1
+        openings: 3.8
+        features: 3.63
+        materials: 3.7
+        footprint: 3.28
+        mean: 3.7
+      independentReview: false
+      quality_score: 3.7
+      footprint_fit: 3.28
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '84003603'
@@ -970,10 +1425,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003603.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003603.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003603
+      materials: *id022
+      model:
+        slug: '84003603'
+        name: San Juan County Courthouse
+        nrhpRef: '84003603'
+        buildingId: 7f6112e1-f250-4eed-981e-c86124a2138b
+        eaveHeightM: 6.0
+        totalHeightM: 6.5
+        lon: -123.0188144
+        lat: 48.5359328
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 127544
+        sha256: 7c4b380682378ebabd149739069531ef5251a40f54ecbc23eb00e4e9c6ba47c0
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/84003603/sculpt.py
+          judge: models/washington/san_juan/84003603/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id023
+        mean: 3.7
+        footprint_fit: 3.28
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id024
+      evidence:
+      - S7/photos per README; specified 2 stories flat roof brick walls
   unmatched-66000369:
     gersId: null
     nrhpRefs:
@@ -1152,19 +1633,56 @@ models:
     gersId: 1f2aac91-4d0b-4135-a380-ad629456c744
     nrhpRefs:
     - '01001162'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Index county San Juan but building/address/photo are Tacoma, Pierce County; census mismatch flagged, model
+      ships held; Unseen elevations inferred plain; ornament simplified
+    heldRefs:
+    - '01001162'
     county: San Juan
     countySlug: san_juan
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 304404
+    sha256: c4c9a305a1aa5825433c8b623c03b9a22b0d7f90eba6eb2151d1e270f730eff6
+    web:
+    - ref: '01001162'
+      name: Tacoma Building
+      city: Tacoma
+      county: San Juan
+      address: 1015-1021 A St.
+      lon: -122.4368692
+      lat: 47.2539054
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1f2aac91-4d0b-4135-a380-ad629456c744
+      confidence: high
+      provisional: true
+      bytes: 304404
+      manual: true
+      iterations: 6
+      gaps: &id027
+      - Index county San Juan but building/address/photo are Tacoma, Pierce County; census mismatch flagged, model ships held
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: Index county San Juan but building/address/photo are Tacoma, Pierce County; census mismatch flagged,
+        model ships held; Unseen elevations inferred plain; ornament simplified
+      materials: &id025
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001162.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001162.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001162
+      judgeSelfCheck: &id026
+        massing: 4.1
+        openings: 4.0
+        features: 4.3
+        materials: 3.7
+        footprint: 2.4
+        mean: 3.7
+      independentReview: false
+      quality_score: 3.7
+      footprint_fit: 2.4
+      verdict: held
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '01001162'
@@ -1208,10 +1726,37 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001162.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001162.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001162
+      materials: *id025
+      model:
+        slug: '01001162'
+        name: Tacoma Building
+        nrhpRef: '01001162'
+        buildingId: 1f2aac91-4d0b-4135-a380-ad629456c744
+        eaveHeightM: 34.0
+        totalHeightM: 34.5
+        lon: -122.4368692
+        lat: 47.2539054
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 304404
+        sha256: c4c9a305a1aa5825433c8b623c03b9a22b0d7f90eba6eb2151d1e270f730eff6
+        held: true
+        heldReason: Index county San Juan but building/address/photo are Tacoma, Pierce County; census mismatch flagged, model
+          ships held; Unseen elevations inferred plain; ornament simplified
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/san_juan/01001162/sculpt.py
+          judge: models/washington/san_juan/01001162/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id026
+        mean: 3.7
+        footprint_fit: 2.4
+        verdict: held
+        review_status: same-agent second pass (not independent)
+        iterations: 6
+      gaps: *id027
+      evidence:
+      - S7/photos per README; specified 10 stories flat roof brick walls
   unmatched-01001473:
     gersId: null
     nrhpRefs:

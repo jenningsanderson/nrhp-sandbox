@@ -5,29 +5,63 @@ countySlug: columbia
 overtureRelease: 2026-12-16.0
 counts:
   entries: 20
-  finished: 0
-  held: 0
-  queued: 15
+  finished: 14
+  held: 1
+  queued: 0
   unmatched: 5
-  publishableRefs: 0
+  publishableRefs: 14
 models:
   53723b24-3983-4b26-a91b-8ea8a2cbd251:
     gersId: 53723b24-3983-4b26-a91b-8ea8a2cbd251
     nrhpRefs:
     - '78002739'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/78002739/candidate.gltf
+    bytes: 36449
+    sha256: 855237a6b869c157989f53fba3be3ed3fff06da7fea56832681dfcdd8c06307e
+    web:
+    - ref: '78002739'
+      name: Bank of Starbuck
+      city: Starbuck
+      county: Columbia
+      address: Main and McNeil Sts.
+      lon: -118.127438
+      lat: 46.5194564
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 53723b24-3983-4b26-a91b-8ea8a2cbd251
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Boarded arch glazing simplified
+      - Rear inferred
+      footprintMismatch: false
+      materials: &id002
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002739.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002739.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002739
+      matchEvidence: &id001
+      - NRHP point 10.0 m from footprint
+      - name similarity 0.25
+      judge:
+        scores: &id004
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.5
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '78002739'
@@ -52,9 +86,7 @@ models:
         distanceM: 10.0
         addressDistanceM: null
         nameSimilarity: 0.25
-        evidence:
-        - NRHP point 10.0 m from footprint
-        - name similarity 0.25
+        evidence: *id001
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -71,27 +103,77 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002739.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002739.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002739
+      materials: *id002
+      model:
+        eaveM: 4.6
+        totalM: 5.4
+        texture: brick
+      evidence: 'S7: 1-story red brick rectangular, flat roof parapet, cast-stone entablature/cornice, corner pilasters,
+        arched Main St entry + broad semicircular arched window, grey cast-stone trim. Photo p1: corner bank, big
+        arch window, arched door, arched side windows.'
+      gaps: *id003
+      iterations: 5
+      judge:
+        scores: *id004
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -118.127438
+        lat: 46.5194564
+        method: footprint vertex-mean
   a8df9cb3-344c-47bf-8f0d-aefdf67449d9:
     gersId: a8df9cb3-344c-47bf-8f0d-aefdf67449d9
     nrhpRefs:
     - '86001516'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001516/candidate.gltf
+    bytes: 87593
+    sha256: f33501f978b0f229464da7d0361eaaa9549a071323e456344562f591924e863d
+    web:
+    - ref: '86001516'
+      name: Bishop, A. H., House
+      city: Dayton
+      county: Columbia
+      address: 622 E. Richmond
+      lon: -117.9765388
+      lat: 46.3257661
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: a8df9cb3-344c-47bf-8f0d-aefdf67449d9
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Turret windows simplified
+      - Rear porch inferred
+      footprintMismatch: false
+      materials: &id006
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001516.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001516.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001516
+      matchEvidence: &id005
+      - NRHP point 6.2 m from footprint
+      - exact address 3.7 m from footprint
+      judge:
+        scores: &id008
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001516'
@@ -115,9 +197,7 @@ models:
         distanceM: 6.2
         addressDistanceM: 3.7
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 6.2 m from footprint
-        - exact address 3.7 m from footprint
+        evidence: *id005
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -134,27 +214,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001516.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001516.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001516
+      materials: *id006
+      model:
+        eaveM: 5.2
+        totalM: 8.6
+        texture: clapboard
+      evidence: 'S7: gables full returns, decorative shingle gable, shed dormer, shingled round turret, cutaway
+        corner, partial porch spindle frieze/turned supports, 1/1 sash. Photo: turret cone left, steep gable, porch.'
+      gaps: *id007
+      iterations: 5
+      judge:
+        scores: *id008
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9765388
+        lat: 46.3257661
+        method: footprint vertex-mean
   0103dec9-d566-463d-b7f8-9383ff6b9b05:
     gersId: 0103dec9-d566-463d-b7f8-9383ff6b9b05
     nrhpRefs:
     - '86001517'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001517/candidate.gltf
+    bytes: 82410
+    sha256: 75468dd7ea7de8ea92cba7dff4def14f830e0a7081a42f0bb557636f116e62f7
+    web:
+    - ref: '86001517'
+      name: Brining, John, House
+      city: Dayton
+      county: Columbia
+      address: 410 N. First
+      lon: -117.9830175
+      lat: 46.3227257
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 0103dec9-d566-463d-b7f8-9383ff6b9b05
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Horseshoe arch simplified
+      - Side/rear inferred
+      footprintMismatch: false
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001517.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001517.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001517
+      matchEvidence: &id009
+      - NRHP point 5.5 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id012
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001517'
@@ -178,9 +307,7 @@ models:
         distanceM: 5.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 5.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id009
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -197,27 +324,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001517.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001517.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001517
+      materials: *id010
+      model:
+        eaveM: 6.0
+        totalM: 8.8
+        texture: clapboard
+      evidence: 'S7: cutaway bay pediment return, open balcony spindle/horseshoe arch, partial porch curved brackets,
+        half-round window, double door. Photo: 2-story, arched upper, porch right balcony left.'
+      gaps: *id011
+      iterations: 5
+      judge:
+        scores: *id012
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9830175
+        lat: 46.3227257
+        method: footprint vertex-mean
   c9a59524-9f39-4d18-8d32-cd9f4533b2cb:
     gersId: c9a59524-9f39-4d18-8d32-cd9f4533b2cb
     nrhpRefs:
     - '75001845'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/75001845/candidate.gltf
+    bytes: 107321
+    sha256: b4d6c172c821fd90b92fa555d4ae6dd9a562129fcc5648e5ad9fa9648230c070
+    web:
+    - ref: '75001845'
+      name: Columbia County Courthouse
+      city: Dayton
+      county: Columbia
+      address: 341 E. Main
+      lon: -117.9786553
+      lat: 46.3211995
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: c9a59524-9f39-4d18-8d32-cd9f4533b2cb
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Sunburst/quoins simplified
+      - Rear portico from S7
+      footprintMismatch: false
+      materials: &id014
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001845.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001845.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001845
+      matchEvidence: &id013
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judge:
+        scores: &id016
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.5
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '75001845'
@@ -241,10 +418,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id013
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -261,27 +435,78 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001845.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001845.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001845
+      materials: *id014
+      model:
+        eaveM: 9.2
+        totalM: 11.8
+        texture: ashlar
+      evidence: 'S7: 1886 2-story+basement brick/cement, abbreviated cruciform wings, 12ft stairs, portico/balcony,
+        quoins/pilasters, pediment sunburst, 3 segmental-arch openings/elevation. Photo: white courthouse portico/stair
+        hip cresting.'
+      gaps: *id015
+      iterations: 5
+      judge:
+        scores: *id016
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9786553
+        lat: 46.3211995
+        method: footprint vertex-mean
   54e0546b-f2fc-4012-ad7e-65b221316434:
     gersId: 54e0546b-f2fc-4012-ad7e-65b221316434
     nrhpRefs:
     - '74001949'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/74001949/candidate.gltf
+    bytes: 88147
+    sha256: 21b8ef295dd0d6231b9470c737a39d044f65876f049488a480d349ff1663b234
+    web:
+    - ref: '74001949'
+      name: Dayton Depot
+      city: Dayton
+      county: Columbia
+      address: 222 E. Commercial St.
+      lon: -117.9800683
+      lat: 46.3209182
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 54e0546b-f2fc-4012-ad7e-65b221316434
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - 'Photos not digitized: text-only'
+      - Stick ornament simplified
+      footprintMismatch: false
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001949.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001949.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001949
+      matchEvidence: &id017
+      - NRHP point 18.7 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judge:
+        scores: &id020
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '74001949'
@@ -305,10 +530,7 @@ models:
         distanceM: 18.7
         addressDistanceM: 0.6
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 18.7 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id017
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -325,27 +547,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001949.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001949.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001949
+      materials: *id018
+      model:
+        eaveM: 6.4
+        totalM: 9.4
+        texture: clapboard
+      evidence: 'S7 text-only (Photos not digitized): 2-story frame Stick, cross-gable shake, stick surrounds, 2nd
+        veranda balustrade/brackets, 3-sided bay N, French doors E, two chimneys.'
+      gaps: *id019
+      iterations: 5
+      judge:
+        scores: *id020
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9800683
+        lat: 46.3209182
+        method: footprint vertex-mean
   9215aa8c-1e76-49f1-a30a-5dc320de43da:
     gersId: 9215aa8c-1e76-49f1-a30a-5dc320de43da
     nrhpRefs:
     - '86001519'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001519/candidate.gltf
+    bytes: 77649
+    sha256: e978946a62fb3ea1516a5be174f55042acbdc2e66260b22bf49607241b47a0af
+    web:
+    - ref: '86001519'
+      name: Dexter House No. 1
+      city: Dayton
+      county: Columbia
+      address: 515 S. Fourth
+      lon: -117.9724705
+      lat: 46.318352
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 9215aa8c-1e76-49f1-a30a-5dc320de43da
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Addition junction approximate
+      - Rear inferred
+      footprintMismatch: false
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001519.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001519.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001519
+      matchEvidence: &id021
+      - NRHP point 12.7 m from footprint
+      - exact address 7.5 m from footprint
+      judge:
+        scores: &id024
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001519'
@@ -369,9 +640,7 @@ models:
         distanceM: 12.7
         addressDistanceM: 7.5
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 12.7 m from footprint
-        - exact address 7.5 m from footprint
+        evidence: *id021
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -386,27 +655,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001519.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001519.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001519
+      materials: *id022
+      model:
+        eaveM: 5.4
+        totalM: 9.0
+        texture: brick
+      evidence: 'S7: Downingesque steep cross gables, Gothic windows brick labels, porch flattened Gothic arches,
+        bay 3 flat-arch, Dexter brick addition. Photo: dark brick twin front gables porch.'
+      gaps: *id023
+      iterations: 5
+      judge:
+        scores: *id024
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9724705
+        lat: 46.318352
+        method: footprint vertex-mean
   f7c4c4aa-cb69-4002-99fd-c50916f881df:
     gersId: f7c4c4aa-cb69-4002-99fd-c50916f881df
     nrhpRefs:
     - '86001520'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001520/candidate.gltf
+    bytes: 82284
+    sha256: 0ddf10f5dae8f0366645d1995e9891e723467cd45f05245fab1d7be05fa3daa2
+    web:
+    - ref: '86001520'
+      name: Dexter House No. 2
+      city: Dayton
+      county: Columbia
+      address: 507 N. Third
+      lon: -117.9811093
+      lat: 46.3242879
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: f7c4c4aa-cb69-4002-99fd-c50916f881df
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Gambrel approximated mansard
+      - Porch rail simplified
+      footprintMismatch: false
+      materials: &id026
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001520.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001520.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001520
+      matchEvidence: &id025
+      - NRHP point 18.1 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id028
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001520'
@@ -430,9 +748,7 @@ models:
         distanceM: 18.1
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 18.1 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id025
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -449,10 +765,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001520.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001520.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001520
+      materials: *id026
+      model:
+        eaveM: 5.6
+        totalM: 8.6
+        texture: brick
+      evidence: 'S7: intersecting gambrels compound arch hoods brick, bay triple rounded, gothic transom front gambrel,
+        ornate ridge chimney. Photo gambrel front bay porch. Mansard approx gambrel.'
+      gaps: *id027
+      iterations: 5
+      judge:
+        scores: *id028
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9811093
+        lat: 46.3242879
+        method: footprint vertex-mean
   unmatched-99000567:
     gersId: null
     nrhpRefs:
@@ -511,23 +842,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000567.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000567.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000567
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   c0b69cf0-686f-4b13-8dbd-e25441353190:
     gersId: c0b69cf0-686f-4b13-8dbd-e25441353190
     nrhpRefs:
     - '86001522'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001522/candidate.gltf
+    bytes: 68056
+    sha256: 9f4b4dcb90378460f26743228e22d91cdd09dd799984184bb78febbae4fd2d83
+    web:
+    - ref: '86001522'
+      name: Flintner, Frank, House
+      city: Dayton
+      county: Columbia
+      address: 214 S. Sixth
+      lon: -117.9734239
+      lat: 46.3211175
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: c0b69cf0-686f-4b13-8dbd-e25441353190
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Balcony/lattice simplified
+      - Front assumed long side
+      footprintMismatch: false
+      materials: &id030
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001522.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001522.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001522
+      matchEvidence: &id029
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id032
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001522'
@@ -553,8 +922,7 @@ models:
         distanceM: 63.3
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id029
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -571,10 +939,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001522.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001522.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001522
+      materials: *id030
+      model:
+        eaveM: 4.8
+        totalM: 8.8
+        texture: clapboard
+      evidence: 'S7: massive 1.5-story side gable, two end gable dormers, shingle/vergeboards, centered recessed
+        porch, elliptical windows, balcony. Photo broad gable dormer inset porch. Exact address, point 63m.'
+      gaps: *id031
+      iterations: 5
+      judge:
+        scores: *id032
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9734239
+        lat: 46.3211175
+        method: footprint vertex-mean
   unmatched-92001589:
     gersId: null
     nrhpRefs:
@@ -633,23 +1016,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001589.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001589.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001589
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 31.5
   28eff408-580e-4c14-ac02-08fed0970f0c:
     gersId: 28eff408-580e-4c14-ac02-08fed0970f0c
     nrhpRefs:
     - '86001525'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001525/candidate.gltf
+    bytes: 95214
+    sha256: f354bfdcface133e62021f6cabe07b0602c557f4ea529c8b4fc81aaf6f10a80d
+    web:
+    - ref: '86001525'
+      name: Israel, Grover J., House
+      city: Dayton
+      county: Columbia
+      address: 305 S. Sixth
+      lon: -117.9724
+      lat: 46.3209669
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 28eff408-580e-4c14-ac02-08fed0970f0c
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Flared eave approximated
+      - Diamond sash simplified
+      footprintMismatch: false
+      materials: &id034
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001525.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001525.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001525
+      matchEvidence: &id033
+      - NRHP point inside footprint
+      judge:
+        scores: &id036
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001525'
@@ -673,8 +1094,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id033
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -691,27 +1111,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001525.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001525.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001525
+      materials: *id034
+      model:
+        eaveM: 6.2
+        totalM: 9.6
+        texture: clapboard
+      evidence: 'S7: 2.5-story shingle/clapboard flared steep hip front gable cutaway bay, gambrel dormers, wraparound
+        porch. Photo hip dormer porch front gable.'
+      gaps: *id035
+      iterations: 5
+      judge:
+        scores: *id036
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9724
+        lat: 46.3209669
+        method: footprint vertex-mean
   dc9366ea-dac3-426c-9303-b5e8c60fc89f:
     gersId: dc9366ea-dac3-426c-9303-b5e8c60fc89f
     nrhpRefs:
     - '86001526'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001526/candidate.gltf
+    bytes: 65996
+    sha256: a5d8b97b04df37d9c2ed50358754de3de855810d7fe7ffeef766f5e2797f12c8
+    web:
+    - ref: '86001526'
+      name: Kelley, Mancel, House
+      city: Dayton
+      county: Columbia
+      address: 1301 S. Fifth
+      lon: -117.9623246
+      lat: 46.3099349
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: dc9366ea-dac3-426c-9303-b5e8c60fc89f
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Shingle pattern texture
+      - Rear inferred
+      footprintMismatch: false
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001526.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001526.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001526
+      matchEvidence: &id037
+      - NRHP point 2.8 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id040
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001526'
@@ -735,9 +1204,7 @@ models:
         distanceM: 2.8
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 2.8 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id037
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -752,27 +1219,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001526.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001526.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001526
+      materials: *id038
+      model:
+        eaveM: 5.0
+        totalM: 8.2
+        texture: clapboard
+      evidence: 'S7: ell 1.5 end gable +1 side gable, decorative shingle, drop siding, central bay, partial porch.
+        Photo gable front bay porch wing.'
+      gaps: *id039
+      iterations: 5
+      judge:
+        scores: *id040
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9623246
+        lat: 46.3099349
+        method: footprint vertex-mean
   ab6223fd-0b01-4502-b336-65b0efd9f2a4:
     gersId: ab6223fd-0b01-4502-b336-65b0efd9f2a4
     nrhpRefs:
     - '86001528'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001528/candidate.gltf
+    bytes: 95055
+    sha256: 2cf6105214b11e7969a5f0d1f826c2c5573d86cf1dd0c4989b734790e9f04eee
+    web:
+    - ref: '86001528'
+      name: Mill House
+      city: Dayton
+      county: Columbia
+      address: 504 N. First
+      lon: -117.9833724
+      lat: 46.3231495
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: ab6223fd-0b01-4502-b336-65b0efd9f2a4
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Hood molds simplified
+      - Side bay approx
+      footprintMismatch: false
+      materials: &id042
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001528.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001528.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001528
+      matchEvidence: &id041
+      - NRHP point 29.9 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id044
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001528'
@@ -796,9 +1312,7 @@ models:
         distanceM: 29.9
         addressDistanceM: 0.2
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 29.9 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id041
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -815,27 +1329,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001528.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001528.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001528
+      materials: *id042
+      model:
+        eaveM: 6.6
+        totalM: 8.6
+        texture: clapboard
+      evidence: 'S7: Italianate bracketed cornice central pediment hood molds double segmented 2nd. Photo hip Italianate
+        pediment full porch paired arched side bay.'
+      gaps: *id043
+      iterations: 5
+      judge:
+        scores: *id044
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9833724
+        lat: 46.3231495
+        method: footprint vertex-mean
   5e233f19-c6c3-41f6-8e06-ba902f706155:
     gersId: 5e233f19-c6c3-41f6-8e06-ba902f706155
     nrhpRefs:
     - '86001530'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001530/candidate.gltf
+    bytes: 65670
+    sha256: 0a066c4acec85c78ac2b000c33753a17606991d95406090897655437e8fa9d74
+    web:
+    - ref: '86001530'
+      name: Nilsson, Andrew, House
+      city: Dayton
+      county: Columbia
+      address: 312 E. Patit
+      lon: -117.9804279
+      lat: 46.3228742
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 5e233f19-c6c3-41f6-8e06-ba902f706155
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id047
+      - Scrollwork simplified
+      - Bay corners squared
+      footprintMismatch: false
+      materials: &id046
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001530.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001530.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001530
+      matchEvidence: &id045
+      - NRHP point 10.2 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id048
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.5
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001530'
@@ -859,9 +1422,7 @@ models:
         distanceM: 10.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 10.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id045
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -878,27 +1439,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001530.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001530.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001530
+      materials: *id046
+      model:
+        eaveM: 6.4
+        totalM: 8.4
+        texture: clapboard
+      evidence: 'S7: 2-story Italianate square shallow hip centered pediment, 2-story cutaway bay, partial porch,
+        tall 1/1. Photo white Italianate porch bay pediment.'
+      gaps: *id047
+      iterations: 5
+      judge:
+        scores: *id048
+        mean: 3.9
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9804279
+        lat: 46.3228742
+        method: footprint vertex-mean
   198fdd5e-af59-43c4-8074-eb70d11acecd:
     gersId: 198fdd5e-af59-43c4-8074-eb70d11acecd
     nrhpRefs:
     - '86001531'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.2 footprint 2.5: Merged footprint core only; Quoins simplified'
+    heldRefs:
+    - '86001531'
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001531/candidate.gltf
+    bytes: 81692
+    sha256: 5d7d52775aeb54f51127d85783d07428f983180ba8048cf8883a86f04e9917bd
+    web:
+    - ref: '86001531'
+      name: Pietrzycki, Dr. Marcel, House
+      city: Dayton
+      county: Columbia
+      address: 415 E. Clay
+      lon: -117.9765779
+      lat: 46.3207354
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 198fdd5e-af59-43c4-8074-eb70d11acecd
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id051
+      - Merged footprint core only
+      - Quoins simplified
+      footprintMismatch: true
+      materials: &id050
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001531.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001531.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001531
+      matchEvidence: &id049
+      - NRHP point 14.2 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id052
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001531'
@@ -922,9 +1533,7 @@ models:
         distanceM: 14.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 14.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id049
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -941,10 +1550,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001531.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001531.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001531
+      materials: *id050
+      model:
+        eaveM: 6.0
+        totalM: 9.2
+        texture: clapboard
+      evidence: 'S7: clipped gable modillions quoins hood molds wall dormer front bay balustrade partial porch.
+        Photo steep clipped gable bay porch. Footprint 314m2 merged; core sub-rect.'
+      gaps: *id051
+      iterations: 5
+      judge:
+        scores: *id052
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -117.9765779
+        lat: 46.3207354
+        method: footprint vertex-mean
   unmatched-82004207:
     gersId: null
     nrhpRefs:
@@ -1003,6 +1627,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004207.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004207.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004207
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-86001515:
     gersId: null
     nrhpRefs:
@@ -1061,23 +1690,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001515.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001515.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001515
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   1c8bc309-f5da-4453-a7bb-0c24dffc4bc6:
     gersId: 1c8bc309-f5da-4453-a7bb-0c24dffc4bc6
     nrhpRefs:
     - '86001532'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001532/candidate.gltf
+    bytes: 62861
+    sha256: 24b99335797559cad91439c588e068913ab1482983be3188d5c4e00c6bf8cf55
+    web:
+    - ref: '86001532'
+      name: Thronson, J. A., House
+      city: Dayton
+      county: Columbia
+      address: 510 S. Fourth
+      lon: -117.9731397
+      lat: 46.3179748
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 1c8bc309-f5da-4453-a7bb-0c24dffc4bc6
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id055
+      - Glass pediment simplified
+      - Horseshoe approx
+      footprintMismatch: false
+      materials: &id054
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001532.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001532.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001532
+      matchEvidence: &id053
+      - NRHP point 15.9 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id056
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001532'
@@ -1101,9 +1769,7 @@ models:
         distanceM: 15.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 15.9 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id053
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1120,10 +1786,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001532.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001532.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001532
+      materials: *id054
+      model:
+        eaveM: 6.2
+        totalM: 9.4
+        texture: brick
+      evidence: 'S7: all-brick square steep gable-on-hip, 2-story pedimented pavilion two facades horseshoe arches,
+        dentil belt, dormer. Photo brick cube pavilion arch steep roof.'
+      gaps: *id055
+      iterations: 5
+      judge:
+        scores: *id056
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9731397
+        lat: 46.3179748
+        method: footprint vertex-mean
   unmatched-86001514:
     gersId: null
     nrhpRefs:
@@ -1182,23 +1863,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001514.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001514.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001514
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   dea0a14c-863e-4d0e-bf64-39ac5dfa3492:
     gersId: dea0a14c-863e-4d0e-bf64-39ac5dfa3492
     nrhpRefs:
     - '86001524'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Columbia
     countySlug: columbia
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/columbia/86001524/candidate.gltf
+    bytes: 77994
+    sha256: e549c45ebeaa939d5c039a8af3866a7e7a89dbe8c25c18379d9f4711f31ee87d
+    web:
+    - ref: '86001524'
+      name: Weinhard, Jacob, House
+      city: Dayton
+      county: Columbia
+      address: NW of Dayton
+      lon: -117.9971992
+      lat: 46.3211518
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: dea0a14c-863e-4d0e-bf64-39ac5dfa3492
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id059
+      - Balcony simplified
+      - Rear inferred
+      footprintMismatch: false
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001524.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001524.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001524
+      matchEvidence: &id057
+      - NRHP point 0.0 m from footprint
+      judge:
+        scores: &id060
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86001524'
@@ -1223,8 +1942,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.0 m from footprint
+        evidence: *id057
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -1239,7 +1957,22 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001524.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001524.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001524
+      materials: *id058
+      model:
+        eaveM: 6.0
+        totalM: 9.8
+        texture: clapboard
+      evidence: 'S7: late Queen Anne broad gables returns shingle upper full porch round columns recessed balcony
+        modillions. Photo shingled gable wraparound porch balcony dormers.'
+      gaps: *id059
+      iterations: 5
+      judge:
+        scores: *id060
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -117.9971992
+        lat: 46.3211518
+        method: footprint vertex-mean

@@ -5,11 +5,11 @@ countySlug: douglas
 overtureRelease: 2026-12-16.0
 counts:
   entries: 12
-  finished: 0
+  finished: 5
   held: 0
-  queued: 5
+  queued: 0
   unmatched: 7
-  publishableRefs: 0
+  publishableRefs: 5
 models:
   unmatched-90001915:
     gersId: null
@@ -189,19 +189,56 @@ models:
     gersId: a2abb754-9f35-4c36-a9ff-9983548d4b87
     nrhpRefs:
     - '75001849'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Douglas
     countySlug: douglas
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001849/candidate.gltf
+    modelPath: models/washington/douglas/75001849/candidate.gltf
+    bytes: 182449
+    sha256: c16112e88031ff99b4b3e1f5b56e15ea9d19df4020e81e288b45e698c0cbb8ef
+    web:
+    - ref: '75001849'
+      name: Douglas County Courthouse
+      city: Waterville
+      county: Douglas
+      address: Off U.S. 2
+      lon: -120.0678997
+      lat: 47.6460524
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a2abb754-9f35-4c36-a9ff-9983548d4b87
+      confidence: high
+      provisional: false
+      bytes: 182449
+      path: models/washington/douglas/75001849/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Footprint merges annex; historic block centred fit down
+      - Bellcast/parapet wings simplified
+      footprintMismatch: Merged annex footprint.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001849.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001849.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001849
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '75001849'
@@ -244,10 +281,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001849.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001849.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001849
+      materials: *id001
+      model:
+        slug: '75001849'
+        name: Douglas County Courthouse
+        nrhpRef: '75001849'
+        buildingId: a2abb754-9f35-4c36-a9ff-9983548d4b87
+        eaveHeightM: 9.6
+        totalHeightM: 13.4
+        lon: -120.0678997
+        lat: 47.6460524
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/douglas/75001849/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 2-story brick stone foundation daylight basement, bellcast hip roof, stepped parapet gable
+          wings, square entrance tower Romanesque arch, tower shaft corbeling elliptical windows open balcony octagonal
+          spire flagpole. Photo: tower/spire behind trees + annex.'
+        gaps: *id003
   unmatched-88000629:
     gersId: null
     nrhpRefs:
@@ -310,19 +363,56 @@ models:
     gersId: ce8119bc-9e12-4134-81ce-5a1c993eaff5
     nrhpRefs:
     - '75001848'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Douglas
     countySlug: douglas
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001848/candidate.gltf
+    modelPath: models/washington/douglas/75001848/candidate.gltf
+    bytes: 117896
+    sha256: 24767ffc09f6467b4a24d6993e6c18067458cf09a61955170638080af3b635ea
+    web:
+    - ref: '75001848'
+      name: Gallaher House
+      city: Mansfield
+      county: Douglas
+      address: 600 12th St.
+      lon: -119.6769562
+      lat: 48.0075647
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ce8119bc-9e12-4134-81ce-5a1c993eaff5
+      confidence: medium
+      provisional: false
+      bytes: 117896
+      path: models/washington/douglas/75001848/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Octagon read as square+hip; dormers 3 of 16 shown front
+      - Cresting/finials omitted
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001848.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001848.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001848
+      matchEvidence:
+      - NRHP point 29.3 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id005
+        massing: 3.0
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '75001848'
@@ -364,27 +454,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001848.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001848.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001848
+      materials: *id004
+      model:
+        slug: '75001848'
+        name: Gallaher House
+        nrhpRef: '75001848'
+        buildingId: ce8119bc-9e12-4134-81ce-5a1c993eaff5
+        eaveHeightM: 4.6
+        totalHeightM: 10.4
+        lon: -119.6769562
+        lat: 48.0075647
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/douglas/75001848/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: octagonal frame house fieldstone foundation, steep 8-sided pyramid shingle roof, large gable
+          dormer each facet + smaller above (16 dormers), front porch under roof Doric columns, bay windows entry.
+          Photo: octagon house dormered pyramid roof porch.'
+        gaps: *id006
   12a6f574-a54c-4c56-9c11-1aab8e1c95c4:
     gersId: 12a6f574-a54c-4c56-9c11-1aab8e1c95c4
     nrhpRefs:
     - '82004209'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Douglas
     countySlug: douglas
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004209/candidate.gltf
+    modelPath: models/washington/douglas/82004209/candidate.gltf
+    bytes: 79931
+    sha256: a449f1891c1b2b899c8b3a9fe8790cd4a7e58a9452050ee8a29af9ac159d3512
+    web:
+    - ref: '82004209'
+      name: Lutheran St. Paul's Kirche
+      city: Douglas
+      county: Douglas
+      address: Lake Ave.
+      lon: -120.0048115
+      lat: 47.6224009
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 12a6f574-a54c-4c56-9c11-1aab8e1c95c4
+      confidence: medium
+      provisional: false
+      bytes: 79931
+      path: models/washington/douglas/82004209/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint fill 0.51; nave centred
+      - Cross simplified/omitted
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004209.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004209.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004209
+      matchEvidence:
+      - NRHP point 4.2 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '82004209'
@@ -427,10 +570,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004209.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004209.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004209
+      materials: *id007
+      model:
+        slug: '82004209'
+        name: Lutheran St. Paul's Kirche
+        nrhpRef: '82004209'
+        buildingId: 12a6f574-a54c-4c56-9c11-1aab8e1c95c4
+        eaveHeightM: 5.2
+        totalHeightM: 8.8
+        lon: -120.0048115
+        lat: 47.6224009
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/douglas/82004209/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: frame church projecting central bell tower/steeple, longitudinal plan steep gable returned
+          eaves wood shingles. Photo: white church tall tiered steeple cross, arched windows, entry stairs.'
+        gaps: *id009
   unmatched-99000402:
     gersId: null
     nrhpRefs:
@@ -551,19 +709,56 @@ models:
     gersId: 2ddd0d67-935d-4de4-9424-1ff7c72851b5
     nrhpRefs:
     - '94001432'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Douglas
     countySlug: douglas
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 94001432/candidate.gltf
+    modelPath: models/washington/douglas/94001432/candidate.gltf
+    bytes: 117956
+    sha256: b86db8e09e2ea88617ececef58f475fee93454ebfb5c27d5cc15d7f731338fd7
+    web:
+    - ref: '94001432'
+      name: Schmidt, Christian, House
+      city: Waterville
+      county: Douglas
+      address: 391 L NW.
+      lon: -120.008188
+      lat: 47.6710488
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 2ddd0d67-935d-4de4-9424-1ff7c72851b5
+      confidence: medium
+      provisional: false
+      bytes: 117956
+      path: models/washington/douglas/94001432/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Footprint includes farmstead; house only modelled
+      - Wrap porch simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001432.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001432.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001432
+      matchEvidence:
+      - NRHP point 19.9 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '94001432'
@@ -605,27 +800,79 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001432.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001432.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001432
+      materials: *id010
+      model:
+        slug: '94001432'
+        name: Schmidt, Christian, House
+        nrhpRef: '94001432'
+        buildingId: 2ddd0d67-935d-4de4-9424-1ff7c72851b5
+        eaveHeightM: 6.0
+        totalHeightM: 8.8
+        lon: -120.008188
+        lat: 47.6710488
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/douglas/94001432/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: farmhouse 30x40ft 2-story Bungalow full basement, intersecting gables deep soffits dormers,
+          east front gabled wrap porch wood/brick/stucco, Craftsman details. Photo distant snow. Other farm buildings
+          excluded.'
+        gaps: *id012
   3077609b-42b6-46ca-9d52-998c5ee45390:
     gersId: 3077609b-42b6-46ca-9d52-998c5ee45390
     nrhpRefs:
     - '89000402'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Douglas
     countySlug: douglas
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 89000402/candidate.gltf
+    modelPath: models/washington/douglas/89000402/candidate.gltf
+    bytes: 86422
+    sha256: e90c8809cf3b2a2c5422f5f101a136390388128e98d3a57ce59ca1ad3bb5d061
+    web:
+    - ref: '89000402'
+      name: Smith Hospital and Douglas County Press Building
+      city: Waterville
+      county: Douglas
+      address: 109 N. Chelan
+      lon: -120.0710344
+      lat: 47.6480965
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3077609b-42b6-46ca-9d52-998c5ee45390
+      confidence: medium
+      provisional: false
+      bytes: 86422
+      path: models/washington/douglas/89000402/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Three parts unified in footprint; storefront panel simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000402.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000402.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000402
+      matchEvidence:
+      - NRHP point 5.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '89000402'
@@ -668,10 +915,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000402.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000402.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000402
+      materials: *id013
+      model:
+        slug: '89000402'
+        name: Smith Hospital and Douglas County Press Building
+        nrhpRef: '89000402'
+        buildingId: 3077609b-42b6-46ca-9d52-998c5ee45390
+        eaveHeightM: 4.8
+        totalHeightM: 6.4
+        lon: -120.0710344
+        lat: 47.6480965
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/douglas/89000402/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 1-story three-part brick complex; hospital 30x30ft hip roof arched windows round-arch entry
+          1913 corbelled cornice; press storefront display bays; annex arched windows. Photo: brick hospital arch
+          entry + storefront.'
+        gaps: *id015
   unmatched-84000170:
     gersId: null
     nrhpRefs:

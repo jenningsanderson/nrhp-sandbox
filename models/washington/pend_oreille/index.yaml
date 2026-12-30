@@ -5,11 +5,11 @@ countySlug: pend_oreille
 overtureRelease: 2026-12-16.0
 counts:
   entries: 9
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   unmatched-100002394:
     gersId: null
@@ -131,8 +131,8 @@ models:
     gersId: fd0712e0-de55-4080-a2f4-063c74b008c3
     nrhpRefs:
     - '79002549'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -141,9 +141,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 81225
+    sha256: 11485297d1215c193c50b34d97d3d473133c814f1139ff5b1faee77d6a019c08
+    web:
+    - ref: '79002549'
+      name: Larson, Lewis P., House
+      city: Metaline Falls
+      county: Pend Oreille
+      address: 5th and Pend Oreille Blvd.
+      lon: -117.3741306
+      lat: 48.8633201
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fd0712e0-de55-4080-a2f4-063c74b008c3
+      confidence: medium
+      provisional: false
+      bytes: 81225
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002549.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002549.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002549
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 4.98
+        mean: 4.09
+      independentReview: false
+      quality_score: 4.09
+      footprint_fit: 4.98
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '79002549'
@@ -185,16 +218,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002549.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002549.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002549
+      materials: *id001
+      model:
+        slug: '79002549'
+        name: Larson, Lewis P., House
+        nrhpRef: '79002549'
+        buildingId: fd0712e0-de55-4080-a2f4-063c74b008c3
+        eaveHeightM: 6.0
+        totalHeightM: 9.4
+        lon: -117.3741306
+        lat: 48.8633201
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 81225
+        sha256: 11485297d1215c193c50b34d97d3d473133c814f1139ff5b1faee77d6a019c08
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pend_oreille/79002549/sculpt.py
+          judge: models/washington/pend_oreille/79002549/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 4.09
+        footprint_fit: 4.98
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof stucco walls
   44c8da85-652d-4307-8030-08a8d84c4f41:
     gersId: 44c8da85-652d-4307-8030-08a8d84c4f41
     nrhpRefs:
     - '88001518'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -203,9 +262,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 97588
+    sha256: b6ca8e3768e002741cb4223543483d00dfd158c24fa9dec2c9b0f0a80a2319df
+    web:
+    - ref: '88001518'
+      name: Metaline Falls School
+      city: Metaline Falls
+      county: Pend Oreille
+      address: 302 Park
+      lon: -117.3749027
+      lat: 48.8609785
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 44c8da85-652d-4307-8030-08a8d84c4f41
+      confidence: high
+      provisional: false
+      bytes: 97588
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001518.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001518.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001518
+      judgeSelfCheck: &id005
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 4.33
+        mean: 3.94
+      independentReview: false
+      quality_score: 3.94
+      footprint_fit: 4.33
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '88001518'
@@ -247,16 +339,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001518.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001518.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001518
+      materials: *id004
+      model:
+        slug: '88001518'
+        name: Metaline Falls School
+        nrhpRef: '88001518'
+        buildingId: 44c8da85-652d-4307-8030-08a8d84c4f41
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -117.3749027
+        lat: 48.8609785
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 97588
+        sha256: b6ca8e3768e002741cb4223543483d00dfd158c24fa9dec2c9b0f0a80a2319df
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pend_oreille/88001518/sculpt.py
+          judge: models/washington/pend_oreille/88001518/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 3.94
+        footprint_fit: 4.33
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 2 stories gable_x roof brick walls
   b0ab405b-924c-4fea-b96a-d9506e1bd2af:
     gersId: b0ab405b-924c-4fea-b96a-d9506e1bd2af
     nrhpRefs:
     - '13000997'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -265,9 +383,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 102370
+    sha256: 82f92c493a7f6c4a42ca5a53a59cc5a95c874507fca3da801adf1c688c3c7657
+    web:
+    - ref: '13000997'
+      name: Pend Oreille County Courthouse
+      city: Newport
+      county: Pend Oreille
+      address: 625 W. 4th St.
+      lon: -117.0480438
+      lat: 48.1777664
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b0ab405b-924c-4fea-b96a-d9506e1bd2af
+      confidence: high
+      provisional: true
+      bytes: 102370
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Nomination photos not digitized; not photo-reviewed
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000997.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000997.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000997
+      judgeSelfCheck: &id008
+        massing: 3.55
+        openings: 3.35
+        features: 3.15
+        materials: 3.2
+        footprint: 5.0
+        mean: 3.65
+      independentReview: false
+      quality_score: 3.65
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '13000997'
@@ -311,16 +463,42 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000997.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000997.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000997
+      materials: *id007
+      model:
+        slug: '13000997'
+        name: Pend Oreille County Courthouse
+        nrhpRef: '13000997'
+        buildingId: b0ab405b-924c-4fea-b96a-d9506e1bd2af
+        eaveHeightM: 6.18
+        totalHeightM: 6.68
+        lon: -117.0480438
+        lat: 48.1777664
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 102370
+        sha256: 82f92c493a7f6c4a42ca5a53a59cc5a95c874507fca3da801adf1c688c3c7657
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pend_oreille/13000997/sculpt.py
+          judge: models/washington/pend_oreille/13000997/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 3.65
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 2 stories flat roof brick walls
   fa64fe0f-e0d2-4f65-9430-97d2881e4224:
     gersId: fa64fe0f-e0d2-4f65-9430-97d2881e4224
     nrhpRefs:
     - '97001081'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -329,9 +507,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 105279
+    sha256: 17a0e7773a8e791795737b4c05385eb00827286d6dfc99c8c2f302d69cdda16f
+    web:
+    - ref: '97001081'
+      name: Pend Oreille Mines and Metals Building
+      city: Metaline Falls
+      county: Pend Oreille
+      address: 103 S. Grandview St.
+      lon: -117.3727531
+      lat: 48.8623179
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fa64fe0f-e0d2-4f65-9430-97d2881e4224
+      confidence: high
+      provisional: false
+      bytes: 105279
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001081.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001081.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001081
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 4.62
+        mean: 4.0
+      independentReview: false
+      quality_score: 4.0
+      footprint_fit: 4.62
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '97001081'
@@ -374,10 +585,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001081.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001081.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001081
+      materials: *id010
+      model:
+        slug: '97001081'
+        name: Pend Oreille Mines and Metals Building
+        nrhpRef: '97001081'
+        buildingId: fa64fe0f-e0d2-4f65-9430-97d2881e4224
+        eaveHeightM: 10.2
+        totalHeightM: 10.7
+        lon: -117.3727531
+        lat: 48.8623179
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 105279
+        sha256: 17a0e7773a8e791795737b4c05385eb00827286d6dfc99c8c2f302d69cdda16f
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pend_oreille/97001081/sculpt.py
+          judge: models/washington/pend_oreille/97001081/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 4.0
+        footprint_fit: 4.62
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 3 stories flat roof brick walls
   unmatched-05001501:
     gersId: null
     nrhpRefs:
@@ -440,8 +677,8 @@ models:
     gersId: 05068b12-f4c8-47e6-b44d-4bad5296af3d
     nrhpRefs:
     - '96001634'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -450,9 +687,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 97214
+    sha256: 14abf624f81d7269682987119e026b07a65b257c6635829b7098bae970ed43d1
+    web:
+    - ref: '96001634'
+      name: United States Border Station
+      city: Metaline Falls
+      county: Pend Oreille
+      address: Roughly bounded by WA 31 and the U.S.--Canadian border, Colville National Forest
+      lon: -117.3003489
+      lat: 48.999618
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 05068b12-f4c8-47e6-b44d-4bad5296af3d
+      confidence: low
+      provisional: true
+      bytes: 97214
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001634.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001634.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001634
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 4.99
+        mean: 4.15
+      independentReview: false
+      quality_score: 4.15
+      footprint_fit: 4.99
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '96001634'
@@ -495,16 +765,42 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001634.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001634.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001634
+      materials: *id013
+      model:
+        slug: '96001634'
+        name: United States Border Station
+        nrhpRef: '96001634'
+        buildingId: 05068b12-f4c8-47e6-b44d-4bad5296af3d
+        eaveHeightM: 3.0
+        totalHeightM: 5.91
+        lon: -117.3003489
+        lat: 48.999618
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 97214
+        sha256: 14abf624f81d7269682987119e026b07a65b257c6635829b7098bae970ed43d1
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pend_oreille/96001634/sculpt.py
+          judge: models/washington/pend_oreille/96001634/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 4.15
+        footprint_fit: 4.99
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 1 stories hip roof brick walls
   cb81671c-d73e-4b5b-a663-46f0be8f53eb:
     gersId: cb81671c-d73e-4b5b-a663-46f0be8f53eb
     nrhpRefs:
     - '79002550'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -513,9 +809,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 195278
+    sha256: 00a514ed5969346a5913cc30987e2a9a0c61339880541d7f23610285ac184d76
+    web:
+    - ref: '79002550'
+      name: Washington Hotel
+      city: Metaline Falls
+      county: Pend Oreille
+      address: 5th and Washington St.
+      lon: -117.3697479
+      lat: 48.8622555
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cb81671c-d73e-4b5b-a663-46f0be8f53eb
+      confidence: medium
+      provisional: false
+      bytes: 195278
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002550.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002550.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002550
+      judgeSelfCheck: &id017
+        massing: 3.8
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.99
+        mean: 4.06
+      independentReview: false
+      quality_score: 4.06
+      footprint_fit: 4.99
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '79002550'
@@ -558,7 +887,33 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002550.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002550.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002550
+      materials: *id016
+      model:
+        slug: '79002550'
+        name: Washington Hotel
+        nrhpRef: '79002550'
+        buildingId: cb81671c-d73e-4b5b-a663-46f0be8f53eb
+        eaveHeightM: 10.2
+        totalHeightM: 14.4
+        lon: -117.3697479
+        lat: 48.8622555
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 195278
+        sha256: 00a514ed5969346a5913cc30987e2a9a0c61339880541d7f23610285ac184d76
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pend_oreille/79002550/sculpt.py
+          judge: models/washington/pend_oreille/79002550/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.06
+        footprint_fit: 4.99
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 3 stories gable_y roof stucco walls

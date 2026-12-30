@@ -5,29 +5,66 @@ countySlug: franklin
 overtureRelease: 2026-12-16.0
 counts:
   entries: 7
-  finished: 0
+  finished: 3
   held: 0
-  queued: 3
+  queued: 0
   unmatched: 4
-  publishableRefs: 0
+  publishableRefs: 3
 models:
   29781709-49be-4d82-a7ff-5022bcdf9c9f:
     gersId: 29781709-49be-4d82-a7ff-5022bcdf9c9f
     nrhpRefs:
     - '78002740'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Franklin
     countySlug: franklin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002740/candidate.gltf
+    modelPath: models/washington/franklin/78002740/candidate.gltf
+    bytes: 211065
+    sha256: f4ffb7fc7d76eac362d4b7661ccda42bd222877b0c8f55e45603da18bd815e30
+    web:
+    - ref: '78002740'
+      name: Franklin County Courthouse
+      city: Pasco
+      county: Franklin
+      address: 1016 N. 4th St.
+      lon: -119.0958905
+      lat: 46.2370122
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 29781709-49be-4d82-a7ff-5022bcdf9c9f
+      confidence: high
+      provisional: false
+      bytes: 211065
+      path: models/washington/franklin/78002740/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Merged footprint historic+annex; annex plain, fit low
+      - Portico/ornament simplified
+      footprintMismatch: Merged historic+annex footprint.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002740.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002740.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002740
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+      judgeMean: 3.2
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '78002740'
@@ -69,10 +106,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002740.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002740.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002740
+      materials: *id001
+      model:
+        slug: '78002740'
+        name: Franklin County Courthouse
+        nrhpRef: '78002740'
+        buildingId: 29781709-49be-4d82-a7ff-5022bcdf9c9f
+        eaveHeightM: 10.2
+        totalHeightM: 20.5
+        lon: -119.0958905
+        lat: 46.2370122
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/franklin/78002740/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.2
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: two-story grey-buff brick terra cotta, daylight basement, parapet roof, paneled dome 36ft
+          on polygonal drum clerestory, east Ionic portico, arched windows, bracketed cornice. Photo: domed block
+          + modern annex.'
+        gaps: *id003
   unmatched-100008491:
     gersId: null
     nrhpRefs:
@@ -193,19 +246,56 @@ models:
     gersId: 29d4d7b2-1328-4e42-bdab-b23df53a2846
     nrhpRefs:
     - '100008226'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Franklin
     countySlug: franklin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100008226/candidate.gltf
+    modelPath: models/washington/franklin/100008226/candidate.gltf
+    bytes: 84280
+    sha256: 39098a28f96f3b784fc6dc5a197b92b375cc7f363a7eab8919b979d22460f241
+    web:
+    - ref: '100008226'
+      name: Morningstar Baptist Church
+      city: Pasco
+      county: Franklin
+      address: 631 South Douglas Ave.
+      lon: -119.0718246
+      lat: 46.2281931
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 29d4d7b2-1328-4e42-bdab-b23df53a2846
+      confidence: medium
+      provisional: false
+      bytes: 84280
+      path: models/washington/franklin/100008226/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - No sources digitized; form inferred
+      - Queued re-sculpt when sources available
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008226.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008226.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008226
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.40
+      judgeSelfCheck: &id005
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.5
+      judgeMean: 2.7
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100008226'
@@ -248,27 +338,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008226.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008226.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008226
+      materials: *id004
+      model:
+        slug: '100008226'
+        name: Morningstar Baptist Church
+        nrhpRef: '100008226'
+        buildingId: 29d4d7b2-1328-4e42-bdab-b23df53a2846
+        eaveHeightM: 5.2
+        totalHeightM: 8.4
+        lon: -119.0718246
+        lat: 46.2281931
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/franklin/100008226/sculpt.py
+        quality:
+          scores: *id005
+          mean: 2.7
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'NOT DIGITIZED: Text/Photos PDFs unavailable (.missing). Footprint-rooted church form from name/type
+          only, labelled inference, not photo-reviewed.'
+        gaps: *id006
   efffaea0-eca7-4b38-b26e-e516328dba90:
     gersId: efffaea0-eca7-4b38-b26e-e516328dba90
     nrhpRefs:
     - '82004212'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Franklin
     countySlug: franklin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004212/candidate.gltf
+    modelPath: models/washington/franklin/82004212/candidate.gltf
+    bytes: 83021
+    sha256: d3524310e03832bb5a39e04a555c177473c33415d2a3b1c04b901a216d188853
+    web:
+    - ref: '82004212'
+      name: Pasco Carnegie Library
+      city: Pasco
+      county: Franklin
+      address: 305 N. 4th St.
+      lon: -119.0930793
+      lat: 46.2327974
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: efffaea0-eca7-4b38-b26e-e516328dba90
+      confidence: medium
+      provisional: false
+      bytes: 83021
+      path: models/washington/franklin/82004212/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Parapet ends simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004212.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004212.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004212
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '82004212'
@@ -310,10 +450,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004212.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004212.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004212
+      materials: *id007
+      model:
+        slug: '82004212'
+        name: Pasco Carnegie Library
+        nrhpRef: '82004212'
+        buildingId: efffaea0-eca7-4b38-b26e-e516328dba90
+        eaveHeightM: 6.0
+        totalHeightM: 8.0
+        lon: -119.0930793
+        lat: 46.2327974
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/franklin/82004212/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: Mission stucco, gable parapet ends, west projecting central bay parapet, U-tile roof. Photo:
+          arched entry exterior stair, grouped windows, raised basement.'
+        gaps: *id009
   unmatched-07000364:
     gersId: null
     nrhpRefs:

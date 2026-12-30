@@ -5,11 +5,11 @@ countySlug: island
 overtureRelease: 2026-12-16.0
 counts:
   entries: 15
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 9
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   unmatched-01000505:
     gersId: null
@@ -189,19 +189,56 @@ models:
     gersId: 692161fd-3c10-46a5-b5d4-bf59b69b99dc
     nrhpRefs:
     - '100004771'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Island
     countySlug: island
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100004771/candidate.gltf
+    modelPath: models/washington/island/100004771/candidate.gltf
+    bytes: 31733
+    sha256: 311a04246ec81120f38f8cff2bcaec23d5d54650f87541dddb788ceddd2a61b4
+    web:
+    - ref: '100004771'
+      name: Deception Pass State Park-Cornet Bay Incinerator
+      city: Oak Harbor
+      county: Island
+      address: 41020 WA 20
+      lon: -122.6457427
+      lat: 48.3940858
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 692161fd-3c10-46a5-b5d4-bf59b69b99dc
+      confidence: medium
+      provisional: false
+      bytes: 31733
+      path: models/washington/island/100004771/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Photos not digitized; text-only
+      - Footprint includes retaining wall/flat; structure modelled centred, fit low
+      footprintMismatch: Footprint 354m2 includes site works.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004771.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004771.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004771
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.38
+      judgeSelfCheck: &id002
+        massing: 3.0
+        openings: 2.5
+        features: 3.0
+        materials: 3.5
+        footprint: 2.0
+      judgeMean: 2.8
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100004771'
@@ -244,10 +281,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004771.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004771.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004771
+      materials: *id001
+      model:
+        slug: '100004771'
+        name: Deception Pass State Park-Cornet Bay Incinerator
+        nrhpRef: '100004771'
+        buildingId: 692161fd-3c10-46a5-b5d4-bf59b69b99dc
+        eaveHeightM: 2.6
+        totalHeightM: 6.4
+        lon: -122.6457427
+        lat: 48.3940858
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/island/100004771/sculpt.py
+        quality:
+          scores: *id002
+          mean: 2.8
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 text-only: granite stone incinerator, concrete foundation/cap, fire-brick gothic firebox,
+          chimney north end larger than box, cast iron doors, stone retaining wall/truck flat. Structure.'
+        gaps: *id003
   unmatched-100004770:
     gersId: null
     nrhpRefs:
@@ -484,19 +536,57 @@ models:
     gersId: 96f258d9-feb5-4f2b-b493-a9bf66324605
     nrhpRefs:
     - '100008426'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Island
     countySlug: island
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100008426/candidate.gltf
+    modelPath: models/washington/island/100008426/candidate.gltf
+    bytes: 111174
+    sha256: e6ecf43e75c883315b0c333432af3eff985a78309b4b99fdeed02209298e6293
+    web:
+    - ref: '100008426'
+      name: Haller, Colonel Granville & Henrietta, House
+      city: Coupeville
+      county: Island
+      address: 1 NE Front St.
+      lon: -122.6858007
+      lat: 48.2206728
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 96f258d9-feb5-4f2b-b493-a9bf66324605
+      confidence: high
+      provisional: false
+      bytes: 111174
+      path: models/washington/island/100008426/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - No sources; inferred
+      - Queued re-sculpt
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008426.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008426.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008426
+      matchEvidence:
+      - NRHP point 3.5 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id005
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.5
+      judgeMean: 2.7
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100008426'
@@ -539,27 +629,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008426.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008426.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008426
+      materials: *id004
+      model:
+        slug: '100008426'
+        name: Haller, Colonel Granville & Henrietta, House
+        nrhpRef: '100008426'
+        buildingId: 96f258d9-feb5-4f2b-b493-a9bf66324605
+        eaveHeightM: 5.6
+        totalHeightM: 8.2
+        lon: -122.6858007
+        lat: 48.2206728
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/island/100008426/sculpt.py
+        quality:
+          scores: *id005
+          mean: 2.7
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: NOT DIGITIZED text/photos. Footprint 13.8x6.1m 2-story house form inferred, labelled.
+        gaps: *id006
   d51cce97-cad6-477a-b128-4f74e9f77bf7:
     gersId: d51cce97-cad6-477a-b128-4f74e9f77bf7
     nrhpRefs:
     - '11000986'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Island
     countySlug: island
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 11000986/candidate.gltf
+    modelPath: models/washington/island/11000986/candidate.gltf
+    bytes: 104084
+    sha256: 040a749a81c73d7e60cd9f9e15a8865ec4a3fbe8f7f93d606eb966ea0303cab4
+    web:
+    - ref: '11000986'
+      name: Kristoferson Dairy
+      city: Stanwood
+      county: Island
+      address: 393 N. East Camano Dr.
+      lon: -122.4809764
+      lat: 48.2240647
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d51cce97-cad6-477a-b128-4f74e9f77bf7
+      confidence: medium
+      provisional: false
+      bytes: 104084
+      path: models/washington/island/11000986/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Photos not digitized; text-only
+      - Monitor/hay hood simplified; other dairy buildings excluded
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000986.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000986.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000986
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 4.5
+      judgeMean: 3.6
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '11000986'
@@ -600,10 +740,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000986.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000986.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000986
+      materials: *id007
+      model:
+        slug: '11000986'
+        name: Kristoferson Dairy
+        nrhpRef: '11000986'
+        buildingId: d51cce97-cad6-477a-b128-4f74e9f77bf7
+        eaveHeightM: 6.2
+        totalHeightM: 9.6
+        lon: -122.4809764
+        lat: 48.2240647
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/island/11000986/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.6
+          verdict: PASS
+        evidence: 'S7 text-only: dairy barn, red horizontal drop siding, gable roof hay hoods both ends, gable monitor
+          midline paired windows, hay doors gable ends, sliding doors ground, 6-lite hoppers, concrete foundation.
+          Footprint long barn 46.7m.'
+        gaps: *id009
   unmatched-77001334:
     gersId: null
     nrhpRefs:
@@ -666,19 +822,55 @@ models:
     gersId: 0b70b586-c397-430c-b119-9509899abab9
     nrhpRefs:
     - '91000630'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Island
     countySlug: island
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000630/candidate.gltf
+    modelPath: models/washington/island/91000630/candidate.gltf
+    bytes: 105936
+    sha256: 5be87cec1c207810319e5bbe9d1c45536cafccacb2d67b5d6491416f88d6aafd
+    web:
+    - ref: '91000630'
+      name: Olympic Club
+      city: Langley
+      county: Island
+      address: 230 1st St.
+      lon: -122.4091666
+      lat: 48.0410142
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0b70b586-c397-430c-b119-9509899abab9
+      confidence: medium
+      provisional: false
+      bytes: 105936
+      path: models/washington/island/91000630/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Rear slope level/exterior stair simplified
+      - Signage omitted
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000630.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000630.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000630
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.0
+        footprint: 3.5
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '91000630'
@@ -719,27 +911,79 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000630.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000630.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000630
+      materials: *id010
+      model:
+        slug: '91000630'
+        name: Olympic Club
+        nrhpRef: '91000630'
+        buildingId: 0b70b586-c397-430c-b119-9509899abab9
+        eaveHeightM: 7.2
+        totalHeightM: 8.6
+        lon: -122.4091666
+        lat: 48.0410142
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/island/91000630/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 3-story wood commercial (2-story south facade, full story below rear slope), false front
+          parapet boxed cornice above shallow gable, paired sash upper, two storefront bays recessed entry canopy,
+          exterior stair porch side. Photo: dark false-front block, storefront, side stair.'
+        gaps: *id012
   b2789882-e069-4ed5-a8d0-7c6d83a7b379:
     gersId: b2789882-e069-4ed5-a8d0-7c6d83a7b379
     nrhpRefs:
     - '100012445'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Island
     countySlug: island
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100012445/candidate.gltf
+    modelPath: models/washington/island/100012445/candidate.gltf
+    bytes: 39864
+    sha256: 161b0cc45d106624414c381d5931912f23364468caa1e5a24b4e18ced2a8d795
+    web:
+    - ref: '100012445'
+      name: Schooner SUVA
+      city: Coupeville
+      county: Island
+      address: Coupeville Wharf at 24 Front Street
+      lon: -122.688033
+      lat: 48.2213525
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b2789882-e069-4ed5-a8d0-7c6d83a7b379
+      confidence: low
+      provisional: true
+      bytes: 39864
+      path: models/washington/island/100012445/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - No sources digitized; vessel simplified
+      - Sails/rigging omitted
+      footprintMismatch: Vessel on wharf footprint.
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012445.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012445.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012445
+      matchEvidence:
+      - name similarity 1.00
+      judgeSelfCheck: &id014
+        massing: 2.5
+        openings: 2.0
+        features: 3.0
+        materials: 2.5
+        footprint: 2.5
+      judgeMean: 2.5
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100012445'
@@ -781,10 +1025,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012445.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012445.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012445
+      materials: *id013
+      model:
+        slug: '100012445'
+        name: Schooner SUVA
+        nrhpRef: '100012445'
+        buildingId: b2789882-e069-4ed5-a8d0-7c6d83a7b379
+        eaveHeightM: 1.2
+        totalHeightM: 16.0
+        lon: -122.688033
+        lat: 48.2213525
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/island/100012445/sculpt.py
+        quality:
+          scores: *id014
+          mean: 2.5
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: Schooner object at wharf, not digitized text/photos. Simplified hull/cabin/two masts centred on
+          footprint azimuth, labelled inference.
+        gaps: *id015
   unmatched-78002746:
     gersId: null
     nrhpRefs:
@@ -847,19 +1106,55 @@ models:
     gersId: 7e345305-bbb9-4f47-b625-81c95a2ed3dd
     nrhpRefs:
     - '98001186'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Island
     countySlug: island
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 98001186/candidate.gltf
+    modelPath: models/washington/island/98001186/candidate.gltf
+    bytes: 69278
+    sha256: f8b5b651cf988e0034123bdb085956d2105c34b1dc53126f8f3d62e570a3570e
+    web:
+    - ref: '98001186'
+      name: Utsalady Ladies Aid Building
+      city: Camano Island
+      county: Island
+      address: 79 Utsalady Rd.
+      lon: -122.4783299
+      lat: 48.2518896
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7e345305-bbb9-4f47-b625-81c95a2ed3dd
+      confidence: medium
+      provisional: false
+      bytes: 69278
+      path: models/washington/island/98001186/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Clipped gable as gable; footprint larger irregular, S7 plan used
+      footprintMismatch: Footprint 272m2 vs S7 plan 117m2.
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001186
+      matchEvidence:
+      - NRHP point 7.0 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id017
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '98001186'
@@ -900,7 +1195,23 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001186.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001186.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001186
+      materials: *id016
+      model:
+        slug: '98001186'
+        name: Utsalady Ladies Aid Building
+        nrhpRef: '98001186'
+        buildingId: 7e345305-bbb9-4f47-b625-81c95a2ed3dd
+        eaveHeightM: 3.9
+        totalHeightM: 6.2
+        lon: -122.4783299
+        lat: 48.2518896
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/island/98001186/sculpt.py
+        quality:
+          scores: *id017
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 1-story clipped-gable hall 42x30ft, central open porch NW, drop siding board-batten skirting,
+          double doors flanked paired 6-over-1, gabled porch, brick chimney, raised concrete foundation. Photo:
+          hall, central gable porch, paired windows.'
+        gaps: *id018

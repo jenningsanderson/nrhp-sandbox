@@ -5,18 +5,18 @@ countySlug: okanogan
 overtureRelease: 2026-12-16.0
 counts:
   entries: 15
-  finished: 0
-  held: 0
-  queued: 6
+  finished: 5
+  held: 1
+  queued: 0
   unmatched: 9
-  publishableRefs: 0
+  publishableRefs: 5
 models:
   f521a665-4423-4898-aa5f-dce6326d7355:
     gersId: f521a665-4423-4898-aa5f-dce6326d7355
     nrhpRefs:
     - '81000588'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -25,9 +25,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 41700
+    sha256: 8c5fe91f9bd9039775638850f248f8b33c54d94417bfa75f75d496c1508865d9
+    web:
+    - ref: '81000588'
+      name: Bonaparte Mountain Cabin
+      city: Tonasket
+      county: Okanogan
+      address: E of Tonasket in Okanogan National Forest
+      lon: -119.1222252
+      lat: 48.7853497
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f521a665-4423-4898-aa5f-dce6326d7355
+      confidence: medium
+      provisional: false
+      bytes: 41700
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000588.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000588.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000588
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 3.5
+        materials: 3.7
+        footprint: 4.99
+        mean: 4.02
+      independentReview: false
+      quality_score: 4.02
+      footprint_fit: 4.99
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '81000588'
@@ -69,10 +102,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000588.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000588.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000588
+      materials: *id001
+      model:
+        slug: '81000588'
+        name: Bonaparte Mountain Cabin
+        nrhpRef: '81000588'
+        buildingId: f521a665-4423-4898-aa5f-dce6326d7355
+        eaveHeightM: 10.2
+        totalHeightM: 12.04
+        lon: -119.1222252
+        lat: 48.7853497
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 41700
+        sha256: 8c5fe91f9bd9039775638850f248f8b33c54d94417bfa75f75d496c1508865d9
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/okanogan/81000588/sculpt.py
+          judge: models/washington/okanogan/81000588/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 4.02
+        footprint_fit: 4.99
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 3 stories gable_x roof log walls
   unmatched-74001970:
     gersId: null
     nrhpRefs:
@@ -251,19 +310,57 @@ models:
     gersId: e7f3df47-ae75-46d6-bc13-c4ef76c1379f
     nrhpRefs:
     - '100002814'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Nomination photos not digitized; not photo-reviewed; Footprint fill 0.49 in local bbox; roof over bbox, recesses/courts
+      simplified; Unseen elevations inferred plain; ornament simplified
+    heldRefs:
+    - '100002814'
     county: Okanogan
     countySlug: okanogan
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 124600
+    sha256: ece1acd84fd303f45b9e7f605fa17989be024872c9a8f96651483e2fe2f01360
+    web:
+    - ref: '100002814'
+      name: Fort Okanogan Interpretive Center
+      city: Brewster
+      county: Okanogan
+      address: 14379 US 17
+      lon: -119.6783971
+      lat: 48.0980378
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e7f3df47-ae75-46d6-bc13-c4ef76c1379f
+      confidence: high
+      provisional: false
+      bytes: 124600
+      manual: true
+      iterations: 6
+      gaps: &id006
+      - Nomination photos not digitized; not photo-reviewed
+      - Footprint fill 0.49 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: Nomination photos not digitized; not photo-reviewed; Footprint fill 0.49 in local bbox; roof over
+        bbox, recesses/courts simplified; Unseen elevations inferred plain; ornament simplified
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002814.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002814.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002814
+      judgeSelfCheck: &id005
+        massing: 3.55
+        openings: 3.55
+        features: 3.43
+        materials: 3.2
+        footprint: 2.96
+        mean: 3.34
+      independentReview: false
+      quality_score: 3.34
+      footprint_fit: 2.96
+      verdict: held
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '100002814'
@@ -305,10 +402,37 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002814.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002814.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002814
+      materials: *id004
+      model:
+        slug: '100002814'
+        name: Fort Okanogan Interpretive Center
+        nrhpRef: '100002814'
+        buildingId: e7f3df47-ae75-46d6-bc13-c4ef76c1379f
+        eaveHeightM: 6.0
+        totalHeightM: 6.5
+        lon: -119.6783971
+        lat: 48.0980378
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 124600
+        sha256: ece1acd84fd303f45b9e7f605fa17989be024872c9a8f96651483e2fe2f01360
+        held: true
+        heldReason: Nomination photos not digitized; not photo-reviewed; Footprint fill 0.49 in local bbox; roof over bbox,
+          recesses/courts simplified; Unseen elevations inferred plain; ornament simplified
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/okanogan/100002814/sculpt.py
+          judge: models/washington/okanogan/100002814/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 3.34
+        footprint_fit: 2.96
+        verdict: held
+        review_status: same-agent second pass (not independent)
+        iterations: 6
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 2.0 stories flat roof concrete walls
   unmatched-73001883:
     gersId: null
     nrhpRefs:
@@ -487,8 +611,8 @@ models:
     gersId: b7733130-0e94-4b15-bb1a-bdadfab5f3d1
     nrhpRefs:
     - '95000805'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -497,9 +621,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 197612
+    sha256: 70bffb6a4820656ec20acf3437a6f59ca3d1ec1ff1b9a1cf95d3ae010a68e813
+    web:
+    - ref: '95000805'
+      name: Okanogan County Courthouse
+      city: Okanogan
+      county: Okanogan
+      address: 149 N. Third Ave.
+      lon: -119.5813013
+      lat: 48.3653604
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b7733130-0e94-4b15-bb1a-bdadfab5f3d1
+      confidence: high
+      provisional: false
+      bytes: 197612
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000805.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000805.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000805
+      judgeSelfCheck: &id008
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.13
+        mean: 3.95
+      independentReview: false
+      quality_score: 3.95
+      footprint_fit: 4.13
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '95000805'
@@ -542,10 +699,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000805.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000805.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000805
+      materials: *id007
+      model:
+        slug: '95000805'
+        name: Okanogan County Courthouse
+        nrhpRef: '95000805'
+        buildingId: b7733130-0e94-4b15-bb1a-bdadfab5f3d1
+        eaveHeightM: 9.0
+        totalHeightM: 12.2
+        lon: -119.5813013
+        lat: 48.3653604
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 197612
+        sha256: 70bffb6a4820656ec20acf3437a6f59ca3d1ec1ff1b9a1cf95d3ae010a68e813
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/okanogan/95000805/sculpt.py
+          judge: models/washington/okanogan/95000805/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 3.95
+        footprint_fit: 4.13
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 3 stories hip roof stucco walls
   unmatched-74001969:
     gersId: null
     nrhpRefs:
@@ -724,8 +907,8 @@ models:
     gersId: 7c99d149-975a-4da0-ae14-9c8593fcbef2
     nrhpRefs:
     - '91000650'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -734,9 +917,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 145838
+    sha256: b1f9cf8c9d454487ab1c563c5fa55d6a33fb75693ed875de24c77b1213d5a600
+    web:
+    - ref: '91000650'
+      name: US Post Office--Okanogan Main
+      city: Okanogan
+      county: Okanogan
+      address: 212 Second Ave. N.
+      lon: -119.5793705
+      lat: 48.3645172
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7c99d149-975a-4da0-ae14-9c8593fcbef2
+      confidence: medium
+      provisional: false
+      bytes: 145838
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000650.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000650.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000650
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.16
+        mean: 3.96
+      independentReview: false
+      quality_score: 3.96
+      footprint_fit: 4.16
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '91000650'
@@ -778,16 +994,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000650.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000650.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000650
+      materials: *id010
+      model:
+        slug: '91000650'
+        name: US Post Office--Okanogan Main
+        nrhpRef: '91000650'
+        buildingId: 7c99d149-975a-4da0-ae14-9c8593fcbef2
+        eaveHeightM: 6.0
+        totalHeightM: 6.5
+        lon: -119.5793705
+        lat: 48.3645172
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 145838
+        sha256: b1f9cf8c9d454487ab1c563c5fa55d6a33fb75693ed875de24c77b1213d5a600
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/okanogan/91000650/sculpt.py
+          judge: models/washington/okanogan/91000650/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 3.96
+        footprint_fit: 4.16
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 2 stories flat roof brick walls
   ecff2c33-f6bd-42eb-a969-060cfa9a6b51:
     gersId: ecff2c33-f6bd-42eb-a969-060cfa9a6b51
     nrhpRefs:
     - '91000651'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -796,9 +1038,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 83045
+    sha256: 28dae8abcea29c79f28470b4292ee94e2503202950ff67024e91590887032208
+    web:
+    - ref: '91000651'
+      name: US Post Office--Omak Main
+      city: Omak
+      county: Okanogan
+      address: 104 S. Main St.
+      lon: -119.5289824
+      lat: 48.4092217
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ecff2c33-f6bd-42eb-a969-060cfa9a6b51
+      confidence: high
+      provisional: false
+      bytes: 83045
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000651.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000651.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000651
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 4.02
+        mean: 3.9
+      independentReview: false
+      quality_score: 3.9
+      footprint_fit: 4.02
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '91000651'
@@ -841,16 +1116,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000651.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000651.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000651
+      materials: *id013
+      model:
+        slug: '91000651'
+        name: US Post Office--Omak Main
+        nrhpRef: '91000651'
+        buildingId: ecff2c33-f6bd-42eb-a969-060cfa9a6b51
+        eaveHeightM: 3.0
+        totalHeightM: 3.5
+        lon: -119.5289824
+        lat: 48.4092217
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 83045
+        sha256: 28dae8abcea29c79f28470b4292ee94e2503202950ff67024e91590887032208
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/okanogan/91000651/sculpt.py
+          judge: models/washington/okanogan/91000651/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 3.9
+        footprint_fit: 4.02
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 1 stories flat roof brick walls
   a095efd5-d6eb-43c3-9243-251fd9d763ba:
     gersId: a095efd5-d6eb-43c3-9243-251fd9d763ba
     nrhpRefs:
     - '82004268'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -859,9 +1160,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 51491
+    sha256: 73d566fa26634e7762be8aabb6c43ca12f3ca9f81cda77b2bcc5b874826eb4c2
+    web:
+    - ref: '82004268'
+      name: Waring, Guy, Cabin
+      city: Winthrop
+      county: Okanogan
+      address: 285 Castle Ave.
+      lon: -120.1818589
+      lat: 48.4766754
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a095efd5-d6eb-43c3-9243-251fd9d763ba
+      confidence: medium
+      provisional: false
+      bytes: 51491
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004268.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004268.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004268
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 4.76
+        mean: 4.02
+      independentReview: false
+      quality_score: 4.02
+      footprint_fit: 4.76
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '82004268'
@@ -903,7 +1237,33 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004268.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004268.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004268
+      materials: *id016
+      model:
+        slug: '82004268'
+        name: Waring, Guy, Cabin
+        nrhpRef: '82004268'
+        buildingId: a095efd5-d6eb-43c3-9243-251fd9d763ba
+        eaveHeightM: 3.0
+        totalHeightM: 6.52
+        lon: -120.1818589
+        lat: 48.4766754
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 51491
+        sha256: 73d566fa26634e7762be8aabb6c43ca12f3ca9f81cda77b2bcc5b874826eb4c2
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/okanogan/82004268/sculpt.py
+          judge: models/washington/okanogan/82004268/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.02
+        footprint_fit: 4.76
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 1 stories gable_x roof log walls

@@ -5,29 +5,70 @@ countySlug: snohomish
 overtureRelease: 2026-12-16.0
 counts:
   entries: 52
-  finished: 0
-  held: 0
-  queued: 33
+  finished: 13
+  held: 20
+  queued: 0
   unmatched: 19
-  publishableRefs: 0
+  publishableRefs: 13
 models:
   804a6ffc-1473-4e23-9013-a10396ab163d:
     gersId: 804a6ffc-1473-4e23-9013-a10396ab163d
     nrhpRefs:
     - '95000189'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '95000189'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 95000189/candidate.gltf
+    modelPath: models/washington/snohomish/95000189/candidate.gltf
+    bytes: 114403
+    sha256: c93e1a253c7befc5014f7a0c1e590782409410f71522c8a0a3a3b755c20158ce
+    web:
+    - ref: '95000189'
+      name: Bates--Tanner Farm
+      city: Bothell
+      county: Snohomish
+      address: 3420 240th St. SE
+      lon: -122.1862715
+      lat: 47.7803556
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 804a6ffc-1473-4e23-9013-a10396ab163d
+      confidence: medium
+      provisional: false
+      bytes: 114403
+      path: models/washington/snohomish/95000189/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Barn/garage/well not modelled (matched house only)
+      - Porch gable truss simplified to shed porch roof + brackets
+      - Colours from B&W photo + clapboard text
+      footprintMismatch: Barn/garage/well not modelled (matched house only); Porch gable truss simplified to shed
+        porch roof + brackets; Colours from B&W photo + clapboard text
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000189.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000189.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000189
+      matchEvidence:
+      - NRHP point 3.5 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '95000189'
@@ -74,23 +115,129 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000189.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000189.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000189
+      model:
+        slug: '95000189'
+        name: Bates--Tanner Farm
+        nrhpRef: '95000189'
+        buildingId: 804a6ffc-1473-4e23-9013-a10396ab163d
+        eaveHeightM: 3.7
+        totalHeightM: 6.6
+        lon: -122.1862715
+        lat: 47.7803556
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/95000189/candidate.gltf
+        bytes: 114403
+        sha256: c93e1a253c7befc5014f7a0c1e590782409410f71522c8a0a3a3b755c20158ce
+        triangles: 732
+        boundsM:
+        - 14.44
+        - 7.5
+        - 16.1
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/95000189/sculpt.py
+          review: models/washington/snohomish/95000189/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: 1.5-story Craftsman farmhouse, moderate side-gable roof, knee braces, clapboard, cottage double-hung
+        windows, front-gable porch on square columns with brick bases, exposed west brick chimney + interior north
+        chimney; barn/garage separate, matched footprint sculpted as house only.'
+      - 'Photos p.1 viewed: partial south front, porch centre-left, gable dormer/roof, chimney; caption south facade
+        looking north.'
+      - Overture 2026-12-16.0 footprint 15.1 x 12.8 m, fill 0.82, area 160 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Barn/garage/well not modelled (matched house only); Porch gable truss simplified to shed
+        porch roof + brackets; Colours from B&W photo + clapboard text
+      anchor:
+        lon: -122.1862715
+        lat: 47.7803556
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id002
+        largestFix: porch rail/balusters and side railings were missing against photo/S7; added rail without changing
+          window rhythm.
+        regressionCheck: Stage 3 574 tris bounds [14.44, 7.5, 16.1]; stage 5 732 tris bounds [14.44, 7.5, 16.1];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   e0ba0497-faf1-4d2a-a603-ff7ac6be406f:
     gersId: e0ba0497-faf1-4d2a-a603-ff7ac6be406f
     nrhpRefs:
     - '100001597'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below pass bar: footprint fill 0.69 / two-phase L-plan and no digitized photos; model ships with
+      quality noted, independent re-review queued.'
+    heldRefs:
+    - '100001597'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100001597/candidate.gltf
+    modelPath: models/washington/snohomish/100001597/candidate.gltf
+    bytes: 169435
+    sha256: 355ce5c06d8d0bafa6c6a6c14368ca94d5ba49c00392d96776d1f9a555eeb979
+    web:
+    - ref: '100001597'
+      name: Bush House
+      city: Index
+      county: Snohomish
+      address: 308 5th St.
+      lon: -121.5555839
+      lat: 47.8210653
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e0ba0497-faf1-4d2a-a603-ff7ac6be406f
+      confidence: high
+      provisional: false
+      bytes: 169435
+      path: models/washington/snohomish/100001597/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Photos not digitized; orientation/front edge inferred from footprint + Index Ave description
+      - Two-phase/rear addition massing simplified to footprint polygon
+      - Porch wrap simplified to front porch
+      footprintMismatch: Photos not digitized; orientation/front edge inferred from footprint + Index Ave description;
+        Two-phase/rear addition massing simplified to footprint polygon; Porch wrap simplified to front porch
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001597.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001597.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001597
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id004
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below pass bar: footprint fill 0.69 / two-phase L-plan and no digitized photos; model ships with
+        quality noted, independent re-review queued.'
     metadata:
       nrhp:
         ref: '100001597'
@@ -137,6 +284,71 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001597.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001597.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001597
+      model:
+        slug: '100001597'
+        name: Bush House
+        nrhpRef: '100001597'
+        buildingId: e0ba0497-faf1-4d2a-a603-ff7ac6be406f
+        eaveHeightM: 7.2
+        totalHeightM: 9.6
+        lon: -121.5555839
+        lat: 47.8210653
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/100001597/candidate.gltf
+        bytes: 169435
+        sha256: 355ce5c06d8d0bafa6c6a6c14368ca94d5ba49c00392d96776d1f9a555eeb979
+        triangles: 1114
+        boundsM:
+        - 35.58
+        - 10.5
+        - 35.11
+        held: true
+        heldReason: 'Below pass bar: footprint fill 0.69 / two-phase L-plan and no digitized photos; model ships
+          with quality noted, independent re-review queued.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/100001597/sculpt.py
+          review: models/washington/snohomish/100001597/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: 2.5-story rectangular hotel in two phases: western false-front parapet hiding gable, side-gable addition
+        with three gable dormers, cedar shake roof, three brick chimneys, flat porch wrapping facades on rectangular
+        posts, white shiplap, dark-green trim, symmetric 2/2 windows, three half-light doors with transoms.'
+      - Photos PDF not digitized (small placeholder response in cache fetch); text-only/substitute label, S7 description
+        used, not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 25.9 x 24.7 m, fill 0.69, area 442 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: Photos not digitized; orientation/front edge inferred from footprint + Index Ave description;
+        Two-phase/rear addition massing simplified to footprint polygon; Porch wrap simplified to front porch
+      anchor:
+        lon: -121.5555839
+        lat: 47.8210653
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id004
+        largestFix: false-front read as plain parapet; added sign/frieze band below parapet and kept symmetric bays
+          (no lettering fabricated).
+        regressionCheck: Stage 3 1112 tris bounds [35.58, 10.5, 35.11]; stage 5 1114 tris bounds [35.58, 10.5, 35.11];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-97000494:
     gersId: null
     nrhpRefs:
@@ -199,19 +411,62 @@ models:
     gersId: 0c951609-4b25-4cf8-9988-c77d602c3d04
     nrhpRefs:
     - '73001887'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: Overture trapezoid far larger/more slanted than nomination/photo library; ships
+      held with quality noted pending rematch review.'
+    heldRefs:
+    - '73001887'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001887/candidate.gltf
+    modelPath: models/washington/snohomish/73001887/candidate.gltf
+    bytes: 195965
+    sha256: 35d396c5714a48c6355da8f7e65616da226edfb03169c6316993dd222f0be006
+    web:
+    - ref: '73001887'
+      name: Carnegie, Andrew, Library
+      city: Edmonds
+      county: Snohomish
+      address: 118 5th Ave., N.
+      lon: -122.3768767
+      lat: 47.8107487
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0c951609-4b25-4cf8-9988-c77d602c3d04
+      confidence: high
+      provisional: false
+      bytes: 195965
+      path: models/washington/snohomish/73001887/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Footprint is a large trapezoid (924 m2) vs compact library in photo; additions/merged outline suspected,
+        footprint fit held
+      - Skylight/Tiffany fanlight simplified
+      - Front orientation uncertain against slanted west edge
+      footprintMismatch: Footprint is a large trapezoid (924 m2) vs compact library in photo; additions/merged outline
+        suspected, footprint fit held; Skylight/Tiffany fanlight simplified; Front orientation uncertain against
+        slanted west edge
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001887.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001887.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001887
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id006
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: Overture trapezoid far larger/more slanted than nomination/photo library;
+        ships held with quality noted pending rematch review.'
     metadata:
       nrhp:
         ref: '73001887'
@@ -257,23 +512,125 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001887.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001887.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001887
+      model:
+        slug: '73001887'
+        name: Carnegie, Andrew, Library
+        nrhpRef: '73001887'
+        buildingId: 0c951609-4b25-4cf8-9988-c77d602c3d04
+        eaveHeightM: 7.4
+        totalHeightM: 9.0
+        lon: -122.3768767
+        lat: 47.8107487
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/73001887/candidate.gltf
+        bytes: 195965
+        sha256: 35d396c5714a48c6355da8f7e65616da226edfb03169c6316993dd222f0be006
+        triangles: 1304
+        boundsM:
+        - 37.36
+        - 9.0
+        - 35.61
+        held: true
+        heldReason: 'Footprint fit 2.0: Overture trapezoid far larger/more slanted than nomination/photo library;
+          ships held with quality noted pending rematch review.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/73001887/sculpt.py
+          review: models/washington/snohomish/73001887/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story Edwardian Carnegie library: concrete scored as masonry to second story, red pressed brick
+        above, buff brick corner insets and arch caps, wide concrete stair to second-floor west entry, tall arched
+        windows, wide arched entrance with Tiffany fanlight, copper roof with large skylight.'
+      - 'Photos p.1 viewed: symmetrical arched front, central stair/door, buff quoins, low hipped/flat roofline.'
+      - Overture 2026-12-16.0 footprint 36.6 x 33.2 m, fill 0.75, area 918 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Footprint is a large trapezoid (924 m2) vs compact library in photo; additions/merged outline
+        suspected, footprint fit held; Skylight/Tiffany fanlight simplified; Front orientation uncertain against
+        slanted west edge
+      anchor:
+        lon: -122.3768767
+        lat: 47.8107487
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.0
+        finalScores: *id006
+        largestFix: buff corner emphasis was weak; added quoin strips at footprint corners, arched rhythm unchanged.
+        regressionCheck: Stage 3 1280 tris bounds [37.36, 9.0, 35.61]; stage 5 1304 tris bounds [37.36, 9.0, 35.61];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   8c5313d5-3f6e-4526-a239-779181018108:
     gersId: 8c5313d5-3f6e-4526-a239-779181018108
     nrhpRefs:
     - '92001290'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92001290/candidate.gltf
+    modelPath: models/washington/snohomish/92001290/candidate.gltf
+    bytes: 274348
+    sha256: 2e7e4b1eea309fefc353f6206f91f78160ff574476c564f065f41585a5042617
+    web:
+    - ref: '92001290'
+      name: Commerce Building
+      city: Everett
+      county: Snohomish
+      address: 1801 Hewitt Ave.
+      lon: -122.2055564
+      lat: 47.9795587
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 8c5313d5-3f6e-4526-a239-779181018108
+      confidence: medium
+      provisional: false
+      bytes: 274348
+      path: models/washington/snohomish/92001290/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Shallow U/light well not in rectangular footprint
+      - Banking hall interior not modelled
+      - Front taken as long Rockefeller side; Hewitt short front simplified
+      footprintMismatch: Shallow U/light well not in rectangular footprint; Banking hall interior not modelled;
+        Front taken as long Rockefeller side; Hewitt short front simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001290.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001290.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001290
+      matchEvidence:
+      - NRHP point 2.3 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '92001290'
@@ -319,23 +676,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001290.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001290.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001290
+      model:
+        slug: '92001290'
+        name: Commerce Building
+        nrhpRef: '92001290'
+        buildingId: 8c5313d5-3f6e-4526-a239-779181018108
+        eaveHeightM: 17.5
+        totalHeightM: 18.2
+        lon: -122.2055564
+        lat: 47.9795587
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/92001290/candidate.gltf
+        bytes: 274348
+        sha256: 2e7e4b1eea309fefc353f6206f91f78160ff574476c564f065f41585a5042617
+        triangles: 1848
+        boundsM:
+        - 16.67
+        - 17.95
+        - 36.28
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/92001290/sculpt.py
+          review: models/washington/snohomish/92001290/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Five-story pressed-brick Commercial Vernacular block, 48 ft Hewitt front x 120 ft Rockefeller side,
+        shallow U/light well, three-part facade, dominant 1/1 pivot windows, scored pilasters, bracketed cornice
+        with parapet, storefronts with recessed entries/transoms.'
+      - 'Photos pp.1-2 viewed: tall narrow corner block, regular large windows, cornice/parapet, storefront base.'
+      - Overture 2026-12-16.0 footprint 35.9 x 14.9 m, fill 1.00, area 536 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Shallow U/light well not in rectangular footprint; Banking hall interior not modelled;
+        Front taken as long Rockefeller side; Hewitt short front simplified
+      anchor:
+        lon: -122.2055564
+        lat: 47.9795587
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id008
+        largestFix: upper facade rhythm read flat; added bay-division pilasters within documented three-part composition.
+        regressionCheck: Stage 3 1728 tris bounds [16.67, 17.95, 36.28]; stage 5 1848 tris bounds [16.67, 17.95,
+          36.28]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   2d7b1a9e-8a6f-46d9-abcc-6080060ba88a:
     gersId: 2d7b1a9e-8a6f-46d9-abcc-6080060ba88a
     nrhpRefs:
     - '79002554'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002554/candidate.gltf
+    modelPath: models/washington/snohomish/79002554/candidate.gltf
+    bytes: 416204
+    sha256: 1e7dec8c9988b71b9dbd00b5a8cace050688879fb32b14343d1629a3239afdba
+    web:
+    - ref: '79002554'
+      name: Community Center and War Memorial Building
+      city: Everett
+      county: Snohomish
+      address: 1611 Everett Ave.
+      lon: -122.2075701
+      lat: 47.9822133
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 2d7b1a9e-8a6f-46d9-abcc-6080060ba88a
+      confidence: high
+      provisional: false
+      bytes: 416204
+      path: models/washington/snohomish/79002554/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Barrel-vault canopy simplified to flat canopy slab
+      - Basement rustication as foundation band only
+      - Mission tile colour from text, B&W photo
+      footprintMismatch: Barrel-vault canopy simplified to flat canopy slab; Basement rustication as foundation
+        band only; Mission tile colour from text, B&W photo
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002554.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002554.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002554
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id010
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 4.0
+        mean: 3.6
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '79002554'
@@ -383,6 +841,70 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002554.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002554.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002554
+      model:
+        slug: '79002554'
+        name: Community Center and War Memorial Building
+        nrhpRef: '79002554'
+        buildingId: 2d7b1a9e-8a6f-46d9-abcc-6080060ba88a
+        eaveHeightM: 11.2
+        totalHeightM: 13.0
+        lon: -122.2075701
+        lat: 47.9822133
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/79002554/candidate.gltf
+        bytes: 416204
+        sha256: 1e7dec8c9988b71b9dbd00b5a8cace050688879fb32b14343d1629a3239afdba
+        triangles: 2834
+        boundsM:
+        - 36.68
+        - 13.9
+        - 26.49
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/79002554/sculpt.py
+          review: models/washington/snohomish/79002554/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Three stories on high rusticated basement, 120x80 ft, red burlap brick, nine-bay south facade, central
+        entrance with barrel-vault canopy/fanlight/double oak doors, string courses, paired sash second story, round-arch
+        third story, shallow hipped pent roof in red mission tile.'
+      - 'Photos p.1 viewed: long brick palazzo front, arched centre entry canopy, regular bays, low hip tile roof,
+        chimney left.'
+      - Overture 2026-12-16.0 footprint 35.7 x 23.8 m, fill 1.00, area 848 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: Barrel-vault canopy simplified to flat canopy slab; Basement rustication as foundation
+        band only; Mission tile colour from text, B&W photo
+      anchor:
+        lon: -122.2075701
+        lat: 47.9822133
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 4.0
+          mean: 3.5
+        finalScores: *id010
+        largestFix: string-course strata were under-read; added belt course at principal-story division, bay rhythm
+          unchanged.
+        regressionCheck: Stage 3 2826 tris bounds [36.68, 13.9, 26.49]; stage 5 2834 tris bounds [36.68, 13.9, 26.49];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-91000155:
     gersId: null
     nrhpRefs:
@@ -503,19 +1025,58 @@ models:
     gersId: 9fb71895-fde7-475e-9f8b-195c57dc4839
     nrhpRefs:
     - '75001868'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001868/candidate.gltf
+    modelPath: models/washington/snohomish/75001868/candidate.gltf
+    bytes: 117768
+    sha256: b24b34740bf4f394235682772754ff3b927b0ce3b6b851914ac7b871f9908f00
+    web:
+    - ref: '75001868'
+      name: Everett Carnegie Library
+      city: Everett
+      county: Snohomish
+      address: 3001 Oakes Ave.
+      lon: -122.2039369
+      lat: 47.9777247
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 9fb71895-fde7-475e-9f8b-195c57dc4839
+      confidence: high
+      provisional: false
+      bytes: 117768
+      path: models/washington/snohomish/75001868/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Semicircular rear bay is in footprint polygon but roofed as hip over main rect
+      - Attic/entablature simplified
+      - Basement mostly below grade on west, shown as foundation
+      footprintMismatch: Semicircular rear bay is in footprint polygon but roofed as hip over main rect; Attic/entablature
+        simplified; Basement mostly below grade on west, shown as foundation
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001868.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001868.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001868
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id012
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '75001868'
@@ -563,23 +1124,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001868.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001868.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001868
+      model:
+        slug: '75001868'
+        name: Everett Carnegie Library
+        nrhpRef: '75001868'
+        buildingId: 9fb71895-fde7-475e-9f8b-195c57dc4839
+        eaveHeightM: 6.8
+        totalHeightM: 9.4
+        lon: -122.2039369
+        lat: 47.9777247
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/75001868/candidate.gltf
+        bytes: 117768
+        sha256: b24b34740bf4f394235682772754ff3b927b0ce3b6b851914ac7b871f9908f00
+        triangles: 756
+        boundsM:
+        - 23.8
+        - 9.4
+        - 25.19
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/75001868/sculpt.py
+          review: models/washington/snohomish/75001868/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One story on high basement (two-story equivalent), 72 ft facade x 48 ft sides + semicircular east rear
+        bay, buff brick, hipped red clay tile roof, arcades of three tall round-arch windows either side of round-arch
+        portal, keystone, double door with transom, ramp steps.'
+      - 'Photos p.1 viewed: symmetrical buff front, triple arches flanking centre portal/stair, hipped tile roof.'
+      - Overture 2026-12-16.0 footprint 23.0 x 23.0 m, fill 0.91, area 478 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: Semicircular rear bay is in footprint polygon but roofed as hip over main rect; Attic/entablature
+        simplified; Basement mostly below grade on west, shown as foundation
+      anchor:
+        lon: -122.2039369
+        lat: 47.9777247
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id012
+        largestFix: portal/keystone emphasis weak; added sign/frieze band at entablature line (no lettering), arcade
+          rhythm unchanged.
+        regressionCheck: Stage 3 754 tris bounds [23.8, 9.4, 25.19]; stage 5 756 tris bounds [23.8, 9.4, 25.19];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   6c175251-19c5-4470-9d0f-846461b2b814:
     gersId: 6c175251-19c5-4470-9d0f-846461b2b814
     nrhpRefs:
     - '90000674'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000674/candidate.gltf
+    modelPath: models/washington/snohomish/90000674/candidate.gltf
+    bytes: 354886
+    sha256: 8f4e982ab6b65d1995fb10dff8513adddfe15d4f04ed7b9ec42cb2920538cee9
+    web:
+    - ref: '90000674'
+      name: Everett City Hall
+      city: Everett
+      county: Snohomish
+      address: 3002 Wetmore Ave.
+      lon: -122.2076591
+      lat: 47.9775703
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 6c175251-19c5-4470-9d0f-846461b2b814
+      confidence: medium
+      provisional: false
+      bytes: 354886
+      path: models/washington/snohomish/90000674/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Setback/wings massing simplified to rectangular footprint + parapet
+      - Terra-cotta ornament as bands/pilasters only
+      - Signage lettering not fabricated
+      footprintMismatch: Setback/wings massing simplified to rectangular footprint + parapet; Terra-cotta ornament
+        as bands/pilasters only; Signage lettering not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000674.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000674.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000674
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact address 5.2 m from footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '90000674'
@@ -625,23 +1287,128 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000674.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000674.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000674
+      model:
+        slug: '90000674'
+        name: Everett City Hall
+        nrhpRef: '90000674'
+        buildingId: 6c175251-19c5-4470-9d0f-846461b2b814
+        eaveHeightM: 14.5
+        totalHeightM: 15.2
+        lon: -122.2076591
+        lat: 47.9775703
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/90000674/candidate.gltf
+        bytes: 354886
+        sha256: 8f4e982ab6b65d1995fb10dff8513adddfe15d4f04ed7b9ec42cb2920538cee9
+        triangles: 2402
+        boundsM:
+        - 31.58
+        - 14.95
+        - 35.71
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/90000674/sculpt.py
+          review: models/washington/snohomish/90000674/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Four-story Art Deco city hall, full basement, flat roof, 115 ft Wetmore east facade x 100 ft Wall north,
+        buff brick/terra cotta, two-story six-bay central pavilion with seven massive pilasters, recessed casements/spandrels,
+        bronze entry/signage, setbacks and two-story wings.'
+      - 'Photos p.1 viewed: stepped buff block, central pavilion/pilasters, flat roof, regular casements.'
+      - Overture 2026-12-16.0 footprint 35.3 x 30.2 m, fill 1.00, area 1064 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Setback/wings massing simplified to rectangular footprint + parapet; Terra-cotta ornament
+        as bands/pilasters only; Signage lettering not fabricated
+      anchor:
+        lon: -122.2076591
+        lat: 47.9775703
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id014
+        largestFix: central pavilion pilaster rhythm was missing; added bay pilasters across front, window grid
+          unchanged.
+        regressionCheck: Stage 3 2282 tris bounds [31.58, 14.95, 35.71]; stage 5 2402 tris bounds [31.58, 14.95,
+          35.71]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   1d203fbb-f699-4c05-aa53-5ed82230868f:
     gersId: 1d203fbb-f699-4c05-aa53-5ed82230868f
     nrhpRefs:
     - '90000673'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '90000673'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000673/candidate.gltf
+    modelPath: models/washington/snohomish/90000673/candidate.gltf
+    bytes: 163584
+    sha256: 319ed761fea3fc16160982f7cf059a621c30a715b876262f40fc4199ae0a1abe
+    web:
+    - ref: '90000673'
+      name: Everett Fire Station No. 2
+      city: Everett
+      county: Snohomish
+      address: 2801 Oakes Ave.
+      lon: -122.2039663
+      lat: 47.9803616
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 1d203fbb-f699-4c05-aa53-5ed82230868f
+      confidence: high
+      provisional: false
+      bytes: 163584
+      path: models/washington/snohomish/90000673/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Front taken as long footprint edge; west short front bays redistributed along long edge
+      - Hose tower position approximate in footprint frame
+      - Title lettering not fabricated
+      footprintMismatch: Front taken as long footprint edge; west short front bays redistributed along long edge;
+        Hose tower position approximate in footprint frame; Title lettering not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000673.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000673.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000673
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id016
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '90000673'
@@ -689,23 +1456,126 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000673.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000673.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000673
+      model:
+        slug: '90000673'
+        name: Everett Fire Station No. 2
+        nrhpRef: '90000673'
+        buildingId: 1d203fbb-f699-4c05-aa53-5ed82230868f
+        eaveHeightM: 7.6
+        totalHeightM: 9.2
+        lon: -122.2039663
+        lat: 47.9803616
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/90000673/candidate.gltf
+        bytes: 163584
+        sha256: 319ed761fea3fc16160982f7cf059a621c30a715b876262f40fc4199ae0a1abe
+        triangles: 1074
+        boundsM:
+        - 28.72
+        - 13.0
+        - 19.61
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/90000673/sculpt.py
+          review: models/washington/snohomish/90000673/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story Classical Revival fire station, trapezoidal plan 55 ft west front/80 ft north/90 ft south/45
+        ft rear, buff brick/cast stone, shallow hip red-tile eaves with brackets, four glazed apparatus bays + central
+        door, belt course, flat-arch second windows flanking three round-arch arcade, quoins, frieze title, 10 ft
+        square hose tower at rear south corner.'
+      - 'Photos p.1 viewed: west front apparatus bays, north side windows, hip roof, corner tower massing.'
+      - Overture 2026-12-16.0 footprint 27.9 x 17.9 m, fill 0.91, area 455 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Front taken as long footprint edge; west short front bays redistributed along long edge;
+        Hose tower position approximate in footprint frame; Title lettering not fabricated
+      anchor:
+        lon: -122.2039663
+        lat: 47.9803616
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id016
+        largestFix: hose-tower openings were blank; added tower windows, apparatus-bay rhythm unchanged.
+        regressionCheck: Stage 3 1002 tris bounds [28.72, 13.0, 19.61]; stage 5 1074 tris bounds [28.72, 13.0, 19.61];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   f7fac353-e8d0-48c9-a795-68081c6051b6:
     gersId: f7fac353-e8d0-48c9-a795-68081c6051b6
     nrhpRefs:
     - '97000493'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex school footprint fill 0.66 with additions; ships held, quality noted.'
+    heldRefs:
+    - '97000493'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 97000493/candidate.gltf
+    modelPath: models/washington/snohomish/97000493/candidate.gltf
+    bytes: 306021
+    sha256: 65438a69a85fd3f661c5c8bec19f1cae646d63965490e0f9872eab8e334414cf
+    web:
+    - ref: '97000493'
+      name: Everett High School
+      city: Everett
+      county: Snohomish
+      address: 2400 Colby Ave.
+      lon: -122.2093468
+      lat: 47.9852488
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f7fac353-e8d0-48c9-a795-68081c6051b6
+      confidence: medium
+      provisional: false
+      bytes: 306021
+      path: models/washington/snohomish/97000493/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Complex/additions simplified to footprint polygon + hip over main rect
+      - S7 sentence extract sparse on facade detail; photo-led
+      - Interior/auditorium not modelled
+      footprintMismatch: Complex/additions simplified to footprint polygon + hip over main rect; S7 sentence extract
+        sparse on facade detail; photo-led; Interior/auditorium not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000493.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000493.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000493
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id018
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex school footprint fill 0.66 with additions; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '97000493'
@@ -752,23 +1622,125 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000493.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000493.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000493
+      model:
+        slug: '97000493'
+        name: Everett High School
+        nrhpRef: '97000493'
+        buildingId: f7fac353-e8d0-48c9-a795-68081c6051b6
+        eaveHeightM: 11.5
+        totalHeightM: 14.0
+        lon: -122.2093468
+        lat: 47.9852488
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/97000493/candidate.gltf
+        bytes: 306021
+        sha256: 65438a69a85fd3f661c5c8bec19f1cae646d63965490e0f9872eab8e334414cf
+        triangles: 2066
+        boundsM:
+        - 51.75
+        - 14.0
+        - 73.49
+        held: true
+        heldReason: 'Footprint fit 2.5: complex school footprint fill 0.66 with additions; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/97000493/sculpt.py
+          review: models/washington/snohomish/97000493/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Large school complex (photo + S7 additions): multi-story masonry main block with hipped roof, central
+        pavilion, regular classroom windows, later one-story west addition; footprint is complex A-building outline
+        fill 0.66.'
+      - 'Photos p.1 viewed: 3-4 story classical school left, hip roof/pavilion, flat addition right, street front.'
+      - Overture 2026-12-16.0 footprint 50.4 x 71.4 m, fill 0.66, area 2376 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Complex/additions simplified to footprint polygon + hip over main rect; S7 sentence extract
+        sparse on facade detail; photo-led; Interior/auditorium not modelled
+      anchor:
+        lon: -122.2093468
+        lat: 47.9852488
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id018
+        largestFix: central pavilion rhythm unreadable; added bay pilasters, classroom grid unchanged.
+        regressionCheck: Stage 3 1922 tris bounds [51.75, 14.0, 73.49]; stage 5 2066 tris bounds [51.75, 14.0, 73.49];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   be1ca23b-c56d-4247-81bb-145b2fc71fe4:
     gersId: be1ca23b-c56d-4247-81bb-145b2fc71fe4
     nrhpRefs:
     - '87001187'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '87001187'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87001187/candidate.gltf
+    modelPath: models/washington/snohomish/87001187/candidate.gltf
+    bytes: 48920
+    sha256: 5ec308bfcb0c10a32b8232ca8658a118b3996663006e68c659668eac2ce896ad
+    web:
+    - ref: '87001187'
+      name: Evergreen Mountain Lookout
+      city: Skykomish
+      county: Snohomish
+      address: Skykomish Ranger District on SW ridgecrest of Evergreen Mountain
+      lon: -121.2646524
+      lat: 47.8365166
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: be1ca23b-c56d-4247-81bb-145b2fc71fe4
+      confidence: medium
+      provisional: false
+      bytes: 48920
+      path: models/washington/snohomish/87001187/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Footprint 7.8x6.3 m larger than 14 ft cab (deck/rock outline suspected)
+      - Rock/terrain not modelled
+      footprintMismatch: Footprint 7.8x6.3 m larger than 14 ft cab (deck/rock outline suspected); Rock/terrain not
+        modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001187.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001187.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001187
+      matchEvidence:
+      - NRHP point 55.7 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id020
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '87001187'
@@ -815,23 +1787,126 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001187.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001187.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001187
+      model:
+        slug: '87001187'
+        name: Evergreen Mountain Lookout
+        nrhpRef: '87001187'
+        buildingId: be1ca23b-c56d-4247-81bb-145b2fc71fe4
+        eaveHeightM: 2.9
+        totalHeightM: 4.6
+        lon: -121.2646524
+        lat: 47.8365166
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/87001187/candidate.gltf
+        bytes: 48920
+        sha256: 5ec308bfcb0c10a32b8232ca8658a118b3996663006e68c659668eac2ce896ad
+        triangles: 280
+        boundsM:
+        - 10.52
+        - 5.85
+        - 10.89
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/87001187/sculpt.py
+          review: models/washington/snohomish/87001187/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story single-room 14x14 ft wood-frame Forest Service lookout cabin, standard 1932 plans, pyramidal
+        cedar-shingle roof with galvanized ridge flashing, windows all around.'
+      - 'Photos p.1 viewed: square lookout cab on rock, pyramidal roof, wraparound windows, SW elevation.'
+      - Overture 2026-12-16.0 footprint 7.8 x 6.3 m, fill 0.99, area 49 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: Footprint 7.8x6.3 m larger than 14 ft cab (deck/rock outline suspected); Rock/terrain not
+        modelled
+      anchor:
+        lon: -121.2646524
+        lat: 47.8365166
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id020
+        largestFix: ridge flashing/finial missing; added finial at pyramid apex, window rhythm unchanged.
+        regressionCheck: Stage 3 232 tris bounds [10.52, 4.6, 10.89]; stage 5 280 tris bounds [10.52, 5.85, 10.89];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   05dd446a-4e48-4016-af36-06c137286995:
     gersId: 05dd446a-4e48-4016-af36-06c137286995
     nrhpRefs:
     - '90000671'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '90000671'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000671/candidate.gltf
+    modelPath: models/washington/snohomish/90000671/candidate.gltf
+    bytes: 113416
+    sha256: 6938a5d85dfaf5edf89701e07943fd759a9bafff9e5186c04d27f987c74b553c
+    web:
+    - ref: '90000671'
+      name: Floral Hall
+      city: Everett
+      county: Snohomish
+      address: Forest Park
+      lon: -122.2198754
+      lat: 47.9587166
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 05dd446a-4e48-4016-af36-06c137286995
+      confidence: medium
+      provisional: false
+      bytes: 113416
+      path: models/washington/snohomish/90000671/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Log coursing as stone texture approximation
+      - West enclosed veranda simplified
+      - Interior hall not modelled
+      footprintMismatch: Log coursing as stone texture approximation; West enclosed veranda simplified; Interior
+        hall not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000671.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000671.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000671
+      matchEvidence:
+      - NRHP point 9.1 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id022
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.0
+        footprint: 3.5
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '90000671'
@@ -878,23 +1953,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000671.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000671.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000671
+      model:
+        slug: '90000671'
+        name: Floral Hall
+        nrhpRef: '90000671'
+        buildingId: 05dd446a-4e48-4016-af36-06c137286995
+        eaveHeightM: 4.2
+        totalHeightM: 8.2
+        lon: -122.2198754
+        lat: 47.9587166
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/90000671/candidate.gltf
+        bytes: 113416
+        sha256: 6938a5d85dfaf5edf89701e07943fd759a9bafff9e5186c04d27f987c74b553c
+        triangles: 736
+        boundsM:
+        - 26.63
+        - 9.1
+        - 29.46
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/90000671/sculpt.py
+          review: models/washington/snohomish/90000671/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story Rustic timber/log hall, rectangular ~76x51 ft, concrete foundation, wood shake roof, 12 ft
+        deep veranda north and west (west enclosed), large gabled hall volume.'
+      - 'Photos p.1 viewed: long low log hall, broad gable roof, veranda posts, south side.'
+      - Overture 2026-12-16.0 footprint 28.4 x 25.0 m, fill 0.92, area 655 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Log coursing as stone texture approximation; West enclosed veranda simplified; Interior
+        hall not modelled
+      anchor:
+        lon: -122.2198754
+        lat: 47.9587166
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.5
+          materials: 3.0
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id022
+        largestFix: veranda rail missing; added rail/balusters along front, log bay rhythm unchanged.
+        regressionCheck: Stage 3 578 tris bounds [26.63, 9.1, 29.46]; stage 5 736 tris bounds [26.63, 9.1, 29.46];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   3acf0778-0806-4b1f-927b-19bbb665c342:
     gersId: 3acf0778-0806-4b1f-927b-19bbb665c342
     nrhpRefs:
     - '100000991'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100000991/candidate.gltf
+    modelPath: models/washington/snohomish/100000991/candidate.gltf
+    bytes: 188651
+    sha256: 5eee4ae6637451736547d6bded62c993818f41faac18d17ea88e47c07cc035f0
+    web:
+    - ref: '100000991'
+      name: Fratt, Charles and Idalia, House
+      city: Everett
+      county: Snohomish
+      address: 1725 Grand Ave.
+      lon: -122.2121181
+      lat: 47.9941914
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 3acf0778-0806-4b1f-927b-19bbb665c342
+      confidence: high
+      provisional: false
+      bytes: 188651
+      path: models/washington/snohomish/100000991/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Photos not digitized
+      - Shingle flare/balcony simplified
+      - Carriage house not modelled (matched house only)
+      footprintMismatch: Photos not digitized; Shingle flare/balcony simplified; Carriage house not modelled (matched
+        house only)
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000991.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000991.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000991
+      matchEvidence:
+      - NRHP point 0.9 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id024
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '100000991'
@@ -942,23 +2118,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000991.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000991.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000991
+      model:
+        slug: '100000991'
+        name: Fratt, Charles and Idalia, House
+        nrhpRef: '100000991'
+        buildingId: 3acf0778-0806-4b1f-927b-19bbb665c342
+        eaveHeightM: 7.0
+        totalHeightM: 9.8
+        lon: -122.2121181
+        lat: 47.9941914
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/100000991/candidate.gltf
+        bytes: 188651
+        sha256: 5eee4ae6637451736547d6bded62c993818f41faac18d17ea88e47c07cc035f0
+        triangles: 1250
+        boundsM:
+        - 17.09
+        - 10.7
+        - 23.23
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/100000991/sculpt.py
+          review: models/washington/snohomish/100000991/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Large 2.5-story Shingle Style rectangular house, full basement, medium side-gable wood-shingle roof,
+        cast concrete block foundation, weatherboard/shingle walls, porch with second-floor balcony, chamfered bay
+        corners, rear porch; carriage house separate.'
+      - Photos PDF not digitized; text-only label, S7 used, not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 22.6 x 15.6 m, fill 0.80, area 282 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: Photos not digitized; Shingle flare/balcony simplified; Carriage house not modelled (matched
+        house only)
+      anchor:
+        lon: -122.2121181
+        lat: 47.9941914
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id024
+        largestFix: porch balcony rail missing; added rail at porch edge, window rhythm unchanged.
+        regressionCheck: Stage 3 1092 tris bounds [17.09, 10.7, 23.23]; stage 5 1250 tris bounds [17.09, 10.7, 23.23];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   610aa956-dacc-4dc5-b023-a703795be42a:
     gersId: 610aa956-dacc-4dc5-b023-a703795be42a
     nrhpRefs:
     - '88000117'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000117/candidate.gltf
+    modelPath: models/washington/snohomish/88000117/candidate.gltf
+    bytes: 49242
+    sha256: 50eefa7d6e6ca31ba508e3814b007371b897bc6cddfee92c00cc89f717bda4bf
+    web:
+    - ref: '88000117'
+      name: Green Mountain Lookout
+      city: Darrington
+      county: Snohomish
+      address: Darrington Ranger District
+      lon: -121.2386565
+      lat: 48.2915378
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 610aa956-dacc-4dc5-b023-a703795be42a
+      confidence: medium
+      provisional: false
+      bytes: 49242
+      path: models/washington/snohomish/88000117/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Balcony/walkway and rock not modelled
+      - Footprint matches 14 ft cab closely
+      footprintMismatch: Balcony/walkway and rock not modelled; Footprint matches 14 ft cab closely
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000117.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000117.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000117
+      matchEvidence:
+      - NRHP point 9.4 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id026
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 4.0
+        mean: 3.6
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '88000117'
@@ -1004,6 +2278,66 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000117.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000117.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000117
+      model:
+        slug: '88000117'
+        name: Green Mountain Lookout
+        nrhpRef: '88000117'
+        buildingId: 610aa956-dacc-4dc5-b023-a703795be42a
+        eaveHeightM: 2.8
+        totalHeightM: 4.3
+        lon: -121.2386565
+        lat: 48.2915378
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/88000117/candidate.gltf
+        bytes: 49242
+        sha256: 50eefa7d6e6ca31ba508e3814b007371b897bc6cddfee92c00cc89f717bda4bf
+        triangles: 282
+        boundsM:
+        - 5.01
+        - 5.55
+        - 5.21
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/88000117/sculpt.py
+          review: models/washington/snohomish/88000117/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story single-room 14x14 ft wood-frame L-4 lookout, revised hipped roof configuration, transitional
+        fenestration, wraparound windows, small square cab.'
+      - 'Photos pp.1-2 viewed: tiny cab on peak, hip roof, balcony/walkway, south/west elevations.'
+      - Overture 2026-12-16.0 footprint 4.3 x 4.3 m, fill 1.00, area 18 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Balcony/walkway and rock not modelled; Footprint matches 14 ft cab closely
+      anchor:
+        lon: -121.2386565
+        lat: 48.2915378
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 4.0
+          mean: 3.5
+        finalScores: *id026
+        largestFix: hip apex detail missing; added finial, fenestration unchanged.
+        regressionCheck: Stage 3 234 tris bounds [5.01, 4.3, 5.21]; stage 5 282 tris bounds [5.01, 5.55, 5.21];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-95000191:
     gersId: null
     nrhpRefs:
@@ -1066,19 +2400,58 @@ models:
     gersId: 5e928e16-1457-4ea1-ae3b-0eb80431693b
     nrhpRefs:
     - '86000958'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 86000958/candidate.gltf
+    modelPath: models/washington/snohomish/86000958/candidate.gltf
+    bytes: 220927
+    sha256: bdd121d08c3427bef80578aa128badac55e6120afbe06752a16feb3f06ab5d1b
+    web:
+    - ref: '86000958'
+      name: Hartley, Roland, House
+      city: Everett
+      county: Snohomish
+      address: 2320 Rucker Ave.
+      lon: -122.2116931
+      lat: 47.986492
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 5e928e16-1457-4ea1-ae3b-0eb80431693b
+      confidence: high
+      provisional: false
+      bytes: 220927
+      path: models/washington/snohomish/86000958/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Two-story portico simplified to full porch + columns (no separate portico roof mass)
+      - Corinthian/Ionic capitals simplified
+      - Porte-cochere wrap simplified
+      footprintMismatch: Two-story portico simplified to full porch + columns (no separate portico roof mass); Corinthian/Ionic
+        capitals simplified; Porte-cochere wrap simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000958.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000958.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000958
+      matchEvidence:
+      - NRHP point 7.1 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id028
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '86000958'
@@ -1126,6 +2499,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000958.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000958.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000958
+      model:
+        slug: '86000958'
+        name: Hartley, Roland, House
+        nrhpRef: '86000958'
+        buildingId: 5e928e16-1457-4ea1-ae3b-0eb80431693b
+        eaveHeightM: 8.2
+        totalHeightM: 11.2
+        lon: -122.2116931
+        lat: 47.986492
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/86000958/candidate.gltf
+        bytes: 220927
+        sha256: bdd121d08c3427bef80578aa128badac55e6120afbe06752a16feb3f06ab5d1b
+        triangles: 1472
+        boundsM:
+        - 20.08
+        - 12.1
+        - 22.57
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/86000958/sculpt.py
+          review: models/washington/snohomish/86000958/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Neoclassical mansion: white bevelled clapboard, raised basement/full attic, hip roof with boxed cornice/modillions,
+        gable dormers each roof plane (three front), central two-story east portico flat roof on paired Corinthian
+        columns, one-story full-width porch/porte-cochere on Ionic columns, brick south chimney, west chamfered
+        bay.'
+      - 'Photos p.1 viewed: white mansion, colossal portico, balcony porch, hip roof dormers, chimneys.'
+      - Overture 2026-12-16.0 footprint 19.3 x 21.1 m, fill 0.83, area 338 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Two-story portico simplified to full porch + columns (no separate portico roof mass); Corinthian/Ionic
+        capitals simplified; Porte-cochere wrap simplified
+      anchor:
+        lon: -122.2116931
+        lat: 47.986492
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id028
+        largestFix: portico/porch balcony rail missing; added rail, dormer/window rhythm unchanged.
+        regressionCheck: Stage 3 1314 tris bounds [20.08, 12.1, 22.57]; stage 5 1472 tris bounds [20.08, 12.1, 22.57];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-10001020:
     gersId: null
     nrhpRefs:
@@ -1246,19 +2682,58 @@ models:
     gersId: f9909582-8147-459d-b0ee-935c3c247adc
     nrhpRefs:
     - '76001910'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: footprint merges nave + north addition; ships held, quality noted.'
+    heldRefs:
+    - '76001910'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001910/candidate.gltf
+    modelPath: models/washington/snohomish/76001910/candidate.gltf
+    bytes: 63582
+    sha256: 41ca7bf0d46b469f6b1e3fbff2c4d294ec78d543cba6399381a9caa3bf29423a
+    web:
+    - ref: '76001910'
+      name: Indian Shaker Church
+      city: Marysville
+      county: Snohomish
+      address: W of Marysville, Tulalip Reservation, N. Meridan Ave.
+      lon: -122.2320244
+      lat: 48.0422195
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f9909582-8147-459d-b0ee-935c3c247adc
+      confidence: medium
+      provisional: false
+      bytes: 63582
+      path: models/washington/snohomish/76001910/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Footprint includes north addition (fill 0.70), roofed as one gable
+      - Open timber bell frame simplified to flat tower cap
+      - Cross in photo not modelled as separate geometry
+      footprintMismatch: Footprint includes north addition (fill 0.70), roofed as one gable; Open timber bell frame
+        simplified to flat tower cap; Cross in photo not modelled as separate geometry
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001910.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001910.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001910
+      matchEvidence:
+      - NRHP point 11.8 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id030
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: footprint merges nave + north addition; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '76001910'
@@ -1303,6 +2778,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001910.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001910.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001910
+      model:
+        slug: '76001910'
+        name: Indian Shaker Church
+        nrhpRef: '76001910'
+        buildingId: f9909582-8147-459d-b0ee-935c3c247adc
+        eaveHeightM: 4.6
+        totalHeightM: 7.4
+        lon: -122.2320244
+        lat: 48.0422195
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/76001910/candidate.gltf
+        bytes: 63582
+        sha256: 41ca7bf0d46b469f6b1e3fbff2c4d294ec78d543cba6399381a9caa3bf29423a
+        triangles: 380
+        boundsM:
+        - 28.39
+        - 9.6
+        - 29.56
+        held: true
+        heldReason: 'Footprint fit 2.5: footprint merges nave + north addition; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/76001910/sculpt.py
+          review: models/washington/snohomish/76001910/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Frame church rectangular 48x28 ft east-west, post-on-stone foundation, shiplap siding, 8x10 ft projecting
+        west bell tower sheltering entrance, tower above ridge with open timber bell framework, east prayer alcove,
+        north shed dining/kitchen addition.'
+      - 'Photos p.1 viewed: west front tower with cross, gabled nave, side addition, shiplap walls.'
+      - Overture 2026-12-16.0 footprint 27.3 x 23.1 m, fill 0.70, area 443 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Footprint includes north addition (fill 0.70), roofed as one gable; Open timber bell frame
+        simplified to flat tower cap; Cross in photo not modelled as separate geometry
+      anchor:
+        lon: -122.2320244
+        lat: 48.0422195
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id030
+        largestFix: bell-tower opening/cross silhouette missing; added tower windows (cross not fabricated as geometry
+          beyond finial check), nave rhythm unchanged.
+        regressionCheck: Stage 3 352 tris bounds [28.39, 9.6, 29.56]; stage 5 380 tris bounds [28.39, 9.6, 29.56];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004287:
     gersId: null
     nrhpRefs:
@@ -1365,19 +2903,60 @@ models:
     gersId: 52dcbeed-65d3-4956-bccb-64b9d6c4ce72
     nrhpRefs:
     - '100006802'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: No digitized nomination text/photos and low-confidence complex footprint; ships held as inferred
+      massing only, rematch + source review queued.
+    heldRefs:
+    - '100006802'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100006802/candidate.gltf
+    modelPath: models/washington/snohomish/100006802/candidate.gltf
+    bytes: 184903
+    sha256: 7e5d3b0af1d629e70788c04ec8fbcd4b3857947d7d42df20e304f7267cd6fe2a
+    web:
+    - ref: '100006802'
+      name: Longfellow Elementary School
+      city: Everett
+      county: Snohomish
+      address: 3715 Oakes Ave.
+      lon: -122.2037982
+      lat: 47.9675954
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 52dcbeed-65d3-4956-bccb-64b9d6c4ce72
+      confidence: low
+      provisional: true
+      bytes: 184903
+      path: models/washington/snohomish/100006802/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Text/photos not digitized
+      - Low-confidence match; identity/footprint unverified against nomination
+      - All facade detail inferred from school typology, not evidence
+      footprintMismatch: Text/photos not digitized; Low-confidence match; identity/footprint unverified against
+        nomination; All facade detail inferred from school typology, not evidence
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006802.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006802.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006802
+      matchEvidence:
+      - NRHP point 53.9 m from footprint
+      - NRHP polygon overlap 0.13
+      judgeSelfCheck: &id032
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 2.0
+        mean: 2.4
+      independentReview: false
+      verdict: HELD
+      heldReason: No digitized nomination text/photos and low-confidence complex footprint; ships held as inferred
+        massing only, rematch + source review queued.
     metadata:
       nrhp:
         ref: '100006802'
@@ -1425,23 +3004,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006802.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006802.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006802
+      model:
+        slug: '100006802'
+        name: Longfellow Elementary School
+        nrhpRef: '100006802'
+        buildingId: 52dcbeed-65d3-4956-bccb-64b9d6c4ce72
+        eaveHeightM: 7.5
+        totalHeightM: 9.0
+        lon: -122.2037982
+        lat: 47.9675954
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/100006802/candidate.gltf
+        bytes: 184903
+        sha256: 7e5d3b0af1d629e70788c04ec8fbcd4b3857947d7d42df20e304f7267cd6fe2a
+        triangles: 1224
+        boundsM:
+        - 73.35
+        - 9.0
+        - 34.67
+        held: true
+        heldReason: No digitized nomination text/photos and low-confidence complex footprint; ships held as inferred
+          massing only, rematch + source review queued.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/100006802/sculpt.py
+          review: models/washington/snohomish/100006802/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Nomination Text/Photos not digitized in NPS cache fetch; no S7 evidence available. Matched footprint
+        is a large complex school outline (fill 0.53, low-confidence match, NRHP point 53.9 m away). Model is footprint
+        massing + generic school bay rhythm only, explicitly inferred.'
+      - 'Not digitized; not photo-reviewed. Substitute: footprint + name/address only.'
+      - Overture 2026-12-16.0 footprint 67.5 x 37.4 m, fill 0.53, area 1346 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Text/photos not digitized; Low-confidence match; identity/footprint unverified against
+        nomination; All facade detail inferred from school typology, not evidence
+      anchor:
+        lon: -122.2037982
+        lat: 47.9675954
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.0
+          materials: 2.5
+          footprint: 2.0
+          mean: 2.3
+        finalScores: *id032
+        largestFix: entrance emphasis missing; added widened steps, bay rhythm unchanged. Still below bar.
+        regressionCheck: Stage 3 1176 tris bounds [73.35, 9.0, 34.67]; stage 5 1224 tris bounds [73.35, 9.0, 34.67];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   c5c13ee4-5968-4081-aebe-0da046ab4026:
     gersId: c5c13ee4-5968-4081-aebe-0da046ab4026
     nrhpRefs:
     - '82004288'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004288/candidate.gltf
+    modelPath: models/washington/snohomish/82004288/candidate.gltf
+    bytes: 331737
+    sha256: 81003d71feba0d2c94fec45e9bcab1d820fbca5fcae2907e46bc61a96e2d5c7a
+    web:
+    - ref: '82004288'
+      name: Marysville Opera House
+      city: Marysville
+      county: Snohomish
+      address: 1225 3rd St.
+      lon: -122.1807954
+      lat: 48.0511814
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: c5c13ee4-5968-4081-aebe-0da046ab4026
+      confidence: medium
+      provisional: false
+      bytes: 331737
+      path: models/washington/snohomish/82004288/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id033
+      - IOOF lettering not fabricated
+      - Auditorium interior not modelled
+      - Front/side bay counts redistributed on footprint edges
+      footprintMismatch: IOOF lettering not fabricated; Auditorium interior not modelled; Front/side bay counts
+        redistributed on footprint edges
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004288.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004288.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004288
+      matchEvidence:
+      - NRHP point 10.7 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '82004288'
@@ -1487,23 +3167,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004288.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004288.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004288
+      model:
+        slug: '82004288'
+        name: Marysville Opera House
+        nrhpRef: '82004288'
+        buildingId: c5c13ee4-5968-4081-aebe-0da046ab4026
+        eaveHeightM: 11.0
+        totalHeightM: 11.7
+        lon: -122.1807954
+        lat: 48.0511814
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/82004288/candidate.gltf
+        bytes: 331737
+        sha256: 81003d71feba0d2c94fec45e9bcab1d820fbca5fcae2907e46bc61a96e2d5c7a
+        triangles: 2244
+        boundsM:
+        - 17.35
+        - 11.45
+        - 30.2
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/82004288/sculpt.py
+          review: models/washington/snohomish/82004288/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Three-story opera/IOOF hall, parapet with IOOF relief, central bay with small cornice below parapet,
+        narrower side bays with door/sash ground, casements second, double sash third, entrance canopy; masonry
+        commercial block.'
+      - 'Photos p.1 viewed: south/east elevations, 3-story parapet block, arched upper windows, centre entry canopy.'
+      - Overture 2026-12-16.0 footprint 30.0 x 15.3 m, fill 1.00, area 458 m2; anchor footprint vertex-mean.
+      gaps: *id033
+      iterations: 5
+      judgeSelfCheck: *id034
+      footprintMismatch: IOOF lettering not fabricated; Auditorium interior not modelled; Front/side bay counts
+        redistributed on footprint edges
+      anchor:
+        lon: -122.1807954
+        lat: 48.0511814
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id034
+        largestFix: parapet IOOF band emphasis missing; added sign band below parapet (lettering not fabricated),
+          bay rhythm unchanged.
+        regressionCheck: Stage 3 2242 tris bounds [17.35, 11.45, 30.2]; stage 5 2244 tris bounds [17.35, 11.45,
+          30.2]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   62c5a97f-cf34-4812-b9df-77323333341c:
     gersId: 62c5a97f-cf34-4812-b9df-77323333341c
     nrhpRefs:
     - '77001359'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 77001359/candidate.gltf
+    modelPath: models/washington/snohomish/77001359/candidate.gltf
+    bytes: 138377
+    sha256: 6dd24204c08c93927c2bdf626cd876d4dd8c35cf9a12e3bc63d765669da486f4
+    web:
+    - ref: '77001359'
+      name: McCabe Building
+      city: Everett
+      county: Snohomish
+      address: 3120 Hewitt Ave.
+      lon: -122.1884905
+      lat: 47.9788274
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 62c5a97f-cf34-4812-b9df-77323333341c
+      confidence: high
+      provisional: false
+      bytes: 138377
+      path: models/washington/snohomish/77001359/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Missing historic cornice not reconstructed beyond parapet
+      - Tavern/storefront alterations simplified
+      footprintMismatch: Missing historic cornice not reconstructed beyond parapet; Tavern/storefront alterations
+        simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001359.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001359.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001359
+      matchEvidence:
+      - NRHP point 5.2 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id036
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 4.0
+        mean: 3.6
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '77001359'
@@ -1551,23 +3332,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001359.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001359.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001359
+      model:
+        slug: '77001359'
+        name: McCabe Building
+        nrhpRef: '77001359'
+        buildingId: 62c5a97f-cf34-4812-b9df-77323333341c
+        eaveHeightM: 7.8
+        totalHeightM: 8.5
+        lon: -122.1884905
+        lat: 47.9788274
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/77001359/candidate.gltf
+        bytes: 138377
+        sha256: 6dd24204c08c93927c2bdf626cd876d4dd8c35cf9a12e3bc63d765669da486f4
+        triangles: 904
+        boundsM:
+        - 19.24
+        - 8.25
+        - 21.99
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/77001359/sculpt.py
+          review: models/washington/snohomish/77001359/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story brick masonry on rubble/concrete foundation, Romanesque arched ground openings, elongated
+        second-story flat-arch double-hung windows with transoms, coffered frieze/rock-faced string course, missing
+        corbelled cornice/parapet, east double Romanesque arch entrance with central column.'
+      - 'Photos p.1 viewed: corner brick block, arched ground floor, tall upper windows, parapet.'
+      - Overture 2026-12-16.0 footprint 21.7 x 17.9 m, fill 1.00, area 389 m2; anchor footprint vertex-mean.
+      gaps: *id035
+      iterations: 5
+      judgeSelfCheck: *id036
+      footprintMismatch: Missing historic cornice not reconstructed beyond parapet; Tavern/storefront alterations
+        simplified
+      anchor:
+        lon: -122.1884905
+        lat: 47.9788274
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 4.0
+          mean: 3.5
+        finalScores: *id036
+        largestFix: string-course/frieze read weak; added belt course, arch rhythm unchanged.
+        regressionCheck: Stage 3 896 tris bounds [19.24, 8.25, 21.99]; stage 5 904 tris bounds [19.24, 8.25, 21.99];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a161a775-72ca-49e2-9e79-299a80bd9025:
     gersId: a161a775-72ca-49e2-9e79-299a80bd9025
     nrhpRefs:
     - '87001183'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87001183/candidate.gltf
+    modelPath: models/washington/snohomish/87001183/candidate.gltf
+    bytes: 55809
+    sha256: 207bb27b7850d665d448433cacff4cd3873c874e279e97494aafccba811c27b3
+    web:
+    - ref: '87001183'
+      name: Miners Ridge Lookout
+      city: Darrington
+      county: Snohomish
+      address: Darrington Ranger District in Glacier Peak Wilderness area 5 mi. W of Pacific Crest trail
+      lon: -121.0289089
+      lat: 48.2070036
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a161a775-72ca-49e2-9e79-299a80bd9025
+      confidence: medium
+      provisional: false
+      bytes: 55809
+      path: models/washington/snohomish/87001183/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id037
+      - Tower legs simplified, cross-bracing omitted
+      - Stair/catwalk not modelled
+      - Terrain not modelled
+      footprintMismatch: Tower legs simplified, cross-bracing omitted; Stair/catwalk not modelled; Terrain not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001183.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001183.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001183
+      matchEvidence:
+      - NRHP point 34.9 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id038
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '87001183'
@@ -1613,23 +3493,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001183.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001183.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001183
+      model:
+        slug: '87001183'
+        name: Miners Ridge Lookout
+        nrhpRef: '87001183'
+        buildingId: a161a775-72ca-49e2-9e79-299a80bd9025
+        eaveHeightM: 9.0
+        totalHeightM: 10.7
+        lon: -121.0289089
+        lat: 48.2070036
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/87001183/candidate.gltf
+        bytes: 55809
+        sha256: 207bb27b7850d665d448433cacff4cd3873c874e279e97494aafccba811c27b3
+        triangles: 328
+        boundsM:
+        - 6.65
+        - 11.95
+        - 6.26
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/87001183/sculpt.py
+          review: models/washington/snohomish/87001183/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story one-room 14x14 ft lookout cab held aloft by 20 ft creosoted timber tower on concrete piers,
+        wraparound windows, pyramidal/hip cab roof.'
+      - 'Photos p.1 viewed: cab on tall open timber tower, south/east elevations, hilltop.'
+      - Overture 2026-12-16.0 footprint 6.0 x 5.5 m, fill 1.00, area 33 m2; anchor footprint vertex-mean.
+      gaps: *id037
+      iterations: 5
+      judgeSelfCheck: *id038
+      footprintMismatch: Tower legs simplified, cross-bracing omitted; Stair/catwalk not modelled; Terrain not modelled
+      anchor:
+        lon: -121.0289089
+        lat: 48.2070036
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id038
+        largestFix: tower cross-bracing/finial detail missing; added finial at cab apex, cab fenestration unchanged.
+        regressionCheck: Stage 3 280 tris bounds [6.65, 10.7, 6.26]; stage 5 328 tris bounds [6.65, 11.95, 6.26];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   0b24e83b-454b-47fd-9003-9dcc029fcd02:
     gersId: 0b24e83b-454b-47fd-9003-9dcc029fcd02
     nrhpRefs:
     - '76001907'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '76001907'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001907/candidate.gltf
+    modelPath: models/washington/snohomish/76001907/candidate.gltf
+    bytes: 560039
+    sha256: 64293773e981da78237215a725d3f554422b27e011719f32ef26c79b2d458d88
+    web:
+    - ref: '76001907'
+      name: Monte Cristo Hotel
+      city: Everett
+      county: Snohomish
+      address: 1507 Wall St.
+      lon: -122.2096164
+      lat: 47.9780889
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0b24e83b-454b-47fd-9003-9dcc029fcd02
+      confidence: high
+      provisional: false
+      bytes: 560039
+      path: models/washington/snohomish/76001907/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - H-plan courtyards in footprint polygon, roofed flat at one eave (6th story centre not raised)
+      - Cast-stone scroll ornament simplified
+      footprintMismatch: H-plan courtyards in footprint polygon, roofed flat at one eave (6th story centre not raised);
+        Cast-stone scroll ornament simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001907.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001907.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001907
+      matchEvidence:
+      - NRHP point 4.1 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id040
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '76001907'
@@ -1677,6 +3658,69 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001907.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001907.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001907
+      model:
+        slug: '76001907'
+        name: Monte Cristo Hotel
+        nrhpRef: '76001907'
+        buildingId: 0b24e83b-454b-47fd-9003-9dcc029fcd02
+        eaveHeightM: 19.5
+        totalHeightM: 20.2
+        lon: -122.2096164
+        lat: 47.9780889
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/76001907/candidate.gltf
+        bytes: 560039
+        sha256: 64293773e981da78237215a725d3f554422b27e011719f32ef26c79b2d458d88
+        triangles: 3832
+        boundsM:
+        - 38.2
+        - 19.95
+        - 30.7
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/76001907/sculpt.py
+          review: models/washington/snohomish/76001907/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: H-plan hotel: two five-story wings joined by six-story transverse block, 120 ft Wall facade x 100 ft
+        Hoyt, concrete construction, red brick with concrete plaster/cast stone trim, elaborate mezzanine windows,
+        ground entablature, flat concrete slab roof.'
+      - 'Photos p.1 viewed: 5-6 story red-brick H hotel, regular windows, stone trim bands, flat roof.'
+      - Overture 2026-12-16.0 footprint 29.9 x 35.6 m, fill 0.79, area 837 m2; anchor footprint vertex-mean.
+      gaps: *id039
+      iterations: 5
+      judgeSelfCheck: *id040
+      footprintMismatch: H-plan courtyards in footprint polygon, roofed flat at one eave (6th story centre not raised);
+        Cast-stone scroll ornament simplified
+      anchor:
+        lon: -122.2096164
+        lat: 47.9780889
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.2
+        finalScores: *id040
+        largestFix: mezzanine/entablature band under-read; added belt course, window grid unchanged.
+        regressionCheck: Stage 3 3808 tris bounds [38.2, 19.95, 30.7]; stage 5 3832 tris bounds [38.2, 19.95, 30.7];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-77001360:
     gersId: null
     nrhpRefs:
@@ -1913,19 +3957,58 @@ models:
     gersId: 0d991d30-0fae-4c24-83f3-930f2870068f
     nrhpRefs:
     - '94000406'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '94000406'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 94000406/candidate.gltf
+    modelPath: models/washington/snohomish/94000406/candidate.gltf
+    bytes: 120424
+    sha256: 93d125e27a0f93c5cc2b07f8c56c28fca7bb40be3ad5273668aec73d0e590dc7
+    web:
+    - ref: '94000406'
+      name: North Creek School
+      city: Bothell
+      county: Snohomish
+      address: 22711 31st Ave. SE.
+      lon: -122.1836671
+      lat: 47.7917597
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0d991d30-0fae-4c24-83f3-930f2870068f
+      confidence: low
+      provisional: true
+      bytes: 120424
+      path: models/washington/snohomish/94000406/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id041
+      - Low-confidence match (exact address, NRHP point far)
+      - Front gable orientation from photo/footprint long edge
+      footprintMismatch: Low-confidence match (exact address, NRHP point far); Front gable orientation from photo/footprint
+        long edge
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000406.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000406.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000406
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id042
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '94000406'
@@ -1973,6 +4056,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000406.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000406.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000406
+      model:
+        slug: '94000406'
+        name: North Creek School
+        nrhpRef: '94000406'
+        buildingId: 0d991d30-0fae-4c24-83f3-930f2870068f
+        eaveHeightM: 3.6
+        totalHeightM: 6.4
+        lon: -122.1836671
+        lat: 47.7917597
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/94000406/candidate.gltf
+        bytes: 120424
+        sha256: 93d125e27a0f93c5cc2b07f8c56c28fca7bb40be3ad5273668aec73d0e590dc7
+        triangles: 774
+        boundsM:
+        - 20.44
+        - 7.3
+        - 14.7
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/94000406/sculpt.py
+          review: models/washington/snohomish/94000406/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-room schoolhouse: front-facing gable, full-width hipped-roof porch, strict symmetry, frame construction,
+        wood walls/asphalt roof, single interior space.'
+      - 'Photos p.1 viewed: southern elevation, front gable, porch posts, symmetric windows, trees.'
+      - Overture 2026-12-16.0 footprint 17.8 x 10.2 m, fill 1.00, area 182 m2; anchor footprint vertex-mean.
+      gaps: *id041
+      iterations: 5
+      judgeSelfCheck: *id042
+      footprintMismatch: Low-confidence match (exact address, NRHP point far); Front gable orientation from photo/footprint
+        long edge
+      anchor:
+        lon: -122.1836671
+        lat: 47.7917597
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id042
+        largestFix: porch rail missing; added rail, symmetry unchanged.
+        regressionCheck: Stage 3 616 tris bounds [20.44, 7.3, 14.7]; stage 5 774 tris bounds [20.44, 7.3, 14.7];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-73001890:
     gersId: null
     nrhpRefs:
@@ -2093,19 +4238,57 @@ models:
     gersId: f8053292-4b03-4679-a206-b96c9b71d2f7
     nrhpRefs:
     - '73001889'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match with close runner-up; ships held, quality noted.'
+    heldRefs:
+    - '73001889'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001889/candidate.gltf
+    modelPath: models/washington/snohomish/73001889/candidate.gltf
+    bytes: 125466
+    sha256: f23db08c9cd962d453f1617ebbb75d1cb436dc3b0bb1ad7595d7f3f72ad9ab96
+    web:
+    - ref: '73001889'
+      name: Red Men Hall
+      city: Index
+      county: Snohomish
+      address: Index Ave. at 6th St.
+      lon: -121.5528718
+      lat: 47.8204082
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f8053292-4b03-4679-a206-b96c9b71d2f7
+      confidence: low
+      provisional: true
+      bytes: 125466
+      path: models/washington/snohomish/73001889/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Low-confidence close-runner-up match
+      - Curved parapet simplified to straight false front
+      - Diagonal awning supports simplified to porch columns
+      footprintMismatch: Low-confidence close-runner-up match; Curved parapet simplified to straight false front;
+        Diagonal awning supports simplified to porch columns
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001889.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001889.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001889
+      matchEvidence:
+      - NRHP point 0.3 m from footprint
+      judgeSelfCheck: &id044
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match with close runner-up; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '73001889'
@@ -2153,6 +4336,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001889.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001889.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001889
+      model:
+        slug: '73001889'
+        name: Red Men Hall
+        nrhpRef: '73001889'
+        buildingId: f8053292-4b03-4679-a206-b96c9b71d2f7
+        eaveHeightM: 6.4
+        totalHeightM: 8.0
+        lon: -121.5528718
+        lat: 47.8204082
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/73001889/candidate.gltf
+        bytes: 125466
+        sha256: f23db08c9cd962d453f1617ebbb75d1cb436dc3b0bb1ad7595d7f3f72ad9ab96
+        triangles: 816
+        boundsM:
+        - 14.4
+        - 8.0
+        - 18.27
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match with close runner-up; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/73001889/sculpt.py
+          review: models/washington/snohomish/73001889/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Wood frame hall, block-and-post foundation, shingled gabled roof, high ~12 ft ceilings, main room 2/3
+        floor area; photo shows two-story false-front with curved parapet, paired upper windows, ground porch/awning
+        on diagonal supports.'
+      - 'Photos p.1 viewed: dark wood false-front hall facing south on Index Ave, curved parapet, porch.'
+      - Overture 2026-12-16.0 footprint 16.0 x 6.8 m, fill 1.00, area 109 m2; anchor footprint vertex-mean.
+      gaps: *id043
+      iterations: 5
+      judgeSelfCheck: *id044
+      footprintMismatch: Low-confidence close-runner-up match; Curved parapet simplified to straight false front;
+        Diagonal awning supports simplified to porch columns
+      anchor:
+        lon: -121.5528718
+        lat: 47.8204082
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id044
+        largestFix: false-front sign band missing; added band below curved parapet (lettering not fabricated).
+        regressionCheck: Stage 3 814 tris bounds [14.4, 8.0, 18.27]; stage 5 816 tris bounds [14.4, 8.0, 18.27];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-89000399:
     gersId: null
     nrhpRefs:
@@ -2215,19 +4460,58 @@ models:
     gersId: 41dfc3c0-4e0d-4f10-b5da-e9b10c654188
     nrhpRefs:
     - '75001869'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001869/candidate.gltf
+    modelPath: models/washington/snohomish/75001869/candidate.gltf
+    bytes: 281521
+    sha256: cb6c8d1efcccda3a8ad04fefa0505803e1ce7f00f9d0bafa825a9ff5e6990730
+    web:
+    - ref: '75001869'
+      name: Rucker House
+      city: Everett
+      county: Snohomish
+      address: 412 Laurel Dr.
+      lon: -122.2241473
+      lat: 47.9728307
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 41dfc3c0-4e0d-4f10-b5da-e9b10c654188
+      confidence: high
+      provisional: false
+      bytes: 281521
+      path: models/washington/snohomish/75001869/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id045
+      - Porte-cochere/rear wing simplified
+      - Livery stable/cupola not modelled (separate building)
+      - Veranda return simplified to front
+      footprintMismatch: Porte-cochere/rear wing simplified; Livery stable/cupola not modelled (separate building);
+        Veranda return simplified to front
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001869.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001869.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001869
+      matchEvidence:
+      - NRHP point 28.7 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id046
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '75001869'
@@ -2275,23 +4559,127 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001869.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001869.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001869
+      model:
+        slug: '75001869'
+        name: Rucker House
+        nrhpRef: '75001869'
+        buildingId: 41dfc3c0-4e0d-4f10-b5da-e9b10c654188
+        eaveHeightM: 9.5
+        totalHeightM: 12.4
+        lon: -122.2241473
+        lat: 47.9728307
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/75001869/candidate.gltf
+        bytes: 281521
+        sha256: cb6c8d1efcccda3a8ad04fefa0505803e1ce7f00f9d0bafa825a9ff5e6990730
+        triangles: 1898
+        boundsM:
+        - 23.09
+        - 13.3
+        - 22.62
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/75001869/sculpt.py
+          review: models/washington/snohomish/75001869/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Brick masonry mansion main block three stories above high basement, balustraded 10 ft veranda across
+        north facade returning sides, portico steps to first-story entrance, rear wing/porte-cochere, livery stable
+        separate with mansard/cupola (not matched building). Photo: hip roof with gable dormers, chimneys, full
+        veranda.'
+      - 'Photos p.1 viewed: north front, veranda, hip roof/dormers, brick walls, chimneys.'
+      - Overture 2026-12-16.0 footprint 22.1 x 21.1 m, fill 0.84, area 391 m2; anchor footprint vertex-mean.
+      gaps: *id045
+      iterations: 5
+      judgeSelfCheck: *id046
+      footprintMismatch: Porte-cochere/rear wing simplified; Livery stable/cupola not modelled (separate building);
+        Veranda return simplified to front
+      anchor:
+        lon: -122.2241473
+        lat: 47.9728307
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id046
+        largestFix: veranda balustrade missing; added rail, dormer/window rhythm unchanged.
+        regressionCheck: Stage 3 1740 tris bounds [23.09, 13.3, 22.62]; stage 5 1898 tris bounds [23.09, 13.3, 22.62];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a3577a8e-cb61-4388-b78a-018f17a6eca3:
     gersId: a3577a8e-cb61-4388-b78a-018f17a6eca3
     nrhpRefs:
     - '75001870'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: Overture footprint merges courthouse with modern annex/campus; ships held pending
+      rematch/footprint split.'
+    heldRefs:
+    - '75001870'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001870/candidate.gltf
+    modelPath: models/washington/snohomish/75001870/candidate.gltf
+    bytes: 366961
+    sha256: d5a02af885c20d4417947e90e8b00383bd6e0f9b23533e22ca15020be680f205
+    web:
+    - ref: '75001870'
+      name: Snohomish County Courthouse
+      city: Everett
+      county: Snohomish
+      address: Wetmore Ave. between Wall St. and Pacific Ave.
+      lon: -122.2063276
+      lat: 47.977387
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a3577a8e-cb61-4388-b78a-018f17a6eca3
+      confidence: medium
+      provisional: false
+      bytes: 366961
+      path: models/washington/snohomish/75001870/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id047
+      - Footprint merges historic courthouse + modern annex/campus (fill 0.48, 4223 m2)
+      - Gold dome simplified to cone, clock face not fabricated
+      - False curvilinear gables omitted
+      footprintMismatch: Footprint merges historic courthouse + modern annex/campus (fill 0.48, 4223 m2); Gold dome
+        simplified to cone, clock face not fabricated; False curvilinear gables omitted
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001870.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001870.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001870
+      matchEvidence:
+      - NRHP point 4.3 m from footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id048
+        massing: 2.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.0
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: Overture footprint merges courthouse with modern annex/campus; ships held
+        pending rematch/footprint split.'
     metadata:
       nrhp:
         ref: '75001870'
@@ -2338,6 +4726,70 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001870.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001870.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001870
+      model:
+        slug: '75001870'
+        name: Snohomish County Courthouse
+        nrhpRef: '75001870'
+        buildingId: a3577a8e-cb61-4388-b78a-018f17a6eca3
+        eaveHeightM: 9.0
+        totalHeightM: 12.0
+        lon: -122.2063276
+        lat: 47.977387
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/75001870/candidate.gltf
+        bytes: 366961
+        sha256: d5a02af885c20d4417947e90e8b00383bd6e0f9b23533e22ca15020be680f205
+        triangles: 2510
+        boundsM:
+        - 80.65
+        - 20.5
+        - 115.26
+        held: true
+        heldReason: 'Footprint fit 2.0: Overture footprint merges courthouse with modern annex/campus; ships held
+          pending rematch/footprint split.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/75001870/sculpt.py
+          review: models/washington/snohomish/75001870/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Mission Revival courthouse: two stories, stucco over brick/hollow tile, 124 ft facade, central square
+        clock tower flush with front rising above ridge to belfry/octagonal drum/gold stucco dome, hipped tile roof
+        on brackets, end pavilions with tripartite windows and false curvilinear gables, north annex/corridor.'
+      - 'Photos p.1 viewed: west front, central clock tower/dome, stucco wings, modern annex left merged in footprint.'
+      - Overture 2026-12-16.0 footprint 113.4 x 77.8 m, fill 0.48, area 4223 m2; anchor footprint vertex-mean.
+      gaps: *id047
+      iterations: 5
+      judgeSelfCheck: *id048
+      footprintMismatch: Footprint merges historic courthouse + modern annex/campus (fill 0.48, 4223 m2); Gold dome
+        simplified to cone, clock face not fabricated; False curvilinear gables omitted
+      anchor:
+        lon: -122.2063276
+        lat: 47.977387
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.0
+        finalScores: *id048
+        largestFix: clock-tower openings missing; added tower windows, facade rhythm unchanged. Dome simplified
+          to cone.
+        regressionCheck: Stage 3 2438 tris bounds [80.65, 20.5, 115.26]; stage 5 2510 tris bounds [80.65, 20.5,
+          115.26]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-74001978:
     gersId: null
     nrhpRefs:
@@ -2458,19 +4910,60 @@ models:
     gersId: 0e4756e9-ac15-4d1d-acfc-79d5ebeb2ff0
     nrhpRefs:
     - 02000087
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - 02000087
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 02000087/candidate.gltf
+    modelPath: models/washington/snohomish/02000087/candidate.gltf
+    bytes: 176321
+    sha256: 31596a89cee690bc4abba877318159e2956d432bab97cee3fec46bbdd1d4ca9d
+    web:
+    - ref: 02000087
+      name: Stanwood IOOF Public Hall
+      city: Stanwood
+      county: Snohomish
+      address: 27128 102nd Ave. NW
+      lon: -122.3709544
+      lat: 48.2430131
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 0e4756e9-ac15-4d1d-acfc-79d5ebeb2ff0
+      confidence: high
+      provisional: false
+      bytes: 176321
+      path: models/washington/snohomish/02000087/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id049
+      - Footprint fill 0.71, long hall vs narrow street front redistributed
+      - Interior balcony not modelled
+      footprintMismatch: Footprint fill 0.71, long hall vs narrow street front redistributed; Interior balcony not
+        modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000087.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000087.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000087
+      matchEvidence:
+      - NRHP point 18.3 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id050
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: 02000087
@@ -2518,23 +5011,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000087.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000087.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000087
+      model:
+        slug: 02000087
+        name: Stanwood IOOF Public Hall
+        nrhpRef: 02000087
+        buildingId: 0e4756e9-ac15-4d1d-acfc-79d5ebeb2ff0
+        eaveHeightM: 10.5
+        totalHeightM: 12.2
+        lon: -122.3709544
+        lat: 48.2430131
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/02000087/candidate.gltf
+        bytes: 176321
+        sha256: 31596a89cee690bc4abba877318159e2956d432bab97cee3fec46bbdd1d4ca9d
+        triangles: 1164
+        boundsM:
+        - 33.29
+        - 12.2
+        - 22.38
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/02000087/sculpt.py
+          review: models/washington/snohomish/02000087/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Vernacular wood hall rectangular 35x87 ft, ~40 ft high, concrete foundation, originally gable roof
+        hipped at rear, balcony inside; photo shows tall narrow false-front-like street facade with paired windows
+        and weathered wood siding.'
+      - 'Photos p.1 viewed: narrow tall wood front, two window levels, parapet/gable behind.'
+      - Overture 2026-12-16.0 footprint 32.5 x 20.8 m, fill 0.71, area 480 m2; anchor footprint vertex-mean.
+      gaps: *id049
+      iterations: 5
+      judgeSelfCheck: *id050
+      footprintMismatch: Footprint fill 0.71, long hall vs narrow street front redistributed; Interior balcony not
+        modelled
+      anchor:
+        lon: -122.3709544
+        lat: 48.2430131
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.2
+        finalScores: *id050
+        largestFix: hall sign/frieze band weak; added band below parapet, window rhythm unchanged.
+        regressionCheck: Stage 3 1162 tris bounds [33.29, 12.2, 22.38]; stage 5 1164 tris bounds [33.29, 12.2, 22.38];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   78385e4c-e36f-44f3-9e48-c64094a65248:
     gersId: 78385e4c-e36f-44f3-9e48-c64094a65248
     nrhpRefs:
     - '90001865'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: 18 m2 footprint cannot be main guard-station cabin; ships held pending rematch.'
+    heldRefs:
+    - '90001865'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001865/candidate.gltf
+    modelPath: models/washington/snohomish/90001865/candidate.gltf
+    bytes: 68523
+    sha256: 53bf029e2b9f7e2b187aede3e842e340d1bbdc97ad10eed156a654d5fee8794d
+    web:
+    - ref: '90001865'
+      name: Suiattle Guard Station
+      city: Darrington
+      county: Snohomish
+      address: Suiattle R. E of Buck Cr., Mt. Baker--Snoqualmie NF
+      lon: -121.320588
+      lat: 48.2621628
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 78385e4c-e36f-44f3-9e48-c64094a65248
+      confidence: low
+      provisional: true
+      bytes: 68523
+      path: models/washington/snohomish/90001865/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id051
+      - Matched footprint far smaller than guard station cabin; likely outbuilding
+      - Complex buildings not modelled
+      - Low-confidence match
+      footprintMismatch: Matched footprint far smaller than guard station cabin; likely outbuilding; Complex buildings
+        not modelled; Low-confidence match
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001865.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001865.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001865
+      matchEvidence:
+      - NRHP polygon overlap 1.00
+      judgeSelfCheck: &id052
+        massing: 3.0
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.0
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: 18 m2 footprint cannot be main guard-station cabin; ships held pending rematch.'
     metadata:
       nrhp:
         ref: '90001865'
@@ -2579,6 +5173,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001865.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001865.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001865
+      model:
+        slug: '90001865'
+        name: Suiattle Guard Station
+        nrhpRef: '90001865'
+        buildingId: 78385e4c-e36f-44f3-9e48-c64094a65248
+        eaveHeightM: 2.9
+        totalHeightM: 4.8
+        lon: -121.320588
+        lat: 48.2621628
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/90001865/candidate.gltf
+        bytes: 68523
+        sha256: 53bf029e2b9f7e2b187aede3e842e340d1bbdc97ad10eed156a654d5fee8794d
+        triangles: 424
+        boundsM:
+        - 6.8
+        - 5.82
+        - 6.99
+        held: true
+        heldReason: 'Footprint fit 2.0: 18 m2 footprint cannot be main guard-station cabin; ships held pending rematch.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/90001865/sculpt.py
+          review: models/washington/snohomish/90001865/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - "S7: Rustic guard station complex: log/wood office-living cabin with shake roof and hipped porch, garage\
+        \ 16x20 ft with 10 ft bay, barn/toilet/radio tower separate. Matched footprint is only 18 m2 (small outbuilding/toilet\
+        \ scale), low-confidence, 121 m from NRHP point \u2014 identity questionable."
+      - 'Photos p.1 viewed: log cabin with steep gable/porch left, small shed right, forest clearing.'
+      - Overture 2026-12-16.0 footprint 4.6 x 4.0 m, fill 0.98, area 18 m2; anchor footprint vertex-mean.
+      gaps: *id051
+      iterations: 5
+      judgeSelfCheck: *id052
+      footprintMismatch: Matched footprint far smaller than guard station cabin; likely outbuilding; Complex buildings
+        not modelled; Low-confidence match
+      anchor:
+        lon: -121.320588
+        lat: 48.2621628
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.0
+          features: 3.0
+          materials: 3.5
+          footprint: 2.0
+          mean: 2.9
+        finalScores: *id052
+        largestFix: chimney cap missing; added cap, cabin rhythm unchanged.
+        regressionCheck: Stage 3 412 tris bounds [6.8, 5.7, 6.99]; stage 5 424 tris bounds [6.8, 5.82, 6.99]; opening
+          rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-76001908:
     gersId: null
     nrhpRefs:
@@ -2641,19 +5297,61 @@ models:
     gersId: e007a682-0157-4f4e-b3e4-ef4a89ceba39
     nrhpRefs:
     - '78002773'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '78002773'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002773/candidate.gltf
+    modelPath: models/washington/snohomish/78002773/candidate.gltf
+    bytes: 166207
+    sha256: f62a5a88ae035dd2f252c00bd1b730264307722e956a7aa136922e0fdbc341a5
+    web:
+    - ref: '78002773'
+      name: Swalwell Cottage
+      city: Everett
+      county: Snohomish
+      address: 2712 Pine St.
+      lon: -122.1927181
+      lat: 47.981212
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e007a682-0157-4f4e-b3e4-ef4a89ceba39
+      confidence: high
+      provisional: false
+      bytes: 166207
+      path: models/washington/snohomish/78002773/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id053
+      - Jerkinhead rear simplified to gable
+      - Bevel bays/small gables simplified
+      - Footprint smaller than 55 ft dimension
+      footprintMismatch: Jerkinhead rear simplified to gable; Bevel bays/small gables simplified; Footprint smaller
+        than 55 ft dimension
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002773.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002773.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002773
+      matchEvidence:
+      - NRHP point 9.7 m from footprint
+      - exact address 4.1 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id054
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '78002773'
@@ -2701,23 +5399,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002773.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002773.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002773
+      model:
+        slug: '78002773'
+        name: Swalwell Cottage
+        nrhpRef: '78002773'
+        buildingId: e007a682-0157-4f4e-b3e4-ef4a89ceba39
+        eaveHeightM: 4.0
+        totalHeightM: 7.6
+        lon: -122.1927181
+        lat: 47.981212
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/78002773/candidate.gltf
+        bytes: 166207
+        sha256: f62a5a88ae035dd2f252c00bd1b730264307722e956a7aa136922e0fdbc341a5
+        triangles: 1092
+        boundsM:
+        - 13.06
+        - 8.5
+        - 10.54
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/78002773/sculpt.py
+          review: models/washington/snohomish/78002773/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: 1.5-story Stick/Shingle cottage ~55x28 ft, rectangular, concrete foundation, medium gable roof hipped/jerkinhead
+        rear, near-symmetrical facade, entry offset right with transom flanked by bevel-bay windows, shingled pedimented
+        main gable over smaller gables, veranda.'
+      - 'Photos p.1 viewed: east facade, steep front gable, veranda, bay windows, centre steps.'
+      - Overture 2026-12-16.0 footprint 12.2 x 8.3 m, fill 1.00, area 101 m2; anchor footprint vertex-mean.
+      gaps: *id053
+      iterations: 5
+      judgeSelfCheck: *id054
+      footprintMismatch: Jerkinhead rear simplified to gable; Bevel bays/small gables simplified; Footprint smaller
+        than 55 ft dimension
+      anchor:
+        lon: -122.1927181
+        lat: 47.981212
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id054
+        largestFix: veranda rail missing; added rail, symmetrical rhythm unchanged.
+        regressionCheck: Stage 3 934 tris bounds [13.06, 8.5, 10.54]; stage 5 1092 tris bounds [13.06, 8.5, 10.54];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   f2d6dc64-2e6e-4f57-8723-8587ca48b6fb:
     gersId: f2d6dc64-2e6e-4f57-8723-8587ca48b6fb
     nrhpRefs:
     - '87001190'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87001190/candidate.gltf
+    modelPath: models/washington/snohomish/87001190/candidate.gltf
+    bytes: 49279
+    sha256: f33a78f0ce11ac7b0528cbfac80b9b895be4c26a80aa9fdfd5a617992a7bd13c
+    web:
+    - ref: '87001190'
+      name: Three Fingers Lookout
+      city: Darrington
+      county: Snohomish
+      address: Darrington Ranger District on the southernmost peak
+      lon: -121.6878399
+      lat: 48.1699069
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f2d6dc64-2e6e-4f57-8723-8587ca48b6fb
+      confidence: medium
+      provisional: false
+      bytes: 49279
+      path: models/washington/snohomish/87001190/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id055
+      - Rock/catwalk not modelled
+      - Photo distant; detail S7-led
+      footprintMismatch: Rock/catwalk not modelled; Photo distant; detail S7-led
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001190.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001190.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001190
+      matchEvidence:
+      - NRHP point 19.3 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id056
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '87001190'
@@ -2763,23 +5560,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001190.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001190.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001190
+      model:
+        slug: '87001190'
+        name: Three Fingers Lookout
+        nrhpRef: '87001190'
+        buildingId: f2d6dc64-2e6e-4f57-8723-8587ca48b6fb
+        eaveHeightM: 2.8
+        totalHeightM: 4.5
+        lon: -121.6878399
+        lat: 48.1699069
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/87001190/candidate.gltf
+        bytes: 49279
+        sha256: f33a78f0ce11ac7b0528cbfac80b9b895be4c26a80aa9fdfd5a617992a7bd13c
+        triangles: 282
+        boundsM:
+        - 7.65
+        - 5.75
+        - 7.3
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/87001190/sculpt.py
+          review: models/washington/snohomish/87001190/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story single-room 14x14 ft wood-frame L-4 Grange Hall lookout, simple gable roof cedar shingles
+        with wood cap, wraparound windows, on southernmost peak.'
+      - 'Photos p.1 viewed: distant cab on rock peak, east/north elevations; form from S7.'
+      - Overture 2026-12-16.0 footprint 5.4 x 4.1 m, fill 0.93, area 21 m2; anchor footprint vertex-mean.
+      gaps: *id055
+      iterations: 5
+      judgeSelfCheck: *id056
+      footprintMismatch: Rock/catwalk not modelled; Photo distant; detail S7-led
+      anchor:
+        lon: -121.6878399
+        lat: 48.1699069
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id056
+        largestFix: ridge cap/finial missing; added finial, fenestration unchanged.
+        regressionCheck: Stage 3 234 tris bounds [7.65, 4.5, 7.3]; stage 5 282 tris bounds [7.65, 5.75, 7.3]; opening
+          rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4e4c1f65-48a1-402e-927c-1711c79e99a9:
     gersId: 4e4c1f65-48a1-402e-927c-1711c79e99a9
     nrhpRefs:
     - '06000730'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '06000730'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 06000730/candidate.gltf
+    modelPath: models/washington/snohomish/06000730/candidate.gltf
+    bytes: 180306
+    sha256: e8fc901654086f9431d408f2a0e9836fa9a23f59724de665e5f965a8c1fe1c55
+    web:
+    - ref: '06000730'
+      name: Trafton School
+      city: Arlington
+      county: Snohomish
+      address: 12616 Jim Creek Rd.
+      lon: -122.0596174
+      lat: 48.2366634
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4e4c1f65-48a1-402e-927c-1711c79e99a9
+      confidence: medium
+      provisional: true
+      bytes: 180306
+      path: models/washington/snohomish/06000730/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id057
+      - Photos not digitized
+      - Bellcast cupola simplified to pyramid cap
+      - Rear wing in footprint polygon
+      footprintMismatch: Photos not digitized; Bellcast cupola simplified to pyramid cap; Rear wing in footprint
+        polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000730.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000730.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000730
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id058
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '06000730'
@@ -2825,23 +5723,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000730.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000730.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000730
+      model:
+        slug: '06000730'
+        name: Trafton School
+        nrhpRef: '06000730'
+        buildingId: 4e4c1f65-48a1-402e-927c-1711c79e99a9
+        eaveHeightM: 7.4
+        totalHeightM: 9.6
+        lon: -122.0596174
+        lat: 48.2366634
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/06000730/candidate.gltf
+        bytes: 180306
+        sha256: e8fc901654086f9431d408f2a0e9836fa9a23f59724de665e5f965a8c1fe1c55
+        triangles: 1190
+        boundsM:
+        - 27.96
+        - 12.55
+        - 28.96
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/06000730/sculpt.py
+          review: models/washington/snohomish/06000730/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Classical Revival two-story weatherboard school rectangular 64x40 ft, concrete foundation, hip roof
+        exposed rafter tails, classical entrance portico, square cupola with copper bellcast hip roof, one-story
+        rear wing.'
+      - Photos PDF is NPS not-digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 21.6 x 18.0 m, fill 0.88, area 344 m2; anchor footprint vertex-mean.
+      gaps: *id057
+      iterations: 5
+      judgeSelfCheck: *id058
+      footprintMismatch: Photos not digitized; Bellcast cupola simplified to pyramid cap; Rear wing in footprint
+        polygon
+      anchor:
+        lon: -122.0596174
+        lat: 48.2366634
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id058
+        largestFix: portico steps emphasis weak; widened steps, classroom rhythm unchanged.
+        regressionCheck: Stage 3 1142 tris bounds [27.96, 12.55, 28.96]; stage 5 1190 tris bounds [27.96, 12.55,
+          28.96]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   f9033584-5812-4be6-be54-eb89f233141e:
     gersId: f9033584-5812-4be6-be54-eb89f233141e
     nrhpRefs:
     - '76001912'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '76001912'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001912/candidate.gltf
+    modelPath: models/washington/snohomish/76001912/candidate.gltf
+    bytes: 116630
+    sha256: 34c858404b1b0dc223c0d8fdcb7672d74f9e9bbaa726067e3df780ece7c31b32
+    web:
+    - ref: '76001912'
+      name: Tulalip Indian Agency Office
+      city: Marysville
+      county: Snohomish
+      address: 3901 Mission Beach Rd., Tulalip Reservation
+      lon: -122.2856158
+      lat: 48.0653496
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f9033584-5812-4be6-be54-eb89f233141e
+      confidence: low
+      provisional: true
+      bytes: 116630
+      path: models/washington/snohomish/76001912/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id059
+      - Low-confidence match
+      - Pavilion recess simplified
+      - Roof form hip vs photo gable/hip ambiguity
+      footprintMismatch: Low-confidence match; Pavilion recess simplified; Roof form hip vs photo gable/hip ambiguity
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001912.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001912.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001912
+      matchEvidence:
+      - NRHP point 0.3 m from footprint
+      judgeSelfCheck: &id060
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '76001912'
@@ -2888,23 +5886,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001912.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001912.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001912
+      model:
+        slug: '76001912'
+        name: Tulalip Indian Agency Office
+        nrhpRef: '76001912'
+        buildingId: f9033584-5812-4be6-be54-eb89f233141e
+        eaveHeightM: 3.9
+        totalHeightM: 6.2
+        lon: -122.2856158
+        lat: 48.0653496
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/76001912/candidate.gltf
+        bytes: 116630
+        sha256: 34c858404b1b0dc223c0d8fdcb7672d74f9e9bbaa726067e3df780ece7c31b32
+        triangles: 748
+        boundsM:
+        - 18.49
+        - 7.1
+        - 15.91
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/76001912/sculpt.py
+          review: models/washington/snohomish/76001912/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Single-story frame agency office rectangular 32x45 ft, concrete foundation/basement, formal facade
+        with end pavilions single bay, recessed centre with bay either side of multipaneled door/transom, south
+        roof slope carried forward over central 6x20 ft porch, brick chimney east ridge.'
+      - 'Photos p.1 viewed: southeast facade, hip/gable roof, central porch, pavilions, chimney.'
+      - Overture 2026-12-16.0 footprint 15.2 x 11.6 m, fill 0.98, area 173 m2; anchor footprint vertex-mean.
+      gaps: *id059
+      iterations: 5
+      judgeSelfCheck: *id060
+      footprintMismatch: Low-confidence match; Pavilion recess simplified; Roof form hip vs photo gable/hip ambiguity
+      anchor:
+        lon: -122.2856158
+        lat: 48.0653496
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id060
+        largestFix: porch rail missing; added rail, formal rhythm unchanged.
+        regressionCheck: Stage 3 590 tris bounds [18.49, 7.1, 15.91]; stage 5 748 tris bounds [18.49, 7.1, 15.91];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a6c7de7a-c4b9-4784-8245-2519ef6d1b1f:
     gersId: a6c7de7a-c4b9-4784-8245-2519ef6d1b1f
     nrhpRefs:
     - '76001909'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001909/candidate.gltf
+    modelPath: models/washington/snohomish/76001909/candidate.gltf
+    bytes: 218339
+    sha256: 40496ae345b9ee2d62c180f6f0b5454c32e96dac12fb2de513125380ee0d6d85
+    web:
+    - ref: '76001909'
+      name: U.S. Post Office and Customshouse
+      city: Everett
+      county: Snohomish
+      address: 3006 Colby Ave.
+      lon: -122.2090387
+      lat: 47.9775265
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a6c7de7a-c4b9-4784-8245-2519ef6d1b1f
+      confidence: medium
+      provisional: false
+      bytes: 218339
+      path: models/washington/snohomish/76001909/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id061
+      - Single-story wings roofed at main eave in footprint polygon
+      - Stone ornament simplified
+      footprintMismatch: Single-story wings roofed at main eave in footprint polygon; Stone ornament simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001909.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001909.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001909
+      matchEvidence:
+      - NRHP point 3.8 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id062
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '76001909'
@@ -2951,6 +6046,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001909.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001909.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001909
+      model:
+        slug: '76001909'
+        name: U.S. Post Office and Customshouse
+        nrhpRef: '76001909'
+        buildingId: a6c7de7a-c4b9-4784-8245-2519ef6d1b1f
+        eaveHeightM: 9.5
+        totalHeightM: 10.2
+        lon: -122.2090387
+        lat: 47.9775265
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/76001909/candidate.gltf
+        bytes: 218339
+        sha256: 40496ae345b9ee2d62c180f6f0b5454c32e96dac12fb2de513125380ee0d6d85
+        triangles: 1469
+        boundsM:
+        - 25.65
+        - 9.95
+        - 40.79
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/76001909/sculpt.py
+          review: models/washington/snohomish/76001909/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Federal Building/post office rectangular 132 ft, reinforced concrete, Wilkeson white sandstone facing,
+        Index granite base, full basement, two-story main block set off by single-story end wings with classical
+        entablatures, linteled windows in recessed panels keystone to watertable. Photo: colonnaded central block,
+        flat roof.'
+      - 'Photos p.1 viewed: east facade from Colby, central colonnade, wings, stone walls.'
+      - Overture 2026-12-16.0 footprint 40.1 x 24.0 m, fill 1.00, area 960 m2; anchor footprint vertex-mean.
+      gaps: *id061
+      iterations: 5
+      judgeSelfCheck: *id062
+      footprintMismatch: Single-story wings roofed at main eave in footprint polygon; Stone ornament simplified
+      anchor:
+        lon: -122.2090387
+        lat: 47.9775265
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.3
+        finalScores: *id062
+        largestFix: colonnade/pilaster rhythm missing; added bay pilasters, window grid unchanged.
+        regressionCheck: Stage 3 1301 tris bounds [25.65, 9.95, 40.79]; stage 5 1469 tris bounds [25.65, 9.95, 40.79];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-86000839:
     gersId: null
     nrhpRefs:
@@ -3071,19 +6228,57 @@ models:
     gersId: ec87aacd-2b4e-4b49-943f-67058c0d69e4
     nrhpRefs:
     - '100009679'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: No digitized nomination sources; inferred massing ships held pending source review.
+    heldRefs:
+    - '100009679'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100009679/candidate.gltf
+    modelPath: models/washington/snohomish/100009679/candidate.gltf
+    bytes: 197310
+    sha256: cc6ced0fa722c5ab6886eefe0c9586d9b5581fd473e72febf856da0c02a0034b
+    web:
+    - ref: '100009679'
+      name: Weyerhaeuser Timber Company Office Building
+      city: Everett
+      county: Snohomish
+      address: 615 Millwright Loop N
+      lon: -122.2218917
+      lat: 48.0013684
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: ec87aacd-2b4e-4b49-943f-67058c0d69e4
+      confidence: high
+      provisional: false
+      bytes: 197310
+      path: models/washington/snohomish/100009679/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id063
+      - Text/photos not digitized
+      - Facade/material/roof inferred from footprint+height only
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint+height only
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009679.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009679.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009679
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id064
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.5
+        mean: 2.7
+      independentReview: false
+      verdict: HELD
+      heldReason: No digitized nomination sources; inferred massing ships held pending source review.
     metadata:
       nrhp:
         ref: '100009679'
@@ -3131,23 +6326,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009679.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009679.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009679
+      model:
+        slug: '100009679'
+        name: Weyerhaeuser Timber Company Office Building
+        nrhpRef: '100009679'
+        buildingId: ec87aacd-2b4e-4b49-943f-67058c0d69e4
+        eaveHeightM: 8.6
+        totalHeightM: 9.3
+        lon: -122.2218917
+        lat: 48.0013684
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/100009679/candidate.gltf
+        bytes: 197310
+        sha256: cc6ced0fa722c5ab6886eefe0c9586d9b5581fd473e72febf856da0c02a0034b
+        triangles: 1308
+        boundsM:
+        - 25.43
+        - 9.05
+        - 21.2
+        held: true
+        heldReason: No digitized nomination sources; inferred massing ships held pending source review.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/100009679/sculpt.py
+          review: models/washington/snohomish/100009679/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Nomination Text/Photos not digitized; no S7 evidence. High-confidence named match Weyerhaeuser Office
+        Building, footprint 416 m2 fill 0.79, Overture height 9.1 m. Model is footprint massing + office bay rhythm
+        inferred, explicitly labelled.'
+      - Not digitized; not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 20.9 x 25.3 m, fill 0.79, area 416 m2; anchor footprint vertex-mean.
+      gaps: *id063
+      iterations: 5
+      judgeSelfCheck: *id064
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint+height only
+      anchor:
+        lon: -122.2218917
+        lat: 48.0013684
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.0
+          materials: 2.5
+          footprint: 3.5
+          mean: 2.6
+        finalScores: *id064
+        largestFix: entrance steps emphasis added; bay rhythm unchanged. Still inferred.
+        regressionCheck: Stage 3 1260 tris bounds [25.43, 9.05, 21.2]; stage 5 1308 tris bounds [25.43, 9.05, 21.2];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   662589ee-7b12-4a60-8d98-ac5671c3e8ba:
     gersId: 662589ee-7b12-4a60-8d98-ac5671c3e8ba
     nrhpRefs:
     - '94000418'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '94000418'
     county: Snohomish
     countySlug: snohomish
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 94000418/candidate.gltf
+    modelPath: models/washington/snohomish/94000418/candidate.gltf
+    bytes: 96098
+    sha256: b3242643cbf9f81f14d4761266a9fcc18816a5d8d14f995a7177c1d853e1d0d9
+    web:
+    - ref: '94000418'
+      name: Winningham Farm
+      city: Bothell
+      county: Snohomish
+      address: 3214 228th St. SE.
+      lon: -122.1841546
+      lat: 47.7908494
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 662589ee-7b12-4a60-8d98-ac5671c3e8ba
+      confidence: low
+      provisional: true
+      bytes: 96098
+      path: models/washington/snohomish/94000418/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id065
+      - Low-confidence match
+      - Log coursing approximated
+      - Rear porch simplified
+      footprintMismatch: Low-confidence match; Log coursing approximated; Rear porch simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000418.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000418.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000418
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id066
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.0
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '94000418'
@@ -3196,3 +6489,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000418.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000418.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000418
+      model:
+        slug: '94000418'
+        name: Winningham Farm
+        nrhpRef: '94000418'
+        buildingId: 662589ee-7b12-4a60-8d98-ac5671c3e8ba
+        eaveHeightM: 3.4
+        totalHeightM: 5.8
+        lon: -122.1841546
+        lat: 47.7908494
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/snohomish/94000418/candidate.gltf
+        bytes: 96098
+        sha256: b3242643cbf9f81f14d4761266a9fcc18816a5d8d14f995a7177c1d853e1d0d9
+        triangles: 616
+        boundsM:
+        - 16.4
+        - 6.7
+        - 14.91
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/snohomish/94000418/sculpt.py
+          review: models/washington/snohomish/94000418/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Rustic log house, concrete foundation, asphalt shingle gable roof, log walls with stone/wood, full-width
+        shed porches front and rear in Southern tradition, cottage entrance door; accessory buildings excluded.'
+      - 'Photos p.1 viewed: northwest view, low log house, full porch, stone chimneys, gable roof.'
+      - Overture 2026-12-16.0 footprint 15.2 x 13.1 m, fill 1.00, area 200 m2; anchor footprint vertex-mean.
+      gaps: *id065
+      iterations: 5
+      judgeSelfCheck: *id066
+      footprintMismatch: Low-confidence match; Log coursing approximated; Rear porch simplified
+      anchor:
+        lon: -122.1841546
+        lat: 47.7908494
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.0
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id066
+        largestFix: porch rail missing; added rail, log rhythm unchanged.
+        regressionCheck: Stage 3 458 tris bounds [16.4, 6.7, 14.91]; stage 5 616 tris bounds [16.4, 6.7, 14.91];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.

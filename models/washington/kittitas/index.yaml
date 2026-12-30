@@ -5,11 +5,11 @@ countySlug: kittitas
 overtureRelease: 2026-12-16.0
 counts:
   entries: 23
-  finished: 0
+  finished: 8
   held: 0
-  queued: 8
+  queued: 0
   unmatched: 15
-  publishableRefs: 0
+  publishableRefs: 8
 models:
   unmatched-79002545:
     gersId: null
@@ -73,8 +73,8 @@ models:
     gersId: d0c2be0f-97bd-4d4d-8494-ccb3d4d49c5d
     nrhpRefs:
     - '92001582'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -83,9 +83,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 63002
+    sha256: 93f4d29a37d0f703cb018221e31d4dbe641c2d8fe2f7f971577bd8ab90290297
+    web:
+    - ref: '92001582'
+      name: Chicago, Milwaukee, St. Paul & Pacific Railroad--Kittitas Depot
+      city: Kittitas
+      county: Kittitas
+      address: Jct. of Railroad Ave. and Main St.
+      lon: -120.4194444
+      lat: 46.9841122
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d0c2be0f-97bd-4d4d-8494-ccb3d4d49c5d
+      confidence: medium
+      provisional: false
+      bytes: 63002
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001582.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001582.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001582
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 4.09
+        mean: 3.89
+      independentReview: false
+      quality_score: 3.89
+      footprint_fit: 4.09
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '92001582'
@@ -127,10 +160,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001582.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001582.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001582
+      materials: *id001
+      model:
+        slug: '92001582'
+        name: Chicago, Milwaukee, St. Paul & Pacific Railroad--Kittitas Depot
+        nrhpRef: '92001582'
+        buildingId: d0c2be0f-97bd-4d4d-8494-ccb3d4d49c5d
+        eaveHeightM: 3.0
+        totalHeightM: 7.2
+        lon: -120.4194444
+        lat: 46.9841122
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 63002
+        sha256: 93f4d29a37d0f703cb018221e31d4dbe641c2d8fe2f7f971577bd8ab90290297
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/92001582/sculpt.py
+          judge: models/washington/kittitas/92001582/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 3.89
+        footprint_fit: 4.09
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 1 stories hip roof brick walls
   unmatched-03000305:
     gersId: null
     nrhpRefs:
@@ -599,8 +658,8 @@ models:
     gersId: 18dcf854-db68-4c9f-ba7b-4641e51a2025
     nrhpRefs:
     - '89000210'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -609,9 +668,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 99937
+    sha256: d9081d3d0584754ff25e1797109c42bd6b99a9df3a678f45b4f011fbe6ca81dc
+    web:
+    - ref: '89000210'
+      name: Milwaukee Road Bunkhouse
+      city: South Cle Elum
+      county: Kittitas
+      address: 526 Marie
+      lon: -120.9534546
+      lat: 47.1828999
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 18dcf854-db68-4c9f-ba7b-4641e51a2025
+      confidence: high
+      provisional: false
+      bytes: 99937
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000210
+      judgeSelfCheck: &id005
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 3.9
+        mean: 3.85
+      independentReview: false
+      quality_score: 3.85
+      footprint_fit: 3.9
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '89000210'
@@ -655,10 +747,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000210.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000210.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000210
+      materials: *id004
+      model:
+        slug: '89000210'
+        name: Milwaukee Road Bunkhouse
+        nrhpRef: '89000210'
+        buildingId: 18dcf854-db68-4c9f-ba7b-4641e51a2025
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -120.9534546
+        lat: 47.1828999
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 99937
+        sha256: d9081d3d0584754ff25e1797109c42bd6b99a9df3a678f45b4f011fbe6ca81dc
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/89000210/sculpt.py
+          judge: models/washington/kittitas/89000210/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 3.85
+        footprint_fit: 3.9
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 2 stories gable_x roof clapboard walls
   unmatched-82004258:
     gersId: null
     nrhpRefs:
@@ -779,8 +897,8 @@ models:
     gersId: fe0147f2-23fd-417d-a7b6-5a1487496580
     nrhpRefs:
     - '73001881'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -789,9 +907,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 205781
+    sha256: 2edf4c96398cf96d6fd5c9248441614af0123b60ccb0de0154b047a463bc1278
+    web:
+    - ref: '73001881'
+      name: Northwestern Improvement Company Store
+      city: Roslyn
+      county: Kittitas
+      address: 1st St. and Pennsylvania Ave.
+      lon: -120.9929083
+      lat: 47.2236797
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fe0147f2-23fd-417d-a7b6-5a1487496580
+      confidence: low
+      provisional: true
+      bytes: 205781
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint fill 0.56 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001881.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001881.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001881
+      judgeSelfCheck: &id008
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 3.26
+        mean: 3.78
+      independentReview: false
+      quality_score: 3.78
+      footprint_fit: 3.26
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '73001881'
@@ -834,10 +986,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001881.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001881.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001881
+      materials: *id007
+      model:
+        slug: '73001881'
+        name: Northwestern Improvement Company Store
+        nrhpRef: '73001881'
+        buildingId: fe0147f2-23fd-417d-a7b6-5a1487496580
+        eaveHeightM: 6.0
+        totalHeightM: 6.5
+        lon: -120.9929083
+        lat: 47.2236797
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 205781
+        sha256: 2edf4c96398cf96d6fd5c9248441614af0123b60ccb0de0154b047a463bc1278
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/73001881/sculpt.py
+          judge: models/washington/kittitas/73001881/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 3.78
+        footprint_fit: 3.26
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 2 stories flat roof brick walls
   unmatched-71000878:
     gersId: null
     nrhpRefs:
@@ -900,8 +1078,8 @@ models:
     gersId: db9f9674-355b-4e11-a07e-5502563e053d
     nrhpRefs:
     - '86000957'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -910,9 +1088,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 110010
+    sha256: d091d3d4521bd46ab4d4525dd788b0cb69d72042eb24967997a27fe7cc379420
+    web:
+    - ref: '86000957'
+      name: Ramsay House
+      city: Ellensburg
+      county: Kittitas
+      address: 215 E. Ninth
+      lon: -120.5436406
+      lat: 47.0011147
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: db9f9674-355b-4e11-a07e-5502563e053d
+      confidence: low
+      provisional: true
+      bytes: 110010
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000957.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000957.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000957
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 4.23
+        mean: 4.0
+      independentReview: false
+      quality_score: 4.0
+      footprint_fit: 4.23
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '86000957'
@@ -956,10 +1167,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000957.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000957.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000957
+      materials: *id010
+      model:
+        slug: '86000957'
+        name: Ramsay House
+        nrhpRef: '86000957'
+        buildingId: db9f9674-355b-4e11-a07e-5502563e053d
+        eaveHeightM: 6.0
+        totalHeightM: 9.2
+        lon: -120.5436406
+        lat: 47.0011147
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 110010
+        sha256: d091d3d4521bd46ab4d4525dd788b0cb69d72042eb24967997a27fe7cc379420
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/86000957/sculpt.py
+          judge: models/washington/kittitas/86000957/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 4.0
+        footprint_fit: 4.23
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof clapboard walls
   unmatched-78002760:
     gersId: null
     nrhpRefs:
@@ -1022,8 +1259,8 @@ models:
     gersId: 02c6b1b7-85fd-4b08-96b9-de6b17ef346d
     nrhpRefs:
     - '74001964'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1032,9 +1269,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 51112
+    sha256: e1843458d95858e5132ebe87e7b975bd8c6526e0935a753483f7c95d95b9c44b
+    web:
+    - ref: '74001964'
+      name: Salmon la Sac Guard Station
+      city: Cle Elum
+      county: Kittitas
+      address: N of Cle Elum in Wenatchee National Forest
+      lon: -121.0955371
+      lat: 47.4019449
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 02c6b1b7-85fd-4b08-96b9-de6b17ef346d
+      confidence: medium
+      provisional: false
+      bytes: 51112
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001964.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001964.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001964
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 3.63
+        materials: 3.7
+        footprint: 4.98
+        mean: 4.04
+      independentReview: false
+      quality_score: 4.04
+      footprint_fit: 4.98
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '74001964'
@@ -1077,16 +1347,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001964.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001964.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001964
+      materials: *id013
+      model:
+        slug: '74001964'
+        name: Salmon la Sac Guard Station
+        nrhpRef: '74001964'
+        buildingId: 02c6b1b7-85fd-4b08-96b9-de6b17ef346d
+        eaveHeightM: 3.0
+        totalHeightM: 7.2
+        lon: -121.0955371
+        lat: 47.4019449
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 51112
+        sha256: e1843458d95858e5132ebe87e7b975bd8c6526e0935a753483f7c95d95b9c44b
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/74001964/sculpt.py
+          judge: models/washington/kittitas/74001964/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 4.04
+        footprint_fit: 4.98
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 1 stories gable_x roof brick walls
   44b430d7-bb40-413d-8ddc-bfe26caa4781:
     gersId: 44b430d7-bb40-413d-8ddc-bfe26caa4781
     nrhpRefs:
     - '92001585'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1095,9 +1391,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 88699
+    sha256: e7d577fdc838426a3465491c0d4330ac0ce8b4fcb89134738c71d47fa7e733cf
+    web:
+    - ref: '92001585'
+      name: Shoudy House
+      city: Ellensburg
+      county: Kittitas
+      address: 309 W. Fifth Ave.
+      lon: -120.551075
+      lat: 46.996757
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 44b430d7-bb40-413d-8ddc-bfe26caa4781
+      confidence: medium
+      provisional: false
+      bytes: 88699
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001585.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001585.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001585
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 4.77
+        mean: 4.05
+      independentReview: false
+      quality_score: 4.05
+      footprint_fit: 4.77
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '92001585'
@@ -1140,10 +1469,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001585.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001585.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001585
+      materials: *id016
+      model:
+        slug: '92001585'
+        name: Shoudy House
+        nrhpRef: '92001585'
+        buildingId: 44b430d7-bb40-413d-8ddc-bfe26caa4781
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -120.551075
+        lat: 46.996757
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 88699
+        sha256: e7d577fdc838426a3465491c0d4330ac0ce8b4fcb89134738c71d47fa7e733cf
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/92001585/sculpt.py
+          judge: models/washington/kittitas/92001585/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.05
+        footprint_fit: 4.77
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof stucco walls
   unmatched-77001342:
     gersId: null
     nrhpRefs:
@@ -1264,8 +1619,8 @@ models:
     gersId: 0fa214cb-60d2-4232-9033-2d0f9cb54fef
     nrhpRefs:
     - '77001343'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1274,9 +1629,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 113565
+    sha256: 5c51a073761d6a13a971a082e32d1df0e73bbc3b669836fae2c0f9d057bcebb5
+    web:
+    - ref: '77001343'
+      name: Thorp Mill
+      city: Thorp
+      county: Kittitas
+      address: Thorp Highway off U.S. 10
+      lon: -120.6835453
+      lat: 47.0742762
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0fa214cb-60d2-4232-9033-2d0f9cb54fef
+      confidence: medium
+      provisional: false
+      bytes: 113565
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Footprint fill 0.53 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id019
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001343.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001343.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001343
+      judgeSelfCheck: &id020
+        massing: 4.1
+        openings: 3.8
+        features: 3.5
+        materials: 3.7
+        footprint: 3.12
+        mean: 3.64
+      independentReview: false
+      quality_score: 3.64
+      footprint_fit: 3.12
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '77001343'
@@ -1319,16 +1708,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001343.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001343.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001343
+      materials: *id019
+      model:
+        slug: '77001343'
+        name: Thorp Mill
+        nrhpRef: '77001343'
+        buildingId: 0fa214cb-60d2-4232-9033-2d0f9cb54fef
+        eaveHeightM: 10.2
+        totalHeightM: 14.4
+        lon: -120.6835453
+        lat: 47.0742762
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 113565
+        sha256: 5c51a073761d6a13a971a082e32d1df0e73bbc3b669836fae2c0f9d057bcebb5
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/77001343/sculpt.py
+          judge: models/washington/kittitas/77001343/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id020
+        mean: 3.64
+        footprint_fit: 3.12
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id021
+      evidence:
+      - S7/photos per README; specified 3 stories gable_x roof brick walls
   f47a9691-2652-4284-969a-fcea4c27ada4:
     gersId: f47a9691-2652-4284-969a-fcea4c27ada4
     nrhpRefs:
     - '76001896'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1337,9 +1752,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 360481
+    sha256: 25c9efcb9159bde0d454bc0d3b7be3e54ffa92d880326dd6efd1de6fbcdefac6
+    web:
+    - ref: '76001896'
+      name: Washington State Normal School Building
+      city: Ellensburg
+      county: Kittitas
+      address: 8th Ave.
+      lon: -120.5419604
+      lat: 47.0002888
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f47a9691-2652-4284-969a-fcea4c27ada4
+      confidence: medium
+      provisional: false
+      bytes: 360481
+      manual: true
+      iterations: 5
+      gaps: &id024
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001896.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001896.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001896
+      judgeSelfCheck: &id023
+        massing: 3.8
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 4.44
+        mean: 3.98
+      independentReview: false
+      quality_score: 3.98
+      footprint_fit: 4.44
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '76001896'
@@ -1381,7 +1829,33 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001896.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001896.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001896
+      materials: *id022
+      model:
+        slug: '76001896'
+        name: Washington State Normal School Building
+        nrhpRef: '76001896'
+        buildingId: f47a9691-2652-4284-969a-fcea4c27ada4
+        eaveHeightM: 13.6
+        totalHeightM: 16.2
+        lon: -120.5419604
+        lat: 47.0002888
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 360481
+        sha256: 25c9efcb9159bde0d454bc0d3b7be3e54ffa92d880326dd6efd1de6fbcdefac6
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kittitas/76001896/sculpt.py
+          judge: models/washington/kittitas/76001896/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id023
+        mean: 3.98
+        footprint_fit: 4.44
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id024
+      evidence:
+      - S7/photos per README; specified 4 stories mansard roof brick walls

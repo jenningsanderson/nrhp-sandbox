@@ -5,11 +5,11 @@ countySlug: chelan
 overtureRelease: 2026-12-16.0
 counts:
   entries: 45
-  finished: 0
-  held: 0
-  queued: 13
+  finished: 8
+  held: 5
+  queued: 0
   unmatched: 32
-  publishableRefs: 0
+  publishableRefs: 8
 models:
   unmatched-74000914:
     gersId: null
@@ -69,6 +69,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000914.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000914.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000914
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-74001941:
     gersId: null
     nrhpRefs:
@@ -127,6 +132,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001941.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001941.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001941
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88003458:
     gersId: null
     nrhpRefs:
@@ -185,6 +195,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003458.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003458.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003458
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-88003445:
     gersId: null
     nrhpRefs:
@@ -243,6 +258,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003445.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003445.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003445
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-100006343:
     gersId: null
     nrhpRefs:
@@ -301,6 +321,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006343.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006343.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006343
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-74000912:
     gersId: null
     nrhpRefs:
@@ -359,23 +384,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000912.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000912.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000912
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   d0e0c808-65d5-462b-8b8d-49c48f91379f:
     gersId: d0e0c808-65d5-462b-8b8d-49c48f91379f
     nrhpRefs:
     - '73002277'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 2.7 footprint 1.5: Merged museum footprint; Disc approximates buckets'
+    heldRefs:
+    - '73002277'
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/73002277/candidate.gltf
+    bytes: 29007
+    sha256: 8be9d8a084dc73685cde4d3a3a9f7480ea3ada4a900cd9b367976d988a83f51d
+    web:
+    - ref: '73002277'
+      name: Burbank Homestead Waterwheel
+      city: Cashmere
+      county: Chelan
+      address: 600 Cotlets Way
+      lon: -120.4566164
+      lat: 47.5203198
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: d0e0c808-65d5-462b-8b8d-49c48f91379f
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Merged museum footprint
+      - Disc approximates buckets
+      footprintMismatch: true
+      materials: &id002
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002277.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002277.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73002277
+      matchEvidence: &id001
+      - NRHP point 15.5 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id004
+          massing: 2.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 1.5
+        mean: 2.7
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '73002277'
@@ -399,9 +464,7 @@ models:
         distanceM: 15.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 15.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id001
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -418,27 +481,76 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002277.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002277.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73002277
+      materials: *id002
+      model:
+        eaveM: 8.5
+        totalM: 8.5
+        texture: clapboard
+      evidence: 'S7: wood wheel 26ft diameter moved museum grounds. Photo wheel flume. Footprint museum complex;
+        wheel center. Structure.'
+      gaps: *id003
+      iterations: 5
+      judge:
+        scores: *id004
+        mean: 2.7
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -120.4566164
+        lat: 47.5203198
+        method: footprint vertex-mean
   1795f33c-7f72-4f6b-8f6b-6cc85fb6b312:
     gersId: 1795f33c-7f72-4f6b-8f6b-6cc85fb6b312
     nrhpRefs:
     - '100006805'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/100006805/candidate.gltf
+    bytes: 140593
+    sha256: a19ab7aab74dda9f8d505baa9b9896bd051c7cc7e54be3aefdd0ddcea72363e7
+    web:
+    - ref: '100006805'
+      name: Burke-Hill Apartments
+      city: Wenatchee
+      county: Chelan
+      address: 119 South Okanogan Ave.
+      lon: -120.3135504
+      lat: 47.4211116
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 1795f33c-7f72-4f6b-8f6b-6cc85fb6b312
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Substitute bay inferred
+      - Deco simplified
+      footprintMismatch: false
+      materials: &id006
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006805.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006805.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006805
+      matchEvidence: &id005
+      - NRHP point inside footprint
+      - name similarity 0.25
+      judge:
+        scores: &id008
+          massing: 4.0
+          openings: 3.0
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.5
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '100006805'
@@ -462,9 +574,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.25
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 0.25
+        evidence: *id005
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -481,10 +591,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006805.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006805.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006805
+      materials: *id006
+      model:
+        eaveM: 24.4
+        totalM: 25.6
+        texture: brick
+      evidence: 'NPS not digitized. Substitute: 1930 6-story 80ft brick Art Deco carved sign 119 Okanogan. Overture
+        h rejected.'
+      gaps: *id007
+      iterations: 5
+      judge:
+        scores: *id008
+        mean: 3.5
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.3135504
+        lat: 47.4211116
+        method: footprint vertex-mean
   unmatched-86000812:
     gersId: null
     nrhpRefs:
@@ -543,6 +668,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000812.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000812.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000812
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 27.4
   unmatched-90001912:
     gersId: null
     nrhpRefs:
@@ -601,6 +731,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001912.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001912.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001912
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 26.5
   unmatched-82004198:
     gersId: null
     nrhpRefs:
@@ -659,6 +794,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004198.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004198.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004198
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-95000623:
     gersId: null
     nrhpRefs:
@@ -717,6 +857,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000623.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000623.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000623
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-02001617:
     gersId: null
     nrhpRefs:
@@ -775,6 +920,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001617.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001617.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001617
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-74000910:
     gersId: null
     nrhpRefs:
@@ -833,6 +983,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000910.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000910.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000910
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 28.5
   unmatched-08001200:
     gersId: null
     nrhpRefs:
@@ -891,6 +1046,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001200.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001200.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001200
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88003444:
     gersId: null
     nrhpRefs:
@@ -949,6 +1109,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003444.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003444.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003444
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 31.6
   unmatched-88003442:
     gersId: null
     nrhpRefs:
@@ -1007,6 +1172,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003442.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003442.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003442
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88003443:
     gersId: null
     nrhpRefs:
@@ -1065,6 +1235,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003443.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003443.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003443
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-88003461:
     gersId: null
     nrhpRefs:
@@ -1123,6 +1298,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003461.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003461.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003461
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 8.0
   unmatched-92000281:
     gersId: null
     nrhpRefs:
@@ -1181,6 +1361,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000281.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000281.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000281
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 33.7
   unmatched-88002739:
     gersId: null
     nrhpRefs:
@@ -1239,6 +1424,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002739.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002739.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002739
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   unmatched-91000158:
     gersId: null
     nrhpRefs:
@@ -1297,6 +1487,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000158.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000158.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000158
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 15.9
   unmatched-98000847:
     gersId: null
     nrhpRefs:
@@ -1355,23 +1550,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000847.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000847.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000847
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   6f2a2439-2a18-4173-a65d-bd6c18a755bc:
     gersId: 6f2a2439-2a18-4173-a65d-bd6c18a755bc
     nrhpRefs:
     - '86000840'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.2 footprint 2.5: Complex core residence omitted'
+    heldRefs:
+    - '86000840'
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/86000840/candidate.gltf
+    bytes: 68022
+    sha256: 3864a18d6d3dab352ec1f7a97eccb13b5d6a4651150fbff0cdc3e7c4f6712e17
+    web:
+    - ref: '86000840'
+      name: Leavenworth Ranger Station
+      city: Leavenworth
+      county: Chelan
+      address: Wenatchee National Forest
+      lon: -120.6575915
+      lat: 47.5987537
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 6f2a2439-2a18-4173-a65d-bd6c18a755bc
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Complex core residence omitted
+      footprintMismatch: true
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000840.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000840.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000840
+      matchEvidence: &id009
+      - name similarity 1.00
+      judge:
+        scores: &id012
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '86000840'
@@ -1396,8 +1629,7 @@ models:
         distanceM: 68.8
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - name similarity 1.00
+        evidence: *id009
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1414,10 +1646,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000840.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000840.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000840
+      materials: *id010
+      model:
+        eaveM: 3.6
+        totalM: 5.6
+        texture: clapboard
+      evidence: 'S7: Office 2084 1-story gable shake exposed eaves porch. Photo white office porch. Footprint complex
+        point 69m; office core.'
+      gaps: *id011
+      iterations: 5
+      judge:
+        scores: *id012
+        mean: 3.2
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: true
+      anchor:
+        lon: -120.6575915
+        lat: 47.5987537
+        method: footprint vertex-mean
   unmatched-13000505:
     gersId: null
     nrhpRefs:
@@ -1476,23 +1723,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000505.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000505.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000505
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   63198117-35e8-4f38-918a-c9352fa6bd91:
     gersId: 63198117-35e8-4f38-918a-c9352fa6bd91
     nrhpRefs:
     - '99000404'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/99000404/candidate.gltf
+    bytes: 65121
+    sha256: 203d7b4ec94a6b5383cafa2f55a677e8a39eea20bf67e96943ba14d318773d50
+    web:
+    - ref: '99000404'
+      name: Lord, Richard Hinton, House
+      city: Chelan
+      county: Chelan
+      address: 121 E. Highland Ave.
+      lon: -120.0175652
+      lat: 47.8459055
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 63198117-35e8-4f38-918a-c9352fa6bd91
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Dormers simplified
+      footprintMismatch: false
+      materials: &id014
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000404.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000404.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000404
+      matchEvidence: &id013
+      - NRHP point 10.0 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id016
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.5
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '99000404'
@@ -1516,9 +1801,7 @@ models:
         distanceM: 10.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 10.0 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id013
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1535,10 +1818,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000404.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000404.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000404
+      materials: *id014
+      model:
+        eaveM: 3.3
+        totalM: 6.0
+        texture: clapboard
+      evidence: 'S7: 1.5 drop center porch log dormers stone end chimney center door. Photo stone chimney porch
+        rustic.'
+      gaps: *id015
+      iterations: 5
+      judge:
+        scores: *id016
+        mean: 3.5
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.0175652
+        lat: 47.8459055
+        method: footprint vertex-mean
   unmatched-78002734:
     gersId: null
     nrhpRefs:
@@ -1597,23 +1895,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002734.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002734.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002734
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   eda45cc5-afaf-4b12-a28f-480d3ed69f4e:
     gersId: eda45cc5-afaf-4b12-a28f-480d3ed69f4e
     nrhpRefs:
     - '91000160'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/91000160/candidate.gltf
+    bytes: 95931
+    sha256: c53f15386b01ee013adc5235f8073a34a9c2003aabdb221e62d941ca1159f63f
+    web:
+    - ref: '91000160'
+      name: Lucerne Guard Station
+      city: Lucerne
+      county: Chelan
+      address: S shore of Lake Chelan, Wenatchee NF
+      lon: -120.5903339
+      lat: 48.202117
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: eda45cc5-afaf-4b12-a28f-480d3ed69f4e
+      confidence: low
+      provisional: true
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Wing inferred
+      footprintMismatch: false
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000160.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000160.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000160
+      matchEvidence: &id017
+      - NRHP point 20.2 m from footprint
+      - name similarity 0.40
+      judge:
+        scores: &id020
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '91000160'
@@ -1638,9 +1974,7 @@ models:
         distanceM: 20.2
         addressDistanceM: null
         nameSimilarity: 0.4
-        evidence:
-        - NRHP point 20.2 m from footprint
-        - name similarity 0.40
+        evidence: *id017
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1657,10 +1991,24 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000160.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000160.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000160
+      materials: *id018
+      model:
+        eaveM: 7.4
+        totalM: 10.2
+        texture: clapboard
+      evidence: 'S7: 2 frame side gable double sash center porch 2 chimneys. Photo white school porch gable.'
+      gaps: *id019
+      iterations: 5
+      judge:
+        scores: *id020
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.5903339
+        lat: 48.202117
+        method: footprint vertex-mean
   unmatched-88003464:
     gersId: null
     nrhpRefs:
@@ -1719,6 +2067,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003464.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003464.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003464
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-82004196:
     gersId: null
     nrhpRefs:
@@ -1777,6 +2130,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004196.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004196.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004196
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0
   unmatched-88003460:
     gersId: null
     nrhpRefs:
@@ -1835,6 +2193,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003460.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003460.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003460
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 28.5
   unmatched-75001842:
     gersId: null
     nrhpRefs:
@@ -1893,23 +2256,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001842.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001842.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001842
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   23c3446b-c9db-47d4-87ce-6f89096a818d:
     gersId: 23c3446b-c9db-47d4-87ce-6f89096a818d
     nrhpRefs:
     - '91001495'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.4 footprint 3.5: Clipped approx'
+    heldRefs:
+    - '91001495'
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/91001495/candidate.gltf
+    bytes: 71362
+    sha256: 3250b0f5ceba42ea8ea4762c2c8a8214b071bf2017b88dd935694975d386c020
+    web:
+    - ref: '91001495'
+      name: Ruby Theater
+      city: Chelan
+      county: Chelan
+      address: 135 E. Woodin Ave.
+      lon: -120.0174259
+      lat: 47.8402041
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 23c3446b-c9db-47d4-87ce-6f89096a818d
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Clipped approx
+      footprintMismatch: false
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001495.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001495.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001495
+      matchEvidence: &id021
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judge:
+        scores: &id024
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '91001495'
@@ -1933,10 +2336,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.33
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.33
+        evidence: *id021
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1952,27 +2352,75 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001495.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001495.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001495
+      materials: *id022
+      model:
+        eaveM: 5.4
+        totalM: 8.8
+        texture: clapboard
+      evidence: 'S7: 1.5 steep gable clipped drop porch dormer. Photo steep porch dormer.'
+      gaps: *id023
+      iterations: 5
+      judge:
+        scores: *id024
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.0174259
+        lat: 47.8402041
+        method: footprint vertex-mean
   7b08bfa4-ebc9-43f9-a3e9-bca1dbfd1e0b:
     gersId: 7b08bfa4-ebc9-43f9-a3e9-bca1dbfd1e0b
     nrhpRefs:
     - '92000283'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/92000283/candidate.gltf
+    bytes: 71768
+    sha256: 408a9d6735bc6d2ca208372e1c23d7c50e5b79b90fa6f5412ca029d87e76d34f
+    web:
+    - ref: '92000283'
+      name: St. Andrews Episcopal Church
+      city: Chelan
+      county: Chelan
+      address: 120 E. Woodin Ave.
+      lon: -120.0184294
+      lat: 47.8396813
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 7b08bfa4-ebc9-43f9-a3e9-bca1dbfd1e0b
+      confidence: high
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Cross gable approx
+      footprintMismatch: false
+      materials: &id026
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000283.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000283.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000283
+      matchEvidence: &id025
+      - NRHP point 13.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judge:
+        scores: &id028
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '92000283'
@@ -1996,10 +2444,7 @@ models:
         distanceM: 13.6
         addressDistanceM: 0.0
         nameSimilarity: 0.33
-        evidence:
-        - NRHP point 13.6 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.33
+        evidence: *id025
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2015,27 +2460,74 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000283.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000283.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000283
+      materials: *id026
+      model:
+        eaveM: 4.2
+        totalM: 8.6
+        texture: clapboard
+      evidence: 'S7: 1.5 steep cross dormer porch brick piers chimney. Photo steep wide dormer porch brick.'
+      gaps: *id027
+      iterations: 5
+      judge:
+        scores: *id028
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.0184294
+        lat: 47.8396813
+        method: footprint vertex-mean
   7995faeb-c141-4f03-b8b4-fc57c603e336:
     gersId: 7995faeb-c141-4f03-b8b4-fc57c603e336
     nrhpRefs:
     - '74000913'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/74000913/candidate.gltf
+    bytes: 65969
+    sha256: e433605a52725b438d64c3a0a699c4254301d5e273cbcab10c69d083b07a8498
+    web:
+    - ref: '74000913'
+      name: Stehekin School
+      city: Stehekin
+      county: Chelan
+      address: Lake Chelan National Recreation Area
+      lon: -120.6977533
+      lat: 48.3409423
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 7995faeb-c141-4f03-b8b4-fc57c603e336
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Addition omitted
+      footprintMismatch: false
+      materials: &id030
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000913.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000913.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000913
+      matchEvidence: &id029
+      - NRHP point 6.7 m from footprint
+      - name similarity 0.67
+      judge:
+        scores: &id032
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '74000913'
@@ -2059,9 +2551,7 @@ models:
         distanceM: 6.7
         addressDistanceM: null
         nameSimilarity: 0.67
-        evidence:
-        - NRHP point 6.7 m from footprint
-        - name similarity 0.67
+        evidence: *id029
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2077,10 +2567,24 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000913.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000913.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000913
+      materials: *id030
+      model:
+        eaveM: 7.2
+        totalM: 10.6
+        texture: brick
+      evidence: 'S7: 2 brick gable schoolhouse arch entry paired upper. Photo brick gable arch.'
+      gaps: *id031
+      iterations: 5
+      judge:
+        scores: *id032
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.6977533
+        lat: 48.3409423
+        method: footprint vertex-mean
   unmatched-91000159:
     gersId: null
     nrhpRefs:
@@ -2139,6 +2643,11 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000159.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000159.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000159
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 26.6
   unmatched-91000156:
     gersId: null
     nrhpRefs:
@@ -2197,23 +2706,62 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000156.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000156.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000156
+      unmatchedTierReview:
+        tier: B
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 28.8
   b64f2b91-93ee-48e6-bd93-f21dc45899b6:
     gersId: b64f2b91-93ee-48e6-bd93-f21dc45899b6
     nrhpRefs:
     - '90001914'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.4 footprint 3.5: Porch piers simplified'
+    heldRefs:
+    - '90001914'
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/90001914/candidate.gltf
+    bytes: 74499
+    sha256: 8359ccb7522a51a916d9b642c9a0a9d70d4dc70ef57500d99a5c8e3e73fd3aa0
+    web:
+    - ref: '90001914'
+      name: Sugarloaf Peak Lookout
+      city: Leavenworth
+      county: Chelan
+      address: Summit of Sugarloaf Peak
+      lon: -120.5279901
+      lat: 47.7570077
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: b64f2b91-93ee-48e6-bd93-f21dc45899b6
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Porch piers simplified
+      footprintMismatch: false
+      materials: &id034
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001914.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001914.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001914
+      matchEvidence: &id033
+      - NRHP point 3.7 m from footprint
+      - name similarity 1.00
+      judge:
+        scores: &id036
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '90001914'
@@ -2237,9 +2785,7 @@ models:
         distanceM: 3.7
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 3.7 m from footprint
-        - name similarity 1.00
+        evidence: *id033
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2255,10 +2801,24 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001914.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001914.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001914
+      materials: *id034
+      model:
+        eaveM: 5.0
+        totalM: 8.6
+        texture: clapboard
+      evidence: 'S7: Craftsman 1.5 gable porch dormer brick chimney. Photo steep porch chimney.'
+      gaps: *id035
+      iterations: 5
+      judge:
+        scores: *id036
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.5279901
+        lat: 47.7570077
+        method: footprint vertex-mean
   unmatched-88003459:
     gersId: null
     nrhpRefs:
@@ -2317,23 +2877,61 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003459.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003459.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003459
+      unmatchedTierReview:
+        tier: S
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: null
   ada99daa-e9ae-4092-8c49-d75f7b07f346:
     gersId: ada99daa-e9ae-4092-8c49-d75f7b07f346
     nrhpRefs:
     - '90001913'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/90001913/candidate.gltf
+    bytes: 66758
+    sha256: 8b9af0b792c9caeb184be1b2b2811a1bf2f550bcbe564b7453c1ea533ae3f1e7
+    web:
+    - ref: '90001913'
+      name: Tyee Mountain Lookout
+      city: Entait
+      county: Chelan
+      address: Summit of Tyee Mountain
+      lon: -120.4714395
+      lat: 47.8642263
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: ada99daa-e9ae-4092-8c49-d75f7b07f346
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Details simplified
+      footprintMismatch: false
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001913.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001913.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001913
+      matchEvidence: &id037
+      - NRHP point 14.2 m from footprint
+      - name similarity 1.00
+      judge:
+        scores: &id040
+          massing: 4.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '90001913'
@@ -2357,9 +2955,7 @@ models:
         distanceM: 14.2
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 14.2 m from footprint
-        - name similarity 1.00
+        evidence: *id037
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2375,10 +2971,24 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001913.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001913.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001913
+      materials: *id038
+      model:
+        eaveM: 5.2
+        totalM: 8.8
+        texture: clapboard
+      evidence: 'S7: 1.5 gable partial porch dormer. Photo steep porch dormer.'
+      gaps: *id039
+      iterations: 5
+      judge:
+        scores: *id040
+        mean: 3.6
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.4714395
+        lat: 47.8642263
+        method: footprint vertex-mean
   unmatched-77001331:
     gersId: null
     nrhpRefs:
@@ -2437,23 +3047,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001331.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001331.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001331
+      unmatchedTierReview:
+        tier: A
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 32.1
   917b152d-40e3-4d0b-b190-eff1c7509eaf:
     gersId: 917b152d-40e3-4d0b-b190-eff1c7509eaf
     nrhpRefs:
     - '73001865'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'judge 3.4 footprint 3.0: Merged core; Rock texture'
+    heldRefs:
+    - '73001865'
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/73001865/candidate.gltf
+    bytes: 84583
+    sha256: 76de41f1fb30e64da0f3cd35e39159a0451d85e016e2768927627816f67915ae
+    web:
+    - ref: '73001865'
+      name: Wells House
+      city: Wenatchee
+      county: Chelan
+      address: 1300 5th St.
+      lon: -120.3336087
+      lat: 47.431323
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 917b152d-40e3-4d0b-b190-eff1c7509eaf
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id043
+      - Merged core
+      - Rock texture
+      footprintMismatch: false
+      materials: &id042
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001865.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001865.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001865
+      matchEvidence: &id041
+      - NRHP point 21.5 m from footprint
+      - name similarity 1.00
+      judge:
+        scores: &id044
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '73001865'
@@ -2477,9 +3127,7 @@ models:
         distanceM: 21.5
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 21.5 m from footprint
-        - name similarity 1.00
+        evidence: *id041
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2496,27 +3144,75 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001865.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001865.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001865
+      materials: *id042
+      model:
+        eaveM: 7.0
+        totalM: 9.4
+        texture: stone
+      evidence: 'S7: 2 rock rounded tower hip porch rock piers. Photo rock tower hip porch. Footprint merged L;
+        core.'
+      gaps: *id043
+      iterations: 5
+      judge:
+        scores: *id044
+        mean: 3.4
+        verdict: HELD
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.3336087
+        lat: 47.431323
+        method: footprint vertex-mean
   5bf5daae-e1d5-40a2-89e6-508aff84b06b:
     gersId: 5bf5daae-e1d5-40a2-89e6-508aff84b06b
     nrhpRefs:
     - '82004199'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/82004199/candidate.gltf
+    bytes: 72841
+    sha256: dfbddd9c02155053439cbf03feb606611a792e117b9ea8746cd76d12039a86f4
+    web:
+    - ref: '82004199'
+      name: Wenatchee Carnegie Library
+      city: Wenatchee
+      county: Chelan
+      address: 2 S. Chelan St.
+      lon: -120.3138163
+      lat: 47.4233392
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 5bf5daae-e1d5-40a2-89e6-508aff84b06b
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id047
+      - Addition omitted
+      footprintMismatch: false
+      materials: &id046
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004199.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004199.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004199
+      matchEvidence: &id045
+      - NRHP point 2.2 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id048
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: '82004199'
@@ -2540,9 +3236,7 @@ models:
         distanceM: 2.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 2.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id045
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2559,27 +3253,74 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004199.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004199.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004199
+      materials: *id046
+      model:
+        eaveM: 6.4
+        totalM: 7.6
+        texture: brick
+      evidence: 'S7: 2 brick flat parapet paired windows center entry. Photo brick school flat.'
+      gaps: *id047
+      iterations: 5
+      judge:
+        scores: *id048
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.3138163
+        lat: 47.4233392
+        method: footprint vertex-mean
   93b233f3-8d4b-46a5-b0a7-8d693ad6c995:
     gersId: 93b233f3-8d4b-46a5-b0a7-8d693ad6c995
     nrhpRefs:
     - 04000953
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Chelan
     countySlug: chelan
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: candidate.gltf
+    modelPath: models/washington/chelan/04000953/candidate.gltf
+    bytes: 78404
+    sha256: 5d4f42f1161860fef65fc7fb49bd247591bb340f699b00a62f79fec176782769
+    web:
+    - ref: 04000953
+      name: 'Wenatchee Fire Station #1'
+      city: Wenatchee
+      county: Chelan
+      address: 136 S. Chelan Ave.
+      lon: -120.3123234
+      lat: 47.4213467
+      anchorMethod: footprint ring vertex-mean (sculpt origin)
+      gersId: 93b233f3-8d4b-46a5-b0a7-8d693ad6c995
+      confidence: medium
+      provisional: false
+      manual: true
+      iterations: 5
+      gaps: &id051
+      - Storefront simplified
+      footprintMismatch: false
+      materials: &id050
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000953.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000953.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000953
+      matchEvidence: &id049
+      - NRHP point 25.8 m from footprint
+      - exact Overture address inside/on footprint
+      judge:
+        scores: &id052
+          massing: 4.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 4.0
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent critical judge (depth limit; separate re-review queued)
     metadata:
       nrhp:
         ref: 04000953
@@ -2603,9 +3344,7 @@ models:
         distanceM: 25.8
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 25.8 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id049
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2622,10 +3361,24 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000953.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000953.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000953
+      materials: *id050
+      model:
+        eaveM: 8.2
+        totalM: 9.4
+        texture: brick
+      evidence: 'S7: 2 brick commercial flat parapet storefront paired upper. Photo brick corner storefront.'
+      gaps: *id051
+      iterations: 5
+      judge:
+        scores: *id052
+        mean: 3.8
+        verdict: PASS
+        reviewer: same-agent
+      footprintMismatch: false
+      anchor:
+        lon: -120.3123234
+        lat: 47.4213467
+        method: footprint vertex-mean
   unmatched-82004197:
     gersId: null
     nrhpRefs:
@@ -2684,3 +3437,8 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004197.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004197.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004197
+      unmatchedTierReview:
+        tier: C
+        reviewed: '2026-12-29'
+        note: tier review only; no rematch auto-accepted
+        score: 0.0

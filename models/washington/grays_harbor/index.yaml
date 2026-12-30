@@ -5,29 +5,65 @@ countySlug: grays_harbor
 overtureRelease: 2026-12-16.0
 counts:
   entries: 22
-  finished: 0
-  held: 0
-  queued: 18
+  finished: 7
+  held: 11
+  queued: 0
   unmatched: 4
-  publishableRefs: 0
+  publishableRefs: 7
 models:
   02bcd536-5791-4302-86f1-7329b8c64374:
     gersId: 02bcd536-5791-4302-86f1-7329b8c64374
     nrhpRefs:
     - '10001131'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 10001131/candidate.gltf
+    modelPath: models/washington/grays_harbor/10001131/candidate.gltf
+    bytes: 250182
+    sha256: b12053e0679220649286b521cff5151ca845d008bf84f21003c5f5d242ed4290
+    web:
+    - ref: '10001131'
+      name: American Veterans Building--Hoquiam
+      city: Hoquiam
+      county: Grays Harbor
+      address: 307 7th St
+      lon: -123.8852877
+      lat: 46.9777116
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 02bcd536-5791-4302-86f1-7329b8c64374
+      confidence: high
+      provisional: false
+      bytes: 250182
+      path: models/washington/grays_harbor/10001131/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Photos not digitized
+      - Balusters simplified band
+      footprintMismatch: Photos not digitized; Balusters simplified band
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001131.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001131.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001131
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '10001131'
@@ -73,23 +109,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001131.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001131.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001131
+      model:
+        slug: '10001131'
+        name: American Veterans Building--Hoquiam
+        nrhpRef: '10001131'
+        buildingId: 02bcd536-5791-4302-86f1-7329b8c64374
+        eaveHeightM: 10.5
+        totalHeightM: 11.2
+        lon: -123.8852877
+        lat: 46.9777116
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/10001131/candidate.gltf
+        bytes: 250182
+        sha256: b12053e0679220649286b521cff5151ca845d008bf84f21003c5f5d242ed4290
+        triangles: 1674
+        boundsM:
+        - 32.09
+        - 10.95
+        - 31.22
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/10001131/sculpt.py
+          review: models/washington/grays_harbor/10001131/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Beaux Arts veterans building concrete foundation/bulkhead, concrete frame blond raked Rugby brick common
+        bond, simple parapet cast stone balusters corner bays, entry double door 7th St; form inferred 2-story civic
+        block.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 29.4 x 15.5 m, fill 0.99, area 451 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Photos not digitized; Balusters simplified band
+      anchor:
+        lon: -123.8852877
+        lat: 46.9777116
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id002
+        largestFix: bay pilasters missing; added pilasters, Beaux Arts grid unchanged.
+        regressionCheck: Stage 3 1554 tris bounds [32.09, 10.95, 31.22]; stage 5 1674 tris bounds [32.09, 10.95,
+          31.22]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   d76639b1-b27e-4ac8-8aa0-1a80124683a5:
     gersId: d76639b1-b27e-4ac8-8aa0-1a80124683a5
     nrhpRefs:
     - '82004216'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: oversize library footprint; ships held, quality noted.'
+    heldRefs:
+    - '82004216'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004216/candidate.gltf
+    modelPath: models/washington/grays_harbor/82004216/candidate.gltf
+    bytes: 372943
+    sha256: 0c4c59c86562afeeef92f19b35b77d781825b9d60cadd2a7a1f9dd61098a021c
+    web:
+    - ref: '82004216'
+      name: Carnegie Library
+      city: Hoquiam
+      county: Grays Harbor
+      address: 621 K St.
+      lon: -123.8870004
+      lat: 46.9772137
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d76639b1-b27e-4ac8-8aa0-1a80124683a5
+      confidence: medium
+      provisional: false
+      bytes: 372943
+      path: models/washington/grays_harbor/82004216/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - S7 sparse, form photo-led
+      - Oversize footprint/additions
+      footprintMismatch: S7 sparse, form photo-led; Oversize footprint/additions
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004216.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004216.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004216
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: oversize library footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '82004216'
@@ -135,23 +269,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004216.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004216.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004216
+      model:
+        slug: '82004216'
+        name: Carnegie Library
+        nrhpRef: '82004216'
+        buildingId: d76639b1-b27e-4ac8-8aa0-1a80124683a5
+        eaveHeightM: 8.5
+        totalHeightM: 11.5
+        lon: -123.8870004
+        lat: 46.9772137
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/82004216/candidate.gltf
+        bytes: 372943
+        sha256: 0c4c59c86562afeeef92f19b35b77d781825b9d60cadd2a7a1f9dd61098a021c
+        triangles: 2532
+        boundsM:
+        - 51.69
+        - 12.4
+        - 51.69
+        held: true
+        heldReason: 'Footprint fit 2.5: oversize library footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/82004216/sculpt.py
+          review: models/washington/grays_harbor/82004216/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Carnegie library brick concrete foundation; photo from intersection: 2-story brick block hip roof,
+        central entrance, regular windows, chimney. Footprint 1058 m2 larger than library, likely addition/complex.'
+      - 'Photos p.1 viewed: library hip roof, brick facade, entrance.'
+      - Overture 2026-12-16.0 footprint 34.2 x 37.5 m, fill 0.83, area 1058 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: S7 sparse, form photo-led; Oversize footprint/additions
+      anchor:
+        lon: -123.8870004
+        lat: 46.9772137
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id004
+        largestFix: entrance sign band weak; added band, arch grid unchanged.
+        regressionCheck: Stage 3 2530 tris bounds [51.69, 12.4, 51.69]; stage 5 2532 tris bounds [51.69, 12.4, 51.69];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   d4b0fe5d-b686-4237-a610-402f0b06e5ff:
     gersId: d4b0fe5d-b686-4237-a610-402f0b06e5ff
     nrhpRefs:
     - '83003324'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '83003324'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003324/candidate.gltf
+    modelPath: models/washington/grays_harbor/83003324/candidate.gltf
+    bytes: 210623
+    sha256: bdc1ab21ff4fdcb647477f12db6d7400daed22782d8fe1c45439fb331ab3a84a
+    web:
+    - ref: '83003324'
+      name: Cooney, Neil, Mansion
+      city: Cosmopolis
+      county: Grays Harbor
+      address: 802 E. 5th St.
+      lon: -123.7697534
+      lat: 46.9503816
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d4b0fe5d-b686-4237-a610-402f0b06e5ff
+      confidence: high
+      provisional: false
+      bytes: 210623
+      path: models/washington/grays_harbor/83003324/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Footprint fill 0.73
+      - Shed dormers simplified
+      footprintMismatch: Footprint fill 0.73; Shed dormers simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003324.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003324.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003324
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id006
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '83003324'
@@ -198,6 +431,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003324.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003324.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003324
+      model:
+        slug: '83003324'
+        name: Cooney, Neil, Mansion
+        nrhpRef: '83003324'
+        buildingId: d4b0fe5d-b686-4237-a610-402f0b06e5ff
+        eaveHeightM: 9.5
+        totalHeightM: 13.5
+        lon: -123.7697534
+        lat: 46.9503816
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/83003324/candidate.gltf
+        bytes: 210623
+        sha256: bdc1ab21ff4fdcb647477f12db6d7400daed22782d8fe1c45439fb331ab3a84a
+        triangles: 1400
+        boundsM:
+        - 20.14
+        - 14.4
+        - 25.89
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/83003324/sculpt.py
+          review: models/washington/grays_harbor/83003324/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Mansion generally rectangular 55x75 ft full basement cedar clapboards concrete foundation, main gable
+        roof wide shed dormers glazed sash, porte cochere brick piers concrete bases corbelled capitals; photo NW/NE
+        facades large house gable/hip dormers, porte cochere, chimney.'
+      - 'Photos p.1 viewed: NW/NE facades SW, mansion, porte cochere.'
+      - Overture 2026-12-16.0 footprint 24.8 x 18.4 m, fill 0.73, area 333 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Footprint fill 0.73; Shed dormers simplified
+      anchor:
+        lon: -123.7697534
+        lat: 46.9503816
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id006
+        largestFix: porte cochere rail missing; added rail, mansion rhythm unchanged.
+        regressionCheck: Stage 3 1242 tris bounds [20.14, 14.4, 25.89]; stage 5 1400 tris bounds [20.14, 14.4, 25.89];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-77001333:
     gersId: null
     nrhpRefs:
@@ -260,19 +555,55 @@ models:
     gersId: e230b87c-58c5-4f46-a0bb-c84ee32acde5
     nrhpRefs:
     - '05000365'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '05000365'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 05000365/candidate.gltf
+    modelPath: models/washington/grays_harbor/05000365/candidate.gltf
+    bytes: 202539
+    sha256: 32d82e08ee6c9e3b6596a3f6ee8e301db84d634f6163cf42a03b275efc8a4df9
+    web:
+    - ref: '05000365'
+      name: Hodgdon, Judge Charles W., House
+      city: Hoquiam
+      county: Grays Harbor
+      address: 717 Bluff
+      lon: -123.8874835
+      lat: 46.9838105
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e230b87c-58c5-4f46-a0bb-c84ee32acde5
+      confidence: low
+      provisional: true
+      bytes: 202539
+      path: models/washington/grays_harbor/05000365/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Low-confidence match
+      - Bay windows simplified flat
+      footprintMismatch: Low-confidence match; Bay windows simplified flat
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000365.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000365.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000365
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '05000365'
@@ -320,23 +651,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000365.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000365.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000365
+      model:
+        slug: '05000365'
+        name: Hodgdon, Judge Charles W., House
+        nrhpRef: '05000365'
+        buildingId: e230b87c-58c5-4f46-a0bb-c84ee32acde5
+        eaveHeightM: 7.6
+        totalHeightM: 10.4
+        lon: -123.8874835
+        lat: 46.9838105
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/05000365/candidate.gltf
+        bytes: 202539
+        sha256: 32d82e08ee6c9e3b6596a3f6ee8e301db84d634f6163cf42a03b275efc8a4df9
+        triangles: 1344
+        boundsM:
+        - 27.42
+        - 11.3
+        - 31.56
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/05000365/sculpt.py
+          review: models/washington/grays_harbor/05000365/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Craftsman American Foursquare two-story rectangular hip roof broad eaves exposed rafter tails, hip
+        dormer main/NE, fir frame concrete foundation partial basement, weatherboard lower/shingle upper stringcourse,
+        hipped entry porch, two-story/box bay windows 1/1 sash.'
+      - 'Photos p.1 viewed: main facade, Foursquare hip/dormer, porch/bays.'
+      - Overture 2026-12-16.0 footprint 28.6 x 12.4 m, fill 0.78, area 276 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Low-confidence match; Bay windows simplified flat
+      anchor:
+        lon: -123.8874835
+        lat: 46.9838105
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id008
+        largestFix: porch rail missing; added rail, Foursquare rhythm unchanged.
+        regressionCheck: Stage 3 1186 tris bounds [27.42, 11.3, 31.56]; stage 5 1344 tris bounds [27.42, 11.3, 31.56];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   099d8cef-0da9-49bf-819f-1e67cd1207dc:
     gersId: 099d8cef-0da9-49bf-819f-1e67cd1207dc
     nrhpRefs:
     - '06000731'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: stadium complex footprint fill 0.24; ships held, quality noted.'
+    heldRefs:
+    - '06000731'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 06000731/candidate.gltf
+    modelPath: models/washington/grays_harbor/06000731/candidate.gltf
+    bytes: 243580
+    sha256: 8d5a8d8037e41feaef47e697eee6746dc4e996b325d2f9efedf5de5e24ab9e75
+    web:
+    - ref: '06000731'
+      name: Hoquiam Olympic Stadium
+      city: Hoquiam
+      county: Grays Harbor
+      address: 2811 Cherry St.
+      lon: -123.8591467
+      lat: 46.9776905
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 099d8cef-0da9-49bf-819f-1e67cd1207dc
+      confidence: high
+      provisional: false
+      bytes: 243580
+      path: models/washington/grays_harbor/06000731/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint fill 0.24 U-shaped stadium/field
+      - Bleachers/trusses simplified shed mass
+      - Concessions/restrooms separate
+      footprintMismatch: Footprint fill 0.24 U-shaped stadium/field; Bleachers/trusses simplified shed mass; Concessions/restrooms
+        separate
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000731
+      matchEvidence:
+      - NRHP point 41.6 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id010
+        massing: 2.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 2.9
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: stadium complex footprint fill 0.24; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '06000731'
@@ -383,6 +815,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000731.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000731.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000731
+      model:
+        slug: '06000731'
+        name: Hoquiam Olympic Stadium
+        nrhpRef: '06000731'
+        buildingId: 099d8cef-0da9-49bf-819f-1e67cd1207dc
+        eaveHeightM: 9.0
+        totalHeightM: 11.0
+        lon: -123.8591467
+        lat: 46.9776905
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/06000731/candidate.gltf
+        bytes: 243580
+        sha256: 8d5a8d8037e41feaef47e697eee6746dc4e996b325d2f9efedf5de5e24ab9e75
+        triangles: 1632
+        boundsM:
+        - 132.56
+        - 11.0
+        - 141.21
+        held: true
+        heldReason: 'Footprint fit 2.0: stadium complex footprint fill 0.24; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/06000731/sculpt.py
+          review: models/washington/grays_harbor/06000731/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Olympic Stadium old-growth fir heavy-timber frame cedar shingle siding asphalt roof, wings south 390
+        ft north 75 ft west 380 ft each 40 ft wide ~30 ft high, grandstand structure; footprint huge U/complex fill
+        0.24.'
+      - 'Photos pp.1-2 viewed: stadium grandstand/field, timber roof structure.'
+      - Overture 2026-12-16.0 footprint 132.0 x 138.0 m, fill 0.24, area 4396 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: Footprint fill 0.24 U-shaped stadium/field; Bleachers/trusses simplified shed mass; Concessions/restrooms
+        separate
+      anchor:
+        lon: -123.8591467
+        lat: 46.9776905
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.0
+          features: 3.0
+          materials: 3.5
+          footprint: 2.0
+          mean: 2.8
+        finalScores: *id010
+        largestFix: stadium sign band missing; added band (lettering not fabricated), grandstand rhythm unchanged.
+        regressionCheck: Stage 3 1630 tris bounds [132.56, 11.0, 141.21]; stage 5 1632 tris bounds [132.56, 11.0,
+          141.21]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004217:
     gersId: null
     nrhpRefs:
@@ -445,19 +939,58 @@ models:
     gersId: a5da8860-8d4c-4362-96e3-13ae1acb5470
     nrhpRefs:
     - '73001868'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '73001868'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001868/candidate.gltf
+    modelPath: models/washington/grays_harbor/73001868/candidate.gltf
+    bytes: 508693
+    sha256: 65670275a8590c94e1b2bd67c5254528475fe43a63431026181c3c18ab2ebffd
+    web:
+    - ref: '73001868'
+      name: Hoquiam's Castle
+      city: Hoquiam
+      county: Grays Harbor
+      address: 515 Chenault Ave.
+      lon: -123.8908187
+      lat: 46.9839916
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a5da8860-8d4c-4362-96e3-13ae1acb5470
+      confidence: high
+      provisional: true
+      bytes: 508693
+      path: models/washington/grays_harbor/73001868/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Footprint fill 0.66
+      - Stone arches/carved crests simplified
+      footprintMismatch: Footprint fill 0.66; Stone arches/carved crests simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001868.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001868.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001868
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id012
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '73001868'
@@ -504,23 +1037,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001868.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001868.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001868
+      model:
+        slug: '73001868'
+        name: Hoquiam's Castle
+        nrhpRef: '73001868'
+        buildingId: a5da8860-8d4c-4362-96e3-13ae1acb5470
+        eaveHeightM: 10.5
+        totalHeightM: 14.5
+        lon: -123.8908187
+        lat: 46.9839916
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/73001868/candidate.gltf
+        bytes: 508693
+        sha256: 65670275a8590c94e1b2bd67c5254528475fe43a63431026181c3c18ab2ebffd
+        triangles: 3472
+        boundsM:
+        - 29.85
+        - 17.0
+        - 21.81
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/73001868/sculpt.py
+          review: models/washington/grays_harbor/73001868/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Castle mansion stone arches front/east porch turned wood pillars, oak doors carved crests beveled glass,
+        observation tower/cupola circular 10 ft, bay windows, redwood shingles/siding; photo north exterior conical
+        turret, gables/dormers, wraparound porch/bays.'
+      - 'Photos p.1 viewed: north exterior, turret, porch, gables.'
+      - Overture 2026-12-16.0 footprint 20.4 x 28.4 m, fill 0.66, area 384 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: Footprint fill 0.66; Stone arches/carved crests simplified
+      anchor:
+        lon: -123.8908187
+        lat: 46.9839916
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id012
+        largestFix: tower windows missing; added tower windows, porch/gable rhythm unchanged.
+        regressionCheck: Stage 3 3400 tris bounds [29.85, 17.0, 21.81]; stage 5 3472 tris bounds [29.85, 17.0, 21.81];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   d2baa7f0-04b2-4199-910c-250708e059b9:
     gersId: d2baa7f0-04b2-4199-910c-250708e059b9
     nrhpRefs:
     - '16000294'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 16000294/candidate.gltf
+    modelPath: models/washington/grays_harbor/16000294/candidate.gltf
+    bytes: 843310
+    sha256: ad5ff2bbf76f07cf6e7ec0069a882d22cadcbe582c62d686a4d3f5de8a474c2c
+    web:
+    - ref: '16000294'
+      name: Hotel Morck
+      city: Aberdeen
+      county: Grays Harbor
+      address: 215 S. K St.
+      lon: -123.8189107
+      lat: 46.9728715
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d2baa7f0-04b2-4199-910c-250708e059b9
+      confidence: high
+      provisional: false
+      bytes: 843310
+      path: models/washington/grays_harbor/16000294/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Photos not digitized
+      - NW extension in footprint
+      - Terra cotta simplified
+      footprintMismatch: Photos not digitized; NW extension in footprint; Terra cotta simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000294.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000294.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000294
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '16000294'
@@ -567,23 +1199,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000294.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000294.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000294
+      model:
+        slug: '16000294'
+        name: Hotel Morck
+        nrhpRef: '16000294'
+        buildingId: d2baa7f0-04b2-4199-910c-250708e059b9
+        eaveHeightM: 17.5
+        totalHeightM: 18.3
+        lon: -123.8189107
+        lat: 46.9728715
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/16000294/candidate.gltf
+        bytes: 843310
+        sha256: ad5ff2bbf76f07cf6e7ec0069a882d22cadcbe582c62d686a4d3f5de8a474c2c
+        triangles: 5796
+        boundsM:
+        - 63.26
+        - 17.95
+        - 52.89
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/16000294/sculpt.py
+          review: models/washington/grays_harbor/16000294/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Classical Revival hotel poured concrete frame rectangular + NW extension, brick/terra cotta asphalt
+        roof, entry south wing roman brick; inferred multi-story hotel grid from footprint/height 14.3 m.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 47.2 x 40.7 m, fill 0.78, area 1506 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Photos not digitized; NW extension in footprint; Terra cotta simplified
+      anchor:
+        lon: -123.8189107
+        lat: 46.9728715
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id014
+        largestFix: bay pilasters missing; added pilasters, hotel grid unchanged.
+        regressionCheck: Stage 3 5628 tris bounds [63.26, 17.95, 52.89]; stage 5 5796 tris bounds [63.26, 17.95,
+          52.89]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   c3fd1cec-b61a-4ce8-ab50-d8ce70ad1154:
     gersId: c3fd1cec-b61a-4ce8-ab50-d8ce70ad1154
     nrhpRefs:
     - '100002405'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '100002405'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100002405/candidate.gltf
+    modelPath: models/washington/grays_harbor/100002405/candidate.gltf
+    bytes: 306526
+    sha256: 3725ffd061560045b743b8fdf8d5d4f2836e27c813c3e3d0f37f69fbe67d62b6
+    web:
+    - ref: '100002405'
+      name: Hulbert, Edward & Laura, House
+      city: Aberdeen
+      county: Grays Harbor
+      address: 807 N M St.
+      lon: -123.8280089
+      lat: 46.9779268
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: c3fd1cec-b61a-4ce8-ab50-d8ce70ad1154
+      confidence: high
+      provisional: false
+      bytes: 306526
+      path: models/washington/grays_harbor/100002405/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Photos not digitized
+      - Footprint fill 0.70
+      - Octagonal hall interior not modelled
+      footprintMismatch: Photos not digitized; Footprint fill 0.70; Octagonal hall interior not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002405.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002405.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002405
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id016
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '100002405'
@@ -629,6 +1361,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002405.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002405.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002405
+      model:
+        slug: '100002405'
+        name: Hulbert, Edward & Laura, House
+        nrhpRef: '100002405'
+        buildingId: c3fd1cec-b61a-4ce8-ab50-d8ce70ad1154
+        eaveHeightM: 8.5
+        totalHeightM: 12.0
+        lon: -123.8280089
+        lat: 46.9779268
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/100002405/candidate.gltf
+        bytes: 306526
+        sha256: 3725ffd061560045b743b8fdf8d5d4f2836e27c813c3e3d0f37f69fbe67d62b6
+        triangles: 2066
+        boundsM:
+        - 23.11
+        - 14.5
+        - 26.14
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/100002405/sculpt.py
+          review: models/washington/grays_harbor/100002405/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Queen Anne Free Classic house granite foundation weatherboard asphalt roof, octagonal reception hall,
+        bay windows/turret curved radiator, southeast turret bays, basement; inferred 2.5-story turret house from
+        S7.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 24.8 x 21.8 m, fill 0.70, area 381 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Photos not digitized; Footprint fill 0.70; Octagonal hall interior not modelled
+      anchor:
+        lon: -123.8280089
+        lat: 46.9779268
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id016
+        largestFix: tower windows missing; added tower windows, Queen Anne rhythm unchanged.
+        regressionCheck: Stage 3 1994 tris bounds [23.11, 14.5, 26.14]; stage 5 2066 tris bounds [23.11, 14.5, 26.14];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-07000741:
     gersId: null
     nrhpRefs:
@@ -651,8 +1445,8 @@ models:
         ref: '07000741'
         name: Kestner Homestead
         resourceType: district
-        address: Quinalt River Valley, .5 mi. N of Quinalt River Ranger Station, along west side of Kestner Creek, Quinalt
-          sub-distr
+        address: Quinalt River Valley, .5 mi. N of Quinalt River Ranger Station, along west side of Kestner Creek,
+          Quinalt sub-distr
         city: Port Angeles
         county: Grays Harbor
         certDate: 2007-07-
@@ -692,19 +1486,57 @@ models:
     gersId: 6abd524f-3e63-4588-a247-d96a647ab742
     nrhpRefs:
     - '98000846'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex lodge footprint fill 0.45; ships held, quality noted.'
+    heldRefs:
+    - '98000846'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 98000846/candidate.gltf
+    modelPath: models/washington/grays_harbor/98000846/candidate.gltf
+    bytes: 266389
+    sha256: 05cde26c94df4a31ea774357a2b7e9cde67253d11eef874fa31e177f7a5bafaf
+    web:
+    - ref: '98000846'
+      name: Lake Quinault Lodge
+      city: Lake Quinault
+      county: Grays Harbor
+      address: South Shore Rd.
+      lon: -123.8482217
+      lat: 47.4669648
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 6abd524f-3e63-4588-a247-d96a647ab742
+      confidence: high
+      provisional: false
+      bytes: 266389
+      path: models/washington/grays_harbor/98000846/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Complex footprint fill 0.45 wings/grounds
+      - Hexagon simplified square tower
+      - Photo distant
+      footprintMismatch: Complex footprint fill 0.45 wings/grounds; Hexagon simplified square tower; Photo distant
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000846.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000846.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000846
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id018
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex lodge footprint fill 0.45; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '98000846'
@@ -750,23 +1582,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000846.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000846.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000846
+      model:
+        slug: '98000846'
+        name: Lake Quinault Lodge
+        nrhpRef: '98000846'
+        buildingId: 6abd524f-3e63-4588-a247-d96a647ab742
+        eaveHeightM: 9.5
+        totalHeightM: 14.5
+        lon: -123.8482217
+        lat: 47.4669648
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/98000846/candidate.gltf
+        bytes: 266389
+        sha256: 05cde26c94df4a31ea774357a2b7e9cde67253d11eef874fa31e177f7a5bafaf
+        triangles: 1791
+        boundsM:
+        - 78.77
+        - 17.5
+        - 70.47
+        held: true
+        heldReason: 'Footprint fit 2.5: complex lodge footprint fill 0.45; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/98000846/sculpt.py
+          review: models/washington/grays_harbor/98000846/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Rustic Colonial Revival lodge wood frame cedar shingle walls/roof concrete foundation, two floors steep
+        central roof, two projecting lake wings, dominant three-story hexagon pyramidal roof ambulatory around colossal
+        stone chimney.'
+      - 'Photos p.1 viewed: distant lodge/lake setting small; detail S7-led.'
+      - Overture 2026-12-16.0 footprint 66.5 x 40.4 m, fill 0.45, area 1215 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Complex footprint fill 0.45 wings/grounds; Hexagon simplified square tower; Photo distant
+      anchor:
+        lon: -123.8482217
+        lat: 47.4669648
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id018
+        largestFix: hexagon tower windows missing; added tower windows, lodge rhythm unchanged.
+        regressionCheck: Stage 3 1759 tris bounds [78.77, 17.5, 70.47]; stage 5 1791 tris bounds [78.77, 17.5, 70.47];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   7d2562fb-87cb-4b01-bc22-6b67b60ee7dc:
     gersId: 7d2562fb-87cb-4b01-bc22-6b67b60ee7dc
     nrhpRefs:
     - '90001073'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001073/candidate.gltf
+    modelPath: models/washington/grays_harbor/90001073/candidate.gltf
+    bytes: 228378
+    sha256: 62046dd76d71cd290c81664e4c9cd6f09d6ccfcfe5bb3aa107c592e1d0fc4cee
+    web:
+    - ref: '90001073'
+      name: Lytle, Joseph, Home
+      city: Hoquiam
+      county: Grays Harbor
+      address: 509 Chenault
+      lon: -123.8911979
+      lat: 46.9839842
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 7d2562fb-87cb-4b01-bc22-6b67b60ee7dc
+      confidence: high
+      provisional: false
+      bytes: 228378
+      path: models/washington/grays_harbor/90001073/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Cutaway bay/circular balcony simplified tower
+      - Carriage house separate
+      footprintMismatch: Cutaway bay/circular balcony simplified tower; Carriage house separate
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001073.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001073.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001073
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id020
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '90001073'
@@ -813,23 +1743,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001073.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001073.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001073
+      model:
+        slug: '90001073'
+        name: Lytle, Joseph, Home
+        nrhpRef: '90001073'
+        buildingId: 7d2562fb-87cb-4b01-bc22-6b67b60ee7dc
+        eaveHeightM: 8.8
+        totalHeightM: 12.2
+        lon: -123.8911979
+        lat: 46.9839842
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/90001073/candidate.gltf
+        bytes: 228378
+        sha256: 62046dd76d71cd290c81664e4c9cd6f09d6ccfcfe5bb3aa107c592e1d0fc4cee
+        triangles: 1524
+        boundsM:
+        - 13.73
+        - 13.1
+        - 22.27
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/90001073/sculpt.py
+          review: models/washington/grays_harbor/90001073/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Queen Anne 2.5-story wood frame irregular multiple roofs porches bays sidings ornament, rectangular
+        35x50 ft stone foundation, clapboard first belt course, boxed eaves bargeboards stick/shingle gables, south
+        two-story cutaway bay pedimented gable, veranda wrap pediment entry, circular balcony conical roof, carriage
+        house separate.'
+      - 'Photos p.1 viewed: front south facade, veranda/balcony, gables, steps.'
+      - Overture 2026-12-16.0 footprint 12.5 x 20.4 m, fill 0.85, area 217 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: Cutaway bay/circular balcony simplified tower; Carriage house separate
+      anchor:
+        lon: -123.8911979
+        lat: 46.9839842
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id020
+        largestFix: veranda/balcony rail missing; added rail, Queen Anne rhythm unchanged.
+        regressionCheck: Stage 3 1366 tris bounds [13.73, 13.1, 22.27]; stage 5 1524 tris bounds [13.73, 13.1, 22.27];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   e28d8edc-62a0-458e-aed8-df83ee328bb8:
     gersId: e28d8edc-62a0-458e-aed8-df83ee328bb8
     nrhpRefs:
     - 07000934
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 07000934/candidate.gltf
+    modelPath: models/washington/grays_harbor/07000934/candidate.gltf
+    bytes: 255177
+    sha256: fe7baa8659597cf2ebd5fd8d63e4bc1bb2b2dfbc26eef67c40a7f226b21fc20c
+    web:
+    - ref: 07000934
+      name: Masonic Temple--Hoquiam
+      city: Hoquiam
+      county: Grays Harbor
+      address: 510 8th St.
+      lon: -123.8884287
+      lat: 46.9768852
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e28d8edc-62a0-458e-aed8-df83ee328bb8
+      confidence: medium
+      provisional: false
+      bytes: 255177
+      path: models/washington/grays_harbor/07000934/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Photos not digitized
+      - Teutonic cross cornice simplified band
+      footprintMismatch: Photos not digitized; Teutonic cross cornice simplified band
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000934.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000934.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000934
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id022
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: 07000934
@@ -875,6 +1902,66 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000934.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000934.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000934
+      model:
+        slug: 07000934
+        name: Masonic Temple--Hoquiam
+        nrhpRef: 07000934
+        buildingId: e28d8edc-62a0-458e-aed8-df83ee328bb8
+        eaveHeightM: 11.5
+        totalHeightM: 12.2
+        lon: -123.8884287
+        lat: 46.9768852
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/07000934/candidate.gltf
+        bytes: 255177
+        sha256: fe7baa8659597cf2ebd5fd8d63e4bc1bb2b2dfbc26eef67c40a7f226b21fc20c
+        triangles: 1710
+        boundsM:
+        - 30.33
+        - 11.95
+        - 30.99
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/07000934/sculpt.py
+          review: models/washington/grays_harbor/07000934/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Beaux Arts Masonic Temple concrete frame raked Rugby brick common bond, grand K Street entrance surround
+        lodge/ballroom second floor, parapet cast stone cornice Teutonic crosses decorative brickwork.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 31.3 x 12.3 m, fill 0.95, area 364 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Photos not digitized; Teutonic cross cornice simplified band
+      anchor:
+        lon: -123.8884287
+        lat: 46.9768852
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id022
+        largestFix: bay pilasters missing; added pilasters, temple grid unchanged. Crosses not fabricated.
+        regressionCheck: Stage 3 1566 tris bounds [30.33, 11.95, 30.99]; stage 5 1710 tris bounds [30.33, 11.95,
+          30.99]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-96000842:
     gersId: null
     nrhpRefs:
@@ -937,19 +2024,55 @@ models:
     gersId: 8207f49b-93a5-48d6-9c1f-7d55fd4a1189
     nrhpRefs:
     - '85001942'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '85001942'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001942/candidate.gltf
+    modelPath: models/washington/grays_harbor/85001942/candidate.gltf
+    bytes: 192651
+    sha256: b0a6bbe8387df10a90b03d716f77b4ac0c7ee6df427cb3248bc5ecc7166af67f
+    web:
+    - ref: '85001942'
+      name: McTaggert, Lachlin, House
+      city: Hoquiam
+      county: Grays Harbor
+      address: 2240 L St.
+      lon: -123.8941265
+      lat: 46.9782493
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 8207f49b-93a5-48d6-9c1f-7d55fd4a1189
+      confidence: low
+      provisional: true
+      bytes: 192651
+      path: models/washington/grays_harbor/85001942/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Low-confidence match
+      - Tuscan columns simplified
+      footprintMismatch: Low-confidence match; Tuscan columns simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001942.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001942.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001942
+      matchEvidence:
+      - NRHP point 2.5 m from footprint
+      judgeSelfCheck: &id024
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '85001942'
@@ -996,23 +2119,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001942.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001942.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001942
+      model:
+        slug: '85001942'
+        name: McTaggert, Lachlin, House
+        nrhpRef: '85001942'
+        buildingId: 8207f49b-93a5-48d6-9c1f-7d55fd4a1189
+        eaveHeightM: 8.2
+        totalHeightM: 11.0
+        lon: -123.8941265
+        lat: 46.9782493
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/85001942/candidate.gltf
+        bytes: 192651
+        sha256: b0a6bbe8387df10a90b03d716f77b4ac0c7ee6df427cb3248bc5ecc7166af67f
+        triangles: 1276
+        boundsM:
+        - 19.4
+        - 11.9
+        - 19.37
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/85001942/sculpt.py
+          review: models/washington/grays_harbor/85001942/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: American Foursquare 2.5-story concrete foundation, hip roof shed dormer front exposed rafters, offset
+        entry flat porch Tuscan columns balustrade, box massing low hip overhang central dormer; photo east/south
+        elevations white house, porch/balcony, chimney.'
+      - 'Photos p.1 viewed: east/south elevations, Foursquare, porch.'
+      - Overture 2026-12-16.0 footprint 15.3 x 11.2 m, fill 0.99, area 170 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: Low-confidence match; Tuscan columns simplified
+      anchor:
+        lon: -123.8941265
+        lat: 46.9782493
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id024
+        largestFix: porch balustrade/rail missing; added rail, Foursquare rhythm unchanged.
+        regressionCheck: Stage 3 1118 tris bounds [19.4, 11.9, 19.37]; stage 5 1276 tris bounds [19.4, 11.9, 19.37];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4472a1bb-70b6-4434-b405-d7bd18ece0f2:
     gersId: 4472a1bb-70b6-4434-b405-d7bd18ece0f2
     nrhpRefs:
     - '92001291'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence smaller footprint; ships held, quality noted.'
+    heldRefs:
+    - '92001291'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92001291/candidate.gltf
+    modelPath: models/washington/grays_harbor/92001291/candidate.gltf
+    bytes: 128140
+    sha256: 105251db18f8dd7709930b6ef63ce586fceb38da043d358b909af1ca365f97af
+    web:
+    - ref: '92001291'
+      name: Mickelson, Ole, Cabin
+      city: Quinault
+      county: Grays Harbor
+      address: Lot 46, S shore Lake Quinault, between Willaby Cr. and Falls Cr.
+      lon: -123.854527
+      lat: 47.4645702
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4472a1bb-70b6-4434-b405-d7bd18ece0f2
+      confidence: low
+      provisional: true
+      bytes: 128140
+      path: models/washington/grays_harbor/92001291/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Low-confidence/smaller footprint
+      - Waterfront wing/slope simplified
+      - Log siding approximated
+      footprintMismatch: Low-confidence/smaller footprint; Waterfront wing/slope simplified; Log siding approximated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001291.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001291.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001291
+      matchEvidence:
+      - NRHP point 2.4 m from footprint
+      judgeSelfCheck: &id026
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.0
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence smaller footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '92001291'
@@ -1059,23 +2280,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001291.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001291.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001291
+      model:
+        slug: '92001291'
+        name: Mickelson, Ole, Cabin
+        nrhpRef: '92001291'
+        buildingId: 4472a1bb-70b6-4434-b405-d7bd18ece0f2
+        eaveHeightM: 5.8
+        totalHeightM: 8.6
+        lon: -123.854527
+        lat: 47.4645702
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/92001291/candidate.gltf
+        bytes: 128140
+        sha256: 105251db18f8dd7709930b6ef63ce586fceb38da043d358b909af1ca365f97af
+        triangles: 838
+        boundsM:
+        - 10.28
+        - 9.5
+        - 11.37
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence smaller footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/92001291/sculpt.py
+          review: models/washington/grays_harbor/92001291/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Rustic log-siding cabin side gable ~40 ft south/north, 25 ft sides, two-story waterfront wing lower
+        ground story slope, wood frame concrete block foundation, brick chimney rear addition, log-effect siding;
+        photo south facade log walls, gable/dormer, porch entry, chimney. Footprint 56 m2 smaller.'
+      - 'Photos p.1 viewed: south facade NW, log cabin, gable, chimney.'
+      - Overture 2026-12-16.0 footprint 8.6 x 6.5 m, fill 1.00, area 56 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Low-confidence/smaller footprint; Waterfront wing/slope simplified; Log siding approximated
+      anchor:
+        lon: -123.854527
+        lat: 47.4645702
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.0
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id026
+        largestFix: porch rail missing; added rail, log rhythm unchanged.
+        regressionCheck: Stage 3 680 tris bounds [10.28, 9.5, 11.37]; stage 5 838 tris bounds [10.28, 9.5, 11.37];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   77e155df-bdb5-4d6f-935a-dec209504b02:
     gersId: 77e155df-bdb5-4d6f-935a-dec209504b02
     nrhpRefs:
     - '79002533'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '79002533'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002533/candidate.gltf
+    modelPath: models/washington/grays_harbor/79002533/candidate.gltf
+    bytes: 227884
+    sha256: 2aef3818cb198c0ecb6a8ee35e2602f44e3e74dc020c69818bd66143169a9e17
+    web:
+    - ref: '79002533'
+      name: Polson, F. Arnold, House and Polson, Alex, Grounds
+      city: Hoquiam
+      county: Grays Harbor
+      address: 1611 Riverside Ave.
+      lon: -123.8806213
+      lat: 46.9787961
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 77e155df-bdb5-4d6f-935a-dec209504b02
+      confidence: medium
+      provisional: false
+      bytes: 227884
+      path: models/washington/grays_harbor/79002533/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Garage wing/grounds in footprint
+      - Piling foundation simplified
+      footprintMismatch: Garage wing/grounds in footprint; Piling foundation simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002533.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002533.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002533
+      matchEvidence:
+      - NRHP point 25.8 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.40
+      judgeSelfCheck: &id028
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '79002533'
@@ -1123,23 +2445,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002533.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002533.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002533
+      model:
+        slug: '79002533'
+        name: Polson, F. Arnold, House and Polson, Alex, Grounds
+        nrhpRef: '79002533'
+        buildingId: 77e155df-bdb5-4d6f-935a-dec209504b02
+        eaveHeightM: 7.2
+        totalHeightM: 10.0
+        lon: -123.8806213
+        lat: 46.9787961
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/79002533/candidate.gltf
+        bytes: 227884
+        sha256: 2aef3818cb198c0ecb6a8ee35e2602f44e3e74dc020c69818bd66143169a9e17
+        triangles: 1526
+        boundsM:
+        - 30.76
+        - 10.9
+        - 37.65
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/79002533/sculpt.py
+          review: models/washington/grays_harbor/79002533/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Colonial house cedar shingle siding/roofing, garage wing 1.5-story northeast, timber/double piling
+        foundation, grounds; photo south main facade long dark shingle house, white windows, central portico/entry,
+        dormers, wings.'
+      - 'Photos p.1 viewed: south main facade, long Colonial house, portico.'
+      - Overture 2026-12-16.0 footprint 36.0 x 11.9 m, fill 0.78, area 335 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Garage wing/grounds in footprint; Piling foundation simplified
+      anchor:
+        lon: -123.8806213
+        lat: 46.9787961
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id028
+        largestFix: portico rail missing; added rail, Colonial rhythm unchanged.
+        regressionCheck: Stage 3 1368 tris bounds [30.76, 10.9, 37.65]; stage 5 1526 tris bounds [30.76, 10.9, 37.65];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   4ab2db27-d2d2-417f-ba88-b875714f9680:
     gersId: 4ab2db27-d2d2-417f-ba88-b875714f9680
     nrhpRefs:
     - '78002745'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 1.5: ship matched to pavilion footprint; ships held as non-building pending rematch/removal.'
+    heldRefs:
+    - '78002745'
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002745/candidate.gltf
+    modelPath: models/washington/grays_harbor/78002745/candidate.gltf
+    bytes: 103783
+    sha256: af643bc793acc599310279531b1f65492b4d70029830132492f71634772141f3
+    web:
+    - ref: '78002745'
+      name: SIERRA (motor ship)
+      city: Aberdeen
+      county: Grays Harbor
+      address: 1401 Sargent Blvd.
+      lon: -123.800021
+      lat: 46.9770765
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 4ab2db27-d2d2-417f-ba88-b875714f9680
+      confidence: low
+      provisional: true
+      bytes: 103783
+      path: models/washington/grays_harbor/78002745/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Ship not building; footprint is Rotary Log Pavilion likely wrong
+      - Hull/hatches/mast simplified massing
+      footprintMismatch: Ship not building; footprint is Rotary Log Pavilion likely wrong; Hull/hatches/mast simplified
+        massing
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002745.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002745.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002745
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id030
+        massing: 2.5
+        openings: 2.5
+        features: 3.0
+        materials: 3.0
+        footprint: 1.5
+        mean: 2.5
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 1.5: ship matched to pavilion footprint; ships held as non-building pending rematch/removal.'
     metadata:
       nrhp:
         ref: '78002745'
@@ -1187,23 +2608,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002745.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002745.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002745
+      model:
+        slug: '78002745'
+        name: SIERRA (motor ship)
+        nrhpRef: '78002745'
+        buildingId: 4ab2db27-d2d2-417f-ba88-b875714f9680
+        eaveHeightM: 5.5
+        totalHeightM: 8.5
+        lon: -123.800021
+        lat: 46.9770765
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/78002745/candidate.gltf
+        bytes: 103783
+        sha256: af643bc793acc599310279531b1f65492b4d70029830132492f71634772141f3
+        triangles: 682
+        boundsM:
+        - 33.34
+        - 9.4
+        - 34.54
+        held: true
+        heldReason: 'Footprint fit 1.5: ship matched to pavilion footprint; ships held as non-building pending rematch/removal.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/78002745/sculpt.py
+          review: models/washington/grays_harbor/78002745/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: SIERRA motor ship, not a building: 210.6 ft long 42.5 ft beam, cargo holds/hatches forward/aft engine
+        room, listed/damaged towed port. Matched footprint named Rotary Log Pavilion, low-confidence wrong identity.
+        Model is held ship-hull massing on footprint, explicitly non-building/wrong footprint.'
+      - 'Photos p.1 viewed: ship afloat Chahalis River, hull/superstructure/mast.'
+      - Overture 2026-12-16.0 footprint 27.7 x 29.2 m, fill 0.87, area 704 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Ship not building; footprint is Rotary Log Pavilion likely wrong; Hull/hatches/mast simplified
+        massing
+      anchor:
+        lon: -123.800021
+        lat: 46.9770765
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.5
+          materials: 3.0
+          footprint: 1.5
+          mean: 2.4
+        finalScores: *id030
+        largestFix: hull band/sign emphasis added; ship remains held non-building, lettering not fabricated.
+        regressionCheck: Stage 3 680 tris bounds [33.34, 9.4, 34.54]; stage 5 682 tris bounds [33.34, 9.4, 34.54];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   957a0910-dc8d-4f76-a19d-2e296a72b48d:
     gersId: 957a0910-dc8d-4f76-a19d-2e296a72b48d
     nrhpRefs:
     - '87001334'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87001334/candidate.gltf
+    modelPath: models/washington/grays_harbor/87001334/candidate.gltf
+    bytes: 391489
+    sha256: 5ca47b481ce59484a2cd648dd5c12514f65bcbeaf537724dfc167a2abc713065
+    web:
+    - ref: '87001334'
+      name: Seventh Street Theater
+      city: Hoquiam
+      county: Grays Harbor
+      address: 313 Seventh St.
+      lon: -123.8855682
+      lat: 46.9774887
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 957a0910-dc8d-4f76-a19d-2e296a72b48d
+      confidence: medium
+      provisional: false
+      bytes: 391489
+      path: models/washington/grays_harbor/87001334/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Flyloft/auditorium volume simplified
+      - Tile/lead ornament simplified
+      - Marquee lettering not fabricated
+      footprintMismatch: Flyloft/auditorium volume simplified; Tile/lead ornament simplified; Marquee lettering
+        not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001334.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001334.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001334
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id032
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '87001334'
@@ -1250,23 +2771,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001334.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001334.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001334
+      model:
+        slug: '87001334'
+        name: Seventh Street Theater
+        nrhpRef: '87001334'
+        buildingId: 957a0910-dc8d-4f76-a19d-2e296a72b48d
+        eaveHeightM: 12.5
+        totalHeightM: 15.5
+        lon: -123.8855682
+        lat: 46.9774887
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/87001334/candidate.gltf
+        bytes: 391489
+        sha256: 5ca47b481ce59484a2cd648dd5c12514f65bcbeaf537724dfc167a2abc713065
+        triangles: 2680
+        boundsM:
+        - 56.89
+        - 15.5
+        - 56.36
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/87001334/sculpt.py
+          review: models/washington/grays_harbor/87001334/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Theater steel/timber reinforced concrete pilings 1 to 3.5 stories, planar upper facade, shop/exit large
+        glass storefronts, hip roof front gable half story clay tiles flyloft, central bay recesses columns balconies,
+        corner one-story bay, arched marquee recessed entrance tile ticket booth, balcony door cartouche.'
+      - 'Photos p.1 viewed: front facade SE, central gable/arch openings, marquee/storefront.'
+      - Overture 2026-12-16.0 footprint 48.3 x 30.5 m, fill 0.97, area 1431 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Flyloft/auditorium volume simplified; Tile/lead ornament simplified; Marquee lettering
+        not fabricated
+      anchor:
+        lon: -123.8855682
+        lat: 46.9774887
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id032
+        largestFix: central bay pilasters missing; added pilasters, marquee/arch rhythm unchanged.
+        regressionCheck: Stage 3 2512 tris bounds [56.89, 15.5, 56.36]; stage 5 2680 tris bounds [56.89, 15.5, 56.36];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   eaa3be6b-eb34-4dd0-9522-d5fc0716f795:
     gersId: eaa3be6b-eb34-4dd0-9522-d5fc0716f795
     nrhpRefs:
     - '91000645'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000645/candidate.gltf
+    modelPath: models/washington/grays_harbor/91000645/candidate.gltf
+    bytes: 414674
+    sha256: 33d3d14b09adae051899e9ac062575041b31b2dcbc1c25b089f1c831fb2c8768
+    web:
+    - ref: '91000645'
+      name: US Post Office--Hoquiam Main
+      city: Hoquiam
+      county: Grays Harbor
+      address: 620 Eighth St.
+      lon: -123.8879396
+      lat: 46.9747451
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: eaa3be6b-eb34-4dd0-9522-d5fc0716f795
+      confidence: medium
+      provisional: false
+      bytes: 414674
+      path: models/washington/grays_harbor/91000645/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id033
+      - Wings roofed at main eave
+      - Glass marquee sidewalls simplified
+      footprintMismatch: Wings roofed at main eave; Glass marquee sidewalls simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000645.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000645.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000645
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000645'
@@ -1312,23 +2930,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000645.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000645.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000645
+      model:
+        slug: '91000645'
+        name: US Post Office--Hoquiam Main
+        nrhpRef: '91000645'
+        buildingId: eaa3be6b-eb34-4dd0-9522-d5fc0716f795
+        eaveHeightM: 12.5
+        totalHeightM: 13.2
+        lon: -123.8879396
+        lat: 46.9747451
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/91000645/candidate.gltf
+        bytes: 414674
+        sha256: 33d3d14b09adae051899e9ac062575041b31b2dcbc1c25b089f1c831fb2c8768
+        triangles: 2841
+        boundsM:
+        - 33.73
+        - 12.95
+        - 33.58
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/91000645/sculpt.py
+          review: models/washington/grays_harbor/91000645/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Neoclassical/Art Deco post office three stories raised concrete foundation timber pilings, stucco over
+        brick sandstone, facade three-bay centre single-bay wings, entry marquee glass sidewalls, granite steps
+        sandstone buttresses, 12/12 sash transoms flat-arch extension bays.'
+      - 'Photos p.1 viewed: stucco block, cornice, entry marquee, window grid.'
+      - Overture 2026-12-16.0 footprint 31.6 x 23.0 m, fill 0.83, area 603 m2; anchor footprint vertex-mean.
+      gaps: *id033
+      iterations: 5
+      judgeSelfCheck: *id034
+      footprintMismatch: Wings roofed at main eave; Glass marquee sidewalls simplified
+      anchor:
+        lon: -123.8879396
+        lat: 46.9747451
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id034
+        largestFix: bay pilasters missing; added pilasters, three-section rhythm unchanged.
+        regressionCheck: Stage 3 2721 tris bounds [33.73, 12.95, 33.58]; stage 5 2841 tris bounds [33.73, 12.95,
+          33.58]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   29652374-dcf2-41af-b40b-1aa154e6cf9a:
     gersId: 29652374-dcf2-41af-b40b-1aa154e6cf9a
     nrhpRefs:
     - '91000649'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Grays Harbor
     countySlug: grays_harbor
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000649/candidate.gltf
+    modelPath: models/washington/grays_harbor/91000649/candidate.gltf
+    bytes: 122316
+    sha256: 45fecdcd487fcb35178da3eeb91eb9f425a6389af659e4e8200a3a6c92c30c9f
+    web:
+    - ref: '91000649'
+      name: US Post Office--Montesano Main
+      city: Montesano
+      county: Grays Harbor
+      address: 211 Pioneer Ave. N.
+      lon: -123.6023884
+      lat: 46.9793358
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 29652374-dcf2-41af-b40b-1aa154e6cf9a
+      confidence: medium
+      provisional: false
+      bytes: 122316
+      path: models/washington/grays_harbor/91000649/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Raised lettering not fabricated
+      - Central salient simplified
+      footprintMismatch: Raised lettering not fabricated; Central salient simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000649.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000649.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000649
+      matchEvidence:
+      - NRHP point 3.5 m from footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id036
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000649'
@@ -1375,3 +3090,65 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000649.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000649.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000649
+      model:
+        slug: '91000649'
+        name: US Post Office--Montesano Main
+        nrhpRef: '91000649'
+        buildingId: 29652374-dcf2-41af-b40b-1aa154e6cf9a
+        eaveHeightM: 6.8
+        totalHeightM: 7.5
+        lon: -123.6023884
+        lat: 46.9793358
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/grays_harbor/91000649/candidate.gltf
+        bytes: 122316
+        sha256: 45fecdcd487fcb35178da3eeb91eb9f425a6389af659e4e8200a3a6c92c30c9f
+        triangles: 792
+        boundsM:
+        - 20.98
+        - 8.4
+        - 17.26
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/grays_harbor/91000649/sculpt.py
+          review: models/washington/grays_harbor/91000649/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Moderne Starved Classicism brick post office symmetrical five flat-arch bays projecting central salient
+        wings, concrete basement watertable cast concrete/brick soldier courses, concrete steps buttresses landing,
+        belt course/frieze raised lettering parapet coping, plain brick facade cast sills.'
+      - 'Photos p.1 viewed: dark brick block, central entry, flat parapet, chimney.'
+      - Overture 2026-12-16.0 footprint 20.6 x 16.0 m, fill 0.97, area 320 m2; anchor footprint vertex-mean.
+      gaps: *id035
+      iterations: 5
+      judgeSelfCheck: *id036
+      footprintMismatch: Raised lettering not fabricated; Central salient simplified
+      anchor:
+        lon: -123.6023884
+        lat: 46.9793358
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id036
+        largestFix: frieze sign band weak; added band (lettering not fabricated), five-bay rhythm redistributed
+          unchanged.
+        regressionCheck: Stage 3 790 tris bounds [20.98, 8.4, 17.26]; stage 5 792 tris bounds [20.98, 8.4, 17.26];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.

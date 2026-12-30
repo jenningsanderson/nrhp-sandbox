@@ -5,11 +5,11 @@ countySlug: garfield
 overtureRelease: 2026-12-16.0
 counts:
   entries: 3
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 2
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-03000811:
     gersId: null
@@ -73,19 +73,57 @@ models:
     gersId: f14c5186-0e61-45ed-a938-9c22624d662e
     nrhpRefs:
     - '74001951'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Garfield
     countySlug: garfield
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001951/candidate.gltf
+    modelPath: models/washington/garfield/74001951/candidate.gltf
+    bytes: 125416
+    sha256: 43b51f4a19142df38173a6a9b7592af810b758b67ce480f24cfb094347131dd9
+    web:
+    - ref: '74001951'
+      name: Garfield County Courthouse
+      city: Pomeroy
+      county: Garfield
+      address: 8th and Main Sts.
+      lon: -117.6020477
+      lat: 46.4749559
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f14c5186-0e61-45ed-a938-9c22624d662e
+      confidence: medium
+      provisional: false
+      bytes: 125416
+      path: models/washington/garfield/74001951/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Footprint long thin diagonal polygon incompatible with plan; evidence form 24x13m centred on anchor, footprint
+        fit low
+      - Clock/lettering simplified; semicircular east bay omitted
+      - Rear inferred plain
+      footprintMismatch: Footprint polygon incompatible with S7/photo plan.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001951.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001951.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001951
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+      judgeMean: 3.2
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '74001951'
@@ -126,10 +164,27 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001951.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001951.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001951
+      materials: *id001
+      model:
+        slug: '74001951'
+        name: Garfield County Courthouse
+        nrhpRef: '74001951'
+        buildingId: f14c5186-0e61-45ed-a938-9c22624d662e
+        eaveHeightM: 8.6
+        totalHeightM: 12.4
+        lon: -117.6020477
+        lat: 46.4749559
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/garfield/74001951/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.2
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: two-story brick Victorian painted white, rusticated stone foundation, south front in thirds
+          by two projecting towers, octagonal clock tower with arched windows/GARFIELD/convex pyramid roof/clock
+          dormer, entrance porch 1901, belt courses, stepped medium hip roof, east gable dormer, chimney behind
+          tower. Photo viewed.'
+        gaps: *id003
   unmatched-74001952:
     gersId: null
     nrhpRefs:

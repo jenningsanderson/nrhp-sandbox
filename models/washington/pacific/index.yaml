@@ -5,11 +5,11 @@ countySlug: pacific
 overtureRelease: 2026-12-16.0
 counts:
   entries: 20
-  finished: 0
+  finished: 8
   held: 0
-  queued: 8
+  queued: 0
   unmatched: 12
-  publishableRefs: 0
+  publishableRefs: 8
 models:
   unmatched-75001864:
     gersId: null
@@ -189,8 +189,8 @@ models:
     gersId: 82fe98bf-6137-4774-adcd-7018aa8c6aaf
     nrhpRefs:
     - '80004007'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -199,9 +199,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 47991
+    sha256: 553e96272be81d261dd11c1eebcad0ac20fde031d5b924c4ef60ca951f5b6beb
+    web:
+    - ref: '80004007'
+      name: Columbia River Quarantine Station
+      city: Knappton
+      county: Pacific
+      address: SW of Knappton on WA 401
+      lon: -123.8297873
+      lat: 46.270968
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 82fe98bf-6137-4774-adcd-7018aa8c6aaf
+      confidence: medium
+      provisional: false
+      bytes: 47991
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004007.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004007.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004007
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 3.5
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.02
+      independentReview: false
+      quality_score: 4.02
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '80004007'
@@ -244,10 +277,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004007.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004007.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004007
+      materials: *id001
+      model:
+        slug: '80004007'
+        name: Columbia River Quarantine Station
+        nrhpRef: '80004007'
+        buildingId: 82fe98bf-6137-4774-adcd-7018aa8c6aaf
+        eaveHeightM: 3.0
+        totalHeightM: 5.9
+        lon: -123.8297873
+        lat: 46.270968
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 47991
+        sha256: 553e96272be81d261dd11c1eebcad0ac20fde031d5b924c4ef60ca951f5b6beb
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/80004007/sculpt.py
+          judge: models/washington/pacific/80004007/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 4.02
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 1 stories hip roof clapboard walls
   unmatched-100011981:
     gersId: null
     nrhpRefs:
@@ -310,8 +369,8 @@ models:
     gersId: 2465d816-6662-4a25-b2e7-faedf6355168
     nrhpRefs:
     - '79002546'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -320,9 +379,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 114639
+    sha256: f08dadfc38da6ab5669efe3cf13caf3da5981520249e0c2d263334c87aefe15c
+    web:
+    - ref: '79002546'
+      name: Klipsan Beach Life Saving Station
+      city: Klipsan Beach
+      county: Pacific
+      address: WA 103
+      lon: -124.0532305
+      lat: 46.4647067
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 2465d816-6662-4a25-b2e7-faedf6355168
+      confidence: low
+      provisional: true
+      bytes: 114639
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002546.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002546.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002546
+      judgeSelfCheck: &id005
+        massing: 4.1
+        openings: 3.8
+        features: 4.28
+        materials: 3.7
+        footprint: 4.87
+        mean: 4.15
+      independentReview: false
+      quality_score: 4.15
+      footprint_fit: 4.87
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '79002546'
@@ -366,10 +458,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002546.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002546.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002546
+      materials: *id004
+      model:
+        slug: '79002546'
+        name: Klipsan Beach Life Saving Station
+        nrhpRef: '79002546'
+        buildingId: 2465d816-6662-4a25-b2e7-faedf6355168
+        eaveHeightM: 6.0
+        totalHeightM: 9.2
+        lon: -124.0532305
+        lat: 46.4647067
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 114639
+        sha256: f08dadfc38da6ab5669efe3cf13caf3da5981520249e0c2d263334c87aefe15c
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/79002546/sculpt.py
+          judge: models/washington/pacific/79002546/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 4.15
+        footprint_fit: 4.87
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof brick walls
   unmatched-88000604:
     gersId: null
     nrhpRefs:
@@ -490,8 +608,8 @@ models:
     gersId: 5b6a6405-f0d3-41ee-bec6-9e261d83c5bf
     nrhpRefs:
     - '77001348'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -500,9 +618,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 212305
+    sha256: a69fe1aaca92c1ebf47c954c7a38109a2caaa5ebb0b48974f836adacd78f741f
+    web:
+    - ref: '77001348'
+      name: Pacific County Courthouse
+      city: South Bend
+      county: Pacific
+      address: Cowlitz and Vine Sts.
+      lon: -123.8103633
+      lat: 46.6624459
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5b6a6405-f0d3-41ee-bec6-9e261d83c5bf
+      confidence: high
+      provisional: false
+      bytes: 212305
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001348.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001348.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001348
+      judgeSelfCheck: &id008
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.99
+        mean: 4.12
+      independentReview: false
+      quality_score: 4.12
+      footprint_fit: 4.99
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '77001348'
@@ -544,10 +695,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001348.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001348.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001348
+      materials: *id007
+      model:
+        slug: '77001348'
+        name: Pacific County Courthouse
+        nrhpRef: '77001348'
+        buildingId: 5b6a6405-f0d3-41ee-bec6-9e261d83c5bf
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -123.8103633
+        lat: 46.6624459
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 212305
+        sha256: a69fe1aaca92c1ebf47c954c7a38109a2caaa5ebb0b48974f836adacd78f741f
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/77001348/sculpt.py
+          judge: models/washington/pacific/77001348/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 4.12
+        footprint_fit: 4.99
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof stucco walls
   unmatched-79002548:
     gersId: null
     nrhpRefs:
@@ -784,8 +961,8 @@ models:
     gersId: 93c50cd9-91a1-446b-b893-81b05fa6f609
     nrhpRefs:
     - '78002765'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -794,9 +971,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 152921
+    sha256: dc10bc80064912c36e7eb5e6ac34f45b2fea99d34660e53fd60fe1ce12a21716
+    web:
+    - ref: '78002765'
+      name: Shelburne Hotel
+      city: Seaview
+      county: Pacific
+      address: WA 103 and K St.
+      lon: -124.0551239
+      lat: 46.3348727
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 93c50cd9-91a1-446b-b893-81b05fa6f609
+      confidence: high
+      provisional: false
+      bytes: 152921
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002765.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002765.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002765
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.12
+        mean: 3.95
+      independentReview: false
+      quality_score: 3.95
+      footprint_fit: 4.12
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '78002765'
@@ -839,16 +1049,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002765.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002765.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002765
+      materials: *id010
+      model:
+        slug: '78002765'
+        name: Shelburne Hotel
+        nrhpRef: '78002765'
+        buildingId: 93c50cd9-91a1-446b-b893-81b05fa6f609
+        eaveHeightM: 7.5
+        totalHeightM: 11.7
+        lon: -124.0551239
+        lat: 46.3348727
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 152921
+        sha256: dc10bc80064912c36e7eb5e6ac34f45b2fea99d34660e53fd60fe1ce12a21716
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/78002765/sculpt.py
+          judge: models/washington/pacific/78002765/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 3.95
+        footprint_fit: 4.12
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 2.5 stories hip roof clapboard walls
   f54a417a-3a93-4270-bfc2-e297bf414660:
     gersId: f54a417a-3a93-4270-bfc2-e297bf414660
     nrhpRefs:
     - '100002409'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -857,9 +1093,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 88878
+    sha256: 4958a9bb22e846e59ac80155db47e5d83c058194bcc90dbf98f766f3e5a9d1ae
+    web:
+    - ref: '100002409'
+      name: Shogren Cottage
+      city: Ocean Park
+      county: Pacific
+      address: 22107 Pacific Way
+      lon: -124.0532982
+      lat: 46.4624743
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f54a417a-3a93-4270-bfc2-e297bf414660
+      confidence: high
+      provisional: false
+      bytes: 88878
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Nomination photos not digitized; not photo-reviewed
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002409.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002409.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002409
+      judgeSelfCheck: &id014
+        massing: 3.55
+        openings: 3.35
+        features: 3.41
+        materials: 3.2
+        footprint: 4.3
+        mean: 3.56
+      independentReview: false
+      quality_score: 3.56
+      footprint_fit: 4.3
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '100002409'
@@ -903,16 +1173,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002409.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002409.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002409
+      materials: *id013
+      model:
+        slug: '100002409'
+        name: Shogren Cottage
+        nrhpRef: '100002409'
+        buildingId: f54a417a-3a93-4270-bfc2-e297bf414660
+        eaveHeightM: 6.0
+        totalHeightM: 9.4
+        lon: -124.0532982
+        lat: 46.4624743
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 88878
+        sha256: 4958a9bb22e846e59ac80155db47e5d83c058194bcc90dbf98f766f3e5a9d1ae
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/100002409/sculpt.py
+          judge: models/washington/pacific/100002409/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 3.56
+        footprint_fit: 4.3
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 2 stories gable_x roof shingle walls
   d94a738d-457d-40ad-966b-6195beef3d9f:
     gersId: d94a738d-457d-40ad-966b-6195beef3d9f
     nrhpRefs:
     - '82004269'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -921,9 +1217,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 70016
+    sha256: cdc7aa9cddf27d2aacc15e3bcc32cdeeae880ee13dce9002ec9157971a15e890
+    web:
+    - ref: '82004269'
+      name: South Bend Carnegie Public Library
+      city: South Bend
+      county: Pacific
+      address: W. 1st and Pacific Sts.
+      lon: -123.8142093
+      lat: 46.6664052
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d94a738d-457d-40ad-966b-6195beef3d9f
+      confidence: low
+      provisional: true
+      bytes: 70016
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004269.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004269.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004269
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.63
+        materials: 3.7
+        footprint: 4.98
+        mean: 4.04
+      independentReview: false
+      quality_score: 4.04
+      footprint_fit: 4.98
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '82004269'
@@ -966,16 +1295,42 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004269.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004269.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004269
+      materials: *id016
+      model:
+        slug: '82004269'
+        name: South Bend Carnegie Public Library
+        nrhpRef: '82004269'
+        buildingId: d94a738d-457d-40ad-966b-6195beef3d9f
+        eaveHeightM: 3.0
+        totalHeightM: 5.61
+        lon: -123.8142093
+        lat: 46.6664052
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 70016
+        sha256: cdc7aa9cddf27d2aacc15e3bcc32cdeeae880ee13dce9002ec9157971a15e890
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/82004269/sculpt.py
+          judge: models/washington/pacific/82004269/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.04
+        footprint_fit: 4.98
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 1 stories hip roof stucco walls
   f075efa0-ef76-42d1-adfd-1092cbe2912e:
     gersId: f075efa0-ef76-42d1-adfd-1092cbe2912e
     nrhpRefs:
     - '78002766'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -984,9 +1339,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 101066
+    sha256: 2af02290a0f877008acc940549093293f805e3dc23d650cd306e3749395756db
+    web:
+    - ref: '78002766'
+      name: Tokeland Hotel
+      city: Tokeland
+      county: Pacific
+      address: Kindred Ave. and Hotel Rd.
+      lon: -123.9845239
+      lat: 46.7083974
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f075efa0-ef76-42d1-adfd-1092cbe2912e
+      confidence: high
+      provisional: false
+      bytes: 101066
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id019
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002766.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002766.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002766
+      judgeSelfCheck: &id020
+        massing: 4.1
+        openings: 3.8
+        features: 3.63
+        materials: 3.7
+        footprint: 4.69
+        mean: 3.98
+      independentReview: false
+      quality_score: 3.98
+      footprint_fit: 4.69
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '78002766'
@@ -1029,16 +1417,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002766.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002766.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002766
+      materials: *id019
+      model:
+        slug: '78002766'
+        name: Tokeland Hotel
+        nrhpRef: '78002766'
+        buildingId: f075efa0-ef76-42d1-adfd-1092cbe2912e
+        eaveHeightM: 6.0
+        totalHeightM: 10.2
+        lon: -123.9845239
+        lat: 46.7083974
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 101066
+        sha256: 2af02290a0f877008acc940549093293f805e3dc23d650cd306e3749395756db
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/78002766/sculpt.py
+          judge: models/washington/pacific/78002766/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id020
+        mean: 3.98
+        footprint_fit: 4.69
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id021
+      evidence:
+      - S7/photos per README; specified 2 stories gable_x roof clapboard walls
   769599f0-cb9f-4e4a-b21d-bede95514250:
     gersId: 769599f0-cb9f-4e4a-b21d-bede95514250
     nrhpRefs:
     - '91000654'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1047,9 +1461,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 84124
+    sha256: d7b7648b36b272e59a713de043da7bfa691e80723d174b97100132f8ddbd1fc4
+    web:
+    - ref: '91000654'
+      name: US Post Office--Raymond Main
+      city: Raymond
+      county: Pacific
+      address: 406 Duryea St.
+      lon: -123.7318768
+      lat: 46.6863183
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 769599f0-cb9f-4e4a-b21d-bede95514250
+      confidence: low
+      provisional: true
+      bytes: 84124
+      manual: true
+      iterations: 5
+      gaps: &id024
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000654.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000654.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000654
+      judgeSelfCheck: &id023
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 4.42
+        mean: 4.01
+      independentReview: false
+      quality_score: 4.01
+      footprint_fit: 4.42
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '91000654'
@@ -1093,10 +1540,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000654.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000654.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000654
+      materials: *id022
+      model:
+        slug: '91000654'
+        name: US Post Office--Raymond Main
+        nrhpRef: '91000654'
+        buildingId: 769599f0-cb9f-4e4a-b21d-bede95514250
+        eaveHeightM: 3.0
+        totalHeightM: 3.5
+        lon: -123.7318768
+        lat: 46.6863183
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 84124
+        sha256: d7b7648b36b272e59a713de043da7bfa691e80723d174b97100132f8ddbd1fc4
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/pacific/91000654/sculpt.py
+          judge: models/washington/pacific/91000654/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id023
+        mean: 4.01
+        footprint_fit: 4.42
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id024
+      evidence:
+      - S7/photos per README; specified 1 stories flat roof brick walls
   unmatched-86000358:
     gersId: null
     nrhpRefs:

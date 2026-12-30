@@ -5,11 +5,11 @@ countySlug: asotin
 overtureRelease: 2026-12-16.0
 counts:
   entries: 7
-  finished: 0
+  finished: 4
   held: 0
-  queued: 4
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   unmatched-82004193:
     gersId: null
@@ -73,19 +73,54 @@ models:
     gersId: 4177df6f-4d8e-4681-b88a-fa8f4215f168
     nrhpRefs:
     - '86000895'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Asotin
     countySlug: asotin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 86000895/candidate.gltf
+    modelPath: models/washington/asotin/86000895/candidate.gltf
+    bytes: 101239
+    sha256: 391e367563fe0154267b8d45265cdb913d6e3f0f64b4a88080ec8a21be9af1d6
+    web:
+    - ref: '86000895'
+      name: Cloverland Garage
+      city: Cloverland
+      county: Asotin
+      address: CR 01050
+      lon: -117.2509015
+      lat: 46.2520125
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4177df6f-4d8e-4681-b88a-fa8f4215f168
+      confidence: medium
+      provisional: false
+      bytes: 101239
+      path: models/washington/asotin/86000895/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Garage door read as storefront bay; rear stair omitted
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000895.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000895.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000895
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 4.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.7
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '86000895'
@@ -125,10 +160,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000895.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000895.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000895
+      materials: *id001
+      model:
+        slug: '86000895'
+        name: Cloverland Garage
+        nrhpRef: '86000895'
+        buildingId: 4177df6f-4d8e-4681-b88a-fa8f4215f168
+        eaveHeightM: 6.4
+        totalHeightM: 8.6
+        lon: -117.2509015
+        lat: 46.2520125
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/asotin/86000895/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.7
+          verdict: PASS
+        evidence: 'S7: two-story frame 24x40ft drop siding, false front east above gable, lean-to south 14x50ft,
+          two brick chimneys, double-hung upper, storefront/garage conversion. Photo viewed.'
+        gaps: *id003
   unmatched-72001266:
     gersId: null
     nrhpRefs:
@@ -191,19 +241,54 @@ models:
     gersId: b4582b0f-b104-4195-88a1-740a3fd6d041
     nrhpRefs:
     - '95000262'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Asotin
     countySlug: asotin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 95000262/candidate.gltf
+    modelPath: models/washington/asotin/95000262/candidate.gltf
+    bytes: 33199
+    sha256: 517da1caf8745e303524ffa8914fd50f243dd3e9809645b32e76608bed02aa4f
+    web:
+    - ref: '95000262'
+      name: Grande Ronde River Bridge
+      city: Asotin
+      county: Asotin
+      address: WA 129 over the Grande Ronde R.
+      lon: -117.2539988
+      lat: 46.0413712
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b4582b0f-b104-4195-88a1-740a3fd6d041
+      confidence: low
+      provisional: true
+      bytes: 33199
+      path: models/washington/asotin/95000262/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Structure not building; approaches/terrain omitted
+      footprintMismatch: Diagonal river polygon; deck along azimuth.
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000262.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000262.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000262
+      matchEvidence:
+      - name similarity 1.00
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.2
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '95000262'
@@ -245,10 +330,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000262.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000262.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000262
+      materials: *id004
+      model:
+        slug: '95000262'
+        name: Grande Ronde River Bridge
+        nrhpRef: '95000262'
+        buildingId: b4582b0f-b104-4195-88a1-740a3fd6d041
+        eaveHeightM: 1.0
+        totalHeightM: 8.3
+        lon: -117.2539988
+        lat: 46.0413712
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/asotin/95000262/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.2
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: riveted steel girder bridge, steel+reinforced concrete. Photo: flat deck, two concrete piers,
+          low parapets.'
+        gaps: *id006
   unmatched-82004194:
     gersId: null
     nrhpRefs:
@@ -311,19 +411,55 @@ models:
     gersId: 65db8442-c717-480b-a478-0cdf67ef2fa6
     nrhpRefs:
     - '91000642'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Asotin
     countySlug: asotin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000642/candidate.gltf
+    modelPath: models/washington/asotin/91000642/candidate.gltf
+    bytes: 78821
+    sha256: 566766982c4df0a48f06e5f336ce70632ce414533f91c2cdd53707df5f70a3ae
+    web:
+    - ref: '91000642'
+      name: US Post Office--Clarkston Main
+      city: Clarkston
+      county: Asotin
+      address: 949 6th St.
+      lon: -117.0452803
+      lat: 46.4111104
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 65db8442-c717-480b-a478-0cdf67ef2fa6
+      confidence: medium
+      provisional: false
+      bytes: 78821
+      path: models/washington/asotin/91000642/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Rear flat roof as hip continuation; eagle omitted
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000642.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000642.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000642
+      matchEvidence:
+      - NRHP point 2.9 m from footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 4.0
+        features: 3.5
+        materials: 3.5
+        footprint: 4.5
+      judgeMean: 3.8
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '91000642'
@@ -366,27 +502,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000642.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000642.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000642
+      materials: *id007
+      model:
+        slug: '91000642'
+        name: US Post Office--Clarkston Main
+        nrhpRef: '91000642'
+        buildingId: 65db8442-c717-480b-a478-0cdf67ef2fa6
+        eaveHeightM: 5.4
+        totalHeightM: 7.0
+        lon: -117.0452803
+        lat: 46.4111104
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/asotin/91000642/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.8
+          verdict: PASS
+        evidence: 'S7: one-story buff brick, raised basement, five-bay front, eagle grille entry, limestone frieze/cornice,
+          tile hip front/flat rear, square copper cupola, tall windows. Photo viewed.'
+        gaps: *id009
   0ba6d062-ab9c-4582-821d-b01f75658674:
     gersId: 0ba6d062-ab9c-4582-821d-b01f75658674
     nrhpRefs:
     - '75001839'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Asotin
     countySlug: asotin
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001839/candidate.gltf
+    modelPath: models/washington/asotin/75001839/candidate.gltf
+    bytes: 98288
+    sha256: ea8b86cefd3fbb5081c1151718406dd1f03d3787b884098a18849f7222ca23e0
+    web:
+    - ref: '75001839'
+      name: Van Arsdol, C. C., House
+      city: Clarkston
+      county: Asotin
+      address: 15th and Chestnut Sts.
+      lon: -117.0687277
+      lat: 46.4105898
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0ba6d062-ab9c-4582-821d-b01f75658674
+      confidence: low
+      provisional: true
+      bytes: 98288
+      path: models/washington/asotin/75001839/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Junctions simplified; shinglework/bay omitted
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001839.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001839.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001839
+      matchEvidence:
+      - NRHP point 1.1 m from footprint
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.5
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '75001839'
@@ -429,7 +615,22 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001839.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001839.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001839
+      materials: *id010
+      model:
+        slug: '75001839'
+        name: Van Arsdol, C. C., House
+        nrhpRef: '75001839'
+        buildingId: 0ba6d062-ab9c-4582-821d-b01f75658674
+        eaveHeightM: 4.4
+        totalHeightM: 6.9
+        lon: -117.0687277
+        lat: 46.4105898
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/asotin/75001839/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.5
+          verdict: PASS
+        evidence: 'S7: cottage+1.5-story house assembly, medium gable, gable porch front, bay west, clapboard, fancy
+          shingle gables, corbelled chimney, east wing right-angle gable+dormer. Photo viewed.'
+        gaps: *id012

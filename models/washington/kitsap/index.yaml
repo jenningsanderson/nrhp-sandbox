@@ -5,11 +5,11 @@ countySlug: kitsap
 overtureRelease: 2026-12-16.0
 counts:
   entries: 22
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 16
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   unmatched-95000625:
     gersId: null
@@ -247,8 +247,8 @@ models:
     gersId: e7c68393-0c80-493b-a392-a580537533b4
     nrhpRefs:
     - 09000367
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -257,9 +257,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 62164
+    sha256: 8e073003f40ddae1f10c2ee39f3b602240ced004c1ceb0547550e4ceb8e5f383
+    web:
+    - ref: 09000367
+      name: Coder-Coleman House
+      city: Bremerton
+      county: Kitsap
+      address: 904 Highland Ave.
+      lon: -122.624516
+      lat: 47.5696316
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e7c68393-0c80-493b-a392-a580537533b4
+      confidence: low
+      provisional: true
+      bytes: 62164
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000367.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000367.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000367
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.12
+      independentReview: false
+      quality_score: 4.12
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: 09000367
@@ -303,10 +336,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000367.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000367.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000367
+      materials: *id001
+      model:
+        slug: 09000367
+        name: Coder-Coleman House
+        nrhpRef: 09000367
+        buildingId: e7c68393-0c80-493b-a392-a580537533b4
+        eaveHeightM: 3.6
+        totalHeightM: 7.0
+        lon: -122.624516
+        lat: 47.5696316
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 62164
+        sha256: 8e073003f40ddae1f10c2ee39f3b602240ced004c1ceb0547550e4ceb8e5f383
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kitsap/09000367/sculpt.py
+          judge: models/washington/kitsap/09000367/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 4.12
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 1 stories gable_x roof clapboard walls
   unmatched-100004076:
     gersId: null
     nrhpRefs:
@@ -659,8 +718,8 @@ models:
     gersId: e6c9c3d6-b9bc-4ec2-9a9b-1dc651cebcfc
     nrhpRefs:
     - '10000254'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -669,9 +728,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 86806
+    sha256: f1a6e8b0e4e48d4efafccf9d75df438e048fd1cafb5680e58dc68f265a9c7c14
+    web:
+    - ref: '10000254'
+      name: Masonic Hall- Port Orchard
+      city: Port Orchard
+      county: Kitsap
+      address: 202 Sidney Ave
+      lon: -122.6365573
+      lat: 47.5410471
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e6c9c3d6-b9bc-4ec2-9a9b-1dc651cebcfc
+      confidence: high
+      provisional: false
+      bytes: 86806
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000254.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000254.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000254
+      judgeSelfCheck: &id005
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.07
+      independentReview: false
+      quality_score: 4.07
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '10000254'
@@ -715,10 +807,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000254.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000254.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000254
+      materials: *id004
+      model:
+        slug: '10000254'
+        name: Masonic Hall- Port Orchard
+        nrhpRef: '10000254'
+        buildingId: e6c9c3d6-b9bc-4ec2-9a9b-1dc651cebcfc
+        eaveHeightM: 6.0
+        totalHeightM: 6.5
+        lon: -122.6365573
+        lat: 47.5410471
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 86806
+        sha256: f1a6e8b0e4e48d4efafccf9d75df438e048fd1cafb5680e58dc68f265a9c7c14
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kitsap/10000254/sculpt.py
+          judge: models/washington/kitsap/10000254/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 4.07
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 2 stories flat roof brick walls
   unmatched-92001883:
     gersId: null
     nrhpRefs:
@@ -781,8 +899,8 @@ models:
     gersId: 8fb5040e-91ba-41c1-818f-61bbce0ff22b
     nrhpRefs:
     - '73001879'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -791,9 +909,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 123555
+    sha256: 015b18abd0e0896cbb685dfb4a75fd96de308cb99cf9f7e4178780a7d8ed1b83
+    web:
+    - ref: '73001879'
+      name: Nelson, Charles F., House
+      city: Olalla
+      county: Kitsap
+      address: Corner of Nelson and Crescent Valley Rds.
+      lon: -122.5417983
+      lat: 47.4183447
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8fb5040e-91ba-41c1-818f-61bbce0ff22b
+      confidence: medium
+      provisional: false
+      bytes: 123555
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint fill 0.52 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001879.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001879.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001879
+      judgeSelfCheck: &id008
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 3.1
+        mean: 3.77
+      independentReview: false
+      quality_score: 3.77
+      footprint_fit: 3.1
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '73001879'
@@ -833,10 +985,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001879.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001879.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001879
+      materials: *id007
+      model:
+        slug: '73001879'
+        name: Nelson, Charles F., House
+        nrhpRef: '73001879'
+        buildingId: 8fb5040e-91ba-41c1-818f-61bbce0ff22b
+        eaveHeightM: 6.6
+        totalHeightM: 10.0
+        lon: -122.5417983
+        lat: 47.4183447
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 123555
+        sha256: 015b18abd0e0896cbb685dfb4a75fd96de308cb99cf9f7e4178780a7d8ed1b83
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kitsap/73001879/sculpt.py
+          judge: models/washington/kitsap/73001879/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 3.77
+        footprint_fit: 3.1
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 2 stories hip roof clapboard walls
   unmatched-88003054:
     gersId: null
     nrhpRefs:
@@ -899,8 +1077,8 @@ models:
     gersId: c3886462-21be-4d9d-8e64-764863ae37a9
     nrhpRefs:
     - '78002758'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -909,9 +1087,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 68099
+    sha256: 97ae6686ff4dcc0d8ff7c189ab93ad84231fca9767613f7c017b957892779f26
+    web:
+    - ref: '78002758'
+      name: Point No Point Light Station
+      city: Hansville
+      county: Kitsap
+      address: E of Hansville
+      lon: -122.5267738
+      lat: 47.9121817
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c3886462-21be-4d9d-8e64-764863ae37a9
+      confidence: medium
+      provisional: false
+      bytes: 68099
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002758.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002758.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002758
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 3.63
+        materials: 3.7
+        footprint: 4.6
+        mean: 3.97
+      independentReview: false
+      quality_score: 3.97
+      footprint_fit: 4.6
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '78002758'
@@ -953,10 +1164,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002758.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002758.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002758
+      materials: *id010
+      model:
+        slug: '78002758'
+        name: Point No Point Light Station
+        nrhpRef: '78002758'
+        buildingId: c3886462-21be-4d9d-8e64-764863ae37a9
+        eaveHeightM: 6.0
+        totalHeightM: 8.83
+        lon: -122.5267738
+        lat: 47.9121817
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 68099
+        sha256: 97ae6686ff4dcc0d8ff7c189ab93ad84231fca9767613f7c017b957892779f26
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kitsap/78002758/sculpt.py
+          judge: models/washington/kitsap/78002758/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 3.97
+        footprint_fit: 4.6
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 2 stories gable_x roof brick walls
   unmatched-66000746:
     gersId: null
     nrhpRefs:
@@ -1077,8 +1314,8 @@ models:
     gersId: e4a3bac7-d9ef-4d3e-a57b-b226779ac0fd
     nrhpRefs:
     - '04000160'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1087,9 +1324,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 108575
+    sha256: 457931c5d0ebe98beb53f821a244eff568f70789efce02ad2251d398fa5c4694
+    web:
+    - ref: '04000160'
+      name: Shelbanks
+      city: Bremerton
+      county: Kitsap
+      address: 1520 Shorewood Dr.
+      lon: -122.6832571
+      lat: 47.5755195
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e4a3bac7-d9ef-4d3e-a57b-b226779ac0fd
+      confidence: medium
+      provisional: false
+      bytes: 108575
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000160.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000160.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000160
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 4.28
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.18
+      independentReview: false
+      quality_score: 4.18
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '04000160'
@@ -1131,10 +1401,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000160.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000160.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000160
+      materials: *id013
+      model:
+        slug: '04000160'
+        name: Shelbanks
+        nrhpRef: '04000160'
+        buildingId: e4a3bac7-d9ef-4d3e-a57b-b226779ac0fd
+        eaveHeightM: 4.5
+        totalHeightM: 8.7
+        lon: -122.6832571
+        lat: 47.5755195
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 108575
+        sha256: 457931c5d0ebe98beb53f821a244eff568f70789efce02ad2251d398fa5c4694
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kitsap/04000160/sculpt.py
+          judge: models/washington/kitsap/04000160/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 4.18
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 1.5 stories gable_x roof brick walls
   unmatched-71000877:
     gersId: null
     nrhpRefs:
@@ -1197,8 +1493,8 @@ models:
     gersId: f0f82958-789c-42c2-99c0-c3df10d039fd
     nrhpRefs:
     - '91000638'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1207,9 +1503,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 113318
+    sha256: dd6f1921e71178a13505c4a1d2f8d51f1375498d1dce63ea1a7146f2510b38f7
+    web:
+    - ref: '91000638'
+      name: US Post Office--Bremerton Main
+      city: Bremerton
+      county: Kitsap
+      address: 602 Pacific Ave.
+      lon: -122.6265639
+      lat: 47.5676158
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f0f82958-789c-42c2-99c0-c3df10d039fd
+      confidence: high
+      provisional: false
+      bytes: 113318
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000638.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000638.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000638
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.89
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.1
+      independentReview: false
+      quality_score: 4.1
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '91000638'
@@ -1253,10 +1582,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000638.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000638.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000638
+      materials: *id016
+      model:
+        slug: '91000638'
+        name: US Post Office--Bremerton Main
+        nrhpRef: '91000638'
+        buildingId: f0f82958-789c-42c2-99c0-c3df10d039fd
+        eaveHeightM: 3.0
+        totalHeightM: 7.2
+        lon: -122.6265639
+        lat: 47.5676158
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 113318
+        sha256: dd6f1921e71178a13505c4a1d2f8d51f1375498d1dce63ea1a7146f2510b38f7
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/kitsap/91000638/sculpt.py
+          judge: models/washington/kitsap/91000638/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.1
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 1 stories hip roof brick walls
   unmatched-91002065:
     gersId: null
     nrhpRefs:

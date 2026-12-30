@@ -5,29 +5,64 @@ countySlug: ferry
 overtureRelease: 2026-12-16.0
 counts:
   entries: 12
-  finished: 0
+  finished: 6
   held: 0
-  queued: 6
+  queued: 0
   unmatched: 6
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   c724f84a-3386-45e2-a8fe-9a2a82c20c51:
     gersId: c724f84a-3386-45e2-a8fe-9a2a82c20c51
     nrhpRefs:
     - '79002530'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Ferry
     countySlug: ferry
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002530/candidate.gltf
+    modelPath: models/washington/ferry/79002530/candidate.gltf
+    bytes: 100406
+    sha256: 17deb2526703b1b665281725752b8f5dfb631e111d624c056b21dbae0b468266
+    web:
+    - ref: '79002530'
+      name: Ansorge Hotel
+      city: Curlew
+      county: Ferry
+      address: River St. and Railroad Ave.
+      lon: -118.5987556
+      lat: 48.8836993
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c724f84a-3386-45e2-a8fe-9a2a82c20c51
+      confidence: medium
+      provisional: false
+      bytes: 100406
+      path: models/washington/ferry/79002530/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Footprint fill 0.59; rectangular form centred
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002530.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002530.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002530
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '79002530'
@@ -69,10 +104,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002530.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002530.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002530
+      materials: *id001
+      model:
+        slug: '79002530'
+        name: Ansorge Hotel
+        nrhpRef: '79002530'
+        buildingId: c724f84a-3386-45e2-a8fe-9a2a82c20c51
+        eaveHeightM: 7.4
+        totalHeightM: 7.4
+        lon: -118.5987556
+        lat: 48.8836993
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/ferry/79002530/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: rectangular 2-story wood hotel, corner window bays + central balcony projecting from parapet
+          shed roof, entablature at 2nd floor, rubble foundation. Photo: pale block corner bays balcony storefronts.'
+        gaps: *id003
   unmatched-95000263:
     gersId: null
     nrhpRefs:
@@ -193,19 +243,54 @@ models:
     gersId: a9dc6e34-7efc-4003-bc38-ca920d231fab
     nrhpRefs:
     - '82004211'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Ferry
     countySlug: ferry
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004211/candidate.gltf
+    modelPath: models/washington/ferry/82004211/candidate.gltf
+    bytes: 111155
+    sha256: e20bbb14fec96276e7c28bfde24cf9143c1d4ac76b822efe4c3cad3e58b06a30
+    web:
+    - ref: '82004211'
+      name: Creaser Hotel
+      city: Republic
+      county: Ferry
+      address: 664 Church Ln.
+      lon: -118.7353831
+      lat: 48.6472865
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a9dc6e34-7efc-4003-bc38-ca920d231fab
+      confidence: low
+      provisional: true
+      bytes: 111155
+      path: models/washington/ferry/82004211/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Signboard/bargeboards omitted
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004211.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004211.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004211
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.5
+      verdict: PASS
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '82004211'
@@ -249,27 +334,78 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004211.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004211.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004211
+      materials: *id004
+      model:
+        slug: '82004211'
+        name: Creaser Hotel
+        nrhpRef: '82004211'
+        buildingId: a9dc6e34-7efc-4003-bc38-ca920d231fab
+        eaveHeightM: 5.8
+        totalHeightM: 8.6
+        lon: -118.7353831
+        lat: 48.6472865
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/ferry/82004211/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.5
+          verdict: PASS
+        evidence: 'S7: 2-story gable frame shiplap, hip porch two sides bracketed posts pierced bargeboards, 1-story
+          gable addition east, brick chimney, 2/2 sash. Photo: gable front porch.'
+        gaps: *id006
   049d2916-e0a6-4b4d-93df-8a83626a8815:
     gersId: 049d2916-e0a6-4b4d-93df-8a83626a8815
     nrhpRefs:
     - '82004210'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Ferry
     countySlug: ferry
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004210/candidate.gltf
+    modelPath: models/washington/ferry/82004210/candidate.gltf
+    bytes: 52020
+    sha256: 9a763e920c80b62c7eac6c4429fcd1cee62a7634746804c719366309309284bc
+    web:
+    - ref: '82004210'
+      name: Curlew Bridge
+      city: Curlew
+      county: Ferry
+      address: Spans Kettle River
+      lon: -118.6003218
+      lat: 48.8848505
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 049d2916-e0a6-4b4d-93df-8a83626a8815
+      confidence: low
+      provisional: true
+      bytes: 52020
+      path: models/washington/ferry/82004210/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Truss diagonals simplified to verticals/chords
+      - Footprint square vs span; span centred
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004210
+      matchEvidence:
+      - name similarity 1.00
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 2.5
+        features: 3.5
+        materials: 3.0
+        footprint: 2.5
+      judgeMean: 3.0
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '82004210'
@@ -312,10 +448,24 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004210.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004210.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004210
+      materials: *id007
+      model:
+        slug: '82004210'
+        name: Curlew Bridge
+        nrhpRef: '82004210'
+        buildingId: 049d2916-e0a6-4b4d-93df-8a83626a8815
+        eaveHeightM: 1.0
+        totalHeightM: 8.0
+        lon: -118.6003218
+        lat: 48.8848505
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/ferry/82004210/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.0
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'Photo: steel through-truss bridge over Kettle River, deck, verticals/top chords. S7 text sparse.'
+        gaps: *id009
   unmatched-80003998:
     gersId: null
     nrhpRefs:
@@ -436,19 +586,58 @@ models:
     gersId: a5d9e823-3785-4e9d-8cbb-6221f07b042a
     nrhpRefs:
     - '100002404'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Ferry
     countySlug: ferry
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100002404/candidate.gltf
+    modelPath: models/washington/ferry/100002404/candidate.gltf
+    bytes: 206966
+    sha256: 252f4d0d0eed75dd69ecc99c6c578352e113d615f5293ddcd7c94501ee29d7f4
+    web:
+    - ref: '100002404'
+      name: Ferry County Courthouse
+      city: Republic
+      county: Ferry
+      address: 350 E Delaware Ave.
+      lon: -118.7343001
+      lat: 48.6493544
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a5d9e823-3785-4e9d-8cbb-6221f07b042a
+      confidence: high
+      provisional: false
+      bytes: 206966
+      path: models/washington/ferry/100002404/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Photos not digitized; text-only
+      - Motifs/fluting simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002404.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002404.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002404
+      matchEvidence:
+      - NRHP point 0.7 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id011
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100002404'
@@ -493,27 +682,78 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002404.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002404.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002404
+      materials: *id010
+      model:
+        slug: '100002404'
+        name: Ferry County Courthouse
+        nrhpRef: '100002404'
+        buildingId: a5d9e823-3785-4e9d-8cbb-6221f07b042a
+        eaveHeightM: 10.6
+        totalHeightM: 10.6
+        lon: -118.7343001
+        lat: 48.6493544
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/ferry/100002404/sculpt.py
+        quality:
+          scores: *id011
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 text-only: PWA Art Moderne poured concrete 2-story raised basement, projecting entry pilasters
+          transom, three window bands, recessed panels, winged-sun motifs, 1973 rear addition.'
+        gaps: *id012
   fcb63cf8-e14a-4895-b979-4b0024207db9:
     gersId: fcb63cf8-e14a-4895-b979-4b0024207db9
     nrhpRefs:
     - '11000279'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Ferry
     countySlug: ferry
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 11000279/candidate.gltf
+    modelPath: models/washington/ferry/11000279/candidate.gltf
+    bytes: 80425
+    sha256: cc7990a6a60f0625f6366ef79d760e16ff736512019b6a97bcf89bae579ace69
+    web:
+    - ref: '11000279'
+      name: Slagle, Jesse W. & Elizabeth, House
+      city: Republic
+      county: Ferry
+      address: 912 S. Keller St.
+      lon: -118.7361025
+      lat: 48.6447071
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fcb63cf8-e14a-4895-b979-4b0024207db9
+      confidence: low
+      provisional: true
+      bytes: 80425
+      path: models/washington/ferry/11000279/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Photos not digitized; text-only
+      - Bay/screen porch simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000279.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000279.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000279
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '11000279'
@@ -557,10 +797,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000279.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000279.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000279
+      materials: *id013
+      model:
+        slug: '11000279'
+        name: Slagle, Jesse W. & Elizabeth, House
+        nrhpRef: '11000279'
+        buildingId: fcb63cf8-e14a-4895-b979-4b0024207db9
+        eaveHeightM: 3.9
+        totalHeightM: 6.4
+        lon: -118.7361025
+        lat: 48.6447071
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/ferry/11000279/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 text-only: 1-story Queen Anne cross-gable drop siding post/pier, two brick chimneys, west
+          front ell entry porch hip roof, cutaway bay, screened rear porch, metal roof.'
+        gaps: *id015
   unmatched-74002259:
     gersId: null
     nrhpRefs:
@@ -681,19 +936,55 @@ models:
     gersId: f78abe79-7069-4241-bab6-82f7c07d9774
     nrhpRefs:
     - '14000612'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Ferry
     countySlug: ferry
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14000612/candidate.gltf
+    modelPath: models/washington/ferry/14000612/candidate.gltf
+    bytes: 92396
+    sha256: c73b3cde34b8ce10ed51257c9ec009ccce97eddb9ff4a7147ada897a6e3bfa88
+    web:
+    - ref: '14000612'
+      name: U.S. Inspection Station--Laurier, Washington
+      city: Laurier
+      county: Ferry
+      address: US 395
+      lon: -118.2242905
+      lat: 48.9994348
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f78abe79-7069-4241-bab6-82f7c07d9774
+      confidence: medium
+      provisional: false
+      bytes: 92396
+      path: models/washington/ferry/14000612/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Text-only photos
+      - Footprint fill 0.27; S7 composition centred
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000612.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000612.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000612
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id017
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '14000612'
@@ -734,7 +1025,22 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000612.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000612.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000612
+      materials: *id016
+      model:
+        slug: '14000612'
+        name: U.S. Inspection Station--Laurier, Washington
+        nrhpRef: '14000612'
+        buildingId: f78abe79-7069-4241-bab6-82f7c07d9774
+        eaveHeightM: 4.4
+        totalHeightM: 7.0
+        lon: -118.2242905
+        lat: 48.9994348
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/ferry/14000612/sculpt.py
+        quality:
+          scores: *id017
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: 1.5-story side-gable brick Colonial Revival, 1-story 4-bay garage wings hip roofs clapboard,
+          flat porte-cochere pipe columns, three bays centre entry jack arches, shed dormer. Photos not digitized.'
+        gaps: *id018

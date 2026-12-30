@@ -5,11 +5,11 @@ countySlug: mason
 overtureRelease: 2026-12-16.0
 counts:
   entries: 16
-  finished: 0
+  finished: 4
   held: 0
-  queued: 4
+  queued: 0
   unmatched: 12
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   unmatched-14001244:
     gersId: null
@@ -189,19 +189,55 @@ models:
     gersId: 5d6aed33-8391-438d-9143-a20797b96a6a
     nrhpRefs:
     - '100002940'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Mason
     countySlug: mason
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100002940/candidate.gltf
+    modelPath: models/washington/mason/100002940/candidate.gltf
+    bytes: 53217
+    sha256: 3e4fe386130752fb15e2730a1bae4edceea094321c6176093177801b2a41ce81
+    web:
+    - ref: '100002940'
+      name: Ebenezer Congregational Church
+      city: Allyn
+      county: Mason
+      address: 18500 WA 3
+      lon: -122.8285068
+      lat: 47.3840182
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5d6aed33-8391-438d-9143-a20797b96a6a
+      confidence: medium
+      provisional: false
+      bytes: 53217
+      path: models/washington/mason/100002940/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Text-only, not photo-reviewed
+      - Footprint larger than S7 plan; S7 dims used
+      footprintMismatch: Footprint 132m2 vs S7 plan 61m2.
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002940.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002940.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002940
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100002940'
@@ -243,10 +279,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002940.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002940.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002940
+      materials: *id001
+      model:
+        slug: '100002940'
+        name: Ebenezer Congregational Church
+        nrhpRef: '100002940'
+        buildingId: 5d6aed33-8391-438d-9143-a20797b96a6a
+        eaveHeightM: 4.2
+        totalHeightM: 6.8
+        lon: -122.8285068
+        lat: 47.3840182
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/mason/100002940/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 text-only (photos not digitized): 1-story wood Gothic Revival 30x22ft, shiplap, cedar gable,
+          SE steeple open belfry pyramidal roof, 3-over-1 windows.'
+        gaps: *id003
   unmatched-82004264:
     gersId: null
     nrhpRefs:
@@ -483,19 +534,57 @@ models:
     gersId: e103f16a-8503-428b-81b3-306e8d90f09a
     nrhpRefs:
     - '12001160'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Mason
     countySlug: mason
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 12001160/candidate.gltf
+    modelPath: models/washington/mason/12001160/candidate.gltf
+    bytes: 225406
+    sha256: 19847ce6daad3c67c662330116bd65e0ec09d9a9ea6e3c08fb45896ad7631367
+    web:
+    - ref: '12001160'
+      name: Mason County Courthouse
+      city: Shelton
+      county: Mason
+      address: 419 N. 4th St.
+      lon: -123.1037889
+      lat: 47.2159269
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e103f16a-8503-428b-81b3-306e8d90f09a
+      confidence: high
+      provisional: false
+      bytes: 225406
+      path: models/washington/mason/12001160/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Text-only
+      - Ornament/portico plain inferred; third-floor setback simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001160.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001160.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001160
+      matchEvidence:
+      - NRHP point 6.7 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id005
+        massing: 3.5
+        openings: 3.5
+        features: 3.0
+        materials: 3.5
+        footprint: 3.5
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '12001160'
@@ -539,10 +628,25 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001160.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001160.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001160
+      materials: *id004
+      model:
+        slug: '12001160'
+        name: Mason County Courthouse
+        nrhpRef: '12001160'
+        buildingId: e103f16a-8503-428b-81b3-306e8d90f09a
+        eaveHeightM: 12.6
+        totalHeightM: 12.6
+        lon: -123.1037889
+        lat: 47.2159269
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/mason/12001160/sculpt.py
+        quality:
+          scores: *id005
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7 text-only: 1930 3-story Beaux Arts concrete frame, sandstone, parapet low-slope roof, smaller
+          third floor, 1983 jail addition south.'
+        gaps: *id006
   unmatched-82004262:
     gersId: null
     nrhpRefs:
@@ -663,19 +767,54 @@ models:
     gersId: ff286dee-5ea0-413e-a2d0-ca95be8aae7a
     nrhpRefs:
     - '83003348'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Mason
     countySlug: mason
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003348/candidate.gltf
+    modelPath: models/washington/mason/83003348/candidate.gltf
+    bytes: 97210
+    sha256: 86a11957b2eea408f6da41bfd396cb3e6c154f1213f6b86ccbd198812693e822
+    web:
+    - ref: '83003348'
+      name: Shelton Public Library and Town Hall
+      city: Shelton
+      county: Mason
+      address: 5th St. and Railroad Ave.
+      lon: -123.1042943
+      lat: 47.2129295
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ff286dee-5ea0-413e-a2d0-ca95be8aae7a
+      confidence: low
+      provisional: true
+      bytes: 97210
+      path: models/washington/mason/83003348/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Pediment as entablature; rear inferred
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003348.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003348.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003348
+      matchEvidence:
+      - NRHP point 1.2 m from footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '83003348'
@@ -718,27 +857,78 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003348.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003348.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003348
+      materials: *id007
+      model:
+        slug: '83003348'
+        name: Shelton Public Library and Town Hall
+        nrhpRef: '83003348'
+        buildingId: ff286dee-5ea0-413e-a2d0-ca95be8aae7a
+        eaveHeightM: 5.6
+        totalHeightM: 5.6
+        lon: -123.1042943
+        lat: 47.2129295
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/mason/83003348/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'Photo: 1-story classical block, parapet/cornice, central portico columns, arched windows, raised
+          basement. S7 cached.'
+        gaps: *id009
   2ecae1ab-20df-4874-8e3d-9468f6c8a3bb:
     gersId: 2ecae1ab-20df-4874-8e3d-9468f6c8a3bb
     nrhpRefs:
     - '84003532'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Mason
     countySlug: mason
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84003532/candidate.gltf
+    modelPath: models/washington/mason/84003532/candidate.gltf
+    bytes: 75522
+    sha256: be7b7e11137b638c773f19817242dd54aab609ff7a21324c46e6b7626d656e24
+    web:
+    - ref: '84003532'
+      name: Simpson Logging Company Locomotive No. 7 and Peninsular Railway Caboose No. 700
+      city: Shelton
+      county: Mason
+      address: 3rd and Railroad Aves.
+      lon: -123.1022519
+      lat: 47.2127552
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 2ecae1ab-20df-4874-8e3d-9468f6c8a3bb
+      confidence: low
+      provisional: true
+      bytes: 75522
+      path: models/washington/mason/84003532/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Footprint does not describe object; fit low
+      - Boiler boxed, lettering omitted
+      footprintMismatch: Object on parcel footprint.
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003532.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003532.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003532
+      matchEvidence:
+      - NRHP point 1.7 m from footprint
+      judgeSelfCheck: &id011
+        massing: 3.0
+        openings: 2.5
+        features: 3.5
+        materials: 3.0
+        footprint: 1.5
+      judgeMean: 2.7
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '84003532'
@@ -780,10 +970,25 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003532.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003532.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003532
+      materials: *id010
+      model:
+        slug: '84003532'
+        name: Simpson Logging Company Locomotive No. 7 and Peninsular Railway Caboose No. 700
+        nrhpRef: '84003532'
+        buildingId: 2ecae1ab-20df-4874-8e3d-9468f6c8a3bb
+        eaveHeightM: 0.6
+        totalHeightM: 5.2
+        lon: -123.1022519
+        lat: 47.2127552
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/mason/84003532/sculpt.py
+        quality:
+          scores: *id011
+          mean: 2.7
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: Object locomotive+caboose, photo viewed beside street. Simplified boiler/cab/stack/dome/drivers
+          + caboose/cupola centred on anchor; footprint is adjacent parcel.
+        gaps: *id012
   unmatched-82004263:
     gersId: null
     nrhpRefs:
