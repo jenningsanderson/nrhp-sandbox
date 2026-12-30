@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: held (DEMOTED
-    publishable->held by reviewer) independentReviewNote: same-agent critical judge second/third pass
-    (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.7/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/90000280.py
 model_file: models/oregon/jackson/models-by-gers/39085149-e838-4fff-9ef9-c8add91a3b1e.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `39085149-e838-4fff-9ef9-c8add91a3b1e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000280.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -69,44 +66,30 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: held (DEMOTED publishable->held by reviewer) independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.7/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**90000280 — Tayler--Phipps Building (Medford)**
+Match: finished GERS 39085149-e838-4fff-9ef9-c8add91a3b1e (all modelled GERS ['39085149-e838-4fff-9ef9-c8add91a3b1e']) assumptive, old GERS 9d757716-c4e3-4694-a6a3-7fa1f5266dc0
+Rejection/reassignment/lobe evidence:
+- SWAP 39085149 contains 221/225 E Main 423m2 15.6x28.5m vs 15.2x25.9m
+- Old 9d757716 contains 209/213 rejected; 23fe33d6 215 rejected oversize; 39085149 was Wilkinson held polygon
 
-Verdict: Publishable (pending separate reviewer)
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000280.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000280.pdf (cache conflation/oregon-jackson-marion/cache/90000280-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 2st 50x85ft glazed brick pilasters large 2nd windows Carrara-glass storefront awnings
 
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
-Nomination Section 7 text read and photos viewed before sculpting.
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=4 openingsBays=4 features=3.5 materials=3.5 footprintFit=3.5 mean=3.7. Footprint-fit >=2.5 required to publish.
 
-Evidence: 2st Chicago/Commercial Tayler-Phipps, glazed brick facade pilasters, large 2nd double-hung windows, Art Deco Carrara-glass storefront awnings; photo southeast front
+### Gaps
+- Depth +2.6m vs text
+- Signage not lettered
 
-Model: bespoke `pipeline/manual/90000280.py` rooted on the Overture footprint from
-`conflation/oregon/tranche25-queue.json` (area 258 m2, GERS `9d757716-c4e3-4694-a6a3-7fa1f5266dc0`).
-Eave 8.4 m, total 9.4 m. Per-edge opening panels and feature geometry are
-written literally in the script from the nomination description/photo evidence
-above; no generic generator, no photo textures. Unseen elevations use the
-documented bay rhythm and are undocumented inference.
-
-
-Iterations: render1 viewed against nomination photos/text; render2 after fix:
-storefront/awning band missing; storefront and belt band added. Renders: render1,
-render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Colours inferred where
-nomination photos are B&W. Separate reviewer follows; render3/independent
-review not done by sculptor.
-
-Files: script `pipeline/manual/90000280.py`; packet `models/oregon/by-gers/9d757716-c4e3-4694-a6a3-7fa1f5266dc0/model.gltf` +
-`metadata.json` (106141 bytes, sha256 ad8555227269…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held (DEMOTED publishable->held by reviewer)
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/90000280-Text.pdf`), nomination photos viewed (`90000280-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: DEMOTED by reviewer; azimuth to southeast facade, storefront glazing + awning band, pilaster/cornice bands. Regenerated bespoke script (no procedural generator), render3 saved: render3.
-Held reason (reviewer demotion): Footprint 258m2 about 12.3x20.4m contradicts nomination 50x85ft (394m2, 15.2x25.9m); partial/truncated block, needs rematch. Machine-readable held flag set in packet metadata.
+Result: finished models/oregon/jackson/models-by-gers/39085149-e838-4fff-9ef9-c8add91a3b1e.gltf bytes=85799 sha256=ead760d563a8c067431bd75867cc42eec4f8a0ec35038ae08ec8afbfa5616c83

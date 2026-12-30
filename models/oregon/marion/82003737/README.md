@@ -28,12 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: **held** — Footprint 941m2 L-plan 51.6x51.2m vs nomination
-    ~82x80ft (610m2) square; merges adjacent mass, needs rematch | Verdict: held — Footprint 941m2 L-plan
-    51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch independentReviewNote:
-    same-agent critical judge second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.8/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/82003737.py
 model_file: models/oregon/marion/models-by-gers/35870537-669f-44ff-a3fb-6b20007007e7.gltf
 index: models/oregon/marion/index.yaml
 anchor:
@@ -57,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `35870537-669f-44ff-a3fb-6b20007007e7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003737.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -69,49 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: **held** — Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch | Verdict: held — Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.8/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**82003737 Farrar Building, Salem — manual model review (tranche 23)**
+Match: finished GERS 35870537-669f-44ff-a3fb-6b20007007e7 (all modelled GERS ['35870537-669f-44ff-a3fb-6b20007007e7']) assumptive, old GERS 37a3cab8-7168-4c05-acb1-a4edbe370f0c
+Rejection/reassignment/lobe evidence:
+- REASSIGNED 35870537 648m2 25.4x25.7m contains 363-367 State vs 25.0x24.4m
+- Old 37a3cab8 named Gray Building contains 393 rejected; 381 rejected
 
-Verdict: **held** — Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003737.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003737.pdf (cache conflation/oregon-jackson-marion/cache/82003737-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 1st brick 82x80ft 4 shop bays plate glass recessed entries canopy pilasters galvanized cornice skylights
 
-Source: NPS nomination Text + Photos, cache-first sequential fetch
-(`conflation/oregon/cache/82003737-Text.pdf`, `82003737-Photos.pdf`; see metadata
-materials for stub/embedded/substitute labelling where applicable).
-Section 7 read; nomination photos viewed (contact sheet / embedded Text pages).
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: Sec7: Farrar 1st brick ~82x80ft square, 4 shop bays plate glass tile bulkheads recessed entries leaded transoms flat canopy, 5 pilasters, elaborate galvanized sheet-metal cornice arcade/frieze/cartouches, skylights; photos to verify
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=4 openingsBays=4 features=3.5 materials=3.5 footprintFit=4 mean=3.8. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke script `pipeline/manual/82003737.py`, rooted in Overture footprint
-37a3cab8-7168-4c05-acb1-a4edbe370f0c (941 m2, Overture height None m, 2 floors,
-match score 55.0). Eave 5.2 m, total 6.0 m, roof
-flat, front azimuth 200 deg. Features coded explicitly in the
-script from the evidence above (porch/columns/bays/dormers/chimneys/bands/
-parapet/crest/awning/balconies as documented). No generic generator, no photo
-textures; inference labelled in gaps.
+### Gaps
+- Shopfront detail simplified
 
-Iterations: render1 (render1) compared with nomination photos.
-Largest discrepancy: front-edge selection chose the longest edge within 60 deg
-of the front azimuth, putting porch/bay/crest features on a side elevation for
-short-front houses, and a few height/azimuth calls (Holmes piazza front,
-Honeyman warehouse height, Jantzen sawtooth tone, Imperial Garage azimuth).
-Fix applied before render2: front edge = closest-azimuth edge (tie: longest),
-plus those per-building corrections. Render2 (render2) re-checked
-against photos; remaining differences are footprint mismatch (if held above),
-fine ornament simplification, and unseen-elevation inference.
-
-Gaps: Unseen elevations inferred from footprint bay rhythm; undocumented inference; Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
-
-Files: packet `models/oregon/by-gers/37a3cab8-7168-4c05-acb1-a4edbe370f0c/` (model.gltf, 101435 bytes,
-sha256 29d4d0e9d53c7f6e..., metadata.json with held flags/evidence/materials);
-script `pipeline/manual/82003737.py`; renders in ``.
-Separate reviewer follows; render3/independent review not done by sculptor.
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held — Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/82003737-Text.pdf`), nomination photos viewed (`82003737-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: elaborate sheet-metal cornice arcade and flat canopy not legible; added canopy, five pilasters and arcade cornice band; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side). Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Result: finished models/oregon/marion/models-by-gers/35870537-669f-44ff-a3fb-6b20007007e7.gltf bytes=53872 sha256=d188643316ccfcc174a0ed811192d00de617bd79c036fd8bba29af11cd0f8154

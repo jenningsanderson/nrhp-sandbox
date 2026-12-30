@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: held (DEMOTED
-    publishable->held by reviewer) independentReviewNote: same-agent critical judge second/third pass
-    (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.8/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/92000664.py
 model_file: models/oregon/jackson/models-by-gers/f9e80d1f-dbe8-4c93-a614-a9e49ca3efb3.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `f9e80d1f-dbe8-4c93-a614-a9e49ca3efb3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000664.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -69,44 +66,30 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: held (DEMOTED publishable->held by reviewer) independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.8/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**92000664 — Sweeney, Dr. Charles T. and Mary, House (Medford)**
+Match: finished GERS f9e80d1f-dbe8-4c93-a614-a9e49ca3efb3 (all modelled GERS ['f9e80d1f-dbe8-4c93-a614-a9e49ca3efb3']) assumptive, old GERS 81e3ad6e-228f-422c-a8dc-99b039a61a4f
+Rejection/reassignment/lobe evidence:
+- REASSIGNED f9e80d1f 109m2 9.7x12.8m at 2336 Table Rock vs 9.8x11.0m+alcove
+- Nearest 0da2e3d1 contains 2386 rejected; 2402 candidates rejected
 
-Verdict: Publishable (pending separate reviewer)
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000664.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000664.pdf (cache conflation/oregon-jackson-marion/cache/92000664-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 2st French Renaissance high hip clipped gables bullseye dormers brick/stucco 32x36ft+alcove
 
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
-Nomination Section 7 text read and photos viewed before sculpting.
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=4 openingsBays=4 features=3.5 materials=3.5 footprintFit=4 mean=3.8. Footprint-fit >=2.5 required to publish.
 
-Evidence: 2st French Renaissance Sweeney house, asymmetrical mass, high hip roof clipped gables, bullseye dormers, brick/stucco, multilight casements; photo west front/south
+### Gaps
+- Alcove merged in polygon
+- Bullseye dormers simplified
 
-Model: bespoke `pipeline/manual/92000664.py` rooted on the Overture footprint from
-`conflation/oregon/tranche25-queue.json` (area 242 m2, GERS `81e3ad6e-228f-422c-a8dc-99b039a61a4f`).
-Eave 7.4 m, total 11.4 m. Per-edge opening panels and feature geometry are
-written literally in the script from the nomination description/photo evidence
-above; no generic generator, no photo textures. Unseen elevations use the
-documented bay rhythm and are undocumented inference.
-
-
-Iterations: render1 viewed against nomination photos/text; render2 after fix:
-clipped gables/dormers missing; gablet, dormers, bay and chimney added. Renders: render1,
-render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Colours inferred where
-nomination photos are B&W. Separate reviewer follows; render3/independent
-review not done by sculptor.
-
-Files: script `pipeline/manual/92000664.py`; packet `models/oregon/by-gers/81e3ad6e-228f-422c-a8dc-99b039a61a4f/model.gltf` +
-`metadata.json` (142913 bytes, sha256 051c564f88dc…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held (DEMOTED publishable->held by reviewer)
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/92000664-Text.pdf`), nomination photos viewed (`92000664-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: DEMOTED by reviewer; chimney moved from floating edge to central corbelled position, bay lowered, clipped gable reduced. Regenerated bespoke script (no procedural generator), render3 saved: render3.
-Held reason (reviewer demotion): Footprint 242m2 bbox about 21x26m contradicts nomination squarish 32x36ft house plus 8ft alcove (about 120m2); merges surrounding mass, needs rematch/split. Machine-readable held flag set in packet metadata.
+Result: finished models/oregon/jackson/models-by-gers/f9e80d1f-dbe8-4c93-a614-a9e49ca3efb3.gltf bytes=53820 sha256=7c9334f01fdf4cd1a8026cccdb53f42707c00db24029376e6cfab2857def82b1

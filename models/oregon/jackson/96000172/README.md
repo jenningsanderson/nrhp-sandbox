@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: held — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2;
-    footprint merges adjacent volume(s), rematch/split needed independentReviewNote: same-agent critical
-    judge second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.8/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/96000172.py
 model_file: models/oregon/jackson/models-by-gers/8ad64b3f-39c6-4cc5-8651-d1b766a93d41.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `8ad64b3f-39c6-4cc5-8651-d1b766a93d41`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000172.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -69,26 +66,30 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: held — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2; footprint merges adjacent volume(s), rematch/split needed independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.8/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**Medford Central Firehall (96000172) — Medford**
+Match: finished GERS 8ad64b3f-39c6-4cc5-8651-d1b766a93d41 (all modelled GERS ['8ad64b3f-39c6-4cc5-8651-d1b766a93d41']) assumptive, old GERS 6d56009e-f9d6-4374-8324-485fb4a86556
+Rejection/reassignment/lobe evidence:
+- REASSIGNED 8ad64b3f 457m2 15.1x30.4m =50x100ft exact, 121 E 6th sequence for 110 E Sixth
+- Old 6d56009e Portal Brewing 1030m2 rejected; Woolworth Building rejected named
 
-- Verdict: **held** — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2; footprint merges adjacent volume(s), rematch/split needed
-- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
-- Evidence: 2st brick fire hall 50x100ft red common bond corbeled corner tower cast-concrete stringcourse, apparatus doors arched upper windows, phases 1908/1921; HELD footprint 1030m2 vs 465m2 plan, photos W/S historic
-- Model: 2 modelled floors, eave 8.8 m, total 9.6 m, flat roof, principal-facade azimuth 270°
-- Root: Overture footprint/GERS `6d56009e-f9d6-4374-8324-485fb4a86556`, footprint area 1030 m², queue height 7.189736843109131 m / floors None, match score 78.9 (medium), NRHP point distance 3.2 m
-- Bespoke features: storefront; arch; tower_corner(b,FRONT,1,3.0,9.6,0.8,mat='wall',octagon=False); band(b,4.4,4.75,'trim',0.14)
-- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
-- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
-- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
-- Files: `pipeline/manual/96000172.py`, render1, render2, `models/oregon/by-gers/6d56009e-f9d6-4374-8324-485fb4a86556/model.gltf`, `models/oregon/by-gers/6d56009e-f9d6-4374-8324-485fb4a86556/metadata.json`
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000172.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000172.pdf (cache conflation/oregon-jackson-marion/cache/96000172-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 2st brick 50x100ft corbeled corner tower stringcourse apparatus doors arched upper windows
 
-### Independent review (separate agent, did not sculpt)
-Verdict: held — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2; footprint merges adjacent volume(s), rematch/split needed
-Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
-Largest discrepancy fix: HELD confirmed: corner tower enlarged + apparatus-door/sign band per Sec7/historic photos; merged footprint held stands. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=4 openingsBays=4 features=3.5 materials=3.5 footprintFit=4 mean=3.8. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Address renumbering assumptive
+- Tower cap simplified
+
+Result: finished models/oregon/jackson/models-by-gers/8ad64b3f-39c6-4cc5-8651-d1b766a93d41.gltf bytes=102846 sha256=4ea6bce010b764c36d692f2bce7585b00130c3478d46d1dc4ff86f0447bfa3d5
