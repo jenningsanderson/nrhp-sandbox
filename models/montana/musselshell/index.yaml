@@ -46,25 +46,22 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north
-        end reads as 4 plain windows and p.5 is ambiguous; modeled at west end of north wall per text,
-        flagged.'
+      - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north end reads as 4 plain
+        windows and p.5 is ambiguous; modeled at west end of north wall per text, flagged.'
       - Name panel modeled as plain trim panel (lettering not modeled).
       - Interior-boarded windows not shown; exterior sash modeled as in photos.
       - Shed siding texture is plain dark material, not board-and-batten geometry.
-      footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing board-and-batten
-        shed merged into the OSM polygon; modeled low (2.9m) and labeled, main block is x-6.7..3.5 x y-11.4..11.4.
-        Central bay: text says recessed slightly, photos show it projecting slightly with raised parapet
-        -- photo followed. Overture ML height 5.29m rejected (parapet 10.0m from 9ft basement + 12ft ceilings
-        + photo proportion).'
+      footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing board-and-batten shed merged
+        into the OSM polygon; modeled low (2.9m) and labeled, main block is x-6.7..3.5 x y-11.4..11.4. Central bay: text says
+        recessed slightly, photos show it projecting slightly with raised parapet -- photo followed. Overture ML height 5.29m
+        rejected (parapet 10.0m from 9ft basement + 12ft ceilings + photo proportion).'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001120.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001120.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001120
         evidence:
         - two-story, buff-colored brick building with a full daylight basement
-        - facade is symmetrically organized and consists of three bays, with the central bay recessed
-          slightly
+        - facade is symmetrically organized and consists of three bays, with the central bay recessed slightly
         - concrete belt course runs at the first floor window sill level
         - belt course at the second floor lintel level serves to define the parapet
         - one large chimney, set off-center on the flat roof
@@ -83,9 +80,9 @@ models:
         - 5
         - 7
         - 9
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'':
-        ''buff'', ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 5, ''photoRoof'': ''flat''}.
-        Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''buff'',
+        ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 5, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen
+        elevations inferred.'
     metadata:
       gersId: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
       nrhp:
@@ -113,9 +110,9 @@ models:
         buildingId: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
         eaveHeightM: 5.29
         totalHeightM: 11.3
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'',
-          ''color'': ''buff'', ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 5, ''photoRoof'':
-          ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''buff'',
+          ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 5, ''photoRoof'': ''flat''}. Footprint/height Overture;
+          unseen elevations inferred.'
         city: Roundup
         county: Musselshell
         address: 524 First St., W
@@ -134,8 +131,8 @@ models:
             additions: raised basement level; projecting arched central entry bay on long facade
             bays: 5
             disagree: null
-            notes: Corner view, bare trees; 2 main floors over raised basement, grouped tall windows,
-              brick crosses/belt course visible; short end ~3 bays
+            notes: Corner view, bare trees; 2 main floors over raised basement, grouped tall windows, brick crosses/belt course
+              visible; short end ~3 bays
             porch: null
             roof: flat roof behind parapet/cornice
             tower: null
@@ -144,15 +141,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/88001120.py
-          review: public/data/nrhp-enrich/manual-review/88001120-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
           nrhpRef: '88001120'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/88001120
           materials:
             ref: '88001120'
@@ -166,17 +162,9 @@ models:
             eaveHeightM: 10.0
             totalHeightM: 11.3
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/88001120-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/88001120-render1.png
-            - public/data/nrhp-enrich/manual-review/88001120-render1-west.png
-            - public/data/nrhp-enrich/manual-review/88001120-render2.png
-            - public/data/nrhp-enrich/manual-review/88001120-render2-north.png
-            - public/data/nrhp-enrich/manual-review/88001120-photo-vs-render.png
             gaps:
-            - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7
-              north end reads as 4 plain windows and p.5 is ambiguous; modeled at west end of north wall
-              per text, flagged.'
+            - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north end reads as 4
+              plain windows and p.5 is ambiguous; modeled at west end of north wall per text, flagged.'
             - Name panel modeled as plain trim panel (lettering not modeled).
             - Interior-boarded windows not shown; exterior sash modeled as in photos.
             - Shed siding texture is plain dark material, not board-and-batten geometry.
@@ -201,8 +189,7 @@ models:
               - 10
               evidenceQuotes:
               - two-story, buff-colored brick building with a full daylight basement
-              - facade is symmetrically organized and consists of three bays, with the central bay recessed
-                slightly
+              - facade is symmetrically organized and consists of three bays, with the central bay recessed slightly
               - concrete belt course runs at the first floor window sill level
               - belt course at the second floor lintel level serves to define the parapet
               - one large chimney, set off-center on the flat roof
@@ -213,36 +200,26 @@ models:
               - side entry on the north elevation
               - end walls are pierced by four, evenly spaced, 6-over-6 windows
               - rear (east) elevation has only two windows
-              - Ceilings in the basement are 9' high, while those of the first and second floors are 12'
-                high
+              - Ceilings in the basement are 9' high, while those of the first and second floors are 12' high
               - A wooden shed was recently built to the east side
               overtureRelease: 2026-11-18.0
               gersId: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/88001120.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/88001120-render1.png
-              - public/data/nrhp-enrich/manual-review/88001120-render1-west.png
-              - public/data/nrhp-enrich/manual-review/88001120-render2.png
-              - public/data/nrhp-enrich/manual-review/88001120-render2-north.png
-              - public/data/nrhp-enrich/manual-review/88001120-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/88001120-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
-            footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing
-              board-and-batten shed merged into the OSM polygon; modeled low (2.9m) and labeled, main
-              block is x-6.7..3.5 x y-11.4..11.4. Central bay: text says recessed slightly, photos show
-              it projecting slightly with raised parapet -- photo followed. Overture ML height 5.29m rejected
-              (parapet 10.0m from 9ft basement + 12ft ceilings + photo proportion).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing board-and-batten
+              shed merged into the OSM polygon; modeled low (2.9m) and labeled, main block is x-6.7..3.5 x y-11.4..11.4. Central
+              bay: text says recessed slightly, photos show it projecting slightly with raised parapet -- photo followed.
+              Overture ML height 5.29m rejected (parapet 10.0m from 9ft basement + 12ft ceilings + photo proportion).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
         nrhpRef: '88001120'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/88001120
         materials:
           ref: '88001120'
@@ -256,17 +233,9 @@ models:
           eaveHeightM: 10.0
           totalHeightM: 11.3
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/88001120-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/88001120-render1.png
-          - public/data/nrhp-enrich/manual-review/88001120-render1-west.png
-          - public/data/nrhp-enrich/manual-review/88001120-render2.png
-          - public/data/nrhp-enrich/manual-review/88001120-render2-north.png
-          - public/data/nrhp-enrich/manual-review/88001120-photo-vs-render.png
           gaps:
-          - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north
-            end reads as 4 plain windows and p.5 is ambiguous; modeled at west end of north wall per text,
-            flagged.'
+          - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north end reads as 4 plain
+            windows and p.5 is ambiguous; modeled at west end of north wall per text, flagged.'
           - Name panel modeled as plain trim panel (lettering not modeled).
           - Interior-boarded windows not shown; exterior sash modeled as in photos.
           - Shed siding texture is plain dark material, not board-and-batten geometry.
@@ -291,8 +260,7 @@ models:
             - 10
             evidenceQuotes:
             - two-story, buff-colored brick building with a full daylight basement
-            - facade is symmetrically organized and consists of three bays, with the central bay recessed
-              slightly
+            - facade is symmetrically organized and consists of three bays, with the central bay recessed slightly
             - concrete belt course runs at the first floor window sill level
             - belt course at the second floor lintel level serves to define the parapet
             - one large chimney, set off-center on the flat roof
@@ -303,29 +271,19 @@ models:
             - side entry on the north elevation
             - end walls are pierced by four, evenly spaced, 6-over-6 windows
             - rear (east) elevation has only two windows
-            - Ceilings in the basement are 9' high, while those of the first and second floors are 12'
-              high
+            - Ceilings in the basement are 9' high, while those of the first and second floors are 12' high
             - A wooden shed was recently built to the east side
             overtureRelease: 2026-11-18.0
             gersId: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/88001120.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/88001120-render1.png
-            - public/data/nrhp-enrich/manual-review/88001120-render1-west.png
-            - public/data/nrhp-enrich/manual-review/88001120-render2.png
-            - public/data/nrhp-enrich/manual-review/88001120-render2-north.png
-            - public/data/nrhp-enrich/manual-review/88001120-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/88001120-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
-          footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing
-            board-and-batten shed merged into the OSM polygon; modeled low (2.9m) and labeled, main block
-            is x-6.7..3.5 x y-11.4..11.4. Central bay: text says recessed slightly, photos show it projecting
-            slightly with raised parapet -- photo followed. Overture ML height 5.29m rejected (parapet
-            10.0m from 9ft basement + 12ft ceilings + photo proportion).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing board-and-batten shed
+            merged into the OSM polygon; modeled low (2.9m) and labeled, main block is x-6.7..3.5 x y-11.4..11.4. Central
+            bay: text says recessed slightly, photos show it projecting slightly with raised parapet -- photo followed. Overture
+            ML height 5.29m rejected (parapet 10.0m from 9ft basement + 12ft ceilings + photo proportion).'
       state: montana
       synthesis:
         name: St. Benedict's Catholic School
@@ -357,7 +315,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/88001120.py
-        review: public/data/nrhp-enrich/manual-review/88001120-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -366,8 +323,8 @@ models:
           additions: raised basement level; projecting arched central entry bay on long facade
           bays: 5
           disagree: null
-          notes: Corner view, bare trees; 2 main floors over raised basement, grouped tall windows, brick
-            crosses/belt course visible; short end ~3 bays
+          notes: Corner view, bare trees; 2 main floors over raised basement, grouped tall windows, brick crosses/belt course
+            visible; short end ~3 bays
           porch: null
           roof: flat roof behind parapet/cornice
           tower: null
@@ -379,25 +336,22 @@ models:
         triangles: 1320
         iterations: 2
         gaps:
-        - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north
-          end reads as 4 plain windows and p.5 is ambiguous; modeled at west end of north wall per text,
-          flagged.'
+        - 'North side-entry placement uncertain: text places it on north elevation, but photo p.7 north end reads as 4 plain
+          windows and p.5 is ambiguous; modeled at west end of north wall per text, flagged.'
         - Name panel modeled as plain trim panel (lettering not modeled).
         - Interior-boarded windows not shown; exterior sash modeled as in photos.
         - Shed siding texture is plain dark material, not board-and-batten geometry.
-        footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing board-and-batten
-          shed merged into the OSM polygon; modeled low (2.9m) and labeled, main block is x-6.7..3.5 x
-          y-11.4..11.4. Central bay: text says recessed slightly, photos show it projecting slightly with
-          raised parapet -- photo followed. Overture ML height 5.29m rejected (parapet 10.0m from 9ft
-          basement + 12ft ceilings + photo proportion).'
+        footprintMismatch: 'Footprint east protrusion (x3.5..7.2, y-9.2..9.0) is the noncontributing board-and-batten shed
+          merged into the OSM polygon; modeled low (2.9m) and labeled, main block is x-6.7..3.5 x y-11.4..11.4. Central bay:
+          text says recessed slightly, photos show it projecting slightly with raised parapet -- photo followed. Overture
+          ML height 5.29m rejected (parapet 10.0m from 9ft basement + 12ft ceilings + photo proportion).'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001120.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001120.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001120
           evidence:
           - two-story, buff-colored brick building with a full daylight basement
-          - facade is symmetrically organized and consists of three bays, with the central bay recessed
-            slightly
+          - facade is symmetrically organized and consists of three bays, with the central bay recessed slightly
           - concrete belt course runs at the first floor window sill level
           - belt course at the second floor lintel level serves to define the parapet
           - one large chimney, set off-center on the flat roof
@@ -416,8 +370,8 @@ models:
           - 5
           - 7
           - 9
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/88001120.py
     anchor:
       lon: -108.54304457777778
@@ -475,16 +429,13 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification
-        possible'
-      - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as too
-        low
+      - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification possible'
+      - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as too low
       - East-wing triple/single window grouping approximated from text
-      - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13 school
-        modeled
-      footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition
-        NW, breezeway, 1974 annex north, gaps filled). Model is only the 1911-13 sandstone school, 41.5x15.4m
-        (50ft depth from text) along footprint south edge; rest of footprint left empty.'
+      - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13 school modeled
+      footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition NW, breezeway, 1974
+        annex north, gaps filled). Model is only the 1911-13 sandstone school, 41.5x15.4m (50ft depth from text) along footprint
+        south edge; rest of footprint left empty.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001243.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001243.pdf
@@ -492,17 +443,16 @@ models:
         evidence:
         - massive, rectangular, two-story sandstone building
         - tall corbelled brick chimney pierces the north (rear) slope west of center
-        - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from
-          the south slope
+        - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from the south slope
         - Mission-style parapet walls above the north and south entries
         - wide eaves and low-slung hipped roof
         - west wing (1911) of the south elevation features seven evenly-spaced three-light windows
         - building was to be 50x74 feet in size
         photoPages:
         - 1
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''sandstone'',
-        ''roofForm'': ''pitched'', ''stories'': 2.0, ''feature:tower'': True, ''feature:chimney'': True}.
-        Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''sandstone'', ''roofForm'': ''pitched'',
+        ''stories'': 2.0, ''feature:tower'': True, ''feature:chimney'': True}. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: f2993d1c-39f3-4fab-a838-d9c1ddea70dc
       nrhp:
@@ -530,9 +480,9 @@ models:
         buildingId: f2993d1c-39f3-4fab-a838-d9c1ddea70dc
         eaveHeightM: 6.08
         totalHeightM: 15.0
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''sandstone'',
-          ''roofForm'': ''pitched'', ''stories'': 2.0, ''feature:tower'': True, ''feature:chimney'': True}.
-          Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''sandstone'', ''roofForm'': ''pitched'',
+          ''stories'': 2.0, ''feature:tower'': True, ''feature:chimney'': True}. Footprint/height Overture; unseen elevations
+          inferred.'
         city: Roundup
         county: Musselshell
         address: 600 1st St W
@@ -551,9 +501,8 @@ models:
             additions: null
             bays: null
             disagree: null
-            notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National
-              Register record has not yet been digitized'', 18714 bytes, same hash as other placeholders
-              in chunk) - no photo to read'
+            notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National Register record has
+              not yet been digitized'', 18714 bytes, same hash as other placeholders in chunk) - no photo to read'
             porch: null
             roof: null
             tower: null
@@ -562,15 +511,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/07001243.py
-          review: public/data/nrhp-enrich/manual-review/07001243-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: f2993d1c-39f3-4fab-a838-d9c1ddea70dc
           nrhpRef: '07001243'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001243
           materials:
             ref: '07001243'
@@ -585,21 +533,13 @@ models:
             totalHeightM: 15.0
             iterations: 2
             gaps:
-            - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification
-              possible'
-            - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected
-              as too low
+            - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification possible'
+            - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as too low
             - East-wing triple/single window grouping approximated from text
-            - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13
-              school modeled
-            review: public/data/nrhp-enrich/manual-review/07001243-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/07001243-render1.png
-            - public/data/nrhp-enrich/manual-review/07001243-render2.png
-            - public/data/nrhp-enrich/manual-review/07001243-render2-north.png
-            footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition
-              NW, breezeway, 1974 annex north, gaps filled). Model is only the 1911-13 sandstone school,
-              41.5x15.4m (50ft depth from text) along footprint south edge; rest of footprint left empty.'
+            - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13 school modeled
+            footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition NW, breezeway,
+              1974 annex north, gaps filled). Model is only the 1911-13 sandstone school, 41.5x15.4m (50ft depth from text)
+              along footprint south edge; rest of footprint left empty.'
             materials:
               nrhpRef: '07001243'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001243.pdf
@@ -613,8 +553,7 @@ models:
               evidenceQuotes:
               - massive, rectangular, two-story sandstone building
               - tall corbelled brick chimney pierces the north (rear) slope west of center
-              - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes
-                from the south slope
+              - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from the south slope
               - Mission-style parapet walls above the north and south entries
               - wide eaves and low-slung hipped roof
               - west wing (1911) of the south elevation features seven evenly-spaced three-light windows
@@ -623,22 +562,16 @@ models:
               gersId: f2993d1c-39f3-4fab-a838-d9c1ddea70dc
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/07001243.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/07001243-render1.png
-              - public/data/nrhp-enrich/manual-review/07001243-render2.png
-              - public/data/nrhp-enrich/manual-review/07001243-render2-north.png
-              reviewPath: public/data/nrhp-enrich/manual-review/07001243-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: f2993d1c-39f3-4fab-a838-d9c1ddea70dc
         nrhpRef: '07001243'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/07001243
         materials:
           ref: '07001243'
@@ -653,21 +586,13 @@ models:
           totalHeightM: 15.0
           iterations: 2
           gaps:
-          - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification
-            possible'
-          - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as
-            too low
+          - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification possible'
+          - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as too low
           - East-wing triple/single window grouping approximated from text
-          - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13
-            school modeled
-          review: public/data/nrhp-enrich/manual-review/07001243-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/07001243-render1.png
-          - public/data/nrhp-enrich/manual-review/07001243-render2.png
-          - public/data/nrhp-enrich/manual-review/07001243-render2-north.png
-          footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition
-            NW, breezeway, 1974 annex north, gaps filled). Model is only the 1911-13 sandstone school,
-            41.5x15.4m (50ft depth from text) along footprint south edge; rest of footprint left empty.'
+          - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13 school modeled
+          footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition NW, breezeway,
+            1974 annex north, gaps filled). Model is only the 1911-13 sandstone school, 41.5x15.4m (50ft depth from text)
+            along footprint south edge; rest of footprint left empty.'
           materials:
             nrhpRef: '07001243'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001243.pdf
@@ -681,8 +606,7 @@ models:
             evidenceQuotes:
             - massive, rectangular, two-story sandstone building
             - tall corbelled brick chimney pierces the north (rear) slope west of center
-            - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from
-              the south slope
+            - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from the south slope
             - Mission-style parapet walls above the north and south entries
             - wide eaves and low-slung hipped roof
             - west wing (1911) of the south elevation features seven evenly-spaced three-light windows
@@ -691,15 +615,9 @@ models:
             gersId: f2993d1c-39f3-4fab-a838-d9c1ddea70dc
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/07001243.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/07001243-render1.png
-            - public/data/nrhp-enrich/manual-review/07001243-render2.png
-            - public/data/nrhp-enrich/manual-review/07001243-render2-north.png
-            reviewPath: public/data/nrhp-enrich/manual-review/07001243-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       state: montana
       synthesis:
         name: Roundup Central School
@@ -727,7 +645,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/07001243.py
-        review: public/data/nrhp-enrich/manual-review/07001243-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: render is NPS placeholder
@@ -736,9 +653,8 @@ models:
           additions: null
           bays: null
           disagree: null
-          notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National
-            Register record has not yet been digitized'', 18714 bytes, same hash as other placeholders
-            in chunk) - no photo to read'
+          notes: 'FAILURE: render is identical NPS Focus placeholder (''The PDF file for this National Register record has
+            not yet been digitized'', 18714 bytes, same hash as other placeholders in chunk) - no photo to read'
           porch: null
           roof: null
           tower: null
@@ -750,16 +666,13 @@ models:
         triangles: 3690
         iterations: 2
         gaps:
-        - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification
-          possible'
-        - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as
-          too low
+        - 'TEXT ONLY: Photos PDF is NPS not-digitized placeholder (1 page viewed); no photo verification possible'
+        - Heights estimated (eave 8.6m, ridge 11.8m, bell tower 15.0m); Overture ML 6.08m rejected as too low
         - East-wing triple/single window grouping approximated from text
-        - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13 school
-          modeled
-        footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition
-          NW, breezeway, 1974 annex north, gaps filled). Model is only the 1911-13 sandstone school, 41.5x15.4m
-          (50ft depth from text) along footprint south edge; rest of footprint left empty.'
+        - 1962 brick addition, breezeway and 1974 annex NOT modeled (later additions); only 1911-13 school modeled
+        footprintMismatch: 'MAJOR: Overture footprint is merged whole complex (65x48m incl. 1962 addition NW, breezeway, 1974
+          annex north, gaps filled). Model is only the 1911-13 sandstone school, 41.5x15.4m (50ft depth from text) along footprint
+          south edge; rest of footprint left empty.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001243.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001243.pdf
@@ -767,16 +680,15 @@ models:
           evidence:
           - massive, rectangular, two-story sandstone building
           - tall corbelled brick chimney pierces the north (rear) slope west of center
-          - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from
-            the south slope
+          - wood-frame bell tower, topped with a Queen Anne style flared pyramidal roof, protrudes from the south slope
           - Mission-style parapet walls above the north and south entries
           - wide eaves and low-slung hipped roof
           - west wing (1911) of the south elevation features seven evenly-spaced three-light windows
           - building was to be 50x74 feet in size
           photoPages:
           - 1
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/07001243.py
     anchor:
       lon: -108.54427196363636
