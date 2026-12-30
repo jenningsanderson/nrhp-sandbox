@@ -42,7 +42,7 @@ index: models/oregon/jackson/index.yaml
 
 35 Granite St., Ashland, Jackson County, Oregon.
 
-Status **held** — held: Footprint 308m2/29.1x17m vs 30x50ft (139m2) main house; merges rear additions/storage/garage mass, needs rematch. GERS `0f588827-f579-44b2-8108-1b4166e6d4ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 308m2/29.1x17m vs 30x50ft (139m2) main house; merges rear additions/storage/garage mass, needs rematch. GERS `0f588827-f579-44b2-8108-1b4166e6d4ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000289.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

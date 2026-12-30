@@ -55,7 +55,7 @@ anchor:
 
 Going-to-the-Sun Rd., near West Glacier, Glacier NP, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `cf0ac32a-bfb8-47f8-9294-265bcb86f37d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `cf0ac32a-bfb8-47f8-9294-265bcb86f37d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95001581.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

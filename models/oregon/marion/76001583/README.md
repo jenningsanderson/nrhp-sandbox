@@ -43,7 +43,7 @@ index: models/oregon/marion/index.yaml
 
 Off OR 214, Mount Angel, Marion County, Oregon.
 
-Status **held** — held: Footprint 2093 m2 includes large south parish/school block merged with cruciform church; nomination church alone is far smaller, rooted extrusion would misstate church mass. GERS `6a674bb7-b1a3-4d1e-8e7b-297792cae22f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 2093 m2 includes large south parish/school block merged with cruciform church; nomination church alone is far smaller, rooted extrusion would misstate church mass. GERS `6a674bb7-b1a3-4d1e-8e7b-297792cae22f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/76001583.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

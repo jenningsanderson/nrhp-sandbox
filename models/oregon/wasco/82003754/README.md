@@ -54,7 +54,7 @@ anchor:
 
 US 97 and OR 218, Shaniko, Wasco County, Oregon.
 
-Status **finished**. GERS `74b91205-5c87-4794-a183-c7545b8f63e9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `74b91205-5c87-4794-a183-c7545b8f63e9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003754.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

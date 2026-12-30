@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Crawl models/<state>/<county>/<NRHP_ID>/sculpt.py, run each (final stage),
 capture model directly into <state>.parquet — valid GeoParquet, Hilbert-sorted,
-GLB blob, Polygon-Z envelope (footprint if in anchor registry, else anchor point
+GLB blob, Polygon-Z envelope (footprint if in the county index, else anchor point
 buffered by model bounds), provenance/review columns. Ships every building with a model, quality
 noted honestly (scores/verdict/footprint fit); only no-model or
 truly-impossible entries are skipped and listed.

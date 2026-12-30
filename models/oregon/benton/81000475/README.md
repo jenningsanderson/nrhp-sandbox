@@ -42,7 +42,7 @@ index: models/oregon/benton/index.yaml
 
 308 NW 8th St., Corvallis, Benton County, Oregon.
 
-Status **held** — held: Footprint 228m2/21.6x17.1m vs ~145m2 floorplate from 3118sqft/2st +porch; oversize merges rear mass, needs rematch. GERS `5b160e5c-13bc-48ab-a988-5f402ddaf23d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 228m2/21.6x17.1m vs ~145m2 floorplate from 3118sqft/2st +porch; oversize merges rear mass, needs rematch. GERS `5b160e5c-13bc-48ab-a988-5f402ddaf23d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000475.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

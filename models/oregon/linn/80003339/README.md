@@ -53,7 +53,7 @@ anchor:
 
 208 SE 7th St., Albany, Linn County, Oregon.
 
-Status **finished**. GERS `736174df-c41f-42a8-b85d-5fc57dbeb273`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `736174df-c41f-42a8-b85d-5fc57dbeb273`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003339.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

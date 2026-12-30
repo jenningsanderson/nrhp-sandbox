@@ -44,7 +44,7 @@ index: models/oregon/deschutes/index.yaml
 
 65725 Gerking Market Rd., Bend, Deschutes County, Oregon.
 
-Status **held** — held: Footprint 415 m2 stepped polygon is far larger than the Foursquare house+porch+ell in nomination/photos; appears merged with outbuilding(s)/yard mass, so model would misstate house size. GERS `13e32769-c15d-4c3f-ac38-2ddb6f4d3cfb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 415 m2 stepped polygon is far larger than the Foursquare house+porch+ell in nomination/photos; appears merged with outbuilding(s)/yard mass, so model would misstate house size. GERS `13e32769-c15d-4c3f-ac38-2ddb6f4d3cfb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000644.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -55,7 +55,7 @@ anchor:
 
 Bear Creek Rd., Gallatin Gateway, Gallatin County, Montana.
 
-Status **finished**. GERS `aa38e71b-6e3d-48a6-99b8-30d86a03e3bd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `aa38e71b-6e3d-48a6-99b8-30d86a03e3bd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003168.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

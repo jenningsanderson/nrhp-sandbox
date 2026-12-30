@@ -53,7 +53,7 @@ anchor:
 
 66432 US 97, Moro, Sherman County, Oregon.
 
-Status **finished**. GERS `85db6e82-83d9-4c49-b79f-17bc213d0bfa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `85db6e82-83d9-4c49-b79f-17bc213d0bfa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000806.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

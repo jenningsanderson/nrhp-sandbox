@@ -44,7 +44,7 @@ index: models/oregon/deschutes/index.yaml
 
 552 NW State St., Bend, Deschutes County, Oregon.
 
-Status **held** — held: Footprint 329m2 complex diagonal 29.7x22.4m vs bungalow (basement 23.5x26.5ft) + separate garage; merges house/garage/adjacent, needs rematch/split. GERS `0918a2f0-ce77-43d2-8650-a3efa0a814c2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 329m2 complex diagonal 29.7x22.4m vs bungalow (basement 23.5x26.5ft) + separate garage; merges house/garage/adjacent, needs rematch/split. GERS `0918a2f0-ce77-43d2-8650-a3efa0a814c2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000228.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

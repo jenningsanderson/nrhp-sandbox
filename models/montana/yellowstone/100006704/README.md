@@ -54,7 +54,7 @@ anchor:
 
 1704 Central Ave., Billings, Yellowstone County, Montana.
 
-Status **finished**. GERS `83cbb1bc-52d9-4131-8dbc-c2f67340c4d7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `83cbb1bc-52d9-4131-8dbc-c2f67340c4d7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100006704.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -53,7 +53,7 @@ anchor:
 
 123 High St., Klamath Falls, Klamath County, Oregon.
 
-Status **finished**. GERS `710d2ff8-0aaf-4523-83ea-1fe9e57d8ea6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `710d2ff8-0aaf-4523-83ea-1fe9e57d8ea6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000016.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

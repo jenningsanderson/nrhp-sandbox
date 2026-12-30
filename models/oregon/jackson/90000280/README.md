@@ -54,7 +54,7 @@ anchor:
 
 221--225 E. Main St., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `39085149-e838-4fff-9ef9-c8add91a3b1e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `39085149-e838-4fff-9ef9-c8add91a3b1e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000280.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

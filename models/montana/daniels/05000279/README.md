@@ -46,7 +46,7 @@ index: models/montana/daniels/index.yaml
 
 Approx. 3.5 mi. NW of Scobey on Tande Ranch Rd., Scobey, Daniels County, Montana.
 
-Status **held** — held: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m) gambrel barn; identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit 2/5, sculpted model held from manifest pending footprint redraw/rematch in latest Overture.. GERS `d9896f9f-1d0f-466f-9b9b-d04f15424dba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m) gambrel barn; identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit 2/5, sculpted model held from manifest pending footprint redraw/rematch in latest Overture.. GERS `d9896f9f-1d0f-466f-9b9b-d04f15424dba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000279.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

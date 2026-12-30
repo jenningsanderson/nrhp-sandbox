@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 Pacific University Campus, 2043 College Way, Forest Grove, Washington County, Oregon.
 
-Status **held** — held: Footprint 897m2 bbox22x43m vs 20x45ft hall (84m2); merges campus buildings, needs rematch. GERS `d266e9de-3e87-4f60-81da-fe1f073e5e55`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 897m2 bbox22x43m vs 20x45ft hall (84m2); merges campus buildings, needs rematch. GERS `d266e9de-3e87-4f60-81da-fe1f073e5e55`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001722.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

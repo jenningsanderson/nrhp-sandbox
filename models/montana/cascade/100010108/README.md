@@ -57,7 +57,7 @@ anchor:
 
 400-402 2nd Avenue South, Great Falls, Cascade County, Montana.
 
-Status **finished**. GERS `b9ed7183-14e2-42c7-99df-8b5113c7d347`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b9ed7183-14e2-42c7-99df-8b5113c7d347`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100010108.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

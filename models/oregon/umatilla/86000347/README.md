@@ -53,7 +53,7 @@ anchor:
 
 326 S.E. Second St., Pendleton, Umatilla County, Oregon.
 
-Status **finished**. GERS `5e88509c-721e-4575-ac8f-9e4ec257d916`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5e88509c-721e-4575-ac8f-9e4ec257d916`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000347.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

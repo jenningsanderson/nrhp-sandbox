@@ -80,7 +80,7 @@ and viewed (contact sheets) where digitized. TEXT-ONLY: Photos PDF returned 1,92
 ## Anchor / footprint
 - GERS `38493b23-4cbe-466b-b57f-6ff81ed6bbc6`, confidence medium, provisional False.
 - Sculpt origin (anchor): lon -112.03160685714286, lat 46.58646685714286
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (county index.yaml, footprint ring vertex-mean,
   verified=True, source conflation/montana-review-queue.json).
 - Footprint bbox metres E/N of anchor: x[-5.29, 8.86],
   y[-4.52, 8.31]; ring embedded in `sculpt.py`.

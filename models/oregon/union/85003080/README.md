@@ -41,7 +41,7 @@ index: models/oregon/union/index.yaml
 
 206 Chestnut St., La Grande, Union County, Oregon.
 
-Status **held** — held: Footprint 306m2 rectangle does not carry nomination U-plan light court or 5/3/2-story wing heights; partial wing mass needs rematch. GERS `4b7901aa-cb39-4d7d-97c2-002fb74081e3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 306m2 rectangle does not carry nomination U-plan light court or 5/3/2-story wing heights; partial wing mass needs rematch. GERS `4b7901aa-cb39-4d7d-97c2-002fb74081e3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003080.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

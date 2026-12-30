@@ -52,7 +52,7 @@ anchor:
 
 FS Rd. 37 approx. 1.5 mi. N. of Butte Falls, Butte Falls, Jackson County, Oregon.
 
-Status **finished**. GERS `5380223a-5a6b-4752-984e-d7abd708eaa8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5380223a-5a6b-4752-984e-d7abd708eaa8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000469.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

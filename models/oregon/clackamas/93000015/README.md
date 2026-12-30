@@ -53,7 +53,7 @@ anchor:
 
 9717 SE. Cambridge Ln., Milwaukie, Clackamas County, Oregon.
 
-Status **finished**. GERS `7cf67fd2-4679-47f7-9e0b-0c9a5e7adb3c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7cf67fd2-4679-47f7-9e0b-0c9a5e7adb3c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000015.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

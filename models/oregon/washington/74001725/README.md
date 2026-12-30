@@ -42,7 +42,7 @@ index: models/oregon/washington/index.yaml
 
 W. Union Rd., West Union, Washington County, Oregon.
 
-Status **held** — held: HELD independent review: footprint 20x20m/194m2 irregular merged polygon contradicts 30x40ft church+vestibule in Sec7 - rematch. GERS `c981bef3-5dde-44d2-ae1b-cd5cd8cc44ef`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD independent review: footprint 20x20m/194m2 irregular merged polygon contradicts 30x40ft church+vestibule in Sec7 - rematch. GERS `c981bef3-5dde-44d2-ae1b-cd5cd8cc44ef`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001725.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

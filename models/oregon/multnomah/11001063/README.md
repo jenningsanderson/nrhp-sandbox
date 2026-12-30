@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 4005 NE Davis St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 220m2 bbox13x24m vs 1599sqft house including attic/basement; merges converted garage/additions, needs rematch. GERS `f6d810e6-7445-4792-a9a2-364617b15866`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 220m2 bbox13x24m vs 1599sqft house including attic/basement; merges converted garage/additions, needs rematch. GERS `f6d810e6-7445-4792-a9a2-364617b15866`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/11001063.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

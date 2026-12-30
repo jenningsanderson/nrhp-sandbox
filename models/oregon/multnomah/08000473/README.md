@@ -44,7 +44,7 @@ index: models/oregon/multnomah/index.yaml
 
 5308 N. Commercial Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 2002m2/67x50m vs rectangular temple on south end of 100x200ft parcel (north parking); merges parking/adjacent mass, needs rematch. GERS `5e2c6560-6e2f-4a89-8e31-a05376d6cb66`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 2002m2/67x50m vs rectangular temple on south end of 100x200ft parcel (north parking); merges parking/adjacent mass, needs rematch. GERS `5e2c6560-6e2f-4a89-8e31-a05376d6cb66`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000473.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

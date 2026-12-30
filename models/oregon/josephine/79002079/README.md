@@ -46,7 +46,7 @@ index: models/oregon/josephine/index.yaml
 
 310 NW 6th St, Grants Pass, Josephine County, Oregon.
 
-Status **held** — held: HELD independent review: footprint rectangle 483m2/34x26m is ground floor incl rear 1st ell and old Josephine remnant; Sec7 upper five stories 2500sqft each (half ground 5000), uniform 6st rooted extrusion doubles upper mass - rematch/stepped massing needed. GERS `3b01448f-8803-4bb1-b4d8-c0e5f3eac74e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD independent review: footprint rectangle 483m2/34x26m is ground floor incl rear 1st ell and old Josephine remnant; Sec7 upper five stories 2500sqft each (half ground 5000), uniform 6st rooted extrusion doubles upper mass - rematch/stepped massing needed. GERS `3b01448f-8803-4bb1-b4d8-c0e5f3eac74e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002079.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

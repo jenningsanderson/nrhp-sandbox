@@ -53,7 +53,7 @@ anchor:
 
 14601 Watergap Rd., Williams, Josephine County, Oregon.
 
-Status **finished**. GERS `9c6116c0-28ec-42c5-915a-106ef8d33805`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9c6116c0-28ec-42c5-915a-106ef8d33805`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000239.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

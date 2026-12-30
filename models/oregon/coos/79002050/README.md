@@ -40,7 +40,7 @@ index: models/oregon/coos/index.yaml
 
 7th and Maple Sts., Myrtle Point, Coos County, Oregon.
 
-Status **held** — held: footprint-fragment: 27m2/4.6x7.3m vs domed church shown in photos. GERS `74028d85-0f00-44e7-966b-75d68339ef8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-fragment: 27m2/4.6x7.3m vs domed church shown in photos. GERS `74028d85-0f00-44e7-966b-75d68339ef8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002050.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -44,7 +44,7 @@ index: models/oregon/jackson/index.yaml
 
 806 6th Ave., Gold Hill, Jackson County, Oregon.
 
-Status **held** — held: HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; nomination L-plan is ~93x92ft, single volume misrepresents complex. GERS `399ba829-970f-47b2-8bda-4a62e2c1de4d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; nomination L-plan is ~93x92ft, single volume misrepresents complex. GERS `399ba829-970f-47b2-8bda-4a62e2c1de4d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000046.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -53,7 +53,7 @@ anchor:
 
 225 N. 8th St., Philomath, Benton County, Oregon.
 
-Status **finished**. GERS `d1a47d9d-30e2-47d4-b273-8092c265a23f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d1a47d9d-30e2-47d4-b273-8092c265a23f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000590.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

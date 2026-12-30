@@ -52,7 +52,7 @@ anchor:
 
 Canton St., John Day City Park, John Day, Grant County, Oregon.
 
-Status **finished**. GERS `bf60c903-db79-4a04-a8a0-8b5a0a79e810`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bf60c903-db79-4a04-a8a0-8b5a0a79e810`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/73001575.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

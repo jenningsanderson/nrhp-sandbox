@@ -43,7 +43,7 @@ index: models/oregon/union/index.yaml
 
 216-224 Fir St., La Grande, Union County, Oregon.
 
-Status **held** — held: Footprint 2902m2/84x34m merges Slater Building (54ft Mesker front) with adjoining Jefferson/Fir buildings and 1924-25 addition; modelled on footprint, needs rematch/split. GERS `105037a5-7789-4b05-b6e8-e47890b7550f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 2902m2/84x34m merges Slater Building (54ft Mesker front) with adjoining Jefferson/Fir buildings and 1924-25 addition; modelled on footprint, needs rematch/split. GERS `105037a5-7789-4b05-b6e8-e47890b7550f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002179.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

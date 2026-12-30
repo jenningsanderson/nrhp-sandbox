@@ -42,7 +42,7 @@ index: models/oregon/washington/index.yaml
 
 5900 SW Scholls Ferry Rd., Portland, Washington County, Oregon.
 
-Status **held** — held: HELD substitute source not cached/retrieved and no photo PDF; footprint 2738m2/86x54m sprawl vs 1.5st clubhouse form unverifiable. GERS `7b42040e-29b2-4e01-a8fc-6a78b63c1a4f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD substitute source not cached/retrieved and no photo PDF; footprint 2738m2/86x54m sprawl vs 1.5st clubhouse form unverifiable. GERS `7b42040e-29b2-4e01-a8fc-6a78b63c1a4f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007088.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

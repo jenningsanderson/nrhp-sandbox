@@ -52,7 +52,7 @@ anchor:
 
 Many Glacier, Glacier NP, St. Mary, Glacier County, Montana.
 
-Status **finished**. GERS `237d1730-1c52-4673-8395-6892628d1439`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `237d1730-1c52-4673-8395-6892628d1439`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95001571.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

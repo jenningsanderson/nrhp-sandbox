@@ -59,7 +59,7 @@ anchor:
 
 11 mi. NE of Fort Smith on Fort Smith--Hardin Co. Rd., Fort Smith, Big Horn County, Montana.
 
-Status **finished**. GERS `b19c43ad-2a21-4699-bfd0-6a38e02b8555`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b19c43ad-2a21-4699-bfd0-6a38e02b8555`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001940.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

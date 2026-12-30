@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 2211 SW Vista Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Latest Overture 2026-12-16.0 unchanged: ab6ab669 contains 2211 SW Vista Ave but elongated diagonal 273m2 vs roughly square ~129m2 plan; polygon does not articulate main house vs garage/patio/adjacent mass, delineation would be invented, footprint-fit 2/5 <2.5. Held pending footprint split/redraw.. GERS `ab6ab669-f03a-4ba5-adfa-ede7b2c904ee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture 2026-12-16.0 unchanged: ab6ab669 contains 2211 SW Vista Ave but elongated diagonal 273m2 vs roughly square ~129m2 plan; polygon does not articulate main house vs garage/patio/adjacent mass, delineation would be invented, footprint-fit 2/5 <2.5. Held pending footprint split/redraw.. GERS `ab6ab669-f03a-4ba5-adfa-ede7b2c904ee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000574.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

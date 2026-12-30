@@ -52,7 +52,7 @@ anchor:
 
 40301 NE Larch Mountain Rd., Corbett, Multnomah County, Oregon.
 
-Status **finished**. GERS `f8abac03-a7ef-4a9e-88a5-019a35717673`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f8abac03-a7ef-4a9e-88a5-019a35717673`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85000367.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -54,7 +54,7 @@ anchor:
 
 3451 Broadway, Baker City, Baker County, Oregon.
 
-Status **finished**. GERS `8236f020-25bd-42bf-a612-0b0f33a43a87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8236f020-25bd-42bf-a612-0b0f33a43a87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000182.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

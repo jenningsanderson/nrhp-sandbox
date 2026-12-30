@@ -53,7 +53,7 @@ anchor:
 
 507 NW. Wall St., Bend, Deschutes County, Oregon.
 
-Status **finished**. GERS `7a2f403a-5416-42f8-8139-5369367b43a6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7a2f403a-5416-42f8-8139-5369367b43a6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000914.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

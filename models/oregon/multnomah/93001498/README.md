@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 1022 SW. Starke St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 806m2 bbox38x39m contradicts nomination 200x50ft (61x15m) rectangular plan; shape merges/rotates block, needs rematch. GERS `4394e353-c677-468e-8581-6994f4d371bb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 806m2 bbox38x39m contradicts nomination 200x50ft (61x15m) rectangular plan; shape merges/rotates block, needs rematch. GERS `4394e353-c677-468e-8581-6994f4d371bb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001498.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

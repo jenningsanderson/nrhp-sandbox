@@ -42,7 +42,7 @@ index: models/oregon/coos/index.yaml
 
 979 S. Fifth St., Coos Bay, Coos County, Oregon.
 
-Status **held** — held: Footprint 235m2 rectangle about 18.8x12.7m contradicts nomination 32x54ft plan (161m2, 9.8x16.5m); merges house with garage/carport/driveway mass, needs rematch/split. GERS `6aedbd51-8261-43bf-87ae-98dd56d0025e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 235m2 rectangle about 18.8x12.7m contradicts nomination 32x54ft plan (161m2, 9.8x16.5m); merges house with garage/carport/driveway mass, needs rematch/split. GERS `6aedbd51-8261-43bf-87ae-98dd56d0025e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/04000616.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

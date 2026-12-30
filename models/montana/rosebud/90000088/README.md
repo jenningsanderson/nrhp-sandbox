@@ -54,7 +54,7 @@ anchor:
 
 390 S. 7th Ave., Forsyth, Rosebud County, Montana.
 
-Status **finished**. GERS `635f6c3a-5213-4302-a383-1bc2d1190e1b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `635f6c3a-5213-4302-a383-1bc2d1190e1b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000088.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

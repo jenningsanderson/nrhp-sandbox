@@ -41,7 +41,7 @@ index: models/oregon/clatsop/index.yaml
 
 3025--3027 Marine Dr., Astoria, Clatsop County, Oregon.
 
-Status **held** — held: Ensemble of two contributing buildings (1877 house + c1885 apartment); single 112m2 footprint is only one/fragment and identity ambiguous vs photo; needs split/rematch. GERS `2f9919e8-486c-4aff-b9f1-836d589e36e8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Ensemble of two contributing buildings (1877 house + c1885 apartment); single 112m2 footprint is only one/fragment and identity ambiguous vs photo; needs split/rematch. GERS `2f9919e8-486c-4aff-b9f1-836d589e36e8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000055.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

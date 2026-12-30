@@ -52,7 +52,7 @@ anchor:
 
 117 W. 1st St., Phoenix, Jackson County, Oregon.
 
-Status **finished**. GERS `b6024aa7-026d-4d74-a3ca-d9baf8072f07`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b6024aa7-026d-4d74-a3ca-d9baf8072f07`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002293.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

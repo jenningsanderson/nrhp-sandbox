@@ -55,7 +55,7 @@ anchor:
 
 2412 NE 80th St., Seattle, King County, Washington.
 
-Status **finished**. GERS `b4771f30-ec51-4ca8-a28c-111f402b8786`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b4771f30-ec51-4ca8-a28c-111f402b8786`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007697.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

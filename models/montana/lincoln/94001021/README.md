@@ -52,7 +52,7 @@ anchor:
 
 Forest Service Rd. 36, 2 mi S of Fortine, Kootenai NF, Fortine, Lincoln County, Montana.
 
-Status **finished**. GERS `b5b558b2-3265-40ae-80fd-a2d329a1dc88`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b5b558b2-3265-40ae-80fd-a2d329a1dc88`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94001021.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

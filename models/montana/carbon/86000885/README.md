@@ -58,7 +58,7 @@ anchor:
 
 Main St., Joliet, Carbon County, Montana.
 
-Status **finished**. GERS `b4001dca-e04e-455d-9024-fdace2f53f4b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b4001dca-e04e-455d-9024-fdace2f53f4b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000885.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

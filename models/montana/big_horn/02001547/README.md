@@ -46,7 +46,7 @@ index: models/montana/big_horn/index.yaml
 
 MT 212, Busby, Big Horn County, Montana.
 
-Status **held** — held: Footprint 8.6x16.7m rectangle vs circular conical tipi (likely merged with west dugout garage); nomination diameter/pole dimensions contradictory; sculpted but held pending rematch.. GERS `88b7274d-8bdb-4a5c-b480-cef6e24bf188`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 8.6x16.7m rectangle vs circular conical tipi (likely merged with west dugout garage); nomination diameter/pole dimensions contradictory; sculpted but held pending rematch.. GERS `88b7274d-8bdb-4a5c-b480-cef6e24bf188`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02001547.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

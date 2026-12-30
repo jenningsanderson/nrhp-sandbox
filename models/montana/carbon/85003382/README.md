@@ -58,7 +58,7 @@ anchor:
 
 20 N. Haggin, Red Lodge, Carbon County, Montana.
 
-Status **finished**. GERS `2c558c2d-a17e-4245-ad8b-eb477e122a50`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2c558c2d-a17e-4245-ad8b-eb477e122a50`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003382.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

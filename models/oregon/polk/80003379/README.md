@@ -39,7 +39,7 @@ index: models/oregon/polk/index.yaml
 
 505 SW Levens St., Dallas, Polk County, Oregon.
 
-Status **held** — held: Footprint 251 m2 vs nomination 126x103 ft (~1205 m2); partial match needs rematch. GERS `1535d1c2-50d5-43ea-b417-3a044f33d7d4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 251 m2 vs nomination 126x103 ft (~1205 m2); partial match needs rematch. GERS `1535d1c2-50d5-43ea-b417-3a044f33d7d4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003379.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

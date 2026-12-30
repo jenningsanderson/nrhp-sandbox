@@ -47,7 +47,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `eb24164b-a8c8-4986-bd85-9788a297a4e4`
 - Anchor (sculpt origin): lon -112.02362487142857, lat 46.588541414285714 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from the county `index.yaml`
   (footprint source: cache:overture-montana.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 4.5 m, total 7.5 m. TEXT-ONLY. Eave 4.5m/ridge 7.5m inferred (ML height 5.49m mean-like); colour inferred, text gives materials only.

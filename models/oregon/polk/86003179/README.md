@@ -42,7 +42,7 @@ index: models/oregon/polk/index.yaml
 
 295 E. Main St., Monmouth, Polk County, Oregon.
 
-Status **held** — held: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch. GERS `f28a593d-1d26-411d-b3af-8355f1d73ebb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch. GERS `f28a593d-1d26-411d-b3af-8355f1d73ebb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003179.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

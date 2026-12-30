@@ -44,7 +44,7 @@ index: models/oregon/wasco/index.yaml
 
 E. 4th and Washington Sts., The Dalles, Wasco County, Oregon.
 
-Status **held** — held: footprint-merged-or-wrong: 307m2 with 23.3m edges vs library 50x36ft (~167m2) plus small pavilion. GERS `2cfb2087-5a56-44d4-88d7-7c160ef0d214`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged-or-wrong: 307m2 with 23.3m edges vs library 50x36ft (~167m2) plus small pavilion. GERS `2cfb2087-5a56-44d4-88d7-7c160ef0d214`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002325.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

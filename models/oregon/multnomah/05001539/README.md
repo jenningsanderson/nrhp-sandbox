@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 1715 SE Montgomery Dr., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 573m2 bbox25x36m vs 2st French Renaissance house+1st garage wing/greenhouse terrace in Sec7/photo; merges terrace/greenhouse/drive, needs rematch. GERS `eb87849c-bd73-434f-b77c-afdfc8d1533c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 573m2 bbox25x36m vs 2st French Renaissance house+1st garage wing/greenhouse terrace in Sec7/photo; merges terrace/greenhouse/drive, needs rematch. GERS `eb87849c-bd73-434f-b77c-afdfc8d1533c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001539.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

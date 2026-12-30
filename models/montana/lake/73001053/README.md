@@ -54,7 +54,7 @@ anchor:
 
 About 0.1 mi. SE of MT 93 in St. Ignatius, St. Ignatius, Lake County, Montana.
 
-Status **finished**. GERS `2f0663e1-2feb-45b5-a39f-732701ae6640`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2f0663e1-2feb-45b5-a39f-732701ae6640`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/73001053.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

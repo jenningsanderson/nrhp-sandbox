@@ -43,7 +43,7 @@ index: models/oregon/washington/index.yaml
 
 2020 Main St., Forest Grove, Washington County, Oregon.
 
-Status **held** — held: Footprint 347m2/28x12.8m merges 2st store with detached 1913 warehouse across 10ft gap into one rectangle; modelled on footprint, needs rematch. GERS `85b953de-5e22-48f9-832e-436593efad9f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 347m2/28x12.8m merges 2st store with detached 1913 warehouse across 10ft gap into one rectangle; modelled on footprint, needs rematch. GERS `85b953de-5e22-48f9-832e-436593efad9f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003028.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

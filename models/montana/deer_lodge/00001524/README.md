@@ -43,7 +43,7 @@ index: models/montana/deer_lodge/index.yaml
 
 Washoe Park, Anaconda, Deer Lodge County, Montana.
 
-Status **held** — held: Tier B sculpt: footprint 305m2 vs single-pen log cabin; wrong/merged, held pending rematch.. GERS `dbb0cd5a-2a01-4e70-a27b-920ba52aec87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Tier B sculpt: footprint 305m2 vs single-pen log cabin; wrong/merged, held pending rematch.. GERS `dbb0cd5a-2a01-4e70-a27b-920ba52aec87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00001524.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

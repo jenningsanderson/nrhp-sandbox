@@ -47,7 +47,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `d481ed87-bdd0-4141-a96f-bf9ebb712785`
 - Anchor (sculpt origin): lon -112.10602388888888, lat 46.597463777777776 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from the county `index.yaml`
   (footprint source: conflation/montana-review-queue.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 3.4 m, total 6.75 m. Eave 3.4m/ridge 6.75m from index; one-story brick hotel proportions from 1978 photos.

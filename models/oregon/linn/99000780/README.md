@@ -41,7 +41,7 @@ index: models/oregon/linn/index.yaml
 
 41915 Ridge Dr., Scio, Linn County, Oregon.
 
-Status **held** — held: footprint-fragment: 73m2/7.2x10.7m vs barn 38x48ft (~170m2). GERS `2e89e973-81de-4dbb-be31-9817b0e5d026`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-fragment: 73m2/7.2x10.7m vs barn 38x48ft (~170m2). GERS `2e89e973-81de-4dbb-be31-9817b0e5d026`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000780.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

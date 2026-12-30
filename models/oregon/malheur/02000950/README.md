@@ -43,7 +43,7 @@ index: models/oregon/malheur/index.yaml
 
 158 Main St. N, Vale, Malheur County, Oregon.
 
-Status **held** — held: Footprint 450m2/16x29m merges 28x94ft (245m2) 2st store with 1st north/east additions and adjacent mass; modelled on footprint, needs rematch. GERS `c259be33-f877-4f72-afb7-f2f868b765e1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 450m2/16x29m merges 28x94ft (245m2) 2st store with 1st north/east additions and adjacent mass; modelled on footprint, needs rematch. GERS `c259be33-f877-4f72-afb7-f2f868b765e1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000950.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

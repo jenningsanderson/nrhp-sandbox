@@ -53,7 +53,7 @@ anchor:
 
 1163 State St., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `2a0b881b-c155-44a6-83be-ef61559e1e0f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2a0b881b-c155-44a6-83be-ef61559e1e0f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100005014.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

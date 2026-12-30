@@ -52,7 +52,7 @@ anchor:
 
 206 E. Main St., White Sulphur Springs, Meagher County, Montana.
 
-Status **finished**. GERS `30538335-d35f-4914-a73b-45f4a9df0277`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `30538335-d35f-4914-a73b-45f4a9df0277`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000140.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

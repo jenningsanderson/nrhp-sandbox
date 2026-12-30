@@ -77,7 +77,7 @@ and viewed (contact sheets) where digitized. Text and Photos PDFs digitized; pho
 ## Anchor / footprint
 - GERS `344f360a-190b-407f-a11d-aeb76b97be41`, confidence low, provisional True.
 - Sculpt origin (anchor): lon -112.56109408, lat 47.07184976
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (county index.yaml, footprint ring vertex-mean,
   verified=False, source conflation/montana-review-queue.json).
 - Footprint bbox metres E/N of anchor: x[-6.18, 7.35],
   y[-8.36, 5.58]; ring embedded in `sculpt.py`.

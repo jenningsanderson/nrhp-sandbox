@@ -43,7 +43,7 @@ index: models/oregon/hood_river/index.yaml
 
 502 State St., Hood River, Hood River County, Oregon.
 
-Status **held** — held: Footprint 908 m2 / 51m long vs nomination library 52x68 ft (328 m2); polygon merges park/deck/adjacent mass west of library, so rooted model would triple library size. GERS `41f985af-689b-4f90-a81d-30a0a64cdfa1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 908 m2 / 51m long vs nomination library 52x68 ft (328 m2); polygon merges park/deck/adjacent mass west of library, so rooted model would triple library size. GERS `41f985af-689b-4f90-a81d-30a0a64cdfa1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98000605.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/jackson/index.yaml
 
 234 Vista St., Ashland, Jackson County, Oregon.
 
-Status **held** — held: Footprint 326m2/14-22m vs nomination ~45x45ft (13.7x13.7m,188m2); oversize/merges veranda-adjacent mass, needs rematch. GERS `e7350376-5c70-4662-932e-2e9fb8393552`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 326m2/14-22m vs nomination ~45x45ft (13.7x13.7m,188m2); oversize/merges veranda-adjacent mass, needs rematch. GERS `e7350376-5c70-4662-932e-2e9fb8393552`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000489.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

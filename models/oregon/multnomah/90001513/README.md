@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2131 NE Thompson St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 3183m2 includes courts/1957 addition vs historic 100x60ft. GERS `97158be4-caac-42d9-8dd0-675a8f71bf62`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 3183m2 includes courts/1957 addition vs historic 100x60ft. GERS `97158be4-caac-42d9-8dd0-675a8f71bf62`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90001513.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

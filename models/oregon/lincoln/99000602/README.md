@@ -41,7 +41,7 @@ index: models/oregon/lincoln/index.yaml
 
 146, 162, 178, and 192 NE Sixth St., Toledo, Lincoln County, Oregon.
 
-Status **held** — held: Four-cottage ensemble; footprint is one cottage fragment only, needs multi-packet/rematch. GERS `3cb32198-0d40-4590-aca6-9aa1adb4e710`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Four-cottage ensemble; footprint is one cottage fragment only, needs multi-packet/rematch. GERS `3cb32198-0d40-4590-aca6-9aa1adb4e710`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000602.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/yamhill/index.yaml
 
 6160 SE Webfoot Rd., Dayton, Yamhill County, Oregon.
 
-Status **held** — held: footprint-merged-or-wrong: 270m2/18.6x28.6m vs main volume 36x30ft (~100m2) plus ell/porches. GERS `95bf9b11-0c42-4a92-bd17-0e7a40c513c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged-or-wrong: 270m2/18.6x28.6m vs main volume 36x30ft (~100m2) plus ell/porches. GERS `95bf9b11-0c42-4a92-bd17-0e7a40c513c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88000080.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

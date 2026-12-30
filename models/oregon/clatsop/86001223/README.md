@@ -41,7 +41,7 @@ index: models/oregon/clatsop/index.yaml
 
 656, 674, and 690 Eleventh St., Astoria, Clatsop County, Oregon.
 
-Status **held** — held: Three-house ensemble; footprint 89m2 is one house fragment, needs multi-packet/rematch. GERS `1ddd3b5c-fa58-4276-ad4d-7f35ff527c70`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Three-house ensemble; footprint 89m2 is one house fragment, needs multi-packet/rematch. GERS `1ddd3b5c-fa58-4276-ad4d-7f35ff527c70`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86001223.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

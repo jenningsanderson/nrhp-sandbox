@@ -54,7 +54,7 @@ anchor:
 
 628 East Washington Ave., Cottage Grove, Lane County, Oregon.
 
-Status **finished**. GERS `aa30599c-55b8-4627-9000-b18ccc676e46`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `aa30599c-55b8-4627-9000-b18ccc676e46`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/12000081.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

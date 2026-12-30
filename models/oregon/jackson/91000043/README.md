@@ -46,7 +46,7 @@ index: models/oregon/jackson/index.yaml
 
 5--16 Corning Ct., Medford, Jackson County, Oregon.
 
-Status **held** — held: Ensemble footprint identity unestablished: 5 Overture polygons (old 24cb05d4 merges several houses) vs 8-lot Corning Court Ensemble; sculpted ensemble held, footprint-fit 2/5, needs per-house split/rematch in latest Overture 2026-12-16.0.. GERS `24cb05d4-1b20-43ef-9039-c8deaad4fa8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Ensemble footprint identity unestablished: 5 Overture polygons (old 24cb05d4 merges several houses) vs 8-lot Corning Court Ensemble; sculpted ensemble held, footprint-fit 2/5, needs per-house split/rematch in latest Overture 2026-12-16.0.. GERS `24cb05d4-1b20-43ef-9039-c8deaad4fa8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000043.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

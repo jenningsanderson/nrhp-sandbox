@@ -52,7 +52,7 @@ anchor:
 
 127 N.W. D St., Grants Pass, Josephine County, Oregon.
 
-Status **finished**. GERS `fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000290.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

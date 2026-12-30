@@ -54,7 +54,7 @@ anchor:
 
 13100 SW Riverside Dr., Lake Oswego, Clackamas County, Oregon.
 
-Status **finished**. GERS `93acd1e8-3445-4e52-bc3d-27ca6fc34860`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `93acd1e8-3445-4e52-bc3d-27ca6fc34860`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000051.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

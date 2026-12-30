@@ -55,7 +55,7 @@ anchor:
 
 Eagle Butte School Rd., 23 mi. off MT 80, Fort Benton, Chouteau County, Montana.
 
-Status **finished**. GERS `f79c2b2b-2712-4c88-a49f-5f8f616fd04a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f79c2b2b-2712-4c88-a49f-5f8f616fd04a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001383.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

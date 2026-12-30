@@ -54,7 +54,7 @@ anchor:
 
 49--57 N. Main St., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `3599f036-7d49-47fc-9366-5c75b0c85c54`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3599f036-7d49-47fc-9366-5c75b0c85c54`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002288.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

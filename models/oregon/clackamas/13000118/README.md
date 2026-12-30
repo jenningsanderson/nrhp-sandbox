@@ -43,7 +43,7 @@ index: models/oregon/clackamas/index.yaml
 
 100 SE. Waverly Dr., Portland, Clackamas County, Oregon.
 
-Status **held** — held: Footprint 509m2 is only a fragment of 64,000sqft clubhouse (1913 2st + 1930 addition); modelled on footprint, needs rematch to full building. GERS `b2249e61-4fbe-4aee-921f-170f9ec208e6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 509m2 is only a fragment of 64,000sqft clubhouse (1913 2st + 1930 addition); modelled on footprint, needs rematch to full building. GERS `b2249e61-4fbe-4aee-921f-170f9ec208e6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000118.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

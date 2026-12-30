@@ -53,7 +53,7 @@ anchor:
 
 507 S. 3rd St., Silverton, Marion County, Oregon.
 
-Status **finished**. GERS `17111cc5-19dd-4314-8e9f-cc2a55ec52f1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `17111cc5-19dd-4314-8e9f-cc2a55ec52f1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000396.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

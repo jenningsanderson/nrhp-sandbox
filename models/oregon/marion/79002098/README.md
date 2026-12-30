@@ -54,7 +54,7 @@ anchor:
 
 Off OR 219, St. Paul, Marion County, Oregon.
 
-Status **finished**. GERS `a6dd5b42-bcb4-4bb0-b255-320fe7b511c5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a6dd5b42-bcb4-4bb0-b255-320fe7b511c5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002098.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

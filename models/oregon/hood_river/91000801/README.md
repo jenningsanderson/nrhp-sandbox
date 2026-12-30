@@ -52,7 +52,7 @@ anchor:
 
 213--215 Oak St., Hood River, Hood River County, Oregon.
 
-Status **finished**. GERS `2a4723e8-799d-4745-9761-05d2987df29c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2a4723e8-799d-4745-9761-05d2987df29c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000801.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

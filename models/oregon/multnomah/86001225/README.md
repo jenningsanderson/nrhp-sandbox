@@ -42,7 +42,7 @@ index: models/oregon/multnomah/index.yaml
 
 1609 S.W. Twelfth Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 1266m2/58x60m merges H block (~490m2) with play yards, play shed and additions; needs rematch/split. GERS `1b8ce50a-3c67-49f7-a33a-f316924dfc69`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 1266m2/58x60m merges H block (~490m2) with play yards, play shed and additions; needs rematch/split. GERS `1b8ce50a-3c67-49f7-a33a-f316924dfc69`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86001225.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

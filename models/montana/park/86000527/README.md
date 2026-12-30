@@ -52,7 +52,7 @@ anchor:
 
 Main St., Cooke City, Park County, Montana.
 
-Status **finished**. GERS `bd149156-e84d-4699-a41f-644ca9c92ccd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bd149156-e84d-4699-a41f-644ca9c92ccd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000527.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

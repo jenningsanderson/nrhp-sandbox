@@ -42,7 +42,7 @@ index: models/oregon/lane/index.yaml
 
 University of Oregon, off OR 99, Eugene, Lane County, Oregon.
 
-Status **held** — held: HELD independent review: footprint 46x55m/2219m2 uniform 15.5m volume contradicts Sec7 53ft front stepping to 15ft at court/cloister wings - split/rematch. GERS `067c50c2-ee60-4f99-91fc-48c9a60cb346`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD independent review: footprint 46x55m/2219m2 uniform 15.5m volume contradicts Sec7 53ft front stepping to 15ft at court/cloister wings - split/rematch. GERS `067c50c2-ee60-4f99-91fc-48c9a60cb346`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86001224.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -54,7 +54,7 @@ anchor:
 
 1143 Oak St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `44c94e07-102d-45e5-989c-0e1c4c0e56ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `44c94e07-102d-45e5-989c-0e1c4c0e56ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002158.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/jackson/index.yaml
 
 234 S. Holly St., Medford, Jackson County, Oregon.
 
-Status **held** — held: Footprint 218m2 bbox23x20m vs 32x18ft (53m2) main volume+stem; merges rear garage/additions, needs rematch. GERS `f38c370d-749d-4c21-b946-efa0dceef658`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 218m2 bbox23x20m vs 32x18ft (53m2) main volume+stem; merges rear garage/additions, needs rematch. GERS `f38c370d-749d-4c21-b946-efa0dceef658`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003726.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

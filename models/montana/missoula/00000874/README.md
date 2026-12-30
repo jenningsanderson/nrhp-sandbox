@@ -52,7 +52,7 @@ anchor:
 
 300-306 West Broadway, Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `a6b96fff-21e7-499e-b923-e346d5ab9629`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a6b96fff-21e7-499e-b923-e346d5ab9629`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000874.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

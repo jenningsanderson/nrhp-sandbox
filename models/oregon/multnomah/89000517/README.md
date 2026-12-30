@@ -54,7 +54,7 @@ anchor:
 
 400 NE. 62nd Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `b22f0e7d-f4af-44d0-9f00-ec835355c130`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b22f0e7d-f4af-44d0-9f00-ec835355c130`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000517.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

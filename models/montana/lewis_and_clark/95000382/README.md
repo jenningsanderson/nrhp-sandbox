@@ -74,7 +74,7 @@ Eave 3.4/gambrel ridge 7.19 (index); chimney tops exceed ridge, noted.
 ## Anchor
 
 GERS `69134957-3429-43f3-a42c-2f32e69a35c0`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.2765658, 47.2076923 (`models/model-anchors.json`),
+lon/lat -112.2765658, 47.2076923 (the county `index.yaml`),
 never the NRHP locator point. Local frame u at 24.5° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

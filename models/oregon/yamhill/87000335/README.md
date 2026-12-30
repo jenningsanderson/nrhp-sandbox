@@ -45,7 +45,7 @@ index: models/oregon/yamhill/index.yaml
 
 308 Ferry St., Dayton, Yamhill County, Oregon.
 
-Status **held** — held: Latest Overture footprint b8b16bb9 1675m2 merged Dayton block shared with neighbouring listings vs 60x70ft building (390m2); modelled at text dims for judge but footprint-fit 1.5/5, held pending block split/rematch.. GERS `b8b16bb9-26c6-4c09-9528-859d21f71ba2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture footprint b8b16bb9 1675m2 merged Dayton block shared with neighbouring listings vs 60x70ft building (390m2); modelled at text dims for judge but footprint-fit 1.5/5, held pending block split/rematch.. GERS `b8b16bb9-26c6-4c09-9528-859d21f71ba2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000335.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -73,7 +73,7 @@ Clerestory eave 20.45 (Overture/index), nave ridge 27.5 photo ratio, spire total
 ## Anchor
 
 GERS `81c86880-c260-408f-b350-f28b7233e6cc`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0336073, 46.5901208 (`models/model-anchors.json`),
+lon/lat -112.0336073, 46.5901208 (the county `index.yaml`),
 never the NRHP locator point. Local frame u at -29.4° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

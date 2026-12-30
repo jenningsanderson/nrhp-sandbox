@@ -52,7 +52,7 @@ anchor:
 
 1825 Mountain View Ln., Forest Grove, Washington County, Oregon.
 
-Status **finished**. GERS `509a9243-0b60-4559-9b5e-2f0277bae7c5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `509a9243-0b60-4559-9b5e-2f0277bae7c5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000853.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 1322 SE. 282nd Ave., Gresham, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 684m2 L-plan 22.8x39.1m vs 1.5st house; merges barn/accessory masses, needs rematch/split. GERS `ec7f17b8-8892-49ac-abf8-8ffbe6049705`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 684m2 L-plan 22.8x39.1m vs 1.5st house; merges barn/accessory masses, needs rematch/split. GERS `ec7f17b8-8892-49ac-abf8-8ffbe6049705`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/16000346.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

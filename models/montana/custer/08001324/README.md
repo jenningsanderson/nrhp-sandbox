@@ -57,7 +57,7 @@ anchor:
 
 310 N. Jordan and 2007 Clark St., Miles City, Custer County, Montana.
 
-Status **finished**. GERS `e881bd00-1ae2-4124-b1b0-27e984a16b16`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e881bd00-1ae2-4124-b1b0-27e984a16b16`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001324.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

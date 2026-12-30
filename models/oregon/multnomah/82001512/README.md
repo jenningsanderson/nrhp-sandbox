@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 415-421 SW 2nd Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD listing is Grand Stable + Adjacent Commercial Building (two buildings);footprint single merged rectangle 452m2 cannot separate facades/heights. GERS `a022c18e-1f3a-4ad6-88e7-46f7e0ca1038`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD listing is Grand Stable + Adjacent Commercial Building (two buildings);footprint single merged rectangle 452m2 cannot separate facades/heights. GERS `a022c18e-1f3a-4ad6-88e7-46f7e0ca1038`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82001512.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

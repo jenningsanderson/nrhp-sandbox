@@ -46,7 +46,7 @@ index: models/oregon/multnomah/index.yaml
 
 597 N. Dekum St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD independent review: footprint 2073m2 U-plan includes north block beyond nomination L-shaped south (35ft) + west (42ft) wings; expected footprint ~1000m2 from 36,000sqft/3-4st - merged volume, rematch/split needed. GERS `d423b43a-9f29-4cb5-b485-b0b334399b61`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD independent review: footprint 2073m2 U-plan includes north block beyond nomination L-shaped south (35ft) + west (42ft) wings; expected footprint ~1000m2 from 36,000sqft/3-4st - merged volume, rematch/split needed. GERS `d423b43a-9f29-4cb5-b485-b0b334399b61`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00001427.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

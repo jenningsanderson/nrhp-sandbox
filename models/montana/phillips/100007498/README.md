@@ -54,7 +54,7 @@ anchor:
 
 101 South 1st St. East, Malta, Phillips County, Montana.
 
-Status **finished**. GERS `771b3d57-9745-4aeb-9939-12f4f086179c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `771b3d57-9745-4aeb-9939-12f4f086179c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007498.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

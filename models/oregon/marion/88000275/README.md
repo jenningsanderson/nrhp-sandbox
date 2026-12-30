@@ -42,7 +42,7 @@ index: models/oregon/marion/index.yaml
 
 185--195 High St. NE, Salem, Marion County, Oregon.
 
-Status **held** — held: HELD four interconnected structures of differing heights/dates in one 1273m2 footprint;uniform 3st model misstates 1st annexes. GERS `7a816ec3-e057-4e4b-b542-2fb4797a92ac`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD four interconnected structures of differing heights/dates in one 1273m2 footprint;uniform 3st model misstates 1st annexes. GERS `7a816ec3-e057-4e4b-b542-2fb4797a92ac`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88000275.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

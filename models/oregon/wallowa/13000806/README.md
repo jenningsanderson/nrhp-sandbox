@@ -54,7 +54,7 @@ anchor:
 
 101 NE. 1st St., Enterprise, Wallowa County, Oregon.
 
-Status **finished**. GERS `a7437a8f-18ee-4d9e-a2c6-d51b0d5062b5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a7437a8f-18ee-4d9e-a2c6-d51b0d5062b5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000806.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

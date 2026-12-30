@@ -53,7 +53,7 @@ anchor:
 
 409 Oak St., Dayton, Yamhill County, Oregon.
 
-Status **finished**. GERS `e4119952-6e46-45b1-9b04-fb4edd4d4754`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e4119952-6e46-45b1-9b04-fb4edd4d4754`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000398.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

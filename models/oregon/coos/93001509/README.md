@@ -44,7 +44,7 @@ index: models/oregon/coos/index.yaml
 
 241 N. Broadway, Coos Bay, Coos County, Oregon.
 
-Status **held** — held: Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent mass N, needs rematch/split. GERS `75dd8fce-5934-4c5f-a731-e28e45eeecd8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent mass N, needs rematch/split. GERS `75dd8fce-5934-4c5f-a731-e28e45eeecd8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001509.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

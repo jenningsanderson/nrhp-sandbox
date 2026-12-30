@@ -42,7 +42,7 @@ index: models/oregon/lane/index.yaml
 
 Kincaid St. at E. Fifteenth Ave., Eugene, Lane County, Oregon.
 
-Status **held** — held: HELD footprint 101x124m/9477m2 merges library with Memorial Quadrangle/wings; single volume misrepresents quadrangle plan. GERS `1a7e2d61-6810-4b6c-a4ff-a34c9ffa1d54`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 101x124m/9477m2 merges library with Memorial Quadrangle/wings; single volume misrepresents quadrangle plan. GERS `1a7e2d61-6810-4b6c-a4ff-a34c9ffa1d54`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000370.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

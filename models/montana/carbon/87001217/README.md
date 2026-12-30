@@ -45,7 +45,7 @@ index: models/montana/carbon/index.yaml
 
 E. Broadway, Bridger, Carbon County, Montana.
 
-Status **held** — held: Tier B sculpt: footprint 96m2 slice vs 50x100ft dance-floor hall; fragment, held pending rematch.. GERS `0602cfe0-5852-4e27-8fed-d3e2ba7f035d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Tier B sculpt: footprint 96m2 slice vs 50x100ft dance-floor hall; fragment, held pending rematch.. GERS `0602cfe0-5852-4e27-8fed-d3e2ba7f035d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001217.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

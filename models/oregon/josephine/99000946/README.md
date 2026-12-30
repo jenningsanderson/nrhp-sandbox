@@ -42,7 +42,7 @@ index: models/oregon/josephine/index.yaml
 
 24195 Redwood Highway, Kerby, Josephine County, Oregon.
 
-Status **held** — held: Footprint 687m2 bbox 31x36m merges house+annex+museum buildings, not single house; needs footprint splitting/rematch. GERS `96e643c0-1e87-40f5-9bb8-49a9d4b2efe1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 687m2 bbox 31x36m merges house+annex+museum buildings, not single house; needs footprint splitting/rematch. GERS `96e643c0-1e87-40f5-9bb8-49a9d4b2efe1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000946.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

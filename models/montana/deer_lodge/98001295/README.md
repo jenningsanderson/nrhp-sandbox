@@ -58,7 +58,7 @@ anchor:
 
 1300 W. Third St., Anaconda, Deer Lodge County, Montana.
 
-Status **finished**. GERS `f87f73d4-41be-4113-8b0c-c358b245d1cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f87f73d4-41be-4113-8b0c-c358b245d1cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98001295.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

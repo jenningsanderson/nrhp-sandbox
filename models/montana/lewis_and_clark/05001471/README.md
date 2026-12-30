@@ -74,7 +74,7 @@ Eave 3.05/ridge 5.35 one-story form (index materials); Overture ML 5.02m between
 ## Anchor
 
 GERS `67ac2a1f-fca9-4085-b434-2cb5f50ad0e1`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0445913, 46.5872857 (`models/model-anchors.json`),
+lon/lat -112.0445913, 46.5872857 (the county `index.yaml`),
 never the NRHP locator point. Local frame u at -7.8° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

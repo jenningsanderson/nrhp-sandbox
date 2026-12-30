@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 SE of Corbett, Corbett, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 534m2 rectangle 38.5x14.4m vs house 30x40ft (111m2); merges farm buildings, needs rematch/split. GERS `4b4bd660-19f5-42b2-9274-c701382a9d13`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 534m2 rectangle 38.5x14.4m vs house 30x40ft (111m2); merges farm buildings, needs rematch/split. GERS `4b4bd660-19f5-42b2-9274-c701382a9d13`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003356.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 
