@@ -79,7 +79,7 @@ finish(b,TOP,TOP+1.6,
   "Photos viewed: formal stone facade, arched portal, pedimented centre, regular paired-window grid, flat parapet roof, plainer rear with fire escapes (not modelled)"],
  ["Footprint extents 17.7x21.8m exceed text 15.8x18.3m by ~2-3m (terraces/steps?): walls to text dims centred/oriented on footprint, central projection matches bent NE footprint face",
   "Fire escapes in 1979 rear photo omitted (later addition, not in text description); window pivot divisions simplified to paired panels",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  mismatch={"footprintExtentsM":[17.7,21.8],"textDimsM":[15.8,18.3],
            "note":"footprint inflated vs text; orientation/centre/projection agree"},
  az=AZ,height_note="Parapet 9.85m ~ Overture heightM 9.83 (3 stories); pediment apex 11.45m from photos")

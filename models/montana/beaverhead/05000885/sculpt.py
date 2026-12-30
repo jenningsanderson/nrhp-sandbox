@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual'))); sys.path.insert(0,str((_REPO / 'pipeline')))
 from manual_lib import footprint, write_model, P
-from manual_common import Builder, render
+from manual_common import Builder
 ROOT=_REPO
 REF,GERS="05000885","607c677b-aea8-4ce2-a596-be708335e1cb"
 EAVE,RIDGE=3.0,4.95
@@ -79,8 +79,3 @@ if __name__=="__main__":
       "Manual bespoke from S7 + Photos pp.1,3. One-story squared-log residence 18x28ft (text) - Overture ML footprint 11.1x8.0m rejected as oversize, flagged; fieldstone foundation/chimney, dovetail notching, chinking, vertical posts, plank gables, cedar-shingle side-gable roof, empty door/window openings as photographed. Eave 3.0m ridge 4.95m photo proportion. No generator, no photo textures.",
       texture="clapboard")
     import os
-    if os.environ.get("RENDER"):
-        n=os.environ["RENDER"]; d=ROOT/"public/data/nrhp-enrich/manual-review"
-        cols={"wall":(0.45,0.36,0.27),"roof":(0.34,0.27,0.20),"trim":(0.72,0.68,0.60),"accent":(0.08,0.07,0.06)}
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}.png",72,12,26,(0,2.4,0),cols)
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}-west.png",160,14,26,(0,2.4,0),cols)

@@ -56,8 +56,7 @@ panels(b,9,3,0.95,2.55,w=0.9); panels(b,7,2,0.95,2.55,w=0.9); panels(b,3,2,0.95,
 for x,y in [(0.4,0.6),(-3.6,5.2)]:
     b.box('brick',x,y,5.6,7.55,0.75,0.75); b.box('brick',x,y,7.4,7.7,0.95,0.95)  # render2 chimneys lowered
 b.extras={'nrhpRef':REF,'overtureBuildingId':GERS,'reviewer':'independent','iterations':4,'scores':{'massingRoof':3.0,'openingsBays':3.5,'features':3.5,'materials':3.5,'footprintFit':2.5}}
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=125)
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

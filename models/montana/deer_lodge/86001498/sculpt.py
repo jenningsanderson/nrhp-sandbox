@@ -27,13 +27,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from manual_common import Builder, footprint, P, render
+from manual_common import Builder, footprint, P
 from manual_lib import write_model, ROOT
 REF,GERS="86001498","da87f1dc-ae32-4cb7-aff9-a135a874b44a"
 EAVE,TOTAL=4.4,6.4
 NOTE="Manual from Sec.7+photo p.1 NW elevation. Footprint 22.9x7.9m vs text 80x24ft (24.4x7.3m) fits; curved NW corner sculpted inside polygon corner. Parapet 4.4/signs 6.4 inferred, no Overture height."
 REVIEW={"iterations":2,"photoPagesViewed":[1,2,3,4,5,6,7,8],
- "renders":[f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2-west.png"],
  "evidenceQuotes":["one story, rectangular-shaped, Art Moderne style building measuring 80' long and 24' wide","main entrance, recessed in the curved northwest corner","carrara glass covering all of the short facade along Park St. and a portion of the building facing Ash St.","lower half of the corner front is divided by horizontal bands of black, ivory and gray carrara glass","Two large, aluminum frame fixed windows pierce the north facade","curving canopy of black and tan carrara glass covers the entrance","Beyond the corner front pale yellow asbestos siding covers the building, punctuated by two wooden doors with circular windows and five smaller, fixed windows","large CLUB MODERNE marquise in front with smaller BAR and LOUNGE signs over the side doors"],
  "gaps":["Signs modeled as blank black panels/blades without lettering or neon.","Interior photos (pp.3,5,7) not modeled; east/rear elevations inferred plain siding with small windows.","Heights inferred from photo (no Overture height); carrara band colors approximated with 4-material palette."],
  "footprintMismatch":None}
@@ -112,10 +111,7 @@ def build():
 def main():
     result=write_model(REF,"Club Moderne",GERS,build(),[0.88,0.80,0.55,1],[0.30,0.29,0.27,1],[0.10,0.10,0.11,1],EAVE,TOTAL,NOTE,texture="stucco")
     cols={"wall":(0.88,0.80,0.55),"roof":(0.30,0.29,0.27),"trim":(0.93,0.90,0.82),"accent":(0.10,0.10,0.11)}
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][1],-135,13,46,target=(0,2.4,0),colors=cols)
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][2],180,13,46,target=(0,2.4,0),colors=cols)
-    out={"ref":REF,"name":"Club Moderne","manual":True,"method":"manual-bespoke","script":f"models/montana/deer_lodge/86001498/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"review":f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md","renders":REVIEW["renders"],"footprintMismatch":REVIEW["footprintMismatch"],
+    out={"ref":REF,"name":"Club Moderne","manual":True,"method":"manual-bespoke","script":f"models/montana/deer_lodge/86001498/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"footprintMismatch":REVIEW["footprintMismatch"],
      "materials":{"npsTextPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf","npsPhotosPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf","nrhpAssetUrl":f"https://npgallery.nps.gov/AssetDetail/NRIS/{REF}","textCache":f".cache-nrhp-text/{REF}.txt","photosCache":f".cache-nrhp-photos/{REF}.pdf","photoPagesViewed":REVIEW["photoPagesViewed"],"evidenceQuotes":REVIEW["evidenceQuotes"],"gersId":GERS,"overtureRelease":"2026-11-18.0"}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out,indent=1))
     print(REF,result)
 if __name__=="__main__": main()

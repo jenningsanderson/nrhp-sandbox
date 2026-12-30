@@ -2,7 +2,7 @@
 Bespoke form decisions live in each <ref>.py; this only writes packets/renders."""
 import json, math, os
 from pathlib import Path
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 
 def rect_pts(x0,y0,x1,y1): return [[x0,y0],[x1,y0],[x1,y1],[x0,y1]]
 def sub_walls(b,x0,y0,x1,y1,h,h0=0.0,mat="wall"): b.walls(h,h0,mat,rect_pts(x0,y0,x1,y1))
@@ -105,9 +105,6 @@ def finish(b,evidence,gaps,mismatch,eave,total,photo_pages,az=35,notes=""):
     out=ROOT/f"models/montana/by-gers/{gers}"; out.mkdir(parents=True,exist_ok=True)
     info=b.write(out/"model.gltf")
     it=int(os.environ.get("ITER","2"))
-    rev=ROOT/"pipeline/manual-review"
-    if not os.environ.get("NRHP_NO_RENDER"): rev.mkdir(exist_ok=True)
-    render(out/"model.gltf",rev/f"{b.ref}-render{it}.png",az=az)
     meta={
      "gersId":gers,"state":"montana",
      "nrhp":{"ref":b.ref,"name":rec["name"],"address":rec["address"],"city":rec["city"],"county":rec["county"],
@@ -116,8 +113,7 @@ def finish(b,evidence,gaps,mismatch,eave,total,photo_pages,az=35,notes=""):
               "eaveHeightM":eave,"totalHeightM":total,"city":rec["city"],"county":rec["county"],"address":rec["address"],
               "lon":rec["lon"],"lat":rec["lat"],"bytes":info["bytes"],"triangles":info["triangles"],
               "heightNote":f"Overture height {rec['match']['heightM']} m; eave/total set from nomination stories/form + photo proportions (see REVIEW). {notes}"},
-     "applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"pipeline/manual/{b.ref}.py",
-                "review":f"pipeline/manual-review/{b.ref}-REVIEW.md"},
+     "applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"pipeline/manual/{b.ref}.py"},
      "bestModel":{"kind":"manual","path":"model.gltf","bytes":info["bytes"],"triangles":info["triangles"],
                   "iterations":max(2,it),"gaps":gaps,"footprintMismatch":mismatch,
                   "materials":{"text":rec["nominationTextUrl"],"photos":rec["nominationPhotosUrl"],"asset":rec["nrhpUrl"],
@@ -133,8 +129,6 @@ def finish(b,evidence,gaps,mismatch,eave,total,photo_pages,az=35,notes=""):
                                 "textCache":f"conflation/batch2/cache/{b.ref}-text.pdf",
                                 "photosCache":f"~/workspace/helena-procedural-buildings/.cache-nrhp-photos/{b.ref}.pdf",
                                 "scriptPath":f"pipeline/manual/{b.ref}.py",
-                                "reviewPath":f"pipeline/manual-review/{b.ref}-REVIEW.md",
-                                "reviewRenderPaths":[f"pipeline/manual-review/{b.ref}-render{i}.png" for i in range(1,max(2,it)+1)],
                                 "noPhotoTextures":True,"noGenericGenerator":True}},
      "gaps":gaps,"footprintMismatch":mismatch}
     (out/"metadata.json").write_text(json.dumps(meta,indent=1))

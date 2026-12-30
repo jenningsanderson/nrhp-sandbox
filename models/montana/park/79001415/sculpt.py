@@ -45,8 +45,7 @@ b.box('roof',bx+nn[0]*1.0,by+nn[1]*1.0,2.45,2.72,4.6,2.2,yaw=yaw)
 for dx in (-1.9,1.9): b.box('trim',bx+nn[0]*1.9+dx*math.cos(yaw),by+nn[1]*1.9+dx*math.sin(yaw),0,2.45,0.17,0.17)
 # chimney
 b.box('brick',-2.5,0.2,4.6,6.6,0.65,0.65)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/park/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=95)
+finish(b,ROOT/f'models/montana/park/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

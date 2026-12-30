@@ -72,5 +72,5 @@ finish(b,EAVE,11.6,
  ["Text Sec.7: 1885 Italianate bracketed villa 2 stories+basement 34'10x39'10, stucco brick foundation, cedar shiplap corner boards belt course, two 2-story polygonal front bays round/segmental arch windows, hip-roofed arcaded central porch, pedimented pair above, low hip roof paired-bracket cornice",
   "Photos viewed: symmetrical shiplap facade, twin bays, central porch, low hip roof, plain tall-sash sides/back"],
  ["Bay polygonal sides simplified (front 3-window faces modelled, angled facets as box sides); bracket pairs as cornice blocks front/back",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 8.9m from 12'3 ground ceilings + basement in text; ridge 10.6m low pitch, Overture heightM 9.9")

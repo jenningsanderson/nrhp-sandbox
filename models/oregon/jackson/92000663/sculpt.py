@@ -8,7 +8,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_helpers import panels  # ts-capable variant
@@ -53,5 +53,5 @@ for i in range(5):
 finish(b,11.0,11.72,
  ["Text+photos: stucco Georgian E facade 7 bays, pilasters/entablature, outer fanlights, storefront+flagstone+awning, 3-story front/2-story rear hip-flat, W addition, brick rear"],
  ["3rd-story front extent (54ft) approximated within rectangular footprint; party-wall sides modelled with sparse windows though joined to neighbours; no Overture height (est. 11.45)",
-  "Render1->2 + independent-review render3 recorded in REVIEW.md"],
+  "Render1->2 + independent-review render3 recorded in README.md"],
  az=AZ,height_note="No Overture height; 3-story front eave 11.0 estimated, rear 7.6 (18ft lodge room)")

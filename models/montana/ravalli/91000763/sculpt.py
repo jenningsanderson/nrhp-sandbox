@@ -51,7 +51,7 @@ finish(b, eave=3.40, total=6.00,
   gaps=["Individual rubble stones suggested by coursing blocks, not surveyed",
         "No windows modeled anywhere, per text"],
   mismatch="HELD independent review: footprint 160m2 ML polygon ~2.5x diminutive stone building in text/photo (modeled 9.6x6.6m=63m2); oversize/merged polygon cannot root size/siting - rematch required",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'held', 'render': 'pipeline/manual-review/91000763-render3.png', 'footprintCheck': '160m2 polygon vs diminutive/small text + photo proportions (~63m2): clearly oversize/merged, HELD', 'changes': ['Shrunk to diminutive 9.6x6.6m, steepened gable, stone coursing all walls, dark clapboard gable ends', 'HELD: footprint oversize vs text/photo, held=true pending rematch'], 'gaps': ['HELD for rematch: 160m2 footprint vs ~63m2 modeled building; do not publish as sited']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'held', 'footprintCheck': '160m2 polygon vs diminutive/small text + photo proportions (~63m2): clearly oversize/merged, HELD', 'changes': ['Shrunk to diminutive 9.6x6.6m, steepened gable, stone coursing all walls, dark clapboard gable ends', 'HELD: footprint oversize vs text/photo, held=true pending rematch'], 'gaps': ['HELD for rematch: 160m2 footprint vs ~63m2 modeled building; do not publish as sited']},
   held=True, held_reason='Independent review tranche 4: footprint 160m2 is ~2.5x the diminutive rubble-stone building documented/photographed (~9.6x6.6m); oversize/merged ML polygon cannot root size/siting. Held pending rematch.',
   photo_pages="Photos PDF p.1 north+west (p.2 caption)")
 

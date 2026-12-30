@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='83002147'; AZ=270
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st+basement/attic Queen Anne 30x49ft steep gable cross-gables, rounded bay conical tower spire, wrap veranda NW Doric bowed corner, shiplap+patterned shingle gables/tower, faces W, photos W/NW
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.88, 0.84, 0.76),roof=(0.34, 0.32, 0.3),trim=(0.94, 0.92, 0.86),accent=(0.45, 0.4, 0.34))
 EAVE=6.6; TOTAL=12.1; FRONT=front_edge(b,AZ)
 _cands=[]

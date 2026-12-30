@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='98001123'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # Farmstead house only modelled: Queen Anne 2st three-sided bay imbricated shingle gables balustrade, wrap porch turned posts spindle frieze shed roof pediment chamfered corner, faces E Tangent Loop, barn/outbuildings separate not in footprint, photos E/historic
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.84, 0.8, 0.72),roof=(0.38, 0.35, 0.32),trim=(0.93, 0.9, 0.84),accent=(0.48, 0.42, 0.34))
 EAVE=6.4; TOTAL=11.0; FRONT=front_edge(b,AZ)
 _cands=[]

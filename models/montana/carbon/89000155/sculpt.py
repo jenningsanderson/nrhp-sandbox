@@ -46,8 +46,7 @@ for xx in (-7.5,-2.5,2.5):
 # ell end windows
 win(b,12.35,0.4,1.05,2.15,w=0.9,yaw=math.pi/2)
 win(b,-12.0,-2.8,1.05,2.15,w=0.85,yaw=math.pi/2)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

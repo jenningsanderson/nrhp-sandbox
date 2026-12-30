@@ -27,4 +27,4 @@ b.box('stone',2,3,3.5,5.2,1.5,1.1)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     openings_rect(b,-2,3,20,8,0,'N',5,0.8,2.9,w=2.2)  # JUDGE r1: ribbon windows one face only; still held
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

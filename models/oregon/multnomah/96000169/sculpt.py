@@ -59,7 +59,7 @@ finish(b,6.6,18.85,
  ["Nomination Text+Photos read/viewed in independent review: Belluschi 1950, Willamina rose brick, nave/chancel 152x40ft 38ft high along E, 10in glass blocks east nave wall only, chancel window 28x22ft south end east, wide-hipped narthex roof north on slender colonnade, copper angel doors under porch, 58ft slender copper spire on square cupola+cross at roof break, 2-story parish hall 33x99ft north arm wood upper/ribbon windows",
   "Footprint 1095m2 matches church+hall merged volumes; modelled as one complex"],
  ["Merged church+hall footprint rooted; distinct nave/narthex/hall roofs approximated as prisms inside footprint; independent review reversed chancel S/doors+spire N (was reversed), split single roof into three, slender copper spire+cross",
-  "Render1/2 iteration in REVIEW.md"],
+  "Render1/2 iteration in README.md"],
  materials=[{"kind":"nominationText","cache":"conflation/oregon/cache/96000169-Text.pdf"},{"kind":"nominationPhotos","cache":"conflation/oregon/cache/96000169-Photos.pdf"}],
  mismatch="merged church+education-hall footprint; distinct roofs approximated within it",
  az=AZ,height_note="Text: 38ft=11.6m nave roof, spire 58ft=17.7m + cross to 18.85; Overture heightM 4.04 contradicted")

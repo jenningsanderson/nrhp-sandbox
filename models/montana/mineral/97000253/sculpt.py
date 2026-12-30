@@ -38,8 +38,7 @@ for e in (15,16,20):
 shed_dormer(b,b.cx-8,b.cy+18,'W',9,7.4,9.4,nwin=4)
 shed_dormer(b,b.cx+10,b.cy+18,'E',9,7.4,9.4,nwin=4)
 b.chimney(6,14,h=11.4)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/mineral/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=250)
+finish(b,ROOT/f'models/montana/mineral/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

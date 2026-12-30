@@ -75,9 +75,7 @@ for u in (-4.2, -1.4, 1.4, 4.2):
 x, y = L(2.2, 0.4)
 b.box('wall', x, y, 5.2, 7.55, 0.95, 0.95, yaw=YAW)
 b.box('stone', x, y, 7.55, 7.78, 1.15, 1.15, yaw=YAW)
-n = sys.argv[1] if len(sys.argv) > 1 else '1'
-finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf',
-       f'{REF}-render{n}.png', az=35)
+finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 94000877 Continental Oil Company Filling Station): this bespoke
 # script's legacy finish writes models/montana/flathead/models-by-gers/16912760-fe3b-4e74-847e-8563b27576fc.gltf; copy that exact model to

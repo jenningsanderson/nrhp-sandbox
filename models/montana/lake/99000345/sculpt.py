@@ -54,9 +54,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": [1, 3, 5, 7, 9],
  "photoPagesZoomed": [1, 3, 5, 9],
- "renders": ["public/data/nrhp-enrich/manual-review/99000345-render1.png",
-             "public/data/nrhp-enrich/manual-review/99000345-render2.png",
-             "public/data/nrhp-enrich/manual-review/99000345-render2-rear.png"],
  "evidenceQuotes": [
   "wood frame church, built in 1916; decorative exterior elements are in the Craftsman Style",
   "walls are embellished with clapboards of alternating narrow and wide exposure. The rafter tails are exposed and massive, decorative braces appear in the front gable end",
@@ -196,12 +193,8 @@ def main():
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
                "footprintMismatch": False,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/lake/99000345/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; rooted in matched footprint bounds, provisional match flagged. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

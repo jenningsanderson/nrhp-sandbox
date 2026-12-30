@@ -6,7 +6,6 @@ Overture footprint polygon (queue geometry), never a generic rectangle.
 Plan: x=east, y=north metres, centroid origin; glTF [x,height,-y]."""
 import base64, io, json, math, struct, sys
 from pathlib import Path
-from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
 ACCEPTED = json.loads((ROOT/"conflation/batch2/accepted-next-batch.json").read_text())["accepted"]
@@ -194,30 +193,3 @@ class B:
         path.write_text(json.dumps(gltf,separators=(",",":")))
         return {"bytes":path.stat().st_size,"triangles":total}
 
-def render(path,out,az=35):
-    import os
-    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
-    data=json.loads(Path(path).read_text()); buf=base64.b64decode(data["buffers"][0]["uri"].split(",",1)[1])
-    tris=[]
-    for prim in data["meshes"][0]["primitives"]:
-        pa=data["accessors"][prim["attributes"]["POSITION"]]; pv=data["bufferViews"][pa["bufferView"]]
-        pos=struct.unpack_from(f"<{pa['count']*3}f",buf,pv.get("byteOffset",0))
-        ia=data["accessors"][prim["indices"]]; iv=data["bufferViews"][ia["bufferView"]]
-        idx=struct.unpack_from(f"<{ia['count']}I",buf,iv.get("byteOffset",0))
-        col=data["materials"][prim["material"]]["pbrMetallicRoughness"].get("baseColorFactor",[0.7,0.7,0.7,1])
-        for i in range(0,len(idx),3):
-            tris.append(([pos[idx[i+j]*3:idx[i+j]*3+3] for j in range(3)],col))
-    th=math.radians(az)
-    def proj(p):
-        x,y,z=p; xr=x*math.cos(th)-z*math.sin(th); zr=x*math.sin(th)+z*math.cos(th)
-        return (xr-zr*0.45, y-zr*0.32, zr)
-    pr=[([proj(p) for p in t],c) for t,c in tris]
-    xs=[p[0] for t,c in pr for p in t]; ys=[p[1] for t,c in pr for p in t]
-    img=Image.new("RGB",(900,700),(238,234,222)); d=ImageDraw.Draw(img)
-    s=min(820/(max(xs)-min(xs) or 1),620/(max(ys)-min(ys) or 1))
-    pr.sort(key=lambda t: min(p[2] for p in t[0]))  # indep: min-depth painter sort; avg-depth let long wall tris cover opening tris (bowtie/triangle artifacts)
-    for t,c in pr:
-        xy=[(40+(p[0]-min(xs))*s,660-(p[1]-min(ys))*s) for p in t]
-        d.polygon(xy,fill=tuple(int(v*255) for v in c[:3]),outline=(70,64,54))
-    Path(out).parent.mkdir(parents=True,exist_ok=True); img.save(out)
-    return out

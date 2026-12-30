@@ -64,6 +64,6 @@ finish(b,10.6,12.2,
  ["Nomination Text cache read in independent review (Photos not digitized: cache is .bad PNG placeholder, NOT photo-reviewed): 1922 Italian Renaissance 70ft Madison x 100ft Fourth, buff-brick south front, lattice cornice, central cartouche/mask over large brick arch with 3 arched windows, end masks, basket-weave panels ending in casement pairs, side arched windows, recessed entry 3+3 door pairs flanking rose-tile box office, 1950 streamline neon marquee spanning front, vertical blade at SW corner, west exit/stage doors + iron fire escape",
   "Footprint 21.5x~30m matches 70x100ft; south edge taken as Madison front"],
  ["Photos not digitized (.bad placeholder) - ornament simplified, heights estimated (auditorium 12.2m, front cornice 10.6m); independent review moved blade centre->SW corner, widened marquee to span front, added box office/central arch frame/fire escape, basket panels buff not teal",
-  "Render1/2 iteration recorded in REVIEW.md"],
+  "Render1/2 iteration recorded in README.md"],
  materials=[{"kind":"nominationText","cache":"conflation/oregon/cache/09000060-Text.pdf"},{"kind":"nominationPhotos","cache":"conflation/oregon/cache/09000060-Photos.pdf.bad","note":"not digitized, PNG placeholder; not photo-reviewed"}],
  az=AZ,height_note="Estimated from theatre volume/front description; Overture floors=4, no heightM")

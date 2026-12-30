@@ -35,8 +35,7 @@ pass  # porch posts removed
 b.box('stone',-5.5,2.8,3.6,6.7,1.15,1.15); b.box('stone',-5.5,2.8,6.7,6.92,1.4,1.4)
 # upright corner posts (replaced saddle notches)
 for x,y in [b.pts[0],b.pts[5],b.pts[10],b.pts[13]]: b.box('trim',x,y,0,3.35,0.42,0.42)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=205)
+finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

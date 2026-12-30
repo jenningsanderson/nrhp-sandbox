@@ -22,7 +22,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "04000670"; rec = record(REF)
 b = B(REF, wall=(0.48,0.24,0.18), roof=(0.30,0.29,0.28), trim=(0.82,0.78,0.70), accent=(0.2,0.2,0.2))
@@ -58,8 +58,6 @@ b.face_openings(NW, 5, 2.6, 4.9, w=1.1, door_at=2)
 b.face_openings(NE, 1, 6.5, 8.7, w=1.1)
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=35)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": (rec["match"].get("addr") or [None,None,None])[2], "sources": rec["match"]["sources"]},
@@ -75,7 +73,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 10.55, "totalM": 12.9, "overtureHeightM": rec["match"]["heightM"], "heightSource": "Overture heightM 11.58 (parapet), penthouse/chimney above per nomination"},
  **stats}
 meta["independentReview"] = {"verdict": "fixed", "held": False, "footprintMismatch": True, "footprintAssessment": "Honest minor mismatch, same building: address 1 S Broadway + OSM source, polygon 22.1x23.5m vs nomination 64x80ft (19.5x24.4m); short side ~2.6m wide, not wrong building.", "fixes": ["SE facade corrected to photo/text: 6 upper + 2+2 lower windows flanking central glass storefront (was 5 upper + 3 huge glass slabs)", "SW corrected to 9 upper + 8 lower + entry 4th (17 windows, text; was 8+8)", "penthouse shrunk", "basement windows enlarged"], "remaining": ["footprint short side oversized", "corbelling simplified", "NW loading-dock shed posts approx"]}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/04000670-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

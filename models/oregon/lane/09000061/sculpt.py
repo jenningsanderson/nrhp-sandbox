@@ -63,5 +63,5 @@ t.box(4.8,0,9.0,12.3,0.85,0.85,"brick")
 finish(b,EAVE,12.3,
  ["Text Sec.7 (TEXT-ONLY, photos not digitized): 1927 Georgian Colonial Revival 2.5st L-plan red brick, steep 14/12 hip, north symmetry paired sash black shutters, gabled portico paired columns fanlight, 3 shingle dormers north, south ell"],
  ["TEXT-ONLY: Photos PDF not digitized at NPS; later garage excluded (not in footprint, non-original per text)",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 7.0m/ridge 11.4m steep 14/12 pitch in text; Overture heightM 5.38 below eave unused")

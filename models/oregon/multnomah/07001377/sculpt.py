@@ -33,4 +33,4 @@ dormer_rect(b,cx,cy,0,'S',0,EAVE,w=1.8,dist=6)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     dormer_rect(b,cx,cy,0,'E',0,EAVE,w=1.6,dist=4.6)  # JUDGE r1: roof dormer rhythm incomplete
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

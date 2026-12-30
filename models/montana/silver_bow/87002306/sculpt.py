@@ -41,8 +41,7 @@ panels(b,2,6,1.35,3.3,w=1.0)
 # chimneys: tall west, larger east crenelated
 b.box('brick',-8.5,-1,6.0,10.4,1.15,1.15); b.box('trim',-8.5,-1,9.4,9.65,1.4,1.4); b.box('stone',-8.5,-1,10.4,10.65,1.4,1.4)
 b.box('brick',15.5,-1,6.0,9.5,1.55,1.55); b.box('trim',15.5,-1,9.5,9.95,1.85,1.85)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/silver_bow/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=32)
+finish(b,ROOT/f'models/montana/silver_bow/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

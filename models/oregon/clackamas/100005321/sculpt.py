@@ -29,4 +29,4 @@ for s in (1,-1):
  for y in (-4,0,4):t.panel(s*7.2,y,s,0,1.25,3.25,w=1.25)
 t.panel(0,7.8,0,1,0.35,3.0,w=1.3,mat="door")
 t.box(3.8,2.5,5.8,8.0,0.75,0.75,"brick")
-finish(b,4.4,8.0,["SUBSTITUTE SOURCE (nomination not digitized): National Folk clubhouse, weatherboard walls, asphalt roof, concrete/wood foundation; 1-story Overture footprint"],["Porch/opening layout inferred from folk clubhouse form, not verified in nomination photos; label retained","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="1 story eave 4.4m ridge 7m; queue height null")
+finish(b,4.4,8.0,["SUBSTITUTE SOURCE (nomination not digitized): National Folk clubhouse, weatherboard walls, asphalt roof, concrete/wood foundation; 1-story Overture footprint"],["Porch/opening layout inferred from folk clubhouse form, not verified in nomination photos; label retained","Render1->2 iteration in README.md"],az=AZ,height_note="1 story eave 4.4m ridge 7m; queue height null")

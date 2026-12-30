@@ -24,7 +24,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "79003719"; rec = record(REF)
 b = B(REF, wall=(0.55,0.33,0.24), roof=(0.38,0.34,0.30), trim=(0.78,0.74,0.66), accent=(0.30,0.24,0.18))
@@ -57,8 +57,6 @@ for k in (-1.45, 0, 1.45):
 b.chimney(-4.5, 0, h=8.7); b.chimney(5.5, 0.5, h=8.4)   # two rectangular chimneys
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=0)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": (rec["match"].get("addr") or [None,None,None])[2], "sources": rec["match"]["sources"]},
@@ -76,7 +74,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 4.55, "totalM": 8.7, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination stories/photo (Overture height null)"},
  **stats}
 meta["independentReview"] = {'verdict': 'held', 'held': True, 'footprintMismatch': True, 'footprintAssessment': 'HELD - footprint cannot be whole house: axis-aligned 16.9x5.5m/93m2 strip vs 10-room 2-story bungalow + wraparound porch + octagonal/semi-octagonal bays; depth roughly half a plausible house, address evidence 215 Clagett St vs nomination 801 Milwaukee Ave, Microsoft ML only. Partial/wrong polygon; do not publish until rematched.', 'fixes': ['eave lowered 5.4->4.55m so upper story reads in roof/dormer, not blank brick 2nd story', 'front dormer enlarged with gabled half-timber cap + 3-window band', 'porch roof/piers reduced', 'octagonal bay attempted then removed (read as slab); bay remains unmodeled'], 'remaining': ['true depth/porch wrap/bays/garage unrecoverable from strip polygon']}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/79003719-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

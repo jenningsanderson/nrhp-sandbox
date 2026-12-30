@@ -32,4 +32,4 @@ b.chimney(-3,2,TOTAL+0.7)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     dormer_rect(b,cx,cy,yaw,'S',-3,EAVE-0.5,w=1.6); dormer_rect(b,cx,cy,yaw,'S',3,EAVE-0.5,w=1.6)  # JUDGE r1: dormers missing in steep hip
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

@@ -8,7 +8,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 
@@ -58,7 +58,7 @@ finish(b,3.05,6.0,
  ["Text: 1-story, narrow beveled siding, wood-shake side-gable E-W, broken gables N/S, knee brackets, tall narrow fixed window banks, open loggia joining house to shiplap outbuilding (lower ridge), concrete chimney/foundation",
   "SUBSTITUTE (Photos PDF not digitized, placeholder page viewed): web summary confirms eastern storage section joined by roof 1944; palette inferred, labelled"],
  ["Photo palette/openings unverified (not digitized); loggia/outbuilding split within footprint inferred from text SE-corner description; chimney above Overture 5.4 ridge",
-  "Render1->2 + independent-review render3 recorded in REVIEW.md"],
+  "Render1->2 + independent-review render3 recorded in README.md"],
  materials=[{"kind":"nominationText","url":record(REF)["nominationTextUrl"],"cache":f"conflation/oregon/cache/{REF}-Text.pdf"},
   {"kind":"nominationPhotos","url":record(REF)["nominationPhotosUrl"],"cache":f"conflation/oregon/cache/{REF}-Photos.pdf","note":"not digitized placeholder"},
   {"kind":"substituteWeb","url":"https://en.wikipedia.org/wiki/Aloha_Farmhouse","note":"SUBSTITUTE for non-digitized photos"}],

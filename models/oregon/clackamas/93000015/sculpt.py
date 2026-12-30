@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='93000015'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st Tudor dark-red clinker brick, half-timbered stucco upper, many-gabled steep shake roof, leaded casements, U-plan, cast-stone doorway recessed porch, photos garden elevations; footprint 690m2 includes wings
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.42, 0.24, 0.2),roof=(0.4, 0.34, 0.28),trim=(0.88, 0.84, 0.76),accent=(0.3, 0.26, 0.22))
 EAVE=4.7; TOTAL=9.9; FRONT=front_edge(b,AZ)
 _cands=[]

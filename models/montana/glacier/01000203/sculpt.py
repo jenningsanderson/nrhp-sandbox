@@ -33,7 +33,6 @@ panels(b,1,3,1.05,2.05,w=0.85,door_at=1)   # shuttered windows + plank door
 panels(b,3,2,1.05,2.05,w=0.8)               # rear windows
 panels(b,0,1,1.15,2.0,w=0.75)
 b.box('trim',b.cx+0.8,b.cy+0.5,3.6,4.9,0.22,0.22)  # woodstove metal flue
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=270)  # JUDGE r1: porch front viewpoint
+finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf')  # JUDGE r1: porch front viewpoint
 # county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
 _Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf').read_bytes())

@@ -30,8 +30,7 @@ panels(b,3,3,1.1,2.0,w=0.7)
 panels(b,0,1,1.1,2.1,w=0.75); panels(b,2,1,1.2,2.0,w=0.6)
 gable_dormer(b,b.cx,b.cy-2.0,'S',2.4,2.7,3.9,nwin=1)  # JUDGE r2 dormer on door elevation, proud of slope
 b.box('trim',b.cx+2.5,b.cy,4.2,5.3,0.22,0.22)  # stovepipe
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/broadwater/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=180)
+finish(b,ROOT/f'models/montana/broadwater/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

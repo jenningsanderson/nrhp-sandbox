@@ -31,8 +31,7 @@ panels(b,2,4,1.0,2.2,w=0.8,door_at=1)  # south front small windows+door
 panels(b,0,3,1.0,2.2,w=0.8)  # north (lean-to zone)
 panels(b,3,1,1.2,2.3,w=0.75); panels(b,1,1,1.2,2.3,w=0.75)  # gable ends
 b.box('stone',b.cx-5.6,b.cy,4.2,5.9,0.55,0.55); b.box('stone',b.cx+5.6,b.cy,4.2,5.9,0.55,0.55)  # concrete chimneys both ends
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 82003167 Crail Ranch Buildings): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/b02963a9-c090-4baa-8559-db3501a42edb.gltf; copy that exact model to

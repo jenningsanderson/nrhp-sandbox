@@ -25,8 +25,7 @@ b.gable_roof(3.9,6.3,hip=True); band(b,3.75,3.95,'trim',0.18)  # JUDGE r1 hip ra
 panels(b,1,6,1.6,3.1,w=0.95,door_at=5)      # long side windows + end door
 panels(b,3,5,1.6,3.1,w=0.95)
 panels(b,0,2,1.6,3.1,w=0.95); panels(b,2,2,1.6,3.1,w=0.95)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/ravalli/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=120)
+finish(b,ROOT/f'models/montana/ravalli/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

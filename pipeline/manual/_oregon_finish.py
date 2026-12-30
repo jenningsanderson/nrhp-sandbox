@@ -2,10 +2,10 @@
 Packet models/oregon/by-gers/<gers>/metadata.json+model.gltf; preserves
 existing metadata nrhp/provenance fields merged; bestModel manual;
 materials/evidence/gaps/iterations=2; held flag machine-readable."""
-import json, sys, shutil
+import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from _oregon_builder import record, render, ROOT
+from _oregon_builder import record, ROOT
 
 def finish(b, eave, total, evidence, gaps, materials=None, held=False,
            held_reason=None, extra_refs=None, mismatch=None, az=35,
@@ -17,7 +17,6 @@ def finish(b, eave, total, evidence, gaps, materials=None, held=False,
     meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
     res = b.write(out / "model.gltf")
     refs = [REF] + list(extra_refs or [])
-    renders = [f"pipeline/manual-review/{r}-render{n}.png" for r in refs for n in (1, 2)]
     mats = materials or [
         {"kind": "nominationText", "url": rec["nominationTextUrl"],
          "cache": f"conflation/oregon/cache/{REF}-Text.pdf"},
@@ -49,14 +48,12 @@ def finish(b, eave, total, evidence, gaps, materials=None, held=False,
                   "path": f"models/oregon/by-gers/{gers}/model.gltf",
                   "held": held,
                   "applied": {"manual": True, "method": "manual-bespoke-sculpted",
-                              "script": f"pipeline/manual/{REF}.py",
-                              "review": f"pipeline/manual-review/{REF}-REVIEW.md"}})
+                              "script": f"pipeline/manual/{REF}.py"}})
     if height_note: model["heightNote"] = height_note
     meta["model"] = model
     meta["bestModel"] = {"kind": "manual", "path": "model.gltf",
                          "script": f"pipeline/manual/{REF}.py",
-                         "review": f"pipeline/manual-review/{REF}-REVIEW.md",
-                         "iterations": 2, "renders": renders,
+                         "iterations": 2,
                          "eaveHeightM": eave, "totalHeightM": total,
                          "bytes": res["bytes"], "triangles": res["triangles"],
                          "held": held, "heldReason": held_reason,
@@ -72,16 +69,11 @@ def finish(b, eave, total, evidence, gaps, materials=None, held=False,
                  "nominationPhotosUrl": rec["nominationPhotosUrl"],
                  "nrhpUrl": rec["nrhpUrl"], "materials": mats,
                  "evidence": evidence, "gaps": gaps, "iterations": 2,
-                 "renders": renders, "footprintMismatch": mismatch,
+                 "footprintMismatch": mismatch,
                  "matchEvidence": rec.get("evidence"),
                  "queueScore": rec.get("score"), "confidence": rec.get("confidence")})
     meta["provenance"] = prov
     meta["held"] = held
     meta["heldReason"] = held_reason
     meta_path.write_text(json.dumps(meta, indent=1))
-    n = sys.argv[1] if len(sys.argv) > 1 else "2"
-    render(out / "model.gltf", ROOT / f"pipeline/manual-review/{REF}-render{n}.png", az=az)
-    for r in (extra_refs or []):
-        shutil.copy(ROOT / f"pipeline/manual-review/{REF}-render{n}.png",
-                    ROOT / f"pipeline/manual-review/{r}-render{n}.png")
     print(REF, gers, res, "held" if held else "publishable")

@@ -34,8 +34,7 @@ for idx in range(len(b.edges())):
     panels(b,idx,cnt,0.9,3.7,w=1.15)
     panels(b,idx,cnt,5.0,7.9,w=1.0)
     panels(b,idx,cnt,9.1,11.5,w=1.0)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

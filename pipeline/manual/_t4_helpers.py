@@ -149,13 +149,6 @@ class F:
 def finish(b, held=None, held_reason=None, independent_review=None, **kw):
     kw.setdefault("iterations", 2)
     stats = _finish(b, **kw)
-    import sys as _sys
-    if len(_sys.argv)>1 and "render3" in _sys.argv[1]:  # indep: true z-buffer render3
-        from _independent_review_helpers import render_z
-        from _batch2_builder import record as _rec, ROOT as _ROOT
-        _az=float(_sys.argv[2]) if len(_sys.argv)>2 else 35
-        render_z(_ROOT/"models/montana/by-gers"/_rec(b.ref)["match"]["gers"]/"model.gltf",
-                 _ROOT/"pipeline/manual-review"/_sys.argv[1], az=_az)
     from _batch2_builder import record
     gers = record(b.ref)["match"]["gers"]
     p = ROOT / "models/montana/by-gers" / gers / "metadata.json"

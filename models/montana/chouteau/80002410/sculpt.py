@@ -60,7 +60,7 @@ win(b,6.9,-3.4,3.6,4.7,w=0.7,yaw=-0.58); win(b,5.6,-5.6,3.6,4.7,w=0.7,yaw=-0.58)
 b.box('brick',cx-2.2,cy+1.5,5.0,7.1,0.5,0.5)
 b.box('brick',cx+3.4,cy-1.2,5.4,7.3,0.5,0.5)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

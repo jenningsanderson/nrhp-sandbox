@@ -55,10 +55,6 @@ NOTE = ("Manual model from nomination Section 7 + photo p.1 looking SE; "
         "inferred from 14ft base + photo proportions.")
 REVIEW = {
  "iterations": 3, "photoPagesViewed": [1,2], "photoPagesZoomed": [1],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render3.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-se.png"],
  "evidenceQuotes": [
   "composite building with the original structure being erected in 1909 and a later addition of equal magnitude being erected in 1941",
   "original building is a five story masonry structure",
@@ -218,10 +214,8 @@ def main():
            "photosCache":f".cache-nrhp-photos/{REF}.pdf",
            "photoPagesViewed":REVIEW["photoPagesViewed"],"photoPagesZoomed":REVIEW["photoPagesZoomed"],
            "evidenceQuotes":REVIEW["evidenceQuotes"],"gersId":GERS,
-           "review":f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-           "reviewRenders":REVIEW["renders"],"script":f"models/montana/missoula/82000594/sculpt.py"},
+           "script":f"models/montana/missoula/82000594/sculpt.py"},
          "provenanceNote":"Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push."}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out,indent=1))
     print(REF,result["bytes"],result["triangles"])
 
 if __name__=="__main__":

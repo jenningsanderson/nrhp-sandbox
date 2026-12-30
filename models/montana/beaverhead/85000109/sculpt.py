@@ -26,7 +26,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="85000109"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.52,0.30,0.22), roof=(0.30,0.26,0.23), trim=(0.88,0.85,0.78), accent=(0.25,0.20,0.16))
 b.colors["glassbrick"]=(0.62,0.70,0.68)
@@ -91,7 +91,6 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
  "heights":{"eaveM":EAVE,"totalM":RIDGE+2.85,"heightSource":"nomination stories + photo proportion; Overture heightM rejected, see gaps"},
  **stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","185")))
 print(REF,stats)
 
 # Package fix (2026-12-29): legacy county_package finder checks

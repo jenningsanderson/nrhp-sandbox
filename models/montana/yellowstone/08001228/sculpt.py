@@ -38,9 +38,6 @@ NOTE = ("Manual TEXT-ONLY model (Photos PDF NPS not-digitized placeholder) "
  "Footprint merged/oversized (91x23.5m vs ~871m2 evidence): modeled "
  "37x23.5m at east corner, flagged. Height 14.6m inferred, ML 10.22 rejected.")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1], "captionPagesViewed": [],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-rear.png"],
  "footprintMismatch": "MAJOR: Overture footprint is a 91x23.5m rotated rectangle (~2140 m2), far larger than 37500 sq ft / 4 floors (~871 m2). Modeled evidence form 37x23.5m anchored at east/N 27th corner along north/Montana Ave edge; western portion of polygon left empty (likely merged neighbouring warehouse/parking).",
  "evidenceQuotes": [
   "four-story, 37,500 square-foot brick commercial building with a concrete foundation",
@@ -136,8 +133,7 @@ def finish():
      "script": f"models/montana/yellowstone/08001228/sculpt.py", "model": f"public/models/montana/{REF}.gltf",
      "bytes": mp.stat().st_size, "triangles": result["triangles"],
      "eaveHeightM": EAVE, "totalHeightM": TOTAL, "iterations": REVIEW["iterations"],
-     "gaps": REVIEW["gaps"], "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "footprintMismatch": REVIEW["footprintMismatch"],
+     "gaps": REVIEW["gaps"], "footprintMismatch": REVIEW["footprintMismatch"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -146,11 +142,8 @@ def finish():
        "photoPagesViewed": REVIEW["photoPagesViewed"], "captionPagesViewed": [],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0", "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
-       "scriptPath": f"models/montana/yellowstone/08001228/sculpt.py", "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "noPhotoTextures": True, "noGenericGenerator": True,
+       "scriptPath": f"models/montana/yellowstone/08001228/sculpt.py", "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, out["bytes"], out["triangles"])
 if __name__ == "__main__":
     finish()

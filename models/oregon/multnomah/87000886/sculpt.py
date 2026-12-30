@@ -32,4 +32,4 @@ porch_rect(b,7,0,13,11.5,0,'E',0.35,3.0,1.8,4)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     for dy in (-3.6,3.6): b.box('glass',14.6,dy,0.9,5.8,0.3,1.8)  # JUDGE r1: east bay glazing absent vs photo
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

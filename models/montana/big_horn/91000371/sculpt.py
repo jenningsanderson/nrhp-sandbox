@@ -49,8 +49,7 @@ b.box('door',-7.65,3.4,0.05,2.2,0.16,0.9)
 # knee brackets under S eave (simple blocks)
 for x in (-5.2,-2.6,0,2.6,4.6): b.box('accent',x,-7.35,3.05,3.45,0.18,0.55)
 b.extras={'nrhpRef':REF,'overtureBuildingId':GERS,'reviewer':'independent','iterations':4,'scores':{'massingRoof':3.5,'openingsBays':3.5,'features':3.5,'materials':3.5,'footprintFit':3.5}}
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=305)
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

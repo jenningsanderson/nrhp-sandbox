@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='100007861'; AZ=135
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # SUBSTITUTE sources (NPS nomination not digitized): 2st+mezzanine 1922 brick rounded corner curved windows Foster/67th, ground retail storefront, flat roof; Restore Oregon/Foster the Phoenix/Wikipedia photo viewed
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.58, 0.34, 0.28),roof=(0.34, 0.3, 0.28),trim=(0.86, 0.8, 0.7),accent=(0.36, 0.3, 0.26))
 EAVE=8.6; TOTAL=9.4; FRONT=front_edge(b,AZ)
 _cands=[]

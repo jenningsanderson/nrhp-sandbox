@@ -34,4 +34,4 @@ for x in (-4.8,2.8):
 for s in (1,-1):
  for y in (-3,1,4):t.panel(s*6.25,y,s,0,1.55,3.7,w=1.1);t.panel(s*6.25,y,s,0,4.45,5.7,w=1.0)
 t.box(2.5,1.5,8.6,11.2,0.75,0.75,"brick")
-finish(b,5.9,11.4,["Text + photos: Victorian cottage off-white/dark-green, turret/gables/porch balustrade, cast-stone foundation"],["Cresting/eaves ornament simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 5.9m turret 11.4m; Overture 5.67m eave-like")
+finish(b,5.9,11.4,["Text + photos: Victorian cottage off-white/dark-green, turret/gables/porch balustrade, cast-stone foundation"],["Cresting/eaves ornament simplified","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 5.9m turret 11.4m; Overture 5.67m eave-like")

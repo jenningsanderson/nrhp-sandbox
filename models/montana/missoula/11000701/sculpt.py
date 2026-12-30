@@ -46,8 +46,7 @@ wx,wy=b.pts[0][0]+math.cos(yaw)*1.6,b.pts[0][1]+math.sin(yaw)*1.6+1.2
 b.box('brick',wx,wy,5.6,7.15,0.55,0.55,yaw=yaw)
 # render2 judge: removed centred south door overlapping lancet; side door west end
 a,c=b.edges()[1]; nn,L=b.outward(a,c); win(b,a[0]+(c[0]-a[0])*0.12+nn[0]*0.12,a[1]+(c[1]-a[1])*0.12+nn[1]*0.12,0.05,2.25,w=0.95,yaw=yaw,mat='door')
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

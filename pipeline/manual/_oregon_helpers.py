@@ -5,7 +5,7 @@ Overture footprint (queue geometry) via _oregon_builder."""
 import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 
 def finish(ref, az, b, eave, total, evidence, gaps, mismatch=None, held=None):
     rec = record(ref); gers = rec["gers"]
@@ -18,8 +18,7 @@ def finish(ref, az, b, eave, total, evidence, gaps, mismatch=None, held=None):
                 "eaveHeightM": eave, "totalHeightM": total, "bytes": res["bytes"],
                 "triangles": res["triangles"], "path": f"models/oregon/by-gers/{gers}/model.gltf",
                 "applied": {"manual": True, "method": "manual-bespoke-sculpted",
-                            "script": f"pipeline/manual/{ref}.py",
-                            "review": f"pipeline/manual-review/{ref}-REVIEW.md"}},
+                            "script": f"pipeline/manual/{ref}.py"}},
       "provenance": {"method": "MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration (2); Overture footprint/GERS roots/orients it; no generic generator, no photo textures",
                 "nominationTextUrl": rec["nominationTextUrl"], "nominationPhotosUrl": rec["nominationPhotosUrl"],
                 "nrhpUrl": rec["nrhpUrl"],
@@ -28,14 +27,11 @@ def finish(ref, az, b, eave, total, evidence, gaps, mismatch=None, held=None):
                           "heightM": rec.get("heightM"), "floors": rec.get("floors"),
                           "evidence": rec.get("evidence")},
                 "evidence": evidence, "gaps": gaps, "footprintMismatch": mismatch,
-                "iterations": 2,
-                "renders": [f"pipeline/manual-review/{ref}-render1.png",
-                            f"pipeline/manual-review/{ref}-render2.png"]}}
+                "iterations": 2}}
     if held:
         meta["held"] = True; meta["heldReason"] = held
         meta["provenance"]["held"] = True; meta["provenance"]["heldReason"] = held
     (out/"metadata.json").write_text(json.dumps(meta, indent=1))
-    render(out/"model.gltf", ROOT/f"pipeline/manual-review/{ref}-render{sys.argv[1] if len(sys.argv)>1 else '2'}.png", az=az)
     print(ref, gers, res, "HELD" if held else "publishable")
 
 def panels(b, edge_idx, count, h0, h1, w=0.9, mat="glass", arch=False, doors=(), ts=None):

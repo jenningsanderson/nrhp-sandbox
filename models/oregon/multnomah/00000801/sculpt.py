@@ -31,4 +31,4 @@ b.box('accent',-16.2,2.6,0,7.6,2.2,2.2,yaw=0.53)  # chamfered entrance approx
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     b.box('trim',-23.7,-21.6,7.4,8.4,15.5,0.35)  # JUDGE r1: terra cotta parapet band absent south
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

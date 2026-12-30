@@ -41,9 +41,6 @@ NOTE = ("Manual model from nomination Section 7 + photos pp.1,3; yellow-brick "
         "footprint split into two masses; clerestory eave 8.55m (ML), "
         "peak 11.9m/finial 12.3m inferred.")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1,3], "captionPagesViewed": [2,4],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-east.png"],
  "evidenceQuotes": [
   "large, single-level traditional church structure displaying a form indicative of Prairie School design, although traditional Gothic detailing is present",
   "largely constructed of yellow brick, with a concrete foundation and asphalt-shingled gable roof",
@@ -180,8 +177,7 @@ def main():
      "model": f"public/models/montana/{REF}.gltf", "bytes": result["bytes"],
      "triangles": result["triangles"], "eaveHeightM": EAVE, "totalHeightM": TOTAL,
      "iterations": REVIEW["iterations"],
-     "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "gaps": REVIEW["gaps"],
+     "gaps": REVIEW["gaps"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -194,11 +190,8 @@ def main():
        "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
        "scriptPath": f"models/montana/rosebud/90000089/sculpt.py",
-       "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."},
      "footprintMismatch": "Overture polygon merges church+manse into one blob; sculpted as two separate masses inside its extent (manse west, church east), relative placement estimated."}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

@@ -20,8 +20,7 @@ b.porch(1,width_frac=0.35,h=2.6,depth=1.5)
 panels(b,1,3,0.9,2.3,w=0.9,door_at=1);panels(b,3,3,0.9,2.3,w=0.9)
 panels(b,0,2,0.9,2.3,w=0.9,door_at=0);panels(b,2,2,0.9,2.3,w=0.9)
 b.chimney(-2,0,h=5.9);b.chimney(3,-1,h=5.9)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf')
 
 # 2026-12-29 county-package redo (01000921 — Torgrimson Place): finish() above writes this
 # building to a by-gers/models-by-gers path the legacy package lookup does

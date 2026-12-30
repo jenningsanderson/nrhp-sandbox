@@ -31,4 +31,4 @@ for s in (1,-1):
  t.box(1.5,s*4.65,0.7,6.2,4.6,1.25,"wall");t.panel(1.5,s*5.3,0,s,1.2,3.35,w=2.5);t.panel(1.5,s*5.3,0,s,4.35,6.25,w=2.2)
  for x in (-5.5,5.8):t.panel(x,s*4.1,0,s,1.2,3.35,w=1.25);t.panel(x,s*4.1,0,s,4.35,6.25,w=1.15)
 t.box(3.8,-4.65,0,10.2,1.25,0.85,"brick")
-finish(b,6.7,11.0,["Text Sec.7 + photos: 1915 Bungalow transverse gables, hip porch brick pedestals/square columns, siding/shingle, N/S squared bays, south chimney"],["Garage excluded; bracket detail simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 6.7m cross ridge 11m; Overture 7.1m")
+finish(b,6.7,11.0,["Text Sec.7 + photos: 1915 Bungalow transverse gables, hip porch brick pedestals/square columns, siding/shingle, N/S squared bays, south chimney"],["Garage excluded; bracket detail simplified","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 6.7m cross ridge 11m; Overture 7.1m")

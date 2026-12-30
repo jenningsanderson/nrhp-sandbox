@@ -33,4 +33,4 @@ b.chimney(-10,-6,TOTAL+0.6)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     porch_rect(b,cx,cy,sx,sy,0,'W',0.5,6.2,3.0,6)  # JUDGE r1: portico columns/deck understated vs west photo
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

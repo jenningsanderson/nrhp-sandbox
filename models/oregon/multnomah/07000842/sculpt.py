@@ -32,4 +32,4 @@ b.box('stone',6.5,3.5,0,2.9,5.5,4.5,yaw=yaw); b.box('stone',6.5,3.5,2.9,3.25,6,5
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     dormer_rect(b,cx,cy,yaw,'E',0,EAVE,w=1.7)  # JUDGE r1: hip dormers only one face vs text
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

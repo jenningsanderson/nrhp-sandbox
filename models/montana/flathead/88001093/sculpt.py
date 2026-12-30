@@ -71,9 +71,7 @@ for i in range(6):  # JUDGE east gable log/chink lines
     b.box('chink', CX + W / 2 + 0.03, CY, z, z + 0.07, 0.08, D - 1.2)
 # central stovepipe
 b.box('stone', CX, CY, RIDGE - 0.4, RIDGE + 1.15, 0.34, 0.34)
-n = sys.argv[1] if len(sys.argv) > 1 else '1'
-finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf',
-       f'{REF}-render{n}.png', az=35)
+finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 88001093 Schoenberger, Charlie, Homestead): this bespoke
 # script's legacy finish writes models/montana/flathead/models-by-gers/5e5cbbce-373a-4a8e-9880-85e03e1e822c.gltf; copy that exact model to

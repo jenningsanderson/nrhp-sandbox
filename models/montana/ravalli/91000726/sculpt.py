@@ -71,7 +71,7 @@ finish(b, eave=4.85, total=9.30,
   gaps=["Connector is noncontributing post-1944, modeled as found and labeled",
         "Infilled/plywood-covered openings shown as panels; block texture simplified"],
   mismatch="Footprint 961m2 is whole merged complex (1911+connector+1920+sheds), not single building; composed as 3 parts inside envelope",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/91000726-render3.png', 'footprintCheck': '961m2 merged complex = 1911+connector+1920+sheds as documented; publishable as complex, not single building', 'changes': ['Block coursing horizontal (was vertical stripes)', 'Wall dormer flush/enlarged; ventilators taller with louver ring', '1920 cornice slab removed, south ground-floor windows added'], 'gaps': ['Merged-complex footprint: connector/sheds modeled as found, noncontributing labeled']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '961m2 merged complex = 1911+connector+1920+sheds as documented; publishable as complex, not single building', 'changes': ['Block coursing horizontal (was vertical stripes)', 'Wall dormer flush/enlarged; ventilators taller with louver ring', '1920 cornice slab removed, south ground-floor windows added'], 'gaps': ['Merged-complex footprint: connector/sheds modeled as found, noncontributing labeled']},
   held=False,
   photo_pages="Photos PDF pp.1,3 (1911 N/E, 1920 S/E)")
 

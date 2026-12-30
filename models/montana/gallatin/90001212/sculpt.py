@@ -30,10 +30,6 @@ NOTE = ("Manual model from nomination Section 7 + photos pp.1-14; earth-toned "
         "proportions (Overture ML height 7.4m too low for 2 tall stories+parapet).")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1,3,5,7,9,11,13],
  "captionPagesViewed": [2,4,6,8,10,12,14],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-south.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png"],
  "evidenceQuotes": [
   "Emerson School is a two-story brick building",
   "original portion of the building has a square floor plan, concrete foundation, a flat built-up roof with a smaller gable roof located directly in the center",
@@ -160,8 +156,7 @@ def main():
      "model": f"public/models/montana/{REF}.gltf", "bytes": result["bytes"],
      "triangles": result["triangles"], "eaveHeightM": EAVE, "totalHeightM": TOTAL,
      "iterations": REVIEW["iterations"],
-     "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "gaps": REVIEW["gaps"],
+     "gaps": REVIEW["gaps"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -174,11 +169,8 @@ def main():
        "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
        "scriptPath": f"models/montana/gallatin/90001212/sculpt.py",
-       "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."},
      "footprintMismatch": "Footprint L-shape followed exactly; height override: parapet 9.0m/central gable 11.2m inferred from photos vs Overture ML 7.4m."}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

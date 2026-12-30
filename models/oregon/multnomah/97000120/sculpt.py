@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='97000120'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st Mission L-plan legs along 29th/Clay courtyard, stucco parapet arched windows tile accents, basement S leg, photos S/W street elevations
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.78, 0.68, 0.56),roof=(0.45, 0.4, 0.36),trim=(0.9, 0.86, 0.78),accent=(0.45, 0.34, 0.26))
 EAVE=7.4; TOTAL=8.2; FRONT=front_edge(b,AZ)
 _cands=[]

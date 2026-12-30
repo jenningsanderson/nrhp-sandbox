@@ -73,5 +73,5 @@ finish(b,EAVE,12.9,
  ["Text Sec.7: 1906 Craftsman square 46x46ft 2st+half basement+3rd in gables, clapboard/shingle gables, broad eaves, wraparound front/south porch paired columns brick piers, rectangular front bay + polygonal north bay, pair north gables, brick chimneys",
   "Photos viewed: steep gabled clapboard house high above street, paired porch columns, grouped sash"],
  ["Porch curve simplified to front+south straight runs; south kitchen extension simplified into porch run",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 7.4m/ridge 12.0m from 46ft square + 3rd-floor gables; Overture heightM 6.53 below eave")

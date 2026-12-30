@@ -29,4 +29,4 @@ for i,(x,y,sx,sy,e,r,ax) in enumerate(houses):
   t.panel(dx,-sy/2,0,-1,1.25,3.25,w=1.5)
   if e>5.5:t.panel(dx,-sy/2,0,-1,4.2,6.1,w=1.3)
  t.box(sx/4,0,r-1.2,r+1.3,0.85,0.85,"brick")
-finish(b,6.8,11.5,["Text + photos: five-house Chase Gardens ensemble 1889-1945, mixed vernacular styles, porches/gables"],["HELD: one 3238m2 GERS footprint merges five residences/gardens; house positions schematic within footprint","Render1->2 iteration in REVIEW.md"],held=True,held_reason="Single footprint merges five-house Chase Gardens grouping; needs split into individual buildings",mismatch="3238 m2 ensemble footprint",az=AZ,height_note="House ridges 6.8-10.2m; queue height null")
+finish(b,6.8,11.5,["Text + photos: five-house Chase Gardens ensemble 1889-1945, mixed vernacular styles, porches/gables"],["HELD: one 3238m2 GERS footprint merges five residences/gardens; house positions schematic within footprint","Render1->2 iteration in README.md"],held=True,held_reason="Single footprint merges five-house Chase Gardens grouping; needs split into individual buildings",mismatch="3238 m2 ensemble footprint",az=AZ,height_note="House ridges 6.8-10.2m; queue height null")

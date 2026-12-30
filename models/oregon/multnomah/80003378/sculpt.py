@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='80003378'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st Italianate brick-veneer wood-frame 48x80ft, E 6-bay segmental-arch 2nd hood moldings, bracketed cornice central pediment modillions, S Alder 8-bay, E shopfronts cast iron, photo E facade
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.7, 0.58, 0.48),roof=(0.34, 0.3, 0.28),trim=(0.4, 0.34, 0.3),accent=(0.36, 0.3, 0.26))
 EAVE=8.4; TOTAL=9.6; FRONT=front_edge(b,AZ)
 _cands=[]

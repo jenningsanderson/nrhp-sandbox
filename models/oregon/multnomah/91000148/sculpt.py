@@ -32,4 +32,4 @@ b.chimney(0,-3,TOTAL+0.8)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     porch_rect(b,cx,cy,sx,sy,yaw,'E',0.45,3.0,2.0,4)  # JUDGE r1: wrap porch only on north vs text
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

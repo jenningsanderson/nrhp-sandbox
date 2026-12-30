@@ -66,7 +66,7 @@ finish(b, eave=4.55, total=8.15,
   gaps=["Exposed rafter ends / 4-over-1 lights simplified to panels",
         "Footprint ML-inflated vs documented main-block dims; composed within envelope"],
   mismatch="Footprint 206m2 stepped vs 31x42ft (121m2) excl porches; shape incl porches/bay plausible, not clearly wrong",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/82003180-render3.png', 'footprintCheck': '206m2 vs documented 121m2 excl porches (~150 incl porches/bay): inflated but shape/address fit, not clearly wrong', 'changes': ['Porch band windows narrowed with posts/mullions (was merged dark band)', 'Dormer casements separated; west windows narrowed', 'Eave bracket/rafter ends added; chimneys slimmed/muted'], 'gaps': ['Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '206m2 vs documented 121m2 excl porches (~150 incl porches/bay): inflated but shape/address fit, not clearly wrong', 'changes': ['Porch band windows narrowed with posts/mullions (was merged dark band)', 'Dormer casements separated; west windows narrowed', 'Eave bracket/rafter ends added; chimneys slimmed/muted'], 'gaps': ['Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held']},
   held=False,
   photo_pages="Photos PDF pp.1,3,5 (NW, S, W elevations); caption sheets interleaved")
 

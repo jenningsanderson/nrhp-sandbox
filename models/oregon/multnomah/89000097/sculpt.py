@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='89000097'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 8st red-brick industrial flat parapet, concrete bands 1-2/7-8, S main entry pilasters medallions, W loading bays, E blank, NW corbelled chimney, photos aerial+S/W
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.58, 0.3, 0.24),roof=(0.32, 0.3, 0.28),trim=(0.82, 0.78, 0.7),accent=(0.3, 0.28, 0.26))
 EAVE=26.0; TOTAL=27.0; FRONT=front_edge(b,AZ)
 _cands=[]

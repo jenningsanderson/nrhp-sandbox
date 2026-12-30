@@ -36,4 +36,4 @@ for s in (1,-1):
   t.panel(s*4.7,y,s,0,1.8,4.0,w=1.15);t.panel(s*4.7,y,s,0,5.0,7.35,w=1.1)
 t.walls(0,10.3,7.5,3.2,3.6,mat="wall");t.hip(0,10.3,7.5,3.2,3.6,4.8,over=0.35)
 t.box(-4.95,1.5,0,10.8,0.8,1.25,"brick");t.box(1.5,5.5,8.8,11.4,0.75,0.75,"brick")
-finish(b,8.0,11.4,["Text Sec.7 + photos: Italianate low hip/brackets/quoins, polygonal bay, hip portico"],["Garage/pumphouse excluded","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 8m hip 10.3m; queue height null")
+finish(b,8.0,11.4,["Text Sec.7 + photos: Italianate low hip/brackets/quoins, polygonal bay, hip portico"],["Garage/pumphouse excluded","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 8m hip 10.3m; queue height null")

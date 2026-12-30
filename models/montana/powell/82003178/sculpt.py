@@ -24,7 +24,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "82003178"; rec = record(REF)
 b = B(REF, wall=(0.52,0.30,0.22), roof=(0.36,0.32,0.28), trim=(0.80,0.76,0.68), accent=(0.28,0.24,0.2))
@@ -49,8 +49,6 @@ b.box("accent", _ux,_uy, 17.9, 18.9, 0.12, 0.12)  # finial to nomination 62ft
 b.chimney(10.5, -4, h=13.8)                     # remaining east chimney stub
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=100)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": (rec["match"].get("addr") or [None,None,None])[2], "sources": rec["match"]["sources"]},
@@ -67,7 +65,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 9.6, "totalM": 18.9, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination 62ft to cupola top (18.9m) + finial; Overture 6.89m is main-block underestimate"},
  **stats}
 meta["independentReview"] = {'verdict': 'held', 'held': True, 'footprintMismatch': True, 'footprintAssessment': "HELD - footprint clearly oversized/merged: 524m2, 28.3x21.6m L-polygon vs nomination central block 55'6x24'8 + south wing 35'6x28'8 (~220m2); address evidence 803 Fifth St vs nomination 703 5th Ave, 12.1m from NRHP point. Likely merged adjacent/addition mass in OSM/ML. Single-hip model on it misrepresents two-block hall; do not publish until rematched/split.", 'fixes': ['cupola rebuilt above roof only, smaller louvered shaft+cap+finial to 62ft (was 2.6m ground-to-16.2m tower)', 'eave 10.4->9.6m (basement+2x12ft ceilings), hip steepened ridge 13.9m', 'west facade corrected to 3 bays (photo #1)'], 'remaining': ['two-block massing/bay counts (6x3 + 3x3) unrecoverable on merged polygon']}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/82003178-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

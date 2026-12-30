@@ -26,7 +26,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="77000819"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.52,0.47,0.40), roof=(0.36,0.34,0.32), trim=(0.55,0.30,0.22), accent=(0.30,0.24,0.18))
 b.colors["brick"]=(0.52,0.30,0.22)
@@ -61,5 +61,4 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
   "evidenceQuotes":["native field stone wall, eight feet tall, runs north for 230 feet and from there runs east for 70 feet","lean-to roof extends east and south of these walls respectively","originally had tin plate, standing seam roofing"]},
  "heights":{"eaveM":WALL,"totalM":LEAN,"heightSource":"nomination 8ft wall; lean-to top estimated"},**stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","35")))
 print(REF,stats)

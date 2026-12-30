@@ -25,8 +25,7 @@ b.porch(5,width_frac=0.7,h=3.0,depth=2.2)  # south gable entry projection approx
 panels(b,5,3,1.0,2.6,w=0.95,door_at=1)
 panels(b,7,2,1.15,2.7,w=1.0)  # 1965 addition end
 b.box('brick',b.cx-6,b.cy+12,5.4,6.9,0.5,0.5)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=115)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 81000356 Cottonwood School): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/f4a42f41-0ba5-466f-9c07-4597d85349bf.gltf; copy that exact model to

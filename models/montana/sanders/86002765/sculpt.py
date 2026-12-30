@@ -43,8 +43,7 @@ b.box('accent',b.cx-1.0,b.cy-8.6,0,3.1,8.5,4.6,yaw=0.26)  # JUDGE r1: S addition
 b.box('roof',b.cx-1.0,b.cy-8.6,3.1,3.45,9.0,5.0,yaw=0.26)
 panels(b,0,3,0.5,2.6,w=0.95,door_at=1)
 b.box('brick',b.cx-4.6,b.cy+2.0,6.8,8.1,0.55,0.55)  # chimney off west wall
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/sanders/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=90)  # JUDGE r1: N front + E side viewpoint
+finish(b,ROOT/f'models/montana/sanders/models-by-gers/{GERS}.gltf')  # JUDGE r1: N front + E side viewpoint
 
 
 # --- county_package candidate ---

@@ -36,9 +36,6 @@ NOTE = ("Manual model; NPS nomination Text/Photos not digitized ('Unknown Asset'
  "window + twin chimneys, education wing. Irregular ML footprint flagged; "
  "heights inferred (tower 17.5m).")
 REVIEW = {"iterations": 2, "photoPagesViewed": [], "captionPagesViewed": [],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png"],
  "footprintMismatch": "MAJOR-ish: Overture footprint is an irregular diagonal heptagon (~33x31m bbox, ML outline, no height) whose edges do not correspond to the phased rectangular wings. Modeled sanctuary/tower/entrance/parish/education blocks inside the bbox oriented to east/N 27th frontage; wall lines are evidence-form, not polygon-following.",
  "evidenceQuotes": [
   "church leaders commissioned a north-side Parish House wing in 1928, adding classrooms and assembly spaces. An education wing followed in 1951, and the current Modern style addition replaced the 1883 church and part of the 1928 addition in 1957 (Historic Montana)",
@@ -114,8 +111,7 @@ def finish():
      "script": f"models/montana/yellowstone/100012464/sculpt.py", "model": f"public/models/montana/{REF}.gltf",
      "bytes": mp.stat().st_size, "triangles": result["triangles"],
      "eaveHeightM": EAVE, "totalHeightM": TOTAL, "iterations": REVIEW["iterations"],
-     "gaps": REVIEW["gaps"], "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "footprintMismatch": REVIEW["footprintMismatch"],
+     "gaps": REVIEW["gaps"], "footprintMismatch": REVIEW["footprintMismatch"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -125,11 +121,8 @@ def finish():
        "photoPagesViewed": [], "captionPagesViewed": [],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0", "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
-       "scriptPath": f"models/montana/yellowstone/100012464/sculpt.py", "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "noPhotoTextures": True, "noGenericGenerator": True,
+       "scriptPath": f"models/montana/yellowstone/100012464/sculpt.py", "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, out["bytes"], out["triangles"])
 if __name__ == "__main__":
     finish()

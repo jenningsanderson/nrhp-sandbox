@@ -24,7 +24,6 @@ for e in (5,6,7,8,15,16):
     try: panels(b,e,3,1.0,4.0,w=1.8)
     except Exception: pass
 b.box('stone',b.cx-2,b.cy+8,6.5,9.2,2.2,2.2)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=120)
+finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf')
 # county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
 _Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf').read_bytes())

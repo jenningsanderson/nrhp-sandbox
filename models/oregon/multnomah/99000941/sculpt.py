@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='99000941'; AZ=270
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 1st Art Deco poured-concrete flat roof 17ft, W storefront 3 bays+SW octagonal corner, square columns transoms, parapet motifs, photo W/SW corner
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.82, 0.8, 0.74),roof=(0.4, 0.38, 0.35),trim=(0.9, 0.88, 0.82),accent=(0.35, 0.4, 0.42))
 EAVE=5.2; TOTAL=5.6; FRONT=front_edge(b,AZ)
 _cands=[]

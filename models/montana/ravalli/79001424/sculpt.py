@@ -58,9 +58,6 @@ NOTE = ("Manual model from nomination Section 7 + photo p.1 NW oblique; "
         "20.1m inferred from stories + photo proportions.")
 REVIEW = {
  "iterations": 2, "photoPagesViewed": [1,2], "photoPagesZoomed": [1],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png"],
  "evidenceQuotes": [
   "nearly square mass, 62 ft x 72 ft; centrally located front entry (to the north) that projects out",
   "Four stepped-out brick pavillions mark the corners and are all capped by twin pediments except for the northwest pavillion which sponsors a single tower",
@@ -261,10 +258,8 @@ def main():
            "photosCache":f".cache-nrhp-photos/{REF}.pdf",
            "photoPagesViewed":REVIEW["photoPagesViewed"],"photoPagesZoomed":REVIEW["photoPagesZoomed"],
            "evidenceQuotes":REVIEW["evidenceQuotes"],"gersId":GERS,
-           "review":f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-           "reviewRenders":REVIEW["renders"],"script":f"models/montana/ravalli/79001424/sculpt.py"},
+           "script":f"models/montana/ravalli/79001424/sculpt.py"},
          "provenanceNote":"Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push."}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out,indent=1))
     print(REF,result["bytes"],result["triangles"])
 
 if __name__=="__main__":

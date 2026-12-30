@@ -26,7 +26,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="95001580"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.36,0.25,0.16), roof=(0.33,0.29,0.25), trim=(0.92,0.90,0.84), accent=(0.28,0.19,0.12))
 EAVE,RIDGE=2.9,5.9  # independent review: photo front-gable pitch steeper than render2
@@ -77,5 +77,4 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
   "evidenceQuotes":["single-story log dwelling with a square footprint","front gable extends approximately two feet beyond the side walls to protect the entry. Log columns and an exposed log-truss system support this extension","building is painted brown"]},
  "heights":{"eaveM":EAVE,"totalM":RIDGE+0.55,"heightSource":"photo proportion; no Overture height"},**stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","300")))
 print(REF,stats)

@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='83002158'; AZ=270
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.72, 0.68, 0.62),roof=(0.36, 0.34, 0.32),trim=(0.9, 0.87, 0.8),accent=(0.45, 0.42, 0.38))
 EAVE=7.2; TOTAL=11.8; FRONT=front_edge(b,AZ)
 _cands=[]

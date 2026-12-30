@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='87001493'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 3st+basement Colonial Revival shiplap hip, N 3-bay, central colossal Corinthian portico bracketed pediment porthole, recessed porches, full-height side bays, ashlar basement, photo N elevation
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.78, 0.72, 0.62),roof=(0.32, 0.3, 0.28),trim=(0.93, 0.9, 0.84),accent=(0.4, 0.35, 0.3))
 EAVE=10.2; TOTAL=13.4; FRONT=front_edge(b,AZ)
 _cands=[]

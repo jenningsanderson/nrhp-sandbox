@@ -32,4 +32,4 @@ b.chimney(2,1,TOTAL+0.6)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     roof_prism(b,cx,cy,sx*0.55,sy,EAVE+0.4,TOTAL+0.3,yaw=yaw)  # JUDGE r1: multi-gable/jerkinhead read as single gable
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

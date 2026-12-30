@@ -70,5 +70,5 @@ finish(b,EAVE,11.2,
  ["Text Sec.7: Craftsman foursquare 2st 28x38ft lap siding, hip roof hipped dormers E/W rafter tails, full-width east porch shed+end gable square columns stone bases, leaded windows, broad south/narrow north brick chimneys, sleeping porch",
   "Photos viewed: hip-roof lap house, deep front porch, entry steps, west sleeping porch"],
  ["Garage SW lot excluded (separate, not in footprint); balusters as rail bands",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 7.1m/ridge 10.3m; Overture heightM 9.9")

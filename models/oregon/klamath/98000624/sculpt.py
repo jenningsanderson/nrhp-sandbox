@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='98000624'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # Queen Anne-Eastlake vertical clapboard gingerbread spindle fretwork, steep 12/12 roof 4 dormers 2 small gables octagonal turret, E front double-flue chimney, wrap porches balconies, photo E front
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.8, 0.72, 0.6),roof=(0.36, 0.32, 0.28),trim=(0.93, 0.9, 0.84),accent=(0.5, 0.42, 0.34))
 EAVE=7.0; TOTAL=11.5; FRONT=front_edge(b,AZ)
 _cands=[]

@@ -32,7 +32,7 @@ sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
 from manual_lib import footprint, plain_texture, P
-from manual_common import Builder, render
+from manual_common import Builder
 
 ROOT = _REPO
 REF, GERS = "92001783", "a3f2ddab-8b07-417c-9649-4c4462e89423"

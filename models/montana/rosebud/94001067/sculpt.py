@@ -47,8 +47,7 @@ for y in (3.2,6.2,9.4,12.4,15.4):                        # diamond accents row
     b.box('trim',9.44,y,4.95,5.35,0.14,0.55)
 panels(b,1,3,1.6,3.6,w=1.0)        # north sidewall windows
 panels(b,2,2,1.8,3.6,w=0.9)        # west rear small windows
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=60)  # JUDGE r1: east storefront viewpoint
+finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf')  # JUDGE r1: east storefront viewpoint
 
 
 # --- county_package candidate ---

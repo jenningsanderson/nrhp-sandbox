@@ -30,7 +30,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="80002409"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.55,0.33,0.24), roof=(0.38,0.34,0.30), trim=(0.62,0.42,0.32), accent=(0.35,0.22,0.16))
 b.colors["brick"]=(0.55,0.33,0.24)
@@ -94,7 +94,6 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
   "evidenceQuotes":["60 feet by 30 feet wide and 40 feet in height, it has five tall narrow leaded glass lancet windows down each side","round rose window high on the rear wall over the entry","entry is a low brick vestibule with its own gabled roof and smaller cross on the ridge"]},
  "heights":{"eaveM":EAVE,"totalM":RIDGE+1.27,"heightSource":"nomination 40ft ridge; eave photo proportion"},**stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","225")))
 print(REF,stats)
 
 # Package fix (2026-12-29): legacy county_package finder checks

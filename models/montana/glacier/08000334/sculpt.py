@@ -28,7 +28,6 @@ b.box('stone',b.cx-8,b.cy+2,7.0,10.6,2.6,2.6)  # battered chimney
 b.gable_roof(4.4,8.4)  # JUDGE r1: footprint-rooted gable replaces floating slab quads; upper/lower/canopy lobes read in plan
 band(b,4.4,5.0,'accent',0.06)
 panels(b,10,4,1.2,3.6,w=1.6,door_at=1)  # lower wing facade doors/ribbon windows
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=40)
+finish(b,ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf')
 # county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
 _Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/glacier/models-by-gers/{GERS}.gltf').read_bytes())

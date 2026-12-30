@@ -36,9 +36,6 @@ NOTE = ("Manual model; NPS nomination Text/Photos not digitized ('Unknown Asset'
  "storefront w/ prism transom. Footprint merged whole-block: modeled 21x18m "
  "at NE corner, flagged. Parapet 11.2m inferred (ML 8.12 rejected).")
 REVIEW = {"iterations": 3, "photoPagesViewed": [], "captionPagesViewed": [],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-east.png"],
  "footprintMismatch": "MAJOR: Overture footprint ~66x45m polygon with east appendage (merged whole block/neighbours) vs ~21m photo facade. Modeled 21x18m at NE of main rectangle on north/2nd Ave S frontage; remainder of polygon left empty. Facade orientation/placement inferred from address+corner photos.",
  "evidenceQuotes": [
   "three-story Baatz Block housed a former tavern/cabaret, hotel and apartments. Built in 1913",
@@ -118,8 +115,7 @@ def finish():
      "script": f"models/montana/cascade/100010108/sculpt.py", "model": f"public/models/montana/{REF}.gltf",
      "bytes": mp.stat().st_size, "triangles": result["triangles"],
      "eaveHeightM": EAVE, "totalHeightM": TOTAL, "iterations": REVIEW["iterations"],
-     "gaps": REVIEW["gaps"], "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "footprintMismatch": REVIEW["footprintMismatch"],
+     "gaps": REVIEW["gaps"], "footprintMismatch": REVIEW["footprintMismatch"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -129,11 +125,8 @@ def finish():
        "photoPagesViewed": [], "captionPagesViewed": [],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0", "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
-       "scriptPath": f"models/montana/cascade/100010108/sculpt.py", "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "noPhotoTextures": True, "noGenericGenerator": True,
+       "scriptPath": f"models/montana/cascade/100010108/sculpt.py", "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, out["bytes"], out["triangles"])
 if __name__ == "__main__":
     finish()

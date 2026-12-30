@@ -15,7 +15,7 @@ from _oregon_review_helpers import arch_front,gablet
 REF='90001511'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Colonial Revival irregular multi-gable comp roof, painted wood shingles dark trim, E recessed porch swept gable, sun porch N, 2 stucco chimneys, multi-pane sash, photos E/front
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.7, 0.64, 0.56),roof=(0.36, 0.34, 0.32),trim=(0.32, 0.3, 0.28),accent=(0.3, 0.28, 0.26))
 EAVE=6.4; TOTAL=11.3; FRONT=front_edge(b,AZ)
 _cands=[]

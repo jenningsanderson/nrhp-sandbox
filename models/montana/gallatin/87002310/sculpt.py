@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual'))); sys.path.insert(0,str((_REPO / 'pipeline')))
 from manual_lib import footprint, write_model, P
-from manual_common import Builder, render
+from manual_common import Builder
 ROOT=_REPO
 REF,GERS="87002310","09bd7002-e4db-4064-8928-7606eca3b33e"
 EAVE,RIDGE=3.7,7.9
@@ -92,9 +92,3 @@ if __name__=="__main__":
       "Manual bespoke from nomination text + Photos p.1 (looking SW). Cast concrete block 1.5-story, engaged NE porch w/ Doric columns + gable overdoor, half-hex east bay, north gable triplet + half-circle, shingle gables, gable-hip roof ridge N-S. Overture footprint 11.5x15.5m (deeper than 'basically square', flagged); lidar height 7.9m taken as ridge, eave 3.7m photo proportion. No generator, no photo textures.",
       texture="ashlar")
     import os
-    if os.environ.get("RENDER"):
-        n=os.environ["RENDER"]; d=ROOT/"public/data/nrhp-enrich/manual-review"
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}.png",-48,13,34,(0,3.2,0),
-               {"wall":(0.60,0.56,0.50),"roof":(0.28,0.26,0.24),"trim":(0.88,0.83,0.72),"accent":(0.15,0.18,0.20)})
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}-north.png",-90,10,34,(0,3.2,0),
-               {"wall":(0.60,0.56,0.50),"roof":(0.28,0.26,0.24),"trim":(0.88,0.83,0.72),"accent":(0.15,0.18,0.20)})

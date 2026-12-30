@@ -136,69 +136,6 @@ def steps(b, cx, cy, normal, width=1.8, top_h=0.9, n=4, mat="stone"):
         b.box(mat, x, y, 0, h, width, 0.3, yaw=yaw)
 
 
-def render_z(path, out, az=35):
-    """Z-buffer render (numpy) with simple lambert shading; no tri outlines."""
-    import os
-    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
-    import numpy as np
-    from PIL import Image
-    data = json.loads(Path(path).read_text())
-    buf = base64.b64decode(data["buffers"][0]["uri"].split(",", 1)[1])
-    tris = []
-    for prim in data["meshes"][0]["primitives"]:
-        pa = data["accessors"][prim["attributes"]["POSITION"]]
-        pv = data["bufferViews"][pa["bufferView"]]
-        pos = struct.unpack_from(f"<{pa['count']*3}f", buf, pv.get("byteOffset", 0))
-        ia = data["accessors"][prim["indices"]]
-        iv = data["bufferViews"][ia["bufferView"]]
-        idx = struct.unpack_from(f"<{ia['count']}I", buf, iv.get("byteOffset", 0))
-        col = data["materials"][prim["material"]]["pbrMetallicRoughness"].get(
-            "baseColorFactor", [0.7, 0.7, 0.7, 1])[:3]
-        for i in range(0, len(idx), 3):
-            tris.append(([pos[idx[i+j]*3:idx[i+j]*3+3] for j in range(3)], col))
-    th = math.radians(az)
-    def proj(p):
-        x, y, z = p
-        xr = x * math.cos(th) - z * math.sin(th)
-        zr = x * math.sin(th) + z * math.cos(th)
-        return (xr - zr * 0.45, y - zr * 0.32, zr)
-    pr = [([proj(p) for p in t], c, t) for t, c in tris]
-    xs = [p[0] for t, c, _ in pr for p in t]; ys = [p[1] for t, c, _ in pr for p in t]
-    W, H = 900, 700
-    s = min(820 / (max(xs) - min(xs) or 1), 620 / (max(ys) - min(ys) or 1))
-    img = np.ones((H, W, 3)) * np.array([238, 234, 222])
-    depth = np.full((H, W), -1e18)
-    light = np.array([0.45, 0.75, 0.55]); light /= np.linalg.norm(light)
-    for t, c, raw in pr:
-        # lambert from glTF normal, double-sided
-        a, bb, cc = [np.array(p, dtype=float) for p in raw]
-        nrm = np.cross(bb - a, cc - a); ln = np.linalg.norm(nrm)
-        shade = 0.72 + 0.38 * abs(float(np.dot(nrm / ln, light))) if ln else 0.85
-        col = np.clip(np.array(c) * shade, 0, 1) * 255
-        px = np.array([40 + (p[0] - min(xs)) * s for p in t])
-        py = np.array([660 - (p[1] - min(ys)) * s for p in t])
-        pz = np.array([p[2] for p in t])
-        x0, x1 = max(0, int(px.min())), min(W - 1, int(px.max()) + 1)
-        y0, y1 = max(0, int(py.min())), min(H - 1, int(py.max()) + 1)
-        if x1 < x0 or y1 < y0:
-            continue
-        gx, gy = np.meshgrid(np.arange(x0, x1 + 1), np.arange(y0, y1 + 1))
-        den = (py[1] - py[2]) * (px[0] - px[2]) + (px[2] - px[1]) * (py[0] - py[2])
-        if abs(den) < 1e-9:
-            continue
-        w0 = ((py[1] - py[2]) * (gx - px[2]) + (px[2] - px[1]) * (gy - py[2])) / den
-        w1 = ((py[2] - py[0]) * (gx - px[2]) + (px[0] - px[2]) * (gy - py[2])) / den
-        w2 = 1 - w0 - w1
-        inside = (w0 >= -0.001) & (w1 >= -0.001) & (w2 >= -0.001)
-        z = w0 * pz[0] + w1 * pz[1] + w2 * pz[2]
-        sub_d = depth[y0:y1+1, x0:x1+1]
-        upd = inside & (z > sub_d)
-        if upd.any():
-            sub_d[upd] = z[upd]
-            img[y0:y1+1, x0:x1+1][upd] = col
-    Path(out).parent.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(img.astype("uint8")).save(out)
-    return out
 
 
 def finish(b, ref, root, record, eave, total, height_note, materials, gaps,
@@ -217,8 +154,7 @@ def finish(b, ref, root, record, eave, total, height_note, materials, gaps,
                               "footprintAreaM2": rec["match"]["areaM2"],
                               "rule": "Jennings 2026-12-24 threshold reduction, Tier A nearest footprint"},
             "bestModel": True, "method": "manual-bespoke-sculpted",
-            "script": f"pipeline/manual/{ref}.py", "review": f"manual-review/{ref}-REVIEW.md",
-            "eaveHeightM": eave, "totalHeightM": total, "heightNote": height_note,
+            "script": f"pipeline/manual/{ref}.py", "eaveHeightM": eave, "totalHeightM": total, "heightNote": height_note,
             "materials": [{"material": m, "source": s, "quote": q} for m, s, q in materials],
             "sources": {"nominationText": rec["nominationTextUrl"],
                         "nominationPhotos": rec["nominationPhotosUrl"], "nrhp": rec["nrhpUrl"]},
@@ -226,9 +162,7 @@ def finish(b, ref, root, record, eave, total, height_note, materials, gaps,
             "iterations": 3, "footprintMismatch": footprint_mismatch,
             "footprintMismatchNote": fm_note,
             "independentReview": {"date": "2026-12-24", "verdict": verdict,
-                                  "render": f"manual-review/{ref}-render3.png",
                                   "changes": changes}}
     (out / "metadata.json").write_text(json.dumps(meta, indent=1))
-    render_z(out / "model.gltf", root / "manual-review" / f"{ref}-render3.png", az=az)
     print(ref, gers, stats, verdict)
     return stats

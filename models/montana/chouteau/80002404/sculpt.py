@@ -60,8 +60,7 @@ for x,y in cs:
 for i in range(4): b.tri('roof',b.P(cs2[i],15.4),b.P(cs2[(i+1)%4],15.4),apex)
 b.box('trim',tx,ty,18.8,19.8,0.22,0.22)  # finial/weathervane stem
 b.chimney(-6,8,h=13.2)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=265)
+finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

@@ -79,5 +79,5 @@ finish(b,TOP,TOP+0.1,
  ["Text Sec.7: 1915 American Renaissance Brown Apartments 4st+daylight basement U 95x95ft east courtyard 15x50ft, dark brick cream cast stone, oriel stacks wing corners, belt courses/cornice, paired keystone windows, elliptical portal leaded transom",
   "Photos viewed: dark brick U block cream oriels/bands, plain south/west, arched entrance"],
  ["Volumes rooted in rotated U footprint (approx. wing widths); garland friezes simplified to entablature bands",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Top 16.4m 4 floors+daylight basement; Overture heightM 16.7")

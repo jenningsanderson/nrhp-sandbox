@@ -15,7 +15,7 @@ from _oregon_review_helpers import arch_front,gablet
 REF='79002120'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st Spanish Colonial white stucco mission-tile gable/hip, E entrance forecourt 1st wings parabolic arch, circular stair tower double-tier conical roof, 4 stucco chimneys red caps, W balconies, photo S/driveway
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.93, 0.9, 0.84),roof=(0.62, 0.32, 0.22),trim=(0.95, 0.93, 0.88),accent=(0.45, 0.25, 0.18))
 EAVE=6.2; TOTAL=10.0; FRONT=front_edge(b,AZ)
 _cands=[]

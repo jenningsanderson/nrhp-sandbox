@@ -52,9 +52,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": list(range(1, 29)),
  "photoPagesZoomed": [1, 3, 5, 13],
- "renders": ["public/data/nrhp-enrich/manual-review/82003170-render1.png",
-             "public/data/nrhp-enrich/manual-review/82003170-render2.png",
-             "public/data/nrhp-enrich/manual-review/82003170-render2-west.png"],
  "evidenceQuotes": [
   "Mission grounds cover an area of approximately 44 acres",
   "On the grounds are two stone dormitories, one brick church, several outbuildings and corrals and a cemetery",
@@ -157,12 +154,8 @@ def main():
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
                "footprintMismatch": "provisional-complex-single-building",
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/glacier/82003170/sculpt.py"},
            "provenanceNote": "Manual bespoke model (Mission Church only) from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; provisional footprint flagged. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

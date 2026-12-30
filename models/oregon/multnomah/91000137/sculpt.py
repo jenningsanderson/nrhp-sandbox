@@ -30,4 +30,4 @@ b.chimney(-2,2,TOTAL+0.6)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     b.box('brick',4,-10.5,0,0.5,10,4,yaw=0.25)  # JUDGE r1: south terrace absent; still held, lobe not delineated
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

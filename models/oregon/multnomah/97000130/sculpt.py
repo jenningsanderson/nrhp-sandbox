@@ -31,4 +31,4 @@ for s in (1,-1):
  for x in (-2.4,1.8):t.panel(x,s*4.7,0,s,1.6,3.8,w=1.15);t.panel(x,s*4.7,0,s,4.8,6.9,w=1.1)
 for y in (-2.5,2.5):t.panel(-4.1,y,-1,0,1.6,3.8,w=1.1);t.panel(-4.1,y,-1,0,4.8,6.9,w=1.05)
 t.box(-1.5,1.5,10.0,12.8,0.8,0.8,"brick")
-finish(b,7.3,12.8,["Text Sec.7 + photos: Whidden Queen Anne cross-gable, weatherboard/shingle, east porch/bays"],["Asymmetry simplified to footprint mass","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 7.3m ridge 12.2m; Overture 10.9m")
+finish(b,7.3,12.8,["Text Sec.7 + photos: Whidden Queen Anne cross-gable, weatherboard/shingle, east porch/bays"],["Asymmetry simplified to footprint mass","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 7.3m ridge 12.2m; Overture 10.9m")

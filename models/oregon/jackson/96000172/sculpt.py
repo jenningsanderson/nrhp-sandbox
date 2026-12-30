@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='96000172'; AZ=270
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st brick fire hall 50x100ft red common bond corbeled corner tower cast-concrete stringcourse, apparatus doors arched upper windows, phases 1908/1921; HELD footprint 1030m2 vs 465m2 plan, photos W/S historic
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.58, 0.34, 0.28),roof=(0.34, 0.3, 0.28),trim=(0.86, 0.82, 0.74),accent=(0.42, 0.32, 0.26))
 EAVE=8.8; TOTAL=9.6; FRONT=front_edge(b,AZ)
 _cands=[]

@@ -63,5 +63,5 @@ finish(b,EAVE,EAVE+0.15,
  ["Text Sec.7: 1924 Mediterranean stucco apartments 100x150ft, 40x40ft north entry court + rear court, base/belt-course medallions every floor, cast-stone corner/court panels, bracketed cornice red metal tile roof, 6-over-1 sash groups 2-3, 1-story vestibule arched glazed door up brick steps",
   "Photos viewed: light stucco 5-story U block, regular grouped sash, deep cornice, court entrance"],
  ["Medallions/brackets simplified to belt/cornice bands; sash muntins not modelled; rear court simplified to south facade rhythm",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 16.8m 5 floors from photos/text; no Overture height")

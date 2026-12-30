@@ -59,7 +59,7 @@ finish(b, eave=3.35, total=6.30,
   gaps=["Wall hue inferred from B&W photo value only (warm gray-brown), labeled",
         "Pedimented heads/exposed rafters simplified; rear garage noncontributing omitted"],
   mismatch="Footprint 89m2 notched east = recessed porch form; pyramidal roof over local envelope",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/91000739-render3.png', 'footprintCheck': '89m2 notched footprint fits square cottage + recessed porch; publishable', 'changes': ['Square 9.2x9.2 massing + true pyramidal roof (was elongated footprint extrusion)', 'East porch genuinely recessed with side cheeks/posts (was protruding glass box)', 'Dormers scaled down, pedimented heads added'], 'gaps': ['Wall hue still inferred from B&W value']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '89m2 notched footprint fits square cottage + recessed porch; publishable', 'changes': ['Square 9.2x9.2 massing + true pyramidal roof (was elongated footprint extrusion)', 'East porch genuinely recessed with side cheeks/posts (was protruding glass box)', 'Dormers scaled down, pedimented heads added'], 'gaps': ['Wall hue still inferred from B&W value']},
   held=False,
   photo_pages="Photos PDF p.1 east+south (p.2 caption)")
 

@@ -63,5 +63,5 @@ finish(b,TOP,TOP+0.12,
  ["Text Sec.7: 1912 Neo-Georgian Bretnor 4st+basement 50x100ft, rusticated base, dark clinker brick, belt courses/quoins cast stone, 3-story polygonal bays 2 per street elevation pitched caps, bracketed dentil cornice, low-arch cast-stone entrance narrow east end",
   "Photos viewed: dark brick block, white-trimmed polygonal bays, strong cornice"],
  ["Bay polygonal facets simplified; header-brick spandrel pattern omitted",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Top 15.2m 4 floors+basement; Overture heightM 14.8")

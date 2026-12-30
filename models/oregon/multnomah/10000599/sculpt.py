@@ -8,7 +8,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_helpers import panels  # ts-capable variant
@@ -60,7 +60,7 @@ finish(b,18.55,19.3,
  ["Text: 4-story red-brick/white terra-cotta Classical Revival, S 5 bays, water-table+belt course, Ionic entry, upper 5 single+4 half windows, dentil cornice, parapet balustrades, flat roof, light well",
   "SUBSTITUTE (Photos .bad/not digitized): web summaries confirm 4-story brick+terra-cotta Georgian/Classical, flat roof; palette from text"],
  ["Light well shown as roof recess only; balustrade as coping band; total below Overture 20.6 (parapet est.)",
-  "Render1->2 + independent-review render3 recorded in REVIEW.md"],
+  "Render1->2 + independent-review render3 recorded in README.md"],
  materials=[{"kind":"nominationText","url":record(REF)["nominationTextUrl"],"cache":f"conflation/oregon/cache/{REF}-Text.pdf"},
   {"kind":"nominationPhotos","url":record(REF)["nominationPhotosUrl"],"cache":f"conflation/oregon/cache/{REF}-Photos.pdf.bad","note":"not digitized (.bad)"},
   {"kind":"substituteWeb","url":"https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_South_and_Southwest_Portland,_Oregon","note":"SUBSTITUTE for non-digitized photos"}],

@@ -51,7 +51,7 @@ finish(b, eave=5.55, total=8.55,
   gaps=["14x20ft shed addition and George Ives jail are outside the matched footprint and omitted (labeled, not invented inside it)",
         "6-over-6 lights simplified to panels; muslin/wallpaper interior not modeled"],
   mismatch="Footprint 69m2 rect matches documented 18x40ft main block; addition/jail not in footprint",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/02000103-render3.png', 'footprintCheck': '69m2 rect matches documented 18x40ft main block; publishable for main block only', 'changes': ['Removed invented upper side windows; sides near-blank per SE/NE photos', 'Rear door removed (belongs to omitted shed addition); chimneys slimmed, ridge lowered'], 'gaps': ['14x20ft shed addition + Ives jail outside footprint remain omitted - largest known omission, labeled']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '69m2 rect matches documented 18x40ft main block; publishable for main block only', 'changes': ['Removed invented upper side windows; sides near-blank per SE/NE photos', 'Rear door removed (belongs to omitted shed addition); chimneys slimmed, ridge lowered'], 'gaps': ['14x20ft shed addition + Ives jail outside footprint remain omitted - largest known omission, labeled']},
   held=False,
   photo_pages="Photos PDF pp.1,3,5 house SW/SE/NE; pp.7,9,11 jail (not modeled, outside footprint)")
 

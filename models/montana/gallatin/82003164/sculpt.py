@@ -47,7 +47,7 @@ b.box('glass',b.cx,-6.75,8.0,8.5,0.55,0.12)
 # two brick chimneys on ridge (photo)
 b.chimney(0.4,4.6,h=RIDGE+0.9); b.chimney(0.9,-3.4,h=RIDGE+0.7)
 out=ROOT/'models/montana/gallatin/models-by-gers'/f'{GERS}.gltf'
-finish(b,out,sys.argv[1] if len(sys.argv)>1 else f'{REF}-render2.png',az=float(sys.argv[2]) if len(sys.argv)>2 else -145)
+finish(b,out)
 
 # --- county-package candidate (2026-12-29 redo, 82003164 Maudlow School): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/f39e06c4-7b41-4a11-b705-5c771b370461.gltf; copy that exact model to

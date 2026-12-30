@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='89001860'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Colonial Revival 47.5x31.5ft hip front hip dormer, central 1st porch Tuscan posts balustrade, symmetrical front bays, modillion cornice, leaded glass, photo N front hillside
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.86, 0.82, 0.74),roof=(0.36, 0.34, 0.32),trim=(0.94, 0.92, 0.86),accent=(0.4, 0.36, 0.3))
 EAVE=6.8; TOTAL=10.9; FRONT=front_edge(b,AZ)
 _cands=[]

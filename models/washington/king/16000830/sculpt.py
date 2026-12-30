@@ -60,5 +60,4 @@ for a,bb in b.edges():
     if L<2: continue
     for h0,h1 in [(39.9,40.6),(19.2,19.55)]:
         b.quad("trim",b.P([a[0]+nn[0]*.14,a[1]+nn[1]*.14],h0),b.P([bb[0]+nn[0]*.14,bb[1]+nn[1]*.14],h0),b.P([bb[0]+nn[0]*.14,bb[1]+nn[1]*.14],h1),b.P([a[0]+nn[0]*.14,a[1]+nn[1]*.14],h1))
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

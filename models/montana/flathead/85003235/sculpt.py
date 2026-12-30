@@ -93,9 +93,7 @@ for (x, y) in [(1.0, 21.6), (-6.4, -17.9)]:
     b.box('trim', x, y, 6.1, 6.25, 3.4, 1.1)
     for dx in (-1.55, 1.55):
         b.box('trim', x + dx, y, 0, 6.25, 0.16, 0.16)
-n = sys.argv[1] if len(sys.argv) > 1 else '1'
-finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf',
-       f'{REF}-render{n}.png', az=215)
+finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 85003235 Izaak Walton Inn): this bespoke
 # script's legacy finish writes models/montana/flathead/models-by-gers/b5a98058-f105-4f04-972f-6d07de800cc7.gltf; copy that exact model to

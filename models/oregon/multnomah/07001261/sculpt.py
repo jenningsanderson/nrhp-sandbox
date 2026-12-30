@@ -31,4 +31,4 @@ volume(b,rect_pts(-13.2,-5.7,7.4,6.0),3.4,mat='trim'); flat_slab(b,rect_pts(-13.
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     porch_rect(b,cx,cy,sx,sy,0,'S',0.62,3.7,3.0,8)  # JUDGE r1: Tuscan porch too shallow/narrow vs south photo
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

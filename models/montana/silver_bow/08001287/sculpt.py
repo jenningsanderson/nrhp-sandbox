@@ -22,8 +22,7 @@ panels(b,0,1,0.1,2.5,w=2.0,door_at=0);panels(b,0,1,3.4,5.0,w=1.0,door_at=0)
 panels(b,1,4,3.8,5.2,w=0.8);panels(b,3,2,3.8,5.2,w=0.9)
 b.box('wall',6.5,-2,0,2.6,3.2,7,yaw=0.15) # E shed addition
 b.box('roof',6.5,-2,2.6,2.85,3.4,7.2,yaw=0.15)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/silver_bow/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/silver_bow/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

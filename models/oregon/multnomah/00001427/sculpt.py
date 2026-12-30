@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='00001427'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 3st brick south wing+central entry bay gable, cupola cast-stone arches copper roof, symmetrical wings parapets Palladian 3rd belt course 12/12 awning windows quoins, courtyard N; footprint 2073m2 complex wings, photos S front
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.58, 0.36, 0.3),roof=(0.34, 0.32, 0.3),trim=(0.88, 0.84, 0.76),accent=(0.4, 0.46, 0.44))
 EAVE=10.0; TOTAL=12.8; FRONT=front_edge(b,AZ)
 _cands=[]

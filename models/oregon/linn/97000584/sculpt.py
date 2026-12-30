@@ -99,5 +99,5 @@ finish(b,EAVE,RIDGE+0.85,
  ["Text Sec.7: 1908 SP Plan 23 combination depot 25x135ft, 1-story wood frame, Colonial yellow drop siding/light-brown trim, dark reddish east skirt, standing-seam metal gable roof + N/S pent roofs, wide bracketed eaves, 5-window west bay, 7 freight doors (3E/1S/3W), 3 pedestrian doors, tall 6/6 windows, short brick chimney, timber loading ramp/platform",
   "Photos viewed: long low depot along tracks, pent-roofed gable ends, wide eaves, freight doors on south half, bay on track side"],
  ["Footprint 11.7x44.3m is wider/longer than 7.6x41.1m walls in text: treated as eaves/platform extent, walls inset to text dims, roof spans footprint; exact bay/freight-door spacing from text counts + photos, not measured",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 3.9m from photos/1-story text (Overture heightM 3.98); ridge 6.35m from gable pitch in end-elevation photos; chimney top 7.2m")

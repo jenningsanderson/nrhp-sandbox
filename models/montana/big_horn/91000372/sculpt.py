@@ -44,8 +44,7 @@ for x in (-6.5,-3.5,-0.5,2.5,4.2): b.box('accent',x,-8.15,3.0,3.45,0.18,0.55)
 # small stucco shed attached W wall (text)
 b.box('wall',-7.75,3.2,0,2.3,1.2,2.8); b.box('roof',-7.75,3.2,2.3,2.5,1.5,3.1)
 b.extras={'nrhpRef':REF,'overtureBuildingId':GERS,'reviewer':'independent','iterations':4,'scores':{'massingRoof':3.5,'openingsBays':4.0,'features':3.5,'materials':3.5,'footprintFit':3.5}}
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

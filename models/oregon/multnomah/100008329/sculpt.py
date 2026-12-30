@@ -29,4 +29,4 @@ for fl,h0 in [(0,1.35),(1,4.35)]:
  for x in (-8,-4,0,4,8):t.panel(x,8.2,0,1,h0,h0+2.0,w=1.15)
  for y in (-5,0,5):t.panel(11.8,y,1,0,h0,h0+2.0,w=1.1);t.panel(-11.8,y,-1,0,h0,h0+2.0,w=1.1)
 t.box(5,0,8.0,10.6,0.85,0.85,"brick")
-finish(b,6.4,10.6,["SUBSTITUTE: Carey/Avalon identity/address and 2-floor queue data only; footprint-rooted conservative massing"],["HELD: nomination text/photos not digitized and no reliable substitute architectural description located; roof/porch/openings unverified","Render1->2 iteration in REVIEW.md"],held=True,held_reason="Nomination not digitized; substitute sources insufficient to verify architectural form",az=AZ,height_note="2 floors eave 6.4m; Overture 7.8m")
+finish(b,6.4,10.6,["SUBSTITUTE: Carey/Avalon identity/address and 2-floor queue data only; footprint-rooted conservative massing"],["HELD: nomination text/photos not digitized and no reliable substitute architectural description located; roof/porch/openings unverified","Render1->2 iteration in README.md"],held=True,held_reason="Nomination not digitized; substitute sources insufficient to verify architectural form",az=AZ,height_note="2 floors eave 6.4m; Overture 7.8m")

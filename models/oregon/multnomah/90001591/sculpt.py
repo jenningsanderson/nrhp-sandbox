@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='90001591'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 5st Tudor Revival base+3st red-brick shaft+top, crenelated parapet, cast-stone trim flat pointed arches, cement-plaster base, corner Park/Taylor, photo looking SE
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.55, 0.28, 0.22),roof=(0.3, 0.28, 0.26),trim=(0.85, 0.8, 0.7),accent=(0.35, 0.3, 0.28))
 EAVE=15.5; TOTAL=16.5; FRONT=front_edge(b,AZ)
 _cands=[]

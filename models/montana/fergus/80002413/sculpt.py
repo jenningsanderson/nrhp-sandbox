@@ -389,7 +389,6 @@ def main():
               "trim": [0.85, 0.80, 0.70], "accent": [0.16, 0.20, 0.24]}
     write_model(model, B, colors,
                 {"manual": True, "script": "models/montana/fergus/80002413/sculpt.py",
-                 "review": "public/data/nrhp-enrich/manual-review/80002413-REVIEW.md",
                  "gersCorrection": {"manifestGers": MANIFEST_GERS,
                                     "modelGers": GERS}})
 

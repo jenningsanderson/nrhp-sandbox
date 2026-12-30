@@ -37,10 +37,6 @@ NOTE = ("Manual model from nomination Section 7 + Photos pp.1,3,5,7,9,11; "
         "parapet 7.6m (Overture ML height 4.77m set aside).")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1, 3, 5, 7, 9, 11],
  "captionPagesViewed": [2, 4, 6, 8, 10, 12],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-photo-vs-render.png"],
  "evidenceQuotes": [
   "twostory brick commercial building is laid up in American bond, with every 7th row a header row",
   "parapet has some minor corbel detail, and the coping is metal",
@@ -144,8 +140,7 @@ def finish(name, B, wall, roof, accent, texture):
      "script": f"models/montana/flathead/94000885/sculpt.py", "model": f"public/models/montana/{REF}.gltf",
      "bytes": model_path.stat().st_size, "triangles": result["triangles"],
      "eaveHeightM": EAVE, "totalHeightM": TOTAL, "iterations": REVIEW["iterations"],
-     "gaps": REVIEW["gaps"], "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "footprintMismatch": REVIEW["footprintMismatch"],
+     "gaps": REVIEW["gaps"], "footprintMismatch": REVIEW["footprintMismatch"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -154,11 +149,8 @@ def finish(name, B, wall, roof, accent, texture):
        "photoPagesViewed": REVIEW["photoPagesViewed"], "captionPagesViewed": REVIEW["captionPagesViewed"],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0", "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
-       "scriptPath": f"models/montana/flathead/94000885/sculpt.py", "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "noPhotoTextures": True, "noGenericGenerator": True,
+       "scriptPath": f"models/montana/flathead/94000885/sculpt.py", "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, out["bytes"], out["triangles"])
 if __name__ == "__main__":
     finish("Flathead Wholesale Grocery", build(), [0.55,0.32,0.26,1], [0.30,0.29,0.28,1], [0.16,0.20,0.24,1], "brick")

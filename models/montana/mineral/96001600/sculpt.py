@@ -22,7 +22,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "96001600"; rec = record(REF)
 b = B(REF, wall=(0.92,0.90,0.85), roof=(0.58,0.58,0.55), trim=(0.92,0.90,0.84), accent=(0.25,0.32,0.28))
@@ -45,8 +45,6 @@ for e in (0, 2):                                        # side elevations: 2-ove
 b.box("brick",b.cx-1.5,b.cy-2.0,6.6,8.0,0.5,0.5); b.box("brick",b.cx+1.0,b.cy+1.5,6.6,8.0,0.5,0.5)  # slim brick chimneys  # two brick chimneys
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=100)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": (rec["match"].get("addr") or [None,None,None])[2], "sources": rec["match"]["sources"]},
@@ -62,7 +60,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 6.3, "totalM": 7.68, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination stories (Overture 4.61m contradicts 2-story false front)"},
  **stats}
 meta["independentReview"] = {"verdict": "fixed", "held": False, "footprintMismatch": True, "footprintAssessment": "Honest/incomplete, not wrong building: 5.9x12.4m polygon is original 2-story western block only; lower eastern false-front additions in photos absent, so model is partial building.", "fixes": ["ridge lowered 7.9->7.15m below raised false-front cornice (gable triangle poked through parapet in render2)", "lighter clapboard/metal roof", "brick chimneys colored (were wall-cream)"], "remaining": ["eastern additions unmodeled (no polygon)", "shutters/signage unmodeled"]}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/96001600-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

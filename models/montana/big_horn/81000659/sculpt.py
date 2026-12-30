@@ -20,8 +20,7 @@ panels(b,3,3,0.9,2.4,w=0.9,door_at=1);panels(b,3,3,3.7,5.0,w=0.85)
 panels(b,1,4,0.9,2.4,w=0.9);panels(b,1,3,3.7,5.0,w=0.85)
 panels(b,0,2,0.9,2.4,w=0.9);panels(b,2,2,0.9,2.4,w=0.9,door_at=0)
 b.chimney(0,2,h=8.2)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

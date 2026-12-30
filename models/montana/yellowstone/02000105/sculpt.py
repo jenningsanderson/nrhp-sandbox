@@ -51,9 +51,6 @@ NOTE = ("Manual model from nomination Section 7 + photos pp.1,3,5,7; "
 REVIEW = {
  "iterations": 2, "photoPagesViewed": [1, 2, 3, 4, 5, 6, 7, 8],
  "photoPagesZoomed": [1, 3, 5, 7],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-rear.png"],
  "evidenceQuotes": [
   "five-story commercial block of eclectic early Modern design",
   "building is 50' wide and 140' deep with five full floors",
@@ -212,11 +209,8 @@ def main():
                "photoPagesZoomed": REVIEW["photoPagesZoomed"],
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "gersId": GERS,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/yellowstone/02000105/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push."}
-    (ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

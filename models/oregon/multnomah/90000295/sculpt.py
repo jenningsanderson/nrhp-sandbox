@@ -15,7 +15,7 @@ from _oregon_review_helpers import arch_front,gablet
 REF='90000295'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st+attic Arts&Crafts asymmetrical intersecting gables steep hip cedar waveform thatch, rough stucco+cedar shingle gray white trim brick/river-stone half-timber, bays/dormers/porches, photos E/S; footprint incl garage salient
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.62, 0.6, 0.56),roof=(0.42, 0.38, 0.32),trim=(0.92, 0.9, 0.84),accent=(0.45, 0.38, 0.3))
 EAVE=6.6; TOTAL=10.4; FRONT=front_edge(b,AZ)
 _cands=[]

@@ -67,5 +67,5 @@ w.box(12.14,0,8.9,10.3,0.18,13.0,"accent")             # painted sign band (no t
 finish(b,15.8,20.6,
  ["Text Sec.7 (TEXT-ONLY, photos not digitized): 1888 mill now 5.5st grey siding low gable equidistant 4-pane sash + 2st east corrugated warehouse medium gable + 1949 north 38ft 6-bin addition truck ramp, south retail awning, east sign"],
  ["TEXT-ONLY: Photos PDF not digitized at NPS; bin lobe angled footprint approximated as rotated block, sign as blank band",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Mill eave 15.8m/penthouse ridge 20.6m from floor heights in text (5th floor 20ft); Overture heightM 5.8 unused")

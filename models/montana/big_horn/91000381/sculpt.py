@@ -20,8 +20,7 @@ panels(b,2,5,0.9,2.4,w=0.9);panels(b,4,5,0.9,2.4,w=0.9);panels(b,1,1,0.9,2.4,w=0
 b.box('wall',2,-4.6,0,2.5,3.4,1.4) # polygonal S bay suggested
 b.box('roof',2,-4.6,2.5,2.85,3.7,1.7)
 b.chimney(-4.5,-2.5,h=5.6)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=300)
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

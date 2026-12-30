@@ -25,7 +25,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="85003236"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.34,0.24,0.16), roof=(0.30,0.25,0.20), trim=(0.45,0.33,0.22), accent=(0.25,0.18,0.12))
 EAVE,RIDGE=4.3,8.3  # independent review: render2 roof read as flat pyramid; photo clipped-gable ridge is high/long (heightM 7.12 rejected as ridge)
@@ -92,5 +92,4 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
   "evidenceQuotes":["expansive, gently pitched, clipped gable roof is covered with cedar shingles","center portion of the sides of the building feature rows of vertically placed logs","window openings have been boarded over"]},
  "heights":{"eaveM":EAVE,"totalM":RIDGE+0.7,"heightSource":"Overture heightM as ridge; eave photo proportion"},**stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","55")))
 print(REF,stats)

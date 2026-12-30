@@ -34,9 +34,6 @@ NOTE = ("Manual model from nomination Section 7 + photos; 52x52ft "
         "matched footprint is larger L-shape, flagged; eave 3.4m/"
         "ridge 5.7m inferred from photo proportions.")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1,2,3,4,5,6],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-south.png"],
  "evidenceQuotes": [
   "building is laid out in a basic cruciform plan with the gable roofs intersecting at the center",
   "overall measurements of the building are 52'x52'",
@@ -133,10 +130,8 @@ def main():
        "photoPagesViewed": REVIEW["photoPagesViewed"],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0",
        "gersId": GERS, "footprintMismatch": REVIEW["gaps"][0],
-       "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "reviewRenders": REVIEW["renders"], "script": f"models/montana/powell/82003177/sculpt.py",
+       "script": f"models/montana/powell/82003177/sculpt.py",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

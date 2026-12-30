@@ -39,4 +39,4 @@ t.panel(7.25,0,1,0,0.05,2.9,w=1.15,mat="door")
 for s in (1,-1):
  for x in (-2.8,1.8):t.panel(x,s*4.5,0,s,1.4,3.65,w=1.2);t.panel(x,s*4.5,0,s,4.65,6.65,w=1.1)
 t.box(0.8,4.85,0,11.2,1.25,0.8,"brick")
-finish(b,7.0,11.2,["SUBSTITUTE SHPO nomination: Craftsman side/cross gables, full west porch, lap/shingle, north chimney, south garage/east mudroom"],["NPS photos not digitized; SHPO text used","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 7m ridge 10.3m; Overture 10m")
+finish(b,7.0,11.2,["SUBSTITUTE SHPO nomination: Craftsman side/cross gables, full west porch, lap/shingle, north chimney, south garage/east mudroom"],["NPS photos not digitized; SHPO text used","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 7m ridge 10.3m; Overture 10m")

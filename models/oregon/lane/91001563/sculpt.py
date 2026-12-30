@@ -37,4 +37,4 @@ for s in (1,-1):
  for y in (-4,0,4):t.panel(s*13,y,s,0,1.2,3.5,w=1.25);t.panel(s*13,y,s,0,4.65,6.75,w=1.15)
  t.box(s*13.35,0,4.25,5.15,0.7,5.5,"accent")
 t.box(0,0,10.4,13.4,1.15,1.15,"brick");t.box(0,0,12.7,13.45,1.5,1.5,"brick")
-finish(b,7.2,13.4,["Text Sec.7 + photos: stucco English Cottage multi-gable, south French doors/shutters, entrance gable, dormers, octagonal windows"],["1968 addition merged in footprint mass","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 7.2m ridge 12.6m; Overture 6.4m")
+finish(b,7.2,13.4,["Text Sec.7 + photos: stucco English Cottage multi-gable, south French doors/shutters, entrance gable, dormers, octagonal windows"],["1968 addition merged in footprint mass","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 7.2m ridge 12.6m; Overture 6.4m")
