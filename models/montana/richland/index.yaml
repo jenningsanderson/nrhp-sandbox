@@ -47,18 +47,19 @@ models:
       iterations: 3
       gaps:
       - SW side/rear fenestration inferred from NE side + text; interior photos not modeled
-      - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too low for daylight basement+sanctuary+tower
+      - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too low
+        for daylight basement+sanctuary+tower
       - Stained glass rendered as dark geometry, no color/pattern; arcaded parapet piers simplified
-      footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft (12.2x21.3m). Anchored
-        to NE edge/NW front corner; width widened SW to 12.2m per text, extending beyond ML polygon; nave 19.5m + 3.2m entry
-        projection.'
+      footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft
+        (12.2x21.3m). Anchored to NE edge/NW front corner; width widened SW to 12.2m per text, extending
+        beyond ML polygon; nave 19.5m + 3.2m entry projection.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003179.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003179.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003179
         evidence:
-        - Basically rectangular in plan with an engaged square Norman tower, the approximate overall dimensions of the church
-          are 40'x70'
+        - Basically rectangular in plan with an engaged square Norman tower, the approximate overall dimensions
+          of the church are 40'x70'
         - sided with white clapboard
         - return gable ends and the covered corners
         - paired stain glass windows with stain glass arched transoms
@@ -69,9 +70,9 @@ models:
         - 3
         - 5
         - 7
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''white'',
-        ''roofForm'': ''pitched'', ''feature:tower'': True, ''feature:tower-square'': True, ''feature:porch'': True}. Footprint/height
-        Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'':
+        ''white'', ''roofForm'': ''pitched'', ''feature:tower'': True, ''feature:tower-square'': True,
+        ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 2c7b816a-7c99-41ed-8655-fcec58b25c17
       nrhp:
@@ -99,9 +100,9 @@ models:
         buildingId: 2c7b816a-7c99-41ed-8655-fcec58b25c17
         eaveHeightM: 3.16
         totalHeightM: 14.0
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''white'',
-          ''roofForm'': ''pitched'', ''feature:tower'': True, ''feature:tower-square'': True, ''feature:porch'': True}. Footprint/height
-          Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'',
+          ''color'': ''white'', ''roofForm'': ''pitched'', ''feature:tower'': True, ''feature:tower-square'':
+          True, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
         city: Sidney
         county: Richland
         address: 203 2nd Ave., SW
@@ -120,7 +121,8 @@ models:
             additions: lower side/rear appendage at right
             bays: null
             disagree: null
-            notes: Corner street view through bare trees; white clapboard, paired windows on side; tower and bay count obscured
+            notes: Corner street view through bare trees; white clapboard, paired windows on side; tower
+              and bay count obscured
             porch: small classical portico/gabled entry canopy over double door on front gable end
             roof: gable roof with return eaves; lower gable over front entry section
             tower: engaged square tower at right, mostly obscured by trees, upper stage barely visible
@@ -129,14 +131,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/82003179.py
+          review: public/data/nrhp-enrich/manual-review/82003179-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 2c7b816a-7c99-41ed-8655-fcec58b25c17
           nrhpRef: '82003179'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003179
           materials:
             ref: '82003179'
@@ -152,12 +155,19 @@ models:
             iterations: 3
             gaps:
             - SW side/rear fenestration inferred from NE side + text; interior photos not modeled
-            - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too low for daylight
-              basement+sanctuary+tower
+            - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too
+              low for daylight basement+sanctuary+tower
             - Stained glass rendered as dark geometry, no color/pattern; arcaded parapet piers simplified
-            footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft (12.2x21.3m).
-              Anchored to NE edge/NW front corner; width widened SW to 12.2m per text, extending beyond ML polygon; nave 19.5m
-              + 3.2m entry projection.'
+            review: public/data/nrhp-enrich/manual-review/82003179-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/82003179-render1.png
+            - public/data/nrhp-enrich/manual-review/82003179-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/82003179-render2.png
+            - public/data/nrhp-enrich/manual-review/82003179-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/82003179-photo-vs-render.png
+            footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx.
+              40x70ft (12.2x21.3m). Anchored to NE edge/NW front corner; width widened SW to 12.2m per
+              text, extending beyond ML polygon; nave 19.5m + 3.2m entry projection.'
             materials:
               nrhpRef: '82003179'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003179.pdf
@@ -176,8 +186,8 @@ models:
               - 6
               - 8
               evidenceQuotes:
-              - Basically rectangular in plan with an engaged square Norman tower, the approximate overall dimensions of the
-                church are 40'x70'
+              - Basically rectangular in plan with an engaged square Norman tower, the approximate overall
+                dimensions of the church are 40'x70'
               - sided with white clapboard
               - return gable ends and the covered corners
               - paired stain glass windows with stain glass arched transoms
@@ -187,16 +197,24 @@ models:
               overtureRelease: 2026-11-18.0
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/82003179.py
+              reviewPath: public/data/nrhp-enrich/manual-review/82003179-REVIEW.md
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/82003179-render1.png
+              - public/data/nrhp-enrich/manual-review/82003179-render1-ne.png
+              - public/data/nrhp-enrich/manual-review/82003179-render2.png
+              - public/data/nrhp-enrich/manual-review/82003179-render2-ne.png
+              - public/data/nrhp-enrich/manual-review/82003179-photo-vs-render.png
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 2c7b816a-7c99-41ed-8655-fcec58b25c17
         nrhpRef: '82003179'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003179
         materials:
           ref: '82003179'
@@ -212,11 +230,19 @@ models:
           iterations: 3
           gaps:
           - SW side/rear fenestration inferred from NE side + text; interior photos not modeled
-          - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too low for daylight basement+sanctuary+tower
+          - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too
+            low for daylight basement+sanctuary+tower
           - Stained glass rendered as dark geometry, no color/pattern; arcaded parapet piers simplified
-          footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft (12.2x21.3m).
-            Anchored to NE edge/NW front corner; width widened SW to 12.2m per text, extending beyond ML polygon; nave 19.5m
-            + 3.2m entry projection.'
+          review: public/data/nrhp-enrich/manual-review/82003179-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/82003179-render1.png
+          - public/data/nrhp-enrich/manual-review/82003179-render1-ne.png
+          - public/data/nrhp-enrich/manual-review/82003179-render2.png
+          - public/data/nrhp-enrich/manual-review/82003179-render2-ne.png
+          - public/data/nrhp-enrich/manual-review/82003179-photo-vs-render.png
+          footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft
+            (12.2x21.3m). Anchored to NE edge/NW front corner; width widened SW to 12.2m per text, extending
+            beyond ML polygon; nave 19.5m + 3.2m entry projection.'
           materials:
             nrhpRef: '82003179'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003179.pdf
@@ -235,8 +261,8 @@ models:
             - 6
             - 8
             evidenceQuotes:
-            - Basically rectangular in plan with an engaged square Norman tower, the approximate overall dimensions of the
-              church are 40'x70'
+            - Basically rectangular in plan with an engaged square Norman tower, the approximate overall
+              dimensions of the church are 40'x70'
             - sided with white clapboard
             - return gable ends and the covered corners
             - paired stain glass windows with stain glass arched transoms
@@ -246,9 +272,17 @@ models:
             overtureRelease: 2026-11-18.0
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/82003179.py
+            reviewPath: public/data/nrhp-enrich/manual-review/82003179-REVIEW.md
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/82003179-render1.png
+            - public/data/nrhp-enrich/manual-review/82003179-render1-ne.png
+            - public/data/nrhp-enrich/manual-review/82003179-render2.png
+            - public/data/nrhp-enrich/manual-review/82003179-render2-ne.png
+            - public/data/nrhp-enrich/manual-review/82003179-photo-vs-render.png
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
       state: montana
       synthesis:
         name: Peoples' Congregational Church
@@ -278,6 +312,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/82003179.py
+        review: public/data/nrhp-enrich/manual-review/82003179-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -286,7 +321,8 @@ models:
           additions: lower side/rear appendage at right
           bays: null
           disagree: null
-          notes: Corner street view through bare trees; white clapboard, paired windows on side; tower and bay count obscured
+          notes: Corner street view through bare trees; white clapboard, paired windows on side; tower
+            and bay count obscured
           porch: small classical portico/gabled entry canopy over double door on front gable end
           roof: gable roof with return eaves; lower gable over front entry section
           tower: engaged square tower at right, mostly obscured by trees, upper stage barely visible
@@ -299,18 +335,19 @@ models:
         iterations: 3
         gaps:
         - SW side/rear fenestration inferred from NE side + text; interior photos not modeled
-        - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too low for daylight basement+sanctuary+tower
+        - Heights by photo proportion; Overture ML height 3.16m/manifest total 7.88m rejected as too low
+          for daylight basement+sanctuary+tower
         - Stained glass rendered as dark geometry, no color/pattern; arcaded parapet piers simplified
-        footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft (12.2x21.3m). Anchored
-          to NE edge/NW front corner; width widened SW to 12.2m per text, extending beyond ML polygon; nave 19.5m + 3.2m entry
-          projection.'
+        footprintMismatch: 'Major: ML footprint rotated rectangle 23.0x8.6m vs nomination approx. 40x70ft
+          (12.2x21.3m). Anchored to NE edge/NW front corner; width widened SW to 12.2m per text, extending
+          beyond ML polygon; nave 19.5m + 3.2m entry projection.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003179.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003179.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003179
           evidence:
-          - Basically rectangular in plan with an engaged square Norman tower, the approximate overall dimensions of the church
-            are 40'x70'
+          - Basically rectangular in plan with an engaged square Norman tower, the approximate overall
+            dimensions of the church are 40'x70'
           - sided with white clapboard
           - return gable ends and the covered corners
           - paired stain glass windows with stain glass arched transoms
@@ -321,9 +358,28 @@ models:
           - 3
           - 5
           - 7
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/82003179.py
+    anchor:
+      lon: -104.159685
+      lat: 47.7146466
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -104.159872
+      - 47.714585
+      - -104.159545
+      - 47.714739
+      footprintWkbHex: 010300000001000000050000001a6f2bbd360a5ac0289b728577db4740614f3bfc350a5ac0f1f109d979db47403bc3d4963a0a5ac07f164b917cdb4740f3e2c4573b0a5ac0b6bfb33d7adb47401a6f2bbd360a5ac0289b728577db4740
+      indexAnchorOffsetM: 2.45
+      boundsCentreOffsetM: 2.92
+      widthRatio: 1.041
+      depthRatio: 1.184
+      nrhpRefs:
+      - '82003179'
+      name: Peoples' Congregational Church
   303ded1e-bba8-417c-8aa4-0f72e4b73fea:
     gersId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
     nrhpRefs:
@@ -361,26 +417,28 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0 was area-default with
-        no Overture height.
+      - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0
+        was area-default with no Overture height.
       - Sign lettering not modeled (geometry panel only, no photo textures).
       - Small roof stack attribution uncertain (photos p.3/p.9, may be neighbouring building).
       - North elevation window positions from text count only; photo p.11 shows one.
-      footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions (near-square garage);
-        SE angled door/ramp project slightly beyond the rectangle corner as in photo p.1.'
+      footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions
+        (near-square garage); SE angled door/ramp project slightly beyond the rectangle corner as in photo
+        p.1.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001434.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001434.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001434
         evidence:
         - balloon-framed, single story structure with stucco exterior
-        - exterior passage door situated in the southeast corner is framed at a forty-five degree angle to the rest of the
-          structure and covered with a cantilevered roof
+        - exterior passage door situated in the southeast corner is framed at a forty-five degree angle
+          to the rest of the structure and covered with a cantilevered roof
         - Two thirty-six-inch double-hung windows are now in place where the sliding door was
         - south exposure has three vintage twenty-four-inch single-hung, four-light, mullioned windows
-        - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the southwest corner
-        - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and the north exposure has
-          four more
+        - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the southwest
+          corner
+        - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and the
+          north exposure has four more
         photoPages:
         - 1
         - 3
@@ -388,8 +446,9 @@ models:
         - 7
         - 9
         - 11
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''pitched'',
-        ''stories'': 1.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
       nrhp:
@@ -417,8 +476,9 @@ models:
         buildingId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
         eaveHeightM: 5.0
         totalHeightM: 5.45
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''pitched'',
-          ''stories'': 1.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'':
+          ''pitched'', ''stories'': 1.0, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
+          inferred.'
         city: Lambert
         county: Richland
         address: Corner of 3rd and Main
@@ -435,28 +495,31 @@ models:
           name: Burgess Garage
           photo:
             bays: null
-            porch: no porch; small ramped entry stoop with metal railing at junction of front block and side wing
+            porch: no porch; small ramped entry stoop with metal railing at junction of front block and
+              side wing
             tower: null
-            roof: main front block reads flat-roofed behind a plain parapet; long side/rear wing has low pitched roof
-            additions: long lower one-story wing extending left from front block with four small openings; whether original
-              garage portion or addition unclear from photo
-            disagree: no sliding garage doors visible in this view and main block roof reads flat behind parapet rather than
-              pitched as in text; sliding doors may be on an unseen elevation
+            roof: main front block reads flat-roofed behind a plain parapet; long side/rear wing has low
+              pitched roof
+            additions: long lower one-story wing extending left from front block with four small openings;
+              whether original garage portion or addition unclear from photo
+            disagree: no sliding garage doors visible in this view and main block roof reads flat behind
+              parapet rather than pitched as in text; sliding doors may be on an unseen elevation
             usable: true
-            notes: Oblique view of white stucco one-story building; front block has two large multi-pane windows and a sign
-              panel at right; house at far right is adjacent
+            notes: Oblique view of white stucco one-story building; front block has two large multi-pane
+              windows and a sign panel at right; house at far right is adjacent
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/04001434.py
+          review: public/data/nrhp-enrich/manual-review/04001434-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
           nrhpRef: '04001434'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/04001434
           materials:
             ref: '04001434'
@@ -470,9 +533,16 @@ models:
             eaveHeightM: 3.75
             totalHeightM: 5.45
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/04001434-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/04001434-render1.png
+            - public/data/nrhp-enrich/manual-review/04001434-render1-east.png
+            - public/data/nrhp-enrich/manual-review/04001434-render2.png
+            - public/data/nrhp-enrich/manual-review/04001434-render2-east.png
+            - public/data/nrhp-enrich/manual-review/04001434-photo-vs-render.png
             gaps:
-            - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0 was area-default
-              with no Overture height.
+            - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest
+              5.0/5.0 was area-default with no Overture height.
             - Sign lettering not modeled (geometry panel only, no photo textures).
             - Small roof stack attribution uncertain (photos p.3/p.9, may be neighbouring building).
             - North elevation window positions from text count only; photo p.11 shows one.
@@ -499,29 +569,39 @@ models:
               - 12
               evidenceQuotes:
               - balloon-framed, single story structure with stucco exterior
-              - exterior passage door situated in the southeast corner is framed at a forty-five degree angle to the rest
-                of the structure and covered with a cantilevered roof
+              - exterior passage door situated in the southeast corner is framed at a forty-five degree
+                angle to the rest of the structure and covered with a cantilevered roof
               - Two thirty-six-inch double-hung windows are now in place where the sliding door was
               - south exposure has three vintage twenty-four-inch single-hung, four-light, mullioned windows
-              - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the southwest corner
-              - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and the north exposure
-                has four more
+              - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in
+                the southwest corner
+              - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and
+                the north exposure has four more
               overtureRelease: 2026-11-18.0
               gersId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/04001434.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/04001434-render1.png
+              - public/data/nrhp-enrich/manual-review/04001434-render1-east.png
+              - public/data/nrhp-enrich/manual-review/04001434-render2.png
+              - public/data/nrhp-enrich/manual-review/04001434-render2-east.png
+              - public/data/nrhp-enrich/manual-review/04001434-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/04001434-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions (near-square
-              garage); SE angled door/ramp project slightly beyond the rectangle corner as in photo p.1.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions
+              (near-square garage); SE angled door/ramp project slightly beyond the rectangle corner as
+              in photo p.1.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
         nrhpRef: '04001434'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/04001434
         materials:
           ref: '04001434'
@@ -535,9 +615,16 @@ models:
           eaveHeightM: 3.75
           totalHeightM: 5.45
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/04001434-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/04001434-render1.png
+          - public/data/nrhp-enrich/manual-review/04001434-render1-east.png
+          - public/data/nrhp-enrich/manual-review/04001434-render2.png
+          - public/data/nrhp-enrich/manual-review/04001434-render2-east.png
+          - public/data/nrhp-enrich/manual-review/04001434-photo-vs-render.png
           gaps:
-          - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0 was area-default
-            with no Overture height.
+          - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0
+            was area-default with no Overture height.
           - Sign lettering not modeled (geometry panel only, no photo textures).
           - Small roof stack attribution uncertain (photos p.3/p.9, may be neighbouring building).
           - North elevation window positions from text count only; photo p.11 shows one.
@@ -564,22 +651,32 @@ models:
             - 12
             evidenceQuotes:
             - balloon-framed, single story structure with stucco exterior
-            - exterior passage door situated in the southeast corner is framed at a forty-five degree angle to the rest of
-              the structure and covered with a cantilevered roof
+            - exterior passage door situated in the southeast corner is framed at a forty-five degree
+              angle to the rest of the structure and covered with a cantilevered roof
             - Two thirty-six-inch double-hung windows are now in place where the sliding door was
             - south exposure has three vintage twenty-four-inch single-hung, four-light, mullioned windows
-            - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the southwest corner
-            - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and the north exposure
-              has four more
+            - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the
+              southwest corner
+            - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and
+              the north exposure has four more
             overtureRelease: 2026-11-18.0
             gersId: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/04001434.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/04001434-render1.png
+            - public/data/nrhp-enrich/manual-review/04001434-render1-east.png
+            - public/data/nrhp-enrich/manual-review/04001434-render2.png
+            - public/data/nrhp-enrich/manual-review/04001434-render2-east.png
+            - public/data/nrhp-enrich/manual-review/04001434-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/04001434-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions (near-square
-            garage); SE angled door/ramp project slightly beyond the rectangle corner as in photo p.1.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions
+            (near-square garage); SE angled door/ramp project slightly beyond the rectangle corner as
+            in photo p.1.'
       state: montana
       synthesis:
         name: Burgess Garage
@@ -603,22 +700,25 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/04001434.py
+        review: public/data/nrhp-enrich/manual-review/04001434-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
         name: Burgess Garage
         photo:
           bays: null
-          porch: no porch; small ramped entry stoop with metal railing at junction of front block and side wing
+          porch: no porch; small ramped entry stoop with metal railing at junction of front block and
+            side wing
           tower: null
-          roof: main front block reads flat-roofed behind a plain parapet; long side/rear wing has low pitched roof
-          additions: long lower one-story wing extending left from front block with four small openings; whether original
-            garage portion or addition unclear from photo
-          disagree: no sliding garage doors visible in this view and main block roof reads flat behind parapet rather than
-            pitched as in text; sliding doors may be on an unseen elevation
+          roof: main front block reads flat-roofed behind a plain parapet; long side/rear wing has low
+            pitched roof
+          additions: long lower one-story wing extending left from front block with four small openings;
+            whether original garage portion or addition unclear from photo
+          disagree: no sliding garage doors visible in this view and main block roof reads flat behind
+            parapet rather than pitched as in text; sliding doors may be on an unseen elevation
           usable: true
-          notes: Oblique view of white stucco one-story building; front block has two large multi-pane windows and a sign
-            panel at right; house at far right is adjacent
+          notes: Oblique view of white stucco one-story building; front block has two large multi-pane
+            windows and a sign panel at right; house at far right is adjacent
       bestModel:
         kind: manual
         path: model.gltf
@@ -626,26 +726,28 @@ models:
         triangles: 329
         iterations: 2
         gaps:
-        - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0 was area-default
-          with no Overture height.
+        - Heights by photo proportion (eave 3.75, ridge 5.05, false-front parapet 5.45); manifest 5.0/5.0
+          was area-default with no Overture height.
         - Sign lettering not modeled (geometry panel only, no photo textures).
         - Small roof stack attribution uncertain (photos p.3/p.9, may be neighbouring building).
         - North elevation window positions from text count only; photo p.11 shows one.
-        footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions (near-square garage);
-          SE angled door/ramp project slightly beyond the rectangle corner as in photo p.1.'
+        footprintMismatch: 'Minor: ML footprint rectangle 15.7x14.4m used as-is and fits photo proportions
+          (near-square garage); SE angled door/ramp project slightly beyond the rectangle corner as in
+          photo p.1.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001434.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001434.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001434
           evidence:
           - balloon-framed, single story structure with stucco exterior
-          - exterior passage door situated in the southeast corner is framed at a forty-five degree angle to the rest of the
-            structure and covered with a cantilevered roof
+          - exterior passage door situated in the southeast corner is framed at a forty-five degree angle
+            to the rest of the structure and covered with a cantilevered roof
           - Two thirty-six-inch double-hung windows are now in place where the sliding door was
           - south exposure has three vintage twenty-four-inch single-hung, four-light, mullioned windows
-          - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the southwest corner
-          - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and the north exposure has
-            four more
+          - single nine-by-twelve foot sliding garage door suspended by steel tracks is located in the
+            southwest corner
+          - west exposure has two sixteen-inch single-hung windows set off-center near the apex, and the
+            north exposure has four more
           photoPages:
           - 1
           - 3
@@ -653,9 +755,28 @@ models:
           - 7
           - 9
           - 11
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/04001434.py
+    anchor:
+      lon: -104.6214666
+      lat: 47.683858
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -104.621592
+      - 47.68378
+      - -104.621383
+      - 47.68391
+      footprintWkbHex: 0103000000010000000500000095d233bdc4275ac0543882548ad7474052616c21c8275ac024b4e55c8ad7474023ddcf29c8275ac0f7cb272b86d74740664e97c5c4275ac056d4601a86d7474095d233bdc4275ac0543882548ad74740
+      indexAnchorOffsetM: 2.09
+      boundsCentreOffsetM: 2.42
+      widthRatio: 1.132
+      depthRatio: 1.138
+      nrhpRefs:
+      - '04001434'
+      name: Burgess Garage
   74fc85d4-e358-458e-8d98-0d9644327180:
     gersId: 74fc85d4-e358-458e-8d98-0d9644327180
     nrhpRefs:
@@ -693,29 +814,34 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses); no nomination
-        text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and was not retried -
-        needs user approval to fetch the final nomination for verification.
+      - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with
+        2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval
+        timed out 2026-12-17 and was not retried - needs user approval to fetch the final nomination for
+        verification.
       - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations inferred
       - Principal long side taken as south (Road 154 frontage); photo compass orientation unverified
-      - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML height 21.1m rejected as
-        absurd for a one-room school'
+      - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML height
+        21.1m rejected as absurd for a one-room school'
       - Boarded vestibule gable window modeled as wall-colour panel; paint remnants/weathering not modeled
-      footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but polygon does not show the
-        narrower 1919 vestibule inset at the west end (photo); vestibule modeled 4.3m wide vs main block 6.6m.'
+      footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but polygon
+        does not show the narrower 1919 vestibule inset at the west end (photo); vestibule modeled 4.3m
+        wide vs main block 6.6m.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009561.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009561.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009561
         evidence:
-        - School District 71 trustees authorized construction of two schools (1914) (Historic Montana item 3555)
-        - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this location (1918)
-        - installation of a new wood stove and construction of a vestibule addition for storing winter clothes (1919)
-        - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs, 5-window band, boarded
-          vestibule window, brick chimney'
+        - School District 71 trustees authorized construction of two schools (1914) (Historic Montana
+          item 3555)
+        - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this
+          location (1918)
+        - installation of a new wood stove and construction of a vestibule addition for storing winter
+          clothes (1919)
+        - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs, 5-window
+          band, boarded vestibule window, brick chimney'
         photoPages: []
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture;
+        unseen elevations inferred.'
     metadata:
       gersId: 74fc85d4-e358-458e-8d98-0d9644327180
       nrhp:
@@ -743,8 +869,8 @@ models:
         buildingId: 74fc85d4-e358-458e-8d98-0d9644327180
         eaveHeightM: 21.1
         totalHeightM: 6.95
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: none. Footprint/height Overture;
+          unseen elevations inferred.'
         city: Brockton
         county: Richland
         address: 31600 Road 154
@@ -761,14 +887,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/100009561.py
+          review: public/data/nrhp-enrich/manual-review/100009561-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 74fc85d4-e358-458e-8d98-0d9644327180
           nrhpRef: '100009561'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100009561
           materials:
             ref: '100009561'
@@ -782,17 +909,26 @@ models:
             eaveHeightM: 3.1
             totalHeightM: 6.95
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/100009561-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100009561-render1.png
+            - public/data/nrhp-enrich/manual-review/100009561-render2.png
+            - public/data/nrhp-enrich/manual-review/100009561-photo-vs-render.png
             gaps:
-            - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
-              no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
-              was not retried - needs user approval to fetch the final nomination for verification.
-            - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations inferred
+            - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially
+              with 2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download
+              approval timed out 2026-12-17 and was not retried - needs user approval to fetch the final
+              nomination for verification.
+            - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations
+              inferred
             - Principal long side taken as south (Road 154 frontage); photo compass orientation unverified
-            - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML height 21.1m rejected
-              as absurd for a one-room school'
-            - Boarded vestibule gable window modeled as wall-colour panel; paint remnants/weathering not modeled
-            footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but polygon does not show
-              the narrower 1919 vestibule inset at the west end (photo); vestibule modeled 4.3m wide vs main block 6.6m.'
+            - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML
+              height 21.1m rejected as absurd for a one-room school'
+            - Boarded vestibule gable window modeled as wall-colour panel; paint remnants/weathering not
+              modeled
+            footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but
+              polygon does not show the narrower 1919 vestibule inset at the west end (photo); vestibule
+              modeled 4.3m wide vs main block 6.6m.'
             materials:
               nrhpRef: '100009561'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009561.pdf
@@ -801,30 +937,39 @@ models:
               textCache: .cache-nrhp-text/100009561.pdf (Unknown Asset PNG placeholder)
               photosCache: .cache-nrhp-photos/100009561.pdf (Unknown Asset PNG placeholder)
               photoPagesViewed: []
-              photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted from substitute evidence
-                below, no nomination text/photos viewed.
-              evidenceSource: Historic Montana item 3555 (Montana Historical Society sign text + NR photo, Terry Halden 2023)
-                viewed
+              photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted
+                from substitute evidence below, no nomination text/photos viewed.
+              evidenceSource: Historic Montana item 3555 (Montana Historical Society sign text + NR photo,
+                Terry Halden 2023) viewed
               evidenceQuotes:
-              - School District 71 trustees authorized construction of two schools (1914) (Historic Montana item 3555)
-              - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this location (1918)
-              - installation of a new wood stove and construction of a vestibule addition for storing winter clothes (1919)
-              - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs, 5-window band,
-                boarded vestibule window, brick chimney'
+              - School District 71 trustees authorized construction of two schools (1914) (Historic Montana
+                item 3555)
+              - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to
+                this location (1918)
+              - installation of a new wood stove and construction of a vestibule addition for storing
+                winter clothes (1919)
+              - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs,
+                5-window band, boarded vestibule window, brick chimney'
               overtureRelease: 2026-11-18.0
               gersId: 74fc85d4-e358-458e-8d98-0d9644327180
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/100009561.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100009561-render1.png
+              - public/data/nrhp-enrich/manual-review/100009561-render2.png
+              - public/data/nrhp-enrich/manual-review/100009561-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100009561-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 74fc85d4-e358-458e-8d98-0d9644327180
         nrhpRef: '100009561'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100009561
         materials:
           ref: '100009561'
@@ -838,17 +983,26 @@ models:
           eaveHeightM: 3.1
           totalHeightM: 6.95
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/100009561-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100009561-render1.png
+          - public/data/nrhp-enrich/manual-review/100009561-render2.png
+          - public/data/nrhp-enrich/manual-review/100009561-photo-vs-render.png
           gaps:
-          - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
-            no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
-            was not retried - needs user approval to fetch the final nomination for verification.
-          - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations inferred
+          - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially
+            with 2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download
+            approval timed out 2026-12-17 and was not retried - needs user approval to fetch the final
+            nomination for verification.
+          - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations
+            inferred
           - Principal long side taken as south (Road 154 frontage); photo compass orientation unverified
-          - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML height 21.1m rejected
-            as absurd for a one-room school'
-          - Boarded vestibule gable window modeled as wall-colour panel; paint remnants/weathering not modeled
-          footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but polygon does not show
-            the narrower 1919 vestibule inset at the west end (photo); vestibule modeled 4.3m wide vs main block 6.6m.'
+          - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML
+            height 21.1m rejected as absurd for a one-room school'
+          - Boarded vestibule gable window modeled as wall-colour panel; paint remnants/weathering not
+            modeled
+          footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but
+            polygon does not show the narrower 1919 vestibule inset at the west end (photo); vestibule
+            modeled 4.3m wide vs main block 6.6m.'
           materials:
             nrhpRef: '100009561'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009561.pdf
@@ -857,23 +1011,32 @@ models:
             textCache: .cache-nrhp-text/100009561.pdf (Unknown Asset PNG placeholder)
             photosCache: .cache-nrhp-photos/100009561.pdf (Unknown Asset PNG placeholder)
             photoPagesViewed: []
-            photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted from substitute evidence
-              below, no nomination text/photos viewed.
-            evidenceSource: Historic Montana item 3555 (Montana Historical Society sign text + NR photo, Terry Halden 2023)
-              viewed
+            photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted
+              from substitute evidence below, no nomination text/photos viewed.
+            evidenceSource: Historic Montana item 3555 (Montana Historical Society sign text + NR photo,
+              Terry Halden 2023) viewed
             evidenceQuotes:
-            - School District 71 trustees authorized construction of two schools (1914) (Historic Montana item 3555)
-            - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this location (1918)
-            - installation of a new wood stove and construction of a vestibule addition for storing winter clothes (1919)
-            - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs, 5-window band, boarded
-              vestibule window, brick chimney'
+            - School District 71 trustees authorized construction of two schools (1914) (Historic Montana
+              item 3555)
+            - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this
+              location (1918)
+            - installation of a new wood stove and construction of a vestibule addition for storing winter
+              clothes (1919)
+            - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs,
+              5-window band, boarded vestibule window, brick chimney'
             overtureRelease: 2026-11-18.0
             gersId: 74fc85d4-e358-458e-8d98-0d9644327180
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/100009561.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100009561-render1.png
+            - public/data/nrhp-enrich/manual-review/100009561-render2.png
+            - public/data/nrhp-enrich/manual-review/100009561-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100009561-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
       state: montana
       synthesis:
         name: Ruffatto School
@@ -887,6 +1050,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/100009561.py
+        review: public/data/nrhp-enrich/manual-review/100009561-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -896,27 +1060,52 @@ models:
         triangles: 332
         iterations: 2
         gaps:
-        - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses); no
-          nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and was not
-          retried - needs user approval to fetch the final nomination for verification.
-        - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations inferred
+        - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially
+          with 2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download
+          approval timed out 2026-12-17 and was not retried - needs user approval to fetch the final nomination
+          for verification.
+        - Evidence is Historic Montana item 3555 sign text + 1 NR facade photo; north/east elevations
+          inferred
         - Principal long side taken as south (Road 154 frontage); photo compass orientation unverified
-        - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML height 21.1m rejected
-          as absurd for a one-room school'
+        - 'Heights by photo proportion: main eave 3.1/ridge 6.4m, vestibule ridge 5.1m; Overture ML height
+          21.1m rejected as absurd for a one-room school'
         - Boarded vestibule gable window modeled as wall-colour panel; paint remnants/weathering not modeled
-        footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but polygon does not show
-          the narrower 1919 vestibule inset at the west end (photo); vestibule modeled 4.3m wide vs main block 6.6m.'
+        footprintMismatch: 'Minor mismatch: ML rectangle 15.3x6.6m followed for overall extent, but polygon
+          does not show the narrower 1919 vestibule inset at the west end (photo); vestibule modeled 4.3m
+          wide vs main block 6.6m.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009561.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009561.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009561
           evidence:
-          - School District 71 trustees authorized construction of two schools (1914) (Historic Montana item 3555)
-          - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this location (1918)
-          - installation of a new wood stove and construction of a vestibule addition for storing winter clothes (1919)
-          - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs, 5-window band, boarded
-            vestibule window, brick chimney'
+          - School District 71 trustees authorized construction of two schools (1914) (Historic Montana
+            item 3555)
+          - the Ruffattos lifted the schoolhouse onto logs, and horse teams hauled the building to this
+            location (1918)
+          - installation of a new wood stove and construction of a vestibule addition for storing winter
+            clothes (1919)
+          - 'NR facade photo (Terry Halden 2023): weathered clapboard, steep silver metal gable roofs,
+            5-window band, boarded vestibule window, brick chimney'
           photoPages: []
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/100009561.py
+    anchor:
+      lon: -104.88604178
+      lat: 48.12804056
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -104.8861647
+      - 48.1280047
+      - -104.8859593
+      - 48.1280645
+      footprintWkbHex: 0103000000010000000500000039c25895b3385ac0a9a3e36a64104840a85725ecb6385ac08b2e145564104840025b6fe5b6385ac0fd1d40756210484092c5a28eb3385ac086d3388a6210484039c25895b3385ac0a9a3e36a64104840
+      indexAnchorOffsetM: 1.64
+      boundsCentreOffsetM: 1.67
+      widthRatio: 1.046
+      depthRatio: 1.131
+      nrhpRefs:
+      - '100009561'
+      name: Ruffatto School

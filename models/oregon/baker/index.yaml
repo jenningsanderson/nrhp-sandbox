@@ -16,8 +16,8 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings merged into
-      one volume
+    heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate
+      buildings merged into one volume
     heldRefs:
     - '91000166'
     staleHeldReason: null
@@ -56,7 +56,8 @@ models:
         buildingId: 63c27409-c2be-4e40-9d7d-2278375e7878
         eaveHeightM: 4.6
         totalHeightM: 9.0
-        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence
+        heightNote: Eave/total from nomination stories/dimensions/form checked vs Overture height; see
+          evidence
         city: Whitney
         county: Baker
         address: SE of Whitney, Wallowa--Whitman NF
@@ -75,6 +76,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/91000166.py
+          review: pipeline/manual-review/91000166-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 63c27409-c2be-4e40-9d7d-2278375e7878
@@ -82,16 +84,17 @@ models:
         matchScore: 73.0
         runnerUpScore: 0.0
         evidence:
-        - 1.5st wood-frame residence shiplap high wood-shingle gable,6/6 sash,gabled porches E/W ends; separate garage in
-          complex,photos garage+residence
+        - 1.5st wood-frame residence shiplap high wood-shingle gable,6/6 sash,gabled porches E/W ends;
+          separate garage in complex,photos garage+residence
         - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 90
         sources:
         - OpenStreetMap
         osmRecordIds:
         - w1321626578@2
         heightSource: overture-floors
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91000166
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000166.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000166.pdf
@@ -105,12 +108,16 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/91000166
         gaps:
-        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
-          rhythm inferred
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal
+          facade, secondary rhythm inferred
         - Colours from nomination materials; B&W photos do not document paint colour
         iterations: 3
-        footprintMismatch: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings
-          merged into one volume
+        renders:
+        - pipeline/manual-review/91000166-render1.png
+        - pipeline/manual-review/91000166-render2.png
+        - pipeline/manual-review/91000166-render3.png
+        footprintMismatch: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between;
+          separate buildings merged into one volume
         matchEvidence:
         - NRHP point 5.8 m from footprint
         - name similarity 1.00
@@ -121,16 +128,21 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/91000166.py
+        review: pipeline/manual-review/91000166-REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/91000166-render1.png
+        - pipeline/manual-review/91000166-render2.png
+        - pipeline/manual-review/91000166-render3.png
         eaveHeightM: 4.6
         totalHeightM: 9.0
         bytes: 166383
         triangles: 1112
         held: true
-        heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings merged
-          into one volume
-        footprintMismatch: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings
-          merged into one volume
+        heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate
+          buildings merged into one volume
+        footprintMismatch: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between;
+          separate buildings merged into one volume
         materials:
         - kind: nominationText
           url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000166.pdf
@@ -141,15 +153,16 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/91000166
         evidence:
-        - 1.5st wood-frame residence shiplap high wood-shingle gable,6/6 sash,gabled porches E/W ends; separate garage in
-          complex,photos garage+residence
+        - 1.5st wood-frame residence shiplap high wood-shingle gable,6/6 sash,gabled porches E/W ends;
+          separate garage in complex,photos garage+residence
         - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 90
         gaps:
-        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary
-          rhythm inferred
+        - Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal
+          facade, secondary rhythm inferred
         - Colours from nomination materials; B&W photos do not document paint colour
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         independentReview:
           reviewer: separate agent (did not sculpt this tranche)
           tranche: 12
@@ -157,17 +170,18 @@ models:
           section7Reread: true
           photosViewed: nomination Photos PDF
           render2Compared: true
-          fix: held confirmed (residence+garage merged in footprint); gable steepened (TOTAL 7.6->9.0) and end porch widened
-            per residence photo/Sec7
+          render3: pipeline/manual-review/91000166-render3.png
+          fix: held confirmed (residence+garage merged in footprint); gable steepened (TOTAL 7.6->9.0)
+            and end porch widened per residence photo/Sec7
           verdict: held
           demotedFromPublishable: false
-          heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings merged
-            into one volume
+          heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate
+            buildings merged into one volume
       nrhpRefs:
       - '91000166'
       held: true
-      heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings merged
-        into one volume
+      heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate
+        buildings merged into one volume
       independentReview:
         reviewer: separate agent (did not sculpt this tranche)
         tranche: 12
@@ -175,12 +189,13 @@ models:
         section7Reread: true
         photosViewed: nomination Photos PDF
         render2Compared: true
-        fix: held confirmed (residence+garage merged in footprint); gable steepened (TOTAL 7.6->9.0) and end porch widened
-          per residence photo/Sec7
+        render3: pipeline/manual-review/91000166-render3.png
+        fix: held confirmed (residence+garage merged in footprint); gable steepened (TOTAL 7.6->9.0) and
+          end porch widened per residence photo/Sec7
         verdict: held
         demotedFromPublishable: false
-        heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate buildings merged
-          into one volume
+        heldReason: HELD footprint 33x37m/847m2 rectangle covers residence+garage+ground between; separate
+          buildings merged into one volume
   8236f020-25bd-42bf-a612-0b0f33a43a87:
     gersId: 8236f020-25bd-42bf-a612-0b0f33a43a87
     nrhpRefs:
@@ -214,8 +229,8 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm
-        inferred
+      - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text,
+        secondary rhythm inferred
       - Colours from nomination materials; B&W photos do not document paint colour
       footprintMismatch: null
       materials:
@@ -272,6 +287,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/08000182.py
+          review: pipeline/manual-review/08000182-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 8236f020-25bd-42bf-a612-0b0f33a43a87
@@ -279,8 +295,8 @@ models:
         matchScore: 85.0
         runnerUpScore: 31.4
         evidence:
-        - 1926 Georgian Revival brick school, 1st over basement, hip shingle roof, pedimented columned S entrance, central
-          cupola; 1963 W and 1972 E additions inside footprint; photos viewed
+        - 1926 Georgian Revival brick school, 1st over basement, hip shingle roof, pedimented columned
+          S entrance, central cupola; 1963 W and 1972 E additions inside footprint; photos viewed
         - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 180
         sources:
         - OpenStreetMap
@@ -288,8 +304,9 @@ models:
         osmRecordIds:
         - w519773573@5
         heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/08000182
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000182.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000182.pdf
@@ -303,10 +320,14 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/08000182
         gaps:
-        - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm
-          inferred
+        - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text,
+          secondary rhythm inferred
         - Colours from nomination materials; B&W photos do not document paint colour
         iterations: 3
+        renders:
+        - pipeline/manual-review/08000182-render1.png
+        - pipeline/manual-review/08000182-render2.png
+        - pipeline/manual-review/08000182-render3.png
         footprintMismatch: null
         matchEvidence:
         - exact Overture address inside/on footprint
@@ -318,7 +339,12 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/08000182.py
+        review: pipeline/manual-review/08000182-REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/08000182-render1.png
+        - pipeline/manual-review/08000182-render2.png
+        - pipeline/manual-review/08000182-render3.png
         eaveHeightM: 5.0
         totalHeightM: 8.0
         bytes: 495884
@@ -336,15 +362,16 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/08000182
         evidence:
-        - 1926 Georgian Revival brick school, 1st over basement, hip shingle roof, pedimented columned S entrance, central
-          cupola; 1963 W and 1972 E additions inside footprint; photos viewed
+        - 1926 Georgian Revival brick school, 1st over basement, hip shingle roof, pedimented columned
+          S entrance, central cupola; 1963 W and 1972 E additions inside footprint; photos viewed
         - Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 180
         gaps:
-        - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm
-          inferred
+        - Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text,
+          secondary rhythm inferred
         - Colours from nomination materials; B&W photos do not document paint colour
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         independentReview:
           reviewer: separate agent (did not sculpt this tranche)
           tranche: 11
@@ -352,6 +379,7 @@ models:
           section7Reread: true
           photosViewed: nomination Photos PDF viewed
           render2Compared: true
+          render3: pipeline/manual-review/08000182-render3.png
           fix: central cupola enlarged (r1.3->1.8, cap r2.1) per S elevation photo
           verdict: publishable
           demotedFromPublishable: false
@@ -367,10 +395,30 @@ models:
         section7Reread: true
         photosViewed: nomination Photos PDF viewed
         render2Compared: true
+        render3: pipeline/manual-review/08000182-render3.png
         fix: central cupola enlarged (r1.3->1.8, cap r2.1) per S elevation photo
         verdict: publishable
         demotedFromPublishable: false
         heldReason: null
+    anchor:
+      lon: -117.84935197647059
+      lat: 44.77774122352941
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-oregon-buildings.json
+      bbox:
+      - -117.8497555
+      - 44.7773881
+      - -117.8487904
+      - 44.7778907
+      footprintWkbHex: 010300000001000000110000000bf20e4b5e765dc029626c7c81634640d04c8b555e765dc0ad4f39268b634640294af89452765dc01ec3633f8b634640d046ae9b52765dc0682e26ec91634640a39bb3f457765dc0d9733ee191634640509d58f157765dc0b15c250e8f6346403ee7131e59765dc0f21da10b8f6346406766c11f59765dc0098849b890634640e395da415b765dc021ca17b490634640efb6c13f5b765dc081aa76f28e634640e3ee62505c765dc0c36bf2ef8e6346406c8d52535c765dc01b07a8ba9163464022cc481861765dc08c4cc0af91634640992d591561765dc010655efd8e6346402786e46462765dc0bd6603fa8e63464045cda15662765dc059e60874816346400bf20e4b5e765dc029626c7c81634640
+      indexAnchorOffsetM: 31.53
+      boundsCentreOffsetM: 0.04
+      widthRatio: 1.008
+      depthRatio: 1.007
+      nrhpRefs:
+      - 08000182
+      name: Churchill School
   c9ca606f-51ef-49f2-89dd-efe4771d1193:
     gersId: c9ca606f-51ef-49f2-89dd-efe4771d1193
     nrhpRefs:
@@ -458,6 +506,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/89000047.py
+          review: pipeline/manual-review/89000047-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: c9ca606f-51ef-49f2-89dd-efe4771d1193
@@ -465,8 +514,8 @@ models:
         matchScore: 60.0
         runnerUpScore: 24.4
         evidence:
-        - 'Sec7: 3st+high basement Jacobethan quarry-faced tuff H-plan 163x140ft, parapet gables entrance pavilion cross,
-          polygonal bay, Tuscan portico, paired windows; photo stone hospital gable pavilion'
+        - 'Sec7: 3st+high basement Jacobethan quarry-faced tuff H-plan 163x140ft, parapet gables entrance
+          pavilion cross, polygonal bay, Tuscan portico, paired windows; photo stone hospital gable pavilion'
         - Queue footprint 1371m2 height 9.757802963256836 score 60.0 front azimuth ~91
         sources:
         - OpenStreetMap
@@ -474,8 +523,9 @@ models:
         osmRecordIds:
         - w518464346@3
         heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89000047
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000047.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000047.pdf
@@ -489,9 +539,13 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/89000047
         gaps:
-        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
-          palette from nomination material/photo tone where B/W
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented
+          by bands/blocks; palette from nomination material/photo tone where B/W
         iterations: 3
+        renders:
+        - pipeline/manual-review/89000047-render1.png
+        - pipeline/manual-review/89000047-render2.png
+        - pipeline/manual-review/89000047-render3.png
         footprintMismatch: null
         matchEvidence:
         - NRHP point inside footprint
@@ -503,7 +557,12 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/89000047.py
+        review: pipeline/manual-review/89000047-REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/89000047-render1.png
+        - pipeline/manual-review/89000047-render2.png
+        - pipeline/manual-review/89000047-render3.png
         eaveHeightM: 12.5
         totalHeightM: 15.5
         bytes: 1217303
@@ -521,27 +580,49 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/89000047
         evidence:
-        - 'Sec7: 3st+high basement Jacobethan quarry-faced tuff H-plan 163x140ft, parapet gables entrance pavilion cross,
-          polygonal bay, Tuscan portico, paired windows; photo stone hospital gable pavilion'
+        - 'Sec7: 3st+high basement Jacobethan quarry-faced tuff H-plan 163x140ft, parapet gables entrance
+          pavilion cross, polygonal bay, Tuscan portico, paired windows; photo stone hospital gable pavilion'
         - Queue footprint 1371m2 height 9.757802963256836 score 60.0 front azimuth ~91
         gaps:
-        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
-          palette from nomination material/photo tone where B/W
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented
+          by bands/blocks; palette from nomination material/photo tone where B/W
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
       nrhpRefs:
       - '89000047'
       held: false
       heldReason: null
       independentReview:
         reviewer: separate independent reviewer agent (did not sculpt tranche 22)
-        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos for 11000295/100002647/14000961/15000052;
-          substitute SHPO description, no nomination photo, for 100006186) and render2, fixed largest discrepancy in the bespoke
-          script, regenerated, rendered render3. No procedural/generator model.
-        finding: central entrance pavilion with parapet gable/cross and Tuscan portico were offset/absent; central parapet-gabled
-          pavilion, cross and portico columns added per Sec7/photo
+        method: Re-read Section 7 nomination text, viewed nomination photos (embedded Text-PDF photos
+          for 11000295/100002647/14000961/15000052; substitute SHPO description, no nomination photo,
+          for 100006186) and render2, fixed largest discrepancy in the bespoke script, regenerated, rendered
+          render3. No procedural/generator model.
+        finding: central entrance pavilion with parapet gable/cross and Tuscan portico were offset/absent;
+          central parapet-gabled pavilion, cross and portico columns added per Sec7/photo
         verdict: publishable
+        render: pipeline/manual-review/89000047-render3.png
         iterations: 3
+    anchor:
+      lon: -117.83478537419354
+      lat: 44.78029701935483
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-oregon-buildings.json
+      bbox:
+      - -117.8350624
+      - 44.7800553
+      - -117.8344719
+      - 44.7805057
+      footprintWkbHex: 0103000000010000001f000000d5230d6e6b755dc08c65fa25e26346407604cb6c6b755dc003c46ee9e263464071981e0368755dc0740987dee263464095fbd3fc67755dc0e9899ddfe663464068a961646e755dc0723f96f4e6634640fd6838656e755dc04303b16ce6634640fd2081f56e755dc06c825e6ee663464032c115f56e755dc0a8c821e2e663464009b5954d6f755dc0242c859be763464043684ea871755dc0b9eb5b9ce7634640a28790a971755dc02181f56ee2634640eb6dd85b6f755dc08cc11e6ee263464086bf70f86e755dc0c1300510e3634640bb5f05f86e755dc09d407d70e36346408c2320706e755dc074c1cf6ee36346403320d6766e755dc0881057cede634640c18f6ad86f755dc0db0eb2d1de634640086ddedd6f755dc0018173ebda634640681f2bf86d755dc084036be6da634640c83e6df96d755dc01fb4c304da634640f1bd1afb6d755dc0388600e0d8634640f3ddf7b96b755dc0264921dad863464093beb5b86b755dc0e4f736fdd9634640349f73b76b755dc0dd06b5dfda634640410e4a9869755dc0ccc9d5d9da634640fa30d69269755dc0ed4b91d7de634640282268716b755dc06ac999dcde634640c90226706b755dc046915acddf634640f30ea6176b755dc0dbda673ae06346400b5174136b755dc0c2644fa7e1634640d5230d6e6b755dc08c65fa25e2634640
+      indexAnchorOffsetM: 1.8
+      boundsCentreOffsetM: 0.95
+      widthRatio: 1.05
+      depthRatio: 1.008
+      nrhpRefs:
+      - '89000047'
+      name: St. Elizabeth Hospital (Old)
   e449648e-a32b-4864-a654-83f1a1c21d81:
     gersId: e449648e-a32b-4864-a654-83f1a1c21d81
     nrhpRefs:
@@ -575,10 +656,11 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - Overture heightM 7.08 treated as eave-ish; ridge/caps from 2-story text+photo proportions (labelled inference)
-      - 'Render1: roof slabs read too pale/shallow, caps floated, portal triangle misplaced - darkened/steepened roofs, brick
-        caps, portal triangle in west plane. South 1-story unit modelled as shed-roof strip on stem south edge; exact depth
-        inferred from footprint step'
+      - Overture heightM 7.08 treated as eave-ish; ridge/caps from 2-story text+photo proportions (labelled
+        inference)
+      - 'Render1: roof slabs read too pale/shallow, caps floated, portal triangle misplaced - darkened/steepened
+        roofs, brick caps, portal triangle in west plane. South 1-story unit modelled as shed-roof strip
+        on stem south edge; exact depth inferred from footprint step'
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001097.pdf
@@ -635,6 +717,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/77001097.py
+          review: pipeline/manual-review/77001097-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: e449648e-a32b-4864-a654-83f1a1c21d81
@@ -642,19 +725,21 @@ models:
         matchScore: 116.4
         runnerUpScore: 15.4
         evidence:
-        - 'Text: 1920 2-story red-orange brick 100x200ft modified cruciform, west cross arms/entrance, east pool stem, 1-story
-          south unit; recessed double piazza, triangular-arched 2-story portal w/ concrete hood echoing parapet; circular
-          gable vents; wide piers, paired 6/6 bays, recessed spandrels, concrete foundation/belt course/copings, raised gable
-          caps'
-        - 'Photos viewed: NW/west/NE exteriors + interior pool; steep cross gables, central west portal, regular paired bays'
+        - 'Text: 1920 2-story red-orange brick 100x200ft modified cruciform, west cross arms/entrance,
+          east pool stem, 1-story south unit; recessed double piazza, triangular-arched 2-story portal
+          w/ concrete hood echoing parapet; circular gable vents; wide piers, paired 6/6 bays, recessed
+          spandrels, concrete foundation/belt course/copings, raised gable caps'
+        - 'Photos viewed: NW/west/NE exteriors + interior pool; steep cross gables, central west portal,
+          regular paired bays'
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
         osmRecordIds:
         - w306608955@10
         heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/77001097
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001097.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001097.pdf
@@ -668,11 +753,16 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/77001097
         gaps:
-        - Overture heightM 7.08 treated as eave-ish; ridge/caps from 2-story text+photo proportions (labelled inference)
-        - 'Render1: roof slabs read too pale/shallow, caps floated, portal triangle misplaced - darkened/steepened roofs,
-          brick caps, portal triangle in west plane. South 1-story unit modelled as shed-roof strip on stem south edge; exact
-          depth inferred from footprint step'
+        - Overture heightM 7.08 treated as eave-ish; ridge/caps from 2-story text+photo proportions (labelled
+          inference)
+        - 'Render1: roof slabs read too pale/shallow, caps floated, portal triangle misplaced - darkened/steepened
+          roofs, brick caps, portal triangle in west plane. South 1-story unit modelled as shed-roof strip
+          on stem south edge; exact depth inferred from footprint step'
         iterations: 3
+        renders:
+        - pipeline/manual-review/77001097-render1.png
+        - pipeline/manual-review/77001097-render2.png
+        - pipeline/manual-review/77001097-render3.png
         footprintMismatch: null
         matchEvidence:
         - NRHP point 10.2 m from footprint
@@ -686,7 +776,12 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/77001097.py
+        review: pipeline/manual-review/77001097-REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/77001097-render1.png
+        - pipeline/manual-review/77001097-render2.png
+        - pipeline/manual-review/77001097-render3.png
         eaveHeightM: 7.2
         totalHeightM: 11.0
         bytes: 221212
@@ -704,24 +799,46 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/77001097
         evidence:
-        - 'Text: 1920 2-story red-orange brick 100x200ft modified cruciform, west cross arms/entrance, east pool stem, 1-story
-          south unit; recessed double piazza, triangular-arched 2-story portal w/ concrete hood echoing parapet; circular
-          gable vents; wide piers, paired 6/6 bays, recessed spandrels, concrete foundation/belt course/copings, raised gable
-          caps'
-        - 'Photos viewed: NW/west/NE exteriors + interior pool; steep cross gables, central west portal, regular paired bays'
+        - 'Text: 1920 2-story red-orange brick 100x200ft modified cruciform, west cross arms/entrance,
+          east pool stem, 1-story south unit; recessed double piazza, triangular-arched 2-story portal
+          w/ concrete hood echoing parapet; circular gable vents; wide piers, paired 6/6 bays, recessed
+          spandrels, concrete foundation/belt course/copings, raised gable caps'
+        - 'Photos viewed: NW/west/NE exteriors + interior pool; steep cross gables, central west portal,
+          regular paired bays'
         gaps:
-        - Overture heightM 7.08 treated as eave-ish; ridge/caps from 2-story text+photo proportions (labelled inference)
-        - 'Render1: roof slabs read too pale/shallow, caps floated, portal triangle misplaced - darkened/steepened roofs,
-          brick caps, portal triangle in west plane. South 1-story unit modelled as shed-roof strip on stem south edge; exact
-          depth inferred from footprint step'
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        - Overture heightM 7.08 treated as eave-ish; ridge/caps from 2-story text+photo proportions (labelled
+          inference)
+        - 'Render1: roof slabs read too pale/shallow, caps floated, portal triangle misplaced - darkened/steepened
+          roofs, brick caps, portal triangle in west plane. South 1-story unit modelled as shed-roof strip
+          on stem south edge; exact depth inferred from footprint step'
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         independentReview: true
       nrhpRefs:
       - '77001097'
       held: false
       heldReason: null
       independentReview: true
+    anchor:
+      lon: -117.82548490714285
+      lat: 44.78142128571428
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-oregon-buildings.json
+      bbox:
+      - -117.8257001
+      - 44.7812417
+      - -117.8249321
+      - 44.78156
+      footprintWkbHex: 0103000000010000000e000000d5004ae8d3745dc04eee77280a644640d9f62cbed7745dc0246fca260a644640d9f62cbed7745dc0f6c2537e0864464074733b45d8745dc0f6c2537e08644640a913d044d8745dc0b0928fdd05644640dfb36444d8745dc070815f7e026446409e3aa0b6d7745dc070815f7e02644640d3da34b6d7745dc0ac4324f9006446403a0e72cdd3745dc0d6c2d1fa0064464070ae06cdd3745dc0bfe25fbaff634640ebba01b0cb745dc012e1babdff634640df991ab2cb745dc03dcb3d6e09644640d5004ae8d3745dc0e9cce26a09644640d5004ae8d3745dc04eee77280a644640
+      indexAnchorOffsetM: 14.19
+      boundsCentreOffsetM: 0.08
+      widthRatio: 1.018
+      depthRatio: 1.025
+      nrhpRefs:
+      - '77001097'
+      name: Baker Municipal Natatorium
   f835c8e7-3900-4770-bce4-1993d14acc43:
     gersId: f835c8e7-3900-4770-bce4-1993d14acc43
     nrhpRefs:
@@ -812,6 +929,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/81000709.py
+          review: pipeline/manual-review/81000709-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: f835c8e7-3900-4770-bce4-1993d14acc43
@@ -819,10 +937,11 @@ models:
         matchScore: 71.9
         runnerUpScore: 55.0
         evidence:
-        - 'Nomination: Craftsman/Queen Anne rectangular ~30x44ft oriented west 4th St, foundation+ground walls coursed rock-faced
-          tuff stone, outsized gable dormers west/north pedimented cornices exposed purlins console brackets, south dormer
-          pent eave, recessed front/rear porches under main roof stone corner post/railings, wood shingle roof; photos west/south
-          stone ground steep roof big dormers'
+        - 'Nomination: Craftsman/Queen Anne rectangular ~30x44ft oriented west 4th St, foundation+ground
+          walls coursed rock-faced tuff stone, outsized gable dormers west/north pedimented cornices exposed
+          purlins console brackets, south dormer pent eave, recessed front/rear porches under main roof
+          stone corner post/railings, wood shingle roof; photos west/south stone ground steep roof big
+          dormers'
         - Queue footprint 169m2 height 5.442129611968994 score 71.9 front edge 2 (az 270)
         sources:
         - OpenStreetMap
@@ -830,8 +949,9 @@ models:
         osmRecordIds:
         - w519763472@1
         heightSource: overture-height
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed, render-vs-photo iteration x3 (incl. separate
-          independent review); Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed, render-vs-photo iteration
+          x3 (incl. separate independent review); Overture footprint/GERS roots it; no generic generator,
+          no photo textures
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/81000709
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000709.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000709.pdf
@@ -848,6 +968,10 @@ models:
         - Stone texture flat colour; dormer scale simplified
         - Render iteration in REVIEW
         iterations: 3
+        renders:
+        - pipeline/manual-review/81000709-render1.png
+        - pipeline/manual-review/81000709-render2.png
+        - pipeline/manual-review/81000709-render3.png
         footprintMismatch: null
         matchEvidence:
         - NRHP point 8.9 m from footprint
@@ -856,19 +980,25 @@ models:
         confidence: medium
         independentReview:
           reviewer: separate independent reviewer agent (did not sculpt tranche 20)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in
-            the bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed
-            rear/side). No procedural/generator model.
-          finding: ground-story walls are coursed rock-faced tuff stone and dormers are outsized (Sec7/photo); stone ground
-            story and large front dormer added
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest
+            discrepancies in the bespoke script, regenerated, rendered render3 (principal front elevation;
+            render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: ground-story walls are coursed rock-faced tuff stone and dormers are outsized (Sec7/photo);
+            stone ground story and large front dormer added
           verdict: publishable
+          render: pipeline/manual-review/81000709-render3.png
           iterations: 3
       state: oregon
       bestModel:
         kind: manual
         path: model.gltf
         script: pipeline/manual/81000709.py
+        review: pipeline/manual-review/81000709-REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/81000709-render1.png
+        - pipeline/manual-review/81000709-render2.png
+        - pipeline/manual-review/81000709-render3.png
         eaveHeightM: 3.6
         totalHeightM: 7.4
         bytes: 62978
@@ -886,24 +1016,27 @@ models:
         - kind: nrhpAsset
           url: https://npgallery.nps.gov/AssetDetail/NRIS/81000709
         evidence:
-        - 'Nomination: Craftsman/Queen Anne rectangular ~30x44ft oriented west 4th St, foundation+ground walls coursed rock-faced
-          tuff stone, outsized gable dormers west/north pedimented cornices exposed purlins console brackets, south dormer
-          pent eave, recessed front/rear porches under main roof stone corner post/railings, wood shingle roof; photos west/south
-          stone ground steep roof big dormers'
+        - 'Nomination: Craftsman/Queen Anne rectangular ~30x44ft oriented west 4th St, foundation+ground
+          walls coursed rock-faced tuff stone, outsized gable dormers west/north pedimented cornices exposed
+          purlins console brackets, south dormer pent eave, recessed front/rear porches under main roof
+          stone corner post/railings, wood shingle roof; photos west/south stone ground steep roof big
+          dormers'
         - Queue footprint 169m2 height 5.442129611968994 score 71.9 front edge 2 (az 270)
         gaps:
         - Stone texture flat colour; dormer scale simplified
         - Render iteration in REVIEW
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed, render-vs-photo iteration x3 (incl. separate
-          independent review); Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed, render-vs-photo iteration
+          x3 (incl. separate independent review); Overture footprint/GERS roots it; no generic generator,
+          no photo textures
         independentReview:
           reviewer: separate independent reviewer agent (did not sculpt tranche 20)
-          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in
-            the bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed
-            rear/side). No procedural/generator model.
-          finding: ground-story walls are coursed rock-faced tuff stone and dormers are outsized (Sec7/photo); stone ground
-            story and large front dormer added
+          method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest
+            discrepancies in the bespoke script, regenerated, rendered render3 (principal front elevation;
+            render2 azimuth generally showed rear/side). No procedural/generator model.
+          finding: ground-story walls are coursed rock-faced tuff stone and dormers are outsized (Sec7/photo);
+            stone ground story and large front dormer added
           verdict: publishable
+          render: pipeline/manual-review/81000709-render3.png
           iterations: 3
       nrhpRefs:
       - '81000709'
@@ -911,13 +1044,33 @@ models:
       heldReason: null
       independentReview:
         reviewer: separate independent reviewer agent (did not sculpt tranche 20)
-        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest discrepancies in the
-          bespoke script, regenerated, rendered render3 (principal front elevation; render2 azimuth generally showed rear/side).
-          No procedural/generator model.
-        finding: ground-story walls are coursed rock-faced tuff stone and dormers are outsized (Sec7/photo); stone ground
-          story and large front dormer added
+        method: Re-read Section 7 nomination text, viewed nomination photos and render2, fixed largest
+          discrepancies in the bespoke script, regenerated, rendered render3 (principal front elevation;
+          render2 azimuth generally showed rear/side). No procedural/generator model.
+        finding: ground-story walls are coursed rock-faced tuff stone and dormers are outsized (Sec7/photo);
+          stone ground story and large front dormer added
         verdict: publishable
+        render: pipeline/manual-review/81000709-render3.png
         iterations: 3
+    anchor:
+      lon: -117.83410312000001
+      lat: 44.77467868
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-oregon-buildings.json
+      bbox:
+      - -117.8342281
+      - 44.7746418
+      - -117.8340198
+      - 44.7747339
+      footprintWkbHex: 01030000000100000005000000da4d959460755dc0d40d147827634640a5ad009560755dc020cdfd7a2a634640dfb941fe63755dc0f64d50792a634640145ad6fd63755dc0aa8e667627634640da4d959460755dc0d40d147827634640
+      indexAnchorOffsetM: 1.93
+      boundsCentreOffsetM: 0.82
+      widthRatio: 1.131
+      depthRatio: 1.033
+      nrhpRefs:
+      - '81000709'
+      name: Rand, Ed, House
   ff748c48-d64f-4a5f-bfeb-3de51680ccbe:
     gersId: ff748c48-d64f-4a5f-bfeb-3de51680ccbe
     nrhpRefs:
@@ -1010,6 +1163,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/89001857.py
+          review: pipeline/manual-review/89001857-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: ff748c48-d64f-4a5f-bfeb-3de51680ccbe
@@ -1023,8 +1177,9 @@ models:
         osmRecordIds:
         - w519773574@1
         heightSource: class-default
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/89001857
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001857.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001857.pdf
@@ -1041,6 +1196,10 @@ models:
         - Garage/pumphouse excluded
         - Render1->2 iteration in REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/89001857-render1.png
+        - pipeline/manual-review/89001857-render2.png
+        - pipeline/manual-review/89001857-render3.png
         footprintMismatch: null
         matchEvidence:
         - NRHP point 6.9 m from footprint
@@ -1049,14 +1208,19 @@ models:
         queueScore: 117.6
         confidence: high
         independentReview: true
-        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
-          reviewer children.
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could
+          not spawn independent reviewer children.
       state: oregon
       bestModel:
         kind: manual
         path: model.gltf
         script: pipeline/manual/89001857.py
+        review: pipeline/manual-review/89001857-REVIEW.md
         iterations: 3
+        renders:
+        - pipeline/manual-review/89001857-render1.png
+        - pipeline/manual-review/89001857-render2.png
+        - pipeline/manual-review/89001857-render3.png
         eaveHeightM: 8.0
         totalHeightM: 11.4
         bytes: 122279
@@ -1078,12 +1242,32 @@ models:
         gaps:
         - Garage/pumphouse excluded
         - Render1->2 iteration in REVIEW.md
-        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled where nomination
-          not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text read + photos viewed (substitute sources labelled
+          where nomination not digitized), render-vs-photo iteration x2; Overture footprint/GERS roots
+          it; no generic generator, no photo textures
         independentReview: true
-        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could not spawn independent
-          reviewer children.
+        independentReviewNote: Separate re-read/re-view pass by tranche sculptor; depth-2 agent could
+          not spawn independent reviewer children.
       nrhpRefs:
       - '89001857'
       held: false
       heldReason: null
+    anchor:
+      lon: -117.82395596923077
+      lat: 44.777366046153844
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-oregon-buildings.json
+      bbox:
+      - -117.8240152
+      - 44.7772897
+      - -117.823896
+      - 44.7774626
+      footprintWkbHex: 0103000000010000000d00000089d349b6ba745dc0468f84228263464029102cfdba745dc09a8ddf25826346408e345df4ba745dc02e7590d783634640b851ae3abc745dc07b6efce483634640522d7d43bc745dc052c77432826346404063cb97bc745dc0a6c5cf35826346400bda3faabc745dc00750429f7e634640db27918ebc745dc072906b9e7e63464035cfb63fbc745dc04282983a7e63464064c91ccbbb745dc04282983a7e634640178b9587bb745dc05a4e9da27e63464089ea52c8ba745dc08ad2399a7e63464089d349b6ba745dc0468f842282634640
+      indexAnchorOffsetM: 1.17
+      boundsCentreOffsetM: 0.33
+      widthRatio: 1.152
+      depthRatio: 1.245
+      nrhpRefs:
+      - '89001857'
+      name: Clark, Robert F. and Elizabeth, House

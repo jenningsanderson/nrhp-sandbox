@@ -78,9 +78,11 @@ models:
       bestModel: true
       method: manual-bespoke-sculpted
       script: pipeline/manual/80002434.py
+      review: manual-review/80002434-REVIEW.md
       eaveHeightM: 10.6
       totalHeightM: 15.6
-      heightNote: 3 stories eave 10.6m; cupola dome to 15.6m incl. flagpole base; Overture 4.84m partial, not used
+      heightNote: 3 stories eave 10.6m; cupola dome to 15.6m incl. flagpole base; Overture 4.84m partial,
+        not used
       materials:
       - material: sandstone walls, tan rusticated
         source: nomination text
@@ -99,18 +101,40 @@ models:
         nominationPhotos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002434.pdf
         nrhp: https://npgallery.nps.gov/AssetDetail/NRIS/80002434
       gaps:
-      - 'FOOTPRINT OVERSIZE: 705m2 rectangle fills L notch; L carved inside footprint bounds, wing widths inferred'
+      - 'FOOTPRINT OVERSIZE: 705m2 rectangle fills L notch; L carved inside footprint bounds, wing widths
+        inferred'
       - 'Text ten windows each exposure vs photo/footprint: 10 south, 7 east modeled'
       - Legend lettering, dentils, fire escapes and sign not modeled; cupola dome as 10-seg cone
       bytes: 105472
       triangles: 690
       iterations: 3
       footprintMismatch: true
-      footprintMismatchNote: 705m2 rectangle 34.7x20.3m vs L-shaped 100x80ft building; rectangle fills inner notch
+      footprintMismatchNote: 705m2 rectangle 34.7x20.3m vs L-shaped 100x80ft building; rectangle fills
+        inner notch
       independentReview:
         date: '2026-12-24'
         verdict: fixed
+        render: manual-review/80002434-render3.png
         changes:
         - L-shaped wings carved inside footprint, notch open at rear
         - Corner bay at east corner with domed cupola and flagpole, replacing offset white tower
         - Veranda deck on 7 columns/front with banister; cornice band; 10+7 bay fronts
+    anchor:
+      lon: -109.8327156
+      lat: 46.436529039999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -109.8330279
+      - 46.4363556
+      - -109.8325074
+      - 46.4366928
+      footprintWkbHex: 01030000000100000005000000642b1ecd47755bc0164f3dd2e0374740e012807f4a755bc00833b78ce5374740f5c9405450755bc0f3dab639df37474079e2dea14d755bc096b61380da374740642b1ecd47755bc0164f3dd2e0374740
+      indexAnchorOffsetM: 28.55
+      boundsCentreOffsetM: 4.59
+      widthRatio: 0.941
+      depthRatio: 1.071
+      nrhpRefs:
+      - '80002434'
+      name: Graves Hotel
