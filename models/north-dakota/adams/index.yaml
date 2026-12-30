@@ -1,0 +1,394 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Adams
+countySlug: adams
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -102.649428777
+- 45.99229475400007
+- -102.21427718499999
+- 46.05950423700004
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  cdfeaeee-a3ea-490e-b38f-89cb22948df1:
+    gersId: cdfeaeee-a3ea-490e-b38f-89cb22948df1
+    nrhpRefs:
+    - '85002977'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted; Centre bays/piers strengthened
+      and ground floor corrected, but five arched/fanlight top-floor bays still not clearly readable vs south photo.
+    heldRefs: []
+    county: Adams
+    countySlug: adams
+    alsoInCounties: []
+    modelFile: 85002977/candidate.gltf
+    modelPath: models/north-dakota/adams/85002977/candidate.gltf
+    bytes: 294837
+    sha256: e836ab61d95e9dd7519444cdaf198f45734363c6cf5212f252cabf3a8e8ba4b0
+    web:
+    - ref: '85002977'
+      name: Adams County Courthouse
+      city: Hettinger
+      county: Adams
+      address: 600 Adams Ave.
+      lon: -102.63489154999999
+      lat: 46.00158245
+      gers: cdfeaeee-a3ea-490e-b38f-89cb22948df1
+      eave: 12.2
+      total: 13.0
+    anchor:
+      lon: -102.63489154999999
+      lat: 46.00158245
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000262834ff9ea859c0fcf95ba73600474076f7a523a5a859c0eabc7ca136004740b7b82121a5a859c06405bf0d3100474067e9affc9ea859c076429e1331004740262834ff9ea859c0fcf95ba736004740
+      bbox:
+      - -102.6350793
+      - 46.001497
+      - -102.6347038
+      - 46.0016679
+    metadata:
+      nrhp:
+        ref: '85002977'
+        name: Adams County Courthouse
+        resourceType: building
+        address: 600 Adams Ave.
+        city: Hettinger
+        county: Adams
+        state: NORTH DAKOTA
+        certDate: 1985-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.63486887899995
+        - 46.00153246800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002977.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002977.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002977
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident
+        chosen:
+          gers: cdfeaeee-a3ea-490e-b38f-89cb22948df1
+          score: 115.0
+          distM: 0.0
+          areaM2: 550.0
+          height: 6.3463263511657715
+          name: Adams County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Adams County Courthouse'
+          centroid: &id003
+          - -102.6348915
+          - 46.0015825
+        topCandidates:
+        - gers: cdfeaeee-a3ea-490e-b38f-89cb22948df1
+          score: 115.0
+          distM: 0.0
+          areaM2: 550.0
+          height: 6.3463263511657715
+          name: Adams County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: cc19b1ae-4288-4888-aedd-38578b53c53c
+          score: 16.3
+          distM: 52.4
+          areaM2: 219.6
+          height: 5.300211429595947
+          name: Adams County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Adams County Library'
+          centroid:
+          - -102.6356849
+          - 46.0014931
+        - gers: f1d0b9b1-96e3-4dc7-9c04-0b8c59099de6
+          score: 14.8
+          distM: 25.2
+          areaM2: 311.9
+          height: 3.000746250152588
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6344683
+          - 46.001541
+        - gers: 557379f5-73ea-4981-a2a1-f5d964e0bd5a
+          score: 0.0
+          distM: 223.4
+          areaM2: 538.4
+          height: 3.9641263484954834
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6357731
+          - 45.9994861
+        - gers: 2213798c-c6fd-4bdc-9cd6-d3b2d6d45809
+          score: 0.0
+          distM: 250.4
+          areaM2: 295.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6364567
+          - 45.9994501
+        decision: Chosen cdfeaeee score115 point-in-footprint, name-sim 1.00; 29.0x18.8m rectangle. Rejected f1d0b9b1
+          (25m) etc. as neighbours.
+      review:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3
+          materials_color: 3
+          footprint_fit: 4.5
+        largestDiscrepancy: Centre bays/piers strengthened and ground floor corrected, but five arched/fanlight
+          top-floor bays still not clearly readable vs south photo.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: cdfeaeee-a3ea-490e-b38f-89cb22948df1
+      version: 2
+  942e631c-499c-4928-9c18-c1e3b7d61cce:
+    gersId: 942e631c-499c-4928-9c18-c1e3b7d61cce
+    nrhpRefs:
+    - '89001751'
+    status: held
+    publishable: false
+    held: true
+    heldReason: "below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Flat composition roof/coping\
+      \ fixed, but dark red wire-faced brick still rendered pale beige \u2014 half the judge discrepancy unfixed."
+    heldRefs: []
+    county: Adams
+    countySlug: adams
+    alsoInCounties: []
+    modelFile: 89001751/candidate.gltf
+    modelPath: models/north-dakota/adams/89001751/candidate.gltf
+    bytes: 113407
+    sha256: 34deabb9aeed38d68e7ef10888a904ff4b55860a87c8658b841ec547821ff5c9
+    web:
+    - ref: '89001751'
+      name: US Post Office--Hettinger
+      city: Hettinger
+      county: Adams
+      address: Lake St. and Adams Ave.
+      lon: -102.6364121
+      lat: 46.0014932125
+      gers: 942e631c-499c-4928-9c18-c1e3b7d61cce
+      eave: 5.6
+      total: 6.0
+    anchor:
+      lon: -102.6364121
+      lat: 46.0014932125
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000184f4efeb8a859c0cc248f4c2c004740d78dd200b9a859c0a5ac95bf310047409553f135baa859c010edbebe31004740f4723337baa859c0c2d375f233004740be874b8ebba859c02d149ff1330047405f68098dbba859c0e76d11bd31004740ed1cb924bda859c0bdee63bb310047402ede3422bda859c0e3665d482c004740184f4efeb8a859c0cc248f4c2c004740
+      bbox:
+      - -102.6365444
+      - 46.0013514
+      - -102.6362911
+      - 46.0015853
+    metadata:
+      nrhp:
+        ref: '89001751'
+        name: US Post Office--Hettinger
+        resourceType: building
+        address: Lake St. and Adams Ave.
+        city: Hettinger
+        county: Adams
+        state: NORTH DAKOTA
+        certDate: 1989-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.63642877699999
+        - 46.00129475400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001751.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001751.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001751
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident
+        chosen:
+          gers: 942e631c-499c-4928-9c18-c1e3b7d61cce
+          score: 48.0
+          distM: 6.3
+          areaM2: 409.7
+          height: 5.6493940353393555
+          name: United States Post Office
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 6.3m
+          - name-sim 0.57 'United States Post Office'
+          centroid: &id006
+          - -102.6364164
+          - 46.0014483
+        topCandidates:
+        - gers: 942e631c-499c-4928-9c18-c1e3b7d61cce
+          score: 48.0
+          distM: 6.3
+          areaM2: 409.7
+          height: 5.6493940353393555
+          name: United States Post Office
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: ea7a6959-711a-4ee0-90ae-0dc1eeaf32ef
+          score: 19.4
+          distM: 20.6
+          areaM2: 132.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -102.6365666
+          - 46.0010766
+        - gers: 88818a39-d640-42d3-b9c3-8d7480c7c1f0
+          score: 12.1
+          distM: 27.9
+          areaM2: 316.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.636405
+          - 46.0010104
+        - gers: d93586d4-9032-4ce4-b86d-5c99ffe7551f
+          score: 6.2
+          distM: 33.8
+          areaM2: 92.0
+          height: 3.8085739612579346
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6359283
+          - 46.0013472
+        - gers: cd23cbd6-fddf-4787-90be-373358503ded
+          score: 4.7
+          distM: 35.3
+          areaM2: 363.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6364046
+          - 46.0009392
+        decision: Chosen 942e631c score48, 6.3m, name 'United States Post Office'; footprint 19.5x18.4m main + north
+          dock, matching 60x58.5ft+dock.
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3
+          materials_color: 2
+          footprint_fit: 4.5
+        largestDiscrepancy: "Flat composition roof/coping fixed, but dark red wire-faced brick still rendered pale\
+          \ beige \u2014 half the judge discrepancy unfixed."
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 942e631c-499c-4928-9c18-c1e3b7d61cce
+      version: 2
+  unmatched-97000168:
+    gersId: null
+    nrhpRefs:
+    - '97000168'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Adams
+    countySlug: adams
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000168'
+      name: Cedar Creek Bridge
+      city: Haynes
+      county: Adams
+      address: Across Cedar Cr., unnamed co. rd., approximately 6 mi. N and 11 mi. E of Haynes
+      lon: -102.22727718499999
+      lat: 46.05050423700004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000168'
+        name: Cedar Creek Bridge
+        resourceType: structure
+        address: Across Cedar Cr., unnamed co. rd., approximately 6 mi. N and 11 mi. E of Haynes
+        city: Haynes
+        county: Adams
+        state: NORTH DAKOTA
+        certDate: 1997-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -102.22727718499999
+        - 46.05050423700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000168.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000168.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000168
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null

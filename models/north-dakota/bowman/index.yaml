@@ -1,0 +1,243 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Bowman
+countySlug: bowman
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -103.7893073807665
+- 46.17491902099518
+- -103.38819609823344
+- 46.28765591500494
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  1b7508b0-5120-4515-abfc-dd7f65b71a31:
+    gersId: 1b7508b0-5120-4515-abfc-dd7f65b71a31
+    nrhpRefs:
+    - 08000313
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted; Window bands now regular/denser,
+      but reassigned longer/narrower footprint identity remains unconfirmed by address (36.4m2 point-in candidate
+      rejected as garage-scale).
+    heldRefs:
+    - 08000313
+    county: Bowman
+    countySlug: bowman
+    alsoInCounties: []
+    modelFile: 08000313/candidate.gltf
+    modelPath: models/north-dakota/bowman/08000313/candidate.gltf
+    bytes: 169899
+    sha256: 7d2716e899a56b6c1d63171230a3b48f5d9a4cd609c98f5eba64bc1c189873bc
+    web:
+    - ref: 08000313
+      name: Schade, Emma Petznick and Otto, House
+      city: Bowman
+      county: Bowman
+      address: 406 W. Divide
+      lon: -103.40124093333333
+      lat: 46.18410161666667
+      gers: 1b7508b0-5120-4515-abfc-dd7f65b71a31
+      eave: 3.55
+      total: 5.05
+    anchor:
+      lon: -103.40124093333333
+      lat: 46.18410161666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000a112d731aed959c01cb1bbe58f174740a112d731aed959c08d3e8b4a8f1747409c89e942acd959c08d3e8b4a8f1747409c89e942acd959c01cb1bbe58f1747409c757c6aabd959c01cb1bbe58f1747409c757c6aabd959c098288c7791174740dd723ff1add959c098288c7791174740dd723ff1add959c0213aa9d4911747402fb319f1aed959c0213aa9d4911747402fb319f1aed959c098288c7791174740a6811fd5b0d959c098288c7791174740a6811fd5b0d959c01cb1bbe58f174740a112d731aed959c01cb1bbe58f174740
+      bbox:
+      - -103.401418
+      - 46.1840604
+      - -103.4010874
+      - 46.1841379
+    metadata:
+      nrhp:
+        ref: 08000313
+        name: Schade, Emma Petznick and Otto, House
+        resourceType: building
+        address: 406 W. Divide
+        city: Bowman
+        county: Bowman
+        state: NORTH DAKOTA
+        certDate: 2008-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.40118218499998
+        - 46.18396552000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000313.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000313.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000313
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: explicit rejection + reassignment by size/address-side convergence, flagged
+        chosen:
+          gers: 1b7508b0-5120-4515-abfc-dd7f65b71a31
+          version: 3
+          score: 29.4
+          distM: 10.6
+          areaM2: 160.8
+          height: 2.7700917720794678
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 10.6m
+          centroid: &id003
+          - -103.401247
+          - 46.1841
+        topCandidates:
+        - gers: 668724a0-7e5d-4c1a-901c-7ceea0661beb
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 36.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -103.4011467
+          - 46.1839808
+        - gers: 1b7508b0-5120-4515-abfc-dd7f65b71a31
+          version: 3
+          score: 29.4
+          distM: 10.6
+          areaM2: 160.8
+          height: 2.7700917720794678
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9cd2a259-cc0b-4273-8780-3b066f4a58d6
+          version: 3
+          score: 26.3
+          distM: 13.7
+          areaM2: 111.4
+          height: 3.687168598175049
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.7m
+          centroid:
+          - -103.4011637
+          - 46.1838003
+        - gers: 3765406b-665e-43af-a1d4-55ad3a7da49e
+          version: 4
+          score: 20.6
+          distM: 19.4
+          areaM2: 31.8
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.4m
+          centroid:
+          - -103.4014646
+          - 46.1840521
+        - gers: d47b4744-0937-4b6e-8fe1-924e5fd17995
+          version: 3
+          score: 11.8
+          distM: 28.2
+          areaM2: 112.9
+          height: 3.645458459854126
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.4011764
+          - 46.1836732
+      evidence: Section 7 + photographs bound in Text PDF read/viewed; Photos PDF not digitized (placeholder returned
+        2026-12-30)
+      review:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 2.5
+        largestDiscrepancy: Window bands now regular/denser, but reassigned longer/narrower footprint identity remains
+          unconfirmed by address (36.4m2 point-in candidate rejected as garage-scale).
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 1b7508b0-5120-4515-abfc-dd7f65b71a31
+      version: 3
+  unmatched-80002907:
+    gersId: null
+    nrhpRefs:
+    - '80002907'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Bowman
+    countySlug: bowman
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002907'
+      name: Fort Dilts
+      city: Rhame
+      county: Bowman
+      address: Address Unknown
+      lon: -103.77632129399996
+      lat: 46.27860941600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002907'
+        name: Fort Dilts
+        resourceType: site
+        address: Address Unknown
+        city: Rhame
+        county: Bowman
+        state: NORTH DAKOTA
+        certDate: 1980-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.77632129399996
+        - 46.27860941600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002907.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002907.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002907
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier site
+        chosen: null
+        topCandidates: []
