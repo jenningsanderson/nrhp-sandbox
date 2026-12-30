@@ -200,8 +200,11 @@ export class GeoParquetSet {
 
   async init() { await this.each(c => c.init()); }
 
-  async queryCatalog(): Promise<NrhpRow[]> {
-    return (await this.each(c => c.queryCatalog())).flat();
+  /** onRows gets each file's rows as soon as that file is read. */
+  async queryCatalog(onRows?: (rows: NrhpRow[]) => void): Promise<NrhpRow[]> {
+    return (await this.each(async c => {
+      const rows = await c.queryCatalog(); onRows?.(rows); return rows;
+    })).flat();
   }
 
   /** Files outside the viewport match no row groups, so they fetch nothing. */

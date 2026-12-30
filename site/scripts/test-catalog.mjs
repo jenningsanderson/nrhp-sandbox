@@ -52,6 +52,12 @@ try {
   const partial = set([file(['mt'], 3), file([], 2, true)]);
   assert.deepEqual(await partial.queryCatalog(), ['mt'], 'one missing state must not hide the others');
   assert.deepEqual(partial.failed, ['https://example.invalid/2.parquet']);
+  // Each file is handed over as it arrives, without waiting for a slower one.
+  let finish; const slow = { ...file(['or'], 2), queryCatalog: () => new Promise(resolve => { finish = resolve; }) };
+  const seen = []; const all = set([slow, file(['mt'], 3)]).queryCatalog(rows => seen.push(...rows));
+  await new Promise(resolve => setTimeout(resolve));
+  assert.deepEqual(seen, ['mt']);
+  finish(['or']); assert.deepEqual(await all, ['or', 'mt']); assert.deepEqual(seen, ['mt', 'or']);
   await assert.rejects(set([file([], 2, true)]).queryCatalog(), /403/);
 } finally { console.error = logError; }
 console.log('Catalog and row-group selection checks passed');
