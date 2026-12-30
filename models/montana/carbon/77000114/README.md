@@ -12,8 +12,8 @@ gers_id: bad26195-d872-4182-b69d-5f73a71fbfeb
 status: finished
 publishable: true
 held_reason: null
-lon: -108.26428872599996
-lat: 45.08388645200006
+lon: -108.2642283
+lat: 45.08401362857143
 eave_height_m: null
 total_height_m: 3.265615701675415
 materials:
@@ -43,7 +43,7 @@ index: models/montana/carbon/index.yaml
 
 S of Dryhead, Dryhead, Carbon County, Montana.
 
-Status **finished**. GERS `bad26195-d872-4182-b69d-5f73a71fbfeb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bad26195-d872-4182-b69d-5f73a71fbfeb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77000114.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

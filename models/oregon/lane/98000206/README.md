@@ -39,7 +39,7 @@ index: models/oregon/lane/index.yaml
 
 1308 Ash Ave., Cottage Grove, Lane County, Oregon.
 
-Status **finished**. GERS `3071015b-2e36-4da7-a180-ce5013f64b71`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3071015b-2e36-4da7-a180-ce5013f64b71`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98000206.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 774fa818-1b24-44b7-8b18-fb72041661d6
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3157023
-lat: 44.9217399
+lon: -123.3157907
+lat: 44.9218317875
 eave_height_m: 8.6
 total_height_m: 9.3
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/polk/index.yaml
 
 166 SE Mill St., Dallas, Polk County, Oregon.
 
-Status **finished**. GERS `774fa818-1b24-44b7-8b18-fb72041661d6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `774fa818-1b24-44b7-8b18-fb72041661d6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100008328.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

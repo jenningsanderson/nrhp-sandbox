@@ -12,8 +12,8 @@ gers_id: 35037030-74ca-4a59-81e2-208dd7d9080b
 status: finished
 publishable: true
 held_reason: null
-lon: -113.24662426099997
-lat: 46.31681589200008
+lon: -113.24653880000001
+lat: 46.3169396
 eave_height_m: 5.6
 total_height_m: 9.7
 materials:
@@ -39,7 +39,7 @@ index: models/montana/granite/index.yaml
 
 E of Philipsburg in Deerlodge National Forest, Philipsburg, Granite County, Montana.
 
-Status **finished**. GERS `35037030-74ca-4a59-81e2-208dd7d9080b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `35037030-74ca-4a59-81e2-208dd7d9080b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001097.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

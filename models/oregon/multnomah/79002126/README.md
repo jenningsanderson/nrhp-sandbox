@@ -12,8 +12,8 @@ gers_id: 1ac65031-c5fa-485b-83f3-d5b2744134d6
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7087641
-lat: 45.5320607
+lon: -122.70874233333333
+lat: 45.53207641428571
 eave_height_m: 9.2
 total_height_m: 11.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2847 NW Westover Rd., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `1ac65031-c5fa-485b-83f3-d5b2744134d6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1ac65031-c5fa-485b-83f3-d5b2744134d6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002126.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

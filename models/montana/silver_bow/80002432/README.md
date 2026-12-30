@@ -12,8 +12,8 @@ gers_id: 39b10b9c-9978-4fa3-a2c5-1cfaf5015a11
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7878931
-lat: 45.7640845
+lon: -112.78796418888889
+lat: 45.764093144444445
 eave_height_m: 7.55
 total_height_m: 45.7
 materials:
@@ -41,7 +41,7 @@ index: models/montana/silver_bow/index.yaml
 
 MT 43, Divide, Silver Bow County, Montana.
 
-Status **finished**. GERS `39b10b9c-9978-4fa3-a2c5-1cfaf5015a11`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `39b10b9c-9978-4fa3-a2c5-1cfaf5015a11`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002432.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

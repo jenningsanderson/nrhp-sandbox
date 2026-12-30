@@ -12,8 +12,8 @@ gers_id: faed6184-623f-422d-95b9-18e2cc5929ba
 status: finished
 publishable: true
 held_reason: null
-lon: -117.4324387
-lat: 45.488245
+lon: -117.43255297692306
+lat: 45.48825837692308
 eave_height_m: 7.4
 total_height_m: 8.1
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/wallowa/index.yaml
 
 125 OR 82, Lostine, Wallowa County, Oregon.
 
-Status **finished**. GERS `faed6184-623f-422d-95b9-18e2cc5929ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `faed6184-623f-422d-95b9-18e2cc5929ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14000961.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

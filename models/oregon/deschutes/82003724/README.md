@@ -42,7 +42,7 @@ index: models/oregon/deschutes/index.yaml
 
 N of Bend at 20410 Rivermall Ave., Bend, Deschutes County, Oregon.
 
-Status **held** — held: Group of 3 contributing buildings on one 103m2 rectangular footprint; single footprint cannot root ranch+bunk+ice houses, needs split/rematch. GERS `630ae842-344a-455b-b648-4900b6dfc838`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Group of 3 contributing buildings on one 103m2 rectangular footprint; single footprint cannot root ranch+bunk+ice houses, needs split/rematch. GERS `630ae842-344a-455b-b648-4900b6dfc838`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003724.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

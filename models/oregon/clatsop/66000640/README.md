@@ -44,7 +44,7 @@ index: models/oregon/clatsop/index.yaml
 
 4.5 mi. S of Astoria, Astoria, Clatsop County, Oregon.
 
-Status **held** — held: footprint-fragment: 114m2 single diamond vs 50ft-square fort of two cabin rows around parade; site ensemble not rooted. GERS `f8a2882e-40ca-4c0e-92e3-12fc6ffb18a7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-fragment: 114m2 single diamond vs 50ft-square fort of two cabin rows around parade; site ensemble not rooted. GERS `f8a2882e-40ca-4c0e-92e3-12fc6ffb18a7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/66000640.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

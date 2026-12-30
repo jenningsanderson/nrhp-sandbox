@@ -12,8 +12,8 @@ gers_id: 44e24bc8-3fcc-40a0-aad4-6eeb19864562
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0921748
-lat: 42.4330766
+lon: -123.09219073846154
+lat: 42.43308773076923
 eave_height_m: 3.6
 total_height_m: 7.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 86 N. River Rd., Rock Point, Jackson County, Oregon.
 
-Status **finished**. GERS `44e24bc8-3fcc-40a0-aad4-6eeb19864562`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `44e24bc8-3fcc-40a0-aad4-6eeb19864562`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002294.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: b1f75ab5-d324-4635-b733-d1e6be6de796
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8766329
-lat: 42.324899
+lon: -122.8766736125
+lat: 42.3249246875
 eave_height_m: 6.4
 total_height_m: 7.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/jackson/index.yaml
 
 29 N. Holly St., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `b1f75ab5-d324-4635-b733-d1e6be6de796`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b1f75ab5-d324-4635-b733-d1e6be6de796`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002152.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

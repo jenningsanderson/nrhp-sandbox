@@ -12,8 +12,8 @@ gers_id: 44351dea-d774-4814-8057-1624ed6f21a8
 status: finished
 publishable: true
 held_reason: null
-lon: -120.7238581
-lat: 44.9131031
+lon: -120.72385158888889
+lat: 44.91308455555556
 eave_height_m: 5.6
 total_height_m: 6.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/wasco/index.yaml
 
 45500 McGreer St., Antelope, Wasco County, Oregon.
 
-Status **finished**. GERS `44351dea-d774-4814-8057-1624ed6f21a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `44351dea-d774-4814-8057-1624ed6f21a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/16000347.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

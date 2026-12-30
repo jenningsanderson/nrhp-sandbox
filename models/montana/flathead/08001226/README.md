@@ -12,8 +12,8 @@ gers_id: dd0576e4-d9eb-4010-84c0-6d89025254a5
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9952967
-lat: 48.5369203
+lon: -113.99531196000001
+lat: 48.536936780000005
 eave_height_m: 5.0
 total_height_m: 7.0
 materials:
@@ -44,7 +44,7 @@ index: models/montana/flathead/index.yaml
 
 Grist Rd., Glacier National Park, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `dd0576e4-d9eb-4010-84c0-6d89025254a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `dd0576e4-d9eb-4010-84c0-6d89025254a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001226.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

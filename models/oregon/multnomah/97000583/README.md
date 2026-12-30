@@ -12,8 +12,8 @@ gers_id: 59532f9a-1176-46b1-9dd7-368ce535484b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6480535
-lat: 45.5400454
+lon: -122.64803759285714
+lat: 45.540062142857145
 eave_height_m: 6.8
 total_height_m: 8.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2424 NE. Seventeenth Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `59532f9a-1176-46b1-9dd7-368ce535484b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `59532f9a-1176-46b1-9dd7-368ce535484b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000583.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

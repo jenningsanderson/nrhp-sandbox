@@ -45,7 +45,7 @@ index: models/oregon/multnomah/index.yaml
 
 700 NW Rapidan Terrace, Portland, Multnomah County, Oregon.
 
-Status **held** — held: Nomination not digitized (NPS returns PNG placeholder; substitute OPRD/Restore Oregon only) and latest Overture b9a50f00 unchanged cross/T 422m2 vs original 232m2 + later addition/teahouse; original vs addition lobe cannot be delineated confidently, footprint-fit 2/5 <2.5. Held pending digitized nomination/footprint split.. GERS `b9a50f00-ad46-475e-9f42-c19e96bc0dc5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Nomination not digitized (NPS returns PNG placeholder; substitute OPRD/Restore Oregon only) and latest Overture b9a50f00 unchanged cross/T 422m2 vs original 232m2 + later addition/teahouse; original vs addition lobe cannot be delineated confidently, footprint-fit 2/5 <2.5. Held pending digitized nomination/footprint split.. GERS `b9a50f00-ad46-475e-9f42-c19e96bc0dc5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100011447.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

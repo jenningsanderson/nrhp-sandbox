@@ -12,8 +12,8 @@ gers_id: df8e4a35-8717-482b-ba15-910a553b56a8
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4231252
-lat: 45.3449094
+lon: -122.42306344615385
+lat: 45.344932223076924
 eave_height_m: 6.6
 total_height_m: 10.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 18025 S. Harding Rd., Oregon City, Clackamas County, Oregon.
 
-Status **finished**. GERS `df8e4a35-8717-482b-ba15-910a553b56a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `df8e4a35-8717-482b-ba15-910a553b56a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000140.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

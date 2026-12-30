@@ -12,8 +12,8 @@ gers_id: bce5ef12-c5c7-4421-9c6d-c2794e697314
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3461606
-lat: 43.2065206
+lon: -123.34619518571428
+lat: 43.20653024285714
 eave_height_m: 6.4
 total_height_m: 9.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/douglas/index.yaml
 
 848 SE Jackson St., Roseburg, Douglas County, Oregon.
 
-Status **finished**. GERS `bce5ef12-c5c7-4421-9c6d-c2794e697314`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bce5ef12-c5c7-4421-9c6d-c2794e697314`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001145.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

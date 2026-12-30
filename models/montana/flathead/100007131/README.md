@@ -44,7 +44,7 @@ index: models/montana/flathead/index.yaml
 
 15920 North Fork Rd., Polebridge, Flathead County, Montana.
 
-Status **finished**. GERS `b0ed7afa-fa8c-4f70-b2b7-f19bee9ace50`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b0ed7afa-fa8c-4f70-b2b7-f19bee9ace50`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007131.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 7271ba75-c529-4214-b61c-5411decc859b
 status: finished
 publishable: true
 held_reason: null
-lon: -121.519348
-lat: 45.708529
+lon: -121.51934911111113
+lat: 45.70852077777778
 eave_height_m: 4.8
 total_height_m: 7.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/hood_river/index.yaml
 
 811 Oak St., Hood River, Hood River County, Oregon.
 
-Status **finished**. GERS `7271ba75-c529-4214-b61c-5411decc859b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7271ba75-c529-4214-b61c-5411decc859b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000512.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

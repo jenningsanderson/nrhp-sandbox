@@ -12,8 +12,8 @@ gers_id: d5998155-6fe3-4b88-8679-697e8e430018
 status: finished
 publishable: true
 held_reason: null
-lon: -124.2275297
-lat: 43.3733563
+lon: -124.22755557272727
+lat: 43.37336000909091
 eave_height_m: 3.4
 total_height_m: 7.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/coos/index.yaml
 
 850 W Park Roadway (previously 910 W Park Roadway), Coos Bay, Coos County, Oregon.
 
-Status **finished**. GERS `d5998155-6fe3-4b88-8679-697e8e430018`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d5998155-6fe3-4b88-8679-697e8e430018`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100011838.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

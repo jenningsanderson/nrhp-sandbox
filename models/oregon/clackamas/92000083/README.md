@@ -12,8 +12,8 @@ gers_id: 241a1bcc-cf5d-4242-bdba-431b73620bc6
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6495006
-lat: 45.4091637
+lon: -122.6495025923077
+lat: 45.40914777692308
 eave_height_m: 5.6
 total_height_m: 8.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clackamas/index.yaml
 
 15725 SE. Dana Ave., Milwaukee, Clackamas County, Oregon.
 
-Status **finished**. GERS `241a1bcc-cf5d-4242-bdba-431b73620bc6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `241a1bcc-cf5d-4242-bdba-431b73620bc6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000083.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

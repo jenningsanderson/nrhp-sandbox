@@ -39,7 +39,7 @@ index: models/oregon/jackson/index.yaml
 
 340 N. Fir St., Medford, Jackson County, Oregon.
 
-Status **held** — held: Footprint 2189 m2 vs nomination 75x170 ft (~1185 m2); merged/oversize, needs rematch. GERS `0fe7bc89-da93-4eeb-8c00-8fd7390a74cf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 2189 m2 vs nomination 75x170 ft (~1185 m2); merged/oversize, needs rematch. GERS `0fe7bc89-da93-4eeb-8c00-8fd7390a74cf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07000923.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

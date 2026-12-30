@@ -12,8 +12,8 @@ gers_id: 080de060-a8c7-4f6b-a1a1-6473a844b6f7
 status: finished
 publishable: true
 held_reason: null
-lon: -118.3976531
-lat: 45.9421474
+lon: -118.3976253
+lat: 45.94215328
 eave_height_m: 4.4
 total_height_m: 5.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/umatilla/index.yaml
 
 601 N. Main Street, Milton-Freewater, Umatilla County, Oregon.
 
-Status **finished**. GERS `080de060-a8c7-4f6b-a1a1-6473a844b6f7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `080de060-a8c7-4f6b-a1a1-6473a844b6f7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100010807.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

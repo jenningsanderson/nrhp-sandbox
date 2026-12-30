@@ -12,8 +12,8 @@ gers_id: d0919f44-db8d-4323-be6b-aac80cfa300c
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0894359
-lat: 44.0420676
+lon: -123.0893776
+lat: 44.04203835714286
 eave_height_m: 5.6
 total_height_m: 8.8
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/lane/index.yaml
 
 1605 Pearl St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `d0919f44-db8d-4323-be6b-aac80cfa300c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d0919f44-db8d-4323-be6b-aac80cfa300c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001262.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

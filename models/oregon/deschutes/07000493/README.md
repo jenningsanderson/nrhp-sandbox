@@ -12,8 +12,8 @@ gers_id: 5b06d261-b94f-47e4-be25-a915f7bb4d97
 status: finished
 publishable: true
 held_reason: null
-lon: -121.3150008
-lat: 44.0593913
+lon: -121.31502498181818
+lat: 44.059402354545455
 eave_height_m: 3.8
 total_height_m: 6.3
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/deschutes/index.yaml
 
 875 NW Brooks St., Bend, Deschutes County, Oregon.
 
-Status **finished**. GERS `5b06d261-b94f-47e4-be25-a915f7bb4d97`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5b06d261-b94f-47e4-be25-a915f7bb4d97`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07000493.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

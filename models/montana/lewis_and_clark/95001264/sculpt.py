@@ -11,7 +11,7 @@ and candidate.gltf in this directory. It does NOT touch
 models-by-gers/ or index.yaml. No generic generator, no photo textures.
 Plan coords x=east, y=north (m); glTF [x, height, -y]. Local frame:
 u at -20.3 deg from east, v = u rotated +90 deg. Sculpt origin =
-footprint ring vertex-mean = anchor (-112.0652587, 46.6056141) (models/model-anchors.json),
+footprint ring vertex-mean = anchor (-112.0652587, 46.6056141) (models/montana/lewis_and_clark/footprints.json),
 never the NRHP locator point.
 """
 import json, math, struct, sys

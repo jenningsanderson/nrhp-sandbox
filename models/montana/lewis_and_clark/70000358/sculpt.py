@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="70000358"; NAME="Kluge House"; GERS="95eeca2a-095b-43b9-9284-6133eba8870c"
-ANCHOR_LON=-112.0479728; ANCHOR_LAT=46.5810528  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.0479728; ANCHOR_LAT=46.5810528  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=33.9  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.52, 0.3, 0.24, 1]; ROOF=[0.3, 0.24, 0.18, 1]; ACCENT=[0.14, 0.1, 0.08, 1]; TEXTURE="brick"
 EAVE=5.3; TOTAL=8.3

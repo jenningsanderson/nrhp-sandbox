@@ -12,8 +12,8 @@ gers_id: 2a227080-84b0-4d37-b983-25f117e184d1
 status: finished
 publishable: true
 held_reason: null
-lon: -123.1541221
-lat: 44.1037762
+lon: -123.15409584666666
+lat: 44.10378912
 eave_height_m: 6.6
 total_height_m: 11.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 1151 Irving Rd., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `2a227080-84b0-4d37-b983-25f117e184d1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2a227080-84b0-4d37-b983-25f117e184d1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001047.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

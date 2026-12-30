@@ -12,8 +12,8 @@ gers_id: 3c0a345a-a163-40a8-99ca-87ae2448c141
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0484582
-lat: 43.7969965
+lon: -123.04845882857144
+lat: 43.79700412857143
 eave_height_m: 3.6
 total_height_m: 6.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 1807 E. Main St., Cottage Grove, Lane County, Oregon.
 
-Status **finished**. GERS `3c0a345a-a163-40a8-99ca-87ae2448c141`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3c0a345a-a163-40a8-99ca-87ae2448c141`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001569.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

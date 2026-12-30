@@ -12,8 +12,8 @@ gers_id: 04d3e1fa-f601-4234-8faf-03ea37960281
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6953611
-lat: 45.5243588
+lon: -122.69538042941178
+lat: 45.52437489411765
 eave_height_m: 21.0
 total_height_m: 22.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 2141 NW Davis St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `04d3e1fa-f601-4234-8faf-03ea37960281`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `04d3e1fa-f601-4234-8faf-03ea37960281`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003374.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -44,7 +44,7 @@ index: models/oregon/clackamas/index.yaml
 
 W of Molalla off OR 211, Molalla, Clackamas County, Oregon.
 
-Status **held** — held: Latest Overture 2026-12-16.0 ML footprint 1585c43b 8.4x11.8m/98.5m2 long axis N-S contradicts nomination 20x24ft church S long elevation + vestibule east (~60m2); identity plausible (Rock Creek Church place inside) but footprint-fit 1.5/5, held pending footprint redraw/rematch.. GERS `1585c43b-9728-472d-aad2-525eed043001`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture 2026-12-16.0 ML footprint 1585c43b 8.4x11.8m/98.5m2 long axis N-S contradicts nomination 20x24ft church S long elevation + vestibule east (~60m2); identity plausible (Rock Creek Church place inside) but footprint-fit 1.5/5, held pending footprint redraw/rematch.. GERS `1585c43b-9728-472d-aad2-525eed043001`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/75001580.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

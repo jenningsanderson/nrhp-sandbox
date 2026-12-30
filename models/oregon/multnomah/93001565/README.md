@@ -12,8 +12,8 @@ gers_id: 14985cab-af80-4566-b790-43cb78d72c63
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7250232
-lat: 45.5048164
+lon: -122.72505630370371
+lat: 45.504827129629625
 eave_height_m: 5.4
 total_height_m: 9.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 4700 SW. Humphrey Blvd., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `14985cab-af80-4566-b790-43cb78d72c63`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `14985cab-af80-4566-b790-43cb78d72c63`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001565.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

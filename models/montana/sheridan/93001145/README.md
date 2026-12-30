@@ -12,8 +12,8 @@ gers_id: 7cac015b-0bba-433f-9015-497d60c61476
 status: finished
 publishable: true
 held_reason: null
-lon: -104.38878655999997
-lat: 48.881579669000075
+lon: -104.38865660000002
+lat: 48.8816604
 eave_height_m: null
 total_height_m: null
 materials:
@@ -40,7 +40,7 @@ index: models/montana/sheridan/index.yaml
 
 Jct. of Ueland St. and unnamed Co. Rd., Dooley, Sheridan County, Montana.
 
-Status **finished**. GERS `7cac015b-0bba-433f-9015-497d60c61476`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7cac015b-0bba-433f-9015-497d60c61476`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001145.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

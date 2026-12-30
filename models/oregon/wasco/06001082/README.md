@@ -12,8 +12,8 @@ gers_id: 05758053-7d31-40c6-bb65-292d6d90f18b
 status: finished
 publishable: true
 held_reason: null
-lon: -121.0843679
-lat: 45.1684119
+lon: -121.08436306000002
+lat: 45.1684303
 eave_height_m: 3.1
 total_height_m: 4.9
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/wasco/index.yaml
 
 601 Deschutes Access Rd., Maupin, Wasco County, Oregon.
 
-Status **finished**. GERS `05758053-7d31-40c6-bb65-292d6d90f18b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `05758053-7d31-40c6-bb65-292d6d90f18b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06001082.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

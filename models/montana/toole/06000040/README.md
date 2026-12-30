@@ -12,8 +12,8 @@ gers_id: 58c0271b-3772-47ec-b390-1a041a3ebff8
 status: finished
 publishable: true
 held_reason: null
-lon: -111.8549144
-lat: 48.5045995
+lon: -111.85490460000001
+lat: 48.504585199999994
 eave_height_m: 3.34
 total_height_m: 7.7
 materials:
@@ -41,7 +41,7 @@ index: models/montana/toole/index.yaml
 
 100 Montana Ave., Shelby, Toole County, Montana.
 
-Status **finished**. GERS `58c0271b-3772-47ec-b390-1a041a3ebff8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `58c0271b-3772-47ec-b390-1a041a3ebff8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06000040.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

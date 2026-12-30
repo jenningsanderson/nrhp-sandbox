@@ -12,8 +12,8 @@ gers_id: bf02f8f7-f1c0-4c40-940c-4353dbe89c53
 status: finished
 publishable: true
 held_reason: null
-lon: -113.87717260999995
-lat: 48.62006949200003
+lon: -113.87643849999999
+lat: 48.61770014
 eave_height_m: 4.0
 total_height_m: 7.45
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 Lake McDonald Lodge Blvd., Lake McDonald, Glacier National Park, Flathead County, Montana.
 
-Status **finished**. GERS `bf02f8f7-f1c0-4c40-940c-4353dbe89c53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bf02f8f7-f1c0-4c40-940c-4353dbe89c53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001014.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

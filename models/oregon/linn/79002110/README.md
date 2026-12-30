@@ -12,8 +12,8 @@ gers_id: 95d53f37-da19-4110-bce6-6350c9333f92
 status: finished
 publishable: true
 held_reason: null
-lon: -123.1021839
-lat: 44.6358889
+lon: -123.10218496666668
+lat: 44.63592803333333
 eave_height_m: 5.0
 total_height_m: 9.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/linn/index.yaml
 
 238 E. 3rd St, Albany, Linn County, Oregon.
 
-Status **finished**. GERS `95d53f37-da19-4110-bce6-6350c9333f92`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `95d53f37-da19-4110-bce6-6350c9333f92`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002110.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 7c205005-c671-4fee-bb26-601b19ef3af2
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3450606
-lat: 43.2014514
+lon: -123.34501414285715
+lat: 43.2015268
 eave_height_m: 4.0
 total_height_m: 6.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/douglas/index.yaml
 
 1247 SE Kane St., Roseburg, Douglas County, Oregon.
 
-Status **finished**. GERS `7c205005-c671-4fee-bb26-601b19ef3af2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7c205005-c671-4fee-bb26-601b19ef3af2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100002632.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

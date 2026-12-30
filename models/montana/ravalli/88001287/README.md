@@ -12,8 +12,8 @@ gers_id: 7ea887c8-ee42-49cf-8ed2-fd8814a2930c
 status: finished
 publishable: true
 held_reason: null
-lon: -114.17205891199995
-lat: 46.254990356000064
+lon: -114.17191265555554
+lat: 46.255070422222225
 eave_height_m: 4.1
 total_height_m: 8.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/ravalli/index.yaml
 
 930 Adirondac, Hamilton, Ravalli County, Montana.
 
-Status **finished**. GERS `7ea887c8-ee42-49cf-8ed2-fd8814a2930c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7ea887c8-ee42-49cf-8ed2-fd8814a2930c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001287.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

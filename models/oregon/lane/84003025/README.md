@@ -12,8 +12,8 @@ gers_id: afa6b52b-835c-46eb-8863-58a27e8d3cc2
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0650134
-lat: 44.1368688
+lon: -123.06501436363637
+lat: 44.136890345454546
 eave_height_m: 6.4
 total_height_m: 9.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/lane/index.yaml
 
 231 E. Pearl St., Coburg, Lane County, Oregon.
 
-Status **finished**. GERS `afa6b52b-835c-46eb-8863-58a27e8d3cc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `afa6b52b-835c-46eb-8863-58a27e8d3cc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003025.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

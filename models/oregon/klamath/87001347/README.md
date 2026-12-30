@@ -12,8 +12,8 @@ gers_id: 49ec490e-630a-4ff4-81f8-d879b52b1dc2
 status: finished
 publishable: true
 held_reason: null
-lon: -122.137481
-lat: 42.9002234
+lon: -122.13748776923077
+lat: 42.90022265384615
 eave_height_m: 2.9
 total_height_m: 7.45
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/klamath/index.yaml
 
 Munson Valley, Crater Lake National Park, Klamath County, Oregon.
 
-Status **finished**. GERS `49ec490e-630a-4ff4-81f8-d879b52b1dc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `49ec490e-630a-4ff4-81f8-d879b52b1dc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001347.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

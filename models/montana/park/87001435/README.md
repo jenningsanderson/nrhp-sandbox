@@ -12,8 +12,8 @@ gers_id: 362e05b5-b5eb-4e28-998d-782ce305c792
 status: finished
 publishable: true
 held_reason: null
-lon: -110.0104288
-lat: 45.004528
+lon: -110.01038642857144
+lat: 45.004509142857145
 eave_height_m: 4.12
 total_height_m: 6.16
 materials:
@@ -41,7 +41,7 @@ index: models/montana/park/index.yaml
 
 US 212, Yellowstone National Park, Park County, Montana.
 
-Status **finished**. GERS `362e05b5-b5eb-4e28-998d-782ce305c792`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `362e05b5-b5eb-4e28-998d-782ce305c792`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001435.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

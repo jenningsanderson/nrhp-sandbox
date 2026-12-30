@@ -12,8 +12,8 @@ gers_id: 40918ee7-1529-48aa-8bbe-25c1c409b3d1
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0164951
-lat: 44.0472728
+lon: -123.01653936
+lat: 44.04725476
 eave_height_m: 4.4
 total_height_m: 5.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 702 N. A St., Springfield, Lane County, Oregon.
 
-Status **finished**. GERS `40918ee7-1529-48aa-8bbe-25c1c409b3d1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `40918ee7-1529-48aa-8bbe-25c1c409b3d1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/11000328.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

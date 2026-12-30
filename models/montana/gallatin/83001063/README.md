@@ -12,8 +12,8 @@ gers_id: 456c7b5a-4c07-460f-8112-227f54caeade
 status: finished
 publishable: true
 held_reason: null
-lon: -110.97881700085014
-lat: 45.70571096491636
+lon: -110.97879558
+lat: 45.70571872000001
 eave_height_m: 5.5
 total_height_m: 8.35
 materials:
@@ -42,7 +42,7 @@ index: models/montana/gallatin/index.yaml
 
 4050 Bridger Canyon Rd., Bozeman, Gallatin County, Montana.
 
-Status **finished**. GERS `456c7b5a-4c07-460f-8112-227f54caeade`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `456c7b5a-4c07-460f-8112-227f54caeade`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83001063.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

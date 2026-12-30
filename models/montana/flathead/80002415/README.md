@@ -12,8 +12,8 @@ gers_id: e0ee7971-4b1d-4447-85dc-b9da76bcd3b4
 status: finished
 publishable: true
 held_reason: null
-lon: -114.303461
-lat: 48.197687
+lon: -114.30347925999999
+lat: 48.19770082
 eave_height_m: 6.83
 total_height_m: 12.7
 materials:
@@ -45,7 +45,7 @@ index: models/montana/flathead/index.yaml
 
 244 Woodland Ave., Kalispell, Flathead County, Montana.
 
-Status **finished**. GERS `e0ee7971-4b1d-4447-85dc-b9da76bcd3b4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e0ee7971-4b1d-4447-85dc-b9da76bcd3b4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002415.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

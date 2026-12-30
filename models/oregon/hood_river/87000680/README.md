@@ -12,8 +12,8 @@ gers_id: 99e8e6b9-c283-4dda-8023-f5c2933301f2
 status: finished
 publishable: true
 held_reason: null
-lon: -121.5668494
-lat: 45.5392359
+lon: -121.56695236153845
+lat: 45.53908703076923
 eave_height_m: 4.6
 total_height_m: 11.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/hood_river/index.yaml
 
 OR 35, Mt. Hood, Hood River County, Oregon.
 
-Status **finished**. GERS `99e8e6b9-c283-4dda-8023-f5c2933301f2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `99e8e6b9-c283-4dda-8023-f5c2933301f2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000680.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

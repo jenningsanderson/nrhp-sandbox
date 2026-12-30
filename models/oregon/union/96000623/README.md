@@ -12,8 +12,8 @@ gers_id: db4e0acd-d414-48da-970c-c54b34443dc0
 status: finished
 publishable: true
 held_reason: null
-lon: -118.093014
-lat: 45.3266632
+lon: -118.0928525
+lat: 45.32669318571429
 eave_height_m: 25.0
 total_height_m: 26.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/union/index.yaml
 
 105 Fir St., La Grande, Union County, Oregon.
 
-Status **finished**. GERS `db4e0acd-d414-48da-970c-c54b34443dc0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `db4e0acd-d414-48da-970c-c54b34443dc0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000623.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

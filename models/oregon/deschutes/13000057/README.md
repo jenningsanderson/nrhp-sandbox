@@ -12,8 +12,8 @@ gers_id: 110c467c-a120-4781-9b72-c5e0891eb155
 status: finished
 publishable: true
 held_reason: null
-lon: -121.5358946
-lat: 43.7183395
+lon: -121.53592631428572
+lat: 43.718339300000004
 eave_height_m: 3.0
 total_height_m: 4.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/deschutes/index.yaml
 
 15600 Deedon Rd., La Pine, Deschutes County, Oregon.
 
-Status **finished**. GERS `110c467c-a120-4781-9b72-c5e0891eb155`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `110c467c-a120-4781-9b72-c5e0891eb155`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000057.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

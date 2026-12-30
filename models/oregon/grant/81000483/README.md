@@ -12,8 +12,8 @@ gers_id: 42d9da67-6203-48fc-9d53-6fb9cf17d131
 status: finished
 publishable: true
 held_reason: null
-lon: -118.7061853
-lat: 44.4579679
+lon: -118.70619191111112
+lat: 44.45799396666666
 eave_height_m: 6.2
 total_height_m: 9.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/grant/index.yaml
 
 Main and Bridge Sts., Prairie City, Grant County, Oregon.
 
-Status **finished**. GERS `42d9da67-6203-48fc-9d53-6fb9cf17d131`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `42d9da67-6203-48fc-9d53-6fb9cf17d131`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000483.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

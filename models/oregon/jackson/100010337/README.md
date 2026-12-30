@@ -12,8 +12,8 @@ gers_id: 263bf987-f1b3-4319-8c00-e987f2ef167a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7863609
-lat: 42.24443
+lon: -122.78633764000001
+lat: 42.24445136
 eave_height_m: 4.8
 total_height_m: 6.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 111 Talent Avenue, Talent, Jackson County, Oregon.
 
-Status **finished**. GERS `263bf987-f1b3-4319-8c00-e987f2ef167a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `263bf987-f1b3-4319-8c00-e987f2ef167a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100010337.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

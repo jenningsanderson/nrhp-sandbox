@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="00000873"; NAME="Wick--Seiler House"; GERS="9ea0efbd-3ad6-4412-86c1-479ae23f4e7f"
-ANCHOR_LON=-112.028143; ANCHOR_LAT=46.5892668  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.028143; ANCHOR_LAT=46.5892668  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=0  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.45, 0.52, 0.46, 1]; ROOF=[0.28, 0.25, 0.22, 1]; ACCENT=[0.13, 0.25, 0.18, 1]; TEXTURE="stucco"
 EAVE=7.0; TOTAL=8.6
@@ -37,7 +37,7 @@ brick balustrades approximated with roof material (writer limit).
 ## Anchor / footprint — MISMATCH, unverified
 Index GERS 9ea0efbd-3ad6-4412-86c1-479ae23f4e7f is a 9.18x8.62 m garage rectangle at
 516 N. Raleigh, 22 m south of the house; anchor (-112.028143, 46.5892668) is marked
-verified=False in model-anchors.json. House footprint GERS 1adbf887-387f-498d-a7df-
+verified=False in footprints.json. House footprint GERS 1adbf887-387f-498d-a7df-
 2631feae4226 (OSM w833401334) is not in the anchor registry / local cache, so this
 candidate is rooted on the index anchor with inferred square-plan dimensions
 (main 10x10 m). Coordinator must rematch and re-anchor before publishing. Heights:

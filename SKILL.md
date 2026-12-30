@@ -169,9 +169,11 @@ touches one, clean it up to the rules above.
 
 ## Anchors
 
-Sculpt origin is the footprint ring vertex-mean, recorded at sculpt time.
-Placement uses that origin, **never** the NRHP locator point. Unverified
-anchors (complex/merged/reassigned) stay flagged.
+Sculpt origin is the footprint ring vertex-mean, recorded at sculpt time as
+the building's `lon`/`lat` in `index.yaml` (under `web`), **never** the NRHP
+locator point: the build places the model exactly there. Unverified anchors
+(complex/merged/reassigned) stay flagged. The county's `footprints.json` keeps
+footprints models were sculpted from, since Overture removes old releases.
 
 ## Packages and parquet (generated, not git)
 

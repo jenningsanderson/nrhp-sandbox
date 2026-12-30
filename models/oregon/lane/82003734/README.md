@@ -12,8 +12,8 @@ gers_id: 637b8976-752b-4ceb-b407-263cbece3058
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0903149
-lat: 44.0496581
+lon: -123.0902866
+lat: 44.049562522222224
 eave_height_m: 6.8
 total_height_m: 7.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/lane/index.yaml
 
 160 E. Broadway, Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `637b8976-752b-4ceb-b407-263cbece3058`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `637b8976-752b-4ceb-b407-263cbece3058`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003734.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

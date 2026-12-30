@@ -12,8 +12,8 @@ gers_id: 4c1a625f-2424-41f1-aca9-0279873ed62e
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3220801
-lat: 48.197539
+lon: -114.32207175135136
+lat: 48.197549175675675
 eave_height_m: 16.0
 total_height_m: 27.9
 materials:
@@ -45,7 +45,7 @@ index: models/montana/flathead/index.yaml
 
 506 W. Center St., Kalispell, Flathead County, Montana.
 
-Status **finished**. GERS `4c1a625f-2424-41f1-aca9-0279873ed62e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4c1a625f-2424-41f1-aca9-0279873ed62e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000896.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 5db72624-a8db-4146-807c-b345fe3437e8
 status: finished
 publishable: true
 held_reason: null
-lon: -114.2889909
-lat: 45.8377973
+lon: -114.28898224
+lat: 45.83780388
 eave_height_m: 3.32
 total_height_m: 7.5
 materials:
@@ -40,7 +40,7 @@ index: models/montana/ravalli/index.yaml
 
 2 mi. NW of West Fork Ranger Station, Boulder Point, Bitterroot National Forest., Darby, Ravalli County, Montana.
 
-Status **finished**. GERS `5db72624-a8db-4146-807c-b345fe3437e8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5db72624-a8db-4146-807c-b345fe3437e8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100002044.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

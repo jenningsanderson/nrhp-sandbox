@@ -12,8 +12,8 @@ gers_id: a46df713-1d5e-4d3d-883f-d6f88829dab4
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9929859
-lat: 46.8693404
+lon: -113.99297963333333
+lat: 46.86935081666667
 eave_height_m: 8.42
 total_height_m: 9.41
 materials:
@@ -41,7 +41,7 @@ index: models/montana/missoula/index.yaml
 
 221, 229 and 231 E. Front St., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `a46df713-1d5e-4d3d-883f-d6f88829dab4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a46df713-1d5e-4d3d-883f-d6f88829dab4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/04000266.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

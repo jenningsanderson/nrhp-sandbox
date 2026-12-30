@@ -12,8 +12,8 @@ gers_id: cb088c48-49ba-490e-9dac-ead683aeb762
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9813703
-lat: 44.3924098
+lon: -122.98139667999999
+lat: 44.3924165
 eave_height_m: 3.8
 total_height_m: 7.6
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/linn/index.yaml
 
 320 Kirk Ave., Brownsville, Linn County, Oregon.
 
-Status **finished**. GERS `cb088c48-49ba-490e-9dac-ead683aeb762`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `cb088c48-49ba-490e-9dac-ead683aeb762`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01001066.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

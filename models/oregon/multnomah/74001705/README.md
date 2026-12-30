@@ -12,8 +12,8 @@ gers_id: 784242e2-2d87-4ad6-8359-e86cb176c35b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.2443784
-lat: 45.5395671
+lon: -122.24437461111113
+lat: 45.53957431111111
 eave_height_m: 10.6
 total_height_m: 16.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 Columbia River Scenic Hwy., Crown Point, Multnomah County, Oregon.
 
-Status **finished**. GERS `784242e2-2d87-4ad6-8359-e86cb176c35b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `784242e2-2d87-4ad6-8359-e86cb176c35b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001705.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 54a67c78-7bd5-4ee6-a7f2-706035d42d13
 status: finished
 publishable: true
 held_reason: null
-lon: -124.4144952
-lat: 43.118907
+lon: -124.41447141666667
+lat: 43.11886810000001
 eave_height_m: 8.6
 total_height_m: 9.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/coos/index.yaml
 
 112 2nd St., SE., Bandon, Coos County, Oregon.
 
-Status **finished**. GERS `54a67c78-7bd5-4ee6-a7f2-706035d42d13`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `54a67c78-7bd5-4ee6-a7f2-706035d42d13`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000373.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

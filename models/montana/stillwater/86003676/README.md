@@ -12,8 +12,8 @@ gers_id: 808eac3c-32a9-4705-8325-65494803105c
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2598589
-lat: 45.6397933
+lon: -109.2598551
+lat: 45.63981304285714
 eave_height_m: 5.72
 total_height_m: 8.98
 materials:
@@ -42,7 +42,7 @@ index: models/montana/stillwater/index.yaml
 
 4 W. First Avenue N, Columbus, Stillwater County, Montana.
 
-Status **finished**. GERS `808eac3c-32a9-4705-8325-65494803105c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `808eac3c-32a9-4705-8325-65494803105c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003676.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

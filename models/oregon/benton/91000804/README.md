@@ -12,8 +12,8 @@ gers_id: 3f814b43-1afb-4fa8-bd59-7b9730c7d00e
 status: finished
 publishable: true
 held_reason: null
-lon: -123.2404059
-lat: 44.6316126
+lon: -123.24038854
+lat: 44.63162852000001
 eave_height_m: 6.2
 total_height_m: 8.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/benton/index.yaml
 
 6000 NE. Elliott Cir., Corvallis, Benton County, Oregon.
 
-Status **finished**. GERS `3f814b43-1afb-4fa8-bd59-7b9730c7d00e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3f814b43-1afb-4fa8-bd59-7b9730c7d00e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000804.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

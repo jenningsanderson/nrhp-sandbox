@@ -12,8 +12,8 @@ gers_id: db74e230-9ae0-4dd4-9edb-57ebf7044112
 status: finished
 publishable: true
 held_reason: null
-lon: -122.906802
-lat: 44.5368315
+lon: -122.90678319999999
+lat: 44.5368222
 eave_height_m: 6.4
 total_height_m: 9.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/linn/index.yaml
 
 959 Main St., Lebanon, Linn County, Oregon.
 
-Status **finished**. GERS `db74e230-9ae0-4dd4-9edb-57ebf7044112`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `db74e230-9ae0-4dd4-9edb-57ebf7044112`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90001588.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

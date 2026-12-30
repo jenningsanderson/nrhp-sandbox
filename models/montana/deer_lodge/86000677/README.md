@@ -12,8 +12,8 @@ gers_id: dec4f9cc-1949-40e2-926a-000f5904da84
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9536224
-lat: 46.1286657
+lon: -112.95362976666667
+lat: 46.12866496666666
 eave_height_m: 5.74
 total_height_m: 11.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/deer_lodge/index.yaml
 
 218 Main St., Anaconda, Deer Lodge County, Montana.
 
-Status **finished**. GERS `dec4f9cc-1949-40e2-926a-000f5904da84`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `dec4f9cc-1949-40e2-926a-000f5904da84`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000677.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

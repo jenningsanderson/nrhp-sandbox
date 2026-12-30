@@ -12,8 +12,8 @@ gers_id: f95e6994-d980-4163-b568-f8db4d3bb687
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7947038
-lat: 44.7981411
+lon: -122.79469251176472
+lat: 44.798150135294115
 eave_height_m: 6.6
 total_height_m: 9.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 425 N. First Ave., Stayton, Marion County, Oregon.
 
-Status **finished**. GERS `f95e6994-d980-4163-b568-f8db4d3bb687`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f95e6994-d980-4163-b568-f8db4d3bb687`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000949.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

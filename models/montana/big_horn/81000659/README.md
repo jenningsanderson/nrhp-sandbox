@@ -12,8 +12,8 @@ gers_id: c913ae55-41b3-4f6d-8ce9-6931e79cf087
 status: finished
 publishable: true
 held_reason: null
-lon: -106.76548392371424
-lat: 45.13433990642863
+lon: -106.76716409999999
+lat: 45.13332722
 eave_height_m: 5.4
 total_height_m: 7.9
 materials:
@@ -42,7 +42,7 @@ index: models/montana/big_horn/index.yaml
 
 NE of Decker, Decker, Big Horn County, Montana.
 
-Status **finished**. GERS `c913ae55-41b3-4f6d-8ce9-6931e79cf087`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c913ae55-41b3-4f6d-8ce9-6931e79cf087`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000659.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

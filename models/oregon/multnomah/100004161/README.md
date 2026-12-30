@@ -12,8 +12,8 @@ gers_id: 7e0d0298-ae11-4dc1-9bec-4be1455ff8af
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4428565
-lat: 45.5008829
+lon: -122.44288981290322
+lat: 45.500881032258064
 eave_height_m: 2.75
 total_height_m: 4.15
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 477 NW. Overlook Ave., Gresham, Multnomah County, Oregon.
 
-Status **finished**. GERS `7e0d0298-ae11-4dc1-9bec-4be1455ff8af`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7e0d0298-ae11-4dc1-9bec-4be1455ff8af`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100004161.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

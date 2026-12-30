@@ -12,8 +12,8 @@ gers_id: 60ac54c1-4f07-43fa-90b6-671cb2b1a07f
 status: finished
 publishable: true
 held_reason: null
-lon: -123.297388
-lat: 44.3151311
+lon: -123.29740057142858
+lat: 44.31514595714286
 eave_height_m: 7.5
 total_height_m: 9
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/benton/index.yaml
 
 190 S. Fifth St., Monroe, Benton County, Oregon.
 
-Status **finished**. GERS `60ac54c1-4f07-43fa-90b6-671cb2b1a07f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `60ac54c1-4f07-43fa-90b6-671cb2b1a07f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000065.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

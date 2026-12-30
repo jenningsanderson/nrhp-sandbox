@@ -12,8 +12,8 @@ gers_id: 99bc5eac-f68f-4d0f-80bf-436a02588c8d
 status: finished
 publishable: true
 held_reason: null
-lon: -124.079421
-lat: 44.6767345
+lon: -124.07942003529412
+lat: 44.67673262941177
 eave_height_m: 4.0
 total_height_m: 29.5
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/lincoln/index.yaml
 
 Yaquina Head, about 4 mi. N of Yaquina R. entrance, Newport, Lincoln County, Oregon.
 
-Status **finished**. GERS `99bc5eac-f68f-4d0f-80bf-436a02588c8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `99bc5eac-f68f-4d0f-80bf-436a02588c8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/73002340.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

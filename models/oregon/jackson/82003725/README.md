@@ -12,8 +12,8 @@ gers_id: 1339f4e2-b9db-435c-9b80-58eff18eb588
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9302791
-lat: 42.3608414
+lon: -122.93032291818182
+lat: 42.36085667272727
 eave_height_m: 6.6
 total_height_m: 8.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/jackson/index.yaml
 
 3075 Hanley Rd., Central Point, Jackson County, Oregon.
 
-Status **finished**. GERS `1339f4e2-b9db-435c-9b80-58eff18eb588`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1339f4e2-b9db-435c-9b80-58eff18eb588`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003725.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

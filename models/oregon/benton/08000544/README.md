@@ -12,8 +12,8 @@ gers_id: c925e3c6-876b-4ead-9e5e-fa7cd06da3eb
 status: finished
 publishable: true
 held_reason: null
-lon: -123.2328346
-lat: 44.6559438
+lon: -123.23283052
+lat: 44.65596798
 eave_height_m: 5.4
 total_height_m: 8.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/benton/index.yaml
 
 8592-8399 NW Peavy Arboretum, Corvallis, Benton County, Oregon.
 
-Status **finished**. GERS `c925e3c6-876b-4ead-9e5e-fa7cd06da3eb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c925e3c6-876b-4ead-9e5e-fa7cd06da3eb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000544.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

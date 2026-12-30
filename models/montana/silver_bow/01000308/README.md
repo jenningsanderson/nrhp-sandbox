@@ -12,8 +12,8 @@ gers_id: 3b83f317-b691-433e-996b-201cbf5e5225
 status: finished
 publishable: true
 held_reason: null
-lon: -112.5383743
-lat: 45.9898397
+lon: -112.53841577777777
+lat: 45.98984965555556
 eave_height_m: 5.0
 total_height_m: 10.34
 materials:
@@ -39,7 +39,7 @@ index: models/montana/silver_bow/index.yaml
 
 2339 Placer St., Butte, Silver Bow County, Montana.
 
-Status **finished**. GERS `3b83f317-b691-433e-996b-201cbf5e5225`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3b83f317-b691-433e-996b-201cbf5e5225`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01000308.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: d80a003d-1ecb-4e75-97b3-3d19fb6936fd
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9512117
-lat: 44.0263692
+lon: -122.95120127999999
+lat: 44.026379739999996
 eave_height_m: 4.8
 total_height_m: 8.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 1656 Clearwater Ln., Springfield, Lane County, Oregon.
 
-Status **finished**. GERS `d80a003d-1ecb-4e75-97b3-3d19fb6936fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d80a003d-1ecb-4e75-97b3-3d19fb6936fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100001273.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

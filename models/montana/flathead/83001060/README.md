@@ -12,8 +12,8 @@ gers_id: 0a640338-fc73-4545-bf27-a7fc23068dfa
 status: finished
 publishable: true
 held_reason: null
-lon: -113.772412
-lat: 48.7708456
+lon: -113.77238952307692
+lat: 48.770866899999994
 eave_height_m: 5.92
 total_height_m: 10.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 Glacier National Park, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `0a640338-fc73-4545-bf27-a7fc23068dfa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0a640338-fc73-4545-bf27-a7fc23068dfa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83001060.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: e0a5521c-d3fe-4a8e-a72b-77213ce6666b
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8427921
-lat: 46.4121925
+lon: -105.84277212222223
+lat: 46.41216022222222
 eave_height_m: 7.33
 total_height_m: 12.0
 materials:
@@ -42,7 +42,7 @@ index: models/montana/custer/index.yaml
 
 1411 Leighton Blvd., Miles City, Custer County, Montana.
 
-Status **finished**. GERS `e0a5521c-d3fe-4a8e-a72b-77213ce6666b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e0a5521c-d3fe-4a8e-a72b-77213ce6666b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000115.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

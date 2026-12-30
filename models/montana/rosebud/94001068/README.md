@@ -12,8 +12,8 @@ gers_id: f0d646cb-9ecc-4372-9b73-6857ae054259
 status: finished
 publishable: true
 held_reason: null
-lon: -107.372874
-lat: 46.576835
+lon: -107.37287128571428
+lat: 46.5768411
 eave_height_m: 3.6
 total_height_m: 11.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/rosebud/index.yaml
 
 Second Ave., Ingomar, Rosebud County, Montana.
 
-Status **finished**. GERS `f0d646cb-9ecc-4372-9b73-6857ae054259`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f0d646cb-9ecc-4372-9b73-6857ae054259`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94001068.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

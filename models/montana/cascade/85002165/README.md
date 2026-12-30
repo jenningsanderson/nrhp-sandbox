@@ -12,8 +12,8 @@ gers_id: a9310083-b1dd-40ac-89ad-c0fd6cdfbf92
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2977018
-lat: 47.5049446
+lon: -111.29766034
+lat: 47.50498554
 eave_height_m: 6.5
 total_height_m: 15.3
 materials:
@@ -42,7 +42,7 @@ index: models/montana/cascade/index.yaml
 
 520--526 Central Ave., Great Falls, Cascade County, Montana.
 
-Status **finished**. GERS `a9310083-b1dd-40ac-89ad-c0fd6cdfbf92`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a9310083-b1dd-40ac-89ad-c0fd6cdfbf92`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85002165.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

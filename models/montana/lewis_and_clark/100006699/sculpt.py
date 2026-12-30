@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/100006699.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Shaw's Best Factory: NPS text/photos placeholders; Historic Montana summary + nomination north alley photo + historic south/east view (index evidence): 1890 stone carriage house, rough coursed rubble, steep hip, north centered carriage door segmental-arch 5-pane transom no other north openings, side tall upper windows, east arched doorway, dormer+chimney historic.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, models/montana/lewis_and_clark/footprints.json footprint ring vertex-mean):
 lon -112.0462869, lat 46.59122522; GERS 3dbac2eb-a25f-4d3d-9518-2f5090855789;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/

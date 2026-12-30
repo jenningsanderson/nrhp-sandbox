@@ -12,8 +12,8 @@ gers_id: eee6f413-02d5-416e-85c4-163d35225910
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9809624
-lat: 46.8614808
+lon: -113.98098672
+lat: 46.86148896
 eave_height_m: 5.0
 total_height_m: 11.0
 materials:
@@ -41,7 +41,7 @@ index: models/montana/missoula/index.yaml
 
 University of Montana, Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `eee6f413-02d5-416e-85c4-163d35225910`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `eee6f413-02d5-416e-85c4-163d35225910`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85002515.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

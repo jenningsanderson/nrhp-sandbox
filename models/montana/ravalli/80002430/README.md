@@ -12,8 +12,8 @@ gers_id: 50974928-6cfd-46f8-9219-887d5f323802
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1132788
-lat: 46.3127696
+lon: -114.11325916666667
+lat: 46.31275967777778
 eave_height_m: 5.33
 total_height_m: 14.1
 materials:
@@ -41,7 +41,7 @@ index: models/montana/ravalli/index.yaml
 
 Off East Side Hwy., Corvallis, Ravalli County, Montana.
 
-Status **finished**. GERS `50974928-6cfd-46f8-9219-887d5f323802`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `50974928-6cfd-46f8-9219-887d5f323802`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002430.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

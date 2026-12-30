@@ -9,8 +9,8 @@ gers_id: 37076085-eeb6-4f11-8d90-5eb3a19aa74d
 status: held
 publishable: false
 held_reason: Rebuild judge held 2026-12-29; see sculpting/84000569/JUDGE.md
-lon: -112.0397957
-lat: 46.5921891
+lon: -112.03974592941177
+lat: 46.592187476470585
 eave_height_m: 8.2
 total_height_m: 12.1
 materials:
@@ -67,7 +67,7 @@ and viewed (contact sheets) where digitized. Text and Photos PDFs digitized; pho
 ## Anchor / footprint
 - GERS `37076085-eeb6-4f11-8d90-5eb3a19aa74d`, confidence medium, provisional True.
 - Sculpt origin (anchor): lon -112.03974592941177, lat 46.592187476470585
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (models/montana/lewis_and_clark/footprints.json, footprint ring vertex-mean,
   verified=True, source conflation/montana-review-queue.json).
 - Footprint bbox metres E/N of anchor: x[-23.12, 15.46],
   y[-8.12, 8.15]; ring embedded in `sculpt.py`.

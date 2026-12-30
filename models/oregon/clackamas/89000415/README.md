@@ -42,7 +42,7 @@ index: models/oregon/clackamas/index.yaml
 
 19000 S. Central Point Rd., Oregon City, Clackamas County, Oregon.
 
-Status **held** — held: Footprint 331m2 diamond bbox26x26m vs 30x36ft (100m2) house; merges additions/outbuildings, needs rematch. GERS `ce53131d-5e47-4bdc-b3ad-661903f9edc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 331m2 diamond bbox26x26m vs 30x36ft (100m2) house; merges additions/outbuildings, needs rematch. GERS `ce53131d-5e47-4bdc-b3ad-661903f9edc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000415.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

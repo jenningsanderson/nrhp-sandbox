@@ -12,8 +12,8 @@ gers_id: b6ee1793-2adf-4065-a6eb-3ef9f24d8826
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9706954
-lat: 45.4860585
+lon: -108.97069179999998
+lat: 45.4860738
 eave_height_m: 4.83
 total_height_m: 8.3
 materials:
@@ -44,7 +44,7 @@ index: models/montana/carbon/index.yaml
 
 Railroad Ave., Joliet, Carbon County, Montana.
 
-Status **finished**. GERS `b6ee1793-2adf-4065-a6eb-3ef9f24d8826`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b6ee1793-2adf-4065-a6eb-3ef9f24d8826`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000889.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

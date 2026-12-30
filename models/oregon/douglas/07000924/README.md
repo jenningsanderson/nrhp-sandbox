@@ -12,8 +12,8 @@ gers_id: ddbb93ae-ece6-4f87-b59f-63036da987bf
 status: finished
 publishable: true
 held_reason: null
-lon: -123.2240731
-lat: 43.4721277
+lon: -123.22405724000001
+lat: 43.47213256
 eave_height_m: 3.8
 total_height_m: 7.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/douglas/index.yaml
 
 17455 Elkhead Rd., Oakland, Douglas County, Oregon.
 
-Status **finished**. GERS `ddbb93ae-ece6-4f87-b59f-63036da987bf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ddbb93ae-ece6-4f87-b59f-63036da987bf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07000924.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

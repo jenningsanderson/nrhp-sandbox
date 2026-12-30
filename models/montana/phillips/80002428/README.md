@@ -12,8 +12,8 @@ gers_id: c03853a2-3122-4754-92be-0cb7ea97aa53
 status: finished
 publishable: true
 held_reason: null
-lon: -107.8767323
-lat: 48.3597424
+lon: -107.87675727999999
+lat: 48.359752959999994
 eave_height_m: 5.92
 total_height_m: 7.35
 materials:
@@ -39,7 +39,7 @@ index: models/montana/phillips/index.yaml
 
 S. 1st St., Malta, Phillips County, Montana.
 
-Status **finished**. GERS `c03853a2-3122-4754-92be-0cb7ea97aa53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c03853a2-3122-4754-92be-0cb7ea97aa53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002428.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

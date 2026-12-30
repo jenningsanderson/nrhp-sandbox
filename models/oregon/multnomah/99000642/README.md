@@ -12,8 +12,8 @@ gers_id: ff40bf61-e4b0-4f43-8df3-e30964a22554
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6643515
-lat: 45.5398162
+lon: -122.66433026
+lat: 45.53982974
 eave_height_m: 7.0
 total_height_m: 9.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2323, 2325, 2327, and 2329 NE Rodney, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `ff40bf61-e4b0-4f43-8df3-e30964a22554`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ff40bf61-e4b0-4f43-8df3-e30964a22554`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000642.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

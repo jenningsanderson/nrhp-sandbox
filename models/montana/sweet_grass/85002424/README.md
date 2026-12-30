@@ -12,8 +12,8 @@ gers_id: e44a81ae-e570-4475-aa8e-80bc5a445286
 status: finished
 publishable: true
 held_reason: null
-lon: -109.9543302
-lat: 45.8344218
+lon: -109.95431874
+lat: 45.83444872
 eave_height_m: 6.59
 total_height_m: 8.7
 materials:
@@ -41,7 +41,7 @@ index: models/montana/sweet_grass/index.yaml
 
 139 McLeod, Big Timber, Sweet Grass County, Montana.
 
-Status **finished**. GERS `e44a81ae-e570-4475-aa8e-80bc5a445286`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e44a81ae-e570-4475-aa8e-80bc5a445286`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85002424.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

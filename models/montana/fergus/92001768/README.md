@@ -12,8 +12,8 @@ gers_id: 5ee58eea-4821-473c-872f-adcfe426ef78
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4300655
-lat: 47.060408
+lon: -109.4300618
+lat: 47.0603936
 eave_height_m: 4.82
 total_height_m: 6.3
 materials:
@@ -43,7 +43,7 @@ index: models/montana/fergus/index.yaml
 
 809 W. Watson, Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `5ee58eea-4821-473c-872f-adcfe426ef78`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5ee58eea-4821-473c-872f-adcfe426ef78`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001768.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

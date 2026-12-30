@@ -42,7 +42,7 @@ index: models/montana/stillwater/index.yaml
 
 N. Woodward St., Absarokee, Stillwater County, Montana.
 
-Status **held** — held: Tier B sculpt: footprint 21m elongated L vs basically-square house+small kitchen; merged/oversize, held from manifest/map pending rematch.. GERS `cc71b80d-7e78-4b19-94f3-12eafefbe879`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Tier B sculpt: footprint 21m elongated L vs basically-square house+small kitchen; merged/oversize, held from manifest/map pending rematch.. GERS `cc71b80d-7e78-4b19-94f3-12eafefbe879`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84002506.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

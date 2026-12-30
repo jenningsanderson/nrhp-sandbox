@@ -12,8 +12,8 @@ gers_id: efd2078c-b697-4fbe-abf9-11550e23f31f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.18631
-lat: 48.3739345
+lon: -114.1862826
+lat: 48.3739226
 eave_height_m: 4.19
 total_height_m: 18.29
 materials:
@@ -44,7 +44,7 @@ index: models/montana/flathead/index.yaml
 
 505 W. 4th Ave., Columbia Falls, Flathead County, Montana.
 
-Status **finished**. GERS `efd2078c-b697-4fbe-abf9-11550e23f31f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `efd2078c-b697-4fbe-abf9-11550e23f31f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002414.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

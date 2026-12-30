@@ -40,7 +40,7 @@ index: models/montana/silver_bow/index.yaml
 
 3040 Continental Dr., Butte, Silver Bow County, Montana.
 
-Status **finished**. GERS `9e5c2815-4edf-43c4-a63b-afc4915f2d91`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9e5c2815-4edf-43c4-a63b-afc4915f2d91`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000366.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

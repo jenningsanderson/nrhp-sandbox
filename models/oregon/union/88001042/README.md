@@ -12,8 +12,8 @@ gers_id: 1d317a33-cdee-4391-ae74-2722c73406ec
 status: finished
 publishable: true
 held_reason: null
-lon: -118.094701
-lat: 45.3236098
+lon: -118.09468804444444
+lat: 45.323557488888895
 eave_height_m: 3.8
 total_height_m: 6.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/union/index.yaml
 
 1108 N Ave., La Grande, Union County, Oregon.
 
-Status **finished**. GERS `1d317a33-cdee-4391-ae74-2722c73406ec`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1d317a33-cdee-4391-ae74-2722c73406ec`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001042.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

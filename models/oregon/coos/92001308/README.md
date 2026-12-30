@@ -12,8 +12,8 @@ gers_id: 14266e9e-67b1-4b38-89c5-e21c625b7045
 status: finished
 publishable: true
 held_reason: null
-lon: -124.4183092
-lat: 43.1207781
+lon: -124.41833030000001
+lat: 43.12076896
 eave_height_m: 6.4
 total_height_m: 8.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 460 W. First Ave., Bandon, Coos County, Oregon.
 
-Status **finished**. GERS `14266e9e-67b1-4b38-89c5-e21c625b7045`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `14266e9e-67b1-4b38-89c5-e21c625b7045`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001308.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

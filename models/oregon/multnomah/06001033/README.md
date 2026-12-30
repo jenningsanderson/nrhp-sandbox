@@ -12,8 +12,8 @@ gers_id: dbacabf5-e757-4800-8cc6-fbc1d5d66c76
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6512434
-lat: 45.4648827
+lon: -122.6512552875
+lat: 45.4647826625
 eave_height_m: 7.7
 total_height_m: 10.3
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 1436 SE Spokane St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `dbacabf5-e757-4800-8cc6-fbc1d5d66c76`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `dbacabf5-e757-4800-8cc6-fbc1d5d66c76`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06001033.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

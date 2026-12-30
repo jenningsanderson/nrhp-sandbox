@@ -12,8 +12,8 @@ gers_id: 7b071e48-1bf1-46bd-a609-622b55c2b7f9
 status: finished
 publishable: true
 held_reason: null
-lon: -121.125743
-lat: 44.634866
+lon: -121.125721
+lat: 44.6348748
 eave_height_m: 3.4
 total_height_m: 5.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jefferson/index.yaml
 
 96 SE 9th St., Madras, Jefferson County, Oregon.
 
-Status **finished**. GERS `7b071e48-1bf1-46bd-a609-622b55c2b7f9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7b071e48-1bf1-46bd-a609-622b55c2b7f9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000620.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

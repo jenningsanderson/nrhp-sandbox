@@ -12,8 +12,8 @@ gers_id: 7b9a53f6-0049-4412-bb6b-9751b74d19f8
 status: finished
 publishable: true
 held_reason: null
-lon: -113.99679203099998
-lat: 48.532794512000066
+lon: -113.9969317
+lat: 48.53298578
 eave_height_m: 3.0
 total_height_m: 7.25
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 Off Going-to-the-Sun-Rd., Apgar, Flathead County, Montana.
 
-Status **finished**. GERS `7b9a53f6-0049-4412-bb6b-9751b74d19f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7b9a53f6-0049-4412-bb6b-9751b74d19f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84002465.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 582c5e63-bb49-474e-9805-b953652bbb0a
 status: finished
 publishable: true
 held_reason: null
-lon: -109.6870293
-lat: 48.5420446
+lon: -109.68703738181817
+lat: 48.54206795454545
 eave_height_m: 8.05
 total_height_m: 15.4
 materials:
@@ -40,7 +40,7 @@ index: models/montana/hill/index.yaml
 
 300 West 11th Street, Havre, Hill County, Montana.
 
-Status **finished**. GERS `582c5e63-bb49-474e-9805-b953652bbb0a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `582c5e63-bb49-474e-9805-b953652bbb0a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100010160.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

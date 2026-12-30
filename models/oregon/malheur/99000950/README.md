@@ -12,8 +12,8 @@ gers_id: 8f8756a5-8f81-486c-9bd8-4bd1ad015ced
 status: finished
 publishable: true
 held_reason: null
-lon: -116.9622271
-lat: 44.023685
+lon: -116.96218045384616
+lat: 44.023696723076924
 eave_height_m: 5.0
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/malheur/index.yaml
 
 300 Depot Lane, Ontario, Malheur County, Oregon.
 
-Status **finished**. GERS `8f8756a5-8f81-486c-9bd8-4bd1ad015ced`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8f8756a5-8f81-486c-9bd8-4bd1ad015ced`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000950.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

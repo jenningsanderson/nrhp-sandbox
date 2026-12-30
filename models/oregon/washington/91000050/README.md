@@ -12,8 +12,8 @@ gers_id: 4409205f-2a56-4882-b8f9-53b7b26467cd
 status: finished
 publishable: true
 held_reason: null
-lon: -122.980412
-lat: 45.5222914
+lon: -122.98042506923078
+lat: 45.52230028461538
 eave_height_m: 3.7
 total_height_m: 8.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/washington/index.yaml
 
 614 E. Main St., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `4409205f-2a56-4882-b8f9-53b7b26467cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4409205f-2a56-4882-b8f9-53b7b26467cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000050.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

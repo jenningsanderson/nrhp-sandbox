@@ -12,8 +12,8 @@ gers_id: 305fbbad-1139-4900-b229-0d17159dbd7b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.661308
-lat: 45.5406016
+lon: -122.66134795454545
+lat: 45.54054925454545
 eave_height_m: 5.2
 total_height_m: 5.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 2500 NE Martin Luther King Jr. Blvd., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `305fbbad-1139-4900-b229-0d17159dbd7b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `305fbbad-1139-4900-b229-0d17159dbd7b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000941.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

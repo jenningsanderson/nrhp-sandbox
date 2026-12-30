@@ -12,8 +12,8 @@ gers_id: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5329594
-lat: 48.0343469
+lon: -108.53295455384615
+lat: 48.034352261538466
 eave_height_m: 4.55
 total_height_m: 8.43
 materials:
@@ -44,7 +44,7 @@ index: models/montana/blaine/index.yaml
 
 Fort Belknap Indian Community, Lodgepole, Blaine County, Montana.
 
-Status **finished**. GERS `9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000148.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

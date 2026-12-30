@@ -12,8 +12,8 @@ gers_id: a9e91871-e853-4168-9e66-956ab98f9cdd
 status: finished
 publishable: true
 held_reason: null
-lon: -124.2122022
-lat: 43.3745901
+lon: -124.21218915000001
+lat: 43.37458556666667
 eave_height_m: 6.8
 total_height_m: 7.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 1049 N. Front St., Coos Bay, Coos County, Oregon.
 
-Status **finished**. GERS `a9e91871-e853-4168-9e66-956ab98f9cdd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a9e91871-e853-4168-9e66-956ab98f9cdd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/73001574.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

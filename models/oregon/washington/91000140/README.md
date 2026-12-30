@@ -12,8 +12,8 @@ gers_id: 507a96eb-9739-49ba-93df-109dcfc07696
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7468656
-lat: 45.4807934
+lon: -122.74686994545455
+lat: 45.48083978181818
 eave_height_m: 6.4
 total_height_m: 9.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 5430 SW. Ames Way, Portland, Washington County, Oregon.
 
-Status **finished**. GERS `507a96eb-9739-49ba-93df-109dcfc07696`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `507a96eb-9739-49ba-93df-109dcfc07696`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000140.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

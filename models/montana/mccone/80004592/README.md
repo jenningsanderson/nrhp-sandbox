@@ -12,8 +12,8 @@ gers_id: 0b4a0523-d035-438d-94fb-a34514cd604f
 status: finished
 publishable: true
 held_reason: null
-lon: -105.58652107899997
-lat: 47.416804298000045
+lon: -105.58646076
+lat: 47.417142840000004
 eave_height_m: 7.25
 total_height_m: 8.2
 materials:
@@ -43,7 +43,7 @@ index: models/montana/mccone/index.yaml
 
 101 Main St., Circle, McCone County, Montana.
 
-Status **finished**. GERS `0b4a0523-d035-438d-94fb-a34514cd604f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0b4a0523-d035-438d-94fb-a34514cd604f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80004592.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

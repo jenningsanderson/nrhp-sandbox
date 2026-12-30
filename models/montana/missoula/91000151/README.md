@@ -12,8 +12,8 @@ gers_id: 0c980dfa-5db6-4420-9259-3ba96cf5b9f4
 status: finished
 publishable: true
 held_reason: null
-lon: -114.09745104299998
-lat: 46.92956589700003
+lon: -114.0974142
+lat: 46.9294726
 eave_height_m: 3.95
 total_height_m: 7.8
 materials:
@@ -41,7 +41,7 @@ index: models/montana/missoula/index.yaml
 
 6105 Old Hwy. 10 W., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `0c980dfa-5db6-4420-9259-3ba96cf5b9f4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0c980dfa-5db6-4420-9259-3ba96cf5b9f4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000151.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

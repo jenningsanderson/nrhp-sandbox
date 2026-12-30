@@ -12,8 +12,8 @@ gers_id: a5b18019-ba3c-4033-a95e-7c92db9b740b
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0375092
-lat: 45.6779465
+lon: -111.03749040000001
+lat: 45.6779897
 eave_height_m: 10.36
 total_height_m: 11.96
 materials:
@@ -43,7 +43,7 @@ index: models/montana/gallatin/index.yaml
 
 6 W. Babcock, Bozeman, Gallatin County, Montana.
 
-Status **finished**. GERS `a5b18019-ba3c-4033-a95e-7c92db9b740b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a5b18019-ba3c-4033-a95e-7c92db9b740b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001819.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

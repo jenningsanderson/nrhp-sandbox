@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="12000285"; NAME="Unemployment Compensation Commission Building"; GERS="a13e1528-10d5-4d05-9ab1-c73e9154f919"
-ANCHOR_LON=-112.01721409285713; ANCHOR_LAT=46.58466535  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.01721409285713; ANCHOR_LAT=46.58466535  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=0  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.62, 0.6, 0.56, 1]; ROOF=[0.3, 0.3, 0.3, 1]; ACCENT=[0.16, 0.24, 0.3, 1]; TEXTURE="ashlar"
 EAVE=17.9; TOTAL=20.6

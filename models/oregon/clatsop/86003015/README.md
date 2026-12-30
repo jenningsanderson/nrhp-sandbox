@@ -12,8 +12,8 @@ gers_id: 423faf1a-97d4-4c75-9342-53f0f76a84e0
 status: finished
 publishable: true
 held_reason: null
-lon: -123.823115
-lat: 46.1885185
+lon: -123.82309794
+lat: 46.188552879999996
 eave_height_m: 6.4
 total_height_m: 7.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clatsop/index.yaml
 
 1769 Exchange St., Astoria, Clatsop County, Oregon.
 
-Status **finished**. GERS `423faf1a-97d4-4c75-9342-53f0f76a84e0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `423faf1a-97d4-4c75-9342-53f0f76a84e0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003015.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

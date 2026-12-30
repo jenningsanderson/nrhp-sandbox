@@ -43,7 +43,7 @@ index: models/oregon/umatilla/index.yaml
 
 306 SW 2nd Ave, Milton-Freewater, Umatilla County, Oregon.
 
-Status **held** — held: Footprint is 159m-long merged modern campus (1951-84 gym/classroom buildings) vs rectangular 1909-10 school; rooted model cannot represent historic school alone. GERS `56c4661d-2406-4f69-8706-4d45758950f7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint is 159m-long merged modern campus (1951-84 gym/classroom buildings) vs rectangular 1909-10 school; rooted model cannot represent historic school alone. GERS `56c4661d-2406-4f69-8706-4d45758950f7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/10000849.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

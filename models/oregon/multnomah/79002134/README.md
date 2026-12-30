@@ -12,8 +12,8 @@ gers_id: c2ce5500-fb09-4b1a-9955-db79221959f6
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6222626
-lat: 45.5024184
+lon: -122.62224559230769
+lat: 45.50240326153846
 eave_height_m: 9.0
 total_height_m: 12.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 3908 SE Taggart St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `c2ce5500-fb09-4b1a-9955-db79221959f6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c2ce5500-fb09-4b1a-9955-db79221959f6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002134.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

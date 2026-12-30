@@ -12,8 +12,8 @@ gers_id: c1b9c595-1dcb-43cb-9d2f-fb5d148186c9
 status: finished
 publishable: true
 held_reason: null
-lon: -111.551989
-lat: 45.8953618
+lon: -111.551768
+lat: 45.895344336363635
 eave_height_m: 7.39
 total_height_m: 10.59
 materials:
@@ -42,7 +42,7 @@ index: models/montana/gallatin/index.yaml
 
 5 Main St., Three Forks, Gallatin County, Montana.
 
-Status **finished**. GERS `c1b9c595-1dcb-43cb-9d2f-fb5d148186c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c1b9c595-1dcb-43cb-9d2f-fb5d148186c9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002418.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

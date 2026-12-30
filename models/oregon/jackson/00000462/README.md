@@ -12,8 +12,8 @@ gers_id: 677e2f85-3779-4c1d-a0c3-e2b406fb0b20
 status: finished
 publishable: true
 held_reason: null
-lon: -122.3578281
-lat: 42.3590329
+lon: -122.35782088
+lat: 42.359040660000005
 eave_height_m: 3.5
 total_height_m: 6.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 FS Rd. 3706 approx. 5 mi. N. of Dead Indian Memorial Rd., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `677e2f85-3779-4c1d-a0c3-e2b406fb0b20`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `677e2f85-3779-4c1d-a0c3-e2b406fb0b20`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000462.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

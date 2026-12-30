@@ -12,8 +12,8 @@ gers_id: 7036c83d-7bfa-4988-9bf5-0e9fdb854461
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6375315
-lat: 45.216693
+lon: -112.63758588
+lat: 45.2166985
 eave_height_m: 8.48
 total_height_m: 11.7
 materials:
@@ -42,7 +42,7 @@ index: models/montana/beaverhead/index.yaml
 
 45 E. Glendale St., Dillon, Beaverhead County, Montana.
 
-Status **finished**. GERS `7036c83d-7bfa-4988-9bf5-0e9fdb854461`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7036c83d-7bfa-4988-9bf5-0e9fdb854461`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100004711.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 68eba67a-988a-4dd2-8618-1f8bd32758f0
 status: finished
 publishable: true
 held_reason: null
-lon: -109.78319223499994
-lat: 45.78770207200006
+lon: -109.78304148571429
+lat: 45.78754382857143
 eave_height_m: 4.8
 total_height_m: 7.2
 materials:
@@ -39,7 +39,7 @@ index: models/montana/sweet_grass/index.yaml
 
 Roughly the jct. of Sweet Grass Cr. and Yellowstone R., Greycliff, Sweet Grass County, Montana.
 
-Status **finished**. GERS `68eba67a-988a-4dd2-8618-1f8bd32758f0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `68eba67a-988a-4dd2-8618-1f8bd32758f0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98001111.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

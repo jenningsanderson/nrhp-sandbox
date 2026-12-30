@@ -12,8 +12,8 @@ gers_id: ecc1b296-0e14-43bd-87f2-4ab618212902
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2499365
-lat: 45.1818085
+lon: -109.2499636
+lat: 45.1817998
 eave_height_m: 5.0
 total_height_m: 5.5
 materials:
@@ -45,7 +45,7 @@ index: models/montana/carbon/index.yaml
 
 501 Word Ave South, Red Lodge, Carbon County, Montana.
 
-Status **finished**. GERS `ecc1b296-0e14-43bd-87f2-4ab618212902`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ecc1b296-0e14-43bd-87f2-4ab618212902`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100010934.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

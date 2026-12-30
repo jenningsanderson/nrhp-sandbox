@@ -12,8 +12,8 @@ gers_id: a9ba494a-7b85-498a-aae6-19277b2b126a
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5613885
-lat: 45.6671689
+lon: -110.56142154285715
+lat: 45.667164185714284
 eave_height_m: 5.85
 total_height_m: 8.49
 materials:
@@ -42,7 +42,7 @@ index: models/montana/park/index.yaml
 
 325 E. Gallatin St., Livingston, Park County, Montana.
 
-Status **finished**. GERS `a9ba494a-7b85-498a-aae6-19277b2b126a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a9ba494a-7b85-498a-aae6-19277b2b126a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001410.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

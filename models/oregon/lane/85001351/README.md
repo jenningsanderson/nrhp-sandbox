@@ -12,8 +12,8 @@ gers_id: 8a79b5d4-c954-45db-b8ac-bb4a0707ad28
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0757949
-lat: 44.0451794
+lon: -123.075818415
+lat: 44.045166215
 eave_height_m: 9.2
 total_height_m: 10.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 E. 13th between University and Kincaid Sts., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `8a79b5d4-c954-45db-b8ac-bb4a0707ad28`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8a79b5d4-c954-45db-b8ac-bb4a0707ad28`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85001351.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

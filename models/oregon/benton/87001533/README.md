@@ -12,8 +12,8 @@ gers_id: a78c2058-2ddf-4cb7-8472-e8b2a7df9252
 status: finished
 publishable: true
 held_reason: null
-lon: -123.260128
-lat: 44.562817
+lon: -123.26020593333334
+lat: 44.56279898333333
 eave_height_m: 14.3
 total_height_m: 14.85
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/benton/index.yaml
 
 201--211 S.W. Second St., Corvallis, Benton County, Oregon.
 
-Status **finished**. GERS `a78c2058-2ddf-4cb7-8472-e8b2a7df9252`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a78c2058-2ddf-4cb7-8472-e8b2a7df9252`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001533.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

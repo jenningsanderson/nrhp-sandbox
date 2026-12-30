@@ -47,7 +47,7 @@ index: models/oregon/multnomah/index.yaml
 
 1304 E. Powell Blvd., Gresham, Multnomah County, Oregon.
 
-Status **held** — held: Latest Overture 2026-12-16.0: old 9477ef93 rectangle 704m2 contains Gresham Family Medicine, exact 1304 E Powell Blvd address point 56m SW outside polygon, no house-scale (25x40ft) lobe in +1km envelope; identity/siting not converged (house may be replaced), footprint-fit 1.5/5. Held pending field/OSM verification, do not publish as sited.. GERS `9477ef93-4cd7-4efb-9fa3-c39ba3b24705`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Latest Overture 2026-12-16.0: old 9477ef93 rectangle 704m2 contains Gresham Family Medicine, exact 1304 E Powell Blvd address point 56m SW outside polygon, no house-scale (25x40ft) lobe in +1km envelope; identity/siting not converged (house may be replaced), footprint-fit 1.5/5. Held pending field/OSM verification, do not publish as sited.. GERS `9477ef93-4cd7-4efb-9fa3-c39ba3b24705`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89001970.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

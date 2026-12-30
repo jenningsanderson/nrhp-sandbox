@@ -42,7 +42,7 @@ index: models/oregon/yamhill/index.yaml
 
 30280 NE Wilsonville Rd., Newberg, Yamhill County, Oregon.
 
-Status **held** — held: footprint-fragment: 25m2/4.6x5.7m vs farmhouse 35x52ft (~169m2); woodshed-scale only. GERS `eca8ea04-12f5-4105-8561-df45f888f5ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-fragment: 25m2/4.6x5.7m vs farmhouse 35x52ft (~169m2); woodshed-scale only. GERS `eca8ea04-12f5-4105-8561-df45f888f5ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000803.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: a7b3f641-9b67-4a08-8569-456b7f498414
 status: finished
 publishable: true
 held_reason: null
-lon: -117.9197532
-lat: 45.0286244
+lon: -117.91972222
+lat: 45.0286308
 eave_height_m: 4.3
 total_height_m: 9.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/union/index.yaml
 
 200 E St., North Powder, Union County, Oregon.
 
-Status **finished**. GERS `a7b3f641-9b67-4a08-8569-456b7f498414`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a7b3f641-9b67-4a08-8569-456b7f498414`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99001286.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

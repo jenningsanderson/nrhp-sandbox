@@ -12,8 +12,8 @@ gers_id: 15f8c1db-1f0b-4f1a-8059-8caa656e1fa5
 status: finished
 publishable: true
 held_reason: null
-lon: -109.0104844
-lat: 45.1431725
+lon: -109.01048485714286
+lat: 45.143218999999995
 eave_height_m: 5.0
 total_height_m: 7.15
 materials:
@@ -42,7 +42,7 @@ index: models/montana/carbon/index.yaml
 
 403 Broadway Ave., Belfry, Carbon County, Montana.
 
-Status **finished**. GERS `15f8c1db-1f0b-4f1a-8059-8caa656e1fa5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `15f8c1db-1f0b-4f1a-8059-8caa656e1fa5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/12000828.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

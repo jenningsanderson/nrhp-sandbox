@@ -12,8 +12,8 @@ gers_id: 6cb02763-7475-4b85-a462-bf733798d355
 status: finished
 publishable: true
 held_reason: null
-lon: -122.1408809
-lat: 42.9098336
+lon: -122.14094926666667
+lat: 42.90982587222223
 eave_height_m: 9.6
 total_height_m: 15.0
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/klamath/index.yaml
 
 Crater Lake National Park, Klamath Falls, Klamath County, Oregon.
 
-Status **finished**. GERS `6cb02763-7475-4b85-a462-bf733798d355`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `6cb02763-7475-4b85-a462-bf733798d355`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000096.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: c8abf2d5-f5b5-4761-8182-891cabc2731c
 status: finished
 publishable: true
 held_reason: null
-lon: -111.21792395
-lat: 45.87487225
+lon: -111.21793996
+lat: 45.87486318
 eave_height_m: 3.7
 total_height_m: 6.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/gallatin/index.yaml
 
 E of Manhattan, Manhattan, Gallatin County, Montana.
 
-Status **finished**. GERS `c8abf2d5-f5b5-4761-8182-891cabc2731c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c8abf2d5-f5b5-4761-8182-891cabc2731c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000360.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

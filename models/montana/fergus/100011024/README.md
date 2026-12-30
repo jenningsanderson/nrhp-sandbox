@@ -12,8 +12,8 @@ gers_id: fec2b6ee-848f-4724-aa88-24203df92dca
 status: finished
 publishable: true
 held_reason: null
-lon: -109.7502352
-lat: 46.7507873
+lon: -109.75023048
+lat: 46.750802199999995
 eave_height_m: 4.09
 total_height_m: 5.8
 materials:
@@ -44,7 +44,7 @@ index: models/montana/fergus/index.yaml
 
 42 Garneill Road, Garneill, Fergus County, Montana.
 
-Status **finished**. GERS `fec2b6ee-848f-4724-aa88-24203df92dca`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fec2b6ee-848f-4724-aa88-24203df92dca`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100011024.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

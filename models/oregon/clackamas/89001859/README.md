@@ -12,8 +12,8 @@ gers_id: 0f43c60e-9045-4fc8-9f7b-8792cc3345b0
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6764335
-lat: 45.4209707
+lon: -122.67643402857142
+lat: 45.42098701428571
 eave_height_m: 4.6
 total_height_m: 7.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clackamas/index.yaml
 
 432 Country Club Rd., Lake Oswego, Clackamas County, Oregon.
 
-Status **finished**. GERS `0f43c60e-9045-4fc8-9f7b-8792cc3345b0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0f43c60e-9045-4fc8-9f7b-8792cc3345b0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89001859.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

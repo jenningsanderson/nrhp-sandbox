@@ -12,8 +12,8 @@ gers_id: aad94679-9fbb-4b0c-a9fc-fd1fea0eed89
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6666133
-lat: 45.561864
+lon: -122.6665858923077
+lat: 45.56186467692308
 eave_height_m: 9.6
 total_height_m: 10.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 5310 n. Williams Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `aad94679-9fbb-4b0c-a9fc-fd1fea0eed89`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `aad94679-9fbb-4b0c-a9fc-fd1fea0eed89`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99001714.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

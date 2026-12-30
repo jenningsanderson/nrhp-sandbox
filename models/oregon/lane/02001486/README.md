@@ -42,7 +42,7 @@ index: models/oregon/lane/index.yaml
 
 56483 McKenzie Hiqhway, McKenzie Bridge, Lane County, Oregon.
 
-Status **held** — held: Footprint 97m2 too small for 19-room 2st inn+ell; likely a cabin resource/wrong resource, needs rematch. GERS `39b75427-6b7f-4717-856c-6d4a12389578`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 97m2 too small for 19-room 2st inn+ell; likely a cabin resource/wrong resource, needs rematch. GERS `39b75427-6b7f-4717-856c-6d4a12389578`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02001486.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

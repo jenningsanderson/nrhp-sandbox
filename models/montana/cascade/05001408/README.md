@@ -44,7 +44,7 @@ index: models/montana/cascade/index.yaml
 
 20 Russell Dr. S, Cascade, Cascade County, Montana.
 
-Status **finished**. GERS `baa51687-9d04-45a8-ab1c-9aaa13f02cd3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `baa51687-9d04-45a8-ab1c-9aaa13f02cd3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001408.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

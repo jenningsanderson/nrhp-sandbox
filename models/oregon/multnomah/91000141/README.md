@@ -12,8 +12,8 @@ gers_id: 42071a63-17cc-47eb-8cdd-f8aed9f51bdc
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6991113
-lat: 45.5076523
+lon: -122.69911976153846
+lat: 45.50766742692308
 eave_height_m: 6.8
 total_height_m: 10.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 1840 SW. Hawthorne Terr., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `42071a63-17cc-47eb-8cdd-f8aed9f51bdc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `42071a63-17cc-47eb-8cdd-f8aed9f51bdc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000141.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

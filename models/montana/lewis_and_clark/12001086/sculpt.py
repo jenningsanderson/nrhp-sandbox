@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/12001086.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Huseby House TEXT-ONLY (Photos placeholder): 1891 Second Empire 2-story brick stone basement north facade, entry NW porch+balcony, 13-light fixed west of entry, east 3-sided bay basement-2nd under small gable, modified saltbox copper-shingle front steep/shallow rear, brackets/cornices, sparse west/east windows, south sunroom. Footprint L; NW sliver neighbour left empty.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, models/montana/lewis_and_clark/footprints.json footprint ring vertex-mean):
 lon -112.03160685714286, lat 46.58646685714286; GERS 38493b23-4cbe-466b-b57f-6ff81ed6bbc6;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/

@@ -12,8 +12,8 @@ gers_id: f6d72a77-7c1f-47a6-bfc9-1ff6cceade22
 status: finished
 publishable: true
 held_reason: null
-lon: -112.4884194
-lat: 45.9744785
+lon: -112.48825696923078
+lat: 45.97445816153846
 eave_height_m: 7.59
 total_height_m: 12.2
 materials:
@@ -39,7 +39,7 @@ index: models/montana/silver_bow/index.yaml
 
 3500 White Way, Butte, Silver Bow County, Montana.
 
-Status **finished**. GERS `f6d72a77-7c1f-47a6-bfc9-1ff6cceade22`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f6d72a77-7c1f-47a6-bfc9-1ff6cceade22`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87002304.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

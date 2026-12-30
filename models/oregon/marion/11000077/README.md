@@ -12,8 +12,8 @@ gers_id: 6bd3c341-8eba-46a7-a26c-c0bca9c3eae9
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7794017
-lat: 45.0098732
+lon: -122.7793934
+lat: 45.00985798
 eave_height_m: 6.8
 total_height_m: 10.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 631 B St, Silverton, Marion County, Oregon.
 
-Status **finished**. GERS `6bd3c341-8eba-46a7-a26c-c0bca9c3eae9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `6bd3c341-8eba-46a7-a26c-c0bca9c3eae9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/11000077.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

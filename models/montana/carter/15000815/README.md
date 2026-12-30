@@ -12,8 +12,8 @@ gers_id: b1a01b05-cb7c-4f76-9ed9-07c0d90a1024
 status: finished
 publishable: true
 held_reason: null
-lon: -104.5484648
-lat: 45.8904255
+lon: -104.54847296363637
+lat: 45.89039834545454
 eave_height_m: 5.0
 total_height_m: 4.3
 materials:
@@ -42,7 +42,7 @@ index: models/montana/carter/index.yaml
 
 103 & 105 N. Main St., Ekalaka, Carter County, Montana.
 
-Status **finished**. GERS `b1a01b05-cb7c-4f76-9ed9-07c0d90a1024`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b1a01b05-cb7c-4f76-9ed9-07c0d90a1024`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000815.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

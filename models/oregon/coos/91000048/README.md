@@ -12,8 +12,8 @@ gers_id: 7f802703-badf-49f2-ba98-a64c085efbee
 status: finished
 publishable: true
 held_reason: null
-lon: -124.2137862
-lat: 43.3683085
+lon: -124.21372195
+lat: 43.36830931666666
 eave_height_m: 5.0
 total_height_m: 11.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 150 Central Ave., Coos Bay, Coos County, Oregon.
 
-Status **finished**. GERS `7f802703-badf-49f2-ba98-a64c085efbee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7f802703-badf-49f2-ba98-a64c085efbee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000048.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

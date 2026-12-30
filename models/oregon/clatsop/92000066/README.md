@@ -43,7 +43,7 @@ index: models/oregon/clatsop/index.yaml
 
 1981 Pacific Ave., Cannon Beach, Clatsop County, Oregon.
 
-Status **held** — held: Footprint 265m2/17x17m oversize vs 40x48ft log house (178m2); includes porch/spring-house or reconstructed mass, needs rematch. GERS `13b82d5f-7800-4bdd-99c8-d05db1654717`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 265m2/17x17m oversize vs 40x48ft log house (178m2); includes porch/spring-house or reconstructed mass, needs rematch. GERS `13b82d5f-7800-4bdd-99c8-d05db1654717`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000066.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

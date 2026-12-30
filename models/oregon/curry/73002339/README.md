@@ -12,8 +12,8 @@ gers_id: 3f1f60d6-b2cb-45de-a7d5-1812270661a3
 status: finished
 publishable: true
 held_reason: null
-lon: -124.5636598
-lat: 42.836982
+lon: -124.56366177391304
+lat: 42.83701571304348
 eave_height_m: 3.6
 total_height_m: 18.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/curry/index.yaml
 
 Westernmost part of Cape Blanco, W of Sixes, Sixes, Curry County, Oregon.
 
-Status **finished**. GERS `3f1f60d6-b2cb-45de-a7d5-1812270661a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3f1f60d6-b2cb-45de-a7d5-1812270661a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/73002339.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

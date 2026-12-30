@@ -12,8 +12,8 @@ gers_id: b3cbebc8-3fa7-4834-a8cf-75bfc0e24dff
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9046038
-lat: 45.5274093
+lon: -122.90461763181817
+lat: 45.527419384090905
 eave_height_m: 5.8
 total_height_m: 9.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 22180 NW. Birch St., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `b3cbebc8-3fa7-4834-a8cf-75bfc0e24dff`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b3cbebc8-3fa7-4834-a8cf-75bfc0e24dff`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14001160.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

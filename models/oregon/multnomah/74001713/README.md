@@ -43,7 +43,7 @@ index: models/oregon/multnomah/index.yaml
 
 1635 NW 19th Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint covers church only (502m2, 33.7x19.9m vs text 120x65ft church); contributing rectory (25x50ft, 5ft south) has no footprint in this GERS - rematch/add rectory footprint before publishing as complete listing. GERS `7875038b-ce7c-4f4f-91f6-44552baa69cb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint covers church only (502m2, 33.7x19.9m vs text 120x65ft church); contributing rectory (25x50ft, 5ft south) has no footprint in this GERS - rematch/add rectory footprint before publishing as complete listing. GERS `7875038b-ce7c-4f4f-91f6-44552baa69cb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001713.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

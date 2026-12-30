@@ -46,7 +46,7 @@ index: models/montana/big_horn/index.yaml
 
 25 Third Ave., Lodge Grass, Big Horn County, Montana.
 
-Status **held** — held: Footprint 4.2x20.6m thin merged polygon vs two-story jerkinhead house ~7-8m wide in nomination photos; identity plausible (123/117 3rd Ave sequence) but footprint-fit 2/5, sculpted model held from manifest pending footprint split/rematch in latest Overture.. GERS `7c626859-6c67-4205-8202-447f54059ce2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 4.2x20.6m thin merged polygon vs two-story jerkinhead house ~7-8m wide in nomination photos; identity plausible (123/117 3rd Ave sequence) but footprint-fit 2/5, sculpted model held from manifest pending footprint split/rematch in latest Overture.. GERS `7c626859-6c67-4205-8202-447f54059ce2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001270.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

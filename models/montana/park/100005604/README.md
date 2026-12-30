@@ -12,8 +12,8 @@ gers_id: 606d596f-b6b1-4ef3-a7c8-5db44b77fbc2
 status: finished
 publishable: true
 held_reason: null
-lon: -110.554191
-lat: 45.6663787
+lon: -110.55419971428572
+lat: 45.66632031428571
 eave_height_m: 11.19
 total_height_m: 22.86
 materials:
@@ -41,7 +41,7 @@ index: models/montana/park/index.yaml
 
 Jct. of East Park St. (US 89 Bus.) and North G St., Livingston, Park County, Montana.
 
-Status **finished**. GERS `606d596f-b6b1-4ef3-a7c8-5db44b77fbc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `606d596f-b6b1-4ef3-a7c8-5db44b77fbc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100005604.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

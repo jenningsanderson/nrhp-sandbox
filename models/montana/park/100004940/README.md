@@ -12,8 +12,8 @@ gers_id: eaae181f-0dd5-4b74-950e-befdc26fb700
 status: finished
 publishable: true
 held_reason: null
-lon: -110.7852575
-lat: 45.328807
+lon: -110.78527060000002
+lat: 45.32879440000001
 eave_height_m: 5.14
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/montana/park/index.yaml
 
 2725 US 89 South, Emigrant, Park County, Montana.
 
-Status **finished**. GERS `eaae181f-0dd5-4b74-950e-befdc26fb700`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `eaae181f-0dd5-4b74-950e-befdc26fb700`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100004940.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

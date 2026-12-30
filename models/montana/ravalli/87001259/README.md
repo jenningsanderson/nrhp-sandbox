@@ -12,8 +12,8 @@ gers_id: 26df27a7-5504-4501-9ea9-e21ce1295a04
 status: finished
 publishable: true
 held_reason: null
-lon: -114.08164417499995
-lat: 46.42552356500005
+lon: -114.08159078571428
+lat: 46.42535394285715
 eave_height_m: 6.1
 total_height_m: 9.3
 materials:
@@ -39,7 +39,7 @@ index: models/montana/ravalli/index.yaml
 
 326 Groff La., Stevensville, Ravalli County, Montana.
 
-Status **finished**. GERS `26df27a7-5504-4501-9ea9-e21ce1295a04`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `26df27a7-5504-4501-9ea9-e21ce1295a04`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001259.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

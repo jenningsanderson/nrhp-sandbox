@@ -12,8 +12,8 @@ gers_id: e2b21f4a-b431-4852-bbb6-90aafb873712
 status: finished
 publishable: true
 held_reason: null
-lon: -123.8047976
-lat: 45.4203621
+lon: -123.80444151666666
+lat: 45.42077545
 eave_height_m: 36.6
 total_height_m: 53.44
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/tillamook/index.yaml
 
 Off US 101 2.5 mi. SE of Tillamook, Tillamook, Tillamook County, Oregon.
 
-Status **finished**. GERS `e2b21f4a-b431-4852-bbb6-90aafb873712`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e2b21f4a-b431-4852-bbb6-90aafb873712`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000201.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

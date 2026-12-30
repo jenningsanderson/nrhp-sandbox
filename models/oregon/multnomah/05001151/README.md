@@ -12,8 +12,8 @@ gers_id: e132c134-e7d6-439e-90d0-2bd2e03417a1
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6979059
-lat: 45.5200649
+lon: -122.69794837333333
+lat: 45.52008874
 eave_height_m: 4.2
 total_height_m: 6.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 1132 SW Vista Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `e132c134-e7d6-439e-90d0-2bd2e03417a1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e132c134-e7d6-439e-90d0-2bd2e03417a1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001151.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

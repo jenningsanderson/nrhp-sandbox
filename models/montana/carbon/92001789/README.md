@@ -12,8 +12,8 @@ gers_id: 29c8237a-17d4-4a8f-8452-33eb5528b4ae
 status: finished
 publishable: true
 held_reason: null
-lon: -108.90217184799997
-lat: 45.391562503000046
+lon: -108.90225405999999
+lat: 45.39149444
 eave_height_m: 6.3
 total_height_m: 9.6
 materials:
@@ -43,7 +43,7 @@ index: models/montana/carbon/index.yaml
 
 2411 E. River St., Fromberg, Carbon County, Montana.
 
-Status **finished**. GERS `29c8237a-17d4-4a8f-8452-33eb5528b4ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `29c8237a-17d4-4a8f-8452-33eb5528b4ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001789.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

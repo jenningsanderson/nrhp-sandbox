@@ -12,8 +12,8 @@ gers_id: 583221d5-78f5-4024-9bf0-72e45c6f2c7a
 status: finished
 publishable: true
 held_reason: null
-lon: -114.02046876099996
-lat: 48.518166593000046
+lon: -114.0206444
+lat: 48.518091000000005
 eave_height_m: 3.48
 total_height_m: 3.62
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 Mount Cannon, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `583221d5-78f5-4024-9bf0-72e45c6f2c7a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `583221d5-78f5-4024-9bf0-72e45c6f2c7a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003688.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: d14a9499-8261-4bde-a697-2b5c92750c8e
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7121915
-lat: 42.194868
+lon: -122.71215236666666
+lat: 42.19484017222222
 eave_height_m: 6.8
 total_height_m: 10.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 35 S. Second St., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `d14a9499-8261-4bde-a697-2b5c92750c8e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d14a9499-8261-4bde-a697-2b5c92750c8e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003075.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

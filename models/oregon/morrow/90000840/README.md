@@ -12,8 +12,8 @@ gers_id: a64f93a8-74ce-4397-a5f2-070c4e472b4b
 status: finished
 publishable: true
 held_reason: null
-lon: -119.5531852
-lat: 45.3532716
+lon: -119.55312925714286
+lat: 45.35320814285715
 eave_height_m: 7.6
 total_height_m: 8.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/morrow/index.yaml
 
 SE corner of Main and May Sts., Heppner, Morrow County, Oregon.
 
-Status **finished**. GERS `a64f93a8-74ce-4397-a5f2-070c4e472b4b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a64f93a8-74ce-4397-a5f2-070c4e472b4b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000840.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

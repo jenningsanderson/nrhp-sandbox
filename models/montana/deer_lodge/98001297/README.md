@@ -12,8 +12,8 @@ gers_id: 874b2e14-968a-4a99-ada8-2c1ea769399b
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9503875
-lat: 46.12486
+lon: -112.95041839999999
+lat: 46.1248558
 eave_height_m: 5.44
 total_height_m: 13.43
 materials:
@@ -43,7 +43,7 @@ index: models/montana/deer_lodge/index.yaml
 
 524 Cedar St., Anaconda, Deer Lodge County, Montana.
 
-Status **finished**. GERS `874b2e14-968a-4a99-ada8-2c1ea769399b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `874b2e14-968a-4a99-ada8-2c1ea769399b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98001297.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

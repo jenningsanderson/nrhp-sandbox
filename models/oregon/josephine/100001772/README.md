@@ -12,8 +12,8 @@ gers_id: 6129151b-3194-43b3-9215-078300ead096
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3982069
-lat: 42.5054576
+lon: -123.39818145555556
+lat: 42.50546167777778
 eave_height_m: 6.4
 total_height_m: 9.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/josephine/index.yaml
 
 1700 Merlin Rd., Merlin, Josephine County, Oregon.
 
-Status **finished**. GERS `6129151b-3194-43b3-9215-078300ead096`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `6129151b-3194-43b3-9215-078300ead096`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100001772.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

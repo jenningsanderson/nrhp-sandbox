@@ -9,8 +9,8 @@ gers_id: 3dbac2eb-a25f-4d3d-9518-2f5090855789
 status: finished
 publishable: true
 held_reason: null
-lon: -112.046299
-lat: 46.591217
+lon: -112.0462869
+lat: 46.59122522
 eave_height_m: 3.1
 total_height_m: 7.5
 materials:
@@ -60,7 +60,7 @@ and viewed (contact sheets) where digitized. NPS Text+Photos both 1,965-byte PNG
 ## Anchor / footprint
 - GERS `3dbac2eb-a25f-4d3d-9518-2f5090855789`, confidence medium, provisional False.
 - Sculpt origin (anchor): lon -112.0462869, lat 46.59122522
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (models/montana/lewis_and_clark/footprints.json, footprint ring vertex-mean,
   verified=True, source conflation/montana-review-queue.json).
 - Footprint bbox metres E/N of anchor: x[-5.68, 3.82],
   y[-5.46, 3.65]; ring embedded in `sculpt.py`.

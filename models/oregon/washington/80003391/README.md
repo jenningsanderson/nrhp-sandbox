@@ -12,8 +12,8 @@ gers_id: 7916793d-6f23-48a3-b385-ee80ee8986b6
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9859997
-lat: 45.5173636
+lon: -122.98600699333333
+lat: 45.517363986666666
 eave_height_m: 4.7
 total_height_m: 9.0
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/washington/index.yaml
 
 308 SE Walnut St., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `7916793d-6f23-48a3-b385-ee80ee8986b6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7916793d-6f23-48a3-b385-ee80ee8986b6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003391.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

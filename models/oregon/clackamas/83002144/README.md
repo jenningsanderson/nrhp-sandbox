@@ -12,8 +12,8 @@ gers_id: 59ca8471-313f-4b5f-aeda-1e10410abeee
 status: finished
 publishable: true
 held_reason: null
-lon: -122.5934705
-lat: 45.3533469
+lon: -122.59347449999999
+lat: 45.35336016153846
 eave_height_m: 5.9
 total_height_m: 10.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clackamas/index.yaml
 
 910 Pierce St., Oregon City, Clackamas County, Oregon.
 
-Status **finished**. GERS `59ca8471-313f-4b5f-aeda-1e10410abeee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `59ca8471-313f-4b5f-aeda-1e10410abeee`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002144.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

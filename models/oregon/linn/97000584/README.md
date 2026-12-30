@@ -12,8 +12,8 @@ gers_id: 0cffc622-f781-4bce-b244-2b718095332c
 status: finished
 publishable: true
 held_reason: null
-lon: -122.910136
-lat: 44.538832
+lon: -122.9101508
+lat: 44.5388716
 eave_height_m: 3.9
 total_height_m: 7.199999999999999
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/linn/index.yaml
 
 735 Third St., Lebanon, Linn County, Oregon.
 
-Status **finished**. GERS `0cffc622-f781-4bce-b244-2b718095332c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0cffc622-f781-4bce-b244-2b718095332c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000584.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

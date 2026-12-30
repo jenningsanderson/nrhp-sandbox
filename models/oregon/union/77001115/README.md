@@ -12,8 +12,8 @@ gers_id: 9e596991-7acf-44eb-83a6-975d71ee7a2a
 status: finished
 publishable: true
 held_reason: null
-lon: -117.8658442
-lat: 45.2117269
+lon: -117.86582924583332
+lat: 45.21172715833333
 eave_height_m: 3.9
 total_height_m: 7.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/union/index.yaml
 
 464 N. Main St., Union, Union County, Oregon.
 
-Status **finished**. GERS `9e596991-7acf-44eb-83a6-975d71ee7a2a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9e596991-7acf-44eb-83a6-975d71ee7a2a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77001115.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

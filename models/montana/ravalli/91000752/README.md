@@ -12,8 +12,8 @@ gers_id: 93110b1b-7f37-4ffc-95d4-4ad934a78867
 status: finished
 publishable: true
 held_reason: null
-lon: -114.085211
-lat: 46.509417
+lon: -114.085202
+lat: 46.5094145
 eave_height_m: 3.7
 total_height_m: 9.2
 materials:
@@ -40,7 +40,7 @@ index: models/montana/ravalli/index.yaml
 
 526 Third St., Stevensville, Ravalli County, Montana.
 
-Status **finished**. GERS `93110b1b-7f37-4ffc-95d4-4ad934a78867`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `93110b1b-7f37-4ffc-95d4-4ad934a78867`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000752.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 4e95758b-1eb9-4689-a7a9-e0c95c65f97f
 status: finished
 publishable: true
 held_reason: null
-lon: -117.0558957
-lat: 43.7947509
+lon: -117.0559795090909
+lat: 43.794739254545455
 eave_height_m: 3.8
 total_height_m: 7.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/malheur/index.yaml
 
 2499 OR-201, Nyssa, Malheur County, Oregon.
 
-Status **finished**. GERS `4e95758b-1eb9-4689-a7a9-e0c95c65f97f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4e95758b-1eb9-4689-a7a9-e0c95c65f97f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100011836.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

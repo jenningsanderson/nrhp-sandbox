@@ -12,8 +12,8 @@ gers_id: 19b00e6d-9ced-42b6-881a-22a69e56d85d
 status: finished
 publishable: true
 held_reason: null
-lon: -115.34818891099997
-lat: 47.597251983000035
+lon: -115.34847978
+lat: 47.59714446
 eave_height_m: 3.1
 total_height_m: 5.9
 materials:
@@ -40,7 +40,7 @@ index: models/montana/sanders/index.yaml
 
 210 Jefferson St., Thompson Falls, Sanders County, Montana.
 
-Status **finished**. GERS `19b00e6d-9ced-42b6-881a-22a69e56d85d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `19b00e6d-9ced-42b6-881a-22a69e56d85d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002782.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

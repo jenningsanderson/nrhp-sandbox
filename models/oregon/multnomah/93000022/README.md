@@ -12,8 +12,8 @@ gers_id: 63129652-7c72-4b11-8459-865053da40b7
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6384955
-lat: 45.5281241
+lon: -122.638403
+lat: 45.52812591428572
 eave_height_m: 9.4
 total_height_m: 11.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 711 NE. Randall St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `63129652-7c72-4b11-8459-865053da40b7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `63129652-7c72-4b11-8459-865053da40b7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000022.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

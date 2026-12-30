@@ -42,7 +42,7 @@ index: models/montana/park/index.yaml
 
 9th St. Island, Livingston, Park County, Montana.
 
-Status **finished**. GERS `1349eb8c-1ff2-4a8a-966f-6e05a39e82fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1349eb8c-1ff2-4a8a-966f-6e05a39e82fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001420.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

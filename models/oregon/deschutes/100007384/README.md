@@ -12,8 +12,8 @@ gers_id: 1eeffa43-df6f-47d1-96a5-cd1cedd3d245
 status: finished
 publishable: true
 held_reason: null
-lon: -121.1823011
-lat: 44.278849
+lon: -121.1822934
+lat: 44.2788658
 eave_height_m: 3.2
 total_height_m: 4.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/deschutes/index.yaml
 
 327 NW Canyon Dr., Redmond, Deschutes County, Oregon.
 
-Status **finished**. GERS `1eeffa43-df6f-47d1-96a5-cd1cedd3d245`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1eeffa43-df6f-47d1-96a5-cd1cedd3d245`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007384.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

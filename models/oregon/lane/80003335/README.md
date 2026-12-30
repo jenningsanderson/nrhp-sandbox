@@ -12,8 +12,8 @@ gers_id: fecd738e-f8bc-4fbe-8400-2fad94ec3171
 status: finished
 publishable: true
 held_reason: null
-lon: -123.109229
-lat: 44.0559353
+lon: -123.1091995
+lat: 44.055913200000006
 eave_height_m: 3.5
 total_height_m: 7.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 357 Van Buren St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `fecd738e-f8bc-4fbe-8400-2fad94ec3171`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fecd738e-f8bc-4fbe-8400-2fad94ec3171`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003335.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

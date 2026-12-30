@@ -12,8 +12,8 @@ gers_id: 4d3fd84d-87c9-4fc2-9800-ad5332462f47
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6894533
-lat: 42.1957825
+lon: -122.6894334
+lat: 42.19581494444444
 eave_height_m: 6.6
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 1521 E. Main St., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `4d3fd84d-87c9-4fc2-9800-ad5332462f47`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4d3fd84d-87c9-4fc2-9800-ad5332462f47`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002291.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

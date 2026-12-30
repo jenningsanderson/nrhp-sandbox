@@ -12,8 +12,8 @@ gers_id: 056c9146-550e-42ba-804f-229c57b1443d
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9919934
-lat: 46.8734819
+lon: -113.9919538
+lat: 46.8734880125
 eave_height_m: 6.11
 total_height_m: 7.0
 materials:
@@ -39,7 +39,7 @@ index: models/montana/missoula/index.yaml
 
 111 E. Spruce St., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `056c9146-550e-42ba-804f-229c57b1443d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `056c9146-550e-42ba-804f-229c57b1443d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000651.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

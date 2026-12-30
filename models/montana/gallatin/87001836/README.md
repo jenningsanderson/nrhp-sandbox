@@ -12,8 +12,8 @@ gers_id: b9bcce27-7af6-4160-9eae-e8d9504a6e68
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0398658
-lat: 45.6785967
+lon: -111.03983955999999
+lat: 45.67858582
 eave_height_m: 4.8
 total_height_m: 4.8
 materials:
@@ -42,7 +42,7 @@ index: models/montana/gallatin/index.yaml
 
 26 S. Grand, Bozeman, Gallatin County, Montana.
 
-Status **finished**. GERS `b9bcce27-7af6-4160-9eae-e8d9504a6e68`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b9bcce27-7af6-4160-9eae-e8d9504a6e68`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001836.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

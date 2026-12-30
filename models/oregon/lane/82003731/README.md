@@ -12,8 +12,8 @@ gers_id: 6539530b-dba1-4622-b1e1-403349471c62
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0923215
-lat: 44.0490122
+lon: -123.09225966
+lat: 44.04903436
 eave_height_m: 9.2
 total_height_m: 10.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 E. 10th Ave. and Willamette St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `6539530b-dba1-4622-b1e1-403349471c62`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `6539530b-dba1-4622-b1e1-403349471c62`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003731.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

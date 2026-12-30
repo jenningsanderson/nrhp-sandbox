@@ -12,8 +12,8 @@ gers_id: ebca07e5-7d95-48ad-a725-593e5ea2d060
 status: finished
 publishable: true
 held_reason: null
-lon: -113.87175189299995
-lat: 48.62355212400007
+lon: -113.87170599999999
+lat: 48.62361332
 eave_height_m: 3.6
 total_height_m: 6.2
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 W. side of Going-to-the-Sun Rd., Glacier National Park, Lake McDonald, Flathead County, Montana.
 
-Status **finished**. GERS `ebca07e5-7d95-48ad-a725-593e5ea2d060`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ebca07e5-7d95-48ad-a725-593e5ea2d060`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001222.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -44,7 +44,7 @@ index: models/oregon/multnomah/index.yaml
 
 832 NW. Hoyt, Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 952m2 31x31m h10.5/2fl is only a fragment of 200x200ft complex (7st warehouse+stable+retail); needs rematch/split by mass. GERS `41cb078b-15b3-4a13-a504-7a63af51e0d3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 952m2 31x31m h10.5/2fl is only a fragment of 200x200ft complex (7st warehouse+stable+retail); needs rematch/split by mass. GERS `41cb078b-15b3-4a13-a504-7a63af51e0d3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89002124.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

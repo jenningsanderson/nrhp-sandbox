@@ -12,8 +12,8 @@ gers_id: 0bc48eea-6378-4dea-b640-0e951cbb559c
 status: finished
 publishable: true
 held_reason: null
-lon: -122.632727
-lat: 45.4676635
+lon: -122.63274138
+lat: 45.4676759
 eave_height_m: 7.8
 total_height_m: 11.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 7821 S.E. Thirtieth Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `0bc48eea-6378-4dea-b640-0e951cbb559c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0bc48eea-6378-4dea-b640-0e951cbb559c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003081.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: d85bee54-35f9-49fa-9491-725472f83e5e
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0756513
-lat: 44.0353715
+lon: -123.07565731818181
+lat: 44.0353826
 eave_height_m: 7.0
 total_height_m: 12.3
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 1138 E. 22nd Ave., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `d85bee54-35f9-49fa-9491-725472f83e5e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d85bee54-35f9-49fa-9491-725472f83e5e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/09000061.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

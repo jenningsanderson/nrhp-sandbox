@@ -12,8 +12,8 @@ gers_id: a218b844-156f-405c-858b-d0ba19180af1
 status: finished
 publishable: true
 held_reason: null
-lon: -109.83293284199999
-lat: 46.436319353000044
+lon: -109.8327156
+lat: 46.436529039999996
 eave_height_m: 10.6
 total_height_m: 15.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/wheatland/index.yaml
 
 106 S. Central Ave., Harlowton, Wheatland County, Montana.
 
-Status **finished**. GERS `a218b844-156f-405c-858b-d0ba19180af1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a218b844-156f-405c-858b-d0ba19180af1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002434.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

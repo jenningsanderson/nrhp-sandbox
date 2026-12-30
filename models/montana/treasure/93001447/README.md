@@ -12,8 +12,8 @@ gers_id: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
 status: finished
 publishable: true
 held_reason: null
-lon: -107.2326299
-lat: 46.2933839
+lon: -107.23264184545455
+lat: 46.2933735
 eave_height_m: 5.37
 total_height_m: 10.85
 materials:
@@ -39,7 +39,7 @@ index: models/montana/treasure/index.yaml
 
 520 Division St., Hysham, Treasure County, Montana.
 
-Status **finished**. GERS `0f74e25e-ce06-47cc-a149-9c89cb0ae45e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0f74e25e-ce06-47cc-a149-9c89cb0ae45e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001447.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: e21011ad-887b-4478-9276-c648b563d9a8
 status: finished
 publishable: true
 held_reason: null
-lon: -123.8258372
-lat: 46.1867109
+lon: -123.82582945714286
+lat: 46.18671885714286
 eave_height_m: 7.0
 total_height_m: 9.6
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/clatsop/index.yaml
 
 637 16th St., Astoria, Clatsop County, Oregon.
 
-Status **finished**. GERS `e21011ad-887b-4478-9276-c648b563d9a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e21011ad-887b-4478-9276-c648b563d9a8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000375.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: c34d6316-9935-4a30-9aae-a5650f0d7762
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6730739
-lat: 45.4145939
+lon: -122.67304631818182
+lat: 45.41457582727273
 eave_height_m: 4.2
 total_height_m: 7.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 128 North Shore Cir., Lake Oswego, Clackamas County, Oregon.
 
-Status **finished**. GERS `c34d6316-9935-4a30-9aae-a5650f0d7762`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c34d6316-9935-4a30-9aae-a5650f0d7762`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/12000877.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

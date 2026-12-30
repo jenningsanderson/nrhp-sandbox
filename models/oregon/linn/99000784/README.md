@@ -12,8 +12,8 @@ gers_id: b6c31e8a-c006-4c9a-a407-5b0243826419
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7418379
-lat: 44.7518603
+lon: -122.74182052
+lat: 44.751883320000005
 eave_height_m: 5.2
 total_height_m: 9.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/linn/index.yaml
 
 40363 Huntley Rd., Scio, Linn County, Oregon.
 
-Status **finished**. GERS `b6c31e8a-c006-4c9a-a407-5b0243826419`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b6c31e8a-c006-4c9a-a407-5b0243826419`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000784.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

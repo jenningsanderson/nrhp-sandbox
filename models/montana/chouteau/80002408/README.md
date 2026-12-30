@@ -12,8 +12,8 @@ gers_id: b0ccd476-8edd-455e-8405-65d1dc51f555
 status: finished
 publishable: true
 held_reason: null
-lon: -110.6680459
-lat: 47.817389
+lon: -110.66807032499999
+lat: 47.817359175
 eave_height_m: 3.2
 total_height_m: 9.62
 materials:
@@ -42,7 +42,7 @@ index: models/montana/chouteau/index.yaml
 
 1418 Front St., Fort Benton, Chouteau County, Montana.
 
-Status **finished**. GERS `b0ccd476-8edd-455e-8405-65d1dc51f555`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b0ccd476-8edd-455e-8405-65d1dc51f555`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002408.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

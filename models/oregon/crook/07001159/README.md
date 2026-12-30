@@ -12,8 +12,8 @@ gers_id: 5b3335ca-719b-4e61-9f1a-48bdecdbfad3
 status: finished
 publishable: true
 held_reason: null
-lon: -120.0016914
-lat: 44.2269745
+lon: -120.00165701818182
+lat: 44.22698337272727
 eave_height_m: 4.6
 total_height_m: 7.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/crook/index.yaml
 
 66953 Roba Ranch Rd., Paulina, Crook County, Oregon.
 
-Status **finished**. GERS `5b3335ca-719b-4e61-9f1a-48bdecdbfad3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5b3335ca-719b-4e61-9f1a-48bdecdbfad3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07001159.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

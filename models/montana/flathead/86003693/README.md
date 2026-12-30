@@ -12,8 +12,8 @@ gers_id: c82beaa9-d4c8-4ba6-b75b-d22085221cd2
 status: finished
 publishable: true
 held_reason: null
-lon: -113.8337508
-lat: 48.6288093
+lon: -113.83374144999999
+lat: 48.62881633333333
 eave_height_m: 6.4
 total_height_m: 6.7
 materials:
@@ -44,7 +44,7 @@ index: models/montana/flathead/index.yaml
 
 Off Rt. 1 near Snyder Lake, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `c82beaa9-d4c8-4ba6-b75b-d22085221cd2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c82beaa9-d4c8-4ba6-b75b-d22085221cd2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003693.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

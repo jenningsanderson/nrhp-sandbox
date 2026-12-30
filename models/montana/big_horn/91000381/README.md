@@ -12,8 +12,8 @@ gers_id: 11816589-ff5f-4d38-9538-005ec86dde66
 status: finished
 publishable: true
 held_reason: null
-lon: -107.73915889299997
-lat: 45.730611717000045
+lon: -107.61094272857143
+lat: 45.73351984285715
 eave_height_m: 3.1
 total_height_m: 5.9
 materials:
@@ -42,7 +42,7 @@ index: models/montana/big_horn/index.yaml
 
 502 N. Cody, Hardin, Big Horn County, Montana.
 
-Status **finished**. GERS `11816589-ff5f-4d38-9538-005ec86dde66`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `11816589-ff5f-4d38-9538-005ec86dde66`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000381.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

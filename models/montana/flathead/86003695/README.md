@@ -12,8 +12,8 @@ gers_id: aa05111a-103d-46ff-94c2-7f50cfb70e3b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0208487
-lat: 48.5180922
+lon: -114.02085502
+lat: 48.518096639999996
 eave_height_m: 3.0
 total_height_m: 6.95
 materials:
@@ -43,7 +43,7 @@ index: models/montana/flathead/index.yaml
 
 Near Lake McDonald, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `aa05111a-103d-46ff-94c2-7f50cfb70e3b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `aa05111a-103d-46ff-94c2-7f50cfb70e3b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003695.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

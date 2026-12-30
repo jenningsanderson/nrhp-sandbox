@@ -12,8 +12,8 @@ gers_id: 16912760-fe3b-4e74-847e-8563b27576fc
 status: finished
 publishable: true
 held_reason: null
-lon: -114.31191815299997
-lat: 48.19800216500005
+lon: -114.311675
+lat: 48.19830974
 eave_height_m: 3.05
 total_height_m: 7.05
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 35 First Ave. N., Kalispell, Flathead County, Montana.
 
-Status **finished**. GERS `16912760-fe3b-4e74-847e-8563b27576fc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `16912760-fe3b-4e74-847e-8563b27576fc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000877.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

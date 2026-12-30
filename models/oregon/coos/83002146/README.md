@@ -12,8 +12,8 @@ gers_id: a050078c-be02-4ee1-b45f-b1afd8a536a5
 status: finished
 publishable: true
 held_reason: null
-lon: -124.2144536
-lat: 43.3674424
+lon: -124.21441439999998
+lat: 43.36746854
 eave_height_m: 8.8
 total_height_m: 9.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 195 S. 2nd St., Coos Bay, Coos County, Oregon.
 
-Status **finished**. GERS `a050078c-be02-4ee1-b45f-b1afd8a536a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a050078c-be02-4ee1-b45f-b1afd8a536a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002146.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

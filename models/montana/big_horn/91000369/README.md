@@ -12,8 +12,8 @@ gers_id: f5cabf53-a82d-4372-a2a8-9d1ebbdc057e
 status: finished
 publishable: true
 held_reason: null
-lon: -107.6078835
-lat: 45.7341365
+lon: -107.60786527272727
+lat: 45.73414290909091
 eave_height_m: 5.31
 total_height_m: 10.6
 materials:
@@ -42,7 +42,7 @@ index: models/montana/big_horn/index.yaml
 
 524 N. Custer Ave., Hardin, Big Horn County, Montana.
 
-Status **finished**. GERS `f5cabf53-a82d-4372-a2a8-9d1ebbdc057e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f5cabf53-a82d-4372-a2a8-9d1ebbdc057e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000369.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

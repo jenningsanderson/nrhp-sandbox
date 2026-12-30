@@ -12,8 +12,8 @@ gers_id: 88fc78d5-3871-4ad3-9cbd-fbb356b5ee5a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6999954
-lat: 45.5321383
+lon: -122.69998457142857
+lat: 45.5321559
 eave_height_m: 8.8
 total_height_m: 13.0
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 2359 NW. Overton St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `88fc78d5-3871-4ad3-9cbd-fbb356b5ee5a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `88fc78d5-3871-4ad3-9cbd-fbb356b5ee5a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000136.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

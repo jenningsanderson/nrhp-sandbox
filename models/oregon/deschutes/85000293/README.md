@@ -12,8 +12,8 @@ gers_id: 4f40d980-507b-471c-8790-a4c1584268f8
 status: finished
 publishable: true
 held_reason: null
-lon: -121.3156444
-lat: 44.0579672
+lon: -121.3156999
+lat: 44.057999422222224
 eave_height_m: 11.4
 total_height_m: 12.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/deschutes/index.yaml
 
 745 NW Wall, Bend, Deschutes County, Oregon.
 
-Status **finished**. GERS `4f40d980-507b-471c-8790-a4c1584268f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4f40d980-507b-471c-8790-a4c1584268f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85000293.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

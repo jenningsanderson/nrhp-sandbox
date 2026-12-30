@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 1314 SE 55th Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 161m2 vs nomination ground plan 60.5x53ft (297m2); fragment of house, needs rematch. GERS `84c85a08-453c-4414-a74e-1e6586925637`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 161m2 vs nomination ground plan 60.5x53ft (297m2); fragment of house, needs rematch. GERS `84c85a08-453c-4414-a74e-1e6586925637`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000607.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

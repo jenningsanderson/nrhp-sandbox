@@ -12,8 +12,8 @@ gers_id: 88ad4d15-5888-4828-8c7b-b57d358d5189
 status: finished
 publishable: true
 held_reason: null
-lon: -114.2446265
-lat: 46.0653981
+lon: -114.24458381111111
+lat: 46.06541765555556
 eave_height_m: 5.0
 total_height_m: 7.1
 materials:
@@ -41,7 +41,7 @@ index: models/montana/ravalli/index.yaml
 
 On L. Como, Darby, Ravalli County, Montana.
 
-Status **finished**. GERS `88ad4d15-5888-4828-8c7b-b57d358d5189`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `88ad4d15-5888-4828-8c7b-b57d358d5189`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000216.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

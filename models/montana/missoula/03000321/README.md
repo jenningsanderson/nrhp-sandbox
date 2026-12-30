@@ -12,8 +12,8 @@ gers_id: 90c46912-4856-4e36-9361-5a9e99294fe5
 status: finished
 publishable: true
 held_reason: null
-lon: -114.09065529699996
-lat: 47.033987644000035
+lon: -114.09049302857143
+lat: 47.034040485714286
 eave_height_m: null
 total_height_m: 3.1442253589630127
 materials:
@@ -40,7 +40,7 @@ index: models/montana/missoula/index.yaml
 
 6688 Grooms Rd., Evaro, Missoula County, Montana.
 
-Status **finished**. GERS `90c46912-4856-4e36-9361-5a9e99294fe5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `90c46912-4856-4e36-9361-5a9e99294fe5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/03000321.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

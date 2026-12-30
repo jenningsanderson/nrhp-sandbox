@@ -12,8 +12,8 @@ gers_id: d37a8318-0d57-42f0-8b7a-a5dcd0ec4ddf
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1613458
-lat: 46.2532868
+lon: -114.16134714615386
+lat: 46.25329265384615
 eave_height_m: 4.95
 total_height_m: 8.6
 materials:
@@ -42,7 +42,7 @@ index: models/montana/ravalli/index.yaml
 
 701 N. Fourth St., Hamilton, Ravalli County, Montana.
 
-Status **finished**. GERS `d37a8318-0d57-42f0-8b7a-a5dcd0ec4ddf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d37a8318-0d57-42f0-8b7a-a5dcd0ec4ddf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001284.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

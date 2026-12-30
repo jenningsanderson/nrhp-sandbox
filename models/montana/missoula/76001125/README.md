@@ -12,8 +12,8 @@ gers_id: 5c0b0e80-1995-40a3-9f47-f2c8969a2c0c
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9959132
-lat: 46.8732919
+lon: -113.99591283157895
+lat: 46.873232263157895
 eave_height_m: 8.45
 total_height_m: 20.25
 materials:
@@ -39,7 +39,7 @@ index: models/montana/missoula/index.yaml
 
 220 W. Broadway, Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `5c0b0e80-1995-40a3-9f47-f2c8969a2c0c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5c0b0e80-1995-40a3-9f47-f2c8969a2c0c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/76001125.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

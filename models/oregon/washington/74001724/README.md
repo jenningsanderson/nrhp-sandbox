@@ -12,8 +12,8 @@ gers_id: bfacfd3a-1b1a-4a41-932e-110a5a5edab3
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7648793
-lat: 45.3841813
+lon: -122.76494003636363
+lat: 45.3842396
 eave_height_m: 6.9
 total_height_m: 11.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/washington/index.yaml
 
 18815 SW Boones Ferry Rd., Tualatin, Washington County, Oregon.
 
-Status **finished**. GERS `bfacfd3a-1b1a-4a41-932e-110a5a5edab3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bfacfd3a-1b1a-4a41-932e-110a5a5edab3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001724.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

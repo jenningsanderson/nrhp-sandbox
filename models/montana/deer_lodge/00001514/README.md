@@ -12,8 +12,8 @@ gers_id: f6415dd6-1f89-416c-9edb-29fc7194a144
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9482543
-lat: 46.1304187
+lon: -112.94825684
+lat: 46.130436939999996
 eave_height_m: 5.0
 total_height_m: 7.72
 materials:
@@ -44,7 +44,7 @@ index: models/montana/deer_lodge/index.yaml
 
 325 East Front, Anaconda, Deer Lodge County, Montana.
 
-Status **finished**. GERS `f6415dd6-1f89-416c-9edb-29fc7194a144`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f6415dd6-1f89-416c-9edb-29fc7194a144`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00001514.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

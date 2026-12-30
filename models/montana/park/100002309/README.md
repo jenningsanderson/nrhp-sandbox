@@ -12,8 +12,8 @@ gers_id: 1253d52d-36fb-4554-bb75-b67b6b28dbf4
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5691911
-lat: 45.6492408
+lon: -110.56930363181819
+lat: 45.64931941818182
 eave_height_m: 5.78
 total_height_m: 5.95
 materials:
@@ -41,7 +41,7 @@ index: models/montana/park/index.yaml
 
 504 S. 13th St., Livingston, Park County, Montana.
 
-Status **finished**. GERS `1253d52d-36fb-4554-bb75-b67b6b28dbf4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1253d52d-36fb-4554-bb75-b67b6b28dbf4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100002309.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

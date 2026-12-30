@@ -12,8 +12,8 @@ gers_id: 91d98b4d-63fe-49a7-823d-8de9a83836cd
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6694032
-lat: 45.5321443
+lon: -122.66917596428571
+lat: 45.53194238571429
 eave_height_m: 24.5
 total_height_m: 25.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1401 N. Wheeler Ave./ 300 N. Winning St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `91d98b4d-63fe-49a7-823d-8de9a83836cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `91d98b4d-63fe-49a7-823d-8de9a83836cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/09000707.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

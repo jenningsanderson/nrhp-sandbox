@@ -42,7 +42,7 @@ index: models/oregon/deschutes/index.yaml
 
 606 NW Congress St., Bend, Deschutes County, Oregon.
 
-Status **held** — held: Footprint 213m2 rectangle 13.4x15.7m vs nomination 36x43ft (11x13.1m,144m2) bungalow; oversize/merges porch-garage mass, needs rematch. GERS `72ad8ba0-2184-4ad7-a30b-a88b8b25664b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 213m2 rectangle 13.4x15.7m vs nomination 36x43ft (11x13.1m,144m2) bungalow; oversize/merges porch-garage mass, needs rematch. GERS `72ad8ba0-2184-4ad7-a30b-a88b8b25664b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98000607.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

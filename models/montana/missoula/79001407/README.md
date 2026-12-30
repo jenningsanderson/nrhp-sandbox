@@ -12,8 +12,8 @@ gers_id: f0f685c8-b0fd-48c7-97c9-c0c6e6e49ee9
 status: finished
 publishable: true
 held_reason: null
-lon: -113.996105
-lat: 46.869672
+lon: -113.99611014285713
+lat: 46.86970964285714
 eave_height_m: 31.4
 total_height_m: 31.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/missoula/index.yaml
 
 104 S. Higgins Ave., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `f0f685c8-b0fd-48c7-97c9-c0c6e6e49ee9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f0f685c8-b0fd-48c7-97c9-c0c6e6e49ee9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001407.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

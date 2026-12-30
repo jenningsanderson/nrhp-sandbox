@@ -12,8 +12,8 @@ gers_id: 05422a50-12ee-4dfe-9000-066698eff10c
 status: finished
 publishable: true
 held_reason: null
-lon: -124.1282116
-lat: 44.1374282
+lon: -124.12820852631579
+lat: 44.137422021052636
 eave_height_m: 12.8
 total_height_m: 17.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 N of Florence on U.S. 101, Florence, Lane County, Oregon.
 
-Status **finished**. GERS `05422a50-12ee-4dfe-9000-066698eff10c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `05422a50-12ee-4dfe-9000-066698eff10c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002296.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

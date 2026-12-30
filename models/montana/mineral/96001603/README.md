@@ -12,8 +12,8 @@ gers_id: 0cbc9038-483b-4c81-b503-a0d76c00ea49
 status: finished
 publishable: true
 held_reason: null
-lon: -114.476281
-lat: 47.0024021
+lon: -114.47623805999999
+lat: 47.0023805
 eave_height_m: 4.37
 total_height_m: 8.03
 materials:
@@ -40,7 +40,7 @@ index: models/montana/mineral/index.yaml
 
 701 Railroad St., Alberton, Mineral County, Montana.
 
-Status **finished**. GERS `0cbc9038-483b-4c81-b503-a0d76c00ea49`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0cbc9038-483b-4c81-b503-a0d76c00ea49`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001603.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

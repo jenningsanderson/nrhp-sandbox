@@ -12,8 +12,8 @@ gers_id: 2b3b49f5-3a03-49ab-aec0-1f4cf9b6494e
 status: finished
 publishable: true
 held_reason: null
-lon: -124.1865338
-lat: 43.1772062
+lon: -124.18657695333333
+lat: 43.17720119333333
 eave_height_m: 4.3
 total_height_m: 16.5
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 210 E. Third St., Coquille, Coos County, Oregon.
 
-Status **finished**. GERS `2b3b49f5-3a03-49ab-aec0-1f4cf9b6494e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2b3b49f5-3a03-49ab-aec0-1f4cf9b6494e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001316.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

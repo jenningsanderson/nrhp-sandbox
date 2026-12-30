@@ -12,8 +12,8 @@ gers_id: ff748c48-d64f-4a5f-bfeb-3de51680ccbe
 status: finished
 publishable: true
 held_reason: null
-lon: -117.8239556
-lat: 44.7773555
+lon: -117.82395596923077
+lat: 44.777366046153844
 eave_height_m: 8.0
 total_height_m: 11.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/baker/index.yaml
 
 1522 Washington Ave., Baker, Baker County, Oregon.
 
-Status **finished**. GERS `ff748c48-d64f-4a5f-bfeb-3de51680ccbe`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ff748c48-d64f-4a5f-bfeb-3de51680ccbe`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89001857.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

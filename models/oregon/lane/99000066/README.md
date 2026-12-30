@@ -12,8 +12,8 @@ gers_id: 21767d3a-73d6-46cb-a7a4-e3caacc46d9c
 status: finished
 publishable: true
 held_reason: null
-lon: -123.1011095
-lat: 44.0217178
+lon: -123.10108863999999
+lat: 44.021720720000005
 eave_height_m: 6.5
 total_height_m: 10
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/lane/index.yaml
 
 595 Crest Dr., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `21767d3a-73d6-46cb-a7a4-e3caacc46d9c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `21767d3a-73d6-46cb-a7a4-e3caacc46d9c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000066.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

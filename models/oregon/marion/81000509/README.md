@@ -42,7 +42,7 @@ index: models/oregon/marion/index.yaml
 
 841, 835 and 821 Saginaw St., S., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `4be71a67-b3c1-4545-93d3-ba33db0fbe83`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4be71a67-b3c1-4545-93d3-ba33db0fbe83`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000509.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

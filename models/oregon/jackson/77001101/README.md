@@ -12,8 +12,8 @@ gers_id: 2fdf0d75-3029-419f-849a-22ed88a6a0b8
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7105733
-lat: 42.1930016
+lon: -122.71056063636364
+lat: 42.19300787272727
 eave_height_m: 6.6
 total_height_m: 10.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 91 Gresham St., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `2fdf0d75-3029-419f-849a-22ed88a6a0b8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2fdf0d75-3029-419f-849a-22ed88a6a0b8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77001101.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

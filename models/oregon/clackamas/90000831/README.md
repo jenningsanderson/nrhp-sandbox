@@ -12,8 +12,8 @@ gers_id: 0fd6ba98-a8c3-4ca2-b25f-8201dd2833e5
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7223316
-lat: 45.4034281
+lon: -122.72237261818182
+lat: 45.403427099999995
 eave_height_m: 3.4
 total_height_m: 4.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 16884 SW. Bryant Rd., Lake Oswego, Clackamas County, Oregon.
 
-Status **finished**. GERS `0fd6ba98-a8c3-4ca2-b25f-8201dd2833e5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0fd6ba98-a8c3-4ca2-b25f-8201dd2833e5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000831.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

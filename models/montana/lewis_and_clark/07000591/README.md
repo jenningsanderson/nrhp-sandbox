@@ -9,8 +9,8 @@ gers_id: 7d5dab0b-326a-4594-986f-fa0395f36867
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0327355
-lat: 46.5876815
+lon: -112.03272324782608
+lat: 46.58768132608695
 eave_height_m: 5.23
 total_height_m: 9.0
 materials:
@@ -57,7 +57,7 @@ Eave 5.9/ridge 9.0 inferred 2-story steep roof; Overture ML 5.23m below plausibl
 ## Anchor
 
 GERS `7d5dab0b-326a-4594-986f-fa0395f36867`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0327232, 46.5876813 (`models/model-anchors.json`),
+lon/lat -112.0327232, 46.5876813 (`models/montana/lewis_and_clark/footprints.json`),
 never the NRHP locator point. Local frame u at -28° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

@@ -12,8 +12,8 @@ gers_id: fbcc165d-3bbc-4282-98fd-2e8cdffdaf75
 status: finished
 publishable: true
 held_reason: null
-lon: -108.970137
-lat: 45.4846495
+lon: -108.97015117999999
+lat: 45.48463554
 eave_height_m: 6.39
 total_height_m: 11.4
 materials:
@@ -43,7 +43,7 @@ index: models/montana/carbon/index.yaml
 
 Main St., Joliet, Carbon County, Montana.
 
-Status **finished**. GERS `fbcc165d-3bbc-4282-98fd-2e8cdffdaf75`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fbcc165d-3bbc-4282-98fd-2e8cdffdaf75`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000884.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

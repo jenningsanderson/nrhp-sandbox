@@ -9,8 +9,8 @@ gers_id: 900044ba-8465-4e32-a152-5e3bde05721c
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0324435
-lat: 46.588809
+lon: -112.03241681428571
+lat: 46.58877834285715
 eave_height_m: 6.13
 total_height_m: 11.2
 materials:
@@ -48,7 +48,7 @@ Red brick lower two stories (brick texture), dark shingle steep roof + turret co
 granite/cream trim, dark accent glass/porch wood. No photo textures.
 
 ## Anchor / footprint
-GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = model-anchors.json anchor
+GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = footprints.json anchor
 (-112.0324168, 46.5887783), verified. Local frame x=east/front at -31.3 deg in plan;
 footprint local x[-10.85,5.08] y[-5.45,8.35] incl. porch/turret. Main block inset to
 12.2x9.2 m (text 40x30 ft); porch/turret account for excess, labeled. North footprint

@@ -12,8 +12,8 @@ gers_id: dea198f1-6e6b-462a-92a4-6681bb91c274
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9159731
-lat: 45.2931117
+lon: -108.91596945714286
+lat: 45.2930991
 eave_height_m: 4.72
 total_height_m: 10.15
 materials:
@@ -42,7 +42,7 @@ index: models/montana/carbon/index.yaml
 
 312 S. Second, Bridger, Carbon County, Montana.
 
-Status **finished**. GERS `dea198f1-6e6b-462a-92a4-6681bb91c274`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `dea198f1-6e6b-462a-92a4-6681bb91c274`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001242.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

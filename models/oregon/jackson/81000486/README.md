@@ -12,8 +12,8 @@ gers_id: 8bca5bae-bcd8-4a83-82e9-9bb926f748ab
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7127088
-lat: 42.1933367
+lon: -122.71276814285714
+lat: 42.193360285714284
 eave_height_m: 3.4
 total_height_m: 5.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/jackson/index.yaml
 
 1 Hillcrest St., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `8bca5bae-bcd8-4a83-82e9-9bb926f748ab`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8bca5bae-bcd8-4a83-82e9-9bb926f748ab`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000486.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

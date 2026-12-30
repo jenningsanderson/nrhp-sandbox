@@ -12,8 +12,8 @@ gers_id: 4924d724-4388-4498-9cd6-01cc95fbf83b
 status: finished
 publishable: true
 held_reason: null
-lon: -108.510304
-lat: 45.7743525
+lon: -108.51029880000002
+lat: 45.77437
 eave_height_m: 7.08
 total_height_m: 9.59
 materials:
@@ -42,7 +42,7 @@ index: models/montana/yellowstone/index.yaml
 
 209 S. 35th St., Billings, Yellowstone County, Montana.
 
-Status **finished**. GERS `4924d724-4388-4498-9cd6-01cc95fbf83b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4924d724-4388-4498-9cd6-01cc95fbf83b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002437.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

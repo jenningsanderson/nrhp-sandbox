@@ -12,8 +12,8 @@ gers_id: 11c7566b-c18d-4c4c-a9d0-7d7b9efff68e
 status: finished
 publishable: true
 held_reason: null
-lon: -110.7316401
-lat: 46.929226
+lon: -110.73156544444446
+lat: 46.929197333333335
 eave_height_m: 5.22
 total_height_m: 10.39
 materials:
@@ -44,7 +44,7 @@ index: models/montana/cascade/index.yaml
 
 200 S. Main St., Neihart, Cascade County, Montana.
 
-Status **finished**. GERS `11c7566b-c18d-4c4c-a9d0-7d7b9efff68e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `11c7566b-c18d-4c4c-a9d0-7d7b9efff68e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/03000089.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

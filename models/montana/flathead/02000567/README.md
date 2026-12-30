@@ -12,8 +12,8 @@ gers_id: 2828b06b-4ed3-4e58-9087-91c004f03565
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0288004
-lat: 48.0950397
+lon: -114.02883704444444
+lat: 48.095035644444444
 eave_height_m: 3.81
 total_height_m: 8.37
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 115 Swan River Rd., Swan River, Flathead County, Montana.
 
-Status **finished**. GERS `2828b06b-4ed3-4e58-9087-91c004f03565`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2828b06b-4ed3-4e58-9087-91c004f03565`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000567.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

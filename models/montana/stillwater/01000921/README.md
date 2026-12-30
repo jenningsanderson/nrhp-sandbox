@@ -12,8 +12,8 @@ gers_id: 3c17fb29-52c3-484c-b25c-cca07736ceea
 status: finished
 publishable: true
 held_reason: null
-lon: -109.54841020699996
-lat: 45.39422499300008
+lon: -109.54736424000001
+lat: 45.39470536
 eave_height_m: 3.2
 total_height_m: 5.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/stillwater/index.yaml
 
 West Rosebud Rd., Fishtail, Stillwater County, Montana.
 
-Status **finished**. GERS `3c17fb29-52c3-484c-b25c-cca07736ceea`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3c17fb29-52c3-484c-b25c-cca07736ceea`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01000921.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: ab3b5e1a-d45f-43fd-b0a2-aae4a15db32d
 status: finished
 publishable: true
 held_reason: null
-lon: -122.948364
-lat: 45.5742695
+lon: -122.94837493333333
+lat: 45.57427388333333
 eave_height_m: 3.6
 total_height_m: 5.8
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/washington/index.yaml
 
 26385 N. W. Groveland Dr., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `ab3b5e1a-d45f-43fd-b0a2-aae4a15db32d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ab3b5e1a-d45f-43fd-b0a2-aae4a15db32d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06001096.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

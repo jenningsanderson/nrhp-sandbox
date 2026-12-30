@@ -12,8 +12,8 @@ gers_id: 81fd5d7e-70fd-448b-b844-65f3fa3209c4
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9005207
-lat: 45.5490485
+lon: -122.90051529230769
+lat: 45.54904121538462
 eave_height_m: 7.2
 total_height_m: 10.9
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 NE of Hillsboro off U.S. 26, Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `81fd5d7e-70fd-448b-b844-65f3fa3209c4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `81fd5d7e-70fd-448b-b844-65f3fa3209c4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77001117.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

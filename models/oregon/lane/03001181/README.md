@@ -12,8 +12,8 @@ gers_id: f31bdac0-dff6-4904-8f54-5a41d98dfa0a
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0973334
-lat: 44.045317
+lon: -123.09735014285715
+lat: 44.04533071428572
 eave_height_m: 4.45
 total_height_m: 8.55
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/lane/index.yaml
 
 1312 Lincoln St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `f31bdac0-dff6-4904-8f54-5a41d98dfa0a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f31bdac0-dff6-4904-8f54-5a41d98dfa0a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/03001181.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

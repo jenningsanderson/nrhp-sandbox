@@ -41,7 +41,7 @@ index: models/oregon/marion/index.yaml
 
 360--372 State St., Salem, Marion County, Oregon.
 
-Status **held** — held: Footprint is 42x7m strip (301m2) vs nomination 75x80ft rectangular block; partial strip/merged party-wall mass needs rematch. GERS `5b63e470-db3e-4429-83b7-1eeeafd37003`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint is 42x7m strip (301m2) vs nomination 75x80ft rectangular block; partial strip/merged party-wall mass needs rematch. GERS `5b63e470-db3e-4429-83b7-1eeeafd37003`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003348.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

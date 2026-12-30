@@ -12,8 +12,8 @@ gers_id: 3afbfc81-1104-4b68-87eb-5e8faec1ea79
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0983436
-lat: 44.055831
+lon: -123.0983343
+lat: 44.05584613333333
 eave_height_m: 6.4
 total_height_m: 7.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 375 W. 4th St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `3afbfc81-1104-4b68-87eb-5e8faec1ea79`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3afbfc81-1104-4b68-87eb-5e8faec1ea79`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001055.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

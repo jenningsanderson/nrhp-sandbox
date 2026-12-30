@@ -12,8 +12,8 @@ gers_id: f0081e71-361f-4b98-a63d-4da7ff8f6deb
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8748337
-lat: 42.3284592
+lon: -122.8748049
+lat: 42.32833545714285
 eave_height_m: 13.8
 total_height_m: 14.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 204 N. Front St., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `f0081e71-361f-4b98-a63d-4da7ff8f6deb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f0081e71-361f-4b98-a63d-4da7ff8f6deb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003009.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

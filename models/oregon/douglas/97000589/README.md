@@ -39,7 +39,7 @@ index: models/oregon/douglas/index.yaml
 
 630 SE. Jackson St., Roseburg, Douglas County, Oregon.
 
-Status **held** — held: HELD footprint 499m2 truncated vs 80x90ft 669m2. GERS `9cc16d1f-b7e5-4d82-883a-9d56570e7b66`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 499m2 truncated vs 80x90ft 669m2. GERS `9cc16d1f-b7e5-4d82-883a-9d56570e7b66`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000589.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

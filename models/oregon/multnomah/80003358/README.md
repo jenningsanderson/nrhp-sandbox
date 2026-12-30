@@ -12,8 +12,8 @@ gers_id: 1b205872-4ecd-4519-916c-a131f8934c93
 status: finished
 publishable: true
 held_reason: null
-lon: -122.641935
-lat: 45.5039048
+lon: -122.64195104000001
+lat: 45.503917859999994
 eave_height_m: 6.9
 total_height_m: 11.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2324 SE Ivon St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `1b205872-4ecd-4519-916c-a131f8934c93`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1b205872-4ecd-4519-916c-a131f8934c93`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003358.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

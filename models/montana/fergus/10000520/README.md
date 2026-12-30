@@ -12,8 +12,8 @@ gers_id: 74f0bff0-e801-4daf-a503-c78b2520a82f
 status: finished
 publishable: true
 held_reason: null
-lon: -109.45689169999997
-lat: 47.08781963200005
+lon: -109.45690353999998
+lat: 47.08791928
 eave_height_m: 2.6
 total_height_m: 3.65
 materials:
@@ -43,7 +43,7 @@ index: models/montana/fergus/index.yaml
 
 Joyland Rd, Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `74f0bff0-e801-4daf-a503-c78b2520a82f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `74f0bff0-e801-4daf-a503-c78b2520a82f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/10000520.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

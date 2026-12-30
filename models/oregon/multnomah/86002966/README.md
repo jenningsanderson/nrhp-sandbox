@@ -12,8 +12,8 @@ gers_id: 8e270057-60c4-4e59-bd92-e910a413bc1a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6909907
-lat: 45.5240254
+lon: -122.69097536956522
+lat: 45.523994843478256
 eave_height_m: 14.4
 total_height_m: 14.950000000000001
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 120 N.W. Trinity Pl., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `8e270057-60c4-4e59-bd92-e910a413bc1a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8e270057-60c4-4e59-bd92-e910a413bc1a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002966.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

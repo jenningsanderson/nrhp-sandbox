@@ -12,8 +12,8 @@ gers_id: f55f9379-f322-43ca-a238-1fe433685af0
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7119349
-lat: 45.5206541
+lon: -122.71192343157894
+lat: 45.52066133157895
 eave_height_m: 6.4
 total_height_m: 7.3
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 2959 SW. Bennington Dr., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `f55f9379-f322-43ca-a238-1fe433685af0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f55f9379-f322-43ca-a238-1fe433685af0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000453.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

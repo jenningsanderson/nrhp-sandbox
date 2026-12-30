@@ -12,8 +12,8 @@ gers_id: 3161c23c-15a5-45af-92e4-ab6ab89d94ff
 status: finished
 publishable: true
 held_reason: null
-lon: -109.3582475
-lat: 47.0193792
+lon: -109.35821274545455
+lat: 47.019373990909095
 eave_height_m: 3.77
 total_height_m: 9.8
 materials:
@@ -43,7 +43,7 @@ index: models/montana/fergus/index.yaml
 
 MT 466 4.5 mi. SE of Lewistown, along Spring Cr., Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `3161c23c-15a5-45af-92e4-ab6ab89d94ff`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3161c23c-15a5-45af-92e4-ab6ab89d94ff`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001764.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

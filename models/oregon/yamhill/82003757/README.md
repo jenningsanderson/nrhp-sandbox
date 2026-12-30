@@ -12,8 +12,8 @@ gers_id: 6edfeedf-a547-4fd1-9fdb-47de1873956b
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3943166
-lat: 45.1005613
+lon: -123.39430657272727
+lat: 45.1005544
 eave_height_m: 6.6
 total_height_m: 9.2
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/yamhill/index.yaml
 
 147 NE Yamhill St., Sheridan, Yamhill County, Oregon.
 
-Status **finished**. GERS `6edfeedf-a547-4fd1-9fdb-47de1873956b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `6edfeedf-a547-4fd1-9fdb-47de1873956b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003757.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

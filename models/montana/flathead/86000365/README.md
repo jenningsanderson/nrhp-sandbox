@@ -12,8 +12,8 @@ gers_id: 336e7434-0c2c-4959-a067-cb957e01c9c2
 status: finished
 publishable: true
 held_reason: null
-lon: -108.20159249199997
-lat: 48.83092871800005
+lon: -114.20219196000001
+lat: 48.8307024
 eave_height_m: 3.4
 total_height_m: 6.1
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 SW shore of Bowman Lake, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `336e7434-0c2c-4959-a067-cb957e01c9c2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `336e7434-0c2c-4959-a067-cb957e01c9c2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000365.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

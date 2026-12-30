@@ -12,8 +12,8 @@ gers_id: c197e784-6244-46ff-a91d-8092d13c3d87
 status: finished
 publishable: true
 held_reason: null
-lon: -115.3835203
-lat: 47.744662
+lon: -115.3835268
+lat: 47.7446548
 eave_height_m: 3.0
 total_height_m: 4.75
 materials:
@@ -41,7 +41,7 @@ index: models/montana/sanders/index.yaml
 
 Plains / Thompson Falls Ranger District, Lolo NF, Thompson Falls, Sanders County, Montana.
 
-Status **finished**. GERS `c197e784-6244-46ff-a91d-8092d13c3d87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c197e784-6244-46ff-a91d-8092d13c3d87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100002774.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

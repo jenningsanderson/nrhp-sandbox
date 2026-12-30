@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/92000114.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Silver King Ranch Owen Byrnes Residence only (14 other resources omitted): 2-story peeled square-notched log cornerboards, steep hip capped small gable, central chimney, east shed porch log posts two doors pair windows, enclosed balcony above, west 1-story gabled wing. Photos east/north/SW viewed. Provisional match.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, models/montana/lewis_and_clark/footprints.json footprint ring vertex-mean):
 lon -112.56109408, lat 47.07184976; GERS 344f360a-190b-407f-a11d-aeb76b97be41;
 verified=False. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/

@@ -45,7 +45,7 @@ index: models/montana/gallatin/index.yaml
 
 5 Central Ave., Belgrade, Gallatin County, Montana.
 
-Status **held** — held: Tier B sculpt: 271m2 rectangle, 16.5m off, address-number mismatch vs irregular Queen Anne; held pending rematch.. GERS `ed3367dc-1e6f-42da-ab9c-22197069d8cc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Tier B sculpt: 271m2 rectangle, 16.5m off, address-number mismatch vs irregular Queen Anne; held pending rematch.. GERS `ed3367dc-1e6f-42da-ab9c-22197069d8cc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000217.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

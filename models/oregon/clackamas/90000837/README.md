@@ -12,8 +12,8 @@ gers_id: 16290898-714b-4138-abc4-03568825d30b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6703752
-lat: 45.4090625
+lon: -122.67036611111111
+lat: 45.409044744444444
 eave_height_m: 6.2
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 885 McVey Ave., Lake Oswego, Clackamas County, Oregon.
 
-Status **finished**. GERS `16290898-714b-4138-abc4-03568825d30b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `16290898-714b-4138-abc4-03568825d30b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000837.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

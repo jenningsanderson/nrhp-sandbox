@@ -12,8 +12,8 @@ gers_id: 14580402-2907-4e85-8c9c-95464c5af44d
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9942759
-lat: 45.5726874
+lon: -122.99425291052631
+lat: 45.57271992105263
 eave_height_m: 5.4
 total_height_m: 16.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 Scotch Church Rd., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `14580402-2907-4e85-8c9c-95464c5af44d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `14580402-2907-4e85-8c9c-95464c5af44d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001723.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

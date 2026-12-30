@@ -12,8 +12,8 @@ gers_id: 78b50d53-7aa6-4db3-9002-7ce5ba77ab26
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6082083
-lat: 45.3581621
+lon: -122.60828936666667
+lat: 45.35819175
 eave_height_m: 14.8
 total_height_m: 17.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 707 Main St., Oregon City, Clackamas County, Oregon.
 
-Status **finished**. GERS `78b50d53-7aa6-4db3-9002-7ce5ba77ab26`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `78b50d53-7aa6-4db3-9002-7ce5ba77ab26`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14000200.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

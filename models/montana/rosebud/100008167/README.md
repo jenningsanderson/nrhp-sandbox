@@ -12,8 +12,8 @@ gers_id: 50de6561-f772-4f9c-b888-01c3eed0ca24
 status: finished
 publishable: true
 held_reason: null
-lon: -106.365636
-lat: 45.324818
+lon: -106.36564539999999
+lat: 45.324811
 eave_height_m: 5.0
 total_height_m: 13.2
 materials:
@@ -41,7 +41,7 @@ index: models/montana/rosebud/index.yaml
 
 FS Rd. 4801, Custer Gallatin National Forest, Rosebud County, Montana.
 
-Status **finished**. GERS `50de6561-f772-4f9c-b888-01c3eed0ca24`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `50de6561-f772-4f9c-b888-01c3eed0ca24`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100008167.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

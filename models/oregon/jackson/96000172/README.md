@@ -41,7 +41,7 @@ index: models/oregon/jackson/index.yaml
 
 110 E. Sixth St., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `8ad64b3f-39c6-4cc5-8651-d1b766a93d41`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8ad64b3f-39c6-4cc5-8651-d1b766a93d41`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000172.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

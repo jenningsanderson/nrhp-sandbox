@@ -12,8 +12,8 @@ gers_id: d83b33a3-b4db-4730-bf9d-01ffd9bb5cf6
 status: finished
 publishable: true
 held_reason: null
-lon: -122.700405
-lat: 42.1893775
+lon: -122.70036374444446
+lat: 42.189381488888884
 eave_height_m: 6.4
 total_height_m: 10.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 912 Siskiyou Blvd., Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `d83b33a3-b4db-4730-bf9d-01ffd9bb5cf6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d83b33a3-b4db-4730-bf9d-01ffd9bb5cf6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002290.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Crawl models/<state>/<county>/<NRHP_ID>/sculpt.py, run each (final stage),
 capture model directly into <state>.parquet — valid GeoParquet, Hilbert-sorted,
-GLB blob, Polygon-Z envelope (footprint if in anchor registry, else anchor point
-buffered by model bounds), provenance/review columns. Ships every building with a model, quality
+GLB blob, Polygon-Z envelope (a small square around the location in the index), provenance/review columns. Ships every building with a model, quality
 noted honestly (scores/verdict/footprint fit); only no-model or
 truly-impossible entries are skipped and listed.
 Usage: uv run build-state-parquet montana [--out montana.parquet] [--limit N]
@@ -60,11 +59,6 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("state_dir"); ap.add_argument("--out"); ap.add_argument("--limit", type=int)
     a = ap.parse_args(); state = Path(a.state_dir); state = (state if state.is_dir() else Path("models") / a.state_dir).resolve(); out = Path(a.out or f"{state.name}.parquet")
     footprints.ensure(state.name)
-    anchors = {}
-    reg = state.parent / "model-anchors.json"
-    if reg.exists():
-        try: anchors = {g: v for g, v in json.loads(reg.read_text())["anchors"].items() if v.get("verified")}
-        except Exception: anchors = {}
     repo_path = lambda p: p.relative_to(state.parents[1]).as_posix()  # the file is public: no local paths
     public = state.parents[1] / "public" / "models" / state.name
     public.mkdir(parents=True, exist_ok=True)  # older scripts write here without creating it
@@ -125,8 +119,6 @@ def main():
                 for p in bdir.iterdir():
                     if p.name not in before and p.suffix in (".gltf", ".png", ".glb"): p.unlink()
             lon, lat = web.get("lon"), web.get("lat")
-            anch = anchors.get(e.get("gersId") or "", {}) if isinstance(anchors, dict) else {}
-            if isinstance(anch, dict) and anch.get("lon"): lon, lat = anch["lon"], anch["lat"]
             if lon is None: skipped.append(ref+":no-anchor"); progress.finished(label, "no location in the index" + (" (held)" if e.get("status") == "held" else "")); continue
             h = float(web.get("total") or web.get("eave") or 10)
             d = 0.0001

@@ -12,8 +12,8 @@ gers_id: 218c29b3-2d8a-4088-8a92-ef89780bfa53
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9723875
-lat: 44.8431453
+lon: -122.97235597272729
+lat: 44.843077936363635
 eave_height_m: 6.0
 total_height_m: 9.0
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/marion/index.yaml
 
 4292 Delaney Rd. SE, Salem, Marion County, Oregon.
 
-Status **finished**. GERS `218c29b3-2d8a-4088-8a92-ef89780bfa53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `218c29b3-2d8a-4088-8a92-ef89780bfa53`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/04000729.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

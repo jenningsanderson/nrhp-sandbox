@@ -12,8 +12,8 @@ gers_id: 48906af7-2806-4faf-adc3-8aadc5ed3e79
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0950314
-lat: 46.5104356
+lon: -114.09503222857143
+lat: 46.51045727142857
 eave_height_m: 4.51
 total_height_m: 8.35
 materials:
@@ -41,7 +41,7 @@ index: models/montana/ravalli/index.yaml
 
 217 Buck St., Stevensville, Ravalli County, Montana.
 
-Status **finished**. GERS `48906af7-2806-4faf-adc3-8aadc5ed3e79`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `48906af7-2806-4faf-adc3-8aadc5ed3e79`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000729.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

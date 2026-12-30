@@ -12,8 +12,8 @@ gers_id: d214497b-5d24-4035-a8df-ffa94e8c89bb
 status: finished
 publishable: true
 held_reason: null
-lon: -113.54444948799994
-lat: 48.33547718400007
+lon: -113.54539208000001
+lat: 48.33597578
 eave_height_m: 2.6
 total_height_m: 4.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 E side of Park Creek Trail past crossing of Fielding-Coal Creek Trail, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `d214497b-5d24-4035-a8df-ffa94e8c89bb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d214497b-5d24-4035-a8df-ffa94e8c89bb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86003701.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

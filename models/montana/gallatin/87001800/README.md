@@ -12,8 +12,8 @@ gers_id: a88127c3-7951-4e90-bdd4-3801c7a0b8bc
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0380434
-lat: 45.6800451
+lon: -111.03808491666666
+lat: 45.68004513333333
 eave_height_m: 29.5
 total_height_m: 10.6
 materials:
@@ -44,7 +44,7 @@ index: models/montana/gallatin/index.yaml
 
 24 W. Mendenhall, Bozeman, Gallatin County, Montana.
 
-Status **finished**. GERS `a88127c3-7951-4e90-bdd4-3801c7a0b8bc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a88127c3-7951-4e90-bdd4-3801c7a0b8bc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001800.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

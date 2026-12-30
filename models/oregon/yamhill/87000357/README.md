@@ -12,8 +12,8 @@ gers_id: 3ab563d9-cf8b-4802-bc78-b26239c5c939
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0803225
-lat: 45.222056
+lon: -123.08033660000001
+lat: 45.222083
 eave_height_m: 4.5
 total_height_m: 8.6
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/yamhill/index.yaml
 
 411 Oak St., Dayton, Yamhill County, Oregon.
 
-Status **finished**. GERS `3ab563d9-cf8b-4802-bc78-b26239c5c939`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3ab563d9-cf8b-4802-bc78-b26239c5c939`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000357.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

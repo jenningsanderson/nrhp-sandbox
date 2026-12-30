@@ -12,8 +12,8 @@ gers_id: 44e03f76-5826-460c-a4ef-eaf52b62a037
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9242571
-lat: 44.6038203
+lon: -122.92430154285715
+lat: 44.60386008571429
 eave_height_m: 4.2
 total_height_m: 6.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/linn/index.yaml
 
 35168 Tennessee Rd., Lebanon, Linn County, Oregon.
 
-Status **finished**. GERS `44e03f76-5826-460c-a4ef-eaf52b62a037`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `44e03f76-5826-460c-a4ef-eaf52b62a037`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001045.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

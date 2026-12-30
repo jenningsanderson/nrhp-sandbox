@@ -12,8 +12,8 @@ gers_id: 3c849a20-a849-4127-857e-4952de923809
 status: finished
 publishable: true
 held_reason: null
-lon: -113.30111504899997
-lat: 46.33382228200003
+lon: -113.30103471428572
+lat: 46.33371657142857
 eave_height_m: 3.6
 total_height_m: 7.0
 materials:
@@ -39,7 +39,7 @@ index: models/montana/granite/index.yaml
 
 Roughly bounded by Brown, First, and Holland Sts., Philipsburg, Granite County, Montana.
 
-Status **finished**. GERS `3c849a20-a849-4127-857e-4952de923809`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3c849a20-a849-4127-857e-4952de923809`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002790.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

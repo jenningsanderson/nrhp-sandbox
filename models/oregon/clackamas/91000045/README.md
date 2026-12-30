@@ -12,8 +12,8 @@ gers_id: 7ea34f70-4f21-4af1-a386-f75d4793af91
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6720564
-lat: 45.4098331
+lon: -122.67202991818182
+lat: 45.40983220909091
 eave_height_m: 5.4
 total_height_m: 9.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 1125 Maple St., Lake Oswego, Clackamas County, Oregon.
 
-Status **finished**. GERS `7ea34f70-4f21-4af1-a386-f75d4793af91`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7ea34f70-4f21-4af1-a386-f75d4793af91`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000045.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -3,14 +3,14 @@
 
 Montana and Washington scripts root their model in a footprint read from
 .cache-nrhp-match/, which isn't in git. ensure() fills in whatever is
-missing: first from models/model-anchors.json (in git, the footprints the
-models were sculpted from), then from Overture's public S3 bucket. Oregon
+missing: first from models/<state>/<county>/footprints.json (in git, the
+footprints the models were sculpted from), then from Overture's public S3 bucket. Oregon
 needs no cache; its footprints are in conflation/oregon/queue.json.
 
 build-state-parquet and the shared helpers in manual/ call this. To fill a
 cache by hand: uv run refill-footprints montana
 """
-import argparse, json, os, sys, tempfile
+import argparse, json, os, struct, sys, tempfile
 from pathlib import Path
 
 import yaml
@@ -65,11 +65,39 @@ def _fetch(gers, points, pinned):
              "num_floors": r["num_floors"]} for r in table.to_pylist()]
 
 
-def _archived(gers):
-    path = ROOT / "models/model-anchors.json"
-    anchors = json.loads(path.read_text())["anchors"] if path.exists() else {}
-    return [{"id": g, "geometry_wkb_hex": anchors[g]["footprintWkbHex"]}
-            for g in sorted(gers) if (anchors.get(g) or {}).get("footprintWkbHex")]
+def saved(root=None, state="*"):
+    """GERS id -> WKB hex, for the footprints kept in git."""
+    out = {}
+    for path in sorted((root or ROOT).glob(f"models/{state}/*/footprints.json")):
+        out.update(json.loads(path.read_text()))
+    return out
+
+
+def rings(wkb_hex):
+    """[outer ring, *holes] as (lon, lat) points, closing point included.
+
+    A MultiPolygon gives the part whose outer ring has the most points."""
+    raw = bytes.fromhex(wkb_hex); off = 0
+
+    def read(fmt):
+        nonlocal off
+        values = struct.unpack_from(("<" if raw[0] == 1 else ">") + fmt, raw, off)
+        off += struct.calcsize("<" + fmt)
+        return values
+
+    def geometry():
+        nonlocal off
+        off += 1
+        kind, count = read("II")
+        if kind % 1000 == 6:
+            return max((geometry() for _ in range(count)), key=lambda part: len(part[0]))
+        return [[read("dd") for _ in range(read("I")[0])] for _ in range(count)]
+    return geometry()
+
+
+def origin(ring):
+    """The (lon, lat) a model is placed at: the mean of its ring's points."""
+    return sum(p[0] for p in ring) / len(ring), sum(p[1] for p in ring) / len(ring)
 
 
 def ensure(state, gers=None):
@@ -86,7 +114,8 @@ def ensure(state, gers=None):
     missing = ({gers} if gers else set(wanted)) - have
     if not missing:
         return
-    found = _archived(missing)
+    kept = saved(ROOT, state)
+    found = [{"id": g, "geometry_wkb_hex": kept[g]} for g in sorted(missing) if g in kept]
     left = missing - {b["id"] for b in found}
     if left:
         near = [wanted.get(g) for g in left]

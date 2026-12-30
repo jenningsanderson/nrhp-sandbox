@@ -12,8 +12,8 @@ gers_id: ab9775ea-e62b-427b-a6da-7f36f1e5b736
 status: finished
 publishable: true
 held_reason: null
-lon: -113.96681
-lat: 46.8844536
+lon: -113.96682546153846
+lat: 46.88445652307692
 eave_height_m: 5.45
 total_height_m: 10.6
 materials:
@@ -41,7 +41,7 @@ index: models/montana/missoula/index.yaml
 
 1209 Lolo St., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `ab9775ea-e62b-427b-a6da-7f36f1e5b736`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ab9775ea-e62b-427b-a6da-7f36f1e5b736`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000500.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

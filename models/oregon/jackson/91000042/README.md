@@ -12,8 +12,8 @@ gers_id: ba969b25-d18e-4b2c-ad03-19e354ee79b3
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8561784
-lat: 42.3305506
+lon: -122.85616841111111
+lat: 42.330590566666665
 eave_height_m: 4.2
 total_height_m: 8.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/jackson/index.yaml
 
 1307 Queen Anne Ave., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `ba969b25-d18e-4b2c-ad03-19e354ee79b3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ba969b25-d18e-4b2c-ad03-19e354ee79b3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000042.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

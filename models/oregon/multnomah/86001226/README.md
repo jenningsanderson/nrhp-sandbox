@@ -12,8 +12,8 @@ gers_id: 9437f5ef-02c5-4a56-9195-7102501649e1
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4871356
-lat: 45.5486228
+lon: -122.4871179111111
+lat: 45.54861028888889
 eave_height_m: 6.8
 total_height_m: 9.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 17111 NE Sandy Blvd., Gresham, Multnomah County, Oregon.
 
-Status **finished**. GERS `9437f5ef-02c5-4a56-9195-7102501649e1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9437f5ef-02c5-4a56-9195-7102501649e1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86001226.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

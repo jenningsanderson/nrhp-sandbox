@@ -12,8 +12,8 @@ gers_id: f875e5c3-948b-44b1-b458-60fba503b134
 status: finished
 publishable: true
 held_reason: null
-lon: -114.29953683099995
-lat: 45.61892395400008
+lon: -114.29958856
+lat: 45.6188732
 eave_height_m: null
 total_height_m: null
 materials:
@@ -39,7 +39,7 @@ index: models/montana/ravalli/index.yaml
 
 S of Conner in Bitterroot National Forest, Conner, Ravalli County, Montana.
 
-Status **finished**. GERS `f875e5c3-948b-44b1-b458-60fba503b134`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f875e5c3-948b-44b1-b458-60fba503b134`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001099.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: bc78a238-abf5-44d0-9988-7381b303d4cd
 status: finished
 publishable: true
 held_reason: null
-lon: -108.39111144699996
-lat: 48.85022240400008
+lon: -108.39099182
+lat: 48.850279
 eave_height_m: 2.75
 total_height_m: 4.55
 materials:
@@ -42,7 +42,7 @@ index: models/montana/blaine/index.yaml
 
 MT 241, S. of the Canadian border, Turner, Blaine County, Montana.
 
-Status **finished**. GERS `bc78a238-abf5-44d0-9988-7381b303d4cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bc78a238-abf5-44d0-9988-7381b303d4cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98001338.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="02000724"; NAME="Temple Emanu-El"; GERS="a1bba443-eab6-4fcb-8560-0017c169fe9c"
-ANCHOR_LON=-112.03236787777777; ANCHOR_LAT=46.58981124444445  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.03236787777777; ANCHOR_LAT=46.58981124444445  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=-29.7  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.55, 0.5, 0.44, 1]; ROOF=[0.2, 0.2, 0.22, 1]; ACCENT=[0.35, 0.2, 0.14, 1]; TEXTURE="stone"
 EAVE=9.45; TOTAL=12.4

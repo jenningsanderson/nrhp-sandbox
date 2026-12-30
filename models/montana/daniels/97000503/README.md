@@ -12,8 +12,8 @@ gers_id: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
 status: finished
 publishable: true
 held_reason: null
-lon: -105.4650081
-lat: 48.7730938
+lon: -105.46501917777778
+lat: 48.77314176666667
 eave_height_m: 4.31
 total_height_m: 10.6
 materials:
@@ -42,7 +42,7 @@ index: models/montana/daniels/index.yaml
 
 Approximately 2 mi. W of MT 13 and 2 mi. SW of Scobey, Scobey, Daniels County, Montana.
 
-Status **finished**. GERS `9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000503.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

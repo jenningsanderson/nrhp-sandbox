@@ -12,8 +12,8 @@ gers_id: 76ffbb97-e8cf-44a4-95c7-f1f19c68d74d
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8577505
-lat: 45.141769
+lon: -122.857735
+lat: 45.141750200000004
 eave_height_m: 7.8
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 199 N. Front St., Woodburn, Marion County, Oregon.
 
-Status **finished**. GERS `76ffbb97-e8cf-44a4-95c7-f1f19c68d74d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `76ffbb97-e8cf-44a4-95c7-f1f19c68d74d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001049.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

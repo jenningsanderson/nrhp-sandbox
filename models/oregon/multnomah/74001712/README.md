@@ -12,8 +12,8 @@ gers_id: 12a30ab5-b695-442e-ac96-f048b52086ad
 status: finished
 publishable: true
 held_reason: null
-lon: -122.661406
-lat: 45.4652937
+lon: -122.66142132222222
+lat: 45.465284588888885
 eave_height_m: 4.4
 total_height_m: 12.8
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 Foot of SE Spokane St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `12a30ab5-b695-442e-ac96-f048b52086ad`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `12a30ab5-b695-442e-ac96-f048b52086ad`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001712.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

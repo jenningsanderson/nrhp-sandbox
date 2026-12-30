@@ -48,7 +48,7 @@ brick balustrades approximated with roof material (writer limit).
 ## Anchor / footprint — MISMATCH, unverified
 Index GERS 9ea0efbd-3ad6-4412-86c1-479ae23f4e7f is a 9.18x8.62 m garage rectangle at
 516 N. Raleigh, 22 m south of the house; anchor (-112.028143, 46.5892668) is marked
-verified=False in model-anchors.json. House footprint GERS 1adbf887-387f-498d-a7df-
+verified=False in footprints.json. House footprint GERS 1adbf887-387f-498d-a7df-
 2631feae4226 (OSM w833401334) is not in the anchor registry / local cache, so this
 candidate is rooted on the index anchor with inferred square-plan dimensions
 (main 10x10 m). Coordinator must rematch and re-anchor before publishing. Heights:

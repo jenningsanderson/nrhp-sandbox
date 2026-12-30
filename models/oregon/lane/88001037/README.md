@@ -12,8 +12,8 @@ gers_id: 1808dee8-3c8d-40cb-895d-3d2e63ed18ca
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0628415
-lat: 44.0465975
+lon: -123.0628523857143
+lat: 44.04659554285714
 eave_height_m: 3.7
 total_height_m: 7.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 1973 Garden Ave., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `1808dee8-3c8d-40cb-895d-3d2e63ed18ca`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1808dee8-3c8d-40cb-895d-3d2e63ed18ca`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001037.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

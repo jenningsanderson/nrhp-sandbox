@@ -12,8 +12,8 @@ gers_id: 832320c4-b978-4e83-942d-b71cfe270a11
 status: finished
 publishable: true
 held_reason: null
-lon: -108.1449028
-lat: 45.9500619
+lon: -108.14494278571429
+lat: 45.950045671428576
 eave_height_m: 3.57
 total_height_m: 5.0
 materials:
@@ -41,7 +41,7 @@ index: models/montana/yellowstone/index.yaml
 
 2291 2nd St. W., Ballantine, Yellowstone County, Montana.
 
-Status **finished**. GERS `832320c4-b978-4e83-942d-b71cfe270a11`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `832320c4-b978-4e83-942d-b71cfe270a11`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100001033.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

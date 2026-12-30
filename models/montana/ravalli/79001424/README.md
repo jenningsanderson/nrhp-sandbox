@@ -12,8 +12,8 @@ gers_id: 1633a050-83ed-49e5-a0b9-ef91f07589af
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1578127
-lat: 46.2444027
+lon: -114.15777695555556
+lat: 46.24443342222222
 eave_height_m: 6.5
 total_height_m: 20.1
 materials:
@@ -39,7 +39,7 @@ index: models/montana/ravalli/index.yaml
 
 225 Bedford St., Hamilton, Ravalli County, Montana.
 
-Status **finished**. GERS `1633a050-83ed-49e5-a0b9-ef91f07589af`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1633a050-83ed-49e5-a0b9-ef91f07589af`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79001424.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

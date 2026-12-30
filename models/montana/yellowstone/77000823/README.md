@@ -12,8 +12,8 @@ gers_id: 9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5183058
-lat: 45.780419
+lon: -108.51829742857142
+lat: 45.78039985714286
 eave_height_m: 6.42
 total_height_m: 13.4
 materials:
@@ -40,7 +40,7 @@ index: models/montana/yellowstone/index.yaml
 
 105 Clark Ave., Billings, Yellowstone County, Montana.
 
-Status **finished**. GERS `9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77000823.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

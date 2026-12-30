@@ -12,8 +12,8 @@ gers_id: 7587593e-d366-4e64-b0a5-fc4964ddde3a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.5945165
-lat: 45.4889544
+lon: -122.59452743333333
+lat: 45.48893555
 eave_height_m: 8.6
 total_height_m: 9.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 6615 SE Foster Rd., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `7587593e-d366-4e64-b0a5-fc4964ddde3a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7587593e-d366-4e64-b0a5-fc4964ddde3a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007861.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

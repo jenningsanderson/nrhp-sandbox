@@ -12,8 +12,8 @@ gers_id: d6808904-605c-490e-baec-30d6f8f710fb
 status: finished
 publishable: true
 held_reason: null
-lon: -113.5796423
-lat: 46.881569
+lon: -113.57960036666667
+lat: 46.88158213333333
 eave_height_m: 6.4
 total_height_m: 13.9
 materials:
@@ -41,7 +41,7 @@ index: models/montana/missoula/index.yaml
 
 220 Potomac Rd., Potomac, Missoula County, Montana.
 
-Status **finished**. GERS `d6808904-605c-490e-baec-30d6f8f710fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d6808904-605c-490e-baec-30d6f8f710fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92000244.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 09201d6c-a003-40da-aa30-2fda4cefe8ba
 status: finished
 publishable: true
 held_reason: null
-lon: -106.675213
-lat: 46.2677702
+lon: -106.67522256666666
+lat: 46.26780951111111
 eave_height_m: 5.0
 total_height_m: 18.6
 materials:
@@ -41,7 +41,7 @@ index: models/montana/rosebud/index.yaml
 
 1250 Main St., Forsyth, Rosebud County, Montana.
 
-Status **finished**. GERS `09201d6c-a003-40da-aa30-2fda4cefe8ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `09201d6c-a003-40da-aa30-2fda4cefe8ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000807.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

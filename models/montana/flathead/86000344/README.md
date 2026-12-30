@@ -12,8 +12,8 @@ gers_id: db2bab72-d4af-4cac-ba74-aca4782c3d2d
 status: finished
 publishable: true
 held_reason: null
-lon: -113.7385023
-lat: 48.6093149
+lon: -113.73850262
+lat: 48.609321220000005
 eave_height_m: 3.0
 total_height_m: 4.05
 materials:
@@ -43,7 +43,7 @@ index: models/montana/flathead/index.yaml
 
 Jct. of Gunsight Pass Trail and the Continental Divide, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `db2bab72-d4af-4cac-ba74-aca4782c3d2d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `db2bab72-d4af-4cac-ba74-aca4782c3d2d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000344.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

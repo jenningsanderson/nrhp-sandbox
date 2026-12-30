@@ -12,8 +12,8 @@ gers_id: e3d15f19-7dfe-42f5-bd44-0e52b0c37363
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7491186
-lat: 45.4708414
+lon: -122.74913760000001
+lat: 45.47083993846154
 eave_height_m: 5.7
 total_height_m: 8.75
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/washington/index.yaml
 
 6750 S.W. Oleson Rd., Portland, Washington County, Oregon.
 
-Status **finished**. GERS `e3d15f19-7dfe-42f5-bd44-0e52b0c37363`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e3d15f19-7dfe-42f5-bd44-0e52b0c37363`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003340.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

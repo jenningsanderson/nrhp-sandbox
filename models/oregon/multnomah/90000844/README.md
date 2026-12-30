@@ -12,8 +12,8 @@ gers_id: eff91202-6c68-4af5-8369-5a29cfb4f8ff
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4068624
-lat: 45.5370796
+lon: -122.40673211272727
+lat: 45.53701102181818
 eave_height_m: 9.0
 total_height_m: 12.5
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 2126 SW. Halsey St., Troutdale, Multnomah County, Oregon.
 
-Status **finished**. GERS `eff91202-6c68-4af5-8369-5a29cfb4f8ff`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `eff91202-6c68-4af5-8369-5a29cfb4f8ff`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000844.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

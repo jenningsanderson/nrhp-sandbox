@@ -12,8 +12,8 @@ gers_id: 98bbfbc3-6532-45c2-879f-25450976bb39
 status: finished
 publishable: true
 held_reason: null
-lon: -119.1953469
-lat: 45.7417991
+lon: -119.19532706
+lat: 45.7418238
 eave_height_m: 7.6
 total_height_m: 9.2
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/umatilla/index.yaml
 
 20 S. Bonanza St., Echo, Umatilla County, Oregon.
 
-Status **finished**. GERS `98bbfbc3-6532-45c2-879f-25450976bb39`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `98bbfbc3-6532-45c2-879f-25450976bb39`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000899.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

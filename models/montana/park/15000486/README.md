@@ -12,8 +12,8 @@ gers_id: a1fdcee8-6bdb-43ac-a526-7d1b37209c32
 status: finished
 publishable: true
 held_reason: null
-lon: -110.7058766
-lat: 45.0317953
+lon: -110.70586356000001
+lat: 45.03179854
 eave_height_m: 2.68
 total_height_m: 4.75
 materials:
@@ -41,7 +41,7 @@ index: models/montana/park/index.yaml
 
 2nd St., Gardiner, Park County, Montana.
 
-Status **finished**. GERS `a1fdcee8-6bdb-43ac-a526-7d1b37209c32`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a1fdcee8-6bdb-43ac-a526-7d1b37209c32`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000486.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

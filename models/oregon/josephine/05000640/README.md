@@ -12,8 +12,8 @@ gers_id: ba5444fd-ce67-4a6d-abf9-b32a2e904b1f
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3266187
-lat: 42.4376758
+lon: -123.32658813999998
+lat: 42.43769666
 eave_height_m: 9.2
 total_height_m: 19.25
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/josephine/index.yaml
 
 143 SE "H" St., Grants Pass, Josephine County, Oregon.
 
-Status **finished**. GERS `ba5444fd-ce67-4a6d-abf9-b32a2e904b1f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ba5444fd-ce67-4a6d-abf9-b32a2e904b1f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000640.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

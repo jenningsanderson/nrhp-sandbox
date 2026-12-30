@@ -12,8 +12,8 @@ gers_id: 51520685-5e42-4258-8bff-6401e7f56aba
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7098543
-lat: 45.4682845
+lon: -122.70981384
+lat: 45.46820724
 eave_height_m: 4.5
 total_height_m: 6.2
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 7688 SW Capitol Hwy., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `51520685-5e42-4258-8bff-6401e7f56aba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `51520685-5e42-4258-8bff-6401e7f56aba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100005016.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

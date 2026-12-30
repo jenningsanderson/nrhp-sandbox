@@ -41,7 +41,7 @@ index: models/oregon/yamhill/index.yaml
 
 37845 SW. Dent Rd., Willamina, Yamhill County, Oregon.
 
-Status **held** — held: Footprint 259m2 long rectangle 24.1x11.3m height2.1m does not match Gothic Revival main house photo/plan; likely barn/other ranch building in 6-feature ensemble; needs rematch. GERS `03fdb4aa-db9f-4511-96fc-d12966571659`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 259m2 long rectangle 24.1x11.3m height2.1m does not match Gothic Revival main house photo/plan; likely barn/other ranch building in 6-feature ensemble; needs rematch. GERS `03fdb4aa-db9f-4511-96fc-d12966571659`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000483.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

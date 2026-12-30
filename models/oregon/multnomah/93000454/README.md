@@ -12,8 +12,8 @@ gers_id: 1b3b718d-ce3f-4d55-b2e2-5e1564ad354f
 status: finished
 publishable: true
 held_reason: null
-lon: -122.650159
-lat: 45.5359555
+lon: -122.65015717692307
+lat: 45.53595984615385
 eave_height_m: 7.2
 total_height_m: 12.7
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 1810 NE. Fifteenth Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `1b3b718d-ce3f-4d55-b2e2-5e1564ad354f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1b3b718d-ce3f-4d55-b2e2-5e1564ad354f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000454.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

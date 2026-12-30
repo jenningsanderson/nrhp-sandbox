@@ -12,8 +12,8 @@ gers_id: a72404b3-5093-4a97-bec0-58fe8e551444
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0309371
-lat: 44.9434287
+lon: -123.03089503999999
+lat: 44.9434471
 eave_height_m: 10.7
 total_height_m: 14.1
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/marion/index.yaml
 
 528 Cottage St., NE, Salem, Marion County, Oregon.
 
-Status **finished**. GERS `a72404b3-5093-4a97-bec0-58fe8e551444`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a72404b3-5093-4a97-bec0-58fe8e551444`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000510.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

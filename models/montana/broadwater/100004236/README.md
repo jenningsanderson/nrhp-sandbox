@@ -12,8 +12,8 @@ gers_id: 52b35b29-0782-45c4-adf3-da7fa278d26c
 status: finished
 publishable: true
 held_reason: null
-lon: -111.5178274
-lat: 46.3192069
+lon: -111.5177546
+lat: 46.31921097142857
 eave_height_m: 5.4
 total_height_m: 10.09
 materials:
@@ -42,7 +42,7 @@ index: models/montana/broadwater/index.yaml
 
 131 South Spruce Street, Townsend, Broadwater County, Montana.
 
-Status **finished**. GERS `52b35b29-0782-45c4-adf3-da7fa278d26c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `52b35b29-0782-45c4-adf3-da7fa278d26c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100004236.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

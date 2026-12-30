@@ -9,8 +9,8 @@ gers_id: bdf61312-c44d-4ecf-9fe2-ca45840e00e6
 status: held
 publishable: false
 held_reason: Rebuild judge held 2026-12-29; see sculpting/90000723/JUDGE.md
-lon: -112.453771
-lat: 46.7972655
+lon: -112.45376759999999
+lat: 46.7972474
 eave_height_m: 4.21
 total_height_m: 5.76
 materials:
@@ -34,7 +34,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `bdf61312-c44d-4ecf-9fe2-ca45840e00e6`
 - Anchor (sculpt origin): lon -112.45376759999999, lat 46.7972474 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from `models/montana/lewis_and_clark/footprints.json`
   (footprint source: cache:overture-montana.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 4.21 m, total 5.76 m. Eave 4.21m/ridge 5.76m from index (Overture height); 60x25ft cabin per nomination.

@@ -9,8 +9,8 @@ gers_id: b51f0a49-6558-4dbf-9bbe-78dd14246cd1
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0339222
-lat: 46.5873165
+lon: -112.0339291125
+lat: 46.587280625
 eave_height_m: 5.57
 total_height_m: 7.05
 materials:
@@ -34,7 +34,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `b51f0a49-6558-4dbf-9bbe-78dd14246cd1`
 - Anchor (sculpt origin): lon -112.0339291125, lat 46.587280625 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from `models/montana/lewis_and_clark/footprints.json`
   (footprint source: conflation/montana-review-queue.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 4.3 m, total 7.05 m. Eave 4.3m/ridge 7.05m: index total 7.05m (Overture height); 1.5-story stone barn proportions from nomination photos.

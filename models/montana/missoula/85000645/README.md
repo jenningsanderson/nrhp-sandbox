@@ -12,8 +12,8 @@ gers_id: 21256d34-a351-4f30-9a6b-4e90a8576646
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9978488
-lat: 46.8622873
+lon: -113.99780798333332
+lat: 46.862266299999995
 eave_height_m: 9.63
 total_height_m: 9.63
 materials:
@@ -39,7 +39,7 @@ index: models/montana/missoula/index.yaml
 
 400-422 Roosevelt Ave., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `21256d34-a351-4f30-9a6b-4e90a8576646`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `21256d34-a351-4f30-9a6b-4e90a8576646`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85000645.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

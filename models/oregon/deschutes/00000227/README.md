@@ -41,7 +41,7 @@ index: models/oregon/deschutes/index.yaml
 
 1535 NW Awbrey Rd., Bend, Deschutes County, Oregon.
 
-Status **held** — held: Footprint 201m2 rectangle 18.6x10.7m vs nomination 25x46ft (107m2)+porch/bay (~125m2); merges garage/addition; needs rematch. GERS `ee02c82a-3f12-4f40-86d3-12f38e78e453`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 201m2 rectangle 18.6x10.7m vs nomination 25x46ft (107m2)+porch/bay (~125m2); merges garage/addition; needs rematch. GERS `ee02c82a-3f12-4f40-86d3-12f38e78e453`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/00000227.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

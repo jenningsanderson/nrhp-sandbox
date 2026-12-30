@@ -12,8 +12,8 @@ gers_id: e9a533dd-86d1-4440-8fcc-5e496112ea85
 status: finished
 publishable: true
 held_reason: null
-lon: -107.727775
-lat: 45.4632962
+lon: -107.72774356
+lat: 45.46330802
 eave_height_m: 5.0
 total_height_m: 13.4
 materials:
@@ -44,7 +44,7 @@ index: models/montana/big_horn/index.yaml
 
 On Big Horn River in the Crow Indian Reservation, St. Xavier, Big Horn County, Montana.
 
-Status **finished**. GERS `e9a533dd-86d1-4440-8fcc-5e496112ea85`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e9a533dd-86d1-4440-8fcc-5e496112ea85`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90001214.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

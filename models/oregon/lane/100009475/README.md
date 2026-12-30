@@ -12,8 +12,8 @@ gers_id: 4b0705b5-ffc7-4fb7-ad88-dbaa4eabf438
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0252426
-lat: 44.0501816
+lon: -123.02511323076922
+lat: 44.05022194615385
 eave_height_m: 8.9
 total_height_m: 11.5
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/lane/index.yaml
 
 525 Mill Street, Springfield, Lane County, Oregon.
 
-Status **finished**. GERS `4b0705b5-ffc7-4fb7-ad88-dbaa4eabf438`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4b0705b5-ffc7-4fb7-ad88-dbaa4eabf438`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100009475.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

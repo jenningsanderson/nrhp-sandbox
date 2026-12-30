@@ -12,8 +12,8 @@ gers_id: 9385250b-041c-4071-82be-884e94b2021a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6740729
-lat: 45.5195394
+lon: -122.67399135714287
+lat: 45.5195355
 eave_height_m: 13.8
 total_height_m: 14.7
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 431--433 SW 2nd Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `9385250b-041c-4071-82be-884e94b2021a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9385250b-041c-4071-82be-884e94b2021a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003746.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: cd3e85c4-8aff-44b4-bc51-02e0b9cb48a9
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4588646
-lat: 45.4160253
+lon: -122.4588506111111
+lat: 45.4159975
 eave_height_m: 3.9
 total_height_m: 10.05
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 14711 SE Anderson Rd., Damascus, Clackamas County, Oregon.
 
-Status **finished**. GERS `cd3e85c4-8aff-44b4-bc51-02e0b9cb48a9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `cd3e85c4-8aff-44b4-bc51-02e0b9cb48a9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003304.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

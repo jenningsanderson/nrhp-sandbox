@@ -12,8 +12,8 @@ gers_id: b7666c7b-dab2-4bf3-86dd-6c76d8b9ef4a
 status: finished
 publishable: true
 held_reason: null
-lon: -113.3698731
-lat: 48.4848738
+lon: -113.36990977999999
+lat: 48.484891880000006
 eave_height_m: 7.85
 total_height_m: 10.78
 materials:
@@ -43,7 +43,7 @@ index: models/montana/flathead/index.yaml
 
 E shore of Two Medicine Lake, West Glacier, Flathead County, Montana.
 
-Status **finished**. GERS `b7666c7b-dab2-4bf3-86dd-6c76d8b9ef4a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b7666c7b-dab2-4bf3-86dd-6c76d8b9ef4a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000372.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

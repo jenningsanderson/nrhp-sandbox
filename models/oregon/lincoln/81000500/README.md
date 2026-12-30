@@ -12,8 +12,8 @@ gers_id: 36da845c-40d9-403b-ade1-ba390c7ff8ae
 status: finished
 publishable: true
 held_reason: null
-lon: -124.058995
-lat: 44.6333235
+lon: -124.05897128571428
+lat: 44.63330157142857
 eave_height_m: 9.2
 total_height_m: 10.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lincoln/index.yaml
 
 620 SW Alder St., Newport, Lincoln County, Oregon.
 
-Status **finished**. GERS `36da845c-40d9-403b-ade1-ba390c7ff8ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `36da845c-40d9-403b-ade1-ba390c7ff8ae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000500.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

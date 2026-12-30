@@ -13,8 +13,8 @@ gers_id: 74b91205-5c87-4794-a183-c7545b8f63e9
 status: finished
 publishable: true
 held_reason: null
-lon: -120.752731
-lat: 45.0038277
+lon: -120.75283560000001
+lat: 45.00376001428572
 eave_height_m: 6.8
 total_height_m: 7.6
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/wasco/index.yaml
 
 US 97 and OR 218, Shaniko, Wasco County, Oregon.
 
-Status **finished**. GERS `74b91205-5c87-4794-a183-c7545b8f63e9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `74b91205-5c87-4794-a183-c7545b8f63e9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003754.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

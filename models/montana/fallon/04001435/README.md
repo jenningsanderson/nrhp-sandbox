@@ -12,8 +12,8 @@ gers_id: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
 status: finished
 publishable: true
 held_reason: null
-lon: -104.2750607
-lat: 46.368746
+lon: -104.27502946
+lat: 46.36876108
 eave_height_m: 3.57
 total_height_m: 8.35
 materials:
@@ -45,7 +45,7 @@ index: models/montana/fallon/index.yaml
 
 4 South Main St., Baker, Fallon County, Montana.
 
-Status **finished**. GERS `49f3a4df-77fc-4ba1-9727-e65ea9d706a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `49f3a4df-77fc-4ba1-9727-e65ea9d706a3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/04001435.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

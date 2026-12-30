@@ -45,7 +45,7 @@ index: models/oregon/jackson/index.yaml
 
 6941 Upper Applegate Rd., Jacksonville, Jackson County, Oregon.
 
-Status **held** — held: Footprint 0cec70ea 522m2 cross merges ranger office+residence/other station buildings; office lobe not delineated in latest Overture 2026-12-16.0, sculpted complex held footprint-fit 2/5 pending split/rematch.. GERS `0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 0cec70ea 522m2 cross merges ranger office+residence/other station buildings; office lobe not delineated in latest Overture 2026-12-16.0, sculpted complex held footprint-fit 2/5 pending split/rematch.. GERS `0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000168.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 24106a59-efa8-4091-8935-49df67520916
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8468136
-lat: 46.4099922
+lon: -105.84685188571429
+lat: 46.41002701428572
 eave_height_m: 7.33
 total_height_m: 12.67
 materials:
@@ -42,7 +42,7 @@ index: models/montana/custer/index.yaml
 
 1005 Palmer, Miles City, Custer County, Montana.
 
-Status **finished**. GERS `24106a59-efa8-4091-8935-49df67520916`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `24106a59-efa8-4091-8935-49df67520916`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002747.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

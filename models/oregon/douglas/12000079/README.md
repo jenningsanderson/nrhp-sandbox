@@ -12,8 +12,8 @@ gers_id: 75d04cb3-2a69-4bf8-918d-267753814935
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3676515
-lat: 43.2138396
+lon: -123.36768265555556
+lat: 43.213872655555555
 eave_height_m: 5.6
 total_height_m: 8.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/douglas/index.yaml
 
 1624 W. Harvard Ave., Roseburg, Douglas County, Oregon.
 
-Status **finished**. GERS `75d04cb3-2a69-4bf8-918d-267753814935`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `75d04cb3-2a69-4bf8-918d-267753814935`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/12000079.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: add8486b-166d-4530-9584-954b0af73bdc
 status: finished
 publishable: true
 held_reason: null
-lon: -122.5287515
-lat: 45.4749729
+lon: -122.52872441111111
+lat: 45.475030877777776
 eave_height_m: 3.9
 total_height_m: 6.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 13051 SE Claybourne St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `add8486b-166d-4530-9584-954b0af73bdc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `add8486b-166d-4530-9584-954b0af73bdc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000606.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

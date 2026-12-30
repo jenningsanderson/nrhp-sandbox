@@ -12,8 +12,8 @@ gers_id: 8d85147f-b28b-42e1-bb57-eb55180228fb
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0406307
-lat: 44.9169405
+lon: -123.04066719999999
+lat: 44.91694606666667
 eave_height_m: 6.6
 total_height_m: 10.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 590 Lower Ben Lomond Dr. SE., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `8d85147f-b28b-42e1-bb57-eb55180228fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8d85147f-b28b-42e1-bb57-eb55180228fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000806.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

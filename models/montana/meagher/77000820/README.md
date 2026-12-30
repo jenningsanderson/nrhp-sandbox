@@ -12,8 +12,8 @@ gers_id: 80e75ffd-27cb-4636-8678-c7ef012051fc
 status: finished
 publishable: true
 held_reason: null
-lon: -110.900873
-lat: 46.5508835
+lon: -110.9008912
+lat: 46.550869999999996
 eave_height_m: 6.56
 total_height_m: 13.0
 materials:
@@ -39,7 +39,7 @@ index: models/montana/meagher/index.yaml
 
 310 2nd Ave., NE, White Sulphur Springs, Meagher County, Montana.
 
-Status **finished**. GERS `80e75ffd-27cb-4636-8678-c7ef012051fc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `80e75ffd-27cb-4636-8678-c7ef012051fc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/77000820.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

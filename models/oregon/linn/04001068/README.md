@@ -12,8 +12,8 @@ gers_id: 6bc5f11a-463b-479b-b187-2285142a7121
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0800923
-lat: 44.5122471
+lon: -123.08010879999999
+lat: 44.51223304
 eave_height_m: 6.2
 total_height_m: 9.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/linn/index.yaml
 
 31888 Wirth Rd., Tangent, Linn County, Oregon.
 
-Status **finished**. GERS `6bc5f11a-463b-479b-b187-2285142a7121`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `6bc5f11a-463b-479b-b187-2285142a7121`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/04001068.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: f41a4c57-d427-4332-a0da-e2cfb39ffa6f
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6834644
-lat: 45.5186178
+lon: -122.68343621
+lat: 45.51858288
 eave_height_m: 28
 total_height_m: 30
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 1020 S.W. Taylor, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `f41a4c57-d427-4332-a0da-e2cfb39ffa6f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f41a4c57-d427-4332-a0da-e2cfb39ffa6f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002968.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

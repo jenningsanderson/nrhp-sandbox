@@ -42,7 +42,7 @@ index: models/oregon/lane/index.yaml
 
 1297 Bay St., Florence, Lane County, Oregon.
 
-Status **held** — held: Footprint 164m2/6.1x26.5m fragment vs nomination main 90x40ft + warehouse 90x20ft (502m2 total); only part of building, needs rematch. GERS `752130ff-316a-4d6e-899f-ccf1952f501e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 164m2/6.1x26.5m fragment vs nomination main 90x40ft + warehouse 90x20ft (502m2 total); only part of building, needs rematch. GERS `752130ff-316a-4d6e-899f-ccf1952f501e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000499.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

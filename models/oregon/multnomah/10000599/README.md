@@ -12,8 +12,8 @@ gers_id: 1d1d6bcc-d15d-4990-a2d6-6a85288b209a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6818596
-lat: 45.5178686
+lon: -122.68182308
+lat: 45.51793907
 eave_height_m: 18.55
 total_height_m: 19.3
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 811 SW Salmon St, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `1d1d6bcc-d15d-4990-a2d6-6a85288b209a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1d1d6bcc-d15d-4990-a2d6-6a85288b209a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/10000599.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 07f576fa-0699-4f07-9cd9-1a9c0230afd2
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7832564
-lat: 45.4144324
+lon: -122.78324291999999
+lat: 45.41442608
 eave_height_m: 3.7
 total_height_m: 8.5
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/washington/index.yaml
 
 10310 SW Canterbury Lane, Tigard, Washington County, Oregon.
 
-Status **finished**. GERS `07f576fa-0699-4f07-9cd9-1a9c0230afd2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `07f576fa-0699-4f07-9cd9-1a9c0230afd2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79003739.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -41,7 +41,7 @@ index: models/montana/silver_bow/index.yaml
 
 665 Little Basin Creek Rd, Butte, Silver Bow County, Montana.
 
-Status **finished**. GERS `1397a7cc-6655-4238-8bec-91282bc26460`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1397a7cc-6655-4238-8bec-91282bc26460`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100011341.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

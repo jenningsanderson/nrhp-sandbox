@@ -9,8 +9,8 @@ gers_id: 81c86880-c260-408f-b350-f28b7233e6cc
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0335514
-lat: 46.5901299
+lon: -112.033607292
+lat: 46.590120832000004
 eave_height_m: 20.45
 total_height_m: 76.2
 materials:
@@ -60,7 +60,7 @@ Clerestory eave 20.45 (Overture/index), nave ridge 27.5 photo ratio, spire total
 ## Anchor
 
 GERS `81c86880-c260-408f-b350-f28b7233e6cc`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0336073, 46.5901208 (`models/model-anchors.json`),
+lon/lat -112.0336073, 46.5901208 (`models/montana/lewis_and_clark/footprints.json`),
 never the NRHP locator point. Local frame u at -29.4° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

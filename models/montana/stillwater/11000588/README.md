@@ -42,7 +42,7 @@ index: models/montana/stillwater/index.yaml
 
 523 & 528 E. Pike Ave., Columbus, Stillwater County, Montana.
 
-Status **finished**. GERS `0f4993de-73cd-42a5-b4b0-e08c95706075`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0f4993de-73cd-42a5-b4b0-e08c95706075`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/11000588.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

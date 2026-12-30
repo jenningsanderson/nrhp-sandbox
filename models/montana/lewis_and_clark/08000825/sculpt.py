@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/08000825.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Broadwater House TEXT-ONLY (Photos placeholder): 2.5-story Shingle Style N-S faces east, steep shingle gable ends N/S, sandstone foundation, novelty siding ground + octagon shingles 2nd flared, central gable vestibule double doors, rounded sandstone bay mansard roof, facade sandstone chimney, dormers conical/gabled, circle stained windows, rear turret conical finial, rear recessed porch. Left/right=south/north inference labeled.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, models/montana/lewis_and_clark/footprints.json footprint ring vertex-mean):
 lon -112.08861240000002, lat 46.6053784; GERS 4a4a2978-94bc-4095-adf1-865b14eef1ae;
 verified=False. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/

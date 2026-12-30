@@ -12,8 +12,8 @@ gers_id: 8b5ab717-48a2-46db-b2fa-b83c56506ab6
 status: finished
 publishable: true
 held_reason: null
-lon: -119.1953167
-lat: 45.7421548
+lon: -119.19530336
+lat: 45.742173300000005
 eave_height_m: 9.2
 total_height_m: 10.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/umatilla/index.yaml
 
 230 W. Main, Echo, Umatilla County, Oregon.
 
-Status **finished**. GERS `8b5ab717-48a2-46db-b2fa-b83c56506ab6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8b5ab717-48a2-46db-b2fa-b83c56506ab6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003747.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

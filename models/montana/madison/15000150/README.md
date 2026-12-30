@@ -12,8 +12,8 @@ gers_id: becc98d9-4833-446c-b2ee-eca12b0113e0
 status: finished
 publishable: true
 held_reason: null
-lon: -112.3137452
-lat: 45.570137
+lon: -112.3137758
+lat: 45.570113
 eave_height_m: 5.0
 total_height_m: 14.6
 materials:
@@ -41,7 +41,7 @@ index: models/montana/madison/index.yaml
 
 Riverside Dr., Twin Bridges, Madison County, Montana.
 
-Status **finished**. GERS `becc98d9-4833-446c-b2ee-eca12b0113e0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `becc98d9-4833-446c-b2ee-eca12b0113e0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000150.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

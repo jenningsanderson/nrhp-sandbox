@@ -12,8 +12,8 @@ gers_id: c56fc462-82dd-43bc-a692-aea32f052e51
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9679671
-lat: 45.3039979
+lon: -122.96794605000001
+lat: 45.303997933333335
 eave_height_m: 7.4
 total_height_m: 9.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/yamhill/index.yaml
 
 North St. on the George Fox University Campus, Newberg, Yamhill County, Oregon.
 
-Status **finished**. GERS `c56fc462-82dd-43bc-a692-aea32f052e51`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c56fc462-82dd-43bc-a692-aea32f052e51`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000581.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

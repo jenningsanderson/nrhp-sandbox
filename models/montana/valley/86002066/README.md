@@ -12,8 +12,8 @@ gers_id: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
 status: finished
 publishable: true
 held_reason: null
-lon: -106.4508127
-lat: 48.0055693
+lon: -106.45094950769231
+lat: 48.00560355384615
 eave_height_m: 6.4
 total_height_m: 9.95
 materials:
@@ -41,7 +41,7 @@ index: models/montana/valley/index.yaml
 
 Missouri Ave., Fort Peck, Valley County, Montana.
 
-Status **finished**. GERS `7a1f27eb-fa42-4bd4-89e4-167d197076c7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7a1f27eb-fa42-4bd4-89e4-167d197076c7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002066.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

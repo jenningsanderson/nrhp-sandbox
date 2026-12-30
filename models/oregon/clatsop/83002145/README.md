@@ -12,8 +12,8 @@ gers_id: 226a9db6-ea95-49a7-8513-2fc1b709da88
 status: finished
 publishable: true
 held_reason: null
-lon: -123.8355016
-lat: 46.1885484
+lon: -123.83547972000001
+lat: 46.188558719999996
 eave_height_m: 7.4
 total_height_m: 8.3
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clatsop/index.yaml
 
 732 Duane St., Astoria, Clatsop County, Oregon.
 
-Status **finished**. GERS `226a9db6-ea95-49a7-8513-2fc1b709da88`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `226a9db6-ea95-49a7-8513-2fc1b709da88`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002145.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

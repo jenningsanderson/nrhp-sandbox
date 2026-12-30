@@ -12,8 +12,8 @@ gers_id: 9bf55aeb-df42-48f4-b266-019b8790243e
 status: finished
 publishable: true
 held_reason: null
-lon: -111.6452841
-lat: 45.8254879
+lon: -111.64524868571428
+lat: 45.82551454285714
 eave_height_m: 6.06
 total_height_m: 11.0
 materials:
@@ -44,7 +44,7 @@ index: models/montana/gallatin/index.yaml
 
 303 Main St., Willow Creek, Gallatin County, Montana.
 
-Status **finished**. GERS `9bf55aeb-df42-48f4-b266-019b8790243e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9bf55aeb-df42-48f4-b266-019b8790243e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000757.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

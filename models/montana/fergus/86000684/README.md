@@ -12,8 +12,8 @@ gers_id: 635f621d-60fa-46b7-ab20-748b8957793d
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4267915
-lat: 47.065275
+lon: -109.42678345714286
+lat: 47.06527662857143
 eave_height_m: 9.0
 total_height_m: 10.05
 materials:
@@ -44,7 +44,7 @@ index: models/montana/fergus/index.yaml
 
 204 Third Ave. N, Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `635f621d-60fa-46b7-ab20-748b8957793d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `635f621d-60fa-46b7-ab20-748b8957793d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000684.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

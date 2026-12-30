@@ -42,7 +42,7 @@ index: models/oregon/umatilla/index.yaml
 
 112 SE. Sixth Ave., Milton-Freewater, Umatilla County, Oregon.
 
-Status **held** — held: Footprint 79m2/11x7.1m fragment vs nomination 34x60ft (10.4x18.3m,190m2) first floor; only part of house, needs rematch. GERS `8c721a96-83a4-4146-a0b2-08d9dcc184d7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 79m2/11x7.1m fragment vs nomination 34x60ft (10.4x18.3m,190m2) first floor; only part of house, needs rematch. GERS `8c721a96-83a4-4146-a0b2-08d9dcc184d7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000925.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

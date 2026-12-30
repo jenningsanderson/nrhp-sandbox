@@ -12,8 +12,8 @@ gers_id: b19f6742-a4b4-4a14-b141-1025493b52a2
 status: finished
 publishable: true
 held_reason: null
-lon: -123.2264846
-lat: 44.8493298
+lon: -123.22643991818181
+lat: 44.849342481818184
 eave_height_m: 6.4
 total_height_m: 9.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/polk/index.yaml
 
 175 N. Craven St., Monmouth, Polk County, Oregon.
 
-Status **finished**. GERS `b19f6742-a4b4-4a14-b141-1025493b52a2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b19f6742-a4b4-4a14-b141-1025493b52a2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000054.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

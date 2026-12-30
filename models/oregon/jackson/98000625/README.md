@@ -12,8 +12,8 @@ gers_id: 33661161-32d2-4601-af3e-5724494b10ca
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9175218
-lat: 42.3763572
+lon: -122.9175148
+lat: 42.37638107142857
 eave_height_m: 3.8
 total_height_m: 6.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 162 N. Second St., Central Point, Jackson County, Oregon.
 
-Status **finished**. GERS `33661161-32d2-4601-af3e-5724494b10ca`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `33661161-32d2-4601-af3e-5724494b10ca`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98000625.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: f560d228-4015-4834-9cd9-009ce6bf6fc2
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0241898
-lat: 44.938504
+lon: -123.02421042857144
+lat: 44.93846871428571
 eave_height_m: 6.6
 total_height_m: 10.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 1340 Chemeketa St. NE., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `f560d228-4015-4834-9cd9-009ce6bf6fc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f560d228-4015-4834-9cd9-009ce6bf6fc2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89002063.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

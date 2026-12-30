@@ -3,6 +3,7 @@ from pathlib import Path
 from unittest import mock
 
 import yaml
+from shapely import MultiPolygon, Polygon
 
 from pipeline import footprints
 
@@ -16,8 +17,7 @@ class Footprints(unittest.TestCase):
                 d = self.root / "models" / state / "c" / ref; d.mkdir(parents=True); (d / "sculpt.py").touch()
             (self.root / "models" / state / "c/index.yaml").write_text(yaml.safe_dump({"models": {
                 f"g{r}": {"nrhpRefs": [r], "web": [{"lon": -112.0, "lat": 46.0}]} for r in "123"} | {None: {"nrhpRefs": ["1"]}}}))
-        (self.root / "models/model-anchors.json").write_text(
-            json.dumps({"anchors": {"g1": {"footprintWkbHex": "aa"}}}))
+        (self.root / "models/montana/c/footprints.json").write_text(json.dumps({"g1": "aa"}))
 
         def fetch(gers, points, release):
             self.fetched.append((sorted(gers), release))
@@ -29,7 +29,7 @@ class Footprints(unittest.TestCase):
     def cache(self, state):
         return json.loads((self.root / footprints.CACHES[state][0]).read_text())
 
-    def test_fills_from_archive_then_overture(self):
+    def test_fills_from_saved_then_overture(self):
         footprints.ensure("montana")
         self.assertEqual({b["id"]: b["geometry_wkb_hex"] for b in self.cache("montana")["buildings"]},
                          {"g1": "aa", "g2": "bb"})   # g3 has no sculpt script
@@ -40,6 +40,13 @@ class Footprints(unittest.TestCase):
     def test_washington_cache_is_a_list(self):
         footprints.ensure("washington")
         self.assertEqual([b["id"] for b in self.cache("washington")], ["g1", "g2"])
+
+    def test_reads_rings_and_origin(self):
+        square, triangle = Polygon([(0, 0), (4, 0), (4, 4), (0, 4)]), Polygon([(9, 9), (9, 8), (8, 8)])
+        self.assertEqual(footprints.rings(square.wkb_hex), [list(square.exterior.coords)])
+        self.assertEqual(footprints.origin(footprints.rings(square.wkb_hex)[0]), (1.6, 1.6))
+        both = MultiPolygon([triangle, square])   # the more detailed part is the building
+        self.assertEqual(footprints.rings(both.wkb_hex), footprints.rings(square.wkb_hex))
 
     def test_adds_one_building_and_keeps_the_rest(self):
         path = self.root / footprints.CACHES["montana"][0]; path.parent.mkdir(parents=True)

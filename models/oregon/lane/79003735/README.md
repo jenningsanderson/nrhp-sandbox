@@ -12,8 +12,8 @@ gers_id: 70a80fe8-a538-48bf-846b-633ef57e15a0
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0923193
-lat: 44.0486072
+lon: -123.09241803333333
+lat: 44.04864325
 eave_height_m: 8.6
 total_height_m: 9.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/lane/index.yaml
 
 1001 Willamette St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `70a80fe8-a538-48bf-846b-633ef57e15a0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `70a80fe8-a538-48bf-846b-633ef57e15a0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79003735.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

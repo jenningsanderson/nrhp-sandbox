@@ -12,8 +12,8 @@ gers_id: fd2e8de4-f6e2-4576-be78-bddd0abce34a
 status: finished
 publishable: true
 held_reason: null
-lon: -121.1860681
-lat: 45.5967175
+lon: -121.18609919999999
+lat: 45.5967104
 eave_height_m: 6.6
 total_height_m: 10.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/wasco/index.yaml
 
 303 E. Tenth St., The Dalles, Wasco County, Oregon.
 
-Status **finished**. GERS `fd2e8de4-f6e2-4576-be78-bddd0abce34a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fd2e8de4-f6e2-4576-be78-bddd0abce34a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000827.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

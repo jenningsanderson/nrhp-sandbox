@@ -12,8 +12,8 @@ gers_id: 18291b6e-06aa-4ccb-8353-ea7f4446eb7c
 status: finished
 publishable: true
 held_reason: null
-lon: -121.1821292
-lat: 45.5998057
+lon: -121.18212691666668
+lat: 45.599808016666664
 eave_height_m: 10.2
 total_height_m: 13.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/wasco/index.yaml
 
 E. 4th and Federal Sts., The Dalles, Wasco County, Oregon.
 
-Status **finished**. GERS `18291b6e-06aa-4ccb-8353-ea7f4446eb7c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `18291b6e-06aa-4ccb-8353-ea7f4446eb7c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002326.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

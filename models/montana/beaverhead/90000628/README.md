@@ -12,8 +12,8 @@ gers_id: f570699e-3634-44aa-9e79-0cce358bb1e1
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6390597
-lat: 45.2167576
+lon: -112.63901234
+lat: 45.21677848
 eave_height_m: 5.0
 total_height_m: 9.6
 materials:
@@ -44,7 +44,7 @@ index: models/montana/beaverhead/index.yaml
 
 S. Montana St., Dillon, Beaverhead County, Montana.
 
-Status **finished**. GERS `f570699e-3634-44aa-9e79-0cce358bb1e1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f570699e-3634-44aa-9e79-0cce358bb1e1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000628.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

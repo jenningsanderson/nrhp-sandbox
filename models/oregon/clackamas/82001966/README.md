@@ -12,8 +12,8 @@ gers_id: c5a0c780-80c9-40ae-b3d1-d3c8d6ef2a6c
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6006024
-lat: 45.3603265
+lon: -122.60064295
+lat: 45.36035227
 eave_height_m: 6.1
 total_height_m: 9.7
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 1214 Washington St., Oregon City, Clackamas County, Oregon.
 
-Status **finished**. GERS `c5a0c780-80c9-40ae-b3d1-d3c8d6ef2a6c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c5a0c780-80c9-40ae-b3d1-d3c8d6ef2a6c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82001966.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

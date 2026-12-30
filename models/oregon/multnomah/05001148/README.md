@@ -12,8 +12,8 @@ gers_id: 96e1baeb-a833-4f92-9b53-e8d83801a362
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6645082
-lat: 45.5168891
+lon: -122.66446868
+lat: 45.51694394
 eave_height_m: 11.6
 total_height_m: 12.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 111 S.E. Belmont St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `96e1baeb-a833-4f92-9b53-e8d83801a362`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `96e1baeb-a833-4f92-9b53-e8d83801a362`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001148.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

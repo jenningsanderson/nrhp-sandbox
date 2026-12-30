@@ -12,8 +12,8 @@ gers_id: d377b9bd-7982-442f-87f5-8e533bc9d470
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0078307
-lat: 44.9600021
+lon: -123.00775303999998
+lat: 44.960086
 eave_height_m: 8.0
 total_height_m: 11.5
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/marion/index.yaml
 
 2330 17th St. NE., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `d377b9bd-7982-442f-87f5-8e533bc9d470`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d377b9bd-7982-442f-87f5-8e533bc9d470`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000671.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

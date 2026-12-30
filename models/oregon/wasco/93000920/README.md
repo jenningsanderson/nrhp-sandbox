@@ -41,7 +41,7 @@ index: models/oregon/wasco/index.yaml
 
 704 Case St., The Dalles, Wasco County, Oregon.
 
-Status **held** — held: Footprint only 36m2/8.7x8.4m fragment vs T-plan house front 31x16ft + rear ell 32x16ft (~93m2 excl porches); needs rematch. GERS `49bfbc84-0883-43ed-a235-bd2c58c74744`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint only 36m2/8.7x8.4m fragment vs T-plan house front 31x16ft + rear ell 32x16ft (~93m2 excl porches); needs rematch. GERS `49bfbc84-0883-43ed-a235-bd2c58c74744`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000920.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

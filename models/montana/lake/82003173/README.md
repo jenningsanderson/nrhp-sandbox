@@ -12,8 +12,8 @@ gers_id: f335be51-a1d9-4cfd-a0c6-c22a6251e647
 status: finished
 publishable: true
 held_reason: null
-lon: -114.08820484399996
-lat: 47.405588210000076
+lon: -114.08799514
+lat: 47.40560458
 eave_height_m: 2.45
 total_height_m: 4.55
 materials:
@@ -39,7 +39,7 @@ index: models/montana/lake/index.yaml
 
 US 93, Post Creek, Lake County, Montana.
 
-Status **finished**. GERS `f335be51-a1d9-4cfd-a0c6-c22a6251e647`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f335be51-a1d9-4cfd-a0c6-c22a6251e647`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003173.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

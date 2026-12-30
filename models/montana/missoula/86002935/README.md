@@ -12,8 +12,8 @@ gers_id: bfa76b05-5d2f-4f7e-b67e-cbb4a218df14
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0075115
-lat: 46.860798
+lon: -114.00751500000001
+lat: 46.8608122
 eave_height_m: 6.78
 total_height_m: 7.9
 materials:
@@ -40,7 +40,7 @@ index: models/montana/missoula/index.yaml
 
 611 Stephens Ave., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `bfa76b05-5d2f-4f7e-b67e-cbb4a218df14`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bfa76b05-5d2f-4f7e-b67e-cbb4a218df14`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002935.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

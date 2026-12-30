@@ -12,8 +12,8 @@ gers_id: 2db8f08d-743e-48ae-b367-7b12670156a5
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6460035
-lat: 45.5377345
+lon: -122.64601289999999
+lat: 45.537760514285715
 eave_height_m: 6.8
 total_height_m: 13.3
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1927 NE. Tillamook St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `2db8f08d-743e-48ae-b367-7b12670156a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2db8f08d-743e-48ae-b367-7b12670156a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000815.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

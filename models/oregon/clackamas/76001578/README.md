@@ -12,8 +12,8 @@ gers_id: aa404afc-9747-4726-b5a7-0bc12b634bd2
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4966323
-lat: 45.3901063
+lon: -122.49662163999999
+lat: 45.3900975
 eave_height_m: 3.4
 total_height_m: 6.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clackamas/index.yaml
 
 S of Carver off OR 224, Carver, Clackamas County, Oregon.
 
-Status **finished**. GERS `aa404afc-9747-4726-b5a7-0bc12b634bd2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `aa404afc-9747-4726-b5a7-0bc12b634bd2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/76001578.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

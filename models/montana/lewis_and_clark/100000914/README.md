@@ -9,8 +9,8 @@ gers_id: eb24164b-a8c8-4986-bd85-9788a297a4e4
 status: held
 publishable: false
 held_reason: Rebuild judge held 2026-12-29; see sculpting/100000914/JUDGE.md
-lon: -112.0236254
-lat: 46.5885083
+lon: -112.02362487142857
+lat: 46.588541414285714
 eave_height_m: 5.49
 total_height_m: 7.5
 materials:
@@ -34,7 +34,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `eb24164b-a8c8-4986-bd85-9788a297a4e4`
 - Anchor (sculpt origin): lon -112.02362487142857, lat 46.588541414285714 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from `models/montana/lewis_and_clark/footprints.json`
   (footprint source: cache:overture-montana.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 4.5 m, total 7.5 m. TEXT-ONLY. Eave 4.5m/ridge 7.5m inferred (ML height 5.49m mean-like); colour inferred, text gives materials only.

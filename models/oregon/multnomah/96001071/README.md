@@ -12,8 +12,8 @@ gers_id: be1284ea-a77f-493c-941c-78f5b917f820
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6883226
-lat: 45.535952
+lon: -122.68826609999999
+lat: 45.536046014285716
 eave_height_m: 12.6
 total_height_m: 12.9
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 1631 N.W. Thurman St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `be1284ea-a77f-493c-941c-78f5b917f820`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `be1284ea-a77f-493c-941c-78f5b917f820`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001071.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

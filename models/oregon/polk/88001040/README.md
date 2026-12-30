@@ -12,8 +12,8 @@ gers_id: 9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8
 status: finished
 publishable: true
 held_reason: null
-lon: -123.1932331
-lat: 44.8508828
+lon: -123.19319885555556
+lat: 44.8509058
 eave_height_m: 6.6
 total_height_m: 9.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/polk/index.yaml
 
 675 Monmouth St., Independence, Polk County, Oregon.
 
-Status **finished**. GERS `9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `9b67d3c4-7a6b-42b6-8d24-f01f89ab74c8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001040.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

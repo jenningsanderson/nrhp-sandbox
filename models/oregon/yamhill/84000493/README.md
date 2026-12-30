@@ -12,8 +12,8 @@ gers_id: 740c53ac-00ad-419a-8aba-87f5c535d1f8
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9724745
-lat: 45.3033775
+lon: -122.972455
+lat: 45.3033686
 eave_height_m: 4.6
 total_height_m: 8.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/yamhill/index.yaml
 
 414 N. College St., Newberg, Yamhill County, Oregon.
 
-Status **finished**. GERS `740c53ac-00ad-419a-8aba-87f5c535d1f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `740c53ac-00ad-419a-8aba-87f5c535d1f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84000493.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

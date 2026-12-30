@@ -20,7 +20,7 @@ REF, GERS, NAME = "100006367", "d8fb204a-ac16-43aa-a02f-2e78441ed19c", "F.M. Mac
 WALL, ROOF, ACCENT, TEXTURE = [0.93, 0.91, 0.86, 1], [0.4, 0.38, 0.36, 1], [0.18, 0.22, 0.26, 1], "clapboard"
 EAVE, TOTAL = 5.36, 6.4
 NOTE = "Parapet 6.4m by photo proportion; Overture 5.36m treated as side eave, manifest total 8.56m rejected."
-ANCHOR = (-112.39260122222223, 47.49233246666667)  # verified sculpt origin, models/model-anchors.json
+ANCHOR = (-112.39260122222223, 47.49233246666667)  # verified sculpt origin, models/montana/lewis_and_clark/footprints.json
 
 def footprint_pts():
     return footprint_anchor(REPO, GERS, ANCHOR)
@@ -35,7 +35,7 @@ def write_candidate(B, slug, stage=3):
     return write_model(spec, B.g, HERE, slug, stage=stage,
                        texture_from_stage=6, wall_color_from_stage=6,
                        extras={"nrhpRef": REF, "gersId": GERS, "anchorLonLat": list(ANCHOR),
-        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/model-anchors.json",
+        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/montana/lewis_and_clark/footprints.json",
         "heightNote": NOTE,
         "inference": "Bespoke manual sculpt from nomination evidence (README.md); "
                      "no photo textures; unseen elevations inferred and labelled.", **({"stage": stage} if stage >= 6 else {})})

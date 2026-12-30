@@ -12,8 +12,8 @@ gers_id: 180dd67b-e0ec-4eec-ae85-a9f51feba647
 status: finished
 publishable: true
 held_reason: null
-lon: -122.663067
-lat: 45.5226933
+lon: -122.66310691999999
+lat: 45.522672420000006
 eave_height_m: 7.6
 total_height_m: 8.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 230 E. Burnside, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `180dd67b-e0ec-4eec-ae85-a9f51feba647`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `180dd67b-e0ec-4eec-ae85-a9f51feba647`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000091.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

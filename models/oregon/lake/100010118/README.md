@@ -12,8 +12,8 @@ gers_id: 4bd46967-fd6b-4779-8860-1dbba51cd3f3
 status: finished
 publishable: true
 held_reason: null
-lon: -120.3463115
-lat: 42.1890156
+lon: -120.34634568333333
+lat: 42.189033083333335
 eave_height_m: 7.6
 total_height_m: 12.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lake/index.yaml
 
 24 South F Street, Lakeview, Lake County, Oregon.
 
-Status **finished**. GERS `4bd46967-fd6b-4779-8860-1dbba51cd3f3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4bd46967-fd6b-4779-8860-1dbba51cd3f3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100010118.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -29,6 +29,7 @@ walls, roofs and windows, but not designs.
 ```
 SKILL.md                               instructions for the LLM
 models/<state>/<county>/index.yaml     the county's NRHP records and their matches
+models/<state>/<county>/footprints.json  saved Overture footprints
 models/<state>/<county>/<NRHP_REF>/    one building: sculpt.py and a README.md
                                        with its evidence, rounds and reviews
 pipeline/                              shared modeling code and the commands below

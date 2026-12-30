@@ -12,8 +12,8 @@ gers_id: afa52e42-5df8-4b70-84e7-a03738941ad6
 status: finished
 publishable: true
 held_reason: null
-lon: -123.9415685
-lat: 45.7292388
+lon: -123.94153424285714
+lat: 45.729222299999996
 eave_height_m: 3.6
 total_height_m: 6.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/tillamook/index.yaml
 
 37480 2nd St., Neahkahnie Beach, Nehalem, Tillamook County, Oregon.
 
-Status **finished**. GERS `afa52e42-5df8-4b70-84e7-a03738941ad6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `afa52e42-5df8-4b70-84e7-a03738941ad6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000066.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

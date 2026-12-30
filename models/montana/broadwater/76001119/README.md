@@ -12,8 +12,8 @@ gers_id: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
 status: finished
 publishable: true
 held_reason: null
-lon: -111.5696791
-lat: 46.6294082
+lon: -111.5696131888889
+lat: 46.6294192
 eave_height_m: 4.18
 total_height_m: 6.4
 materials:
@@ -45,7 +45,7 @@ index: models/montana/broadwater/index.yaml
 
 2 1/2 mi. NE of the Helena-Diamond City Rd., Avalanche Gulch, Broadwater County, Montana.
 
-Status **finished**. GERS `1206b7d7-ea35-47f7-9cbd-e9e132f1e761`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1206b7d7-ea35-47f7-9cbd-e9e132f1e761`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/76001119.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

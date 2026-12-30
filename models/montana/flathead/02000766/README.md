@@ -12,8 +12,8 @@ gers_id: 59ffd6c3-1c7c-4d0b-8ab1-7ff2e89e60ed
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3356323
-lat: 48.4135888
+lon: -114.33568215555556
+lat: 48.413598844444444
 eave_height_m: 6.5
 total_height_m: 10.8
 materials:
@@ -44,7 +44,7 @@ index: models/montana/flathead/index.yaml
 
 500 Depot St., Whitefish, Flathead County, Montana.
 
-Status **finished**. GERS `59ffd6c3-1c7c-4d0b-8ab1-7ff2e89e60ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `59ffd6c3-1c7c-4d0b-8ab1-7ff2e89e60ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000766.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

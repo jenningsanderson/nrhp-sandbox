@@ -12,8 +12,8 @@ gers_id: 5d01b323-0235-49ae-94a4-2835e9bee1eb
 status: finished
 publishable: true
 held_reason: null
-lon: -112.1967245
-lat: 45.4558385
+lon: -112.1966682
+lat: 45.455862
 eave_height_m: 3.18
 total_height_m: 8.45
 materials:
@@ -41,7 +41,7 @@ index: models/montana/madison/index.yaml
 
 115 S. Main St., Sheridan, Madison County, Montana.
 
-Status **finished**. GERS `5d01b323-0235-49ae-94a4-2835e9bee1eb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5d01b323-0235-49ae-94a4-2835e9bee1eb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000138.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/douglas/index.yaml
 
 15892 Old Hwy. 99, S, Myrtle Creek, Douglas County, Oregon.
 
-Status **held** — held: Footprint 356m2 bbox31x26m vs main+rear wing ~106m2; merges farm-complex buildings, needs rematch. GERS `6fd00b1a-9ffa-436f-9ff9-ed6cd6bf4780`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 356m2 bbox31x26m vs main+rear wing ~106m2; merges farm-complex buildings, needs rematch. GERS `6fd00b1a-9ffa-436f-9ff9-ed6cd6bf4780`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001313.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

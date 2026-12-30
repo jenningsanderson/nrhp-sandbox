@@ -12,8 +12,8 @@ gers_id: 33a03860-4407-4c16-81cb-282918a8321d
 status: finished
 publishable: true
 held_reason: null
-lon: -121.3179226
-lat: 44.0557362
+lon: -121.31795037333333
+lat: 44.055695740000004
 eave_height_m: 5.6
 total_height_m: 14.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/deschutes/index.yaml
 
 469 NW. Wall St., Bend, Deschutes County, Oregon.
 
-Status **finished**. GERS `33a03860-4407-4c16-81cb-282918a8321d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `33a03860-4407-4c16-81cb-282918a8321d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000915.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

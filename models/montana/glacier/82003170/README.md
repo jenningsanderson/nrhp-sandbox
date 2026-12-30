@@ -12,8 +12,8 @@ gers_id: acf5f14f-9a5f-4acc-a681-1e28b963874b
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7444188
-lat: 48.4818283
+lon: -112.74441911428572
+lat: 48.48179972857143
 eave_height_m: 4.17
 total_height_m: 12.35
 materials:
@@ -39,7 +39,7 @@ index: models/montana/glacier/index.yaml
 
 E of Browning, Browning, Glacier County, Montana.
 
-Status **finished**. GERS `acf5f14f-9a5f-4acc-a681-1e28b963874b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `acf5f14f-9a5f-4acc-a681-1e28b963874b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003170.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 1f02fe26-eca2-4a5f-be51-0cc624ef0990
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0650321
-lat: 43.7991071
+lon: -123.06503199999999
+lat: 43.79910192727272
 eave_height_m: 5.2
 total_height_m: 12.85
 materials:
@@ -42,7 +42,7 @@ index: models/oregon/lane/index.yaml
 
 147 N. H St., Cottage Grove, Lane County, Oregon.
 
-Status **finished**. GERS `1f02fe26-eca2-4a5f-be51-0cc624ef0990`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1f02fe26-eca2-4a5f-be51-0cc624ef0990`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000127.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

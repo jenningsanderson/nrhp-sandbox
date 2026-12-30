@@ -12,8 +12,8 @@ gers_id: fe71036b-3465-43f6-ae02-2c53166c898e
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6467264
-lat: 45.5220074
+lon: -122.64671438
+lat: 45.52199668
 eave_height_m: 4.8
 total_height_m: 8.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 1834 SE Ankeny, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `fe71036b-3465-43f6-ae02-2c53166c898e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fe71036b-3465-43f6-ae02-2c53166c898e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000085.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 1dacffa1-4217-4453-83dc-9926db3b02fb
 status: finished
 publishable: true
 held_reason: null
-lon: -123.1810188
-lat: 45.8572346
+lon: -123.18103221999999
+lat: 45.85721042
 eave_height_m: 4.2
 total_height_m: 7.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/columbia/index.yaml
 
 511 East Bridge St., Vernonia, Columbia County, Oregon.
 
-Status **finished**. GERS `1dacffa1-4217-4453-83dc-9926db3b02fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1dacffa1-4217-4453-83dc-9926db3b02fb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02001485.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

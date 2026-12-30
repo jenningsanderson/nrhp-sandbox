@@ -12,8 +12,8 @@ gers_id: d1e8064d-5677-49a7-9302-1e8642741bbd
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6823658
-lat: 45.5833681
+lon: -122.68233602105265
+lat: 45.58336581578948
 eave_height_m: 7.2
 total_height_m: 11.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1441 N. McClellan St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `d1e8064d-5677-49a7-9302-1e8642741bbd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d1e8064d-5677-49a7-9302-1e8642741bbd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003361.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: f7588331-79f6-44a5-9206-ce11a93c94d4
 status: finished
 publishable: true
 held_reason: null
-lon: -110.92858571499994
-lat: 47.38556833400003
+lon: -110.92860799999998
+lat: 47.3859906
 eave_height_m: 3.65
 total_height_m: 4.0
 materials:
@@ -42,7 +42,7 @@ index: models/montana/cascade/index.yaml
 
 Castner St., Belt, Cascade County, Montana.
 
-Status **finished**. GERS `f7588331-79f6-44a5-9206-ce11a93c94d4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f7588331-79f6-44a5-9206-ce11a93c94d4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002400.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

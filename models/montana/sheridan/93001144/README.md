@@ -12,8 +12,8 @@ gers_id: 5b038b93-1659-48cf-a021-5812f93dc8d7
 status: finished
 publishable: true
 held_reason: null
-lon: -104.77750345299995
-lat: 48.88568556700005
+lon: -104.77746798888889
+lat: 48.88554441111111
 eave_height_m: 5.9
 total_height_m: 8.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/sheridan/index.yaml
 
 S of western edge of Marr St., S of Block 10, Outlook, Sheridan County, Montana.
 
-Status **finished**. GERS `5b038b93-1659-48cf-a021-5812f93dc8d7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5b038b93-1659-48cf-a021-5812f93dc8d7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001144.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

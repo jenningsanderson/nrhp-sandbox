@@ -12,8 +12,8 @@ gers_id: 7f835ad3-cf34-4070-96c7-83e5a327936c
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7720384
-lat: 45.400914
+lon: -122.77201742857143
+lat: 45.40091628571429
 eave_height_m: 4.4
 total_height_m: 8.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 16445 SW. 92nd Ave., Tigard, Washington County, Oregon.
 
-Status **finished**. GERS `7f835ad3-cf34-4070-96c7-83e5a327936c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `7f835ad3-cf34-4070-96c7-83e5a327936c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000014.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

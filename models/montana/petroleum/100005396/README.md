@@ -12,8 +12,8 @@ gers_id: 4db8229f-9d76-478f-96b8-64fa986d5645
 status: finished
 publishable: true
 held_reason: null
-lon: -108.4003696
-lat: 46.8331114
+lon: -108.40037804444445
+lat: 46.833099144444446
 eave_height_m: 5.0
 total_height_m: 7.7
 materials:
@@ -40,7 +40,7 @@ index: models/montana/petroleum/index.yaml
 
 Just west of Flatwillow Rd., Flatwillow, Petroleum County, Montana.
 
-Status **finished**. GERS `4db8229f-9d76-478f-96b8-64fa986d5645`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4db8229f-9d76-478f-96b8-64fa986d5645`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100005396.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

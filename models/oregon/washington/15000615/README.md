@@ -12,8 +12,8 @@ gers_id: 69ddcec4-e3ff-4f95-957f-51200e96a562
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8896729
-lat: 45.4888145
+lon: -122.8896761111111
+lat: 45.48881146666667
 eave_height_m: 6.2
 total_height_m: 8.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 20650 SW. Kinnaman Rd., Aloha, Washington County, Oregon.
 
-Status **finished**. GERS `69ddcec4-e3ff-4f95-957f-51200e96a562`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `69ddcec4-e3ff-4f95-957f-51200e96a562`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000615.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

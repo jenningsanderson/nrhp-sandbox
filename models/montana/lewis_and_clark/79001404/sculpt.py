@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/79001404.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Hauser Mansion: 2-story red brick, steep gable+hip wood-shingle roof attic, raised dressed-granite basement, east entry porch between square SE turret and NE parlor projection, north porch to dining bay, parlor triple, 2nd-floor paired arched, gable group of four, dormers, ornate chimney pots. Single 1977 photo trees obscure; carriage house separate omitted.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, models/montana/lewis_and_clark/footprints.json footprint ring vertex-mean):
 lon -112.04480313809525, lat 46.595174295238095; GERS 2edb67ba-7167-49d5-b21a-ebe6c2cd312f;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/

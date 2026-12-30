@@ -12,8 +12,8 @@ gers_id: 53990bc7-69c8-4590-968b-274d13d37d6b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7043091
-lat: 45.5294943
+lon: -122.70430396153846
+lat: 45.52949094615384
 eave_height_m: 6.6
 total_height_m: 10.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2582 NW. Lovejoy St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `53990bc7-69c8-4590-968b-274d13d37d6b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `53990bc7-69c8-4590-968b-274d13d37d6b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000146.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

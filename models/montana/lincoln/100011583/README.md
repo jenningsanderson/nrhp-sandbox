@@ -12,8 +12,8 @@ gers_id: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
 status: finished
 publishable: true
 held_reason: null
-lon: -114.862861
-lat: 48.7091777
+lon: -114.86288328
+lat: 48.70917824
 eave_height_m: 2.79
 total_height_m: 8.4
 materials:
@@ -41,7 +41,7 @@ index: models/montana/lincoln/index.yaml
 
 191 Ant Flat Road, Trego, Lincoln County, Montana.
 
-Status **finished**. GERS `00e6a772-ab44-488e-bdc1-eaca2910f9bc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `00e6a772-ab44-488e-bdc1-eaca2910f9bc`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100011583.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

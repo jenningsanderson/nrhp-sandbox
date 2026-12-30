@@ -12,8 +12,8 @@ gers_id: 4df7ab9f-66e3-4068-a661-975fed883c89
 status: finished
 publishable: true
 held_reason: null
-lon: -107.61475892599998
-lat: 45.731009835000066
+lon: -107.61451207692309
+lat: 45.73110699230769
 eave_height_m: 3.9
 total_height_m: 6.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/big_horn/index.yaml
 
 520 W. Third St., Hardin, Big Horn County, Montana.
 
-Status **finished**. GERS `4df7ab9f-66e3-4068-a661-975fed883c89`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4df7ab9f-66e3-4068-a661-975fed883c89`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000376.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

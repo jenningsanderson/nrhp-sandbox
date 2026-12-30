@@ -12,8 +12,8 @@ gers_id: 74fc85d4-e358-458e-8d98-0d9644327180
 status: finished
 publishable: true
 held_reason: null
-lon: -104.886062
-lat: 48.1280345
+lon: -104.88604178
+lat: 48.12804056
 eave_height_m: 21.1
 total_height_m: 6.95
 materials:
@@ -41,7 +41,7 @@ index: models/montana/richland/index.yaml
 
 31600 Road 154, Brockton, Richland County, Montana.
 
-Status **finished**. GERS `74fc85d4-e358-458e-8d98-0d9644327180`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `74fc85d4-e358-458e-8d98-0d9644327180`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100009561.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

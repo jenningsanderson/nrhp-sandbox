@@ -43,7 +43,7 @@ index: models/oregon/josephine/index.yaml
 
 West side, Old Pacific Highway, OR 99, About .5 mi N of US 5, Wolf Creek, Josephine County, Oregon.
 
-Status **held** — held: Footprint 626m2 bbox 43x27.8m vs nomination main 20x43ft + full-length 8ft double veranda + 25x40ft ell (~205m2 before 1925 dormitory wing); oversize/merges later wing and secondary mass, needs rematch/splitting (independent review demotion). GERS `423d5405-6006-4fbc-aa65-fc626ec41ff2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 626m2 bbox 43x27.8m vs nomination main 20x43ft + full-length 8ft double veranda + 25x40ft ell (~205m2 before 1925 dormitory wing); oversize/merges later wing and secondary mass, needs rematch/splitting (independent review demotion). GERS `423d5405-6006-4fbc-aa65-fc626ec41ff2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/72001081.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

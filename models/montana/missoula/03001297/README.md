@@ -12,8 +12,8 @@ gers_id: ec404ced-520a-4f46-82f4-54ceeb704705
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9880584
-lat: 46.8691758
+lon: -113.98804205714285
+lat: 46.869158542857136
 eave_height_m: 6.25
 total_height_m: 11.62
 materials:
@@ -39,7 +39,7 @@ index: models/montana/missoula/index.yaml
 
 526 E. Front, Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `ec404ced-520a-4f46-82f4-54ceeb704705`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ec404ced-520a-4f46-82f4-54ceeb704705`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/03001297.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

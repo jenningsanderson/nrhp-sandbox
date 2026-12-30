@@ -12,8 +12,8 @@ gers_id: e4e3d484-f798-4355-b9be-ff5a98ec4fa1
 status: finished
 publishable: true
 held_reason: null
-lon: -123.1154789
-lat: 44.6272104
+lon: -123.1154803
+lat: 44.627178900000004
 eave_height_m: 5.0
 total_height_m: 9.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/linn/index.yaml
 
 1120 SW 12 Ave., Albany, Linn County, Oregon.
 
-Status **finished**. GERS `e4e3d484-f798-4355-b9be-ff5a98ec4fa1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e4e3d484-f798-4355-b9be-ff5a98ec4fa1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003030.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

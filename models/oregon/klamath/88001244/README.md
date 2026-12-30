@@ -42,7 +42,7 @@ index: models/oregon/klamath/index.yaml
 
 636 Conger Ave., Klamath Falls, Klamath County, Oregon.
 
-Status **held** — held: Footprint 342m2 bbox26x33m, 3 contributing, merges house with outbuildings/additions vs photo massing, needs rematch. GERS `b7281648-b382-4aa8-a991-d2118ca783d5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 342m2 bbox26x33m, 3 contributing, merges house with outbuildings/additions vs photo massing, needs rematch. GERS `b7281648-b382-4aa8-a991-d2118ca783d5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001244.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

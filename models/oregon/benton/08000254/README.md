@@ -42,7 +42,7 @@ index: models/oregon/benton/index.yaml
 
 4455 US 20 NE., Corvallis, Benton County, Oregon.
 
-Status **held** — held: HELD footprint solid 37x51m rectangle fills H-plan courts between end wings; uniform gabled block misrepresents H massing. GERS `535f0272-2d79-4c44-be20-5e5fbb681214`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint solid 37x51m rectangle fills H-plan courts between end wings; uniform gabled block misrepresents H massing. GERS `535f0272-2d79-4c44-be20-5e5fbb681214`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000254.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

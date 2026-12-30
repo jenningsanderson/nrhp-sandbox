@@ -12,8 +12,8 @@ gers_id: 872030d9-6951-41f6-a6fa-9f3ac54239d2
 status: finished
 publishable: true
 held_reason: null
-lon: -105.3090967
-lat: 46.7912638
+lon: -105.30907154444445
+lat: 46.79122198888889
 eave_height_m: 5.77
 total_height_m: 12.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/prairie/index.yaml
 
 Off U.S. 10, Terry, Prairie County, Montana.
 
-Status **finished**. GERS `872030d9-6951-41f6-a6fa-9f3ac54239d2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `872030d9-6951-41f6-a6fa-9f3ac54239d2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78001689.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

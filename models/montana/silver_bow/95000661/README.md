@@ -12,8 +12,8 @@ gers_id: fc841b41-bd2f-4ab4-83b1-7ca02f7342e4
 status: finished
 publishable: true
 held_reason: null
-lon: -112.513043
-lat: 45.9937967
+lon: -112.51301198000002
+lat: 45.99381516
 eave_height_m: 6.59
 total_height_m: 9.5
 materials:
@@ -39,7 +39,7 @@ index: models/montana/silver_bow/index.yaml
 
 1957 Harrison Ave., Butte, Silver Bow County, Montana.
 
-Status **finished**. GERS `fc841b41-bd2f-4ab4-83b1-7ca02f7342e4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fc841b41-bd2f-4ab4-83b1-7ca02f7342e4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95000661.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

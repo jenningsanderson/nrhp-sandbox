@@ -12,8 +12,8 @@ gers_id: a2b9415b-37a3-4dba-8197-89148aba6858
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1622427
-lat: 47.6910615
+lon: -114.16224157777778
+lat: 47.69108683333334
 eave_height_m: 4.43
 total_height_m: 7.92
 materials:
@@ -42,7 +42,7 @@ index: models/montana/lake/index.yaml
 
 501 Main St., Polson, Lake County, Montana.
 
-Status **finished**. GERS `a2b9415b-37a3-4dba-8197-89148aba6858`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a2b9415b-37a3-4dba-8197-89148aba6858`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002423.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

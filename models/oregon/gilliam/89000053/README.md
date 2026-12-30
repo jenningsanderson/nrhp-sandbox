@@ -12,8 +12,8 @@ gers_id: f532c626-b2fe-4d39-a9fb-ac9f59748727
 status: finished
 publishable: true
 held_reason: null
-lon: -120.1851575
-lat: 45.2343271
+lon: -120.18513648333334
+lat: 45.23432758333333
 eave_height_m: 8.2
 total_height_m: 8.9
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/gilliam/index.yaml
 
 333 S. Main St., Condon, Gilliam County, Oregon.
 
-Status **finished**. GERS `f532c626-b2fe-4d39-a9fb-ac9f59748727`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f532c626-b2fe-4d39-a9fb-ac9f59748727`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000053.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

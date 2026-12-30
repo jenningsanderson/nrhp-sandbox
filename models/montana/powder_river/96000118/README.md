@@ -12,8 +12,8 @@ gers_id: 59d8f92a-f730-4867-8244-103ac14f91b7
 status: finished
 publishable: true
 held_reason: null
-lon: -105.3202371
-lat: 45.09505
+lon: -105.32022604
+lat: 45.09506722
 eave_height_m: 5.0
 total_height_m: 8.7
 materials:
@@ -42,7 +42,7 @@ index: models/montana/powder_river/index.yaml
 
 E of MT 59, roughly 26 mi. S of Broadus, Broadus, Powder River County, Montana.
 
-Status **finished**. GERS `59d8f92a-f730-4867-8244-103ac14f91b7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `59d8f92a-f730-4867-8244-103ac14f91b7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000118.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

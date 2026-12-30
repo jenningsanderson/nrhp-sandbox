@@ -12,8 +12,8 @@ gers_id: e8567578-a6bd-45b4-adf2-5546fab3c008
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0970964
-lat: 44.0511779
+lon: -123.09711641999999
+lat: 44.0512071
 eave_height_m: 6.8
 total_height_m: 7.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 291 W. 8th Ave., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `e8567578-a6bd-45b4-adf2-5546fab3c008`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e8567578-a6bd-45b4-adf2-5546fab3c008`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000618.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

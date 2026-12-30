@@ -12,8 +12,8 @@ gers_id: dcd224a6-6dec-4203-a247-37ebbd200bae
 status: finished
 publishable: true
 held_reason: null
-lon: -123.2378913
-lat: 45.1132237
+lon: -123.23789921111113
+lat: 45.11319944444445
 eave_height_m: 5.0
 total_height_m: 9.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/yamhill/index.yaml
 
 11935 SW Bellevue Hwy., Amity, Yamhill County, Oregon.
 
-Status **finished**. GERS `dcd224a6-6dec-4203-a247-37ebbd200bae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `dcd224a6-6dec-4203-a247-37ebbd200bae`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001156.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

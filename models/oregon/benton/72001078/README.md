@@ -12,8 +12,8 @@ gers_id: 8289af05-00d9-44cf-92ce-596b11215b06
 status: finished
 publishable: true
 held_reason: null
-lon: -123.370633
-lat: 44.5412385
+lon: -123.37061946153845
+lat: 44.541240384615385
 eave_height_m: 8.0
 total_height_m: 12.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/benton/index.yaml
 
 Main St., Philomath, Benton County, Oregon.
 
-Status **finished**. GERS `8289af05-00d9-44cf-92ce-596b11215b06`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8289af05-00d9-44cf-92ce-596b11215b06`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/72001078.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

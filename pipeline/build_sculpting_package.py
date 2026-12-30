@@ -54,6 +54,8 @@ Usage:
 import argparse, base64, hashlib, html, json, math, re, struct, subprocess, sys, tempfile
 from pathlib import Path
 
+from pipeline import footprints
+
 REPO = Path(__file__).resolve().parent.parent
 
 STAGE_DEFS = [
@@ -238,31 +240,16 @@ def parse_largest_fix(judge: str) -> str:
     return re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
 
 def footprint_local(gers: str):
-    """Footprint ring in local metres about sculpt origin, from anchor registry."""
-    reg_path = REPO / "models" / "model-anchors.json"
-    if not gers or not reg_path.exists():
+    """Footprint rings in local metres about the sculpt origin, and that origin."""
+    wkb = footprints.saved(REPO).get(gers)
+    if not wkb:
         return None, None
-    entry = json.loads(reg_path.read_text()).get("anchors", {}).get(gers)
-    if not entry or not entry.get("footprintWkbHex"):
-        return None, entry
-    raw = bytes.fromhex(entry["footprintWkbHex"])
-    endian = "<" if raw[0] == 1 else ">"
-    gtype = struct.unpack_from(endian + "I", raw, 1)[0] % 1000
-    off = 5
-    if gtype == 6:  # MultiPolygon: take first polygon
-        off += 4 + 5
-    nrings = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
-    rings = []
-    for _ in range(nrings):
-        n = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(endian + "dd", raw, off + i * 16)
-                      for i in range(n)])
-        off += n * 16
-    lon0, lat0 = entry["lon"], entry["lat"]
+    rings = footprints.rings(wkb)
+    lon0, lat0 = footprints.origin(rings[0])
     local = [[[round((lon - lon0) * 111320 * math.cos(math.radians(lat0)), 2),
                round((lat - lat0) * 110540, 2)] for lon, lat in ring]
              for ring in rings]
-    return local, entry
+    return local, {"lon": lon0, "lat": lat0}
 
 def md_to_html(md: str) -> str:
     """Tiny markdown renderer: headings, lists, tables, bold/code/links, paras."""
@@ -414,7 +401,7 @@ async function show(n){
     (P.scores.length ? '<table>' + P.scores.map(x=>`<tr><th>${x.label}</th><td>${x.scores}</td></tr>`).join('') + '</table>' : '') +
     (P.largestFix ? `<p><strong>Largest fix:</strong> ${P.largestFix}</p>` : '') +
     `<h3>Evidence</h3><ul>${P.evidenceLinks.map(u=>`<li><a target="_blank" rel="noopener" href="${u}">${u}</a></li>`).join('')}</ul>` +
-    `<p class="small">Anchor (sculpt origin): ${P.anchor ? P.anchor.lon.toFixed(6)+', '+P.anchor.lat.toFixed(6) : 'unverified'} · GERS ${P.gers || '—'}<br>` +
+    `<p class="small">Anchor (sculpt origin): ${P.anchor ? P.anchor.lon.toFixed(6)+', '+P.anchor.lat.toFixed(6) : 'unknown'} · GERS ${P.gers || '—'}<br>` +
     `Reproduce: <code>uv run build-sculpting-package ${P.sculptingDir}</code></p>`;
 }
 const stepper = document.getElementById('stepper');
@@ -521,9 +508,7 @@ def build_package(sculpt_dir: Path) -> dict:
                        "nativeStage": native_no,
                        "geometryNote": (f"{'saved round' if rounds else 'sculpt.py stage'} {native_no}" if native_no == stage_no
                                         else f"same geometry as stage {native_no} (see note)")})
-    footprint, anchor_entry = footprint_local(gers)
-    anchor = ({"lon": anchor_entry["lon"], "lat": anchor_entry["lat"],
-               "verified": anchor_entry.get("verified")} if anchor_entry else None)
+    footprint, anchor = footprint_local(gers)
     evidence = [f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
                 f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf",
                 f"https://npgallery.nps.gov/AssetDetail/NRIS/{ref}"]

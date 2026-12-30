@@ -12,8 +12,8 @@ gers_id: cb9773c7-30f8-4a38-b242-1bf272cbb86f
 status: finished
 publishable: true
 held_reason: null
-lon: -118.7895934
-lat: 45.6768999
+lon: -118.78957154285715
+lat: 45.6768666
 eave_height_m: 6.3
 total_height_m: 10.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/umatilla/index.yaml
 
 503 North Main St., Pendleton, Umatilla County, Oregon.
 
-Status **finished**. GERS `cb9773c7-30f8-4a38-b242-1bf272cbb86f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `cb9773c7-30f8-4a38-b242-1bf272cbb86f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100006126.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

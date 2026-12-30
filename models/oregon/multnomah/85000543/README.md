@@ -12,8 +12,8 @@ gers_id: d08421d8-2bc1-415f-a8cf-31bca9b7a4f7
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7566053
-lat: 45.59033
+lon: -122.75663571428572
+lat: 45.590298614285715
 eave_height_m: 7.05
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 8720 N. Ivanhoe St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `d08421d8-2bc1-415f-a8cf-31bca9b7a4f7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d08421d8-2bc1-415f-a8cf-31bca9b7a4f7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85000543.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

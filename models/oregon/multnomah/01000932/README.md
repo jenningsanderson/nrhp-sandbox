@@ -12,8 +12,8 @@ gers_id: 762e3fd9-7a41-4e4d-87bd-0aa57171cc0b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.4445404
-lat: 45.4973949
+lon: -122.44452752
+lat: 45.49738422
 eave_height_m: 3.4
 total_height_m: 6.9
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1229 W. Powell Blvd., Gresham, Multnomah County, Oregon.
 
-Status **finished**. GERS `762e3fd9-7a41-4e4d-87bd-0aa57171cc0b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `762e3fd9-7a41-4e4d-87bd-0aa57171cc0b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01000932.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

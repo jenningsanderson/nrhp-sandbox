@@ -12,8 +12,8 @@ gers_id: 0b877c17-db6d-4777-bcd2-0ac57567450d
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6521298
-lat: 45.5372922
+lon: -122.65211733846155
+lat: 45.53728542307692
 eave_height_m: 6.4
 total_height_m: 10.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1312 NE Tillamock St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `0b877c17-db6d-4777-bcd2-0ac57567450d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0b877c17-db6d-4777-bcd2-0ac57567450d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98001121.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: c3b0148a-3786-4094-b263-a83731315330
 status: finished
 publishable: true
 held_reason: null
-lon: -121.395173
-lat: 45.682288
+lon: -121.3951568
+lat: 45.6822746
 eave_height_m: 5.0
 total_height_m: 9.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/wasco/index.yaml
 
 704 3rd Ave., Mosier, Wasco County, Oregon.
 
-Status **finished**. GERS `c3b0148a-3786-4094-b263-a83731315330`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c3b0148a-3786-4094-b263-a83731315330`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000286.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

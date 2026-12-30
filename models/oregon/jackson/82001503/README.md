@@ -43,7 +43,7 @@ index: models/oregon/jackson/index.yaml
 
 990 Siskiyou Blvd., Ashland, Jackson County, Oregon.
 
-Status **held** — held: Footprint 410m2 oversize vs 43x55ft house (220m2); merges additions/extra mass, modelled on footprint, needs rematch. GERS `539009f0-7dc0-4dde-b69f-a7cbff824273`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 410m2 oversize vs 43x55ft house (220m2); merges additions/extra mass, modelled on footprint, needs rematch. GERS `539009f0-7dc0-4dde-b69f-a7cbff824273`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82001503.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

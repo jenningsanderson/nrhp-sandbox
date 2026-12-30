@@ -12,8 +12,8 @@ gers_id: 8530d380-9b6d-4f18-ab12-23d41fe223e4
 status: finished
 publishable: true
 held_reason: null
-lon: -123.266042
-lat: 44.564251
+lon: -123.26607070666667
+lat: 44.564253046666664
 eave_height_m: 5.2
 total_height_m: 12.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/benton/index.yaml
 
 700 SW Madison Ave., Corvallis, Benton County, Oregon.
 
-Status **finished**. GERS `8530d380-9b6d-4f18-ab12-23d41fe223e4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8530d380-9b6d-4f18-ab12-23d41fe223e4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/71000677.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

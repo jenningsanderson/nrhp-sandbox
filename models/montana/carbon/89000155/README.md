@@ -12,8 +12,8 @@ gers_id: fb772406-3f83-4c9f-b860-cfb83b9840f8
 status: finished
 publishable: true
 held_reason: null
-lon: -108.24058549299997
-lat: 45.13804765400005
+lon: -108.24025111111112
+lat: 45.13798283333333
 eave_height_m: 2.7
 total_height_m: 4.55
 materials:
@@ -42,7 +42,7 @@ index: models/montana/carbon/index.yaml
 
 Davis Creek, 70 mi. S of Hardin, Dead Hill, Carbon County, Montana.
 
-Status **finished**. GERS `fb772406-3f83-4c9f-b860-cfb83b9840f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fb772406-3f83-4c9f-b860-cfb83b9840f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000155.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

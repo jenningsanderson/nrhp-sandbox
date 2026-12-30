@@ -42,7 +42,7 @@ index: models/oregon/multnomah/index.yaml
 
 425 N.W. Eighteenth Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `a1acc8e4-61c9-4692-9c2c-af1425eeaa30`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a1acc8e4-61c9-4692-9c2c-af1425eeaa30`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000886.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

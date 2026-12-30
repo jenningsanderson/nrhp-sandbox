@@ -12,8 +12,8 @@ gers_id: 34dec750-5e80-4a46-89b3-27c4016855c1
 status: finished
 publishable: true
 held_reason: null
-lon: -120.8498143
-lat: 44.3013871
+lon: -120.84979538
+lat: 44.3014066
 eave_height_m: 6.6
 total_height_m: 9.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/crook/index.yaml
 
 305 W. First St., Prineville, Crook County, Oregon.
 
-Status **finished**. GERS `34dec750-5e80-4a46-89b3-27c4016855c1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `34dec750-5e80-4a46-89b3-27c4016855c1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000049.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

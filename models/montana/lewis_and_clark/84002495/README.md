@@ -9,8 +9,8 @@ gers_id: 1fabe462-4751-414e-9a25-9f5a03c8ddca
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0416688
-lat: 46.5910503
+lon: -112.0416742
+lat: 46.591055788888895
 eave_height_m: 4.19
 total_height_m: 7.39
 materials:
@@ -62,7 +62,7 @@ and viewed (contact sheets) where digitized. Text and Photos PDFs digitized; pho
 ## Anchor / footprint
 - GERS `1fabe462-4751-414e-9a25-9f5a03c8ddca`, confidence medium, provisional False.
 - Sculpt origin (anchor): lon -112.0416742, lat 46.591055788888895
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (models/montana/lewis_and_clark/footprints.json, footprint ring vertex-mean,
   verified=True, source cache:overture-montana.json).
 - Footprint bbox metres E/N of anchor: x[-13.55, 14.37],
   y[-7.32, 8.05]; ring embedded in `sculpt.py`.

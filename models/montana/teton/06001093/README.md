@@ -12,8 +12,8 @@ gers_id: 19e78779-de10-47a7-91a8-61d85542d142
 status: finished
 publishable: true
 held_reason: null
-lon: -112.1821926
-lat: 47.810674
+lon: -112.18211313333333
+lat: 47.810608099999996
 eave_height_m: 5.0
 total_height_m: 17.7
 materials:
@@ -41,7 +41,7 @@ index: models/montana/teton/index.yaml
 
 1 Main Ave. S, Choteau, Teton County, Montana.
 
-Status **finished**. GERS `19e78779-de10-47a7-91a8-61d85542d142`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `19e78779-de10-47a7-91a8-61d85542d142`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06001093.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 995d04fd-08fc-4c3a-bb91-45fadce80ae1
 status: finished
 publishable: true
 held_reason: null
-lon: -108.7764536
-lat: 45.669821
+lon: -108.7764047
+lat: 45.66985828888889
 eave_height_m: 4.16
 total_height_m: 6.74
 materials:
@@ -41,7 +41,7 @@ index: models/montana/yellowstone/index.yaml
 
 110 4th Ave., Laurel, Yellowstone County, Montana.
 
-Status **finished**. GERS `995d04fd-08fc-4c3a-bb91-45fadce80ae1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `995d04fd-08fc-4c3a-bb91-45fadce80ae1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000564.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

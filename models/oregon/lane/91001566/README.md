@@ -12,8 +12,8 @@ gers_id: f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053
 status: finished
 publishable: true
 held_reason: null
-lon: -123.081746
-lat: 44.0486864
+lon: -123.08166804117646
+lat: 44.04869815294118
 eave_height_m: 7.4
 total_height_m: 12.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 1021 Hilyard St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001566.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

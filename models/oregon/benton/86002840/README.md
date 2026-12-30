@@ -43,7 +43,7 @@ index: models/oregon/benton/index.yaml
 
 26845 McFarland Rd., Monroe, Benton County, Oregon.
 
-Status **held** — held: Footprint 215m2/12x20m oversize vs 49ft T-plan house (~110m2); merges extra mass, modelled on footprint, needs rematch. GERS `9808a9c3-8656-4275-a6fc-51acb3607a18`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 215m2/12x20m oversize vs 49ft T-plan house (~110m2); merges extra mass, modelled on footprint, needs rematch. GERS `9808a9c3-8656-4275-a6fc-51acb3607a18`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002840.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

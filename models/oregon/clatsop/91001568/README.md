@@ -12,8 +12,8 @@ gers_id: b9109f7a-a1f2-4946-8d80-809a95970a35
 status: finished
 publishable: true
 held_reason: null
-lon: -123.9307501
-lat: 45.989204
+lon: -123.93072638000001
+lat: 45.989211499999996
 eave_height_m: 5.8
 total_height_m: 10.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clatsop/index.yaml
 
 841 South Prom, Seaside, Clatsop County, Oregon.
 
-Status **finished**. GERS `b9109f7a-a1f2-4946-8d80-809a95970a35`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b9109f7a-a1f2-4946-8d80-809a95970a35`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001568.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

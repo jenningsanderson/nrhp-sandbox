@@ -9,8 +9,8 @@ gers_id: 4be19ac7-b0fa-476a-8d40-9d6b9a27ad06
 status: held
 publishable: false
 held_reason: Rebuild judge held 2026-12-29; see sculpting/82000593/JUDGE.md
-lon: -112.069453
-lat: 46.6064685
+lon: -112.0694712
+lat: 46.606461939999996
 eave_height_m: 6.02
 total_height_m: 11.3
 materials:
@@ -62,7 +62,7 @@ Porch eave 4.35/north eave 7.1/ridge 11.3 by stories+photo; Overture 6.02m is ne
 ## Anchor
 
 GERS `4be19ac7-b0fa-476a-8d40-9d6b9a27ad06`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0694712, 46.6064619 (`models/model-anchors.json`),
+lon/lat -112.0694712, 46.6064619 (`models/montana/lewis_and_clark/footprints.json`),
 never the NRHP locator point. Local frame u at -21.8° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,

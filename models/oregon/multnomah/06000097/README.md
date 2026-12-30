@@ -12,8 +12,8 @@ gers_id: 51ca6b1d-704a-421c-87a4-9071394b3525
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6655282
-lat: 45.5156461
+lon: -122.66546306666667
+lat: 45.515663133333334
 eave_height_m: 7.8
 total_height_m: 8.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 50 SE Yamhill St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `51ca6b1d-704a-421c-87a4-9071394b3525`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `51ca6b1d-704a-421c-87a4-9071394b3525`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06000097.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

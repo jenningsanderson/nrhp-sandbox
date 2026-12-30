@@ -39,7 +39,7 @@ index: models/montana/lincoln/index.yaml
 
 223 Dewey Ave., Eureka, Lincoln County, Montana.
 
-Status **finished**. GERS `8a4f6778-d6f0-4d69-948b-69e9fba62f4c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8a4f6778-d6f0-4d69-948b-69e9fba62f4c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/95001062.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

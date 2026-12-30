@@ -12,8 +12,8 @@ gers_id: 5a8b41df-3ec6-452b-b9c7-ddb12061d276
 status: finished
 publishable: true
 held_reason: null
-lon: -108.90748409699995
-lat: 45.39301017300005
+lon: -108.90738691428571
+lat: 45.39306372857143
 eave_height_m: 4.63
 total_height_m: 8.9
 materials:
@@ -43,7 +43,7 @@ index: models/montana/carbon/index.yaml
 
 Jct. of Harley Ave. and C St., Fromberg, Carbon County, Montana.
 
-Status **finished**. GERS `5a8b41df-3ec6-452b-b9c7-ddb12061d276`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5a8b41df-3ec6-452b-b9c7-ddb12061d276`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001779.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

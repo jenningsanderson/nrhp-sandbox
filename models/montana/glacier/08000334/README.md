@@ -12,8 +12,8 @@ gers_id: d34187a3-eec7-4654-9f1d-9404fdb90495
 status: finished
 publishable: true
 held_reason: null
-lon: -113.71891447099995
-lat: 48.69718603800004
+lon: -113.71782265
+lat: 48.69530386666666
 eave_height_m: 4.4
 total_height_m: 10.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/glacier/index.yaml
 
 Going-to-the-Sun Rd., 18 mi. W. of US 89, Saint Mary, Glacier County, Montana.
 
-Status **finished**. GERS `d34187a3-eec7-4654-9f1d-9404fdb90495`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d34187a3-eec7-4654-9f1d-9404fdb90495`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000334.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

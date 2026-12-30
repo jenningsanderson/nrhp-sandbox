@@ -12,8 +12,8 @@ gers_id: 0ed20dfe-7cf2-4cbb-a886-f6596565819b
 status: finished
 publishable: true
 held_reason: null
-lon: -123.030959
-lat: 44.9398465
+lon: -123.03096596842106
+lat: 44.93983964210526
 eave_height_m: 16.5
 total_height_m: 19.1
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 250 Winter St. NE, Salem, Marion County, Oregon.
 
-Status **finished**. GERS `0ed20dfe-7cf2-4cbb-a886-f6596565819b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0ed20dfe-7cf2-4cbb-a886-f6596565819b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007638.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

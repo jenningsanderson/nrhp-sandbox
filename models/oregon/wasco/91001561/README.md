@@ -43,7 +43,7 @@ index: models/oregon/wasco/index.yaml
 
 400 and 404 E. Fourth St. and 504 Federal St., The Dalles, Wasco County, Oregon.
 
-Status **held** — held: HELD ensemble of 3 houses; single matched footprint identity among 400/404 E Fourth + 504 Federal not established, needs rematch/identification. GERS `cd37c19a-2305-4be1-86fc-65bd9db21d06`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD ensemble of 3 houses; single matched footprint identity among 400/404 E Fourth + 504 Federal not established, needs rematch/identification. GERS `cd37c19a-2305-4be1-86fc-65bd9db21d06`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001561.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

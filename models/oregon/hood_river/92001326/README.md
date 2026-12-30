@@ -12,8 +12,8 @@ gers_id: 939bb4b9-051e-4242-a348-31de5d5867e2
 status: finished
 publishable: true
 held_reason: null
-lon: -121.5584932
-lat: 45.6922375
+lon: -121.55851520000002
+lat: 45.692227200000005
 eave_height_m: 6.4
 total_height_m: 9.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/hood_river/index.yaml
 
 4095 Belmont Dr., Hood River, Hood River County, Oregon.
 
-Status **finished**. GERS `939bb4b9-051e-4242-a348-31de5d5867e2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `939bb4b9-051e-4242-a348-31de5d5867e2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001326.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

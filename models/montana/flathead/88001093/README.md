@@ -46,7 +46,7 @@ index: models/montana/flathead/index.yaml
 
 Glacier National Park, Big Prairie, Flathead County, Montana.
 
-Status **held** — held: Footprint oversize vs nomination: latest Overture 5e5cbbce is 15.9x8.5m/128.2m2 vs Section 7 residence 19x27ft (5.8x8.2m) + east porch; site map + address confirm it is the residence site, but footprint-fit <2.5. Evidence-form model sculpted, held from manifest pending footprint split/rematch.. GERS `5e5cbbce-373a-4a8e-9880-85e03e1e822c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint oversize vs nomination: latest Overture 5e5cbbce is 15.9x8.5m/128.2m2 vs Section 7 residence 19x27ft (5.8x8.2m) + east porch; site map + address confirm it is the residence site, but footprint-fit <2.5. Evidence-form model sculpted, held from manifest pending footprint split/rematch.. GERS `5e5cbbce-373a-4a8e-9880-85e03e1e822c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001093.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

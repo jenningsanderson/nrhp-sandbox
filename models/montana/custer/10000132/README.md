@@ -12,8 +12,8 @@ gers_id: 92530787-4804-40d3-bfa2-a495ebb65e4f
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8487332
-lat: 46.4030912
+lon: -105.84870498000001
+lat: 46.40313022
 eave_height_m: 3.72
 total_height_m: 9.7
 materials:
@@ -44,7 +44,7 @@ index: models/montana/custer/index.yaml
 
 500 Pacific Ave, Miles City, Custer County, Montana.
 
-Status **finished**. GERS `92530787-4804-40d3-bfa2-a495ebb65e4f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `92530787-4804-40d3-bfa2-a495ebb65e4f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/10000132.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

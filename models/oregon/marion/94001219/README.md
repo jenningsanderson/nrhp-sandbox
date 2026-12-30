@@ -12,8 +12,8 @@ gers_id: f15b96c0-2b91-41b3-9551-2f016e27815e
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0468911
-lat: 44.9241073
+lon: -123.04692060909092
+lat: 44.92405780000001
 eave_height_m: 6.4
 total_height_m: 10.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/marion/index.yaml
 
 260 Washington St., S, Salem, Marion County, Oregon.
 
-Status **finished**. GERS `f15b96c0-2b91-41b3-9551-2f016e27815e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f15b96c0-2b91-41b3-9551-2f016e27815e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94001219.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

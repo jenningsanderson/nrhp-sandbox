@@ -43,7 +43,7 @@ index: models/oregon/klamath/index.yaml
 
 Rim Dr., in Rim Village Campground, Crater Lake, Klamath County, Oregon.
 
-Status **held** — held: footprint-merged-duplicate: 676m2/37x44m same GERS as 88002624 vs station 18x26.3ft (~44m2). GERS `6050f7a4-d947-46c2-9231-200d023c9643`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged-duplicate: 676m2/37x44m same GERS as 88002624 vs station 18x26.3ft (~44m2). GERS `6050f7a4-d947-46c2-9231-200d023c9643`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88002625.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

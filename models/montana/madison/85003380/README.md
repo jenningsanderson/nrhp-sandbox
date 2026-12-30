@@ -12,8 +12,8 @@ gers_id: bd77306d-739c-464c-bf4b-028486eeabd5
 status: finished
 publishable: true
 held_reason: null
-lon: -112.10805347999997
-lat: 45.354146842000034
+lon: -112.12066956666668
+lat: 45.35408146666667
 eave_height_m: 5.4
 total_height_m: 14.8
 materials:
@@ -39,7 +39,7 @@ index: models/montana/madison/index.yaml
 
 Off MT 287, Laurin, Madison County, Montana.
 
-Status **finished**. GERS `bd77306d-739c-464c-bf4b-028486eeabd5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `bd77306d-739c-464c-bf4b-028486eeabd5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003380.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

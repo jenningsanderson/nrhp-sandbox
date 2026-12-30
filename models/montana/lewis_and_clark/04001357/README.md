@@ -9,8 +9,8 @@ gers_id: cf64e3ac-61df-42cb-9741-3480563edaff
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0158466
-lat: 46.5863505
+lon: -112.01590336086956
+lat: 46.586402856521744
 eave_height_m: 6.93
 total_height_m: 13.15
 materials:
@@ -34,7 +34,7 @@ Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `cf64e3ac-61df-42cb-9741-3480563edaff`
 - Anchor (sculpt origin): lon -112.01590336086956, lat 46.586402856521744 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from `models/montana/lewis_and_clark/footprints.json`
   (footprint source: cache:overture-montana.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 11.4 m, total 13.15 m. North wing 11.4m (3 stories + daylight basement, photo proportion); museum 6.4m; Overture 6.93m is museum/main-block only. Total 13.15m incl. penthouse (index).

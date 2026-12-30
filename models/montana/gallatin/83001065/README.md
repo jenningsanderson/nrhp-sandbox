@@ -12,8 +12,8 @@ gers_id: 1358fb16-8fef-43ee-a4df-262348017ef5
 status: finished
 publishable: true
 held_reason: null
-lon: -111.1010877
-lat: 44.6589283
+lon: -111.1010934875
+lat: 44.658974525
 eave_height_m: 5.0
 total_height_m: 8.4
 materials:
@@ -45,7 +45,7 @@ index: models/montana/gallatin/index.yaml
 
 127 Yellowstone Ave., West Yellowstone, Gallatin County, Montana.
 
-Status **finished**. GERS `1358fb16-8fef-43ee-a4df-262348017ef5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1358fb16-8fef-43ee-a4df-262348017ef5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83001065.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 18ced1e2-cec8-42f7-b59a-65fc9e5774ba
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6464446
-lat: 45.5366588
+lon: -122.64645401111112
+lat: 45.536664555555554
 eave_height_m: 6.6
 total_height_m: 8.7
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1903 NE Hancock St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `18ced1e2-cec8-42f7-b59a-65fc9e5774ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `18ced1e2-cec8-42f7-b59a-65fc9e5774ba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01000828.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

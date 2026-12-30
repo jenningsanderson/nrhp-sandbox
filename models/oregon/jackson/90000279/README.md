@@ -12,8 +12,8 @@ gers_id: b9f37caa-a7ad-42f6-b01b-385fa35fad63
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9529038
-lat: 42.3430836
+lon: -122.95290763846154
+lat: 42.343077615384615
 eave_height_m: 7.0
 total_height_m: 10.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/jackson/index.yaml
 
 1845 Old Stage Rd., Jacksonville, Jackson County, Oregon.
 
-Status **finished**. GERS `b9f37caa-a7ad-42f6-b01b-385fa35fad63`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b9f37caa-a7ad-42f6-b01b-385fa35fad63`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000279.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

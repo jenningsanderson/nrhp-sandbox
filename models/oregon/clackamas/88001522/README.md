@@ -12,8 +12,8 @@ gers_id: b844b87c-adc6-4aec-863c-c9cfb7f8f5f6
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6468483
-lat: 45.4488834
+lon: -122.6468379107143
+lat: 45.44892071428571
 eave_height_m: 7.0
 total_height_m: 10.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 10200 SE Cambridge La., Milwaukie, Clackamas County, Oregon.
 
-Status **finished**. GERS `b844b87c-adc6-4aec-863c-c9cfb7f8f5f6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b844b87c-adc6-4aec-863c-c9cfb7f8f5f6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001522.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

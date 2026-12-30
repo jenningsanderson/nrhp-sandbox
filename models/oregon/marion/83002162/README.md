@@ -12,8 +12,8 @@ gers_id: ed3f4f4b-5691-42a3-8d41-9284e433eb9a
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0354524
-lat: 44.9387041
+lon: -123.03538734722221
+lat: 44.93875640277778
 eave_height_m: 10.8
 total_height_m: 56.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 600 State St., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `ed3f4f4b-5691-42a3-8d41-9284e433eb9a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ed3f4f4b-5691-42a3-8d41-9284e433eb9a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002162.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

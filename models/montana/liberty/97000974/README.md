@@ -12,8 +12,8 @@ gers_id: 451c5ce3-c95a-4d07-b360-aef9163d4d26
 status: finished
 publishable: true
 held_reason: null
-lon: -110.96316487799999
-lat: 48.51080863900006
+lon: -110.96306790000001
+lat: 48.51094528
 eave_height_m: 4.35
 total_height_m: 9.85
 materials:
@@ -39,7 +39,7 @@ index: models/montana/liberty/index.yaml
 
 Jct. of Second St. and Madison, Chester, Liberty County, Montana.
 
-Status **finished**. GERS `451c5ce3-c95a-4d07-b360-aef9163d4d26`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `451c5ce3-c95a-4d07-b360-aef9163d4d26`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000974.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

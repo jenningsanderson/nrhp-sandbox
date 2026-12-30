@@ -6,6 +6,7 @@ GitHub is code only:
 models/<state>/<county_slug>/index.yaml            # census; authoritative NRHP ref -> GERS
 models/<state>/<county_slug>/<NRHP_REF>/sculpt.py  # the building's individual sculpt script
 models/<state>/<county_slug>/<NRHP_REF>/README.md  # front matter + materials + judge summaries
+models/<state>/<county_slug>/footprints.json       # GERS -> Overture footprint (WKB hex) models were sculpted from
 ```
 
 Model binaries, stage packages (`stages.html`/`stages/*.glb`), renders,
@@ -50,6 +51,7 @@ models:            # keyed by GERS ID (unmatched-<ref> if no GERS)
     bytes: int|null          # last generated model, informational
     sha256: hex|null         # last generated model, informational
     web: [...]               # per-ref lon/lat/name/heights for consumers
+                             # (lon/lat = where the build places the model)
     metadata: {...}          # full packet metadata, verbatim: nrhp,
                              # provenance/materials, match evidence,
                              # synthesis, review, gaps

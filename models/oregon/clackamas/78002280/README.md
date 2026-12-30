@@ -12,8 +12,8 @@ gers_id: 86ba9139-ca22-49d7-a53c-6d6d142dff27
 status: finished
 publishable: true
 held_reason: null
-lon: -122.5835314
-lat: 45.374597
+lon: -122.58351843999999
+lat: 45.37460648
 eave_height_m: 6.0
 total_height_m: 9.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/clackamas/index.yaml
 
 16000 S. Depot Lane, Park Place, Clackamas County, Oregon.
 
-Status **finished**. GERS `86ba9139-ca22-49d7-a53c-6d6d142dff27`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `86ba9139-ca22-49d7-a53c-6d6d142dff27`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002280.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

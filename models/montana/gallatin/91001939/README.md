@@ -46,7 +46,7 @@ index: models/montana/gallatin/index.yaml
 
 6 mi. NE of Trident, Trident, Gallatin County, Montana.
 
-Status **finished**. GERS `b7d3a2d3-e5ac-403f-b1a8-2027430cf30b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b7d3a2d3-e5ac-403f-b1a8-2027430cf30b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001939.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -42,7 +42,7 @@ index: models/oregon/polk/index.yaml
 
 10635 Buena Vista Rd., Independence, Polk County, Oregon.
 
-Status **held** — held: HELD footprint 233m2/26.4x12.8m (87x42ft) vs 29x58ft (156m2) ground plan in Section 7; polygon merges detached well-house/adjacent mass, needs rematch/split. GERS `6a039e47-1c6b-473a-a1e0-d61a45e56251`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 233m2/26.4x12.8m (87x42ft) vs 29x58ft (156m2) ground plan in Section 7; polygon merges detached well-house/adjacent mass, needs rematch/split. GERS `6a039e47-1c6b-473a-a1e0-d61a45e56251`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000521.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

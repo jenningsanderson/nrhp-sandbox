@@ -20,7 +20,7 @@ REF, GERS, NAME = "81000660", "cebd2e6b-4ecf-428c-ad83-4131d3daec4a", "Montana S
 WALL, ROOF, ACCENT, TEXTURE = [0.78, 0.7, 0.58, 1], [0.34, 0.32, 0.3, 1], [0.3, 0.55, 0.5, 1], "ashlar"
 EAVE, TOTAL = 20.5, 48.77
 NOTE = "NRHP heights: wings 90ft=27.43m, copper dome 160ft=48.77m. Eave 20.5m wing cornice by proportion."
-ANCHOR = (-112.01842927222222, 46.585727311111114)  # verified sculpt origin, models/model-anchors.json
+ANCHOR = (-112.01842927222222, 46.585727311111114)  # verified sculpt origin, models/montana/lewis_and_clark/footprints.json
 
 PANEL = [False, 3.2]  # stage 6: panelize large planes (<=3.2 m panels). The
 # painter renderer (and any centroid-sorted viewer) mis-sorts single-quad
@@ -37,7 +37,7 @@ def write_candidate(B, slug, stage=3):
     return write_model(SPEC, B.g, HERE, slug, stage=stage,
                        texture_from_stage=5, wall_color_from_stage=5,
                        extras={"nrhpRef": REF, "gersId": GERS, "anchorLonLat": list(ANCHOR),
-        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/model-anchors.json",
+        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/montana/lewis_and_clark/footprints.json",
         "heightNote": NOTE,
         "inference": "Bespoke manual sculpt from nomination evidence (README.md); "
                      "no photo textures; unseen elevations inferred and labelled.", **({"stage": stage} if stage >= 5 else {})})

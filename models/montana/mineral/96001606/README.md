@@ -12,8 +12,8 @@ gers_id: 067a5879-72c6-4f30-9614-d8a964930f6b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.4721766
-lat: 47.0012527
+lon: -114.47219077777777
+lat: 47.001302088888885
 eave_height_m: 4.72
 total_height_m: 7.65
 materials:
@@ -41,7 +41,7 @@ index: models/montana/mineral/index.yaml
 
 114 Adams St., Alberton, Mineral County, Montana.
 
-Status **finished**. GERS `067a5879-72c6-4f30-9614-d8a964930f6b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `067a5879-72c6-4f30-9614-d8a964930f6b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001606.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

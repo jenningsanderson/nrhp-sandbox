@@ -12,8 +12,8 @@ gers_id: 885f0ded-0802-4386-8da3-cf6608158421
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8790724
-lat: 45.5119946
+lon: -122.87909442666667
+lat: 45.51199179333333
 eave_height_m: 3.05
 total_height_m: 6.0
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/washington/index.yaml
 
 1080 SW. 197th Ave., Beaverton, Washington County, Oregon.
 
-Status **finished**. GERS `885f0ded-0802-4386-8da3-cf6608158421`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `885f0ded-0802-4386-8da3-cf6608158421`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14000812.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

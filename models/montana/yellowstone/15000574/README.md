@@ -12,8 +12,8 @@ gers_id: 90ab9762-7ef9-4277-8eb1-b12373ac1b61
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5218285
-lat: 45.7966069
+lon: -108.52184597894738
+lat: 45.79660326842105
 eave_height_m: 11.79
 total_height_m: 30.2
 materials:
@@ -39,7 +39,7 @@ index: models/montana/yellowstone/index.yaml
 
 1500 University Dr., Billings, Yellowstone County, Montana.
 
-Status **finished**. GERS `90ab9762-7ef9-4277-8eb1-b12373ac1b61`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `90ab9762-7ef9-4277-8eb1-b12373ac1b61`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000574.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

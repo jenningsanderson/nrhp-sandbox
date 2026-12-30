@@ -12,8 +12,8 @@ gers_id: 94741101-56e2-401f-b2b5-be04963ee77d
 status: finished
 publishable: true
 held_reason: null
-lon: -107.3686381
-lat: 45.3136922
+lon: -107.36862532
+lat: 45.31368518000001
 eave_height_m: 5.0
 total_height_m: 5.95
 materials:
@@ -44,7 +44,7 @@ index: models/montana/big_horn/index.yaml
 
 4 S. George St., Lodge Grass, Big Horn County, Montana.
 
-Status **finished**. GERS `94741101-56e2-401f-b2b5-be04963ee77d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `94741101-56e2-401f-b2b5-be04963ee77d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001273.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

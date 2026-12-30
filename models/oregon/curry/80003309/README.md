@@ -12,8 +12,8 @@ gers_id: fb45aa36-f730-41f4-b483-58484d9c31c2
 status: finished
 publishable: true
 held_reason: null
-lon: -124.2833029
-lat: 42.0519269
+lon: -124.28331114444444
+lat: 42.05196632222222
 eave_height_m: 5.0
 total_height_m: 8.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/curry/index.yaml
 
 703 Chetco Ave., Brookings, Curry County, Oregon.
 
-Status **finished**. GERS `fb45aa36-f730-41f4-b483-58484d9c31c2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fb45aa36-f730-41f4-b483-58484d9c31c2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003309.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

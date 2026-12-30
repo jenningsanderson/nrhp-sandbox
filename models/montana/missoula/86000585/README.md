@@ -12,8 +12,8 @@ gers_id: 3b276a44-7028-44b6-b52f-e7554942e27f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.2285379
-lat: 47.0130029
+lon: -114.2284885888889
+lat: 47.01306626666667
 eave_height_m: 7.08
 total_height_m: 18.05
 materials:
@@ -39,7 +39,7 @@ index: models/montana/missoula/index.yaml
 
 Mullan Rd., Frenchtown, Missoula County, Montana.
 
-Status **finished**. GERS `3b276a44-7028-44b6-b52f-e7554942e27f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3b276a44-7028-44b6-b52f-e7554942e27f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000585.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

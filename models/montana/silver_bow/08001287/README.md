@@ -12,8 +12,8 @@ gers_id: 3e3cd3b9-410f-4191-b12f-564c41d8ea39
 status: finished
 publishable: true
 held_reason: null
-lon: -106.68693564099999
-lat: 45.630400447000056
+lon: -112.68725630000002
+lat: 45.630453779999996
 eave_height_m: 5.9
 total_height_m: 8.8
 materials:
@@ -39,7 +39,7 @@ index: models/montana/silver_bow/index.yaml
 
 SW corner of jct. of Hecla and 3rd Sts., Melrose, Silver Bow County, Montana.
 
-Status **finished**. GERS `3e3cd3b9-410f-4191-b12f-564c41d8ea39`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `3e3cd3b9-410f-4191-b12f-564c41d8ea39`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08001287.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

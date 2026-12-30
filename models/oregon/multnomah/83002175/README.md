@@ -12,8 +12,8 @@ gers_id: e358ed53-9aed-4940-9b07-a5a4ee6e61d2
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6975593
-lat: 45.5281394
+lon: -122.69754986923077
+lat: 45.52816059999999
 eave_height_m: 6.8
 total_height_m: 11.9
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 2248 NW Johnson St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `e358ed53-9aed-4940-9b07-a5a4ee6e61d2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `e358ed53-9aed-4940-9b07-a5a4ee6e61d2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002175.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

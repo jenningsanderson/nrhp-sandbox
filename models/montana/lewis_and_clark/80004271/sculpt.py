@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="80004271"; NAME="Evans, Christmas Gift, House"; GERS="a0b57902-2ef9-4687-a2ae-ddc6125c5e8b"
-ANCHOR_LON=-112.04154597647059; ANCHOR_LAT=46.590658805882356  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.04154597647059; ANCHOR_LAT=46.590658805882356  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=-3.7  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.58, 0.6, 0.42, 1]; ROOF=[0.22, 0.22, 0.24, 1]; ACCENT=[0.12, 0.15, 0.2, 1]; TEXTURE="brick"
 EAVE=4.71; TOTAL=8.38

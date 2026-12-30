@@ -12,8 +12,8 @@ gers_id: 42befd6d-168d-4ba5-a39a-961872e02073
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8490049
-lat: 44.6973335
+lon: -122.84903651428571
+lat: 44.69730651428572
 eave_height_m: 6.8
 total_height_m: 11.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/linn/index.yaml
 
 38712 OR 226, Scio, Linn County, Oregon.
 
-Status **finished**. GERS `42befd6d-168d-4ba5-a39a-961872e02073`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `42befd6d-168d-4ba5-a39a-961872e02073`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002903.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

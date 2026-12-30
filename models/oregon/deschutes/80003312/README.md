@@ -12,8 +12,8 @@ gers_id: 1621c7fb-3ac6-42d2-8620-61869a360fbf
 status: finished
 publishable: true
 held_reason: null
-lon: -121.1745392
-lat: 44.2722806
+lon: -121.1744997
+lat: 44.27232094
 eave_height_m: 12.4
 total_height_m: 13.4
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/deschutes/index.yaml
 
 521 S. 6th St., Redmond, Deschutes County, Oregon.
 
-Status **finished**. GERS `1621c7fb-3ac6-42d2-8620-61869a360fbf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1621c7fb-3ac6-42d2-8620-61869a360fbf`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003312.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

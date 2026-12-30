@@ -44,7 +44,7 @@ index: models/oregon/hood_river/index.yaml
 
 Mt. Hood National Forest, Parkdale, Hood River County, Oregon.
 
-Status **held** — held: footprint-merged: 1136m2/44x34m covers ranger-station ensemble of 8 buildings, not one rooted building. GERS `ef62ae30-22f4-4fa0-8a04-cbd17810f752`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged: 1136m2/44x34m covers ranger-station ensemble of 8 buildings, not one rooted building. GERS `ef62ae30-22f4-4fa0-8a04-cbd17810f752`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000822.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

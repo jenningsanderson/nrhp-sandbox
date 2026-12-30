@@ -41,7 +41,7 @@ index: models/oregon/yamhill/index.yaml
 
 285 SW 3rd St., Yamhill, Yamhill County, Oregon.
 
-Status **held** — held: Footprint 55m2 6x9m fragment vs large mansard house in photo/text; fragment only, needs rematch. GERS `62d9ce3d-cbe8-4330-b646-86f5f5d607c5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 55m2 6x9m fragment vs large mansard house in photo/text; fragment only, needs rematch. GERS `62d9ce3d-cbe8-4330-b646-86f5f5d607c5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002152.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

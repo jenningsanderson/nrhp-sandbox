@@ -12,8 +12,8 @@ gers_id: da87f1dc-ae32-4cb7-aff9-a135a874b44a
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9427904
-lat: 46.1273461
+lon: -112.94279362
+lat: 46.12736794
 eave_height_m: 5.0
 total_height_m: 6.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/deer_lodge/index.yaml
 
 811 E. Park, Anaconda, Deer Lodge County, Montana.
 
-Status **finished**. GERS `da87f1dc-ae32-4cb7-aff9-a135a874b44a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `da87f1dc-ae32-4cb7-aff9-a135a874b44a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86001498.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 0ffb28fa-debe-4d13-b94c-4a5a8202473a
 status: finished
 publishable: true
 held_reason: null
-lon: -106.690135
-lat: 46.266395
+lon: -106.69013737999998
+lat: 46.26638208
 eave_height_m: 4.4
 total_height_m: 5.5
 materials:
@@ -39,7 +39,7 @@ index: models/montana/rosebud/index.yaml
 
 3rd Ave. at the Yellowstone River, Forsyth, Rosebud County, Montana.
 
-Status **finished**. GERS `0ffb28fa-debe-4d13-b94c-4a5a8202473a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0ffb28fa-debe-4d13-b94c-4a5a8202473a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000087.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

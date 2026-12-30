@@ -12,8 +12,8 @@ gers_id: 011fe79d-1edc-457e-a769-bbbc407a0521
 status: finished
 publishable: true
 held_reason: null
-lon: -111.9730196
-lat: 46.1470245
+lon: -111.97302366666666
+lat: 46.14709195555556
 eave_height_m: 3.5
 total_height_m: 5.82
 materials:
@@ -42,7 +42,7 @@ index: models/montana/jefferson/index.yaml
 
 500 Lower Valley Rd., Boulder, Jefferson County, Montana.
 
-Status **finished**. GERS `011fe79d-1edc-457e-a769-bbbc407a0521`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `011fe79d-1edc-457e-a769-bbbc407a0521`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007197.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

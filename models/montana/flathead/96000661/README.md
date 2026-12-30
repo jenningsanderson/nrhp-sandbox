@@ -12,8 +12,8 @@ gers_id: b20d158f-c8fc-41eb-b346-81ab8009bea2
 status: finished
 publishable: true
 held_reason: null
-lon: -114.38943935174997
-lat: 48.89898608800004
+lon: -114.38853532222222
+lat: 48.89895606666667
 eave_height_m: 3.3
 total_height_m: 6.4
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 N. Fork Rd., 2 mi. N of Ford, Flathead National Forest, Polebridge, Flathead County, Montana.
 
-Status **finished**. GERS `b20d158f-c8fc-41eb-b346-81ab8009bea2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b20d158f-c8fc-41eb-b346-81ab8009bea2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000661.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

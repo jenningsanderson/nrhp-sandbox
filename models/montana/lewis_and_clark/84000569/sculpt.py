@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/84000569.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 YWCA: 2.5-story earth-tone brick, daylight basement east, inset collonaded south loggia/terrace balcony above, west rectilinear portico brick columns balcony+sign, east porch/balcony, quoining, soldier/belt courses, 4/1 sash, gentle hip modillions, large shed dormers. Photos west/east+south/loggia viewed. North inferred.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, models/montana/lewis_and_clark/footprints.json footprint ring vertex-mean):
 lon -112.03974592941177, lat 46.592187476470585; GERS 37076085-eeb6-4f11-8d90-5eb3a19aa74d;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/

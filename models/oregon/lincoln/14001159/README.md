@@ -12,8 +12,8 @@ gers_id: 98b90bdf-6dff-424c-bd1f-290b08f0bc2c
 status: finished
 publishable: true
 held_reason: null
-lon: -124.0667173
-lat: 44.7605239
+lon: -124.06667868571428
+lat: 44.760501257142856
 eave_height_m: 4.6
 total_height_m: 6.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lincoln/index.yaml
 
 4905 Otter Crest Loop, Otter Rock, Lincoln County, Oregon.
 
-Status **finished**. GERS `98b90bdf-6dff-424c-bd1f-290b08f0bc2c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `98b90bdf-6dff-424c-bd1f-290b08f0bc2c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14001159.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

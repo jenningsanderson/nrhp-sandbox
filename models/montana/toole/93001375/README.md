@@ -12,8 +12,8 @@ gers_id: 11161fc4-7681-4b91-8e1e-344314172024
 status: finished
 publishable: true
 held_reason: null
-lon: -111.6450985
-lat: 48.6938305
+lon: -111.64508000000001
+lat: 48.6938354
 eave_height_m: 5.0
 total_height_m: 12.3
 materials:
@@ -41,7 +41,7 @@ index: models/montana/toole/index.yaml
 
 0.25 mi. S of Gus Blaze Rd., Oilmont, Toole County, Montana.
 
-Status **finished**. GERS `11161fc4-7681-4b91-8e1e-344314172024`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `11161fc4-7681-4b91-8e1e-344314172024`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001375.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

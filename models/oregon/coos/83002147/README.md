@@ -12,8 +12,8 @@ gers_id: 255bcbb5-b808-49e8-ba95-01a8f53b4d49
 status: finished
 publishable: true
 held_reason: null
-lon: -124.184445
-lat: 43.1746112
+lon: -124.18447422941178
+lat: 43.17461544705882
 eave_height_m: 6.6
 total_height_m: 12.1
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 86 N. Dean St., Coquille, Coos County, Oregon.
 
-Status **finished**. GERS `255bcbb5-b808-49e8-ba95-01a8f53b4d49`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `255bcbb5-b808-49e8-ba95-01a8f53b4d49`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002147.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

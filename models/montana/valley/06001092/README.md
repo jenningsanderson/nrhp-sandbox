@@ -12,8 +12,8 @@ gers_id: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6373001
-lat: 48.1938445
+lon: -106.63731775384615
+lat: 48.19384949999999
 eave_height_m: 10.11
 total_height_m: 11.15
 materials:
@@ -40,7 +40,7 @@ index: models/montana/valley/index.yaml
 
 208 Fifth St. S, Glasgow, Valley County, Montana.
 
-Status **finished**. GERS `13753afb-59fe-40a0-aa4f-79f8a882bdc7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `13753afb-59fe-40a0-aa4f-79f8a882bdc7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/06001092.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 421d183d-343d-497d-8cbe-1f19540e9af2
 status: finished
 publishable: true
 held_reason: null
-lon: -115.35383309099996
-lat: 47.59755808500006
+lon: -115.35397484444444
+lat: 47.59780122222222
 eave_height_m: 3.45
 total_height_m: 6.3
 materials:
@@ -39,7 +39,7 @@ index: models/montana/sanders/index.yaml
 
 1012 Preston Ave., Thompson Falls, Sanders County, Montana.
 
-Status **finished**. GERS `421d183d-343d-497d-8cbe-1f19540e9af2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `421d183d-343d-497d-8cbe-1f19540e9af2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002776.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

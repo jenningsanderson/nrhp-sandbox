@@ -12,8 +12,8 @@ gers_id: ff57ad19-f061-49ef-a8d2-b0f7d4d2e5b1
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8378659
-lat: 46.4074588
+lon: -105.8378608
+lat: 46.40746750909091
 eave_height_m: 5.34
 total_height_m: 9.6
 materials:
@@ -44,7 +44,7 @@ index: models/montana/custer/index.yaml
 
 28 S. Lake St., Miles City, Custer County, Montana.
 
-Status **finished**. GERS `ff57ad19-f061-49ef-a8d2-b0f7d4d2e5b1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `ff57ad19-f061-49ef-a8d2-b0f7d4d2e5b1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003161.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

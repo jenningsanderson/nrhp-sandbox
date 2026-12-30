@@ -12,8 +12,8 @@ gers_id: 1826ccd6-da8d-446c-862f-aa41e59ed48f
 status: finished
 publishable: true
 held_reason: null
-lon: -122.699441
-lat: 45.5121311
+lon: -122.69946530769231
+lat: 45.51215518461538
 eave_height_m: 6.4
 total_height_m: 9.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2116 SW. Montgomery Dr., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `1826ccd6-da8d-446c-862f-aa41e59ed48f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1826ccd6-da8d-446c-862f-aa41e59ed48f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000147.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

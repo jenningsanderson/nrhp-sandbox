@@ -42,7 +42,7 @@ index: models/oregon/multnomah/index.yaml
 
 5736 NE Thirty-third St., Portland, Multnomah County, Oregon.
 
-Status **held** — held: HELD footprint 75x109m/5406m2 merges original 1st school with later wings/gym/additions; uniform volume misrepresents campus plan. GERS `321a37a6-ea82-4e37-bf58-08bee8d3cf47`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: HELD footprint 75x109m/5406m2 merges original 1st school with later wings/gym/additions; uniform volume misrepresents campus plan. GERS `321a37a6-ea82-4e37-bf58-08bee8d3cf47`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88003472.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

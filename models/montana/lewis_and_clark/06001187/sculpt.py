@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="06001187"; NAME="Spalding--Gunn House"; GERS="b494e79f-556e-48d7-9cb5-3283f9978dca"
-ANCHOR_LON=-112.04475221; ANCHOR_LAT=46.58943023  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.04475221; ANCHOR_LAT=46.58943023  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=-7.9  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.56, 0.38, 0.32, 1]; ROOF=[0.2, 0.2, 0.22, 1]; ACCENT=[0.14, 0.18, 0.22, 1]; TEXTURE="brick"
 EAVE=6.6; TOTAL=9.0

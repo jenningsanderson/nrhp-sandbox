@@ -12,8 +12,8 @@ gers_id: 47a586be-b34e-4f6a-ae5e-6382b05cd627
 status: finished
 publishable: true
 held_reason: null
-lon: -106.35531234899997
-lat: 48.132287682000026
+lon: -106.35533920588236
+lat: 48.13214019411765
 eave_height_m: 4.55
 total_height_m: 8.15
 materials:
@@ -40,7 +40,7 @@ index: models/montana/valley/index.yaml
 
 615 Front St., Nashua, Valley County, Montana.
 
-Status **finished**. GERS `47a586be-b34e-4f6a-ae5e-6382b05cd627`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `47a586be-b34e-4f6a-ae5e-6382b05cd627`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003180.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

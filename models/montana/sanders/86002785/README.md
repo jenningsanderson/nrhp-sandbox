@@ -12,8 +12,8 @@ gers_id: c1d88a58-9747-4378-89dc-74951c6a77f9
 status: finished
 publishable: true
 held_reason: null
-lon: -115.34360591899997
-lat: 47.59493633400007
+lon: -115.3435726142857
+lat: 47.59481325714285
 eave_height_m: 3.9
 total_height_m: 7.3
 materials:
@@ -40,7 +40,7 @@ index: models/montana/sanders/index.yaml
 
 Bounded by Preston Ave. and Main St. along Burlington Northern Right-of-Way, Thompson Falls, Sanders County, Montana.
 
-Status **finished**. GERS `c1d88a58-9747-4378-89dc-74951c6a77f9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c1d88a58-9747-4378-89dc-74951c6a77f9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002785.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -43,7 +43,7 @@ index: models/oregon/polk/index.yaml
 
 8295 Spring Valley Rd. NW, Zena, Polk County, Oregon.
 
-Status **held** — held: footprint-merged-or-wrong: 165m2/10.0x16.5m (33x54ft) vs nomination school 39.5x27.5ft (~101m2); rectangle 1.63x stated plan, no porch/bay protrusion accounts for it. GERS `96949c26-de37-4047-b5fa-82848fccc399`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint-merged-or-wrong: 165m2/10.0x16.5m (33x54ft) vs nomination school 39.5x27.5ft (~101m2); rectangle 1.63x stated plan, no porch/bay protrusion accounts for it. GERS `96949c26-de37-4047-b5fa-82848fccc399`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100002097.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

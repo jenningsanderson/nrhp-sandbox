@@ -12,8 +12,8 @@ gers_id: 128ba6e0-fc41-409c-8a06-f0f17421859d
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0126036
-lat: 44.7197035
+lon: -123.01258515555554
+lat: 44.71970858888889
 eave_height_m: 4.6
 total_height_m: 7.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 114 Main St., Jefferson, Marion County, Oregon.
 
-Status **finished**. GERS `128ba6e0-fc41-409c-8a06-f0f17421859d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `128ba6e0-fc41-409c-8a06-f0f17421859d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/74001699.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

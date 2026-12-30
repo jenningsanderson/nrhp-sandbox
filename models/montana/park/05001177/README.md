@@ -12,8 +12,8 @@ gers_id: 012d5230-449c-4a2f-bc68-035c49d10472
 status: finished
 publishable: true
 held_reason: null
-lon: -110.83217773499996
-lat: 45.294409606000045
+lon: -110.8320419
+lat: 45.2943876
 eave_height_m: 3.1
 total_height_m: 5.55
 materials:
@@ -43,7 +43,7 @@ index: models/montana/park/index.yaml
 
 626 E. River Rd., Emigrant, Park County, Montana.
 
-Status **finished**. GERS `012d5230-449c-4a2f-bc68-035c49d10472`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `012d5230-449c-4a2f-bc68-035c49d10472`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001177.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

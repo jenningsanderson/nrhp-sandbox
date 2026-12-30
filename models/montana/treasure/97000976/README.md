@@ -12,8 +12,8 @@ gers_id: 50e1dbc5-a05e-4822-94be-7db210b16659
 status: finished
 publishable: true
 held_reason: null
-lon: -107.102163
-lat: 46.2906709
+lon: -107.10214834000001
+lat: 46.29065206
 eave_height_m: 5.0
 total_height_m: 7.35
 materials:
@@ -41,7 +41,7 @@ index: models/montana/treasure/index.yaml
 
 Old Hwy 10, 6 mi. E of Hysham, Sanders, Treasure County, Montana.
 
-Status **finished**. GERS `50e1dbc5-a05e-4822-94be-7db210b16659`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `50e1dbc5-a05e-4822-94be-7db210b16659`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000976.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

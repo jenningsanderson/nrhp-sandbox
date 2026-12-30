@@ -12,8 +12,8 @@ gers_id: f14e7478-e4c6-4891-ae54-8aaae54dad89
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8514817
-lat: 45.4909863
+lon: -122.85151137272727
+lat: 45.490989727272726
 eave_height_m: 6.2
 total_height_m: 9.0
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 3980 SW 170th Ave., Aloha, Washington County, Oregon.
 
-Status **finished**. GERS `f14e7478-e4c6-4891-ae54-8aaae54dad89`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f14e7478-e4c6-4891-ae54-8aaae54dad89`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000123.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

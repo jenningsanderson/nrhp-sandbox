@@ -12,8 +12,8 @@ gers_id: 1786b48d-ee30-433e-9aba-cd9008672868
 status: finished
 publishable: true
 held_reason: null
-lon: -123.090906
-lat: 44.0459563
+lon: -123.09086374444445
+lat: 44.04595814444444
 eave_height_m: 9.6
 total_height_m: 11.0
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/lane/index.yaml
 
 1263 Oak St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `1786b48d-ee30-433e-9aba-cd9008672868`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1786b48d-ee30-433e-9aba-cd9008672868`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05001420.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

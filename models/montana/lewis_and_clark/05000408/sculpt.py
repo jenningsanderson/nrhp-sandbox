@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="05000408"; NAME="Armitage, Joshua and Martha, House"; GERS="ab334da4-b814-4b84-8ddb-99f58ac975d3"
-ANCHOR_LON=-112.02101922; ANCHOR_LAT=46.5843466  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.02101922; ANCHOR_LAT=46.5843466  # sculpt origin (footprints.json, footprint ring vertex-mean)
 PHI_DEG=0  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.62, 0.58, 0.52, 1]; ROOF=[0.2, 0.2, 0.21, 1]; ACCENT=[0.12, 0.16, 0.2, 1]; TEXTURE="clapboard"
 EAVE=6.35; TOTAL=8.9

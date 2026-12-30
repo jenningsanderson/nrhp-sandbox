@@ -12,8 +12,8 @@ gers_id: 2bbbaea5-3096-4338-b4b3-7f9932e199f8
 status: finished
 publishable: true
 held_reason: null
-lon: -111.968478001
-lat: 45.30734748000003
+lon: -111.96843656000001
+lat: 45.307445539999996
 eave_height_m: 5.55
 total_height_m: 8.55
 materials:
@@ -40,7 +40,7 @@ index: models/montana/madison/index.yaml
 
 Main St., Nevada City, Madison County, Montana.
 
-Status **finished**. GERS `2bbbaea5-3096-4338-b4b3-7f9932e199f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2bbbaea5-3096-4338-b4b3-7f9932e199f8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000103.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

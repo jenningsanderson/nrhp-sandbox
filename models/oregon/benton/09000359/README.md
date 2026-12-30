@@ -12,8 +12,8 @@ gers_id: 855733ac-9fa8-4fa4-9d49-ae25fe7664a2
 status: finished
 publishable: true
 held_reason: null
-lon: -123.2759741
-lat: 44.455097
+lon: -123.27598121428571
+lat: 44.45512008095238
 eave_height_m: 6.4
 total_height_m: 8.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/benton/index.yaml
 
 27555 Greenberry Rd., Corvallis, Benton County, Oregon.
 
-Status **finished**. GERS `855733ac-9fa8-4fa4-9d49-ae25fe7664a2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `855733ac-9fa8-4fa4-9d49-ae25fe7664a2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/09000359.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

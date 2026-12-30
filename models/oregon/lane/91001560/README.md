@@ -12,8 +12,8 @@ gers_id: 53d3e209-efa8-464e-83f8-d1abe70dbfe8
 status: finished
 publishable: true
 held_reason: null
-lon: -123.094854
-lat: 44.05392
+lon: -123.09494426
+lat: 44.05393398
 eave_height_m: 5.2
 total_height_m: 6.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 532 Olive St., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `53d3e209-efa8-464e-83f8-d1abe70dbfe8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `53d3e209-efa8-464e-83f8-d1abe70dbfe8`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001560.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

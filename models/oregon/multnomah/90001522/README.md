@@ -47,7 +47,7 @@ index: models/oregon/multnomah/index.yaml
 
 8303--8319 N. Denver Ave., Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint contradicted by nomination: queue/Overture footprint 9.4x15.1m/143m2 vs nomination Denver facade 100ft, McClellan frontage 155ft, parcel 15,500sqft (100x155ft); model is a fragment, not the building. Demoted by independent review; do not publish as sited.. GERS `58e1e869-7a8c-4c25-94f8-f2fd4fc8914b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint contradicted by nomination: queue/Overture footprint 9.4x15.1m/143m2 vs nomination Denver facade 100ft, McClellan frontage 155ft, parcel 15,500sqft (100x155ft); model is a fragment, not the building. Demoted by independent review; do not publish as sited.. GERS `58e1e869-7a8c-4c25-94f8-f2fd4fc8914b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90001522.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

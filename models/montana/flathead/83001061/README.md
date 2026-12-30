@@ -12,8 +12,8 @@ gers_id: 93283ba1-a4b4-445a-afd1-2f0db2948b09
 status: finished
 publishable: true
 held_reason: null
-lon: -114.5130345
-lat: 48.8796582
+lon: -114.51302667999998
+lat: 48.879662960000005
 eave_height_m: 3.0
 total_height_m: 6.0
 materials:
@@ -44,7 +44,7 @@ index: models/montana/flathead/index.yaml
 
 Hornet Mountain, Flathead National Forest, Flathead County, Montana.
 
-Status **finished**. GERS `93283ba1-a4b4-445a-afd1-2f0db2948b09`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `93283ba1-a4b4-445a-afd1-2f0db2948b09`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83001061.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

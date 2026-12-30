@@ -41,7 +41,7 @@ index: models/oregon/multnomah/index.yaml
 
 621 Morrison St., SW, Portland, Multnomah County, Oregon.
 
-Status **held** — held: Footprint 1445m2 bbox 66.4x43m vs nomination 60x200ft=1115m2 and 60ft (18.3m) deep; footprint depth >2x documented, merges rear block buildings, needs rematch/splitting (independent review demotion). GERS `6e625bf1-e917-4f3d-a263-506353b334ce`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 1445m2 bbox 66.4x43m vs nomination 60x200ft=1115m2 and 60ft (18.3m) deep; footprint depth >2x documented, merges rear block buildings, needs rematch/splitting (independent review demotion). GERS `6e625bf1-e917-4f3d-a263-506353b334ce`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001001.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

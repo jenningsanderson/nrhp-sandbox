@@ -12,8 +12,8 @@ gers_id: f60ffb0c-78ce-4a9b-86b4-39ad0df9ab13
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0116386
-lat: 43.9956788
+lon: -123.01165347999999
+lat: 43.995685800000004
 eave_height_m: 4.8
 total_height_m: 9.0
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/lane/index.yaml
 
 85896 First St., Goshen, Lane County, Oregon.
 
-Status **finished**. GERS `f60ffb0c-78ce-4a9b-86b4-39ad0df9ab13`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f60ffb0c-78ce-4a9b-86b4-39ad0df9ab13`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91001559.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

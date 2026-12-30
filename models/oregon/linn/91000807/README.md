@@ -12,8 +12,8 @@ gers_id: 282a47b1-6637-4611-8b73-c50b1da981e4
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9847337
-lat: 44.3954677
+lon: -122.9847456909091
+lat: 44.39546697272727
 eave_height_m: 6.4
 total_height_m: 15.9
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/linn/index.yaml
 
 515 N. Main St., Brownsville, Linn County, Oregon.
 
-Status **finished**. GERS `282a47b1-6637-4611-8b73-c50b1da981e4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `282a47b1-6637-4611-8b73-c50b1da981e4`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000807.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 4304bf9d-35b0-4236-a3da-75b8f5a80bdd
 status: finished
 publishable: true
 held_reason: null
-lon: -109.33323351499996
-lat: 45.56879031300008
+lon: -109.33340834
+lat: 45.56840554
 eave_height_m: 6.0
 total_height_m: 8.7
 materials:
@@ -39,7 +39,7 @@ index: models/montana/stillwater/index.yaml
 
 3951 MT 78, Columbus, Stillwater County, Montana.
 
-Status **finished**. GERS `4304bf9d-35b0-4236-a3da-75b8f5a80bdd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4304bf9d-35b0-4236-a3da-75b8f5a80bdd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000047.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

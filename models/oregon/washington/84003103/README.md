@@ -12,8 +12,8 @@ gers_id: 44583b6d-0c11-45b9-ac14-8f5911dd35cd
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7932289
-lat: 45.4588785
+lon: -122.79323374
+lat: 45.458882089999996
 eave_height_m: 4.4
 total_height_m: 8.4
 materials:
@@ -42,7 +42,7 @@ index: models/oregon/washington/index.yaml
 
 8385 SW Hall Boulevard, Beaverton, Washington County, Oregon.
 
-Status **finished**. GERS `44583b6d-0c11-45b9-ac14-8f5911dd35cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `44583b6d-0c11-45b9-ac14-8f5911dd35cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003103.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

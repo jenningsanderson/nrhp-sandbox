@@ -12,8 +12,8 @@ gers_id: b51f63ef-7a90-4e4d-8863-1337004e7c18
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8863106
-lat: 45.2454461
+lon: -122.88624663076924
+lat: 45.24548341538461
 eave_height_m: 6.8
 total_height_m: 9.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 NE of St. Paul at 8448 Champoeg Rd., NE, St. Paul, Marion County, Oregon.
 
-Status **finished**. GERS `b51f63ef-7a90-4e4d-8863-1337004e7c18`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b51f63ef-7a90-4e4d-8863-1337004e7c18`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003355.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: f7b5521e-ace8-4ed9-9ad3-d99eee3c964b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6181203
-lat: 45.5433402
+lon: -122.61811855294116
+lat: 45.54336065882353
 eave_height_m: 6.4
 total_height_m: 9.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 4420 NE Alameda, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `f7b5521e-ace8-4ed9-9ad3-d99eee3c964b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f7b5521e-ace8-4ed9-9ad3-d99eee3c964b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/02000948.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

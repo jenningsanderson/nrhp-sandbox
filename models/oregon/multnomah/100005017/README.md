@@ -12,8 +12,8 @@ gers_id: 549c3934-ad99-4377-a1e9-c5f603c48531
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6643682
-lat: 45.5392094
+lon: -122.66435218571428
+lat: 45.539174714285714
 eave_height_m: 7.4
 total_height_m: 11.0
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 89 NE Thompson St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `549c3934-ad99-4377-a1e9-c5f603c48531`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `549c3934-ad99-4377-a1e9-c5f603c48531`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100005017.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

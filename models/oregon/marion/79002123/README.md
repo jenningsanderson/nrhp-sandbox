@@ -12,8 +12,8 @@ gers_id: 5948062d-8462-42ef-a104-d4d9d71cf5a1
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9272203
-lat: 44.8849075
+lon: -122.9272094
+lat: 44.8848962
 eave_height_m: 6.2
 total_height_m: 8.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/marion/index.yaml
 
 6576 Joseph St., SE, Salem, Marion County, Oregon.
 
-Status **finished**. GERS `5948062d-8462-42ef-a104-d4d9d71cf5a1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5948062d-8462-42ef-a104-d4d9d71cf5a1`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79002123.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

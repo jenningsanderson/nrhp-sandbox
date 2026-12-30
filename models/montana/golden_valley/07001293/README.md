@@ -12,8 +12,8 @@ gers_id: 0789a0cf-cac5-4038-82d1-bbba8975b407
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9382582
-lat: 46.2944715
+lon: -108.93827958
+lat: 46.29447836
 eave_height_m: 4.26
 total_height_m: 8.5
 materials:
@@ -40,7 +40,7 @@ index: models/montana/golden_valley/index.yaml
 
 101 Main St., lavina, Golden Valley County, Montana.
 
-Status **finished**. GERS `0789a0cf-cac5-4038-82d1-bbba8975b407`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `0789a0cf-cac5-4038-82d1-bbba8975b407`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07001293.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

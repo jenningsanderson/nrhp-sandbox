@@ -12,8 +12,8 @@ gers_id: fae0496e-4b94-4f9c-b790-cf79d4c51c4b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7096909
-lat: 45.5312839
+lon: -122.70965361481483
+lat: 45.53130021111111
 eave_height_m: 6.8
 total_height_m: 9.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 2846 NW. Fairfax Terr., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `fae0496e-4b94-4f9c-b790-cf79d4c51c4b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fae0496e-4b94-4f9c-b790-cf79d4c51c4b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000132.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

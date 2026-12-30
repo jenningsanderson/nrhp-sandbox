@@ -12,8 +12,8 @@ gers_id: fbfbdd27-8848-45f3-89fa-9f08f543cb5b
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6521412
-lat: 45.518968
+lon: -122.65222991176472
+lat: 45.51897124705882
 eave_height_m: 15.45
 total_height_m: 17.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 1300 SE. Stark St., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `fbfbdd27-8848-45f3-89fa-9f08f543cb5b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fbfbdd27-8848-45f3-89fa-9f08f543cb5b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/15000779.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

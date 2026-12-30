@@ -12,8 +12,8 @@ gers_id: 8bb72f55-f8d2-4d75-838b-80a39b821066
 status: finished
 publishable: true
 held_reason: null
-lon: -117.917736
-lat: 45.5657451
+lon: -117.91769359999998
+lat: 45.565729899999994
 eave_height_m: 9.2
 total_height_m: 11.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/union/index.yaml
 
 Albany and N. 8th Sts., Elgin, Union County, Oregon.
 
-Status **finished**. GERS `8bb72f55-f8d2-4d75-838b-80a39b821066`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8bb72f55-f8d2-4d75-838b-80a39b821066`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003383.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

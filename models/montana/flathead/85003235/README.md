@@ -12,8 +12,8 @@ gers_id: b5a98058-f105-4f04-972f-6d07de800cc7
 status: finished
 publishable: true
 held_reason: null
-lon: -113.61239665199997
-lat: 48.27870623800004
+lon: -113.6119036375
+lat: 48.2786612125
 eave_height_m: 6.85
 total_height_m: 10.7
 materials:
@@ -42,7 +42,7 @@ index: models/montana/flathead/index.yaml
 
 Off US 2 adjacent to RR in Essex, Essex, Flathead County, Montana.
 
-Status **finished**. GERS `b5a98058-f105-4f04-972f-6d07de800cc7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b5a98058-f105-4f04-972f-6d07de800cc7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/85003235.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 2da41b96-c8cb-42cb-a09d-494ebb3709ab
 status: finished
 publishable: true
 held_reason: null
-lon: -122.592625
-lat: 45.4557856
+lon: -122.59260284
+lat: 45.455776459999996
 eave_height_m: 6.2
 total_height_m: 8.85
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clackamas/index.yaml
 
 9300 S.E. Bell Ave., Portland, Clackamas County, Oregon.
 
-Status **finished**. GERS `2da41b96-c8cb-42cb-a09d-494ebb3709ab`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2da41b96-c8cb-42cb-a09d-494ebb3709ab`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001558.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

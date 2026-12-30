@@ -12,8 +12,8 @@ gers_id: b5e6b4f7-5fea-4962-8403-c787c0232706
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8752781
-lat: 42.3215878
+lon: -122.87529107727273
+lat: 42.321585977272726
 eave_height_m: 19.6
 total_height_m: 20.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 235 S. Oakdale Ave., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `b5e6b4f7-5fea-4962-8403-c787c0232706`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b5e6b4f7-5fea-4962-8403-c787c0232706`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/04000614.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

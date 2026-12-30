@@ -12,8 +12,8 @@ gers_id: 55147615-4a6f-43c4-b67c-470c07365ceb
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6610473
-lat: 45.5213982
+lon: -122.66104737142858
+lat: 45.521383785714285
 eave_height_m: 11.9
 total_height_m: 14.3
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 205 SE Grand Ave., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `55147615-4a6f-43c4-b67c-470c07365ceb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `55147615-4a6f-43c4-b67c-470c07365ceb`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003373.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

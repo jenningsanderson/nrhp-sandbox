@@ -12,8 +12,8 @@ gers_id: 223e1a86-718f-4444-b60e-adbf084c0cd5
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3103524
-lat: 48.206333
+lon: -114.31035242857142
+lat: 48.206348428571424
 eave_height_m: 5.45
 total_height_m: 8.16
 materials:
@@ -43,7 +43,7 @@ index: models/montana/flathead/index.yaml
 
 461 E. California St., Kalispell, Flathead County, Montana.
 
-Status **finished**. GERS `223e1a86-718f-4444-b60e-adbf084c0cd5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `223e1a86-718f-4444-b60e-adbf084c0cd5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94000887.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

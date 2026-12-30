@@ -12,8 +12,8 @@ gers_id: d078374c-c4f7-44ab-9ef9-5eaab9d8a96e
 status: finished
 publishable: true
 held_reason: null
-lon: -123.194001
-lat: 44.5119695
+lon: -123.19400064615385
+lat: 44.51195101538462
 eave_height_m: 4.2
 total_height_m: 9.8
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/linn/index.yaml
 
 29780 Church Dr., Albany, Linn County, Oregon.
 
-Status **finished**. GERS `d078374c-c4f7-44ab-9ef9-5eaab9d8a96e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d078374c-c4f7-44ab-9ef9-5eaab9d8a96e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/99000781.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 090d6dba-4f32-4d0f-8f12-27b2703ef56b
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2855722
-lat: 47.5099819
+lon: -111.28555659999999
+lat: 47.50999718
 eave_height_m: 5.35
 total_height_m: 8.0
 materials:
@@ -45,7 +45,7 @@ index: models/montana/cascade/index.yaml
 
 1217-1219 4th Ave., N., Great Falls, Cascade County, Montana.
 
-Status **finished**. GERS `090d6dba-4f32-4d0f-8f12-27b2703ef56b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `090d6dba-4f32-4d0f-8f12-27b2703ef56b`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/66000430.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 824a34aa-462b-49a8-902d-3fedec9de7ed
 status: finished
 publishable: true
 held_reason: null
-lon: -121.5540355
-lat: 45.7116655
+lon: -121.55403929032258
+lat: 45.711646548387094
 eave_height_m: 11.5
 total_height_m: 30.5
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/hood_river/index.yaml
 
 W of Hood River at 9000 Westcliffe Dr., Hood River, Hood River County, Oregon.
 
-Status **finished**. GERS `824a34aa-462b-49a8-902d-3fedec9de7ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `824a34aa-462b-49a8-902d-3fedec9de7ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/79003736.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

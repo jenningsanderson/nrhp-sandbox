@@ -12,8 +12,8 @@ gers_id: 2c4f2dd9-68f3-4438-a988-3895bb70d311
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8767588
-lat: 42.323551
+lon: -122.87680201428573
+lat: 42.32358119285714
 eave_height_m: 7.42
 total_height_m: 9.45
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 413 W. Main St., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `2c4f2dd9-68f3-4438-a988-3895bb70d311`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `2c4f2dd9-68f3-4438-a988-3895bb70d311`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/81000493.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: 4c2891c6-f594-434f-8bec-240165e0e390
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7015621
-lat: 45.5075599
+lon: -122.70157030588234
+lat: 45.50754198235295
 eave_height_m: 6.8
 total_height_m: 11.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/multnomah/index.yaml
 
 2542 S.W. Hillcrest Dr., Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `4c2891c6-f594-434f-8bec-240165e0e390`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4c2891c6-f594-434f-8bec-240165e0e390`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000288.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

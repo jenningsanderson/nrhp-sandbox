@@ -12,8 +12,8 @@ gers_id: 51b4388a-3eee-4d19-80c1-fbefb4ee7719
 status: finished
 publishable: true
 held_reason: null
-lon: -109.7169836
-lat: 47.2243909
+lon: -109.71697438000001
+lat: 47.22440588
 eave_height_m: 3.54
 total_height_m: 13.3
 materials:
@@ -44,7 +44,7 @@ index: models/montana/fergus/index.yaml
 
 7724 Danvers Rd., Danvers, Fergus County, Montana.
 
-Status **finished**. GERS `51b4388a-3eee-4d19-80c1-fbefb4ee7719`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `51b4388a-3eee-4d19-80c1-fbefb4ee7719`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/14000221.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

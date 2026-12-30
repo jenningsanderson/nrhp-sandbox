@@ -12,8 +12,8 @@ gers_id: 91301958-9d1f-403b-b4bf-6b04e171213c
 status: finished
 publishable: true
 held_reason: null
-lon: -107.3434759
-lat: 48.4566434
+lon: -107.3434317818182
+lat: 48.45667160909091
 eave_height_m: 5.0
 total_height_m: 9.62
 materials:
@@ -39,7 +39,7 @@ index: models/montana/phillips/index.yaml
 
 201 Taylor St., Saco, Phillips County, Montana.
 
-Status **finished**. GERS `91301958-9d1f-403b-b4bf-6b04e171213c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `91301958-9d1f-403b-b4bf-6b04e171213c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97001452.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

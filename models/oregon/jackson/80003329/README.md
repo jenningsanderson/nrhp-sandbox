@@ -12,8 +12,8 @@ gers_id: 1ac6a91c-917b-4a50-bb43-c9496b366e78
 status: finished
 publishable: true
 held_reason: null
-lon: -122.758044
-lat: 42.6620222
+lon: -122.75814308000001
+lat: 42.662024646666666
 eave_height_m: 6.8
 total_height_m: 9.2
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/jackson/index.yaml
 
 27390 OR 62, Trail, Jackson County, Oregon.
 
-Status **finished**. GERS `1ac6a91c-917b-4a50-bb43-c9496b366e78`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1ac6a91c-917b-4a50-bb43-c9496b366e78`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003329.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

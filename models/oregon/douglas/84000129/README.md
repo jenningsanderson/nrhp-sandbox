@@ -12,8 +12,8 @@ gers_id: 42681143-01bf-40e1-b999-56e55421f3d0
 status: finished
 publishable: true
 held_reason: null
-lon: -123.3818957
-lat: 43.1205953
+lon: -123.38191437777778
+lat: 43.12058875555555
 eave_height_m: 3.4
 total_height_m: 6.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/douglas/index.yaml
 
 1195 Roberts Mountain Rd., Roseburg, Douglas County, Oregon.
 
-Status **finished**. GERS `42681143-01bf-40e1-b999-56e55421f3d0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `42681143-01bf-40e1-b999-56e55421f3d0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84000129.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

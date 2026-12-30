@@ -13,7 +13,7 @@ status: finished
 publishable: true
 held_reason: null
 lon: -122.663501
-lat: 45.5407094
+lat: 45.540691316666674
 eave_height_m: 9.0
 total_height_m: 10.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/multnomah/index.yaml
 
 128 NE Russell, Portland, Multnomah County, Oregon.
 
-Status **finished**. GERS `92244992-8254-49a8-9f9c-2751e98a124a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `92244992-8254-49a8-9f9c-2751e98a124a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/05000826.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

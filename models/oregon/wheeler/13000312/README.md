@@ -12,8 +12,8 @@ gers_id: f07c0f62-2d1a-4d24-b955-ee887afbe943
 status: finished
 publishable: true
 held_reason: null
-lon: -120.2124679
-lat: 45.0001762
+lon: -120.21251846666665
+lat: 45.000196922222216
 eave_height_m: 7.2
 total_height_m: 10.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/wheeler/index.yaml
 
 404 Main St., Fossil, Wheeler County, Oregon.
 
-Status **finished**. GERS `f07c0f62-2d1a-4d24-b955-ee887afbe943`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f07c0f62-2d1a-4d24-b955-ee887afbe943`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/13000312.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: b1b182d8-0f33-4bc8-a6eb-53faacdc4cd7
 status: finished
 publishable: true
 held_reason: null
-lon: -110.290238
-lat: 47.543809
+lon: -110.29024704000001
+lat: 47.54382234
 eave_height_m: 3.0
 total_height_m: 7.3
 materials:
@@ -42,7 +42,7 @@ index: models/montana/chouteau/index.yaml
 
 S of Geraldine, Geraldine, Chouteau County, Montana.
 
-Status **finished**. GERS `b1b182d8-0f33-4bc8-a6eb-53faacdc4cd7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b1b182d8-0f33-4bc8-a6eb-53faacdc4cd7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002410.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

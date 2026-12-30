@@ -12,8 +12,8 @@ gers_id: 1c89096c-8fea-436a-bad3-f241da07d689
 status: finished
 publishable: true
 held_reason: null
-lon: -123.9219286
-lat: 46.1684544
+lon: -123.92192413571429
+lat: 46.16846905714285
 eave_height_m: 7.4
 total_height_m: 10.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/clatsop/index.yaml
 
 107 Skipanon Rd., Warrenton, Clatsop County, Oregon.
 
-Status **finished**. GERS `1c89096c-8fea-436a-bad3-f241da07d689`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1c89096c-8fea-436a-bad3-f241da07d689`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/88001521.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

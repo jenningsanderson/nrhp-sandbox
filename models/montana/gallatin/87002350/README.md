@@ -12,8 +12,8 @@ gers_id: db020989-defa-4fac-93ff-f4e068d22bf0
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0282232
-lat: 45.6820932
+lon: -111.02818568571429
+lat: 45.68206897142857
 eave_height_m: 6.0
 total_height_m: 7.15
 materials:
@@ -44,7 +44,7 @@ index: models/montana/gallatin/index.yaml
 
 216 N. Wallace, Bozeman, Gallatin County, Montana.
 
-Status **finished**. GERS `db020989-defa-4fac-93ff-f4e068d22bf0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `db020989-defa-4fac-93ff-f4e068d22bf0`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87002350.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

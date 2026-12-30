@@ -12,8 +12,8 @@ gers_id: 5071a1b4-d695-4709-8598-61ac5a2d4baa
 status: finished
 publishable: true
 held_reason: null
-lon: -111.7472381302857
-lat: 46.323873626714324
+lon: -111.74447075999998
+lat: 46.32392196
 eave_height_m: 2.65
 total_height_m: 5.3
 materials:
@@ -42,7 +42,7 @@ index: models/montana/broadwater/index.yaml
 
 11 mi. W of Townsend, Townsend, Broadwater County, Montana.
 
-Status **finished**. GERS `5071a1b4-d695-4709-8598-61ac5a2d4baa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `5071a1b4-d695-4709-8598-61ac5a2d4baa`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/01001014.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

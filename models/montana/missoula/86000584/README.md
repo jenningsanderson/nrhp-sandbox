@@ -12,8 +12,8 @@ gers_id: 87224841-f1df-4258-b8c3-e6e78b87ca04
 status: finished
 publishable: true
 held_reason: null
-lon: -113.51859902199999
-lat: 47.18719015000005
+lon: -113.51817683333334
+lat: 47.18825557333333
 eave_height_m: 3.1
 total_height_m: 6.9
 materials:
@@ -39,7 +39,7 @@ index: models/montana/missoula/index.yaml
 
 Seeley Lake, Lolo National Forest, Missoula County, Montana.
 
-Status **finished**. GERS `87224841-f1df-4258-b8c3-e6e78b87ca04`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `87224841-f1df-4258-b8c3-e6e78b87ca04`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000584.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

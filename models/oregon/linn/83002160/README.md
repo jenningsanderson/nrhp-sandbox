@@ -40,7 +40,7 @@ index: models/oregon/linn/index.yaml
 
 220 Blakely Ave., Brownsville, Linn County, Oregon.
 
-Status **held** — held: Footprint 149m2 vs 20x42ft (78m2) house; merges sheds/additions, needs rematch. GERS `2752302a-aa5b-430b-b76d-d5e0bf3e874a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 149m2 vs 20x42ft (78m2) house; merges sheds/additions, needs rematch. GERS `2752302a-aa5b-430b-b76d-d5e0bf3e874a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002160.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

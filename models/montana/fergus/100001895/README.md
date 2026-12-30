@@ -12,8 +12,8 @@ gers_id: c7999216-8a1b-4dec-b58c-fb2cfba16c57
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4303397
-lat: 47.083764
+lon: -109.43030920000001
+lat: 47.083739200000004
 eave_height_m: 3.85
 total_height_m: 6.14
 materials:
@@ -43,7 +43,7 @@ index: models/montana/fergus/index.yaml
 
 1000 US 191, Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `c7999216-8a1b-4dec-b58c-fb2cfba16c57`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c7999216-8a1b-4dec-b58c-fb2cfba16c57`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100001895.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

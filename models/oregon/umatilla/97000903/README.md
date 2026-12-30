@@ -12,8 +12,8 @@ gers_id: 8369d326-f48f-49fd-a6ae-868b68ad4791
 status: finished
 publishable: true
 held_reason: null
-lon: -119.1967466
-lat: 45.7446855
+lon: -119.1967245
+lat: 45.74469526
 eave_height_m: 6.8
 total_height_m: 9.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/umatilla/index.yaml
 
 210 N. Dupont St., Echo, Umatilla County, Oregon.
 
-Status **finished**. GERS `8369d326-f48f-49fd-a6ae-868b68ad4791`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8369d326-f48f-49fd-a6ae-868b68ad4791`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000903.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

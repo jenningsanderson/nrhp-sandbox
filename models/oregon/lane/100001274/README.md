@@ -12,8 +12,8 @@ gers_id: 91e57ffe-dbe6-4eb4-99f2-10a53cf88fba
 status: finished
 publishable: true
 held_reason: null
-lon: -123.5630641
-lat: 44.1888426
+lon: -123.56308561428571
+lat: 44.188848760714286
 eave_height_m: 4.4
 total_height_m: 10.2
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 19941 OR 36, Blachly, Lane County, Oregon.
 
-Status **finished**. GERS `91e57ffe-dbe6-4eb4-99f2-10a53cf88fba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `91e57ffe-dbe6-4eb4-99f2-10a53cf88fba`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100001274.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

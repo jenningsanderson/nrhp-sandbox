@@ -12,8 +12,8 @@ gers_id: fabab77a-be78-4738-b570-4cb1dfa03d36
 status: finished
 publishable: true
 held_reason: null
-lon: -124.1863552
-lat: 43.1735496
+lon: -124.18630571111112
+lat: 43.173519533333334
 eave_height_m: 7.2
 total_height_m: 13.6
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/coos/index.yaml
 
 257 E. Main St., Coquille, Coos County, Oregon.
 
-Status **finished**. GERS `fabab77a-be78-4738-b570-4cb1dfa03d36`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `fabab77a-be78-4738-b570-4cb1dfa03d36`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001314.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

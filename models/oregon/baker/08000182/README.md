@@ -12,8 +12,8 @@ gers_id: 8236f020-25bd-42bf-a612-0b0f33a43a87
 status: finished
 publishable: true
 held_reason: null
-lon: -117.8496299
-lat: 44.7775366
+lon: -117.84935197647059
+lat: 44.77774122352941
 eave_height_m: 5.0
 total_height_m: 8.0
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/baker/index.yaml
 
 3451 Broadway, Baker City, Baker County, Oregon.
 
-Status **finished**. GERS `8236f020-25bd-42bf-a612-0b0f33a43a87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `8236f020-25bd-42bf-a612-0b0f33a43a87`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/08000182.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

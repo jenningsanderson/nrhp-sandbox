@@ -42,7 +42,7 @@ index: models/oregon/benton/index.yaml
 
 37465 Soap Creek Rd., Corvallis, Benton County, Oregon.
 
-Status **held** — held: footprint hexagon merges school+porches+woodshed, 2.5x true area; rematch to school-only footprint. GERS `6901739b-34ef-4f5c-a2b3-1d51c4f54bf6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: footprint hexagon merges school+porches+woodshed, 2.5x true area; rematch to school-only footprint. GERS `6901739b-34ef-4f5c-a2b3-1d51c4f54bf6`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000803.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

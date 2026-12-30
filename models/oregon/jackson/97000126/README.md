@@ -12,8 +12,8 @@ gers_id: f07dba37-6273-4160-a683-a8b7ad2d671c
 status: finished
 publishable: true
 held_reason: null
-lon: -122.8224285
-lat: 42.3530478
+lon: -122.82242613333334
+lat: 42.35309543333333
 eave_height_m: 3.8
 total_height_m: 6.8
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/jackson/index.yaml
 
 2620 Foothill Rd., Medford, Jackson County, Oregon.
 
-Status **finished**. GERS `f07dba37-6273-4160-a683-a8b7ad2d671c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f07dba37-6273-4160-a683-a8b7ad2d671c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/97000126.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

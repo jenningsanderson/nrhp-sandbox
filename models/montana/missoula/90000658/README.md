@@ -12,8 +12,8 @@ gers_id: 877d2b5b-07b8-4c02-aa34-40942c532c8e
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9978217
-lat: 46.8718357
+lon: -113.99786293846154
+lat: 46.87184073846154
 eave_height_m: 9.0
 total_height_m: 6.38
 materials:
@@ -42,7 +42,7 @@ index: models/montana/missoula/index.yaml
 
 251 W. Main St., Missoula, Missoula County, Montana.
 
-Status **finished**. GERS `877d2b5b-07b8-4c02-aa34-40942c532c8e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `877d2b5b-07b8-4c02-aa34-40942c532c8e`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000658.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

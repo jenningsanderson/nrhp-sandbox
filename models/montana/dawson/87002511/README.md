@@ -12,8 +12,8 @@ gers_id: f4115b12-cf63-48b1-a159-77ef7e9054a2
 status: finished
 publishable: true
 held_reason: null
-lon: -104.71769683699995
-lat: 47.10489771700003
+lon: -104.717883
+lat: 47.1048034
 eave_height_m: 7.4
 total_height_m: 66.1
 materials:
@@ -43,7 +43,7 @@ index: models/montana/dawson/index.yaml
 
 Clough St., Glendive, Dawson County, Montana.
 
-Status **finished**. GERS `f4115b12-cf63-48b1-a159-77ef7e9054a2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `f4115b12-cf63-48b1-a159-77ef7e9054a2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87002511.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

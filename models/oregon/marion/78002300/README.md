@@ -12,8 +12,8 @@ gers_id: 4c79588b-db17-408b-9415-2ae023e94e61
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0503488
-lat: 44.9277839
+lon: -123.05033724
+lat: 44.92779506
 eave_height_m: 5.2
 total_height_m: 8.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/marion/index.yaml
 
 1365 John St., S., Salem, Marion County, Oregon.
 
-Status **finished**. GERS `4c79588b-db17-408b-9415-2ae023e94e61`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `4c79588b-db17-408b-9415-2ae023e94e61`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/78002300.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: d94377b8-dbd5-4610-a8eb-f70f637b3482
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9741801
-lat: 45.3000582
+lon: -122.97416364
+lat: 45.300086220000004
 eave_height_m: 6.2
 total_height_m: 7.2
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/yamhill/index.yaml
 
 516 E. First St., Newberg, Yamhill County, Oregon.
 
-Status **finished**. GERS `d94377b8-dbd5-4610-a8eb-f70f637b3482`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `d94377b8-dbd5-4610-a8eb-f70f637b3482`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/07000555.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

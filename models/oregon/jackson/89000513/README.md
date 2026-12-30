@@ -12,8 +12,8 @@ gers_id: b537fb82-edd6-4492-a5b8-3d3d3f5cd18a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7167478
-lat: 42.1959011
+lon: -122.71670645454546
+lat: 42.19592520909091
 eave_height_m: 3.8
 total_height_m: 6.4
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/jackson/index.yaml
 
 59 Winburn Way, Ashland, Jackson County, Oregon.
 
-Status **finished**. GERS `b537fb82-edd6-4492-a5b8-3d3d3f5cd18a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `b537fb82-edd6-4492-a5b8-3d3d3f5cd18a`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/89000513.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

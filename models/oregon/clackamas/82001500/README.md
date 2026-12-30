@@ -12,8 +12,8 @@ gers_id: 15513ec2-851b-402e-9492-1db3c6bf9385
 status: finished
 publishable: true
 held_reason: null
-lon: -122.7058256
-lat: 45.2867346
+lon: -122.70583404444444
+lat: 45.2867465
 eave_height_m: 6
 total_height_m: 10.5
 materials:
@@ -41,7 +41,7 @@ index: models/oregon/clackamas/index.yaml
 
 N of Canby at 2525 N. Baker Dr., Canby, Clackamas County, Oregon.
 
-Status **finished**. GERS `15513ec2-851b-402e-9492-1db3c6bf9385`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `15513ec2-851b-402e-9492-1db3c6bf9385`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82001500.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

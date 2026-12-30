@@ -12,8 +12,8 @@ gers_id: 1bdded14-def9-4548-b683-871088d3dca7
 status: finished
 publishable: true
 held_reason: null
-lon: -112.3479802
-lat: 48.6440492
+lon: -112.34799766
+lat: 48.64403376
 eave_height_m: 5.0
 total_height_m: 10.3
 materials:
@@ -40,7 +40,7 @@ index: models/montana/glacier/index.yaml
 
 1/2 mi. northwest of Cut Bank off Corrigeux Rd., Cut Bank, Glacier County, Montana.
 
-Status **finished**. GERS `1bdded14-def9-4548-b683-871088d3dca7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `1bdded14-def9-4548-b683-871088d3dca7`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/100007922.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

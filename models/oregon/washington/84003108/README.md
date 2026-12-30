@@ -12,8 +12,8 @@ gers_id: c69e01ca-9080-491c-b0b3-4da7151ac093
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9875922
-lat: 45.5244133
+lon: -122.9875725
+lat: 45.52440398181818
 eave_height_m: 6.4
 total_height_m: 7.8
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/washington/index.yaml
 
 230 NE 2nd Ave., Hillsboro, Washington County, Oregon.
 
-Status **finished**. GERS `c69e01ca-9080-491c-b0b3-4da7151ac093`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `c69e01ca-9080-491c-b0b3-4da7151ac093`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/84003108.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

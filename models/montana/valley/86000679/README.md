@@ -12,8 +12,8 @@ gers_id: 18ff148e-f350-46ea-ae3d-f4213d99135f
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6387296
-lat: 48.1943955
+lon: -106.63873878333334
+lat: 48.194430716666666
 eave_height_m: 9.6
 total_height_m: 17.1
 materials:
@@ -41,7 +41,7 @@ index: models/montana/valley/index.yaml
 
 605 Second Ave. S, Glasgow, Valley County, Montana.
 
-Status **finished**. GERS `18ff148e-f350-46ea-ae3d-f4213d99135f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `18ff148e-f350-46ea-ae3d-f4213d99135f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86000679.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

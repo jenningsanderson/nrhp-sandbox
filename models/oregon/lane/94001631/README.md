@@ -12,8 +12,8 @@ gers_id: 79a06443-db89-43cb-84f4-72734e5e5904
 status: finished
 publishable: true
 held_reason: null
-lon: -123.239718
-lat: 43.9182279
+lon: -123.23972736
+lat: 43.91821694
 eave_height_m: 6.2
 total_height_m: 8.6
 materials:
@@ -40,7 +40,7 @@ index: models/oregon/lane/index.yaml
 
 83246 Lorane Hwy., Eugene, Lane County, Oregon.
 
-Status **finished**. GERS `79a06443-db89-43cb-84f4-72734e5e5904`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `79a06443-db89-43cb-84f4-72734e5e5904`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/94001631.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

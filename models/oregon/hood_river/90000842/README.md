@@ -12,8 +12,8 @@ gers_id: 880b5e5b-cc78-4748-99de-b10a72c51497
 status: finished
 publishable: true
 held_reason: null
-lon: -121.5951828
-lat: 45.5194233
+lon: -121.59517226
+lat: 45.51944406
 eave_height_m: 5.6
 total_height_m: 7.4
 materials:
@@ -39,7 +39,7 @@ index: models/oregon/hood_river/index.yaml
 
 4945 Baseline Rd., Parkdale, Hood River County, Oregon.
 
-Status **finished**. GERS `880b5e5b-cc78-4748-99de-b10a72c51497`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `880b5e5b-cc78-4748-99de-b10a72c51497`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/90000842.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

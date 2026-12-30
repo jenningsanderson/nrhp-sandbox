@@ -44,7 +44,7 @@ index: models/montana/big_horn/index.yaml
 
 8 N. Main St., Lodge Grass, Big Horn County, Montana.
 
-Status **held** — held: Footprint 1259m2 merged zigzag polygon vs single-story false-front store in nomination; model sculpted at east portion but held from manifest/map pending rematch.. GERS `5e7688f6-6879-496d-b19e-785986c09f72`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **held** — held: Footprint 1259m2 merged zigzag polygon vs single-story false-front store in nomination; model sculpted at east portion but held from manifest/map pending rematch.. GERS `5e7688f6-6879-496d-b19e-785986c09f72`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87001278.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

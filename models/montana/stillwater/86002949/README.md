@@ -12,8 +12,8 @@ gers_id: 483bca08-7baa-41f4-994f-41ce8e4ff1ed
 status: finished
 publishable: true
 held_reason: null
-lon: -109.44656009899995
-lat: 45.510216324000055
+lon: -109.44561714285715
+lat: 45.51666771428571
 eave_height_m: 6.0
 total_height_m: 7.6
 materials:
@@ -39,7 +39,7 @@ index: models/montana/stillwater/index.yaml
 
 Main St., Absarokee, Stillwater County, Montana.
 
-Status **finished**. GERS `483bca08-7baa-41f4-994f-41ce8e4ff1ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `483bca08-7baa-41f4-994f-41ce8e4ff1ed`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/86002949.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 
