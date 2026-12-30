@@ -1,0 +1,1039 @@
+schema: nrhp-county-index/v1
+state: vermont
+county: Essex
+countySlug: essex
+overtureRelease: 2026-12-16.0
+censusSource: NPS GIS 2026-12-30 (mapservices.nps.gov cultural_resources/nrhp_locations, State=VERMONT, deduped
+  by ref); bounds exclude 14000603 invalid longitude -125.794
+boundsEnvelopePlus1km:
+- -71.90383866603274
+- 44.44269881294093
+- -71.49323785160895
+- 45.02160994674996
+counts:
+  entries: 9
+  finished: 3
+  held: 0
+  queued: 0
+  unmatched: 6
+  publishableRefs: 3
+models:
+  unmatched-01001285:
+    gersId: null
+    nrhpRefs:
+    - 01001285
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: 13 contributing buildings; no single building footprint assigned (district-contributing
+      modelling later)'
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    footprintProblem: 'district: 13 contributing buildings; no single building footprint assigned (district-contributing
+      modelling later)'
+    web:
+    - ref: 01001285
+      name: Maidstone State Park
+      city: Maidstone
+      county: Essex
+      address: 4858 and 4876 Maidstone Rd.
+      lon: -71.64907917885475
+      lat: 44.63716918701868
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01001285
+        name: Maidstone State Park
+        resourceType: district
+        address: 4858 and 4876 Maidstone Rd.
+        city: Maidstone
+        county: Essex
+        state: VERMONT
+        certDate: 2001-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 13
+        point:
+        - -71.64907917885475
+        - 44.63716918701868
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001285.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001285.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001285
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched district
+        chosen: null
+        topCandidates:
+        - gers: 6eb028e4-2aa7-43b8-ac4a-67fb3a8f8196
+          score: 30.0
+          distM: 596.8
+          areaM2: 19.8
+          height: 5.7
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -71.6446329
+          - 44.6415301
+        decision: 'district: 13 contributing buildings; no single building footprint assigned (district-contributing
+          modelling later)'
+      review: null
+  870f4127-d904-4058-9f9c-ee6c78a1f3a1:
+    gersId: 870f4127-d904-4058-9f9c-ee6c78a1f3a1
+    nrhpRefs:
+    - '14000601'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: 14000601/candidate.gltf
+    modelPath: models/vermont/essex/14000601/candidate.gltf
+    bytes: 186527
+    sha256: 95c3300acd60440da2f5d9a99025061869d424a9f3ab8006a8a4f857408be092
+    footprintProblem: none
+    web:
+    - ref: '14000601'
+      name: U.S. Inspection Station--Canaan, Vermont
+      city: Canaan
+      county: Essex
+      address: 387 VT 141
+      lon: -71.55995111666667
+      lat: 45.01191876666667
+      gers: 870f4127-d904-4058-9f9c-ee6c78a1f3a1
+      eave: 4.6
+      total: 8.6
+    anchor:
+      lon: -71.55995111666667
+      lat: 45.01191876666667
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000177daaafd3e351c076b7fcd18181464034a7261cd5e351c0f184b9388581464069e55e60d6e351c0bac1ab40888146401a14cd03d8e351c07d0d1c2b8c81464079d1b249d9e351c089d57a1a8b814640753a90f5d4e351c0173f32c280814640177daaafd3e351c076b7fcd181814640
+      bbox:
+      - -71.5601372
+      - 45.0117419
+      - -71.5597953
+      - 45.0120901
+    metadata:
+      nrhp:
+        ref: '14000601'
+        name: U.S. Inspection Station--Canaan, Vermont
+        resourceType: building
+        address: 387 VT 141
+        city: Canaan
+        county: Essex
+        state: VERMONT
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -71.55979012099993
+        - 45.01158339500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000601.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000601.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000601
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive (nearest <=25m, matching road VT 141, CBP name)
+        chosen:
+          gers: 870f4127-d904-4058-9f9c-ee6c78a1f3a1
+          score: 21.2
+          distM: 18.8
+          areaM2: 290.3
+          height: 7.9
+          name: U.S. Customs and Border Protection
+          sources: &id001
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id002
+          - dist 18.8m
+          centroid: &id003
+          - -71.5599663
+          - 45.011916
+        topCandidates:
+        - gers: 870f4127-d904-4058-9f9c-ee6c78a1f3a1
+          score: 21.2
+          distM: 18.8
+          areaM2: 290.3
+          height: 7.9
+          name: U.S. Customs and Border Protection
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: eb40775b-211b-4233-b403-26d57b099226
+          score: 6.4
+          distM: 33.6
+          areaM2: 115.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -71.5598685
+          - 45.0119462
+        - gers: 99dbd662-d23a-48d7-919c-250dc5928473
+          score: 0.0
+          distM: 122.1
+          areaM2: 172.6
+          height: 5.0
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5595329
+          - 45.0104593
+        - gers: 739d96e2-a85b-413c-b139-5f0a230c5c82
+          score: 0.0
+          distM: 117.0
+          areaM2: 68.0
+          height: 4.5
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5592033
+          - 45.0105673
+        - gers: 6e7418d5-183e-426d-abec-db9f03e2766a
+          score: 0.0
+          distM: 73.5
+          areaM2: 748.6
+          height: 4.525457382202148
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -71.5596828
+          - 45.0107258
+        decision: 'Assumptive match (flagged): nearest footprint 870f4127 at 18.8m (score 21.2, below 34) on VT
+          141, named ''U.S. Customs and Border Protection''; 40.9x7.1m programme (centre + two 4-bay garage wings)
+          matches Section 7. Adjacent eb40775b (33.6m) explicitly rejected as the building and reassigned as the
+          porte-cochere canopy footprint, modelled with it. Other candidates are neighbours across the road.'
+      review:
+        verdict: PASS
+        mean: 3.9
+        scores:
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.5
+        largestDiscrepancy: Front composition is footprint-offset/asymmetric (centre block u -6.66..5.30, wings
+          13.4 m vs 15.5 m, door/windows off the symmetrical 3-bay axis of the photo) and the wing hipped roofs
+          read too steep/pyramidal vs the shallow eaveless hips in the 2006 photos; canopy has only 4 thin front
+          posts vs the photo's denser square-post row.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 870f4127-d904-4058-9f9c-ee6c78a1f3a1
+      version: 3
+    - gersId: eb40775b-211b-4233-b403-26d57b099226
+      version: 1
+  9b7231a6-8ec9-4b0b-804e-b10541570d73:
+    gersId: 9b7231a6-8ec9-4b0b-804e-b10541570d73
+    nrhpRefs:
+    - '14000602'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: 14000602/candidate.gltf
+    modelPath: models/vermont/essex/14000602/candidate.gltf
+    bytes: 268350
+    sha256: 59a61ca5272d20eb982db1b7d37922e78d17c98c213dec9b8ce0a7d162ff1506
+    footprintProblem: porte-cochere canopy merged into the single Overture footprint; central front wall inferred
+      at the footprint step (v=-0.4 in sculpt frame), canopy modelled over the merged outline
+    web:
+    - ref: '14000602'
+      name: U.S. Inspection Station--Beecher Falls, Vermont
+      city: Canaan
+      county: Essex
+      address: 1429 VT 253
+      lon: -71.505990625
+      lat: 45.01274109166667
+      gers: 9b7231a6-8ec9-4b0b-804e-b10541570d73
+      eave: 4.4
+      total: 11.6
+    anchor:
+      lon: -71.505990625
+      lat: 45.01274109166667
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000005710b9cf60e051c0c27174f0a7814640c2bdd7b562e051c04464fd0ba98146409cd8e84166e051c092b64ce19c8146408bb84ac164e051c0c2267c009c814640f771d98d63e051c090d8ee1ea081464092dd167662e051c0c6a9317c9f814640c83b2c7961e051c073f38de89e8146402e07d56160e051c0a9c4d0459e814640a60f5d505fe051c0d1ef56f1a18146403a3fc57160e051c0ad5bf399a2814640bc314e8d61e051c0a1095e3ea381464015ede01662e051c071e1e58ea38146405710b9cf60e051c0c27174f0a7814640
+      bbox:
+      - -71.5062413
+      - 45.0125733
+      - -71.5058175
+      - 45.0129714
+    metadata:
+      nrhp:
+        ref: '14000602'
+        name: U.S. Inspection Station--Beecher Falls, Vermont
+        resourceType: building
+        address: 1429 VT 253
+        city: Canaan
+        county: Essex
+        state: VERMONT
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -71.50587589099996
+        - 45.01262683500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000602.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000602.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000602
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident
+        chosen:
+          gers: 9b7231a6-8ec9-4b0b-804e-b10541570d73
+          score: 38.2
+          distM: 1.8
+          areaM2: 604.9
+          height: 10.5
+          name: United States Customs and Border Protection
+          sources: &id004
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id005
+          - dist 1.8m
+          centroid: &id006
+          - -71.5060287
+          - 45.0127612
+        topCandidates:
+        - gers: 9b7231a6-8ec9-4b0b-804e-b10541570d73
+          score: 38.2
+          distM: 1.8
+          areaM2: 604.9
+          height: 10.5
+          name: United States Customs and Border Protection
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 1b4e893c-7b3d-48e8-89b5-72ba6950ac98
+          score: 14.3
+          distM: 25.7
+          areaM2: 1890.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -71.505803
+          - 45.0119422
+        - gers: c7369c44-214a-4438-939d-c4eba2225c6d
+          score: 0.0
+          distM: 258.1
+          areaM2: 809.0
+          height: 7.4
+          name: Canaan Town Fire Department
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5048733
+          - 45.0101915
+        - gers: d37d0e8d-9372-4557-a171-75d603db690d
+          score: 0.0
+          distM: 232.0
+          areaM2: 279.7
+          height: 5.6
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5047705
+          - 45.0105588
+        - gers: 2b92dd4c-78a9-447f-8dc3-6e6ab4dcffe2
+          score: 0.0
+          distM: 290.7
+          areaM2: 2130.9
+          height: 6.9
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5029754
+          - 45.0106095
+        decision: Chosen 9b7231a6 score 38.2, 1.8m, named 'United States Customs and Border Protection'; 44.7m programme
+          (gambrel centre + two 4-bay brick garage wings) matches Section 7; front step in outline is the porte-cochere
+          merged into the footprint. Rejected 1b4e893c (25.7m, 1890m2) as the factory/skybridge mass across VT 253
+          and c7369c44 (fire department) as neighbours.
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        largestDiscrepancy: Dormer cheeks/fronts carry the brick wall texture where Section 7/photos show white
+          clapboard cheeks with classical pilasters/entablatures, and the porte-cochere top is a dark roof-material
+          slab where the 2006 photo shows a light metal canopy; enlarged dormers make the brick cheeks more visible
+          than at stage 3.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 9b7231a6-8ec9-4b0b-804e-b10541570d73
+      version: 3
+  unmatched-14000603:
+    gersId: null
+    nrhpRefs:
+    - '14000603'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building with no defensible footprint in supplied Overture extract: NRHP point longitude -125.794
+      is invalid for Vermont (lat 45.010 at Norton/VT 147) and no candidate was returned; not forced. Nomination
+      Text read (1.5-story brick centre + clapboard garage wings) for a future rematch once the point/Overture coverage
+      is fixed.'
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    footprintProblem: 'building with no defensible footprint in supplied Overture extract: NRHP point longitude
+      -125.794 is invalid for Vermont (lat 45.010 at Norton/VT 147) and no candidate was returned; not forced. Nomination
+      Text read (1.5-story brick centre + clapboard garage wings) for a future rematch once the point/Overture coverage
+      is fixed.'
+    web:
+    - ref: '14000603'
+      name: U.S. Inspection Station--Norton, Vermont
+      city: Norton
+      county: Essex
+      address: 115 VT 147N
+      lon: -125.79414236199995
+      lat: 45.010205502000076
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000603'
+        name: U.S. Inspection Station--Norton, Vermont
+        resourceType: building
+        address: 115 VT 147N
+        city: Norton
+        county: Essex
+        state: VERMONT
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -125.79414236199995
+        - 45.010205502000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000603.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000603.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000603
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier A
+        chosen: null
+        topCandidates: []
+        decision: 'building with no defensible footprint in supplied Overture extract: NRHP point longitude -125.794
+          is invalid for Vermont (lat 45.010 at Norton/VT 147) and no candidate was returned; not forced. Nomination
+          Text read (1.5-story brick centre + clapboard garage wings) for a future rematch once the point/Overture
+          coverage is fixed.'
+      review: null
+  unmatched-79000275:
+    gersId: null
+    nrhpRefs:
+    - '79000275'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: 69 contributing buildings; point-in-footprint candidate 369b430f is one contributing
+      building, not the district; no single footprint assigned'
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    footprintProblem: 'district: 69 contributing buildings; point-in-footprint candidate 369b430f is one contributing
+      building, not the district; no single footprint assigned'
+    web:
+    - ref: '79000275'
+      name: Island Pond Historic District
+      city: Island Pond
+      county: Essex
+      address: Jct. of VT 105 and VT 114
+      lon: -71.88309961384861
+      lat: 44.81191240074339
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79000275'
+        name: Island Pond Historic District
+        resourceType: district
+        address: Jct. of VT 105 and VT 114
+        city: Island Pond
+        county: Essex
+        state: VERMONT
+        certDate: 1979-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 69
+        point:
+        - -71.88309961384861
+        - 44.81191240074339
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000275.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000275.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000275
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched district
+        chosen: null
+        topCandidates:
+        - gers: 369b430f-899e-4038-8f0e-88c898372235
+          score: 120.0
+          distM: 0.0
+          areaM2: 200.1
+          height: 8.0
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -71.8830185
+          - 44.8119376
+        - gers: 691c7100-cf82-4e0b-9148-cc1cca0c7291
+          score: 58.1
+          distM: 11.9
+          areaM2: 50.7
+          height: 4.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 11.9m
+          - polygon-overlap 1.00
+          centroid:
+          - -71.883076
+          - 44.8117623
+        - gers: 6f655549-6f54-4854-ad2f-7371b4f3743e
+          score: 43.6
+          distM: 445.4
+          areaM2: 357.2
+          height: null
+          name: Island Pond Covered Footbridge
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.54 'Island Pond Covered Footbridge'
+          centroid:
+          - -71.881046
+          - 44.8159683
+        - gers: 060c4443-9ec2-40eb-9b7e-74d7a5cac408
+          score: 30.5
+          distM: 39.5
+          areaM2: 191.7
+          height: 7.0
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -71.8834789
+          - 44.8122527
+        - gers: e7612501-4a0e-4d64-9562-b970103988f8
+          score: 30.0
+          distM: 485.5
+          areaM2: 169.6
+          height: 7.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -71.8861608
+          - 44.8080788
+        decision: 'district: 69 contributing buildings; point-in-footprint candidate 369b430f is one contributing
+          building, not the district; no single footprint assigned'
+      review: null
+  unmatched-80000331:
+    gersId: null
+    nrhpRefs:
+    - '80000331'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: 20 contributing buildings; candidates are individual village buildings (e.g. Guildhall
+      Public Library), not the district; no single footprint assigned'
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    footprintProblem: 'district: 20 contributing buildings; candidates are individual village buildings (e.g. Guildhall
+      Public Library), not the district; no single footprint assigned'
+    web:
+    - ref: '80000331'
+      name: Guildhall Village Historic District
+      city: Guildhall
+      county: Essex
+      address: VT 102
+      lon: -71.5623298670111
+      lat: 44.56553257284215
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000331'
+        name: Guildhall Village Historic District
+        resourceType: district
+        address: VT 102
+        city: Guildhall
+        county: Essex
+        state: VERMONT
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 20
+        point:
+        - -71.5623298670111
+        - 44.56553257284215
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000331.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000331.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000331
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched district
+        chosen: null
+        topCandidates:
+        - gers: 62a1980a-d0b4-45b4-a8e4-e711da58b1c6
+          score: 58.8
+          distM: 11.2
+          areaM2: 93.5
+          height: 8.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 11.2m
+          - polygon-overlap 1.00
+          centroid:
+          - -71.5621508
+          - 44.5654522
+        - gers: 7f55f7f8-5a6e-4d23-8d09-70ee245e0932
+          score: 43.6
+          distM: 183.4
+          areaM2: 183.6
+          height: 6.067531108856201
+          name: Guildhall Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.54 'Guildhall Public Library'
+          centroid:
+          - -71.5600593
+          - 44.5649512
+        - gers: 8a86320d-8dd8-47d9-9fdd-765c7f81e590
+          score: 42.5
+          distM: 27.5
+          areaM2: 23.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -71.5626396
+          - 44.565364
+        - gers: c42d3abc-f339-4172-b94e-4cedebcbf544
+          score: 40.2
+          distM: 29.8
+          areaM2: 155.6
+          height: 8.9
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -71.5619945
+          - 44.5652695
+        - gers: 772ac1dd-ae7f-4a76-b706-402e8c788b60
+          score: 32.9
+          distM: 37.1
+          areaM2: 235.8
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -71.5617052
+          - 44.565465
+        decision: 'district: 20 contributing buildings; candidates are individual village buildings (e.g. Guildhall
+          Public Library), not the district; no single footprint assigned'
+      review: null
+  9413264a-a9a0-4cd7-ab6c-77076f1c627e:
+    gersId: 9413264a-a9a0-4cd7-ab6c-77076f1c627e
+    nrhpRefs:
+    - '80000332'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: 80000332/candidate.gltf
+    modelPath: models/vermont/essex/80000332/candidate.gltf
+    bytes: 209226
+    sha256: 329824697fb7c4a1aecdde37cfa346baa8a0492c1a52003d70ee5fc5aa901cf9
+    footprintProblem: single merged Overture footprint covers main block + SE wing + 1889 barn; internal three-block
+      partition inferred from the outline, not from separate footprints
+    web:
+    - ref: '80000332'
+      name: Jacobs Stand
+      city: Canaan
+      county: Essex
+      address: W. Park St.
+      lon: -71.53948815714286
+      lat: 44.99583259285714
+      gers: 9413264a-a9a0-4cd7-ab6c-77076f1c627e
+      eave: 5.6
+      total: 11.6
+    anchor:
+      lon: -71.53948815714286
+      lat: 44.99583259285714
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000d3aaf12d87e251c0155223997a7f46402b8e5e6889e251c0916dcfe27b7f4640fb1d2f498ae251c00af258d8787f46403d16911788e251c09f138c94777f4640912bf52c88e251c07638ba4a777f464091007f4287e251c0dbbbabc3767f46406d10f7a287e251c077e2cd75757f46407fc39f3c87e251c0c47f153b757f4640f652c25d87e251c0b2b8ffc8747f46406fc0424184e251c0199e4dfd727f4640dbbeec4383e251c03a68c06a767f4640a4a2563d85e251c08dd6ac8e777f4640b66c08e984e251c0e04499b2787f464032f8455387e251c0f7521d177a7f4640d3aaf12d87e251c0155223997a7f4640
+      bbox:
+      - -71.5396903
+      - 44.9956967
+      - -71.5392618
+      - 44.9959682
+    metadata:
+      nrhp:
+        ref: '80000332'
+        name: Jacobs Stand
+        resourceType: building
+        address: W. Park St.
+        city: Canaan
+        county: Essex
+        state: VERMONT
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -71.53938208999995
+        - 44.99580034300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000332
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident
+        chosen:
+          gers: 9413264a-a9a0-4cd7-ab6c-77076f1c627e
+          score: 90.0
+          distM: 0.0
+          areaM2: 436.0
+          height: 8.5
+          name: Alice M. Ward Memorial Library
+          sources: &id007
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -71.5394697
+          - 44.9958319
+        topCandidates:
+        - gers: 9413264a-a9a0-4cd7-ab6c-77076f1c627e
+          score: 90.0
+          distM: 0.0
+          areaM2: 436.0
+          height: 8.5
+          name: Alice M. Ward Memorial Library
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 85287031-1696-43f3-88e9-6aba8a4d5958
+          score: 5.9
+          distM: 34.1
+          areaM2: 132.5
+          height: 11.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5392471
+          - 44.995432
+        - gers: 8dc831a2-1837-4992-9077-87ae63715e68
+          score: 4.1
+          distM: 35.9
+          areaM2: 556.1
+          height: 10.9
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5392706
+          - 44.9962953
+        - gers: cc0251d3-db69-41ad-b67f-540d1372fd29
+          score: 0.0
+          distM: 292.3
+          areaM2: 189.0
+          height: 4.7
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5407221
+          - 44.9932406
+        - gers: 7de5adf5-6e94-4f9c-a211-9f7deaa07d3a
+          score: 0.0
+          distM: 250.5
+          areaM2: 126.0
+          height: 7.5
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.5398795
+          - 44.993496
+        decision: Chosen 9413264a score 90, point-in-footprint, named 'Alice M. Ward Memorial Library' (the building's
+          common name in the nomination); merged footprint covers main block + SE wing + 1889 barn, all modelled.
+          Neighbouring candidates rejected as separate village buildings.
+      review:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        largestDiscrepancy: Sash/shutter panels are oversized dark blocks (front sash ~2.4 m tall) that merge into
+          black bands on the recessed front and wing side walls vs the photo's smaller 2/2 sash with distinct louvered
+          shutters; the low ell/lean-to shed volumes filling the merged footprint south of the wing are also larger/more
+          cluttered than the nomination's 1x1-bay ell and rear lean-to.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 9413264a-a9a0-4cd7-ab6c-77076f1c627e
+      version: 1
+  unmatched-91001605:
+    gersId: null
+    nrhpRefs:
+    - '91001605'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    footprintProblem: 'structure: tier S, never forced into a building footprint'
+    web:
+    - ref: '91001605'
+      name: Bloomfield--Nulhegan River Route 102 Bridge
+      city: Bloomfield
+      county: Essex
+      address: VT 102 over the Nulhegan R.
+      lon: -71.64619955999996
+      lat: 44.752748964000034
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '91001605'
+        name: Bloomfield--Nulhegan River Route 102 Bridge
+        resourceType: structure
+        address: VT 102 over the Nulhegan R.
+        city: Bloomfield
+        county: Essex
+        state: VERMONT
+        certDate: 1991-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -71.64619955999996
+        - 44.752748964000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001605.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001605.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001605
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+        decision: 'structure: tier S, never forced into a building footprint'
+      review: null
+  unmatched-95000294:
+    gersId: null
+    nrhpRefs:
+    - '95000294'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district/homestead complex: 4 contributing buildings; named candidate a9ed6b5f is the main house
+      only, not assigned as the district footprint'
+    heldRefs: []
+    county: Essex
+    countySlug: essex
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    footprintProblem: 'district/homestead complex: 4 contributing buildings; named candidate a9ed6b5f is the main
+      house only, not assigned as the district footprint'
+    web:
+    - ref: '95000294'
+      name: Hibbard, Judge David, Homestead
+      city: Concord
+      county: Essex
+      address: Woodland Rd.
+      lon: -71.89120062664173
+      lat: 44.451681924690845
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95000294'
+        name: Hibbard, Judge David, Homestead
+        resourceType: district
+        address: Woodland Rd.
+        city: Concord
+        county: Essex
+        state: VERMONT
+        certDate: 1995-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -71.89120062664173
+        - 44.451681924690845
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000294.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000294.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000294
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched district
+        chosen: null
+        topCandidates:
+        - gers: a9ed6b5f-ca27-4683-8c62-2201d572b6ec
+          score: 48.1
+          distM: 388.5
+          areaM2: 196.6
+          height: 8.6
+          name: Judge David Hibbard Homestead
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.72 'Judge David Hibbard Homestead'
+          centroid:
+          - -71.8943613
+          - 44.4489022
+        decision: 'district/homestead complex: 4 contributing buildings; named candidate a9ed6b5f is the main house
+          only, not assigned as the district footprint'
+      review: null
