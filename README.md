@@ -4,7 +4,7 @@ The goal of this project is to generate decent 3D models of buildings and
 structures on the [National Register of Historic Places](https://www.nps.gov/subjects/nationalregister/)
 (NRHP).
 
-**[See the models on the map](https://jenningsanderson.com/nrhp-sandbox/)**:
+**[See the models on the map](https://nrhp.yetigeolabs.com/)**:
 Montana, Oregon and Washington so far.
 
 ## How it works
@@ -35,6 +35,7 @@ pipeline/                              shared modeling code and the commands bel
 conflation/                            notes and data from matching records to footprints
 mapping-tasks/                         buildings that need mapping before we can model them
 site/                                  the map (see site/README.md)
+slides/                                a presentation about the project
 ```
 
 Only code and text are kept in git. Models, renders and data files are
@@ -87,4 +88,16 @@ To upload a file you built yourself, sign in to AWS and run this. Leave out
 
 ```bash
 uv run publish-state-parquet montana --execute
+```
+
+## Slides
+
+[The deck](https://jenningsanderson.com/nrhp-sandbox/) is built from the
+Markdown files in `slides/` by [slides-builder](https://github.com/jenningsanderson/slides).
+Changes are published when they land on `main`. Put images in `assets/`.
+
+To preview it at http://localhost:3000, with slides-builder checked out at `~/slides`:
+
+```bash
+./scripts/slides_serve.sh
 ```

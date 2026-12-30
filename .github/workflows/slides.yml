@@ -1,0 +1,23 @@
+name: Publish Slides
+# Builds slides/ with jenningsanderson/slides and publishes the deck to
+# https://jenningsanderson.com/nrhp-sandbox/ (GitHub Pages).
+on:
+  push:
+    branches: [main]
+    paths: ['slides/**', 'assets/**', '.github/workflows/slides.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    uses: jenningsanderson/slides/.github/workflows/publish.yml@main
+    with:
+      base-url: /nrhp-sandbox/   # set here, not in config.yaml, where it would break the local preview
