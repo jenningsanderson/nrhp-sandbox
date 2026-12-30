@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001720.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001720.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001720
-  review: pipeline/manual-review/74001720-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,42 @@ Status **finished**. GERS `60938c99-d6c2-453c-8f6a-808d1645a083`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: steeple moved from nave centre to tower protrusion at east end, totalM corrected to Sec7 176ft=53.6m (was 14.0), entry arch moved off long side to tower face, azimuth to NE side/tower
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**74001720 — St. Peter's Roman Catholic Church (The Dalles)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Brick Gothic church 100x40ft, 4 side bays buttresses, lancet windows, louvered belfry steeple 176ft cross/weathervane; interior photo + text (exterior form from Sec7)
+
+Model: bespoke `pipeline/manual/74001720.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 422 m2, GERS `60938c99-d6c2-453c-8f6a-808d1645a083`).
+Eave 9.0 m, total/ridge 14.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+arch_front(b,FRONT,t=0.5,w=3.6,h0=0.2,h1=7.2). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/74001720.py`; packet `models/oregon/by-gers/60938c99-d6c2-453c-8f6a-808d1645a083/model.gltf` +
+`metadata.json` (148859 bytes, sha256 1bc7739009de…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: steeple moved from nave centre to tower protrusion at east end, totalM corrected to Sec7 176ft=53.6m (was 14.0), entry arch moved off long side to tower face, azimuth to NE side/tower.
+
+Render3: render3. Verdict: publishable.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003087.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003087.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003087
-  review: pipeline/manual-review/84003087-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `500993a0-a62a-417d-9e4f-fdcb2bbf5d9d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84003087 New Heathman Hotel (Portland) — REVIEW**
+
+Status: **publishable**
+
+Evidence: Nomination Text read (Sec.7), Photos PDF rendered and viewed (aerial + street). 1927, 10-story RC, light combed brick N+E, 160x70ft, flat roof, diamond-diaper top story, cast-stone quoins, wide panels at 2nd/10th floors, corbel cornice, N 7 bays / E (Broadway) 13 bays, angled Salmon entrance, Broadway retail with awnings.
+
+Iteration: Render1 quoins read as white studs, penthouse oversized, S/W faces blank; quoins made flush, penthouse reduced, south/west window rows added. Render2 viewed: regular 10-story grid, diaper top band, storefronts/awnings match photo massing.
+
+Gaps/held: Diaper pattern rendered as dark top-story field, not per-brick diamonds; roof sign omitted; S/W painted-concrete distinction not colour-split per edge; footprint irregular/rotated vs text rectangle, modelled as-is.
+
+Script: `pipeline/manual/84003087.py` · Renders: render1, render2
+
+Independent review (iteration 3): Reviewer did not sculpt; cache Text re-read, Photos viewed, render2/script/metadata checked. Fix: Chamfer (Salmon/Broadway corner) upper windows added — was blank 8m face; diaper top story lightened to stone field with dark diamond accents E+N; render3 viewed — corner grid and light diaper band match aerial photo better.
+
+Verdict: **publishable**.
+
+Renders: render3 (added)

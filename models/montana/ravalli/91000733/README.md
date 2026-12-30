@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000733.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000733.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000733
-  review: pipeline/manual-review/91000733-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -121,3 +120,23 @@ Status **finished**. GERS `8f83a4ff-0692-4d7e-a812-2674c50b4f5b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: finished/publishable (sculptor render-vs-photo, iterations=2; independent judge pending coordinator)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000733 — Cook, Wilbur, House, Stevensville**
+
+Verdict: finished/publishable (sculptor render-vs-photo, iterations=2; independent judge pending coordinator)
+Match: Eastmost of trio; modern 4057 Eastside Hwy inside footprint. Queue nearest 01ef1858 REJECTED (Cochran). NRHP point 18.0m. Score 55, assumptive=False. Overture release 2026-12-16.0 via stac.overturemaps.org, envelope+1km [-114.1746,46.23,-114.0709,46.5218], GERS 8f83a4ff-0692-4d7e-a812-2674c50b4f5b verified in fetched extract (16858 buildings).
+Evidence (Section 7/inventory read, Photos viewed): 1.5st side-gable, shingle to sill/clapboard upper contrasting bands; large front-gable shingle porch centre 6x6 posts, 21-pane door flanked 9/1, 15/1 sides; east concrete block chimney, north enclosed porch addition.
+Cache: .cache-nrhp-text/91000733.pdf, .cache-nrhp-photos/91000733.pdf (sequential fetch, no 429).
+Render1 vs photo: massing/roof/porch/features checked at photo viewpoint; largest discrepancies fixed in iteration 2 (see script edit: proportions/porch/dormer/chimney adjustments per building).
+Render2: render2 (render1 also saved).
+Gaps: Barn/garage outbuildings not modeled (complex=matched building). Unseen elevations inferred plain; paint colours inferred where B&W.
+Files: pipeline/manual/91000733.py; models/montana/ravalli/models-by-gers/8f83a4ff-0692-4d7e-a812-2674c50b4f5b.gltf (60901 bytes, sha256 6f2daf23c9f56a4698397fb843aee56b8f230bbc876073a6dfb12a88756219dd, 364 tris).
+
+### Independent judge (2026-12-28, did not sculpt)
+Scores /5: massing/roof 3, openings 3, features 3, materials 3.5, footprint fit 3.5. Verdict: finished (footprint >=2.5, no demotion).
+Largest-discrepancy fix: Main ridge lowered 6.15->5.5 and centre porch gable narrowed/lowered (4.9->4.35) to photo pitch; steps moved to porch front; E chimney lowered.
+Render3: render3. Model 60887 bytes, sha256 bcf92cabcdf865671d426a1bb2e5b783a01d73b48567d0cdba504fe1d988e788, 364 tris, iterations=3, reviewer=independent-judge.

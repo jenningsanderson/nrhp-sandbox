@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000643.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000643.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000643
-  review: pipeline/manual-review/99000643-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `602ea638-1afb-4646-9dd7-79a98742e2b7`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000643 Bramhall House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Concrete-block Queen Anne, turret conical, portico, bays, crossed gable.
+
+Iteration (render1 -> render2, vs photos/text): Render1 cross-gable triangles wrong material; corrected. Render2 turret/portico vs east photo.
+
+Gaps: Portico curve straightened.
+
+Script: `pipeline/manual/99000643.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

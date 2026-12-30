@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001509.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001509.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001509
-  review: pipeline/manual-review/93001509-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent
@@ -61,3 +60,48 @@ footprint-oversize
 ## Judge / review summary
 
 Review verdicts: Verdict: **held** — Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent mass N, needs rematch/split | Verdict: held — Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent mass N, needs rematch/split
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93001509 Koski Building, Coos Bay — manual model review (tranche 23)**
+
+Verdict: **held** — Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent mass N, needs rematch/split
+
+Source: NPS nomination Text + Photos, cache-first sequential fetch
+(`conflation/oregon/cache/93001509-Text.pdf`, `93001509-Photos.pdf`; see metadata
+materials for stub/embedded/substitute labelling where applicable).
+Section 7 read; nomination photos viewed (contact sheet / embedded Text pages).
+
+Evidence: Sec7: Koski 1926 2st+mezzanine RC stucco 50x100ft lot E front Broadway, triple brackets pseudo-tile trim, centered flat arch KOSKI BLDG, 2ft parapet, diagonal storefront entrances, mezzanine window band, 8/1 sash, party wall Tioga Hotel N; photos to verify
+
+Model: bespoke script `pipeline/manual/93001509.py`, rooted in Overture footprint
+75dd8fce-5934-4c5f-a731-e28e45eeecd8 (928 m2, Overture height None m, None floors,
+match score 55.0). Eave 9.6 m, total 10.4 m, roof
+flat, front azimuth 90 deg. Features coded explicitly in the
+script from the evidence above (porch/columns/bays/dormers/chimneys/bands/
+parapet/crest/awning/balconies as documented). No generic generator, no photo
+textures; inference labelled in gaps.
+
+Iterations: render1 (render1) compared with nomination photos.
+Largest discrepancy: front-edge selection chose the longest edge within 60 deg
+of the front azimuth, putting porch/bay/crest features on a side elevation for
+short-front houses, and a few height/azimuth calls (Holmes piazza front,
+Honeyman warehouse height, Jantzen sawtooth tone, Imperial Garage azimuth).
+Fix applied before render2: front edge = closest-azimuth edge (tie: longest),
+plus those per-building corrections. Render2 (render2) re-checked
+against photos; remaining differences are footprint mismatch (if held above),
+fine ornament simplification, and unseen-elevation inference.
+
+Gaps: Unseen elevations inferred from footprint bay rhythm; undocumented inference; Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+
+Files: packet `models/oregon/by-gers/75dd8fce-5934-4c5f-a731-e28e45eeecd8/` (model.gltf, 238402 bytes,
+sha256 e16e89636da86f11..., metadata.json with held flags/evidence/materials);
+script `pipeline/manual/93001509.py`; renders in ``.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held — Footprint 928m2 square 30.3x30.4m vs nomination 50x100ft lot (464m2); merges Tioga Hotel/adjacent mass N, needs rematch/split
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/93001509-Text.pdf`), nomination photos viewed (`93001509-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: east front mezzanine band, centered KOSKI arch panel and diagonal entries not legible; added mezzanine glazing, arch panel, brackets and storefront; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side). Regenerated bespoke script (no procedural generator), render3 saved: render3.

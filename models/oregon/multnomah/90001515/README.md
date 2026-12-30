@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001515.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001515.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001515
-  review: pipeline/manual-review/90001515-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,39 @@ Status **finished**. GERS `c122f364-9c6a-423f-80c5-d1d4d829327b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001515 — Seitz, Maurice, House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Tudor 1925, rectangular front/side wings 2.5st, hipped-gable roof swept eaves wood shingles, stucco 1st/shingles 2nd, half-timbering, eyebrow dormer front stair window, west main facade series volumes, Tudor arch recessed porch, stucco chimney south of entrance, projecting arched leaded window north of door, garage/breezeway later north. Photos west front steep roofs/chimney, north/east wings
+
+Model: bespoke `pipeline/manual/90001515.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 252 m2, GERS `c122f364-9c6a-423f-80c5-d1d4d829327b`).
+Eave 6.4 m, total 10.2 m, roof `hip_prism`.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fixed for render2: roof changed to hip scale 0.88 after single-slope render1.
+Renders: render1,
+render2.
+
+Gaps: Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain; Render iteration in REVIEW.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/90001515.py`; packet `models/oregon/by-gers/c122f364-9c6a-423f-80c5-d1d4d829327b/model.gltf` +
+`metadata.json` (274268 bytes, sha256 1b17860e4482664a…).
+
+### Independent review (tranche17, separate reviewer — did not sculpt)
+
+Section 7 cache re-read, nomination photos (embedded figures for 15000615/10000801) and render2 viewed. Largest discrepancy fixed in `pipeline/manual/90001515.py`: hip prism over the full 20x19m bounding box read as a flat slab overshooting the wings; rebuilt footprint-following hip and added Tudor-arch recessed porch. Regenerated; render3 viewed (render3). Verdict: Publishable.

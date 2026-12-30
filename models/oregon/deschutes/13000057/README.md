@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000057.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000057.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000057
-  review: pipeline/manual-review/13000057-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,42 @@ Status **finished**. GERS `110c467c-a120-4781-9b72-c5e0891eb155`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**13000057 — Deedon, Ed and Genevieve, Homestead (La Pine)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Photos embedded in Text PDF (Photos PDF is stub).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1914 Deedon homestead main log cabin 1st rectangular log/pole/rough-sawn, hand-split cedar shake gable roof tin ridge cap, wood windows/doors, kitchen porch; embedded photos log cabin + garage/outhouse separate contributing buildings
+
+Model: bespoke `pipeline/manual/13000057.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 74 m2, GERS `110c467c-a120-4781-9b72-c5e0891eb155`).
+Eave 3.0 m, total 4.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+eave/log top plate line; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/13000057.py`; packet `models/oregon/by-gers/110c467c-a120-4781-9b72-c5e0891eb155/model.gltf` +
+`metadata.json` (55411 bytes, sha256 99863fec27a0…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/13000057-Text.pdf), embedded exterior photos in Text PDF viewed (Photos PDF is stub), render2 compared, render3 saved.
+Largest discrepancy fix: kitchen porch narrowed, eave trim band darkened to shake roof, chimney reduced (photo cabin has no prominent chimney). Regenerated bespoke script (no procedural generator), render3 saved: render3.

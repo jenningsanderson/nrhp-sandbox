@@ -24,7 +24,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000938.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000938.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000938
-  review: pipeline/manual-review/06000938-REVIEW.md
 quality:
   verdict: held
   held_reason: 'HELD for rematch; manual model in packet, do not publish as sited. Fenestration was on
@@ -54,4 +53,29 @@ Status **held** — held: HELD for rematch; manual model in packet, do not publi
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/06000938-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**06000938 Bisbee Hotel (Klamath Falls) — manual review**
+
+GERS: 78a991e2-ee3b-4926-a783-22f764b2f117
+
+### Evidence (nomination text read + photos viewed)
+- Text: 2-story brick 90x68ft, SW storefronts+segmental-arch hotel door, 6 tripartite upper windows, bracketed metal box cornice wrapping SE, patterned Flemish brick, flat roof
+- Photos viewed: 2-story brick block, textured upper brick band, projecting bracketed cornice, storefronts/awnings, SE fire escape
+
+### Gaps / simplifications
+- Render1 fix: flat-roof fan replaced with slab; wire-brushed brick pattern, bead-and-reel arch and awnings simplified; interior lightwell not modeled
+- Height from 2-story proportions/photos; Overture ML heightM 6.69 low
+
+### Footprint
+HELD footprint: 790m2 irregular hexagon vs text 90x68ft=568m2 (+39%), stepped NE/NW edges suggest merged adjacent mass (boundary excludes NW 1-story bldg); model stretched to wrong envelope, do not publish as sited
+
+### Iteration
+Render1 viewed against photos, largest discrepancies fixed, render2 viewed. Renders: render1, render2. Eave 8.2 m, total 9.2 m, 660 triangles, 100415 bytes. Held: True.
+
+### Independent review (render3, reviewer did not sculpt) — HELD
+Cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed. Fenestration was on wrong facades (sculptor SW=e0/e2; actually SW front=e4 28.2m, SE=e5): moved 6 tripartite upper + storefronts/hotel door to e4, SE banks to e5, roof slab realigned. FOOTPRINT WRONG: 790m2 irregular hexagon vs text 90x68ft=568m2 (+39%), stepped NE/NW edges suggest merged adjacent mass (boundary excludes NW 1-story building). Held for rematch/re-digitize; do not publish as sited. Iterations: 3. Output: 100415 bytes, 660 tris, eave 8.2m total 9.2m. Held: True.

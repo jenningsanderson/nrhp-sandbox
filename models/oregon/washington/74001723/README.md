@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001723.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001723.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001723
-  review: pipeline/manual-review/74001723-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,23 @@ Status **finished**. GERS `14580402-2907-4e85-8c9c-95464c5af44d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**74001723 — Old Scotch Church, Hillsboro**
+
+Verdict: publishable
+Source: SUBSTITUTE source labelled (NPS Photos/Text not digitized or embedded in Text); nomination text/description read where available
+Evidence: Carpenter Gothic board-and-batten church,linear nave+S tower,wood buttresses 3 side bays,octagonal gabled belfry+8-sided spire,miniature rose window,rear E ell in footprint; Photos PDF not digitized, substitute photo description labelled
+Model: eave 5.4 m, total 15.5 m; GERS 14580402-2907-4e85-8c9c-95464c5af44d; Overture footprint area 325 m2, queue height 12.5, floors None, match score 70.9. Bespoke script pipeline/manual/74001723.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/74001723.py; models/oregon/by-gers/14580402-2907-4e85-8c9c-95464c5af44d/model.gltf; models/oregon/by-gers/14580402-2907-4e85-8c9c-95464c5af44d/metadata.json; render1; render2; 74001723-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and substitute/embedded photos viewed (Photos PDF not digitized, labelled substitute); render2 compared side-by-side.
+Largest discrepancy fix: octagonal belfry spire heightened and wood buttresses + miniature rose window added per Sec7 substitute description (Photos not digitized). Regenerated bespoke script (no procedural generator), render3 saved: render3.

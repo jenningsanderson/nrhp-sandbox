@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000584.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000584.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000584
-  review: pipeline/manual-review/86000584-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,4 +51,30 @@ Status **finished**. GERS `87224841-f1df-4258-b8c3-e6e78b87ca04`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/86000584-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000584 Camp Paxson Boy Scout Camp (24MO77) — REVIEW (Missoula+singles churn B 2026-12-28)**
+
+County: Missoula (missoula)  Match: matched GERS 87224841-f1df-4258-b8c3-e6e78b87ca04 assumptive=True tier B distanceM 111.2
+Evidence: Nearest cabins 9230056f/a3e9c96c/01755b5f (5-22m, 38-73m2) rejected as main lodge: small sleeping cabins of the 20-building complex; Reassigned 87224841 (111.2m, 340.2m2 irregular, 27.7x23.7m bbox, ML h5.39): contains exact 4200 Boy Scout Road + Camp Paxson Preservation Project place inside; only lodge-scale footprint in envelope, vs main lodge 76x60ft (23.2x18.3m, 424m2 nominal; ML under-traces log walls/west addition); Complex = 20 log structures; main lodge (building No.1) only modeled, other 19 contributing not modeled
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000584.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000584.pdf (cache conflation/missoula-singles-churn/cache/86000584-*.pdf, Section 7 read, photos viewed)
+
+### Iterations
+- render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+- render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+- render3 same-agent critical judge pass fix applied; scores below
+
+### Critical judge (same-agent second pass, depth 2/2 — NOT independent review)
+Scores /5: {'massingRoof': 3, 'openingsBays': 2.5, 'features': 3, 'materials': 3.5, 'footprintFit': 3} mean 3.0. Footprint-fit <2.5 => held demote.
+
+### Gaps
+- Main lodge only; other 19 contributing log structures not modeled
+- Irregular ML polygon under-traces nominal 76x60ft lodge; roof prism simplified
+- Entry porch slab/posts removed by judge (floating); door panels remain
+
+Result: finished models/montana/missoula/models-by-gers/87224841-f1df-4258-b8c3-e6e78b87ca04.gltf bytes=64784 sha256=5d42390379f73186388c03bb92535e1951eddaafdc9e0e0e3e978551f6f9c1ca

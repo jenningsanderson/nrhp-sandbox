@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003321.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003321.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003321
-  review: pipeline/manual-review/80003321-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint is whole merged school campus (6506m2) vs historic block 551m2; modelled historic
@@ -60,3 +59,39 @@ Status **held** — held: Footprint is whole merged school campus (6506m2) vs hi
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003321 Central Point Public School — REVIEW**
+
+Status: **held** (footprint wrong; model itself sculpted to text/photos)
+
+Evidence: Nomination Text Item 7 read and Photos viewed from cache
+(north/front, south, east, west, bell-tower detail): simplified American
+Renaissance three-story brick school, 90x66 ft on a high concrete basement,
+hip slate roof, wide eave/frieze, wooden pyramidal-roofed bell tower above
+the north eaves with louvered openings, corner turrets and finial, two brick
+chimneys, banks of five tall windows, segmental individual windows, small
+basement windows, semicircular-arched central portal with concrete name
+panel, east concrete storage unit.
+
+Iteration (render1 -> render2, vs photos): Render1 viewed the rear with the
+tower hidden and a white eave-band top cap showing through the hip roof;
+tower was squat versus the detail photo. Re-rendered from the front/side,
+converted the eave band to open segmented quads, and raised the tower stages,
+pyramid roof and finial. Render2 matches the brick block, banked windows,
+white basement and prominent front tower in the north/front photo.
+
+Gaps/held: **Held.** Queue footprint (6506 m2, 112x130 m) is the whole merged
+school campus — 1925 high school, Camp White cottages and later buildings —
+not the 551 m2 historic block. Block modelled at text dimensions on the
+street-grid orientation in the northern complex; placement is inferred.
+Needs rematch to a historic-block footprint before publish.
+
+Script: `pipeline/manual/80003321.py` · Renders: render1, render2
+
+### Independent review (render3) — held
+Reviewer did not sculpt. Cache nomination Text read + Photos pages rendered/viewed + render2 viewed. Largest: render2 symmetric banks of five both sides of portal vs Text north elevation (two segmental windows left, bank of five right) and photos #1/#8, rear #2 same physical sides; storage unit protruded 6.4m as a wedge vs low ~3m unit in east photo #3. Fixed asymmetry front/rear and storage; render3 viewed vs front/east photos. **Held preserved** — whole-campus footprint, placement inferred. Remaining: side counts simplified, fire escapes omitted.
+Metadata iterations=3, renders render1-3.

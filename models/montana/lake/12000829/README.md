@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000829.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000829.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000829
-  review: pipeline/manual-review/12000829-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,17 @@ Footprint 9.5x9.4m square vs text 24x40ft rectangle; area exact, proportions off
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/12000829.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**12000829 manual model review**
+
+Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/12000829.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+Egyptian Revival concrete bank, stepped entablature, paired square+round columns, storefront/transoms. Render1 round columns hidden; moved proud render2. Footprint square vs 24x40ft, area exact, labeled.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): publishable. Round columns moved proud, enlarged, light trim, tapered stacked shafts (prism shafts were painter-hidden stumps), taller entablature/stepped ends, lettering strip (no text), storefront mullions/wider door, side parapet band. Remaining: square footprint vs 24x40ft proportions, lettering not modeled. Iterations: 3.

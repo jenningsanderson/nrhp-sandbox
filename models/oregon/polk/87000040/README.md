@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000040.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000040.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000040
-  review: pipeline/manual-review/87000040-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,29 @@ Status **finished**. GERS `ec0fb0b0-30ff-4633-b644-1f01ed58a51e`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000040 Saint Patrick's Roman Catholic Church — REVIEW**
+
+Status: **publishable**
+
+Evidence: Nomination text read, photos viewed (8pp). 1874/1910 Georgian remodel, shiplap, elongated nave + gabled transept + west bungalow quarters, 3 arched Cathedral-glass bays/side, square 4-section east tower, octagonal belfry, bell dome + cross, south porch, brick chimneys. Footprint 25.7x14.9m rooted as-is; Overture height 3.47m contradicted, rejected.
+
+Iteration: Render1 tower dome/cross too small, transept gable poked through nave roof; render2 taller dome/cross, transept lowered/narrowed. Render2 vs east/south photos: white church, steep dark roof, dominant tower reads correctly.
+
+Gaps: Heights from photo proportions; transept/quarters roof intersections simplified.
+
+Script: `pipeline/manual/87000040.py` · Renders: render1, render2
+
+### Independent review (iteration 3, reviewer did not sculpt) — verdict: publishable (held=false preserved)
+
+Read cached nomination Text; viewed nomination Photos (pdftoppm, east/south/west/north); viewed render2, script, metadata.
+
+Fixes: Belfry was squat with barely-visible openings under an oversize cone and a speck cross vs photos' tall octagonal belfry, large arched openings, small bell dome + Latin cross: belfry raised 11.65->12.35m, openings enlarged/darkened, dome radius 2.05->1.80m, cross enlarged/darkened (total 15.45m); furnace chimney reduced. Render3 viewed: cross/belfry/dome now read at photo scale.
+
+Remaining: Heights photo-proportioned; transept/quarters roof intersections simplified; quarters porch slab simplified.
+
+Renders: render1, render2, render3 (painter-sort artifacts in PNG are render-only; glTF double-sided). Metadata iterations=3 with `independentReview`.

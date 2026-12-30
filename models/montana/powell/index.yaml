@@ -117,7 +117,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/100009074.py
-          review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -139,13 +138,6 @@ models:
             eaveHeightM: 8.5
             totalHeightM: 9.5
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/100009074-render1.png
-            - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
-            - public/data/nrhp-enrich/manual-review/100009074-render2.png
-            - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
-            - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
             gaps:
             - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
               no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
@@ -183,13 +175,6 @@ models:
               gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/100009074.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/100009074-render1.png
-              - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
-              - public/data/nrhp-enrich/manual-review/100009074-render2.png
-              - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
-              - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -213,13 +198,6 @@ models:
           eaveHeightM: 8.5
           totalHeightM: 9.5
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/100009074-render1.png
-          - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
-          - public/data/nrhp-enrich/manual-review/100009074-render2.png
-          - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
-          - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
           gaps:
           - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
             no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
@@ -256,13 +234,6 @@ models:
             gersId: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/100009074.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/100009074-render1.png
-            - public/data/nrhp-enrich/manual-review/100009074-render1-east.png
-            - public/data/nrhp-enrich/manual-review/100009074-render2.png
-            - public/data/nrhp-enrich/manual-review/100009074-render2-east.png
-            - public/data/nrhp-enrich/manual-review/100009074-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -279,7 +250,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/100009074.py
-        review: public/data/nrhp-enrich/manual-review/100009074-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -362,7 +332,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/79001423.py
-          review: pipeline/manual-review/79001423-REVIEW.md
       provenance:
         method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
           roots/orients it; no generic generator, no photo textures
@@ -400,10 +369,6 @@ models:
           - 'HELD: footprint 6.5x8.6m/56m2 vs text 45x65ft/~272m2 Greek cross; model scaled to footprint, proportions/height
             compressed'
           - Inscription/antefixae/skylight simplified
-        renders:
-        - pipeline/manual-review/79001423-render1.png
-        - pipeline/manual-review/79001423-render2.png
-        - pipeline/manual-review/79001423-render3.png
   753b003c-270a-4346-ba19-e27700b25d42:
     gersId: 753b003c-270a-4346-ba19-e27700b25d42
     nrhpRefs:
@@ -531,7 +496,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/82003177.py
-          review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -593,11 +557,6 @@ models:
               gersId: 753b003c-270a-4346-ba19-e27700b25d42
               footprintMismatch: 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m)
                 cruciform; model follows text+photos, centered in footprint bbox. Coordinator verify join/extent.'
-              review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
-              reviewRenders:
-              - public/data/nrhp-enrich/manual-review/82003177-render1.png
-              - public/data/nrhp-enrich/manual-review/82003177-render2.png
-              - public/data/nrhp-enrich/manual-review/82003177-render2-south.png
               script: pipeline/manual/82003177.py
               noPhotoTextures: true
               noGenericGenerator: true
@@ -661,11 +620,6 @@ models:
             gersId: 753b003c-270a-4346-ba19-e27700b25d42
             footprintMismatch: 'FOOTPRINT MISMATCH: matched OSM footprint 19.2x23.4m L-shape/262m2 vs text 52x52ft (15.85m)
               cruciform; model follows text+photos, centered in footprint bbox. Coordinator verify join/extent.'
-            review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
-            reviewRenders:
-            - public/data/nrhp-enrich/manual-review/82003177-render1.png
-            - public/data/nrhp-enrich/manual-review/82003177-render2.png
-            - public/data/nrhp-enrich/manual-review/82003177-render2-south.png
             script: pipeline/manual/82003177.py
             noPhotoTextures: true
             noGenericGenerator: true
@@ -699,7 +653,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/82003177.py
-        review: public/data/nrhp-enrich/manual-review/82003177-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -801,7 +754,6 @@ models:
         - brick garage (contributing) not matched footprint, not modeled
         - dormer/front gable approximated with planar slopes; footprint held (see independentReview)
         footprintMismatch: true
-        independentRender: pipeline/manual-review/79003719-render3.png
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003719.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003719.pdf
@@ -888,7 +840,6 @@ models:
         - bay counts scaled to oversized footprint, not nomination 6x3 / 3x3
         - corbelling simplified to trim band
         footprintMismatch: true
-        independentRender: pipeline/manual-review/82003178-render3.png
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003178.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003178.pdf
@@ -1053,7 +1004,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/98000124.py
-          review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -1075,12 +1025,6 @@ models:
             eaveHeightM: 9.8
             totalHeightM: 12.55
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/98000124-render1.png
-            - public/data/nrhp-enrich/manual-review/98000124-render2.png
-            - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
             gaps:
             - Heights by photo proportion vs 24.5m facade (parapet 9.8/mansard 11.15/fly loft 12.0/vent 12.55); area-default
               6.5m rejected
@@ -1115,12 +1059,6 @@ models:
               gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/98000124.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/98000124-render1.png
-              - public/data/nrhp-enrich/manual-review/98000124-render2.png
-              - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
-              - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1147,12 +1085,6 @@ models:
           eaveHeightM: 9.8
           totalHeightM: 12.55
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/98000124-render1.png
-          - public/data/nrhp-enrich/manual-review/98000124-render2.png
-          - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
-          - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
           gaps:
           - Heights by photo proportion vs 24.5m facade (parapet 9.8/mansard 11.15/fly loft 12.0/vent 12.55); area-default
             6.5m rejected
@@ -1187,12 +1119,6 @@ models:
             gersId: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/98000124.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/98000124-render1.png
-            - public/data/nrhp-enrich/manual-review/98000124-render2.png
-            - public/data/nrhp-enrich/manual-review/98000124-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/98000124-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1230,7 +1156,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/98000124.py
-        review: public/data/nrhp-enrich/manual-review/98000124-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -1413,7 +1338,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/79001422.py
-          review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -1439,12 +1363,6 @@ models:
             - Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.
             - East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.
             - Heights inferred from stories/photo proportions.
-            review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/79001422-render1.png
-            - public/data/nrhp-enrich/manual-review/79001422-render2.png
-            - public/data/nrhp-enrich/manual-review/79001422-render2-north.png
-            - public/data/nrhp-enrich/manual-review/79001422-photo-vs-render.png
             footprintMismatch: ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon
               with no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the
               polygon, verandah along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall
@@ -1504,12 +1422,6 @@ models:
           - Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.
           - East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.
           - Heights inferred from stories/photo proportions.
-          review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/79001422-render1.png
-          - public/data/nrhp-enrich/manual-review/79001422-render2.png
-          - public/data/nrhp-enrich/manual-review/79001422-render2-north.png
-          - public/data/nrhp-enrich/manual-review/79001422-photo-vs-render.png
           footprintMismatch: ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon
             with no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the polygon,
             verandah along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall line.
@@ -1575,7 +1487,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/79001422.py
-        review: public/data/nrhp-enrich/manual-review/79001422-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1

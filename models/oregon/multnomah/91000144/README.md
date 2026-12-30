@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000144.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000144.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000144
-  review: pipeline/manual-review/91000144-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `607531cd-0627-47f1-9a25-eb9772d1973f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000144 — Ayer, W. B., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Jacobethan brick, ~62x100ft stated (footprint 604m2 incl side/rear additions), steep parapeted gables cast-stone coping, symmetrical east front twin end gables + central parapeted dormers, 8/8 sash, 5 tall diagonal brick chimneys, flat-roof side wings; photos east/south/north/entry
+Model: eave 7.2 m, total 10.6 m, floors 2, roof gable-front, front azimuth 90, GERS 607531cd-0627-47f1-9a25-eb9772d1973f, footprint area 604 m2, queue height 8.9, queue floors 2, score 77.9. Bespoke features: pediment_front(b,FRONT,EAVE,TOTAL-0.2,width_frac=0.42,depth=0.8); dormers_front(b,FRONT,2,EAVE,TOTAL); columns_front(b,FRONT,2,3.2,depth=1.0,width_frac=0.22,r=0.24); band(b,7.0,7.35,'trim',0.16)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: twin/central parapeted gables and tall chimneys under-read; 3 dormers, larger central gable, chimneys raised. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/91000144.py; models/oregon/by-gers/607531cd-0627-47f1-9a25-eb9772d1973f/model.gltf + metadata.json; render1, render2, 91000144-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/91000144-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/91000144-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: symmetrical east front has twin parapeted end gables flanking the central dormer; render2 showed only the central pediment. Added projecting end bays under the twin gables.
+
+Regenerated from bespoke `pipeline/manual/91000144.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

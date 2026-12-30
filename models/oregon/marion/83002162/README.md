@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002162.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002162.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002162
-  review: pipeline/manual-review/83002162-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,30 @@ Footprint 50.4x60.2m area 1538m2 is merged complex (church alone ~20x32.6m); NRH
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83002162 First Methodist Episcopal Church of Salem — manual review (Oregon tranche 1, sculpt 4/5)**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially to
+`conflation/oregon/cache/83002162-Text.pdf` / `83002162-Photos.pdf`, text read
+(pdftotext), photo pages rendered and viewed. Bespoke script
+`pipeline/manual/83002162.py` via `_oregon_builder.py` + `_or4_helpers.py`,
+rooted in Overture footprint/GERS `ed3f4f4b-5691-42a3-8d41-9284e433eb9a`. No generic generator, no photo textures.
+
+View compared: north/west facades, spire. Matched: brick Gothic, wheel window, transepts, NW belfry+185ft spire, rear temple/east wings.
+
+### Iteration 1 -> 2
+wing flat-roof fan -> slab, wheel window enlarged. Renders: render1, render2 (render2 viewed
+against nomination photos; painter-sort diagonal shading on flat slabs is
+render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+merged complex footprint; wings documented parts. Evidence, footprint mismatch and provenance in packet
+`models/oregon/by-gers/ed3f4f4b-5691-42a3-8d41-9284e433eb9a/metadata.json` (iterations=2).
+
+### Independent review (render3) — publishable
+Reviewer did not sculpt. Cache nomination Text read (pdftotext) + Photos pages rendered/viewed + render2 viewed. Largest: wheel window was square purple panel; azimuth hid north facade. Fixed: true round wheel-window disc (r=2.15m) with cross mullions, AZ 150->175 (north facade, triple doors, NW spire). Render3 viewed vs engraving north/west facades. Remaining: merged complex footprint (church+temple+education, documented wings composed in envelope); junctions simplified. Not held.
+Metadata iterations=3, renders render1-3.

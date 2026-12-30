@@ -23,7 +23,7 @@ repo root (the ancestor containing pipeline/sculpt_lib.py) and puts
 pipeline/manual + pipeline on sys.path, so helper imports
 (manual_lib, _oregon_builder, build_nrhp_models, ...) resolve from the new
 location regardless of cwd. Legacy output destinations inside scripts
-(by-gers packets, manual-review renders, public/models) are NOT changed;
+(by-gers packets, renders, public/models) are NOT changed;
 running a sculpt.py does not update index.yaml or models-by-gers/.
 
 Usage:
@@ -115,17 +115,6 @@ def patch_script(text, ref, dest_rel):
 
 def judge_summary(ref, web, meta, entry):
     parts = []
-    review = ROOT / "pipeline/manual-review" / f"{ref}-REVIEW.md"
-    if review.exists():
-        verdicts = []
-        for line in review.read_text(errors="ignore").splitlines():
-            ls = line.strip().strip("*")
-            if re.match(r"(?i)(final\s+)?verdict\s*[:\-]", ls) and len(ls) > 9:
-                verdicts.append(trunc(ls, 300))
-            if len(verdicts) >= 4:
-                break
-        if verdicts:
-            parts.append("Review verdicts: " + " | ".join(verdicts))
     for src in (web, meta, entry):
         if not isinstance(src, dict):
             continue
@@ -173,8 +162,6 @@ def readme_for(state, county_slug, ref, entry, web, source_rel):
                      best.get("footprintMismatch"))
     iterations = first(web.get("iterations"), meta.get("iterations"),
                        best.get("iterations"), entry.get("iterations"))
-    review_rel = f"pipeline/manual-review/{ref}-REVIEW.md"
-    has_review = (ROOT / review_rel).exists()
     fm = {
         "nrhp_ref": ref,
         "nrhp_refs_all": [norm_ref(r) for r in entry.get("nrhpRefs") or [ref]],
@@ -196,7 +183,6 @@ def readme_for(state, county_slug, ref, entry, web, source_rel):
             "nomination_text": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
             "nomination_photos": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf",
             "nrhp_asset": f"https://npgallery.nps.gov/AssetDetail/NRIS/{ref}",
-            **({"review": review_rel} if has_review else {}),
         },
         "quality": {
             "verdict": entry.get("status"),
@@ -243,8 +229,7 @@ def readme_for(state, county_slug, ref, entry, web, source_rel):
         body += ["## Gaps", ""] + [f"- {g}" for g in gaps] + [""]
     js = fm["quality"]["judge_summary"]
     body += ["## Judge / review summary", "",
-             js or "_No judge/review summary recorded in index.yaml"
-                   + (f"; see `{review_rel}`._" if has_review else "._"), ""]
+             js or "_No judge/review summary recorded in index.yaml._", ""]
     return ("---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True,
                                      width=100)
             + "---\n\n" + "\n".join(body))

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000832.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000832.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000832
-  review: pipeline/manual-review/90000832-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,4 +55,22 @@ Status **finished**. GERS `45e2adea-1920-40f9-938b-aac72e6f3c52`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/90000832-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000832 Bates House No. 4 — REVIEW**
+
+Status: **held**
+
+Evidence: 1954 Pipes square main volume around courtyard, white stucco, dark board gables, cedar roof, east 2-story bay, porch hood on iron rods, daylight basement.
+
+Iteration (render1 -> render2, vs photos/text): Render1 roof too low/sprawling and courtyard slab spiked through hip; raised ridge, recessed court. Render2 matches low white house + east bay in lake photo.
+
+Gaps: HELD footprint two angled lobes 705m2; south lobe only modelled.
+
+Script: `pipeline/manual/90000832.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **held**.

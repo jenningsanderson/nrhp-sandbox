@@ -79,7 +79,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/85000646.py
-          review: pipeline/manual-review/85000646-REVIEW.md
       provenance:
         method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
           roots/orients it; no generic generator, no photo textures
@@ -106,13 +105,8 @@ models:
         independentReview:
           date: '2026-12-27'
           verdict: publishable
-          render: pipeline/manual-review/85000646-render3.png
           changes: Bell tower narrowed/projected with open belfry posts + wide hipped cap (was flat trim band), main hip ridge
             lowered below cap, basement windows added
-        renders:
-        - pipeline/manual-review/85000646-render1.png
-        - pipeline/manual-review/85000646-render2.png
-        - pipeline/manual-review/85000646-render3.png
         materialsNote: Palette inferred from B&W nomination photos + text materials; no color photo consulted
   cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2:
     gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
@@ -235,7 +229,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/80002429.py
-          review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -257,11 +250,6 @@ models:
             eaveHeightM: 8.6
             totalHeightM: 9.05
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/80002429-render1.png
-            - public/data/nrhp-enrich/manual-review/80002429-render2.png
-            - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
             gaps:
             - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred on centroid,
               front SSW parallel to long street edge - exact siting within block unverified.'
@@ -296,11 +284,6 @@ models:
               gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/80002429.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/80002429-render1.png
-              - public/data/nrhp-enrich/manual-review/80002429-render2.png
-              - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -327,11 +310,6 @@ models:
           eaveHeightM: 8.6
           totalHeightM: 9.05
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/80002429-render1.png
-          - public/data/nrhp-enrich/manual-review/80002429-render2.png
-          - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
           gaps:
           - 'MAJOR footprint mismatch: ML polygon is merged downtown block; model evidence form 11.5x23m centred on centroid,
             front SSW parallel to long street edge - exact siting within block unverified.'
@@ -366,11 +344,6 @@ models:
             gersId: cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/80002429.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/80002429-render1.png
-            - public/data/nrhp-enrich/manual-review/80002429-render2.png
-            - public/data/nrhp-enrich/manual-review/80002429-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -402,7 +375,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/80002429.py
-        review: public/data/nrhp-enrich/manual-review/80002429-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1

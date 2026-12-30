@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011448.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011448.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011448
-  review: pipeline/manual-review/100011448-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `1183c53e-47d1-4433-98fe-ccc92929e767`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100011448 — Juniper House, Portland**
+
+Verdict: publishable
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://heritagedata.prd.state.or.us/historic/index.cfm?do=v.dsp_printRecord&resultDisplay=686810
+Evidence: SUBSTITUTE Oregon SHPO Craftsman foursquare 2.5st hip dormers v-notch siding full porch classical columns oriels colour inferred
+Model: eave 6.6m total 9.4m roof hip, rooted in Overture footprint/GERS 1183c53e-47d1-4433-98fe-ccc92929e767, features porch,columns4,dorm2,oriels.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100011448.py; models/oregon/by-gers/1183c53e-47d1-4433-98fe-ccc92929e767/model.gltf + metadata.json; renders render1, render2, render3

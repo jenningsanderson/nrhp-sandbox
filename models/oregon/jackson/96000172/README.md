@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000172.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000172.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000172
-  review: pipeline/manual-review/96000172-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -58,3 +57,25 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: held — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2; footprint merges adjacent volume(s), rematch/split needed independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Medford Central Firehall (96000172) — Medford**
+
+- Verdict: **held** — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2; footprint merges adjacent volume(s), rematch/split needed
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2st brick fire hall 50x100ft red common bond corbeled corner tower cast-concrete stringcourse, apparatus doors arched upper windows, phases 1908/1921; HELD footprint 1030m2 vs 465m2 plan, photos W/S historic
+- Model: 2 modelled floors, eave 8.8 m, total 9.6 m, flat roof, principal-facade azimuth 270°
+- Root: Overture footprint/GERS `6d56009e-f9d6-4374-8324-485fb4a86556`, footprint area 1030 m², queue height 7.189736843109131 m / floors None, match score 78.9 (medium), NRHP point distance 3.2 m
+- Bespoke features: storefront; arch; tower_corner(b,FRONT,1,3.0,9.6,0.8,mat='wall',octagon=False); band(b,4.4,4.75,'trim',0.14)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/96000172.py`, render1, render2, `models/oregon/by-gers/6d56009e-f9d6-4374-8324-485fb4a86556/model.gltf`, `models/oregon/by-gers/6d56009e-f9d6-4374-8324-485fb4a86556/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held — HELD footprint 1030m2/47x42m vs nomination 50x100ft=465m2; footprint merges adjacent volume(s), rematch/split needed
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: HELD confirmed: corner tower enlarged + apparatus-door/sign band per Sec7/historic photos; merged footprint held stands. Regenerated bespoke script (no procedural generator), render3 saved: render3.

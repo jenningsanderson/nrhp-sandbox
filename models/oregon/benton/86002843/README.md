@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002843.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002843.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002843
-  review: pipeline/manual-review/86002843-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,43 @@ Status **finished**. GERS `95e82ad7-32a7-4960-ac78-c7e5de2716a7`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002843 — Schuster, Charles L., House (Corvallis)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/; embedded Text-PDF photos where Photos PDF not digitized).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1913 Craftsman bungalow 1.5-story frame, low double-pitched roof, shed dormers front/back with 4 windows, full-width 8ft front porch under main roof, tapered columns, south bay, shingle/weatherboard water skirt; photo east front
+
+Model: bespoke `pipeline/manual/86002843.py` rooted on the Overture footprint from
+`conflation/oregon/final28-queue.json` (area 152 m2, GERS `95e82ad7-32a7-4960-ac78-c7e5de2716a7`).
+Eave 3.6 m, total 5.9 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+porch roof/columns too light; widened porch and dormer. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/86002843.py`; packet `models/oregon/by-gers/95e82ad7-32a7-4960-ac78-c7e5de2716a7/model.gltf` +
+`metadata.json` (94846 bytes, sha256 631533e12272…).
+
+### Independent review (separate reviewer, render3)
+
+- Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/86002843-Text.pdf), nomination photos viewed (86002843-Photos.pdf), render2 compared, render3 saved.
+- Largest discrepancy fixed: roof ridge rotated to N-S so shed dormer slope faces east front as in photo; wide shed dormer replaces two ridge dormers, bay moved east front->south elevation, porch widened to full-width 8ft-deep documented porch.
+- Status after review: publishable.
+- Remaining gaps: unseen/secondary elevations inferred plain where nomination text/photos do not document them; colours inferred where photos are B&W; footprint-rooted massing retained except where demoted/held above.

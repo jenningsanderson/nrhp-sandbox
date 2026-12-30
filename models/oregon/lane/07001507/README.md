@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001507.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001507.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001507
-  review: pipeline/manual-review/07001507-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `435d1c91-6375-43a5-8c61-ee1440c9482b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**07001507 — Christian, Daniel and Catherine, House, Eugene**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st Classical Revival side-gable irregular plan rear additions, north full-width porch square posts shallow hip, lap siding wide entablature; historic photos front/side
+Model: eave 5.4 m, total 7.0 m, floors 2, roof gable, front azimuth 0, GERS 435d1c91-6375-43a5-8c61-ee1440c9482b, footprint area 160 m2, queue height 6.040712356567383, queue floors None, score 78.6. Bespoke features: porch_front(b,FRONT,0.95,2.0,3.0,3); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; EAVE=4.6 -> EAVE=5.4. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/07001507.py; models/oregon/by-gers/435d1c91-6375-43a5-8c61-ee1440c9482b/model.gltf + metadata.json; render1, render2, 07001507-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: lowered to 1.5st massing (EAVE 5.4->4.6, TOTAL 7.0->6.4) + full-width porch widened per Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

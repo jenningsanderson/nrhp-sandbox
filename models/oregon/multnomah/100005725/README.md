@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005725.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005725.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005725
-  review: pipeline/manual-review/100005725-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `8d10b2ce-e75b-43d5-88cb-3d842ef27234`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100005725 — New Fliedner Building, Portland**
+
+Verdict: publishable
+Source: Substitute nomination via Oregon SHPO Heritage Data / web copy, labelled in metadata (NPS PDF returned placeholder, not digitized); text read + photos viewed in substitute
+Evidence: SUBSTITUTE OR-SHPO: 5st+basement 99.5x100ft ~80ft flat parapet, Zig-Zag Moderne stucco S/E, fluted columns/storefronts, belt courses, geometric cornice panels, party walls N/W; photos S/E entry
+Model: eave 24.0m total 24.6m, rooted in Overture footprint/GERS 8d10b2ce-e75b-43d5-88cb-3d842ef27234 (935m2), bespoke script pipeline/manual/100005725.py.
+Iterations: render1 viewed vs photo/text (contact sheets); render2 fixes largest discrepancies — window scale reduced to sash proportions, dormers seated on roof slope (were floating), chimney moved to ridge, flat-roof cap slab tested then removed where rotated footprint caused overhang (fan+parapet geometry retained), turret enlarged, portico columns pulled to porch slab, Golf Club eave raised / Patton roof to hip where applicable. Separate reviewer to follow (not sculptor).
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/100005725.py; models/oregon/by-gers/8d10b2ce-e75b-43d5-88cb-3d842ef27234/model.gltf + metadata.json; renders render1, render2
+
+
+### Independent review (separate agent, did not sculpt) — 2026-12-27
+- Sources re-read/viewed: substitute OR-SHPO nomination PDF in cache (Section 7 + photos) + render2. Scanned PDFs have no text layer; Section 7 pages and photo pages were rendered and read as images.
+- Largest discrepancy vs render2 fixed in bespoke script `pipeline/manual/100005725.py`: parapet deck cap + fluted-column storefront piers/belt courses (substitute S7).
+- Regenerated glTF; render3: render3 (viewed on render2/render3 contact sheet; some azimuths show rear elevation, front features are on the script FRONT edge).
+- Verdict: **publishable**.
+- Remaining gaps: unseen elevations inferred plain; no photo textures; heights/footprint rooted in Overture queue geometry as before.

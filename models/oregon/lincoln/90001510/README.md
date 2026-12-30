@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001510.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001510.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001510
-  review: pipeline/manual-review/90001510-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -58,3 +57,37 @@ Status **finished**. GERS `81c97ad8-2258-4858-827e-f8bd4785bf14`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001510 St. John's Episcopal Church — REVIEW**
+
+Status: **publishable**
+
+Evidence: Nomination Text Sec.7 read and Photos viewed from cache (east/
+front, south, west+south, west+north, west): 1937 Ellis Lawrence Historic
+Period Gothic church, two stories plus bell tower, unpainted wood shingle
+siding, clipped-gable shingle roof, six Gothic-arched leaded windows on the
+south second story (north similar), square multi-pane first-story windows,
+east arched board-and-batten portico with red Gothic door, west
+board-and-batten upper gable with bright red cross and recessed door,
+shingled steeple at the west roof line, 1948 one-story north addition.
+
+Iteration (render1 -> render2, vs photos): Render1 steeple louvers were red
+(accent colour) and the east portico was too small/low versus the tall white
+portico gable in the front photo. Darkened louvers, raised/widened portico
+and its red arched door, made both gable triangles board-and-batten.
+Render2 matches the south+east elevations and spire in the photos.
+
+Gaps/held: Main church is the footprint's south strip (18.3x7.9 m) plus east
+portico bump; the north lobe is modelled as the described 1948 addition —
+if it also merges the rectory/link, that portion is simplified. Steeple
+height from photo proportions. Not held.
+
+Script: `pipeline/manual/90001510.py` · Renders: render1, render2
+
+### Independent review (render3) — publishable
+Reviewer did not sculpt. Cache nomination Text read + Photos pages rendered/viewed + render2 viewed. Largest: render2 east gable a giant cream batten triangle vs Text Sec.7 shingled surface behind portico and photo #1 (batten is west upper gable only, photo #5); portico too wide/low, addition west face missing a window. Fixed gable material, portico form/arch surround, addition window; render3 viewed vs south/east photos. Remaining: north-lobe rectory-merge caveat, slope not modelled. Not demoted.
+Metadata iterations=3, renders render1-3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000998.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000998.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000998
-  review: pipeline/manual-review/96000998-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -55,3 +54,30 @@ Status **finished**. GERS `9fe037ec-eb95-4186-970a-9f88da03718d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96000998 — Public Service Building and Garage (Portland, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: 16st Public Service Bldg (footprint is tower, garage on Fifth not in polygon): 2st rusticated terra-cotta base, brick shaft, 12-bay W facade, wings 12st, central mass setback with 2st attic/loggia and metal hip roof; nomination photos embedded in Text PDF viewed
+
+Model: Overture footprint/GERS `9fe037ec-eb95-4186-970a-9f88da03718d` roots shape/orientation/size; eave 37 m, total 55 m; model bbox approx 49.0 x 68.1 m plan, 55.0 m high. Packet `models/oregon/by-gers/9fe037ec-eb95-4186-970a-9f88da03718d/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Separate Photos PDF not digitized; embedded Text photos viewed; Unseen elevations inferred plain from footprint; secondary bay rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/96000998.py`, render1, render2, `models/oregon/by-gers/9fe037ec-eb95-4186-970a-9f88da03718d/model.gltf`, `models/oregon/by-gers/9fe037ec-eb95-4186-970a-9f88da03718d/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and embedded nomination photos in Text PDF viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: five round-arched terra-cotta ground openings added per Sec7/photo (arcade was plain storefront panels). Regenerated bespoke script (no procedural generator), render3 saved: render3.

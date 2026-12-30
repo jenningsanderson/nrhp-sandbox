@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000015.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000015.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000015
-  review: pipeline/manual-review/10000015-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,29 @@ Status **finished**. GERS `c67a5a53-2750-4017-8ecd-1494510a64d8`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**10000015 Salem Southern Pacific Railroad Station — REVIEW**
+
+Status: **publishable** (station building; REA depot not in footprint)
+
+Evidence: Nomination text read. Photos PDF `.bad`/not digitized — SUBSTITUTE west-facade photo viewed (Great American Stations/ODOT), labelled; NOT nomination-photo-reviewed. Buff brick Beaux Arts, central pavilion ~25ft, wings ~15ft, 4 Ionic columns, 3 Roman arches, balustrade parapet, east marquise.
+
+Iteration: Render1 central roof open/diagonal fan, grey arch glass, east viewpoint; render2 wing-only roof slabs, cornice strips (no top fan), warm glass, west principal viewpoint (az -60). Render2 vs substitute photo: columns/arches/parapet read correctly; far-side arch tops show through roof in painter render (render artifact).
+
+Gaps/held: REA Depot (2nd contributing building, separate south building) not in this GERS footprint, not modelled. Footprint wider than text 39ft central (porch/canopy included).
+
+Script: `pipeline/manual/10000015.py` · Renders: render1, render2
+
+### Independent review (iteration 3, reviewer did not sculpt) — verdict: publishable, station building only (held=false preserved)
+
+Read cached nomination Text; nomination Photos .bad/not digitized -- labelled SUBSTITUTE Great American Stations/ODOT west-facade page consulted (image fetch returned no viewable image this pass; relied on text + labelled substitute description in metadata, NOT nomination-photo-reviewed); viewed render2, script, metadata.
+
+Fixes: West porch arches/columns were spread to the pavilion ends, deleting the text's flanking blocks: arches/columns inset to porch bays, flanking-block tripartite windows + oculus windows added both ends, east arches respaced to match. Render3 viewed: flanking window/oculus and inset colonnade read.
+
+Remaining: REA Depot (2nd contributing building) separate, not in footprint, not modelled; central depth rooted to footprint incl. porch/canopy vs text 39ft; balustrade segments simplified, far-side arch tops show through roof in painter render (render artifact).
+
+Renders: render1, render2, render3 (painter-sort artifacts in PNG are render-only; glTF double-sided). Metadata iterations=3 with `independentReview`.

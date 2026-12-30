@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008328.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008328.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008328
-  review: pipeline/manual-review/100008328-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `774fa818-1b24-44b7-8b18-fb72041661d6`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100008328 Dallas Cinema — REVIEW**
+
+Status: **publishable**
+
+Evidence: SUBSTITUTE commercial block Art Moderne marquee box office.
+
+Iteration (render1 -> render2, vs photos/text): Render1 marquee small; enlarged/AZ. Render2 vs substitute.
+
+Gaps: Nomination not digitized; lettering omitted.
+
+Script: `pipeline/manual/100008328.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

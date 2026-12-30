@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002291.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002291.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002291
-  review: pipeline/manual-review/78002291-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `4d3fd84d-87c9-4fc2-9800-ad5332462f47`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**78002291 — Walker, John P., House, Ashland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st clapboard frame squarish sandstone foundation, low hip roof central belvedere, formally placed corbelled brick chimneys either side, south tripartite facade central entry sidelights paired windows 4/4 elongated, boxed eaves frieze, full-length front porch coupled columns pedestals low hip roof; photos historic c1880s south, 1976 south, lithograph
+Model: eave 6.6 m, total 8.6 m, floors 2, roof hip, front azimuth 180, GERS 4d3fd84d-87c9-4fc2-9800-ad5332462f47, footprint area 189 m2, queue height 5.7931389808654785, queue floors None, score 77.5. Bespoke features: porch_front(b,FRONT,0.97,2.8,3.6,6); columns_front(b,FRONT,4,3.6,depth=2.6,width_frac=0.8,r=0.3); band(b,6.25,6.6,'trim',0.16); b.box('wall',b.cx,b.cy,TOTAL-0.4,TOTAL+0.9,3.2,3.2)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs historic photo: full-length porch/belvedere too faint, chimneys buried; deepened porch, raised chimneys. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/78002291.py; models/oregon/by-gers/4d3fd84d-87c9-4fc2-9800-ad5332462f47/model.gltf + metadata.json; render1, render2, 78002291-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/78002291-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/78002291-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: central belvedere was a plain pale box and the formally placed corbelled brick chimneys rendered in wall colour; capped the belvedere with a pyramidal roof and made the chimneys dark brick.
+
+Regenerated from bespoke `pipeline/manual/78002291.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

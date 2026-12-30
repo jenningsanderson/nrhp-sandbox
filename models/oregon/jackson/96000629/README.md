@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000629.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000629.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000629
-  review: pipeline/manual-review/96000629-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,23 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — footprint merged/oversize centrally. | Verdict: **held** (held preserved). independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96000629 Medford Southern Pacific Railroad Passenger Depot — manual review**
+
+Verdict: HELD — footprint merged/oversize centrally.
+Sources: nomination Text read (Section 7), Photos viewed.
+Evidence: 1910, 1-story, central 48×64′8″ + N baggage/S boiler wings 34′4″ wide, 48×126 ft plan; 6/12 red terra-cotta S-tile hip, 7 ft eaves on outriggers/brackets/granite corbels; buff pebble-dash stucco framed by rusticated red brick; 12/1 + 8/1 windows; stationmaster bay W; double/freight doors w/ transoms; S chimney; twin ridge vents.
+Footprint: 54.3 m long, central 36.1 m vs nomination 38.4 m total walls (42.7 incl eaves), central 19.7 m. Widths match walls+7 ft eaves. Model rooted in footprint as eave plan, walls inset 2.1 m; central proportions stretched — do not publish until rematch/footprint split.
+Iterations: render1 roof saturated, brackets sign-like → AZ105, tile desaturated, brackets shortened. Render2 depot form/eaves read correctly despite stretch.
+Gaps: tile coursing, bracket curvature, sash lights, MEDFORD sign lettering simplified.
+
+### Independent review — iteration 3
+Reviewer did not sculpt this model. Sources: cache Text read (Section 7), cache Photos viewed (pages 1-13 odd), render2 viewed; fixed largest discrepancies in `pipeline/manual/96000629.py`, reran with argument `3`, viewed render3.
+Verdict: **held** (held preserved).
+Fixes: Replaced single long hip + central hip with three stepped hip volumes: central wider/higher (ridge 8.55), N/S wings narrower/lower (ridge 7.45), per photos 1/9/11 and text three-volume plan.
+Remaining: HELD preserved: footprint 54.3m/central 36.1m vs nomination 38.4m total/19.7m central - merged/oversize, needs rematch or footprint split; do not publish as sited.
+Renders: render1, render2, render3.

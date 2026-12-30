@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002781.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002781.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002781
-  review: pipeline/manual-review/86002781-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -59,3 +58,27 @@ Footprint 19.6x14.6m/176m2 L-shape includes encircling porch + pantry; indep rev
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002781 Thayer House — manual review**
+
+Sources read/viewed: Text + Photo p1 looking north. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
+
+Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
+
+- Iter1 porch columns invisible -> iter2 bolder encircling columns+balustrade, hip roof, dormer, NE brick chimney, west pantry.
+
+Remaining gaps/inference: Stone core smaller than footprint (porch-inclusive polygon) flagged; round columns square.
+
+Script: pipeline/manual/86002781.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
+
+### Independent review (2026-12-24, not sculptor) — fixed
+
+Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
+
+Fixed largest discrepancies: Stone walls followed porch-inclusive polygon with columns outside it - stone core now inset ~1.6m, columns at polygon edge, openings on core walls, balustrade only slope sides, pantry pulled onto footprint. Bowtie openings fixed.
+
+Remaining gaps: HELD: SE footprint notch vs square-plan/encircling-porch text unresolved - no posts on notch edges, hip roof spans notch; primary-facade orientation (east e5 vs south photo dormer, looking north) inferred; round columns square.

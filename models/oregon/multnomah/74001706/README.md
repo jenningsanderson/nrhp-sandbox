@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001706.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001706.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001706
-  review: pipeline/manual-review/74001706-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,48 @@ Status **finished**. GERS `a4f0cd9e-0a35-4678-b3d2-0ce27a40d21a`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**74001706 — Bishop's House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 3st Victorian Gothic 24ft wide south front brick/stucco/cast iron dull yellow, pointed-arch windows pediment verticality, high ceilings; photo south-facing front
+
+Model: bespoke `pipeline/manual/74001706.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 208 m2, GERS `a4f0cd9e-0a35-4678-b3d2-0ce27a40d21a`).
+Eave 13.5 m, total 16.8 m.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+render1: camera showed long brick side, narrow Gothic south front edge-on; camera swung to south front. Renders:
+render1, render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/74001706.py`; packet `models/oregon/by-gers/a4f0cd9e-0a35-4678-b3d2-0ce27a40d21a/model.gltf` +
+`metadata.json` (339555 bytes, sha256 5a13b42d510b…).
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text and viewed nomination photos/substitute
+and render2 before fixing. Largest discrepancy / fix: narrow south front lacked large third-storey pedimented pointed-arch window and story bands; tall arched front, pediment gablet and bands added, dull-yellow/blue-green accents.
+
+Regenerated from bespoke `pipeline/manual/74001706.py`; render3:
+render3 (z-buffer preview). No
+procedural/generator output. Unseen elevations remain undocumented
+inference as noted above.

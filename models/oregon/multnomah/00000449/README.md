@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000449.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000449.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000449
-  review: pipeline/manual-review/00000449-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `bd89aae8-1665-4aad-b929-1fa0135ce572`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Villa St. Clara Apartments (00000449) — Portland**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 5st+daylight basement Italian Renaissance L-plan 96x70.8ft, rusticated base brick shaft buff-to-burnt-orange, deep pressed-metal cornice modillions dentils, corner 12th/Taylor, photos E/S
+- Model: 6 modelled floors, eave 19.5 m, total 20.6 m, flat roof, principal-facade azimuth 90°
+- Root: Overture footprint/GERS `bd89aae8-1665-4aad-b929-1fa0135ce572`, footprint area 602 m², queue height 23.1 m / floors 6, match score 79.3 (medium), NRHP point distance 2.0 m
+- Bespoke features: band(b,0,3.4,'stone',0.16); band(b,18.6,19.5,'trim',0.22); awning_front(b,FRONT,3.8,0.28,1.6)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/00000449.py`, render1, render2, `models/oregon/by-gers/bd89aae8-1665-4aad-b929-1fa0135ce572/model.gltf`, `models/oregon/by-gers/bd89aae8-1665-4aad-b929-1fa0135ce572/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: paired window rhythm + deep cornice band + entrance canopy enlarged per Sec7/E photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

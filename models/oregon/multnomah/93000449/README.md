@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000449.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000449.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000449
-  review: pipeline/manual-review/93000449-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `0f329142-50cd-4f42-ae2a-1e3a4d64cd9c`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93000449 — Marquam Manor, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Moderne 4st brick 5 bays pilasters varied parapet pinnacles arch entry Overture height contradicted
+Model: eave 12.4m total 13.6m roof flat, rooted in Overture footprint/GERS 0f329142-50cd-4f42-ae2a-1e3a4d64cd9c, features pilasters,pinnacles,archdoor.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/93000449.py; models/oregon/by-gers/0f329142-50cd-4f42-ae2a-1e3a4d64cd9c/model.gltf + metadata.json; renders render1, render2, render3

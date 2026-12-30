@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003757.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003757.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003757
-  review: pipeline/manual-review/82003757-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,22 @@ Status **finished**. GERS `6edfeedf-a547-4fd1-9fdb-47de1873956b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003757 — Travelers Home, Sheridan**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st Italian Villa/Queen Anne shiplap low hipped roof boxed eaves,central facade gable patterned shingle sunburst,3-bay S facade central porch+upper deck door,rear 1st lean-to,photo S/W
+Model: eave 6.6 m, total 9.2 m; GERS 6edfeedf-a547-4fd1-9fdb-47de1873956b; Overture footprint area 212 m2, queue height 3.3260915279388428, floors None, match score 79.9. Bespoke features in script: porch_front(b,FRONT,0.4,1.7,3.4,4);pediment_front(b,FRONT,EAVE,TOTAL,0.36,0.4)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/82003757.py; models/oregon/by-gers/6edfeedf-a547-4fd1-9fdb-47de1873956b/model.gltf; models/oregon/by-gers/6edfeedf-a547-4fd1-9fdb-47de1873956b/metadata.json; render1; render2; 82003757-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: detached floating pediment triangle removed; central porch widened with upper balcony deck per S photo. Script pipeline/manual/82003757.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

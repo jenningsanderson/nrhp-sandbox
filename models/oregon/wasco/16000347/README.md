@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000347.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000347.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000347
-  review: pipeline/manual-review/16000347-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,23 @@ Status **finished**. GERS `44351dea-d774-4814-8057-1624ed6f21a8`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**16000347 — Antelope School, Antelope**
+
+Verdict: publishable
+Source: SUBSTITUTE source labelled (NPS Photos/Text not digitized or embedded in Text); nomination text/description read where available
+Evidence: 1st+daylight basement Classical Revival concrete/stucco school,SW 3-bay front,full-height portico entry,pilasters,peaked parapet medallions,ashlar water table; Photos PDF not digitized, photos embedded in Text PDF viewed (substitute labelled)
+Model: eave 5.6 m, total 6.8 m; GERS 44351dea-d774-4814-8057-1624ed6f21a8; Overture footprint area 394 m2, queue height None, floors None, match score 60.0. Bespoke script pipeline/manual/16000347.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/16000347.py; models/oregon/by-gers/44351dea-d774-4814-8057-1624ed6f21a8/model.gltf; models/oregon/by-gers/44351dea-d774-4814-8057-1624ed6f21a8/metadata.json; render1; render2; 16000347-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and substitute/embedded photos viewed (Photos PDF not digitized, labelled substitute); render2 compared side-by-side.
+Largest discrepancy fix: substitute embedded photos: greenish stucco, tall window band, full-height portico and peaked parapet strengthened per Text-photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

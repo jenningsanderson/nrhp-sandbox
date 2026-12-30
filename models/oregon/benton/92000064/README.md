@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000064.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000064.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000064
-  review: pipeline/manual-review/92000064-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,42 @@ Status **finished**. GERS `40905229-df32-43c3-80bb-3e9f4f47f07e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92000064 — Bexell, John, House (Corvallis)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/92000064-Text.pdf`, `92000064-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination: Tudor Revival Norman Farmhouse single-story block very steep 16/12 gable roof N-S ridge, comb-sawn cedar shingles (paint changed light green to dark red), stucco+false half-timbering gable ends/dormers, complex wall dormers each slope, large central combed-brick chimney, shed wing east; photos steep front gable half-timbered, arched entry
+
+Model: bespoke `pipeline/manual/92000064.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 150 m2, GERS `40905229-df32-43c3-80bb-3e9f4f47f07e`).
+Eave 3.2 m, total 8.2 m, roof `gable_perp`, floors/opening rows 1,
+front azimuth ~0deg. Features written in script: halftimber, dormer2, chimney1, porch.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Catslide eave curve not modelled; dormer system simplified. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/92000064.py`; packet `models/oregon/by-gers/40905229-df32-43c3-80bb-3e9f4f47f07e/model.gltf` +
+`metadata.json` (84665 bytes, sha256 6681e396c99b…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/92000064-Text.pdf`), nomination photos viewed (`92000064-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: no front porch in Sec7/photo (arched entry in steep gable); porch removed, arched entry and large central combed-brick chimney added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

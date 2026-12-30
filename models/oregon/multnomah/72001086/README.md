@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001086.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001086.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001086
-  review: pipeline/manual-review/72001086-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,22 @@ Status **finished**. GERS `f416516a-9645-4ab7-9176-f05d8852b289`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**72001086 Calvary Presbyterian Church — REVIEW**
+
+Status: **publishable**
+Evidence: Cache Text+Photos read/viewed. 1882-83 High Victorian Gothic wood, white board-and-batten, steep dark roofs, SW louvered belfry+spire+pinnacles, buttresses, pointed windows, transept gable.
+Iteration: Render1 transept/main roofs too wide, black buttress caps; narrowed roofs, trim caps. Render2 vs W/SW photos: white church, dark spire dominant.
+Gaps: Spire height estimated from photo proportion (Overture 19.2 labelled disagreement); tracery simplified; removed porte-cochere omitted.
+Script: `pipeline/manual/72001086.py` · Renders: render1/render2
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **publishable**
+Evidence: cache Text read, Photos viewed, render2/script/REVIEW/metadata inspected; render3 viewed after fix.
+Largest discrepancy: Transept gables blank and belfry louvers rectangular/invisible on render faces; photos: tall pointed transept window, pointed louvered belfry openings, pinnacled spire SW.
+Fix (iteration 3): Added tall pointed-arch windows on both transept gable ends and pointed belfry louvers on all 4 tower faces. Render3 viewed: louvers visible under spire, pointed transept window present. Footprint ~75x112ft text OK; spire height estimate labelled stands.
+Renders: render1/render2/render3 · Metadata iterations=3, independentReview recorded.

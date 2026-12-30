@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004221.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004221.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004221
-  review: pipeline/manual-review/82004221-REVIEW.md
 quality:
   verdict: held
   held_reason: 'Footprint-fit 1.5/5 <2.5: matched polygon 960m2 merged vs 163m2 library; delineated lobe

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001084.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001084.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001084
-  review: pipeline/manual-review/98001084-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,25 @@ Status **finished**. GERS `30f02362-9f2f-4495-b651-2d3c8e083b8d`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98001084 Union League of America Hall — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/98001084.py`, footprint-rooted via `_batch2_builder.py`. No generic generator.
+
+View compared: North front + west chimney vs 1997 photos.
+
+### Iteration 1 -> 2
+Render1 already close; added narrow corner boards per text. Raised basement, paired-door front with landing/steps/railings, 4-window sides, blank south, 2 ridge + tall west chimneys.
+
+Renders: render1, render2 (painter-sort artifacts on some openings are render-only; glTF is double-sided).
+
+### Remaining gaps / flags
+Pedimented heads simplified; footprint width 1.7m over text.
+
+### Independent review 2026-12-24 — FIXED
+Independent review read Text cache, viewed 1997 photos + render2. Fixed render3: planar gable, paired north doors + sign board (was single door + invented gable window), east elevation two south doors + 3 windows (was 1 door), six steps, basement windows, narrower west chimney, panel openings. Remaining: pedimented heads simplified, footprint width 1.7m over text.
+Render: render3 viewed and iterated (azimuth/painter-sort checks; glTF double-sided).

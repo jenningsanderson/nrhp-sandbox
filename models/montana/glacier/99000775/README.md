@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000775.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000775.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000775
-  review: pipeline/manual-review/99000775-REVIEW.md
 quality:
   verdict: held
   held_reason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but
@@ -48,4 +47,36 @@ Status **held** — held: Batch 2 independent review: footprint clearly wrong vs
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/99000775-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000775 Kootenai Creek Snowshoe Cabin — manual review**
+
+- GERS: `26fb5a96-3571-409b-9c57-c39345aa7c9a`  City: St. Mary
+- Script: `pipeline/manual/99000775.py`  Model: `models/montana/by-gers/26fb5a96-3571-409b-9c57-c39345aa7c9a/model.gltf` (95229 bytes, 618 tris, eave 2.5m total 4.6m)
+- Sources viewed: nomination Text PDF (Section 7 / inventory description, pdftotext) + Photos PDF pages rendered pdftoppm and viewed. Photos front NW + side S + Sec7.
+- Renders: render1, render2 (z-buffer review render in script; builder painter render had diagonal artifacts)
+
+### Evidence
+- Text: spruce log saddle-notch, gable roof extends over full-width front porch, flagstone, stone piers, plank door, two 6-light windows, dark brown, stove chimney
+- Photos front/side: log posts+beam porch, door left, wood box right, protruding log ends
+
+### Iteration (render vs photo)
+Render1: roof overhang excessive, front only. Fixed: reduced overhang/ridge, azimuth showing log courses+side window+porch posts/beam+wood box. MAJOR footprint mismatch flagged.
+Render2 viewed and compared with nomination photo(s) above; largest discrepancies fixed. Remaining differences are simplification, not massing.
+
+### Footprint / mismatch
+MAJOR: footprint 364m2 22.3x17.6m vs small cabin; model 6x4.2m at centroid - footprint likely wrong/other feature, needs re-match review
+
+### Gaps / inference (labeled)
+- MAJOR footprint mismatch - see below
+- Cabin dims estimated from photos/text 'small', no dims in nomination
+- Window positions: one per long side inferred from two windows total
+
+### Independent review 2026-12-24 — HELD
+- Sources re-read/re-viewed: nomination text cache `conflation/batch2/cache/99000775.pdf` + NPS Photos PDF (fetched, pages rendered and viewed) + render2 + script/metadata.
+- Model fixed: gable roof now extends over full-width front porch (was exposed gable + floating beam), protruding ridge/purlin ends, larger wood box, side windows toward front, readable plank door. VERDICT HELD: matched footprint 364m2 / 22.3x17.6m cannot be this small cabin (name sim 0.25); model is 6x4.2m at that polygon's centroid, so map placement is untrusted until re-match review. Do not publish as located model.
+- Render3: render3 viewed against photo(s); metadata iterations=3, renders list updated.

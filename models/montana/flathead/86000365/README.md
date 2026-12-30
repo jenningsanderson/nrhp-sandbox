@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000365.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000365.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000365
-  review: pipeline/manual-review/86000365-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -54,4 +53,29 @@ Status **finished**. GERS `336e7434-0c2c-4959-a067-cb957e01c9c2`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/86000365-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000365 Skyland Camp--Bowman Lake Ranger Station — REVIEW (Tier C tranche1 Flathead+Glacier 2026-12-28)**
+
+Match: matched GERS 336e7434-0c2c-4959-a067-cb957e01c9c2 assumptive=True tier N distanceM 42.61
+Evidence: Queue lon -108.20 UTM zone mislabel as 86003692; corrected -114.202,48.831 (zone-11 UTM 705420/5412220 = -114.201,48.829); 336e7434 (42.6m, 201.6m2) named Bowman Ranger Station, 5738 Bowman Lake Road at edge, accepted; shed/utility candidates rejected by name/size
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000365.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000365.pdf (cache conflation/tierc-t1/cache/86000365-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: doors/porch/dormer/sunroom/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.5, 'features': 3.5, 'materials': 4, 'footprintFit': 3.5} mean 3.6. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Porch truss simplified
+- Colours from B/W photos
+
+Result: finished models/montana/flathead/models-by-gers/336e7434-0c2c-4959-a067-cb957e01c9c2.gltf bytes=58130 sha256=abfabb87bf449ee4d9cd5994ce6b43aaf85f3ee089068c3ec12819bf764997f1

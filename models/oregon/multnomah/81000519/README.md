@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000519.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000519.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000519
-  review: pipeline/manual-review/81000519-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `cfa970b0-8249-40cb-96b1-5b19cfcf6755`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000519 — Smith, Mary J. G., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Colonial Revival 35x68ft north front, bellcast hip, central 2st bow window, full veranda bowed Ionic portico, Palladian dormer; photo north
+Model: eave 7.2 m, total 10.0 m, floors 2, roof hip, front azimuth 0, GERS cfa970b0-8249-40cb-96b1-5b19cfcf6755, footprint area 243 m2, queue height 4.919699668884277, queue floors 2, score 78.7. Bespoke features: porch_front(b,FRONT,0.95,2.1,3.5,6); bay_front(b,FRONT,2,EAVE,0.5,3.2); dormers_front(b,FRONT,1,EAVE,TOTAL); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; porch_front(b,FRONT,0.95 -> porch_front(b,FRONT,1.5. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/81000519.py; models/oregon/by-gers/cfa970b0-8249-40cb-96b1-5b19cfcf6755/model.gltf + metadata.json; render1, render2, 81000519-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: bowed veranda deepened + 2st bow window enlarged per north photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

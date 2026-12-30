@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001533.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001533.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001533
-  review: pipeline/manual-review/87001533-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,39 @@ Footprint 30.5x24.1m rotated; west 24.1m/6 bays + north 30.5m/8 bays matches tex
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001533 Corvallis Hotel — manual review (Oregon tranche1 sculpt 3/5)**
+
+Verdict: **publishable**
+GERS: a78c2058-2ddf-4cb7-8472-e8b2a7df9252 · Corvallis, Benton County · 201--211 S.W. Second St.
+Sources: nomination Text+Photos PDFs fetched cache-first sequentially (2s pauses, no 429) into
+`conflation/oregon/cache/87001533-Text.pdf` / `87001533-Photos.pdf`; pdftotext description read;
+photo pages pdftoppm-rendered and viewed.
+URLs: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001533.pdf · https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001533.pdf · https://npgallery.nps.gov/AssetDetail/NRIS/87001533
+Script: `pipeline/manual/87001533.py` (bespoke, _oregon_builder footprint-rooted, 90001204 pattern).
+Packet: `models/oregon/by-gers/a78c2058-2ddf-4cb7-8472-e8b2a7df9252/metadata.json` + `model.gltf` only. Manifest not edited (coordinator).
+
+Evidence:
+- Text: red rug brick, flat roof, cast-stone modillion cornice/frieze, belt cornice, rusticated street piers, shopfronts+mezzanine casements, 6 bays west/8 north upper, basketweave panels
+- Photos viewed: NW corner 4-level brick block, stone ground floor shopfronts, regular upper windows, strong cornice
+
+Footprint fit: Footprint 30.5x24.1m rotated; west 24.1m/6 bays + north 30.5m/8 bays matches text; fit good.
+Match: confidence high, distance 0.0m, area 758m2, evidence ['NRHP point inside footprint', 'exact Overture address inside/on footprint', 'name similarity 1.00'].
+
+Iterations (2):
+Render1 north side only. Render2 AZ162 NW corner: west 6-bay front + north 8-bay side vs photo 2.
+Renders: render1, render2 in this directory.
+Note: shared render() is painter's-algorithm preview; diagonal roof/wall triangles can
+cover openings in PNG that are correctly placed in glTF.
+
+Remaining gaps:
+- Modillions/rinceau simplified to bands; awnings/signs not modelled; height from 4 floors
+
+### Independent review (render3)
+Reviewer did not sculpt this model. Cache-first: read cached nomination text/description and viewed cached photo sheets + render2 (no new fetch).
+Largest discrepancy: bare shopfronts vs awninged street level in NW photo 2. Fix: accent awning slabs over all 6 west + 8 north shopfronts, enlarged corner marquee with trim cap. Render3 viewed (both street faces now read). Verdict unchanged: publishable.
+Iterations: 3. Renders: render1, render2, render3. Metadata iterations=3.

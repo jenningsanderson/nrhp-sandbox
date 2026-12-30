@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001547.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001547.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001547
-  review: pipeline/manual-review/02001547-REVIEW.md
 quality:
   verdict: legacy-review-held
   package_verdict: UNJUDGED
@@ -54,3 +53,17 @@ Status **held** — held: Footprint 8.6x16.7m rectangle vs circular conical tipi
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/02001547.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02001547 manual model review**
+
+Verdict: HELD. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/02001547.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+Conical cedar-shingle tipi, dormers, NW+upper doors, peak stack vs photos. Render1 shingle bands had capped discs; fixed uncapped bands render2. Footprint 8.6x16.7m rectangle vs circular cone, text dims contradictory (20ft dia vs 70ft poles), likely merged w/ west garage. Held pending rematch.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): HELD (unchanged). Cone lowered 13->11.8m to photo height/base ratio, finer/thinner shingle bands, dormers shrunk/lowered/flush, upper door + NW door shrunk, peak poles/stack reduced. Remaining gaps: rectangular merged footprint vs circular cone, contradictory text dims, garage not modeled. Iterations: 3.

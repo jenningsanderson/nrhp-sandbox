@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000046.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000046.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000046
-  review: pipeline/manual-review/91000046-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; nomination
@@ -61,3 +60,23 @@ HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; no
 ## Judge / review summary
 
 Review verdicts: Verdict: held — HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; nomination L-plan is ~93x92ft, single volume misrepresents complex | Verdict: held confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000046 — Gold Hill High School, Gold Hill**
+
+Verdict: held — HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; nomination L-plan is ~93x92ft, single volume misrepresents complex
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 3st Beaux Arts brick+stucco on high concrete basement L-plan 93x92ft,boxed Colonial front portico,tall classroom windows,photo S front
+Model: eave 11.5 m, total 12.5 m; GERS 399ba829-970f-47b2-8bda-4a62e2c1de4d; Overture footprint area 3241 m2, queue height 5.665475368499756, floors None, match score 55.0. Bespoke features in script: columns_front(b,FRONT,4,7.5,2.2,0.34);pediment_front(b,FRONT,11.5,13.4,0.36,1.8);band(b,0,2.6,'stone',0.1)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/91000046.py; models/oregon/by-gers/399ba829-970f-47b2-8bda-4a62e2c1de4d/model.gltf; models/oregon/by-gers/399ba829-970f-47b2-8bda-4a62e2c1de4d/metadata.json; render1; render2; 91000046-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: held confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: held confirmed (footprint merges gym/bus barn); high white basement band and wider boxed portico pediment per S photo. Script pipeline/manual/91000046.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.
+Held reason retained: HELD footprint 3223m2/94x69m merges school with gymnasium/bus barn additions; nomination L-plan is ~93x92ft, single volume misrepresents complex

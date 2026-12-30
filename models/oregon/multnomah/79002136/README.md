@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002136.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002136.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002136
-  review: pipeline/manual-review/79002136-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -61,3 +60,22 @@ HELD footprint 3685m2/79x78m exceeds 160ft-square (2378m2) courthouse and fills 
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable, held=false preserved. Footprint 60.8m square = text 200ft square, exact address/name evidence; Photos pp.1/3 (S+E, E+N) checked. Duplicate-GERS flag: queue also claims this GERS for 79002142 U.S. Courthouse (score 55, point-only) vs this ref score 126.7 exact-address - trap is… independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002136 Multnomah County Courthouse (Portland) — MANUAL REVIEW**
+
+Publishable (held=false). GERS 64ecdd7f-fb33-4882-afe2-18559454939e, 3,709 m² ≈ text 200 ft square, heightM 22.91 total.
+Evidence: nomination Text read: 8-story Neoclassical Revival, granite 2-story pedestal (9 bays), limestone columns/pilasters/entablature, terra cotta, E/W 4-story colonnade 6 Ionic columns / 7 triple-window bays, N/S 3 wide + 2 narrow pilaster bays with 2-story windows, recessed plaster 7th–8th floors, slight-hip ribbed metal roof, 64×100 ft courtyard + 1951 3-story annex. Photos viewed (pp.1,3 + captions): S+E, E+N exteriors, tall pedestal windows, colonnade, entablature, recessed attic.
+Iterations: render1 attic windows floated on outer footprint edges, attic box top fan showed as tan slopes, columns thin; render2 attic windows on inset box faces, walls-only attic + gray hip roof, thicker columns — matches photo massing.
+Gaps: central courtyard/1951 annex interior to solid Overture footprint, not modelled (hidden under attic mass, labelled); carved ornament omitted; photo AC units omitted.
+NOTE: pre-existing packet metadata nrhp field says 79002142 U.S. Courthouse 620 SW Main (preserved by finish()); queue/bestModel/model slug are 79002136 Multnomah County Courthouse — parent to reconcile packet nrhp field.
+
+### INDEPENDENT REVIEW (render3)
+Reviewer did not sculpt. Cache Text re-read; Photos viewed where digitized, labelled SHPO substitute re-read where cache .bad (photos NOT viewed there). Render2/script/REVIEW/metadata checked.
+Largest fix: Attic box 52m->55m (recess 4.4m->2.9m = 9.5ft, text 8-10ft), hip flattened (eave 22.55, ridge 22.91, ridge_frac 0.85; text 'very slightly hipped', was pyramid), attic windows enlarged.
+Verdict: Publishable, held=false preserved. Footprint 60.8m square = text 200ft square, exact address/name evidence; Photos pp.1/3 (S+E, E+N) checked. Duplicate-GERS flag: queue also claims this GERS for 79002142 U.S. Courthouse (score 55, point-only) vs this ref score 126.7 exact-address - trap is on 79002142, not this model. Stale packet nrhp block (79002142) corrected to 79002136.
+Remaining gaps: Courtyard/1951 annex interior to solid footprint, ornament omitted (labelled).
+Iterations: 3. Renders: render1, render2, render3.

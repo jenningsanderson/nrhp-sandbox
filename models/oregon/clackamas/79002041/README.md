@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002041.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002041.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002041
-  review: pipeline/manual-review/79002041-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `ad81339c-34e1-45a8-98f7-c5174ff41f29`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002041 — Anthony, Herman, Farm, Canby**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st T-plan Queen Anne farmhouse, east entrance wrap veranda Tuscan columns, north polygonal bay, hip stem truncated corners, ell porch; farm outbuildings not modelled; photos house/outbuilding
+Model: eave 6.4 m, total 9.0 m, floors 2, roof hip, front azimuth 90, GERS ad81339c-34e1-45a8-98f7-c5174ff41f29, footprint area 108 m2, queue height 6.2, queue floors None, score 78.0. Bespoke features: porch_front(b,FRONT,0.88,2.1,3.3,6); bay_front(b,FRONT,1,EAVE,0.25,2.7); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/79002041.py; models/oregon/by-gers/ad81339c-34e1-45a8-98f7-c5174ff41f29/model.gltf + metadata.json; render1, render2, 79002041-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: wrap veranda deepened + polygonal bay enlarged per photos/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

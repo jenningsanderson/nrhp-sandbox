@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000659.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000659.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000659
-  review: pipeline/manual-review/02000659-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `7cc2e617-539a-45e0-b1d2-00799ea9ef3b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02000659 — Medford Grocery Company Warehouse, Medford**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos brick warehouse basement arch windows common bond sash recessed entry concrete additions
+Model: eave 8.0m total 9.0m roof flat, rooted in Overture footprint/GERS 7cc2e617-539a-45e0-b1d2-00799ea9ef3b, features archbase,entry.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/02000659.py; models/oregon/by-gers/7cc2e617-539a-45e0-b1d2-00799ea9ef3b/model.gltf + metadata.json; renders render1, render2, render3

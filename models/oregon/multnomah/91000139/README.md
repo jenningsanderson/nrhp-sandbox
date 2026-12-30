@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000139.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000139.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000139
-  review: pipeline/manual-review/91000139-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `341ffba5-fbb3-40be-88da-7f3e0b41aa4e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000139 — Sheffield, John and Sarah, House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st Paradise Springs farmhouse two gables larger 16x31ft N-S + smaller 12x16ft E-W set back north, 1st rear additions c1900 lean-to porch, heavy timber balloon frame cedar shingle roof, plain tall sash, north elevation to Washington St, east gable end; photos north, north/east, west, east, south
+Model: eave 6.2 m, total 8.8 m, floors 2, roof gable-front, front azimuth 0, GERS 341ffba5-fbb3-40be-88da-7f3e0b41aa4e, footprint area 162 m2, queue height 7.1, queue floors 1, score 77.5. Bespoke features: pediment_front(b,FRONT,EAVE,TOTAL-0.2,width_frac=0.55,depth=0.7); porch_front(b,FRONT,0.45,1.8,2.9,3)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: entry porch cue too small; widened porch, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/91000139.py; models/oregon/by-gers/341ffba5-fbb3-40be-88da-7f3e0b41aa4e/model.gltf + metadata.json; render1, render2, 91000139-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/91000139-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/91000139-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: lean-to entry porch was too shallow against the north gable elevation; deepened it, two-gable massing retained.
+
+Regenerated from bespoke `pipeline/manual/91000139.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

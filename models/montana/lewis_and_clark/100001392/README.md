@@ -37,7 +37,7 @@ Agent: daca2d77-0bf2-45e0-8194-379bd69eef83 (subagent session).
   `python3 sculpt.py --stage 1|2|3 --out <path>` (1=massing/roof,
   2=+openings/features/materials, 3=+sculptor refinement; default stage 3
   to `candidate.gltf`).
-- `iteration-1.png` / `iteration-2.png` / `iteration-3.png` — renders via
+- iteration 1 / iteration 2 / iteration 3 — renders via
   `pipeline/render_gltf_png.py` (small isometric; wall texture not shaded).
 - `candidate.gltf` — stage 3, 689 triangles, 107104 bytes.
 
@@ -93,7 +93,7 @@ and viewed (contact sheets) where digitized. Photos PDF endpoint returned 1,965-
 
 ## Round 5 improvement (sculptor, not judge — 2026-12-29)
 
-Added the contributing 1965 garage documented 70 ft south of the operations building at its documented 35x85 ft size (east-west alignment labelled inference; text gives offset+dims, no surveyed tie), with flat roof, fascia and segmented garage doors N+S; deep-eave overhang slabs + exposed rafter tails on the operations building. Noncontributing storage building still omitted (no dims/offset in evidence) rather than fabricated, so district completeness is improved but not claimed complete. `candidate.gltf` is now stage 5; `iteration-5.png` rendered. Models-by-gers/index.yaml untouched.
+Added the contributing 1965 garage documented 70 ft south of the operations building at its documented 35x85 ft size (east-west alignment labelled inference; text gives offset+dims, no surveyed tie), with flat roof, fascia and segmented garage doors N+S; deep-eave overhang slabs + exposed rafter tails on the operations building. Noncontributing storage building still omitted (no dims/offset in evidence) rather than fabricated, so district completeness is improved but not claimed complete. `candidate.gltf` is now stage 5; iteration 5 rendered. Models-by-gers/index.yaml untouched.
 
 ## Round 6 improvement (sculptor, not judge — 2026-12-29)
 
@@ -107,7 +107,7 @@ five south-slope bubble skylights and four north overhead doors (round-5
 south doors covered; facade is north). Bank of eight enlarged/framed with
 brick sills; V screen wall taller with battens; pentagon canopy enlarged
 with thicker rim and posts; emblem/entry enlarged; hangar doors segmented
-with tracks. `candidate.gltf` is now stage 6; `iteration-6.png` rendered.
+with tracks. `candidate.gltf` is now stage 6; iteration 6 rendered.
 Models-by-gers/index.yaml untouched.
 
 ## Round 7 improvement (sculptor, not judge — 2026-12-29)
@@ -130,12 +130,12 @@ are modelled at documented size/offset with east-west alignment still
 labelled inference, and the local anchor registry has no other
 candidate near the district — alignment remains unverified, not
 falsified. `candidate.gltf` is now stage 7 (3,802 tris, 557,297 bytes);
-`iteration-7.png` rendered. Models-by-gers/index.yaml/JUDGE.md
+iteration 7 rendered. Models-by-gers/index.yaml/JUDGE.md
 untouched; not self-judged.
 
 ## Round 8 (fix loop, stage 8 — sculptor, not judge)
 
-Judge round-7 largest discrepancy (flat roofs read as faceted pitched grey slabs, garage/storage especially; pentagon canopy/V-screen/bank-of-eight small/fragmentary; long north operations wall largely blank red) addressed: operations flat decks re-clad as a pale panel grid with accent joints and parapet caps; north wall fenestrated with solid glass panels, segmented hangar doors, brick pilasters and a string course; bank of eight rebuilt as solid dark glass panels with trim mullions under a bolder deep eave; V screen wall and pentagon canopy enlarged solid (concrete screen, flat pale canopy deck, thicker posts); garage gable panelled with ridge/eave trim, bolder skylights and segmented north doors; storage walls in metal-clad trim panels with panelled gable and ridge. Garage/storage offsets remain documented size/offset with east-west alignment labelled inference. `iteration-8.png` two-panel standard+opposite/principal. `candidate.gltf` = stage 8 (5,792 tris, 843,839 bytes). No self-judge; JUDGE.md, index.yaml and models-by-gers untouched.
+Judge round-7 largest discrepancy (flat roofs read as faceted pitched grey slabs, garage/storage especially; pentagon canopy/V-screen/bank-of-eight small/fragmentary; long north operations wall largely blank red) addressed: operations flat decks re-clad as a pale panel grid with accent joints and parapet caps; north wall fenestrated with solid glass panels, segmented hangar doors, brick pilasters and a string course; bank of eight rebuilt as solid dark glass panels with trim mullions under a bolder deep eave; V screen wall and pentagon canopy enlarged solid (concrete screen, flat pale canopy deck, thicker posts); garage gable panelled with ridge/eave trim, bolder skylights and segmented north doors; storage walls in metal-clad trim panels with panelled gable and ridge. Garage/storage offsets remain documented size/offset with east-west alignment labelled inference. iteration 8 two-panel standard+opposite/principal. `candidate.gltf` = stage 8 (5,792 tris, 843,839 bytes). No self-judge; JUDGE.md, index.yaml and models-by-gers untouched.
 
 ## Judge reviews
 
@@ -143,21 +143,21 @@ Judge round-7 largest discrepancy (flat roofs read as faceted pitched grey slabs
 
 - Sculptor agent: `daca2d77-0bf2-45e0-8194-379bd69eef83` (did not judge)
 - Judge agent: `e434ac8d-275a-42c6-b403-dc3c6b850020 (independent blind judge; did not sculpt)`
-- Method: independent blind critical judge. Initial scores from index evidence/materials + `iteration-3.png` + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
+- Method: independent blind critical judge. Initial scores from index evidence/materials + iteration 3 + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Evidence/bounds: District of 2 contributing + 1 noncontributing buildings; model is operations building only: 1-story Modernist deep-red brick, flat roof deep eaves, V screen wall, pentagon canopy on 3 posts, bank of 8 windows, hangar wings/doors. Footprint 54.5x19.8 m; candidate 58.7x20.4x7.5 m (canopy/screen west).
 - Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001392.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001392.pdf
 - Scores (massing / openings / features / materials / footprintFit, /5):
   - Initial (iteration-3): 3.0 / 3.0 / 2.5 / 2.0 / 3.0 (mean 2.70)
   - Final (iteration-4-judge): 3.0 / 3.5 / 3.0 / 4.0 / 3.0 (mean 3.30)
 - Largest discrepancy: Deep-red brick rendered beige (wall material had texture but no baseColorFactor, preview default beige); hangar doors in trim were invisible; screen wall/canopy barely read at west edge.
-- Fix applied: Stage 4: wall baseColorFactor (deep red) + light brick pattern; accent hangar-door panels south, accent eave fascia bands, accent V screen-wall panels, trim pentagon canopy rim. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered `iteration-4-judge.png`. `models-by-gers/` and county `index.yaml` not overwritten.
+- Fix applied: Stage 4: wall baseColorFactor (deep red) + light brick pattern; accent hangar-door panels south, accent eave fascia bands, accent V screen-wall panels, trim pentagon canopy rim. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered iteration 4 (judge). `models-by-gers/` and county `index.yaml` not overwritten.
 - Common material note: iteration-3 wall material carried a coloured pattern texture but no `baseColorFactor`, so the preview renderer defaulted every wall to beige. Stage 4 sets `baseColorFactor` to the wall colour with a light pattern texture, so colour reads in preview and multiplies correctly in texture viewers.
 - Verdict: **held — mean 3.30 < 3.5 and district incomplete: contributing garage (70 ft south) and storage building omitted, operations building only**
 
 ## REJUDGE — round 5 (independent re-judge, 2026-12-29)
 
 - Re-judge agent: `21ecf336-9912-4ed8-8361-ca76e05d41be` (did not sculpt/fix this building)
-- Viewed: `iteration-5.png` + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
+- Viewed: iteration 5 + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
 - Scores (massing / openings / features / materials / footprintFit, /5): 3.5 / 3.0 / 3.0 / 4.0 / 3.0 (mean 3.30)
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Note: Garage now present 70ft south and deep-red flat-roof ops massing reads, but canopy/V-screen/bank-of-8 barely legible, garage alignment inferred, noncontributing storage still omitted — district incomplete.
@@ -165,7 +165,7 @@ Judge round-7 largest discrepancy (flat roofs read as faceted pitched grey slabs
 
 ## Round 6 independent blind re-judge (2026-12-29)
 
-- Judge: independent subagent, blind to prior JUDGE.md entries for this ID (not read); scored from iteration-6.png, an opposite-azimuth judge render of candidate.gltf, README evidence/gaps, and candidate bounds/materials. No sculpt.py, candidate, or index.yaml edit by judge.
+- Judge: independent subagent, blind to prior JUDGE.md entries for this ID (not read); scored from iteration 6, an opposite-azimuth judge render of candidate.gltf, README evidence/gaps, and candidate bounds/materials. No sculpt.py, candidate, or index.yaml edit by judge.
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 3.5, footprintFit 3.0, mean 3.3
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: HELD
@@ -174,7 +174,7 @@ Judge round-7 largest discrepancy (flat roofs read as faceted pitched grey slabs
 
 ## Round 7 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from `iteration-7.png`, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
+- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from iteration 7, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
 - Scores: massingRoof 3.0, openingsBays 3.0, features 3.0, materials 3.5, footprintFit 3.0, mean 3.10
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **HELD**
@@ -183,7 +183,7 @@ Judge round-7 largest discrepancy (flat roofs read as faceted pitched grey slabs
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `61608ea549cc26858ecf9a33b6468b765b1b1aedc000861407766afdc5bda1ac`
 - Scores: massingRoof 3.0, openingsBays 3.0, features 3.0, materials 3.5, footprintFit 2.5, mean 3.00
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5

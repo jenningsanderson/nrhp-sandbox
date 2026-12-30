@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002321.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002321.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002321
-  review: pipeline/manual-review/87002321-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -55,4 +54,30 @@ Status **finished**. GERS `eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/87002321-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87002321 Johnson House — REVIEW (Tier C tranche 2 Gallatin 2026-12-28)**
+
+Match: matched GERS eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca assumptive=False tier C distanceM 221.0
+Evidence: Queue point 18.1km W of nomination UTM 12/497420/5058750 (Churchill/Anderson Rd candidates rejected, wrong site); Corrected +1km envelope at nomination UTM: eb99ee1f CONTAINS exact 506 North Bozeman Avenue address point, 135.9m2; square footprint = L-plan+porch+rear addition merged. Identity not assumptive
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002321.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002321.pdf (cache conflation/tierc-t2/cache/87002321-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: dormer/porch/vestibule/cupola/viewpoint)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.5, 'features': 3.5, 'materials': 4, 'footprintFit': 3} mean 3.5. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- L-plan ell filled in Overture square footprint; porch/trigable read approximated
+- Greenhouse addition S (1987, under construction) not modeled
+- Colours: blue roof from text, brick from photo/text
+
+Result: finished models/montana/gallatin/models-by-gers/eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca.gltf bytes=65395 sha256=6980fd3a45b607f07d323a5eda0ab41b82dc4dacf98a1d6cb98ee0ef9c9a1566

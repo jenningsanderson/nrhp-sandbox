@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000921.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000921.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000921
-  review: pipeline/manual-review/01000921-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -51,4 +50,29 @@ Status **finished**. GERS `3c17fb29-52c3-484c-b25c-cca07736ceea`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/01000921-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**01000921 Torgrimson Place — REVIEW (Tier C tranche4 S/Central 2026-12-28)**
+
+Match: matched GERS 3c17fb29-52c3-484c-b25c-cca07736ceea assumptive=True tier C distanceM 89.51
+Evidence: 3c17fb29 contains 467 West Rosebud Road 90m accepted assumptive log house; fb3284ec/c0ce3df8 N/E agricultural buildings rejected
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000921.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000921.pdf (cache conflation/tierc-t4/cache/01000921-*.pdf, text read, photos viewed; Mausoleum/Wold text-only)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments where applied: ridge/pavilion/tower/doors/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 4, 'openingsBays': 3.5, 'features': 3.5, 'materials': 4, 'footprintFit': 3.5} mean 3.7. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Complex ag buildings not modeled
+- Log courses suggested
+
+Result: finished models/montana/stillwater/models-by-gers/3c17fb29-52c3-484c-b25c-cca07736ceea.gltf bytes=41926 sha256=9c0403c3648331e3f590431403ead96bdf90f4a3fe9070e6f3842e777d39730c

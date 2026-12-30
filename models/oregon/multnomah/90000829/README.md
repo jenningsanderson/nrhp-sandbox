@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000829.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000829.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000829
-  review: pipeline/manual-review/90000829-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `34d3113f-cc00-40c8-a431-d2887cf8b4bd`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000829 — Nichols, Dr. Herbert S., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Colonial Revival L-plan weatherboard, north facade central Tuscan portico, Palladian window, 3 dormers centre arched, boxed eaves returns, shutters; photo north
+Model: eave 7.0 m, total 10.0 m, floors 2, roof gable, front azimuth 0, GERS 34d3113f-cc00-40c8-a431-d2887cf8b4bd, footprint area 275 m2, queue height 6.5, queue floors 2, score 78.7. Bespoke features: columns_front(b,FRONT,4,3.6,1.8,0.42); pediment_front(b,FRONT,3.9,5.0,0.46,1.9); dormers_front(b,FRONT,3,EAVE,TOTAL); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/90000829.py; models/oregon/by-gers/34d3113f-cc00-40c8-a431-d2887cf8b4bd/model.gltf + metadata.json; render1, render2, 90000829-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: central Tuscan portico enlarged (columns/pediment) per Sec7 north facade. Regenerated bespoke script (no procedural generator), render3 saved: render3.

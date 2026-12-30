@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000769.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000769.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000769
-  review: pipeline/manual-review/11000769-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,42 @@ Status **finished**. GERS `0b640e0d-eec8-49ee-8cd5-56892104f963`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**11000769 — Andrus, Jerry, House (Albany)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Photos embedded in Text PDF (Photos PDF is stub).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1893 Late-Victorian Stick/Eastlake stucco-over-brick 1.5st, steep multiple gable+hip roof, veranda turned posts, keyhole/Moorish windows N+E facades, 1/1 sash, spool/spindle Eastlake ornament; photo N front keyhole window + sunburst gable
+
+Model: bespoke `pipeline/manual/11000769.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 242 m2, GERS `0b640e0d-eec8-49ee-8cd5-56892104f963`).
+Eave 4.6 m, total 8.4 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+ridge chimney absent in render1 vs photo roofline; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/11000769.py`; packet `models/oregon/by-gers/0b640e0d-eec8-49ee-8cd5-56892104f963/model.gltf` +
+`metadata.json` (123375 bytes, sha256 685c43714011…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/11000769-Text.pdf), embedded exterior photos in Text PDF viewed (Photos PDF is stub), render2 compared, render3 saved.
+Largest discrepancy fix: north porch narrowed/offset to documented 6x11ft NE cross-gable porch (render2 full-width slab), keyhole arch reduced to Sec7 46in scale, front gable widened. Regenerated bespoke script (no procedural generator), render3 saved: render3.

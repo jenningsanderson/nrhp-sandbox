@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001507.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001507.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001507
-  review: pipeline/manual-review/82001507-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `218bc21e-b412-46e5-8396-6e1f21a363c9`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82001507 — Pickel, Dr. E. B., Rental House, Medford**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st L-plan wood Pickel rental, north principal steep gable, wrap hip porch north/west, rear ell, brick cold-store west; photo north
+Model: eave 6.4 m, total 9.4 m, floors 2, roof gable, front azimuth 0, GERS 218bc21e-b412-46e5-8396-6e1f21a363c9, footprint area 152 m2, queue height 5.216259479522705, queue floors None, score 78.1. Bespoke features: porch_front(b,FRONT,0.88,2.0,3.2,5); dormers_front(b,FRONT,1,EAVE,TOTAL); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; axis=EDGE_DIR) -> axis=NORM). Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/82001507.py; models/oregon/by-gers/218bc21e-b412-46e5-8396-6e1f21a363c9/model.gltf + metadata.json; render1, render2, 82001507-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: wrap hip porch deepened + north gable pediment per photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

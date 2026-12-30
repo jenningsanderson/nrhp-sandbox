@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000085.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000085.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000085
-  review: pipeline/manual-review/12000085-REVIEW.md
 quality:
   verdict: held
   held_reason: 'Merged/oversize footprint: 75.7m-wide block row vs 60ft (18.3m) theatre; needs footprint
@@ -59,3 +58,25 @@ footprint 75.7x34.9m vs text 60x110ft (18.3x33.5m)
 ## Judge / review summary
 
 Review verdicts: Verdict: **HELD** — held preserved, needs footprint split. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**12000085 O.K. Theatre (Enterprise) — REVIEW**
+
+Status: **HELD** — merged/oversize footprint
+
+Evidence: Nomination Text read (Sec.7). Photos PDF is `.bad`/not digitized — NOT photo-PDF reviewed; photos/figures embedded in Text PDF pp.36-45 were rendered and viewed (stepped-parapet front, marquee, blank rear fly wall), plus Wikipedia/Oregon Historic Site Record as labelled substitute corroboration. 1918 board-form concrete, 60x110ft, 4 bays, 1-story west bay, stepped parapet + name plate, dentils/pilasters, tripartite projection windows, gable roof + wood louvered cupola, 3-story blank fly wall, brick chimney.
+
+Iteration: Render1 gable roof too wide/high, swamping parapet; narrowed/lowered roof, shrank cupola. Render2 viewed: parapet/storefront front and fly tower read correctly.
+
+Gaps/held: **HELD** — Overture footprint 75.7x34.9m (2668m2) is a merged block row vs building 18.3x33.5m. Theatre sub-volume centred on NRHP point (-7.6,+3.5); neighbours not modelled. Needs footprint split before publishing. Overture heightM 4.9 rejected (merged average).
+
+Script: `pipeline/manual/12000085.py` · Renders: render1, render2
+
+Independent review (iteration 3): Reviewer did not sculpt; cache Text re-read, Photos viewed (labelled substitute, see below), render2/script/metadata checked. Fix: Stepped parapet raised (centre 9.9->10.6m, sides 8.5->9.0), name plate enlarged, pilaster finials added, gable ridge lowered 9.5->9.2 behind parapet, fly tower raised 10.4->12.2m (3-story rear wall); render3 viewed. HELD preserved: merged 75.7m footprint. Photo correction: Photos PDF .bad; independent review viewed c.1919 historic photo Fig.6c embedded in Text PDF + photo list — modern front/rear prints are not embedded pp.36-45 as earlier note implied; labelled substitute only.
+
+Verdict: **HELD** — held preserved, needs footprint split.
+
+Renders: render3 (added)

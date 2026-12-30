@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003735.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003735.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003735
-  review: pipeline/manual-review/79003735-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,33 @@ Status **finished**. GERS `70a80fe8-a538-48bf-846b-633ef57e15a0`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79003735 — Schaefers Building, Eugene**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text `conflation/oregon/cache/79003735-Text.pdf` + Photos `conflation/oregon/cache/79003735-Photos.pdf`. Section 7 read; exterior photos viewed.
+
+Evidence: Sec7+photos: 2st commercial c80x160ft bevel NW corner, pale yellow-orange pressed brick piers 11 north/5 west bays, chevrons cast-concrete arched bands tripartite windows, broken zigzag parapet, stepped-arch storefronts
+
+Model: bespoke script `pipeline/manual/79003735.py`, rooted in Overture footprint 1111 m2, GERS `70a80fe8-a538-48bf-846b-633ef57e15a0`, front outward azimuth 360 deg, eave 8.6 m, total 9.8 m, 2 opening row(s). No generic/procedural generator, no photo textures.
+Footprint consistent with nomination dimensions/plan.
+
+Iterations: render1 render1 compared with nomination photos/text; largest discrepancy fixed in script (see '# render2 fix' line) and re-rendered as render2 render2.
+
+Gaps: unseen/secondary elevations inferred plain from footprint; fine ornament represented by bands/blocks; colours from nomination materials/photos (B&W where applicable labelled inference in metadata gaps).
+
+Files: packet `models/oregon/by-gers/70a80fe8-a538-48bf-846b-633ef57e15a0/` (metadata.json + model.gltf only, 413682 bytes, sha256 f5d14a77effc383c…).
+
+Sculptor pass only (render1/render2); separate reviewer follows. No render3/independent review by sculptor. No manifest/progress updated.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: Section 7 re-read (cache `conflation/oregon/cache/79003735-Text.pdf`), nomination Text + Photos PDFs, exterior photos viewed, render2 compared with photo/text, render3 viewed after fix.
+Largest discrepancy fix: crests+crenellation+full-height columns with entablature triple-counted broken zigzag parapet/piers; removed crests, kept single crenellated parapet, pier strips instead of columns. Regenerated bespoke script (no procedural generator, no photo textures), render3 saved: render3.
+Remaining gaps: unseen/secondary elevations inferred plain from footprint; fine ornament as bands/blocks; fan-roof geometry simplifies cross-gables/hip masses where noted in metadata gaps.
+Packet: `models/oregon/by-gers/70a80fe8-a538-48bf-846b-633ef57e15a0/` metadata.json + model.gltf only (366125 bytes, sha256 703b1a21708b…). No manifest/sculpt-progress updated, no publishing.

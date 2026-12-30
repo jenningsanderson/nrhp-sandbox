@@ -28,8 +28,8 @@ package: stages.html (zip/S3, not in git)
 # 07000591 — Pope, Francis and Hannah, House (rebuild from scratch, tranche B)
 
 Bespoke sculpting script: `sculpt.py` (stages 1 massing / 2 openings+features /
-3 refinement). Outputs in this directory: `iteration-1.png`, `iteration-2.png`,
-`iteration-3.png` (rendered with `pipeline/render_gltf_png.py`) and
+3 refinement). Outputs in this directory: iteration 1, iteration 2,
+iteration 3 (rendered with `pipeline/render_gltf_png.py`) and
 `candidate.gltf` (stage 3). This rebuild does **not** overwrite
 `models-by-gers/` or `index.yaml`; promotion is a separate coordinator step.
 Old `pipeline/manual/07000591.py` was read as evidence (docstring) only;
@@ -65,9 +65,9 @@ re-rooted at the vertex-mean either way.
 
 ## Improvement each round
 
-1. **Iteration 1** (`iteration-1.png`): Massing: footprint-following main block, west block, angled SW bay prism, SE wing, multi-gabled steep roofs.
-2. **Iteration 2** (`iteration-2.png`): Openings/features: inferred Queen Anne window rhythm all faces, NE entry + steps, varied dormers (gable/hip/shed forms).
-3. **Iteration 3** (`iteration-3.png`): Refinement: belt course + wide cornice bands, foundation band, chimneys, bay hip cap, porch columns.
+1. **Iteration 1** (iteration 1): Massing: footprint-following main block, west block, angled SW bay prism, SE wing, multi-gabled steep roofs.
+2. **Iteration 2** (iteration 2): Openings/features: inferred Queen Anne window rhythm all faces, NE entry + steps, varied dormers (gable/hip/shed forms).
+3. **Iteration 3** (iteration 3): Refinement: belt course + wide cornice bands, foundation band, chimneys, bay hip cap, porch columns.
 
 Render viewpoint is the fixed isometric view of `render_gltf_png.py`; facades
 facing away are modeled from the same evidence but not visible in the PNGs.
@@ -88,7 +88,7 @@ the candidate glTF carries the palette above.
 
 - Sculptor agent: `fb788487-9e07-40fb-a4d8-c885c544a600`
 - Judge agent: `7b2042bf-7522-4b98-82ac-f4cd3fbb4d7c` (independent, did not sculpt; stage-4 fix by judge)
-- Method: blind scores from nomination text + photos (cached NPS PDFs) + candidate render/4-view + footprint projection, recorded BEFORE reading sculptor README claims; then claims checked, largest fix applied as stage 4 in `sculpt.py`, rendered `iteration-4-judge.png`, candidate.gltf updated to stage 4 in this sculpting dir only. `models-by-gers/` and `index.yaml` NOT overwritten.
+- Method: blind scores from nomination text + photos (cached NPS PDFs) + candidate render/4-view + footprint projection, recorded BEFORE reading sculptor README claims; then claims checked, largest fix applied as stage 4 in `sculpt.py`, rendered iteration 4 (judge), candidate.gltf updated to stage 4 in this sculpting dir only. `models-by-gers/` and `index.yaml` NOT overwritten.
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5 (categories: massing/openings/features/materials/footprintFit, /5)
 - Blind scores: 3.5/3/3/3/4 = 3.30
 - Largest fix (stage 4): Four varied dormers proud on south/north slopes + fuller window rhythm (stage 4).

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000849.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000849.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000849
-  review: pipeline/manual-review/05000849-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `b480c434-69c7-4d32-9398-f11825e90c07`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**05000849 — Lowell Grange, Lowell**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Craftsman school 1st hip gable broad eaves front gable porch posts chimney wood
+Model: eave 3.6m total 6.0m roof hip, rooted in Overture footprint/GERS b480c434-69c7-4d32-9398-f11825e90c07, features gableporch,chim1.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/05000849.py; models/oregon/by-gers/b480c434-69c7-4d32-9398-f11825e90c07/model.gltf + metadata.json; renders render1, render2, render3

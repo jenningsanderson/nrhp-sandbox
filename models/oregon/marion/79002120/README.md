@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002120.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002120.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002120
-  review: pipeline/manual-review/79002120-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,25 @@ footprint includes wings/additions/garage as noted in evidence; uniform eave is 
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Jarman, Daniel B., House and Garden (79002120) — Salem**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2st Spanish Colonial white stucco mission-tile gable/hip, E entrance forecourt 1st wings parabolic arch, circular stair tower double-tier conical roof, 4 stucco chimneys red caps, W balconies, photo S/driveway
+- Model: 2 modelled floors, eave 6.2 m, total 10.0 m, hip roof, principal-facade azimuth 90°
+- Root: Overture footprint/GERS `db4dcf7d-279e-450e-95ec-0bbf98a630c7`, footprint area 467 m², queue height None m / floors None, match score 79.4 (medium), NRHP point distance 1.6 m
+- Bespoke features: tower_corner(b,FRONT,-1,3.0,10.5,3.0,mat='wall',octagon=True); balconies_front(b,FRONT,2,EAVE,2); chimneys(b,3,TOTAL); porch_front(b,FRONT,0.34,1.8,3.2,2)
+- Render1 → render2: Render1 circular stair tower hidden on far corner; tower moved to visible corner and raised.
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/79002120.py`, render1, render2, `models/oregon/by-gers/db4dcf7d-279e-450e-95ec-0bbf98a630c7/model.gltf`, `models/oregon/by-gers/db4dcf7d-279e-450e-95ec-0bbf98a630c7/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: circular stair tower enlarged with double-tier conical roof, arched E entry added, W balconies removed from E front per Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

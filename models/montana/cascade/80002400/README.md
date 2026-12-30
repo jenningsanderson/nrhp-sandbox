@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002400.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002400.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002400
-  review: pipeline/manual-review/80002400-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -55,4 +54,30 @@ Status **finished**. GERS `f7588331-79f6-44a5-9206-ce11a93c94d4`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/80002400-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80002400 Belt Jail — REVIEW (Tier C batch C 2026-12-28)**
+
+Match: matched GERS f7588331-79f6-44a5-9206-ce11a93c94d4 assumptive=True tier C distanceM 39.35
+Evidence: Nearest cb2f05c5 (30.5m, 209.5m2, 21x20m, contains 33 Castner Street) rejected: 2.6x jail area, oversize/other building, cannot root 28x30ft stone jail in it; Reassigned f7588331 (39.4m, 87.5m2, rotated square): size/shape fits 80m2 jail; 37 Castner Street adjacent NE. Assumptive: no jail name/address point on footprint; 909f873b (46m, 113m2, S) rejected: 23 Castner Street house-scale S
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002400.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002400.pdf (cache conflation/montana-tierc-batchc/cache/80002400-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: doors/porch/dormer/sunroom/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 4, 'openingsBays': 4, 'features': 3.5, 'materials': 4, 'footprintFit': 3.5} mean 3.8. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Assumptive size-based reassignment; verify stone jail identity in field/OSM
+- Shed roof pitch approximated flat+parapet
+- Barred windows suggested dark, no bar geometry
+
+Result: finished models/montana/cascade/models-by-gers/f7588331-79f6-44a5-9206-ce11a93c94d4.gltf bytes=25278 sha256=2da2253f300f2cc7d467723be3e612a567bf92a2d3a96676c27ebef8c4b65ab6

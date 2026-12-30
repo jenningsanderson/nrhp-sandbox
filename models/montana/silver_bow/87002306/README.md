@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002306.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002306.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002306
-  review: pipeline/manual-review/87002306-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,4 +51,30 @@ Status **finished**. GERS `a7234907-c2eb-48f1-b079-4cae883250be`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/87002306-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87002306 Madison Grade School — REVIEW (Missoula+singles churn B 2026-12-28)**
+
+County: Silver Bow (silver_bow)  Match: matched GERS a7234907-c2eb-48f1-b079-4cae883250be assumptive=True tier B distanceM 14.74
+Evidence: Nearest a7234907 (14.7m, 1261.8m2, 39.4x31.8m rectangle, ML h4.78) accepted assumptive: contains 45 West Greenwood Avenue (listed 45 E Greenwood); rectangle merges 1917 school + 1955 rear extension, gable projections not traced; Other candidates are S Colorado St houses 25m+, no school scale/address
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002306.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002306.pdf (cache conflation/missoula-singles-churn/cache/87002306-*.pdf, Section 7 read, photos viewed)
+
+### Iterations
+- render1 bespoke sculpt from Section 7 + photos, rooted in Overture 2026-12-16.0 footprint
+- render2 largest render-vs-photo discrepancy fixed (roof/orientation/porch/viewpoint per script comments)
+- render3 same-agent critical judge pass fix applied; scores below
+
+### Critical judge (same-agent second pass, depth 2/2 — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.5, 'features': 4, 'materials': 3.5, 'footprintFit': 3} mean 3.5. Footprint-fit <2.5 => held demote.
+
+### Gaps
+- Rectangle merges 1917 school + 1955 rear extension; gable projections not traced
+- Rear extension modelled as flat-roof north strip
+- Terra-cotta detail simplified to bands/towers
+
+Result: finished models/montana/silver_bow/models-by-gers/a7234907-c2eb-48f1-b079-4cae883250be.gltf bytes=139145 sha256=d63797b84b1f530c261660de43a750dac38a7645c313954f0994b37192e399bd

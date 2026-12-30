@@ -61,7 +61,7 @@ with split, inset main/addition rock foundations with courses. Restored
 belfry labelled current-form (post-1980), not nomination-era, in README and
 candidate extras. Main-block compression vs nomination 50x42 ft remains
 labelled polygon-truth. Held pending independent judge; index/models-by-gers
-untouched. `candidate.gltf`=stage7, `iteration-7.png` rendered.
+untouched. `candidate.gltf`=stage7, iteration 7 rendered.
 
 ## Round 8 fix round (2026-12-29, sculptor not judge) — candidate for re-judge
 Round-7 judge: east addition hip/gable roof still dominates, nearly
@@ -73,7 +73,7 @@ roof-break split line; addition windows re-seated on the inset walls
 with sill/head bands; brick courses + window head/sill bands on main
 south/west. Nomination 50x42 ft vs polygon depth remains labelled
 polygon-truth; belfry remains labelled restored current-form.
-`candidate.gltf`=stage8, `iteration-8.png` two-panel standard+opposite.
+`candidate.gltf`=stage8, iteration 8 two-panel standard+opposite.
 Held pending independent judge; JUDGE.md, index.yaml, models-by-gers
 untouched.
 
@@ -87,7 +87,7 @@ untouched.
 - Pass rule: footprintFit>=3, no category<3, mean>=3.5. Else held.
 - Initial scores (stage 3): massingRoof 3.5, openingsBays 3.5, features 3, materials 3.5, footprintFit 1.5, mean 3.0
 - Largest discrepancy: Form is credible evidence-form (steep gable, vestibule, diamond window, 3 south windows) but candidate footprint is merged and contradicts nomination 50x42 ft main block plus addition; no defensible GERS siting.
-- Judge fix: Stage 4 form-only: south window head trim, vestibule trim, north-addition eave line, diamond ring. Rendered iteration-4-judge.png. Siting deliberately unchanged.
+- Judge fix: Stage 4 form-only: south window head trim, vestibule trim, north-addition eave line, diamond ring. Rendered iteration 4 (judge). Siting deliberately unchanged.
 - Final scores (stage 4 where applied): massingRoof 3.5, openingsBays 3.5, features 3.5, materials 3.5, footprintFit 1.5, mean 3.1
 - Verdict: HELD
 - Reason: FootprintFit=1.5 <3. Held evidence-form; needs footprint split/rematch before any GERS assignment/promotion.
@@ -95,7 +95,7 @@ untouched.
 
 
 ## Round 6 independent re-judge (2026-12-29, stage 6 candidate)
-Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration-6.png + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
+Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration 6 + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
 Candidate sha256 3977563e6cc46e4ca1f22495c8a91197c32d41be4508011e5057416edf989487.
 Rematch VERIFIED as identity, split inferred: fd0040cc-89b5-49c7-bcf9-f1049c358cb9 (OSM w835951206, 172 m2, 17.0x10.4 m, centroid -112.008566,46.660090) contains the 1635 Sierra Road East address point; 'Little Red Schoolhouse' place point sits on the southern shelter e4f48eb8, correctly rejected. Model bounds exceed polygon 1.0 m south (steps).
 Scores F/M/O/D: 3.0 / 3.0 / 3.0 / 2.5 = 2.875
@@ -106,7 +106,7 @@ Largest fix: apply red-brick wall baseColorFactor, shrink/lower east addition ro
 ## Round 7 independent re-judge (2026-12-29, stage 7 candidate)
 
 Independent critical re-judge agent `b8db2ab1-858d-451c-8f2d-70c019604c1b` (did not sculpt/fix this building).
-Viewed `iteration-7.png` + candidate.gltf materials/extras/bounds + prior
+Viewed iteration 7 + candidate.gltf materials/extras/bounds + prior
 JUDGE/README evidence. Rubric Footprint/anchor, Massing/roof,
 Openings/facade, Detail/material, each /5. Pass bar: footprint >= 3, no
 category < 3, mean >= 3.5. Append only; no sculpt/index/models-by-gers edits.
@@ -122,10 +122,43 @@ Largest remaining fix: Further subordinate east addition mass/roof vs steep main
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `0a389cb69b810124781ce7c0e3f0c974778d209fa432125380d530a67fe9db8d`
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 3.5, footprintFit 3.0, mean 3.30
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **HELD**
 - Largest discrepancy: Steep main gable, restored belfry, diamond window and red-brick identity read, and east addition is now subordinate/inset; still held: addition roof remains large in foreground, entry vestibule is crushed at the gable base, and fenestration is sparse/shard-like on both panels.
 - Impossible / missing evidence: Merged rectangle split at imagery roof break; nomination 50x42 ft vs polygon depth labelled polygon-truth; belfry labelled restored current-form. Failure is mean.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80004273 — Silver Creek School (Helena)**
+
+Verdict: publishable (pending separate reviewer/judge)
+Match: matched-assumptive, score 26.6, tier B, assumptive=True, GERS `fd0040cc-89b5-49c7-bcf9-f1049c358cb9`, 23.7 m.
+
+Source: NPS nomination Text + Photos PDFs, cache-first sequential (see groupA.json materials). Section 7/description read and photos viewed before sculpting.
+
+Evidence: 1888 brick-veneer school, steep gable front, gabled entry vestibule, diamond gable window, 4 tall side windows, lower north addition 3 windows, belfry gone by 1979 (not modelled), rock foundation.
+
+Match evidence:
+- Sierra Rd east of I-15; nearest candidate, rectangle 16.8x10.2 m area 171 m2, height 4.18 m
+- Long axis E-W fits gable-front west + north side addition (left in front photo, right in rear photo)
+- Mismatch: nomination original 50x42 ft (15.2x12.8 m) vs footprint 16.8x10.2 m merging main+1920s addition
+
+Model: bespoke `pipeline/manual/80004273.py` (shared primitives `_lewis_clark_a_builder.py`, adapted from Oregon builder pattern; geometry decisions in the per-ref script; no generator, no Overpass).
+File: `models/montana/lewis_and_clark/models-by-gers/fd0040cc-89b5-49c7-bcf9-f1049c358cb9.gltf` (42634 bytes, 254 tris, sha256 3e3ef96c7bb4…).
+
+Iterations (2): render1: roof too shallow, diamond window square render2: steeper gable (ridge 8.05 m), true diamond gable window, chimney raised
+Renders: render1, render2.
+
+Gaps:
+- Main/addition split inside merged rectangle inferred
+- Front orientation (west) inferred from footprint axis + photo addition side, not stated in text
+- Colours: dark red-brown from 'Little Red School' + B&W photos
+- Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run.
+
+### Judge (separate, 2026-12-28) — DEMOTED TO HELD
+Scores 2/2.5/2.5/3.5/1.5 -> 2.5/3/3/3.5/1.5. Form fixes applied (vestibule widened to photo proportion, diamond enlarged, 3 south windows per front photo; render3), but footprint fit fails: merged rectangle 16.8x10.2 m / 171 m2 cannot contain the original 50x42 ft (15.2x12.8 m / 195 m2) block alone, let alone the 1920s addition; modelled main width 7.4 m vs 12.8 m nominal. Model moved to `conflation/lewis-clark-test/held/80004273.gltf` (held=true, overtureBuildingId=null), publishable GERS file removed, script updated to write held. Needs latest-Overture/satellite footprint split. Final: **held**.

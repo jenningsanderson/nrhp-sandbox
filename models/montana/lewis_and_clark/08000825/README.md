@@ -37,7 +37,7 @@ Agent: daca2d77-0bf2-45e0-8194-379bd69eef83 (subagent session).
   `python3 sculpt.py --stage 1|2|3 --out <path>` (1=massing/roof,
   2=+openings/features/materials, 3=+sculptor refinement; default stage 3
   to `candidate.gltf`).
-- `iteration-1.png` / `iteration-2.png` / `iteration-3.png` — renders via
+- iteration 1 / iteration 2 / iteration 3 — renders via
   `pipeline/render_gltf_png.py` (small isometric; wall texture not shaded).
 - `candidate.gltf` — stage 3, 819 triangles, 126323 bytes.
 
@@ -82,7 +82,7 @@ SKIPPED (footprint-held, document only): footprintFit 2.5, candidate nearly twic
 
 ## Round 6 (fix loop, stage 6 — sculptor, not judge)
 
-Principal east detail proud (vestibule pediment band, circle windows, sandstone bay/chimney bands, finial collar, south picture proud); `iteration-6.png` two-panel standard+opposite. FOOTPRINT IMPOSSIBLE in current Overture: latest 2026-12-16.0 rechecked 2026-12-29 via STAC/range-read (no Overpass): same GERS rectangle 101 m2, 7.2x14.7 m, nearest other footprint 19.4 m away, no split/wider candidate. Text turret/bay/porch/vestibule cannot fit rectangle without falsifying form; needs OSM/Overture footprint split before footprintFit can pass. `candidate.gltf` = stage 6. Independent re-judge pending — no pass claimed; index/models-by-gers untouched.
+Principal east detail proud (vestibule pediment band, circle windows, sandstone bay/chimney bands, finial collar, south picture proud); iteration 6 two-panel standard+opposite. FOOTPRINT IMPOSSIBLE in current Overture: latest 2026-12-16.0 rechecked 2026-12-29 via STAC/range-read (no Overpass): same GERS rectangle 101 m2, 7.2x14.7 m, nearest other footprint 19.4 m away, no split/wider candidate. Text turret/bay/porch/vestibule cannot fit rectangle without falsifying form; needs OSM/Overture footprint split before footprintFit can pass. `candidate.gltf` = stage 6. Independent re-judge pending — no pass claimed; index/models-by-gers untouched.
 
 ## Round 7 (fix loop, stage 7 — sculptor, not judge)
 
@@ -93,7 +93,7 @@ vestibule pediment triangle + proud double door/corner trim; sandstone bay
 accent arch glazing on east + angled faces; roof shingle coursing + ridge
 cap, gable casements proud. Footprint-impossible rectangle and text-only
 held items unchanged. `candidate.gltf` = stage 7 (1,706 tris);
-`iteration-7.png` two-panel standard+opposite. No self-judge; JUDGE.md,
+iteration 7 two-panel standard+opposite. No self-judge; JUDGE.md,
 index.yaml and models-by-gers untouched.
 
 ## Round 8 fix round (2026-12-29, sculptor not judge) — candidate for re-judge
@@ -112,7 +112,7 @@ bay, west turret/rear porch projections outside it.
 FOOTPRINT-IMPOSSIBLE evidence kept unchanged: latest Overture
 2026-12-16.0 recheck (round 6) same rectangle, no split/wider
 candidate; form not shrunk to fit, text-only. `candidate.gltf`=stage8,
-`iteration-8.png` two-panel standard+opposite. Held pending
+iteration 8 two-panel standard+opposite. Held pending
 independent judge; JUDGE.md, index.yaml, models-by-gers untouched.
 
 ## Judge reviews
@@ -121,20 +121,20 @@ independent judge; JUDGE.md, index.yaml, models-by-gers untouched.
 
 - Sculptor agent: `daca2d77-0bf2-45e0-8194-379bd69eef83` (did not judge)
 - Judge agent: `e434ac8d-275a-42c6-b403-dc3c6b850020 (independent blind judge; did not sculpt)`
-- Method: independent blind critical judge. Initial scores from index evidence/materials + `iteration-3.png` + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
+- Method: independent blind critical judge. Initial scores from index evidence/materials + iteration 3 + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Evidence/bounds: Text-only (index photoSynthesis: render is NPS placeholder): 2.5-story Shingle Style, wood shingle cladding/roofing, steeply pitched gable, asymmetrical facade, turret, extensive recessed rear porch (enclosed). Footprint 7.0x14.5 m; candidate 12.8x15.6x11.1 m (turret/bay/vestibule/porch well beyond narrow footprint).
 - Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000825.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000825.pdf
 - Scores (massing / openings / features / materials / footprintFit, /5):
   - Initial (iteration-3): 3.5 / 3.0 / 3.5 / 2.5 / 2.5 (mean 3.00)
   - Final (iteration-4-judge): 3.5 / 3.0 / 3.5 / 3.5 / 2.5 (mean 3.20)
 - Largest discrepancy: Shingle/siding rendered pale beige, sandstone trim indistinguishable; candidate nearly twice footprint width; turret finial oversize spike.
-- Fix applied: Stage 4: darker shingle wall baseColorFactor + light pattern; accent shingle-course bands + flared belt course east, circle-window trim rings, turret finial collar. Footprint overshoot not fixable in stage 4. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered `iteration-4-judge.png`. `models-by-gers/` and county `index.yaml` not overwritten.
+- Fix applied: Stage 4: darker shingle wall baseColorFactor + light pattern; accent shingle-course bands + flared belt course east, circle-window trim rings, turret finial collar. Footprint overshoot not fixable in stage 4. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered iteration 4 (judge). `models-by-gers/` and county `index.yaml` not overwritten.
 - Common material note: iteration-3 wall material carried a coloured pattern texture but no `baseColorFactor`, so the preview renderer defaulted every wall to beige. Stage 4 sets `baseColorFactor` to the wall colour with a light pattern texture, so colour reads in preview and multiplies correctly in texture viewers.
 - Verdict: **held — footprintFit 2.5 < 3, mean 3.20 < 3.5, text-only; footprint too narrow for sculpted turret/bay/porch, needs rematch/GIS review**
 
 ## Round 6 independent blind re-judge (2026-12-29)
 
-Independent re-judge of stage-6 candidate (`iteration-6.png` two-panel +
+Independent re-judge of stage-6 candidate (iteration 6 two-panel +
 `candidate.gltf` geometry/materials), scored from nomination text/index
 evidence + renders + anchor-registry footprint WKB before reading round-6
 sculptor claims; prior JUDGE scores not consulted. Rubric: Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
@@ -163,7 +163,7 @@ split/rematch + GIS review; text-only (photos placeholder).
 ## Round 7 independent re-judge (2026-12-29, stage 7 candidate)
 
 Independent critical re-judge agent `b8db2ab1-858d-451c-8f2d-70c019604c1b` (did not sculpt/fix this building).
-Viewed `iteration-7.png` + candidate.gltf materials/extras/bounds + prior
+Viewed iteration 7 + candidate.gltf materials/extras/bounds + prior
 JUDGE/README evidence. Rubric Footprint/anchor, Massing/roof,
 Openings/facade, Detail/material, each /5. Pass bar: footprint >= 3, no
 category < 3, mean >= 3.5. Append only; no sculpt/index/models-by-gers edits.
@@ -179,7 +179,7 @@ Largest remaining fix: Footprint split/rematch first; then separate wall/roof/sa
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `36dce2a614ad86a06b539ae8021b06f025ec36126fc97eb2225ff9e0dccc3c0e`
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 3.5, footprintFit 2.0, mean 3.10
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5

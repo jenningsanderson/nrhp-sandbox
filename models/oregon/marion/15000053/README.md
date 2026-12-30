@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000053.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000053.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000053
-  review: pipeline/manual-review/15000053-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,48 @@ Status **finished**. GERS `c17688cb-8700-4132-8939-fcbe3754670a`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**15000053 DeGuire-Ludowitzki House, Silverton — manual model review (tranche 23)**
+
+Verdict: **publishable**
+
+Source: NPS nomination Text + Photos, cache-first sequential fetch
+(`conflation/oregon/cache/15000053-Text.pdf`, `15000053-Photos.pdf`; see metadata
+materials for stub/embedded/substitute labelling where applicable).
+Section 7 read; nomination photos viewed (contact sheet / embedded Text pages).
+
+Evidence: Sec7: ca1907 Colonial Revival foursquare 2st drop siding pyramidal hip comp shingle overhang ornate rafter tails, 1st hipped kitchen wing rear, wraparound corner porch round columns, stone foundation, hipped wall dormer front, brick chimney rear slope, faces NE; Photos PDF not-digitized stub, photos embedded in Text
+
+Model: bespoke script `pipeline/manual/15000053.py`, rooted in Overture footprint
+c17688cb-8700-4132-8939-fcbe3754670a (122 m2, Overture height 5.573728561401367 m, None floors,
+match score 55.0). Eave 6.2 m, total 9.0 m, roof
+hip, front azimuth 60 deg. Features coded explicitly in the
+script from the evidence above (porch/columns/bays/dormers/chimneys/bands/
+parapet/crest/awning/balconies as documented). No generic generator, no photo
+textures; inference labelled in gaps.
+
+Iterations: render1 (render1) compared with nomination photos.
+Largest discrepancy: front-edge selection chose the longest edge within 60 deg
+of the front azimuth, putting porch/bay/crest features on a side elevation for
+short-front houses, and a few height/azimuth calls (Holmes piazza front,
+Honeyman warehouse height, Jantzen sawtooth tone, Imperial Garage azimuth).
+Fix applied before render2: front edge = closest-azimuth edge (tie: longest),
+plus those per-building corrections. Render2 (render2) re-checked
+against photos; remaining differences are footprint mismatch (if held above),
+fine ornament simplification, and unseen-elevation inference.
+
+Gaps: Unseen elevations inferred from footprint bay rhythm; undocumented inference; Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+
+Files: packet `models/oregon/by-gers/c17688cb-8700-4132-8939-fcbe3754670a/` (model.gltf, 88758 bytes,
+sha256 2fd1f539e0c47518..., metadata.json with held flags/evidence/materials);
+script `pipeline/manual/15000053.py`; renders in ``.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/15000053-Text.pdf`), nomination photos viewed (`15000053-Photos.pdf`, embedded Text photos), render2 compared with photo/text.
+Largest discrepancy fix: wraparound porch fragmented/floating and wall dormer tiny vs embedded photos; attached full porch with columns/rail and hipped wall dormer; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side). Regenerated bespoke script (no procedural generator), render3 saved: render3.

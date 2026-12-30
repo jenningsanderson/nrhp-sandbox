@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000498.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000498.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000498
-  review: pipeline/manual-review/81000498-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `42314f41-3fdc-4d1d-a767-773360f23c21`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000498 Windsor W. Calkins House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos Queen Anne tower, veranda N/E, cross gables, bays.
+
+Iteration (render1 -> render2, vs photos/text): Render1 cross boxes blank; lowered. Render2 tower/veranda vs photo.
+
+Gaps: Kitchen wing merged.
+
+Script: `pipeline/manual/81000498.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

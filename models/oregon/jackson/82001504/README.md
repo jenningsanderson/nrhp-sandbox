@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001504.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001504.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001504
-  review: pipeline/manual-review/82001504-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,32 @@ Status **finished**. GERS `98e11ff1-76ec-4b44-8374-a7ad814f54ef`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82001504 — Clark, Frank Chamberlain, House (Medford)**
+
+Verdict: publishable (pending separate reviewer)
+
+Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/82001504-Text.pdf` / `82001504-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+
+Evidence: Colonial Revival 2.5st shingle 30x45ft+ell+garage wing in footprint, south 5-bay facade, Ionic pedimented portico, rubble chimney west; photos S+E/S.
+
+Model: bespoke `pipeline/manual/82001504.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `98e11ff1-76ec-4b44-8374-a7ad814f54ef` (queue area 254 m2, height 6.106525421142578, floors None, score 75.8). Eave 6.5 m, total 9.4 m, 2 modelled storey(s), roof form `gable`, front compass -90deg. Per-edge opening panels and features (portico, chim, dorm2) are literal in the script with evidence comments.
+
+Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
+
+Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
+
+Files: script `pipeline/manual/82001504.py`; packet `models/oregon/by-gers/98e11ff1-76ec-4b44-8374-a7ad814f54ef/` (metadata.json + model.gltf only, 120262 bytes, sha256 8848c8fe19cbb969...); renders render1, render2.
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: Ionic pedimented portico read as door hood; two-storey columned portico + cornice band added.
+
+Regenerated from bespoke `pipeline/manual/82001504.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.

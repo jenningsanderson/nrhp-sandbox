@@ -96,7 +96,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/13000312.py
-          review: pipeline/manual-review/13000312-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: f07c0f62-2d1a-4d24-b955-ee887afbe943
@@ -130,10 +129,6 @@ models:
         - Render iteration in REVIEW
         - Colours inferred where nomination photos are B&W
         iterations: 3
-        renders:
-        - pipeline/manual-review/13000312-render1.png
-        - pipeline/manual-review/13000312-render2.png
-        - pipeline/manual-review/13000312-render3.png
         footprintMismatch: null
         matchEvidence:
         - exact Overture address inside/on footprint
@@ -147,12 +142,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/13000312.py
-        review: pipeline/manual-review/13000312-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/13000312-render1.png
-        - pipeline/manual-review/13000312-render2.png
-        - pipeline/manual-review/13000312-render3.png
         eaveHeightM: 7.2
         totalHeightM: 10.8
         bytes: 211226
@@ -189,6 +179,5 @@ models:
         fix: cupola enlarged/raised above hip peak, tall portico columns replaced by arched entry bay (embedded exterior photo),
           stucco white + brown metal roof
         demotedByReviewer: false
-        render3: pipeline/manual-review/13000312-render3.png
         sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/13000312-Text.pdf), nomination photos viewed
           (13000312-Photos.pdf, embedded exterior photos in Text PDF), render2 compared, render3 saved

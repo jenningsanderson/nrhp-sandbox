@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003472.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003472.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003472
-  review: pipeline/manual-review/88003472-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 75x109m/5406m2 merges original 1st school with later wings/gym/additions;
@@ -59,3 +58,24 @@ HELD footprint 75x109m/5406m2 merges original 1st school with later wings/gym/ad
 ## Judge / review summary
 
 Review verdicts: Verdict: held | Verdict: held
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88003472 — Kennedy, John D., Elementary School, Portland**
+
+Verdict: held
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1st Mediterranean/Renaissance stucco school,arcaded entry 3 arches,round-headed openings,low roofs,modillioned cornice,terra-cotta friezes,photo W
+Model: eave 5.2 m, total 6.8 m; GERS 321a37a6-ea82-4e37-bf58-08bee8d3cf47; Overture footprint area 4915 m2, queue height 7.7, floors 2, match score 63.0. Bespoke script pipeline/manual/88003472.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: HELD footprint 75x109m/5406m2 merges original 1st school with later wings/gym/additions; uniform volume misrepresents campus plan
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/88003472.py; models/oregon/by-gers/321a37a6-ea82-4e37-bf58-08bee8d3cf47/model.gltf; models/oregon/by-gers/321a37a6-ea82-4e37-bf58-08bee8d3cf47/metadata.json; render1; render2; 88003472-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: held confirmed (campus additions merged); arcaded entry (3 arches) and terra-cotta frieze band added per W photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held reason: HELD footprint 75x109m/5406m2 merges original 1st school with later wings/gym/additions; uniform volume misrepresents campus plan

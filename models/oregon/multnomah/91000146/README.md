@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000146.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000146.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000146
-  review: pipeline/manual-review/91000146-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `53990bc7-69c8-4590-968b-274d13d37d6b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000146 — Johnson, C. D., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Colonial Revival near-square 41x43ft weatherboard, gambrel roof bellcast eaves modillion cornice, north symmetrical entry facade broken pediment over portico, Tuscan columns square architrave porch+balustrade, corner pilasters, dormers; photos north front, south/west, west gambrel
+Model: eave 6.6 m, total 10.4 m, floors 2, roof gambrel, front azimuth 0, GERS 53990bc7-69c8-4590-968b-274d13d37d6b, footprint area 211 m2, queue height 9.0, queue floors 3, score 77.4. Bespoke features: columns_front(b,FRONT,2,3.7,depth=2.2,width_frac=0.3,r=0.4); pediment_front(b,FRONT,3.7,5.2,width_frac=0.42,depth=2.0); balconies_front(b,FRONT,2,EAVE,count=1); dormers_front(b,FRONT,2,EAVE,TOTAL); band(b,6.25,6.6,'trim',0.2)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: entry portico too shallow; deepened Tuscan columns, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/91000146.py; models/oregon/by-gers/53990bc7-69c8-4590-968b-274d13d37d6b/model.gltf + metadata.json; render1, render2, 91000146-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/91000146-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/91000146-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: gambrel roof with bellcast eaves read as a plain steep gable and the broken-pediment portico was tiny; lowered the ridge toward the gambrel profile and deepened the portico pediment/columns (gambrel approximation remains labelled in the script).
+
+Regenerated from bespoke `pipeline/manual/91000146.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

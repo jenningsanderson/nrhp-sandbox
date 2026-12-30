@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001805.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001805.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001805
-  review: pipeline/manual-review/85001805-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,22 @@ Status **finished**. GERS `88d09929-3d19-4612-9d88-1cf90db045fb`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85001805 — US Post Office, Eugene**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Eugene Post Office 2st flat roof RC,terra-cotta central section 7 bays fluted pilasters,molded spandrels,buff brick wings,granite entry stairs buttresses bronze torches,E front,photo front facade
+Model: eave 9.6 m, total 10.3 m, 2 modelled floor(s), flat roof; GERS 88d09929-3d19-4612-9d88-1cf90db045fb; Overture footprint area 1391 m2, queue height None, floors None, match score 91.7. Bespoke features in script: columns_front(b,FRONT,8,9.2,0.55,0.62); band(b,8.9,9.65,'trim',0.16); b.box('trim',b.cx-8,b.cy+6,10.3,12.2,4,4)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/85001805.py; models/oregon/by-gers/88d09929-3d19-4612-9d88-1cf90db045fb/model.gltf; models/oregon/by-gers/88d09929-3d19-4612-9d88-1cf90db045fb/metadata.json; render1; render2; 85001805-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: pilaster portico widened toward 7-bay terra-cotta center, entry steps band. Regenerated bespoke script (no procedural generator), render3 saved: render3.

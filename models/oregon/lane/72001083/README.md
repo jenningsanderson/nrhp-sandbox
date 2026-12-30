@@ -23,7 +23,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001083
-  review: pipeline/manual-review/72001083-REVIEW.md
 quality:
   verdict: held
   held_reason: Latest Overture footprint 9edd8339 2740m2 merges Villard Hall (115x69ft) with University
@@ -61,3 +60,32 @@ Footprint merged/oversize + duplicate GERS; see heldReason
 ## Judge / review summary
 
 Review verdicts: Verdict: **HELD**.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**72001083 Villard Hall — REVIEW**
+
+Status: **HELD**
+
+Evidence: Text+Photos read/viewed. 115x69ft brick/concrete, 2 stories+basement, corner mansard towers, 1-3-1 windows, central salient/porches. Sculpted at east envelope.
+
+Iteration (render1 -> render2, vs photo): Render1 mansard read as hip/towers squat; steepened mansard, raised caps, enlarged porch.
+
+Gaps/held: HELD: duplicate GERS with 72001082 + merged footprint 78.7x44.6m vs 35x21m (University Theatre joined west). Not publishable as sited; needs rematch/split.
+
+Script: `pipeline/manual/72001083.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone walls.
+
+Fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls; HELD unchanged (duplicate GERS + merged footprint). Reran `python3 pipeline/manual/72001083.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **HELD**.

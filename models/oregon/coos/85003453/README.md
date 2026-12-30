@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003453.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003453.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003453
-  review: pipeline/manual-review/85003453-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,32 @@ Status **finished**. GERS `92fa0167-465a-4a55-8e8e-b38bebbb8286`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85003453 — Tower, Maj. Morton, House (Coos Bay)**
+
+Verdict: publishable (pending separate reviewer)
+
+Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/85003453-Text.pdf` / `85003453-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+
+Evidence: Stick/Eastlake 2st main block+1869 1st ell, steep gables shiplap, south front, 2st rectangular bay, offset hip porch scroll brackets, fishscale upper facade; photos S/SE.
+
+Model: bespoke `pipeline/manual/85003453.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `92fa0167-465a-4a55-8e8e-b38bebbb8286` (queue area 176 m2, height None, floors None, score 75.1). Eave 6.6 m, total 9.8 m, 2 modelled storey(s), roof form `gableF`, front compass -90deg. Per-edge opening panels and features (porch, bay, chim) are literal in the script with evidence comments.
+
+Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
+
+Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
+
+Files: script `pipeline/manual/85003453.py`; packet `models/oregon/by-gers/92fa0167-465a-4a55-8e8e-b38bebbb8286/` (metadata.json + model.gltf only, 84504 bytes, sha256 9c3cf61f022bcda8...); renders render1, render2.
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: offset hip porch and two-storey bay weak; offset columned porch + projecting bay added.
+
+Regenerated from bespoke `pipeline/manual/85003453.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.

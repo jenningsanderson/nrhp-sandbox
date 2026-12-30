@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002777.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002777.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002777
-  review: pipeline/manual-review/86002777-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,4 +51,30 @@ Status **finished**. GERS `fdd49909-8857-4d4a-9ccd-30358b692566`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/86002777-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002777 House at 916 Preston Avenue — REVIEW (Tier C batch C 2026-12-28)**
+
+Match: matched GERS fdd49909-8857-4d4a-9ccd-30358b692566 assumptive=True tier C distanceM 31.53
+Evidence: Nearest 1fcdc66b (30.2m, 78m2) rejected: 906 Preston Avenue West address at its edge, sequence position is 906 not 916; Reassigned fdd49909 (31.5m, 98.8m2): next house NW in Preston sequence 904 eef9277d (contains 904) -> 906 1fcdc66b -> fdd49909 unaddressed -> 112 Park 62d01dec claimed -> 1012 Preston 86002776 NW; hip-house scale fits 1.5-story form. Assumptive: no 916 address point in latest Overture; eef9277d rejected contains 904 Preston; 62d01dec rejected already claimed House at 112 Park Street
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002777.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002777.pdf (cache conflation/montana-tierc-batchc/cache/86002777-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: doors/porch/dormer/sunroom/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3, 'features': 3.5, 'materials': 3, 'footprintFit': 3} mean 3.2. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Assumptive sequence reassignment, no 916 address point; field/OSM verification needed
+- Garage NW of house not modeled
+- Colours from B/W photo
+
+Result: finished models/montana/sanders/models-by-gers/fdd49909-8857-4d4a-9ccd-30358b692566.gltf bytes=54924 sha256=391b8c59bdcc9ca72b0162c94a6e173492cbc6e2f32260502eabe3eddc965eb0

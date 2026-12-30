@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001828.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001828.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001828
-  review: pipeline/manual-review/87001828-REVIEW.md
 quality:
   verdict: legacy-review-publishable
   package_verdict: UNJUDGED
@@ -68,3 +67,23 @@ Rectangle 13.9x11.8 m vs text L-plan: ell/bay/porch read into south/east edges, 
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (assumptive reassignment flagged).
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001828 — Panton House, 801 S. Seventh, Bozeman**
+
+Verdict: publishable (assumptive reassignment flagged).
+Match: NRHP point ~1 km E of 801 S 7th Ave. Queue candidates rejected by
+contained addresses (131/129/133 E Alderson, 114 E College). Latest Overture
+2026-12-16.0: reassigned 366a865f-f021-4336-8e02-650994fa75f9, first house S
+of College on W side of S 7th Ave, 803 S 7th address point inside footprint
+(801 absent), 161.0 m2, front east.
+Evidence: nomination text read, Photos p.1 viewed (looking SW).
+Iterations: render1 bay windows floating, apron tall -> render2 flush bay,
+seated dormers -> judge render3 south panels deconflicted from bay.
+Judge scores: 3.5/3.5/4/4/3. Footprint rectangle merges L-plan/porch/bay.
+Gaps: ML height 4.93 rejected for 2.5 storeys. Script pipeline/manual/87001828.py.
+
+Independent judge 2026-12-28 (agent 5321ac91-61c8-4fac-8664-dc46443df197, did not sculpt; re-read nomination text + viewed cached photos vs render): scores 3.5/3/3.5/4/3. Largest: half-hex bay point-south, bay windows floating dark slits -> prism phase=0 flat south face, windows flush S/SW/SE both floors, re-render3. Remaining: rectangle footprint merges L-plan/porch/bay, dormers weak in render, 803-not-801 address convergence assumptive. Footprint 3.0 >=2.5, not held. Index bytes/sha256/triangles/reviewer/judgeScores updated. No site/other counties/push.

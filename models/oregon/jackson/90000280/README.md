@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000280.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000280.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000280
-  review: pipeline/manual-review/90000280-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -58,3 +57,43 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: held (DEMOTED publishable->held by reviewer) independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000280 — Tayler--Phipps Building (Medford)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2st Chicago/Commercial Tayler-Phipps, glazed brick facade pilasters, large 2nd double-hung windows, Art Deco Carrara-glass storefront awnings; photo southeast front
+
+Model: bespoke `pipeline/manual/90000280.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 258 m2, GERS `9d757716-c4e3-4694-a6a3-7fa1f5266dc0`).
+Eave 8.4 m, total 9.4 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+storefront/awning band missing; storefront and belt band added. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/90000280.py`; packet `models/oregon/by-gers/9d757716-c4e3-4694-a6a3-7fa1f5266dc0/model.gltf` +
+`metadata.json` (106141 bytes, sha256 ad8555227269…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held (DEMOTED publishable->held by reviewer)
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/90000280-Text.pdf`), nomination photos viewed (`90000280-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: DEMOTED by reviewer; azimuth to southeast facade, storefront glazing + awning band, pilaster/cornice bands. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held reason (reviewer demotion): Footprint 258m2 about 12.3x20.4m contradicts nomination 50x85ft (394m2, 15.2x25.9m); partial/truncated block, needs rematch. Machine-readable held flag set in packet metadata.

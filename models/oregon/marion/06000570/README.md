@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000570.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000570.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000570
-  review: pipeline/manual-review/06000570-REVIEW.md
 quality:
   verdict: held
   held_reason: 'Footprint 1488m2 vs nomination 50x99ft (~460m2): merged/oversize polygon, model rooted
@@ -231,4 +230,32 @@ Status **held** — held: Footprint 1488m2 vs nomination 50x99ft (~460m2): merge
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/06000570-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**06000570 Deidrich Building - manual model review**
+
+Status: HELD for rematch
+GERS: 71d134c6-d806-4b81-af95-5d02468b5694
+Script: pipeline/manual/06000570.py
+Packet: models/oregon/by-gers/71d134c6-d806-4b81-af95-5d02468b5694/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 1912 2-story rusticated concrete-block, 50x99ft, castellated parapet, molded entablature, rock-face block front/side, large storefronts, upper windows with lintels/keystones.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features, confirmed held demotion; render3.
+
+### Gaps / held
+HELD: queue footprint 32.8x45.5m/1488m2 is ~3x text 50x99ft/460m2 - merged/oversize; historic block modelled at text dims in NE portion, do not publish as sited until rematch.
+Held reason: Footprint 1488m2 vs nomination 50x99ft (~460m2): merged/oversize polygon, model rooted at text dimensions in NE portion only
+Footprint mismatch: {"type": "oversize-merged-footprint", "queueAreaM2": 1488, "textDimsFt": "50x99", "textAreaM2": 460}
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000097.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000097.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000097
-  review: pipeline/manual-review/06000097-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -130,3 +129,31 @@ Status **finished**. GERS `51ca6b1d-704a-421c-87a4-9071394b3525`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**06000097 Enterprise Planing Mill - manual model review**
+
+Status: publishable
+GERS: 51ca6b1d-704a-421c-87a4-9071394b3525
+Script: pipeline/manual/06000097.py
+Packet: models/oregon/by-gers/51ca6b1d-704a-421c-87a4-9071394b3525/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 2-story board-formed concrete, flat parapet, square pilasters recessed bays, plain signage panel between floors, banks of 6/6 sash, sliding loading doors, south parapet higher.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+1988 east addition excluded/labelled in gaps; footprint rectangular main block.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000943.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000943.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000943
-  review: pipeline/manual-review/99000943-REVIEW.md
 quality:
   verdict: held
   held_reason: Single footprint merges five-house Chase Gardens grouping; needs split into individual
@@ -56,4 +55,22 @@ Status **held** — held: Single footprint merges five-house Chase Gardens group
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/99000943-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000943 Chase Gardens Residential Grouping — REVIEW**
+
+Status: **held**
+
+Evidence: Text+photos five houses ensemble.
+
+Iteration (render1 -> render2, vs photos/text): Render1 houses undersized in footprint; enlarged. Render2 held.
+
+Gaps: Held single footprint merges grouping.
+
+Script: `pipeline/manual/99000943.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **held**.

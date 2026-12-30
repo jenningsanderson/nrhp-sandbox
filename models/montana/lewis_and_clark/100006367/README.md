@@ -29,7 +29,7 @@ package: stages.html (zip/S3, not in git)
 
 Bespoke sculpt from scratch in `sculpt.py` (stages: 1 massing,
 2 openings/features, 3 refinement). `candidate.gltf` is stage 3;
-`iteration-1/2/3.png` are renders via `pipeline/render_gltf_png.py`.
+iterations 1/2/3 are renders via `pipeline/render_gltf_png.py`.
 Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `d8fb204a-ac16-43aa-a02f-2e78441ed19c`
@@ -75,7 +75,7 @@ and 4+4 storefront re-framed, panelled bulkheads, corner pilasters, storefront
 head band; main/rear-wing separation via junction notch band, wing trim band,
 segmented rear-wing roof and enlarged chimney; stepped side-wall caps.
 Merged-blob footprint itself unchanged (rematch still coordinator's call).
-`candidate.gltf` is now stage 6; `iteration-6.png` rendered. No index edit.
+`candidate.gltf` is now stage 6; iteration 6 rendered. No index edit.
 
 ## Round 7 improvement (sculptor, not judge — 2026-12-29)
 
@@ -100,12 +100,12 @@ panelled bulkheads, RECESSED central double door with vestibule cheeks
 and step; side/rear/notch fenestration and rear door so the wing is no
 longer blank; rear-wing brick chimney (stage-7 accent = brick).
 `candidate.gltf` is now stage 7 (2,800 tris; bounds x -14.7..16.3,
-h 0.0..6.5, z -12.4..9.3); `iteration-7.png` rendered. No JUDGE.md or
+h 0.0..6.5, z -12.4..9.3); iteration 7 rendered. No JUDGE.md or
 index.yaml edit; not self-judged. NPS PDFs remain not digitized.
 
 ## Round 8 (fix loop, stage 8 — sculptor, not judge)
 
-Judge round-7 largest discrepancy (huge flat grey roof plane overwhelms the low false front, side walls largely blank paneling, sign band blank) addressed: main and wing roofs re-clad as pale segmented deck panels with accent seams/standing seams over the grey plane (glass keeps the roof material, so no material swap); false front strengthened with deeper cornice cap, enlarged paired brackets and parapet panel divisions; sign band given raised panels and rules (lettering still not fabricated; NPS PDFs remain not digitized); side/rear walls given clapboard courses, sash-cross windows with lintels and corner boards. Footprint decomposition remains labelled inference. `iteration-8.png` two-panel standard+opposite/principal. `candidate.gltf` = stage 8 (4,842 tris, 706,458 bytes). No self-judge; JUDGE.md, index.yaml and models-by-gers untouched.
+Judge round-7 largest discrepancy (huge flat grey roof plane overwhelms the low false front, side walls largely blank paneling, sign band blank) addressed: main and wing roofs re-clad as pale segmented deck panels with accent seams/standing seams over the grey plane (glass keeps the roof material, so no material swap); false front strengthened with deeper cornice cap, enlarged paired brackets and parapet panel divisions; sign band given raised panels and rules (lettering still not fabricated; NPS PDFs remain not digitized); side/rear walls given clapboard courses, sash-cross windows with lintels and corner boards. Footprint decomposition remains labelled inference. iteration 8 two-panel standard+opposite/principal. `candidate.gltf` = stage 8 (4,842 tris, 706,458 bytes). No self-judge; JUDGE.md, index.yaml and models-by-gers untouched.
 
 ## Judge reviews
 
@@ -113,7 +113,7 @@ Judge round-7 largest discrepancy (huge flat grey roof plane overwhelms the low 
 
 - Sculptor: d17596af-251b-4edc-a79d-4338d74b9f23
 - Judge: 188c6d7c-979f-44d1-ae55-f89a9674aee7 (different agent; blind — sculptor README/self-assessment not read)
-- Evidence: nomination text/photo where digitized (labelled text-only/not-digitized where not), county index evidence, candidate.gltf bounds (23.1x19.3m bbox, h6.4m; 538 tris), sculptor iteration-3.png, judge-rendered iteration-4-judge.png (4 views).
+- Evidence: nomination text/photo where digitized (labelled text-only/not-digitized where not), county index evidence, candidate.gltf bounds (23.1x19.3m bbox, h6.4m; 538 tris), sculptor iteration 3, judge-rendered iteration 4 (judge) (4 views).
 - Rubric (each /5): Footprint fit, Massing/form, Roof, Facade/openings, Identity/materials/detail.
 - Pass bar: footprint >= 3, no category < 3, mean >= 3.5.
 
@@ -127,7 +127,7 @@ Storefront glazing, entry and paired-bracket cornice intent are present; nominat
 
 ## Round 6 independent blind re-judge (2026-12-29)
 
-- Judge: independent subagent, blind to prior JUDGE.md entries for this ID (not read); scored from iteration-6.png, an opposite-azimuth judge render of candidate.gltf, README evidence/gaps, and candidate bounds/materials. No sculpt.py, candidate, or index.yaml edit by judge.
+- Judge: independent subagent, blind to prior JUDGE.md entries for this ID (not read); scored from iteration 6, an opposite-azimuth judge render of candidate.gltf, README evidence/gaps, and candidate bounds/materials. No sculpt.py, candidate, or index.yaml edit by judge.
 - Scores: massingRoof 3.0, openingsBays 3.0, features 3.0, materials 3.5, footprintFit 2.5, mean 3.0
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: HELD
@@ -136,7 +136,7 @@ Storefront glazing, entry and paired-bracket cornice intent are present; nominat
 
 ## Round 7 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from `iteration-7.png`, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
+- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from iteration 7, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
 - Scores: massingRoof 3.0, openingsBays 3.5, features 3.5, materials 3.5, footprintFit 3.0, mean 3.30
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **HELD**
@@ -145,7 +145,7 @@ Storefront glazing, entry and paired-bracket cornice intent are present; nominat
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `d7d1a0d7f73e3e099090be98932ba1b4197b6799bb3f0001acb4b0072cfd43b4`
 - Scores: massingRoof 3.0, openingsBays 3.5, features 3.5, materials 3.5, footprintFit 3.0, mean 3.30
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000589.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000589.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000589
-  review: pipeline/manual-review/97000589-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 499m2 truncated vs 80x90ft 669m2
@@ -57,3 +56,17 @@ HELD footprint 499m2 truncated vs 80x90ft 669m2
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — HELD footprint 499m2 truncated vs 80x90ft 669m2
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000589 — Kohlhagen Building, Roseburg**
+
+Verdict: HELD — HELD footprint 499m2 truncated vs 80x90ft 669m2
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos 2st brick Commercial Italianate 3 storefronts tin frieze cornice 80x90ft
+Model: eave 7.6m total 8.6m roof flat, rooted in Overture footprint/GERS 9cc16d1f-b7e5-4d82-883a-9d56570e7b66, features storefront,cornice,frieze.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/97000589.py; models/oregon/by-gers/9cc16d1f-b7e5-4d82-883a-9d56570e7b66/model.gltf + metadata.json; renders render1, render2, render3

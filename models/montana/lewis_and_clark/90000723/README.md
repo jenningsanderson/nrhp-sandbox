@@ -29,7 +29,7 @@ package: stages.html (zip/S3, not in git)
 
 Bespoke sculpt from scratch in `sculpt.py` (stages: 1 massing,
 2 openings/features, 3 refinement). `candidate.gltf` is stage 3;
-`iteration-1/2/3.png` are renders via `pipeline/render_gltf_png.py`.
+iterations 1/2/3 are renders via `pipeline/render_gltf_png.py`.
 Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `bdf61312-c44d-4ecf-9fe2-ca45840e00e6`
@@ -65,11 +65,11 @@ Stage 1 cabin+jog+porch roof massing. Stage 2 log posts/railings, sash + plate g
 
 ## Round 5 improvement (sculptor, not judge — 2026-12-29)
 
-East porch rebuilt as attached full-length porch: deck, own subdivided shed roof with fascia beam, thicker log supports, unpeeled-log top/bottom rails + balusters with enlarged central log 'M' on a contrast panel, massive stone chimney (coursed, capped) rising through the porch roof at the north end; board-and-batten strips + 6-light sash rhythm on the east wall, foundation band. Wall baseColorFactor added. `candidate.gltf` is now stage 5; `iteration-5.png` rendered.
+East porch rebuilt as attached full-length porch: deck, own subdivided shed roof with fascia beam, thicker log supports, unpeeled-log top/bottom rails + balusters with enlarged central log 'M' on a contrast panel, massive stone chimney (coursed, capped) rising through the porch roof at the north end; board-and-batten strips + 6-light sash rhythm on the east wall, foundation band. Wall baseColorFactor added. `candidate.gltf` is now stage 5; iteration 5 rendered.
 
 ## Round 6 improvement (sculptor, not judge — 2026-12-29)
 
-Held fix (re-judge: porch/log 'M'/chimney not legible, overscaled roof): all large planes panelized (<=1.5 m), board-and-batten strips + larger sash/door/gable vent on the south gable end and west rear, north plate glass enlarged, east sash enlarged, porch log supports thickened with rafter tails, bold fascia/top rail, enlarged central log 'M' on contrast backing, porch steps, stone chimney coursing + cap, ridge cap, rolled-asphalt seams on both slopes, eave board, foundation piers. `candidate.gltf` is now stage 6 (7,356 tris; bounds x -10.8..10.2, h -0.6..5.9, z -13.1..8.5); `iteration-6.png` rendered. Note: east porch is edge-on in the fixed isometric view; it is modelled full-length on the east elevation.
+Held fix (re-judge: porch/log 'M'/chimney not legible, overscaled roof): all large planes panelized (<=1.5 m), board-and-batten strips + larger sash/door/gable vent on the south gable end and west rear, north plate glass enlarged, east sash enlarged, porch log supports thickened with rafter tails, bold fascia/top rail, enlarged central log 'M' on contrast backing, porch steps, stone chimney coursing + cap, ridge cap, rolled-asphalt seams on both slopes, eave board, foundation piers. `candidate.gltf` is now stage 6 (7,356 tris; bounds x -10.8..10.2, h -0.6..5.9, z -13.1..8.5); iteration 6 rendered. Note: east porch is edge-on in the fixed isometric view; it is modelled full-length on the east elevation.
 
 ## Round 7 improvement (sculptor, not judge — 2026-12-29)
 
@@ -90,12 +90,12 @@ edge, centre steps, foundation piers. Footprint decomposition check:
 footprint in frame uv is u -8.7..8.8 x v 0..10.2 m (17.5x10.2 m),
 consistent with the documented 60x25 ft cabin plus full-length porch;
 no rematch needed. `candidate.gltf` is now stage 7 (10,006 tris; bounds
-x -10.8..10.2, h -0.6..6.5, z -13.1..8.5); `iteration-7.png` rendered.
+x -10.8..10.2, h -0.6..6.5, z -13.1..8.5); iteration 7 rendered.
 No JUDGE.md or index.yaml edit; not self-judged.
 
 ## Round 8 (fix loop, stage 8 — sculptor, not judge)
 
-Judge round-7 largest discrepancy (full-length east porch/log railings/central log 'M' illegible in either azimuth, overscaled green roof, chimney pale striped stack) addressed: porch rebuilt as one clean bay-segmented sloped shed deck with cream fascia over the stepped stage-7 boxes; log posts proud with cream collars; cream top/bottom rails with dark balusters; central 'M' inverted to thick cream logs on a dark backing panel, proud of the railing, with centre steps; porch end railings with diagonal log crosses; chimney reskinned solid stone with three sparse joints, dark cap/flue, rising above the ridge at the north end; main roof lightened to weathered rolled green with horizontal rolled seams on both slopes and a cream ridge cap. `iteration-8.png` is two-panel standard + principal east-porch azimuth (the porch is edge-on in both standard and opposite azimuths). `candidate.gltf` = stage 8 (13,288 tris, 1,922,661 bytes). No self-judge; JUDGE.md, index.yaml and models-by-gers untouched.
+Judge round-7 largest discrepancy (full-length east porch/log railings/central log 'M' illegible in either azimuth, overscaled green roof, chimney pale striped stack) addressed: porch rebuilt as one clean bay-segmented sloped shed deck with cream fascia over the stepped stage-7 boxes; log posts proud with cream collars; cream top/bottom rails with dark balusters; central 'M' inverted to thick cream logs on a dark backing panel, proud of the railing, with centre steps; porch end railings with diagonal log crosses; chimney reskinned solid stone with three sparse joints, dark cap/flue, rising above the ridge at the north end; main roof lightened to weathered rolled green with horizontal rolled seams on both slopes and a cream ridge cap. iteration 8 is two-panel standard + principal east-porch azimuth (the porch is edge-on in both standard and opposite azimuths). `candidate.gltf` = stage 8 (13,288 tris, 1,922,661 bytes). No self-judge; JUDGE.md, index.yaml and models-by-gers untouched.
 
 ## Judge reviews
 
@@ -103,7 +103,7 @@ Judge round-7 largest discrepancy (full-length east porch/log railings/central l
 
 - Sculptor: d17596af-251b-4edc-a79d-4338d74b9f23
 - Judge: 188c6d7c-979f-44d1-ae55-f89a9674aee7 (different agent; blind — sculptor README/self-assessment not read)
-- Evidence: nomination text/photo where digitized (labelled text-only/not-digitized where not), county index evidence, candidate.gltf bounds (20.7x21.3m rotated bbox, h5.8m (nomination 60x25ft = 18.3x7.6m); 1434 tris), sculptor iteration-3.png, judge-rendered iteration-4-judge.png (4 views).
+- Evidence: nomination text/photo where digitized (labelled text-only/not-digitized where not), county index evidence, candidate.gltf bounds (20.7x21.3m rotated bbox, h5.8m (nomination 60x25ft = 18.3x7.6m); 1434 tris), sculptor iteration 3, judge-rendered iteration 4 (judge) (4 views).
 - Rubric (each /5): Footprint fit, Massing/form, Roof, Facade/openings, Identity/materials/detail.
 - Pass bar: footprint >= 3, no category < 3, mean >= 3.5.
 
@@ -118,7 +118,7 @@ Long low lodge mass and green rolled roof are present, and the stone chimney pie
 ## REJUDGE — round 5 (independent re-judge, 2026-12-29)
 
 - Re-judge agent: `21ecf336-9912-4ed8-8361-ca76e05d41be` (did not sculpt/fix this building)
-- Viewed: `iteration-5.png` + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
+- Viewed: iteration 5 + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
 - Scores (massing / openings / features / materials / footprintFit, /5): 3.0 / 2.5 / 2.5 / 3.5 / 3.0 (mean 2.90)
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Note: Overscaled green roof dominates; full-length east porch, log 'M' and massive chimney not legible in iteration-5 view.
@@ -127,7 +127,7 @@ Long low lodge mass and green rolled roof are present, and the stone chimney pie
 ## REJUDGE — round 6 (independent judge round6, 2026-12-29)
 
 - Re-judge agent: independent judge round6 (session unknown; did not sculpt this building)
-- Viewed: `iteration-6.png` + README evidence/round-6 fix + prior JUDGE verdicts + candidate.gltf bounds/materials. No sculpt/index edits.
+- Viewed: iteration 6 + README evidence/round-6 fix + prior JUDGE verdicts + candidate.gltf bounds/materials. No sculpt/index edits.
 - Scores (massing / openings / features / materials / footprintFit, /5): 3.0 / 2.5 / 2.5 / 3.5 / 3.0 (mean 2.90)
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Largest discrepancy: Defining full-length east porch, log railings/central log 'M' and massive stone chimney are still not legible in iteration-6 (porch edge-on/fragmentary at right, chimney pale stacked boxes behind an overscaled-looking green roof plane); README says porch is modelled, but visible identity remains a brown gable end under a dominant roof, with sparse openings and an undocumented round gable vent prominent.
@@ -135,7 +135,7 @@ Long low lodge mass and green rolled roof are present, and the stone chimney pie
 
 ## Round 7 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from `iteration-7.png`, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
+- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from iteration 7, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
 - Scores: massingRoof 3.0, openingsBays 3.0, features 2.5, materials 3.5, footprintFit 3.5, mean 3.10
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **HELD**
@@ -144,7 +144,7 @@ Long low lodge mass and green rolled roof are present, and the stone chimney pie
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `411ddb4bfed03cef8ebac1b08f954e56c1da658c78d73ef82c94e64766a857f2`
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 3.5, footprintFit 3.5, mean 3.40
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5

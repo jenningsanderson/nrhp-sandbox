@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000254.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000254.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000254
-  review: pipeline/manual-review/08000254-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint solid 37x51m rectangle fills H-plan courts between end wings; uniform gabled
@@ -59,3 +58,24 @@ HELD footprint solid 37x51m rectangle fills H-plan courts between end wings; uni
 ## Judge / review summary
 
 Review verdicts: Verdict: held | Verdict: held
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**08000254 — Children's Farm Home School, Corvallis**
+
+Verdict: held
+Source: SUBSTITUTE source labelled (NPS Photos/Text not digitized or embedded in Text); nomination text/description read where available
+Evidence: 1st+raised basement Georgian Revival H-plan school,brick/stucco,central gable+hipped end wings W,central portico,octagonal domed cupola bell tower; Photos PDF not digitized, Text description/plan substitute labelled
+Model: eave 6.8 m, total 10.5 m; GERS 535f0272-2d79-4c44-be20-5e5fbb681214; Overture footprint area 978 m2, queue height 6.1020941734313965, floors None, match score 55.0. Bespoke script pipeline/manual/08000254.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: HELD footprint solid 37x51m rectangle fills H-plan courts between end wings; uniform gabled block misrepresents H massing
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/08000254.py; models/oregon/by-gers/535f0272-2d79-4c44-be20-5e5fbb681214/model.gltf; models/oregon/by-gers/535f0272-2d79-4c44-be20-5e5fbb681214/metadata.json; render1; render2; 08000254-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read and substitute/embedded photos viewed (Photos PDF not digitized, labelled substitute); render2 compared side-by-side.
+Largest discrepancy fix: held confirmed (solid footprint fills H-plan courts); octagonal domed cupola enlarged (TOTAL 10.5->13.0) and central portico strengthened per Sec7 plan/description substitute. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held reason: HELD footprint solid 37x51m rectangle fills H-plan courts between end wings; uniform gabled block misrepresents H massing

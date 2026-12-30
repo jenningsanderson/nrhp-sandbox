@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001469.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001469.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001469
-  review: pipeline/manual-review/87001469-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,23 @@ Status **finished**. GERS `e94d82d0-5d1a-4eb5-b948-ba92002bd717`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001469 — Balch Hotel, Dufur**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 3st rectangular brick hotel 40x72.5ft vernacular Italianate,W front,arched windows,corbelled cornice,concrete front porch,flat roof,photo W/S
+Model: eave 10.5 m, total 11.1 m; GERS e94d82d0-5d1a-4eb5-b948-ba92002bd717; Overture footprint area 262 m2, queue height 7.272518634796143, floors None, match score 72.2. Bespoke script pipeline/manual/87001469.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/87001469.py; models/oregon/by-gers/e94d82d0-5d1a-4eb5-b948-ba92002bd717/model.gltf; models/oregon/by-gers/e94d82d0-5d1a-4eb5-b948-ba92002bd717/metadata.json; render1; render2; 87001469-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: W front porch widened/full-width and corbelled cornice band strengthened per W photo/Sec7 (3-bay front, concrete porch). Regenerated bespoke script (no procedural generator), render3 saved: render3.

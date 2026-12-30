@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001773.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001773.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001773
-  review: pipeline/manual-review/100001773-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -146,3 +145,31 @@ Status **finished**. GERS `fcd1e9c6-cd45-4282-b7b0-0e8f3d26c3b6`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100001773 Foster-Simmons House - manual model review**
+
+Status: publishable
+GERS: fcd1e9c6-cd45-4282-b7b0-0e8f3d26c3b6
+Script: pipeline/manual/100001773.py
+Packet: models/oregon/by-gers/fcd1e9c6-cd45-4282-b7b0-0e8f3d26c3b6/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text-embedded-or-separate-photos
+
+### Evidence read/viewed
+Text read; photos separate/not in Text PDF, 1987 figure + plans viewed: 30x40ft 2.5-story Craftsman, south offset porch concrete piers, east porte-cochere, clapboard/shingle beltcourse, dormers E/W, west oriel.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Nomination photos not digitized in Text PDF; labelled figure/plan-reviewed, not full photo set.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

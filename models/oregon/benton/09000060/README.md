@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000060.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000060.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000060
-  review: pipeline/manual-review/09000060-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,23 @@ Status **finished**. GERS `c394f3f2-5c9b-4c38-8901-acc71dd201de`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**09000060 Whiteside Theatre, Corvallis — PUBLISHABLE**
+
+### Evidence
+Substitute text whitesidetheatre.org/history.html (cache absent, NPS not fetched, NOT photo-reviewed): 1922 Italian Renaissance 70x100ft, cream pressed-concrete-brick front, lattice cornice, cartouche/masks, arched art-glass, basket-weave panels, 1950 neon marquee, 6 door pairs, west red-brick exits. Footprint 21.5x~30m matches.
+
+### Iterations (render1 viewed, fixed, render2 viewed)
+Render1 AZ showed rear/west, front hidden -> flipped AZ to 340. Render2 cream overlay swallowed window/door panels -> thinned/recessed overlay; front arched windows, doors, marquee+blade now read. Flat-roof fan + rear wall painter artifacts remain in render only.
+
+### Gaps
+Heights estimated; ornament simplified; blade sign inferred; photos not viewed.
+
+Script: pipeline/manual/09000060.py; renders render1 / render2. No manifest/progress edits.
+
+### Independent review (render3)
+PUBLISHABLE. Nomination Text cache read; Photos cache is .bad PNG placeholder (not digitized, labelled substitute, not photo-reviewed). Fixes: blade sign centre->SW corner projecting perpendicular (bottom at marquee mid-height), marquee widened 13.5m->spans front, rose-tile box office added between 3+3 door pairs, central arch frame over middle 3 arched windows, basket-weave panels teal->buff, west fire-escape landings. Render3 viewed: front/marquee/blade/box office read; flat-roof fan diagonal is render artifact. Footprint 21.5x~30m = 70x100ft, identity strong.

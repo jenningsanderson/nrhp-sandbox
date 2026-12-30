@@ -58,7 +58,7 @@ south vestibule widened/raised and recessed clear of the conical eave
 (eave overhang reduced 1.04->1.01, vestibule gable to 5.0), steps inside
 polygon; facet sliding windows given head/sill trim so they read. Held
 pending independent judge; index/models-by-gers untouched.
-`candidate.gltf`=stage7, `iteration-7.png` rendered.
+`candidate.gltf`=stage7, iteration 7 rendered.
 
 ## Round 8 fix round (2026-12-29, sculptor not judge) — candidate for re-judge
 Round-7 judge: south vestibule crushed under conical eave; rear-addition
@@ -71,7 +71,7 @@ patchy triangles; trim junction band at y=3.9 decomposes octagon
 (south) from rear addition + east wing (north rectangle); facet
 sliding windows given mullions and deeper sills. Octagon flats vs
 nomination 24 ft sides remains labelled polygon oversize.
-`candidate.gltf`=stage8, `iteration-8.png` two-panel standard+opposite.
+`candidate.gltf`=stage8, iteration 8 two-panel standard+opposite.
 Held pending independent judge; JUDGE.md, index.yaml, models-by-gers
 untouched.
 
@@ -85,7 +85,7 @@ untouched.
 - Pass rule: footprintFit>=3, no category<3, mean>=3.5. Else held.
 - Initial scores (stage 3): massingRoof 4, openingsBays 3.5, features 4, materials 3.5, footprintFit 1, mean 3.2
 - Largest discrepancy: True octagon + conical roof + vestibule/additions are strong evidence-form, but candidate polygon cannot contain octagon+vestibule+rear addition and has no octagon; east clapboard wing read blank.
-- Judge fix: Stage 4 form-only: east-wing clapboard courses + restated windows, vestibule trim. Rendered iteration-4-judge.png. Octagon NOT shrunk to fit polygon.
+- Judge fix: Stage 4 form-only: east-wing clapboard courses + restated windows, vestibule trim. Rendered iteration 4 (judge). Octagon NOT shrunk to fit polygon.
 - Final scores (stage 4 where applied): massingRoof 4, openingsBays 3.5, features 4, materials 4, footprintFit 1, mean 3.3
 - Verdict: HELD
 - Reason: FootprintFit=1.0 <3. Held evidence-form; needs footprint split/rematch in latest Overture.
@@ -93,7 +93,7 @@ untouched.
 
 
 ## Round 6 independent re-judge (2026-12-29, stage 6 candidate)
-Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration-6.png + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
+Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration 6 + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
 Candidate sha256 8536963331181546d74b8a35e25e13abf4a2402f11b99f0f409c358ef3afc7a7.
 Rematch VERIFIED: 291c1ad8-7d09-45c3-938e-b463e33a389c 'Lincoln Community Center' (OSM w259087773, 515 m2, bbox 21.1x30.9 m, centroid -112.683459,46.955358) contains the 404 Main Street address point; 'Lincoln Community Hall' place point at its south edge. Former de7c1e34 at 220 Main was the wrong building. Model bounds match polygon (0.7 m south steps excess only); octagon flats 19.8 m vs nomination 17.7 m is labelled polygon oversize.
 Scores F/M/O/D: 4.0 / 3.5 / 3.0 / 2.5 = 3.25
@@ -104,7 +104,7 @@ Largest fix: apply dull-red log wall baseColorFactor and differentiate east clap
 ## Round 7 independent re-judge (2026-12-29, stage 7 candidate)
 
 Independent critical re-judge agent `b8db2ab1-858d-451c-8f2d-70c019604c1b` (did not sculpt/fix this building).
-Viewed `iteration-7.png` + candidate.gltf materials/extras/bounds + prior
+Viewed iteration 7 + candidate.gltf materials/extras/bounds + prior
 JUDGE/README evidence. Rubric Footprint/anchor, Massing/roof,
 Openings/facade, Detail/material, each /5. Pass bar: footprint >= 3, no
 category < 3, mean >= 3.5. Append only; no sculpt/index/models-by-gers edits.
@@ -120,10 +120,42 @@ Largest remaining fix: Enlarge/clarify south vestibule read; clean rear-addition
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `2a392f787874fd3a9d69c60f65b5fc216a1711c786fef1d841488a8ab8c1e3de`
 - Scores: massingRoof 4.0, openingsBays 3.0, features 3.0, materials 3.5, footprintFit 4.0, mean 3.50
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **PASS**
 - Largest discrepancy: Octagon + 8-sided conical roof identity is unmistakable and correctly sited, dull-red log vs pale clapboard east wing differentiate, and rear roofs are now clean single-material gables. South vestibule still reads small under the conical eave and facet sliding windows are sparse — features/openings at bar, not above it — but no category falls below bar.
 - Impossible / missing evidence: Octagon flats vs nomination 24 ft sides labelled polygon oversize (~12% eave/merge); addition/wing extents inferred.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86003674 — Lincoln Community Hall (Lincoln)**
+
+Verdict: publishable (pending separate reviewer/judge)
+Match: matched-assumptive-footprint-mismatch, score 30.0, tier B, assumptive=True, GERS `de7c1e34-ce3c-4db5-abdd-3cce4c803233`, 13.1 m.
+
+Source: NPS nomination Text + Photos PDFs, cache-first sequential (see groupA.json materials). Section 7/description read and photos viewed before sculpting.
+
+Evidence: 1918 octagonal log hall, 8-sided conical roof, 24 ft sides each with horizontal sliding window, dull red logs, south gabled vestibule double doors, 1920 rear log addition, east clapboard wing, west shed.
+
+Match evidence:
+- MT 200 south side, entrance south; nearest candidate, bbox 32.2x21.3 m area 541 m2, height 4.20 m
+- Total extent fits octagon (17.6 m across flats from 24 ft sides) + east wing + rear addition
+- MISMATCH: candidate polygon is rectangularised/merged blob with no octagon; form from nomination/photos rooted in candidate extent/orientation
+
+Model: bespoke `pipeline/manual/86003674.py` (shared primitives `_lewis_clark_a_builder.py`, adapted from Oregon builder pattern; geometry decisions in the per-ref script; no generator, no Overpass).
+File: `models/montana/lewis_and_clark/models-by-gers/de7c1e34-ce3c-4db5-abdd-3cce4c803233.gltf` (64946 bytes, 404 tris, sha256 21fb4189456f…).
+
+Iterations (2): render1: conical roof read as hip blob, apex too low render2: apex 11.3 m, alternating facet shading, larger south vestibule
+Renders: render1, render2.
+
+Gaps:
+- Footprint polygon does not contain octagon -- coordinator/judge should decide if mismatch demotes to held
+- Addition extents inferred within candidate bbox; log chinking simplified to courses
+- Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run.
+
+### Judge (separate, 2026-12-28) — DEMOTED TO HELD
+Scores 3.5/3/3.5/3.5/1 -> 3.5/3.5/3.5/3.5/1. Form is nomination-true (octagon, conical roof, log courses; white vestibule door frame added, render3) but footprint fit fails: candidate polygon has no octagon, a 24-ft-side octagon is 17.7 m across flats leaving <3.7 m of the 21.3 m polygon depth for vestibule + rear addition, and modelled octagon walls overhang the polygon. Shrinking the octagon to fit would contradict the nomination. Model moved to `conflation/lewis-clark-test/held/86003674.gltf` (held=true, overtureBuildingId=null), publishable GERS file removed. Needs footprint split/rematch. Final: **held**.

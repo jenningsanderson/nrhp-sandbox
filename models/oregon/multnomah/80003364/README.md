@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003364.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003364.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003364
-  review: pipeline/manual-review/80003364-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,42 @@ Status **finished**. GERS `6689a885-1132-405b-9ee7-3836e634190e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003364 — Dooly, Frank E., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Colonial Revival 2.5st 72.5x29.25ft ~35ft high, gable roof pedimented dormers, front 3 bays corner/intermediate Tuscan pilasters modillion eaves, lap siding painted white, S pavilion sleeping porch N solarium, brick chimneys; photo white formal front dormers shutters
+
+Model: bespoke `pipeline/manual/80003364.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 231 m2, GERS `6689a885-1132-405b-9ee7-3836e634190e`).
+Eave 7.4 m, total 11.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+north-end brick chimney pair mass; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/80003364.py`; packet `models/oregon/by-gers/6689a885-1132-405b-9ee7-3836e634190e/model.gltf` +
+`metadata.json` (125710 bytes, sha256 864a2061759f…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/80003364-Text.pdf), nomination photos viewed (conflation/oregon/cache/80003364-Photos.pdf), render2 compared, render3 saved.
+Largest discrepancy fix: three pedimented dormers added (absent in render2), second documented chimney added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

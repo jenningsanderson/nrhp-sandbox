@@ -74,7 +74,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/84000486.py
-          review: pipeline/manual-review/84000486-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 1ed4b4cc-cbdb-4279-86c1-5dfcb368d250
@@ -109,10 +108,6 @@ models:
         - Colours inferred where nomination photos are B&W
         - 'HELD: Footprint 348m2 bbox19x27m merges house with attached garage/additions visible in photo, needs rematch'
         iterations: 3
-        renders:
-        - pipeline/manual-review/84000486-render1.png
-        - pipeline/manual-review/84000486-render2.png
-        - pipeline/manual-review/84000486-render3.png
         footprintMismatch: footprint-mismatch
         matchEvidence:
         - NRHP point 2.0 m from footprint
@@ -124,12 +119,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/84000486.py
-        review: pipeline/manual-review/84000486-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/84000486-render1.png
-        - pipeline/manual-review/84000486-render2.png
-        - pipeline/manual-review/84000486-render3.png
         eaveHeightM: 6.6
         totalHeightM: 10.0
         bytes: 157470
@@ -166,7 +156,6 @@ models:
         reviewer: separate agent (did not sculpt)
         tranche: 29
         fix: held confirmed; azimuth flipped to wrap-veranda front
-        render: pipeline/manual-review/84000486-render3.png
   6e831b01-8a09-4478-b572-f4ab0f738e59:
     gersId: 6e831b01-8a09-4478-b572-f4ab0f738e59
     nrhpRefs:
@@ -232,7 +221,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/12000085.py
-          review: pipeline/manual-review/12000085-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 6e831b01-8a09-4478-b572-f4ab0f738e59
@@ -270,10 +258,6 @@ models:
           on NRHP point, neighbours not modelled'
         - Nomination Photos PDF not digitized (.bad); photo evidence from Text-PDF embedded photos, labelled substitute
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000085-render1.png
-        - pipeline/manual-review/12000085-render2.png
-        - pipeline/manual-review/12000085-render3.png
         footprintMismatch: footprint 75.7x34.9m vs text 60x110ft (18.3x33.5m)
         matchEvidence:
         - NRHP point inside footprint
@@ -286,12 +270,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/12000085.py
-        review: pipeline/manual-review/12000085-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000085-render1.png
-        - pipeline/manual-review/12000085-render2.png
-        - pipeline/manual-review/12000085-render3.png
         eaveHeightM: 7.4
         totalHeightM: 12.2
         bytes: 83090
@@ -393,7 +372,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/93001499.py
-          review: pipeline/manual-review/93001499-REVIEW.md
         held: false
       provenance:
         method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration (2) + independent review
@@ -420,10 +398,6 @@ models:
         - 1-story kitchen addition on alley (N) inside footprint, not separate mass
         footprintMismatch: Footprint 18.8x16.5m/313m2 vs 60x110ft lot; building depth approx, frontages correct
         iterations: 3
-        renders:
-        - pipeline/manual-review/93001499-render1.png
-        - pipeline/manual-review/93001499-render2.png
-        - pipeline/manual-review/93001499-render3.png
         independentReview:
           iteration: 3
           reviewerDidNotSculpt: true
@@ -526,7 +500,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/00000805.py
-          review: pipeline/manual-review/00000805-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 943d760c-b397-4539-84fd-71f441f0467a
@@ -560,10 +533,6 @@ models:
         - Dormer count/placement approximate; paired-window rhythm simplified to even bays
         - Shed additions modelled at documented E/N locations, simplified
         iterations: 3
-        renders:
-        - pipeline/manual-review/00000805-render1.png
-        - pipeline/manual-review/00000805-render2.png
-        - pipeline/manual-review/00000805-render3.png
         footprintMismatch: null
         matchEvidence:
         - NRHP point inside footprint
@@ -577,12 +546,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/00000805.py
-        review: pipeline/manual-review/00000805-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/00000805-render1.png
-        - pipeline/manual-review/00000805-render2.png
-        - pipeline/manual-review/00000805-render3.png
         eaveHeightM: 11.25
         totalHeightM: 19.85
         bytes: 351099
@@ -704,7 +668,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/13000806.py
-          review: pipeline/manual-review/13000806-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: a7437a8f-18ee-4d9e-a2c6-d51b0d5062b5
@@ -738,10 +701,6 @@ models:
         - Unseen elevations inferred plain from footprint; secondary bay rhythm inferred
         - Colours from nomination materials; B&W photos do not document paint colour
         iterations: 3
-        renders:
-        - pipeline/manual-review/13000806-render1.png
-        - pipeline/manual-review/13000806-render2.png
-        - pipeline/manual-review/13000806-render3.png
         footprintMismatch: null
         matchEvidence:
         - exact Overture address inside/on footprint
@@ -753,12 +712,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/13000806.py
-        review: pipeline/manual-review/13000806-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/13000806-render1.png
-        - pipeline/manual-review/13000806-render2.png
-        - pipeline/manual-review/13000806-render3.png
         eaveHeightM: 6.5
         totalHeightM: 8.8
         bytes: 124646
@@ -790,7 +744,6 @@ models:
           section7Reread: true
           photosViewed: nomination photos embedded in Text PDF viewed (separate Photos PDF not digitized)
           render2Compared: true
-          render3: pipeline/manual-review/13000806-render3.png
           fix: hip lowered (TOTAL 9.5->8.8), projecting central W bay + wider pediment/nameplate added
           verdict: publishable
           demotedFromPublishable: false
@@ -806,7 +759,6 @@ models:
         section7Reread: true
         photosViewed: nomination photos embedded in Text PDF viewed (separate Photos PDF not digitized)
         render2Compared: true
-        render3: pipeline/manual-review/13000806-render3.png
         fix: hip lowered (TOTAL 9.5->8.8), projecting central W bay + wider pediment/nameplate added
         verdict: publishable
         demotedFromPublishable: false
@@ -876,7 +828,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/12000964.py
-          review: pipeline/manual-review/12000964-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: cf129209-f052-47b3-ad74-e2eba9048336
@@ -914,10 +865,6 @@ models:
         - Colours inferred where nomination photos are B&W
         - Photos PDF not digitized (PNG placeholder); embedded photos in nomination Text PDF viewed
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000964-render1.png
-        - pipeline/manual-review/12000964-render2.png
-        - pipeline/manual-review/12000964-render3.png
         footprintMismatch: footprint-mismatch
         matchEvidence:
         - exact Overture address inside/on footprint
@@ -930,12 +877,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/12000964.py
-        review: pipeline/manual-review/12000964-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000964-render1.png
-        - pipeline/manual-review/12000964-render2.png
-        - pipeline/manual-review/12000964-render3.png
         eaveHeightM: 4.6
         totalHeightM: 5.3
         bytes: 124088
@@ -976,7 +918,6 @@ models:
         fix: centered east entry added, parapet metal extension band darkened per embedded photos (blue-trim stone facade);
           held confirmed (downtown-block merged footprint)
         demotedByReviewer: false
-        render3: pipeline/manual-review/12000964-render3.png
         sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/12000964-Text.pdf), embedded exterior photos
           in Text PDF viewed (Photos PDF placeholder), render2 compared, render3 saved
       footprintMismatch: footprint-mismatch
@@ -1045,7 +986,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/78002324.py
-          review: pipeline/manual-review/78002324-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: d2acad44-73e7-4603-96a5-8b5f63f2280a
@@ -1080,10 +1020,6 @@ models:
         - Unseen elevations inferred from footprint bay rhythm; undocumented inference
         - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
         iterations: 3
-        renders:
-        - pipeline/manual-review/78002324-render1.png
-        - pipeline/manual-review/78002324-render2.png
-        - pipeline/manual-review/78002324-render3.png
         footprintMismatch: footprint-oversize
         matchEvidence:
         - NRHP point inside footprint
@@ -1098,19 +1034,13 @@ models:
             cornice and belt course; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3
             principal-front azimuth (render2 generally showed rear/side)
           verdict: held
-          render: pipeline/manual-review/78002324-render3.png
           iterations: 3
       state: oregon
       bestModel:
         kind: manual
         path: model.gltf
         script: pipeline/manual/78002324.py
-        review: pipeline/manual-review/78002324-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/78002324-render1.png
-        - pipeline/manual-review/78002324-render2.png
-        - pipeline/manual-review/78002324-render3.png
         eaveHeightM: 7.0
         totalHeightM: 7.8
         bytes: 357111
@@ -1147,7 +1077,6 @@ models:
             cornice and belt course; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3
             principal-front azimuth (render2 generally showed rear/side)
           verdict: held
-          render: pipeline/manual-review/78002324-render3.png
           iterations: 3
       nrhpRefs:
       - '78002324'
@@ -1162,7 +1091,6 @@ models:
           cornice and belt course; held confirmed; length-weighted front-edge selection (tiny segments skipped) and render3
           principal-front azimuth (render2 generally showed rear/side)
         verdict: held
-        render: pipeline/manual-review/78002324-render3.png
         iterations: 3
   eba8d887-22ff-4b1d-98a6-b79eb84338c6:
     gersId: eba8d887-22ff-4b1d-98a6-b79eb84338c6
@@ -1230,7 +1158,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/12000084.py
-          review: pipeline/manual-review/12000084-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: eba8d887-22ff-4b1d-98a6-b79eb84338c6
@@ -1269,10 +1196,6 @@ models:
         - 'HELD: Footprint 1844m2 rectangle 55.6x32.8m vs nomination 110x150ft (33.5x45.7m,1533m2); merges adjacent stone
           building/street extent; needs rematch'
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000084-render1.png
-        - pipeline/manual-review/12000084-render2.png
-        - pipeline/manual-review/12000084-render3.png
         footprintMismatch: footprint-mismatch
         matchEvidence:
         - exact Overture address inside/on footprint
@@ -1284,12 +1207,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/12000084.py
-        review: pipeline/manual-review/12000084-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000084-render1.png
-        - pipeline/manual-review/12000084-render2.png
-        - pipeline/manual-review/12000084-render3.png
         eaveHeightM: 11.4
         totalHeightM: 13.0
         bytes: 273038
@@ -1331,7 +1249,6 @@ models:
         tranche: 27
         fix: held confirmed; window bands added to Main St facade, skylight monitor and parapet pediment reduced
         demotedByReviewer: false
-        render3: pipeline/manual-review/12000084-render3.png
         sourceChecked: nomination Section 7 re-read (cache conflation/oregon/cache/12000084-Text.pdf), embedded exterior photos
           in Text PDF viewed (Photos PDF is stub), render2 compared, render3 saved
   ec8fb6f9-5ccf-424f-a5b3-4a7822162822:
@@ -1408,7 +1325,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/86000844.py
-          review: pipeline/manual-review/86000844-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: ec8fb6f9-5ccf-424f-a5b3-4a7822162822
@@ -1448,10 +1364,6 @@ models:
         - Other 4 contributing buildings not in this GERS packet
         - Heights from 1.5-story text + photo proportion; no Overture height
         iterations: 3
-        renders:
-        - pipeline/manual-review/86000844-render1.png
-        - pipeline/manual-review/86000844-render2.png
-        - pipeline/manual-review/86000844-render3.png
         footprintMismatch: 129m2 square vs rectangular cabin/barn forms in text/photos
         matchEvidence:
         - NRHP point 40.2 m from footprint
@@ -1468,12 +1380,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/86000844.py
-        review: pipeline/manual-review/86000844-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/86000844-render1.png
-        - pipeline/manual-review/86000844-render2.png
-        - pipeline/manual-review/86000844-render3.png
         eaveHeightM: 3.1
         totalHeightM: 5.85
         bytes: 67687
@@ -1600,7 +1507,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/14000961.py
-          review: pipeline/manual-review/14000961-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: faed6184-623f-422d-95b9-18e2cc5929ba
@@ -1633,10 +1539,6 @@ models:
         - Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks;
           palette from nomination material/photo tone where B/W
         iterations: 3
-        renders:
-        - pipeline/manual-review/14000961-render1.png
-        - pipeline/manual-review/14000961-render2.png
-        - pipeline/manual-review/14000961-render3.png
         footprintMismatch: null
         matchEvidence:
         - NRHP point inside footprint
@@ -1648,12 +1550,7 @@ models:
         kind: manual
         path: model.gltf
         script: pipeline/manual/14000961.py
-        review: pipeline/manual-review/14000961-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/14000961-render1.png
-        - pipeline/manual-review/14000961-render2.png
-        - pipeline/manual-review/14000961-render3.png
         eaveHeightM: 7.4
         totalHeightM: 8.1
         bytes: 291161
@@ -1689,7 +1586,6 @@ models:
         finding: stepped stone parapet and one-story office wing were missing (render2 uniform block); stepped parapet, segmental
           stone arches and lower office-wing roofline added per Sec7/embedded photos
         verdict: publishable
-        render: pipeline/manual-review/14000961-render3.png
         iterations: 3
   fe316df3-e5db-4b98-9cfd-4fbb34610f87:
     gersId: fe316df3-e5db-4b98-9cfd-4fbb34610f87
@@ -1756,7 +1652,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/12000083.py
-          review: pipeline/manual-review/12000083-REVIEW.md
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: fe316df3-e5db-4b98-9cfd-4fbb34610f87
@@ -1786,10 +1681,6 @@ models:
         - Unseen elevations inferred from footprint bay rhythm; undocumented inference
         - Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000083-render1.png
-        - pipeline/manual-review/12000083-render2.png
-        - pipeline/manual-review/12000083-render3.png
         footprintMismatch: footprint-shape-mismatch
         matchEvidence:
         - NRHP point inside footprint
@@ -1804,19 +1695,13 @@ models:
             parapet with central raised IOOF panel and pilasters; held confirmed; length-weighted front-edge selection (tiny
             segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side)
           verdict: held
-          render: pipeline/manual-review/12000083-render3.png
           iterations: 3
       state: oregon
       bestModel:
         kind: manual
         path: model.gltf
         script: pipeline/manual/12000083.py
-        review: pipeline/manual-review/12000083-REVIEW.md
         iterations: 3
-        renders:
-        - pipeline/manual-review/12000083-render1.png
-        - pipeline/manual-review/12000083-render2.png
-        - pipeline/manual-review/12000083-render3.png
         eaveHeightM: 7.4
         totalHeightM: 8.6
         bytes: 152604
@@ -1850,7 +1735,6 @@ models:
             parapet with central raised IOOF panel and pilasters; held confirmed; length-weighted front-edge selection (tiny
             segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side)
           verdict: held
-          render: pipeline/manual-review/12000083-render3.png
           iterations: 3
       nrhpRefs:
       - '12000083'
@@ -1865,5 +1749,4 @@ models:
           parapet with central raised IOOF panel and pilasters; held confirmed; length-weighted front-edge selection (tiny
           segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side)
         verdict: held
-        render: pipeline/manual-review/12000083-render3.png
         iterations: 3

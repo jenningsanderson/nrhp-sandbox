@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001886.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001886.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001886
-  review: pipeline/manual-review/76001886-REVIEW.md
 quality:
   verdict: finished
   held_reason: null

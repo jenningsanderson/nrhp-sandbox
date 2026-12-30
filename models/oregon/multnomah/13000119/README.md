@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000119.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000119.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000119
-  review: pipeline/manual-review/13000119-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,42 @@ Status **finished**. GERS `1bbe25e3-e036-473e-a8d9-a2067fe0ccc0`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**13000119 — Bennes, John Virginius and Annice, House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Photos embedded in Text PDF (Photos PDF is stub).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1911 Prairie School/Mediterranean 2st stucco, rectangular plan, low-pitch terra-cotta hip roof ridge perp. front, broad low eaves, partially enclosed front porch, band of vertical windows under eaves, ornamental frieze/planters; photo cream stucco tile hip + porch
+
+Model: bespoke `pipeline/manual/13000119.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 226 m2, GERS `1bbe25e3-e036-473e-a8d9-a2067fe0ccc0`).
+Eave 6.4 m, total 8.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+tile-roof chimney from photo; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/13000119.py`; packet `models/oregon/by-gers/1bbe25e3-e036-473e-a8d9-a2067fe0ccc0/model.gltf` +
+`metadata.json` (113466 bytes, sha256 df10b1c18b6e…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/13000119-Text.pdf), embedded exterior photos in Text PDF viewed (Photos PDF is stub), render2 compared, render3 saved.
+Largest discrepancy fix: render azimuth corrected to west front + south entry (render2 showed south only), south porch reduced to enclosed-porch/canopy scale, west window bank added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

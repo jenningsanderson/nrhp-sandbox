@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001513.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001513.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001513
-  review: pipeline/manual-review/90001513-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 3183m2 includes courts/1957 addition vs historic 100x60ft
@@ -58,3 +57,17 @@ HELD footprint 3183m2 includes courts/1957 addition vs historic 100x60ft
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — HELD footprint 3183m2 includes courts/1957 addition vs historic 100x60ft
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001513 — Irvington Tennis Club, Portland**
+
+Verdict: HELD — HELD footprint 3183m2 includes courts/1957 addition vs historic 100x60ft
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos 1912 Craftsman 2st painted shingles low hip/gable multipane double doors south
+Model: eave 6.2m total 8.6m roof hip, rooted in Overture footprint/GERS 97158be4-caac-42d9-8dd0-675a8f71bf62, features porch,chim1.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/90001513.py; models/oregon/by-gers/97158be4-caac-42d9-8dd0-675a8f71bf62/model.gltf + metadata.json; renders render1, render2, render3

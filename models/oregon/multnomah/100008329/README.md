@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008329.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008329.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008329
-  review: pipeline/manual-review/100008329-REVIEW.md
 quality:
   verdict: held
   held_reason: Nomination not digitized; substitute sources insufficient to verify architectural form
@@ -51,4 +50,22 @@ Status **held** — held: Nomination not digitized; substitute sources insuffici
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/100008329-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100008329 Judge Charles Henry Carey House — REVIEW**
+
+Status: **held**
+
+Evidence: SUBSTITUTE identity only; conservative footprint massing.
+
+Iteration (render1 -> render2, vs photos/text): Render1 retained held render2.
+
+Gaps: Held nomination/substitute insufficient.
+
+Script: `pipeline/manual/100008329.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **held**.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000620.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000620.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000620
-  review: pipeline/manual-review/96000620-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `7b071e48-1bf1-46bd-a609-622b55c2b7f9`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96000620 — Lueddemann, Max and Ollie, House, Madras**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Craftsman bungalow stucco gable hip porch east 3 bay south gable chimneys brackets
+Model: eave 3.4m total 5.8m roof gable, rooted in Overture footprint/GERS 7b071e48-1bf1-46bd-a609-622b55c2b7f9, features porchfull,chim2.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/96000620.py; models/oregon/by-gers/7b071e48-1bf1-46bd-a609-622b55c2b7f9/model.gltf + metadata.json; renders render1, render2, render3

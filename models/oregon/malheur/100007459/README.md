@@ -22,7 +22,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007459.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007459.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007459
-  review: pipeline/manual-review/100007459-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint L-shaped/merged-oversize (30.5m wide, east southern wing undocumented) vs rectangular
@@ -60,3 +59,24 @@ L-shaped footprint 30.5x29.0m/642m2 vs rectangular two-story storefront descript
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100007459 Rex Theater, Vale — REVIEW**
+
+Status: **HELD**
+
+Evidence: Nomination cache Text/Photos are .bad/not digitized; NPS not fetched; nomination photos NOT viewed - no photo-review claim. Substitute web sources labelled in metadata: Wikipedia citing nomination (1928 two-story rectangular storefront Art Deco, projecting metal marquee c.1931, REX red lettering), Restore Oregon (two-story Art Deco, lighted marquee 1931, masonry/brick, box office), theatre site (rebuilt 1928, art deco). Footprint L-shaped 30.5x29.0m/642m2; west 13.7x29m block modelled as theatre, east southern wing lower/plain undocumented.
+
+Iteration (render1 -> render2, vs photo/substitute): Render1: marquee small, parapet slab deck. Render2: marquee enlarged, parapet walls-only; theatre+marquee vs undocumented annex reads clearly as held merged massing.
+
+Gaps/held: HELD: footprint merged/oversize vs rectangular description, east wing undocumented (possible neighbouring building merged by OSM/ML); facade rhythm/colour inferred from substitutes only; Overture 4.27m contradicted by two-story, eave 8.6m estimated. Needs footprint split/rematch + nomination access.
+
+Script: `pipeline/manual/100007459.py` · Renders: render1, render2
+
+### Iteration 3 — Independent review (reviewer did not sculpt)
+Nomination cache Text/Photos are .bad (PNG placeholders, not digitized) - NOT viewed, no photo-review claim; reviewed against labelled substitute sources in metadata/script (Wikipedia citing nomination, Restore Oregon, theatre site) and render2. Largest discrepancies: undocumented east wing given huge invented storefront glazing, marquee front/soffit weak. Fixed: annex openings smaller/plain, upper windows narrower, marquee soffit + taller REX red letter band. Rerun script arg 3, render3 viewed: theatre+marquee vs plain lower wing reads as held merged massing. HELD preserved: L-shaped merged/oversize footprint vs rectangular two-story description, east wing undocumented, nomination unavailable - needs footprint split/rematch + nomination access.
+
+Metadata: iterations=3, independentReview recorded, renders include render3. Held: YES — preserved. Verdict: **held**.

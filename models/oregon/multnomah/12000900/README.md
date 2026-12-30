@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000900.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000900.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000900
-  review: pipeline/manual-review/12000900-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -55,3 +54,42 @@ Status **finished**. GERS `6b6270fd-6780-4e46-9aeb-96ac7bcfdefa`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: shingle upper cladding over brick ground floor (embedded photos), extra dormers, large chimney retained, azimuth to front gable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**12000900 — Rose City Golf Clubhouse (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting. Photos embedded in Text PDF; Photos PDF placeholder/not-digitized, labelled in metadata materials.
+
+Evidence: 1.5-story asymmetrical clubhouse, steep complex gable/hip jerkinhead roofs composition shingle, red brick ground floor combed cedar shingles above, dormers, large brick chimney, segmental-arch multi-pane windows; embedded photos in Text PDF
+
+Model: bespoke `pipeline/manual/12000900.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 675 m2, GERS `6b6270fd-6780-4e46-9aeb-96ac7bcfdefa`).
+Eave 4.2 m, total/ridge 9.5 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+chimney_at(b,b.cx+4,b.cy+2,10.2,s=1.1); dormer(b,b.cx-5,b.cy+4,5.4,w=1.5,d=1.3,h=1.2,yaw=3.14159). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/12000900.py`; packet `models/oregon/by-gers/6b6270fd-6780-4e46-9aeb-96ac7bcfdefa/model.gltf` +
+`metadata.json` (382994 bytes, sha256 11b536f423dc…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: shingle upper cladding over brick ground floor (embedded photos), extra dormers, large chimney retained, azimuth to front gable.
+
+Render3: render3. Verdict: publishable.

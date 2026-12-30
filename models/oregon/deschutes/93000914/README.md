@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000914.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000914.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000914
-  review: pipeline/manual-review/93000914-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,39 @@ Footprint 924m2 rotated complex incl 1957 north addition; east front edge matche
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93000914 Deschutes County Library — manual review (Oregon tranche1 sculpt 3/5)**
+
+Verdict: **publishable**
+GERS: 7a2f403a-5416-42f8-8139-5369367b43a6 · Bend, Deschutes County · 507 NW. Wall St.
+Sources: nomination Text+Photos PDFs fetched cache-first sequentially (2s pauses, no 429) into
+`conflation/oregon/cache/93000914-Text.pdf` / `93000914-Photos.pdf`; pdftotext description read;
+photo pages pdftoppm-rendered and viewed.
+URLs: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000914.pdf · https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000914.pdf · https://npgallery.nps.gov/AssetDetail/NRIS/93000914
+Script: `pipeline/manual/93000914.py` (bespoke, _oregon_builder footprint-rooted, 90001204 pattern).
+Packet: `models/oregon/by-gers/7a2f403a-5416-42f8-8139-5369367b43a6/metadata.json` + `model.gltf` only. Manifest not edited (coordinator).
+
+Evidence:
+- Text: 1-story modified I-plan side-gabled volumes + perpendicular connector, pedimented east portico on square posts, gable louver slits, 2 dormer vents, board-batten band, north addition, metal roof
+- Photos viewed: steep standing-seam east roof, central portico, horizontal siding, window band
+
+Footprint fit: Footprint 924m2 rotated complex incl 1957 north addition; east front edge matches photo orientation. Fit acceptable, addition labelled.
+Match: confidence high, distance 0.0m, area 924m2, evidence ['NRHP point inside footprint', 'exact Overture address inside/on footprint', 'name similarity 0.40'].
+
+Iterations (2):
+Render1 east steep roof/portico vs photo. Render2 portico pediment enlarged.
+Renders: render1, render2 in this directory.
+Note: shared render() is painter's-algorithm preview; diagonal roof/wall triangles can
+cover openings in PNG that are correctly placed in glTF.
+
+Remaining gaps:
+- I-plan volumes composed within rotated footprint; siding texture not modelled; addition massing approx
+
+### Independent review (render3)
+Reviewer did not sculpt this model. Cache-first: read cached nomination text/description and viewed cached photo sheets + render2 (no new fetch).
+Largest discrepancy: east portico/window band under-read vs entrance photos 1-2. Fix: larger portico pediment (6.9m) on stouter posts, dark window-band backing along east front, eave fascia band. Render3 viewed. Verdict unchanged: publishable.
+Iterations: 3. Renders: render1, render2, render3. Metadata iterations=3.

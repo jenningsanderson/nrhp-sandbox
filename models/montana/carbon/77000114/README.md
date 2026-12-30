@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000114.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000114.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000114
-  review: pipeline/manual-review/77000114-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -61,3 +60,20 @@ Footprint 10.1x9.9m L-ish polygon followed; house L-plan reads weakly in ML poly
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**77000114 Ewing-Snell Ranch house, Dryhead — manual review**
+
+Photo viewpoint compared: Front looking west / rear looking east. Nomination Text+Photos PDFs read/viewed 2026-12-24 (cache conflation/batch2/cache/77000114-Text.pdf, 77000114-Photos.pdf).
+
+Iterations: Render1: white front gable oversized, chimney wall-coloured. Render2: gable lowered, brick chimney. Render3: stone chimney cap.
+
+Note: shared render() is a painter's-algorithm preview; diagonal wall triangles can cover openings in the PNG that are correctly placed in the glTF (depth-buffered viewers render them fine).
+
+Remaining gaps: Complex: only matched house modelled; L-plan weak in ML polygon; hip/front-gable junction simplified.
+
+### Independent review (render3) — FIXED, pass with gaps
+Re-read Section 7 (one-story L-plan log, hip roof, front gable, shed porch, massive rear brick chimney), viewed front/rear photos vs render2. Largest: chimney oversized and misplaced, hip too steep, bowtie windows. Fixed: chimney slimmed/lowered/moved to rear wall, ridge 5.2→4.85m; openings quad fix. Render3 viewed: white front gable, porch with two entrances, log walls, chimney behind ridge. Remaining: complex — only matched house modelled; L-plan weak in ML polygon; hip/front-gable junction simplified.

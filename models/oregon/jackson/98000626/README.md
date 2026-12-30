@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000626.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000626.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000626
-  review: pipeline/manual-review/98000626-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,33 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: held (pending separate reviewer) | Verdict: Held after independent review (footprint mismatch retained; needs rematch). independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98000626 — Whited, Harry L., House (Ashland)**
+
+Verdict: held (pending separate reviewer)
+Held reason: Footprint 134m2 full rectangle 13.2x10.1m vs 30x32ft (89m2) house+veranda/bay; oversize rectangle merges rear ell/shed/yard, needs rematch
+
+Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/98000626-Text.pdf` / `98000626-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+
+Evidence: Queen Anne cottage 1.5st L 30x32ft, front-gable+jerkin wing, shiplap, north front, veranda octagonal tent belvedere, cutaway bay, eyebrow dormer.
+
+Model: bespoke `pipeline/manual/98000626.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `ebb37530-4bac-4d58-a32b-2ad9db0234a5` (queue area 134 m2, height 7.36592960357666, floors None, score 76.1). Eave 4.1 m, total 7.9 m, 2 modelled storey(s), roof form `cross`, front compass 90deg. Per-edge opening panels and features (porch, gazebo, bay, chim2) are literal in the script with evidence comments.
+
+Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
+
+Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
+
+Files: script `pipeline/manual/98000626.py`; packet `models/oregon/by-gers/ebb37530-4bac-4d58-a32b-2ad9db0234a5/` (metadata.json + model.gltf only, 89404 bytes, sha256 6fef87a3cdbbea73...); renders render1, render2.
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Held after independent review (footprint mismatch retained; needs rematch).
+
+Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: held: veranda belvedere absent; columned veranda + belvedere added, footprint hold retained.
+
+Regenerated from bespoke `pipeline/manual/98000626.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.

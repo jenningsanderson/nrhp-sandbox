@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000949.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000949.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000949
-  review: pipeline/manual-review/02000949-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `f95e6994-d980-4163-b568-f8db4d3bb687`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02000949 — Brown, Charles and Martha, House, Stayton**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st wood Queen Anne/Foursquare, wrap porch turned posts around corner bay, intersecting hips, ornamental gabled dormers patterned shingles, drop siding; photo front/corner
+Model: eave 6.6 m, total 9.6 m, floors 2, roof hip, front azimuth 90, GERS f95e6994-d980-4163-b568-f8db4d3bb687, footprint area 187 m2, queue height 6.232443809509277, queue floors None, score 78.7. Bespoke features: porch_front(b,FRONT,0.95,2.0,3.3,6); bay_front(b,FRONT,2,EAVE,0.8,2.8); dormers_front(b,FRONT,3,EAVE,TOTAL); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; porch_front(b,FRONT,0.95 -> porch_front(b,FRONT,1.6. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/02000949.py; models/oregon/by-gers/f95e6994-d980-4163-b568-f8db4d3bb687/model.gltf + metadata.json; render1, render2, 02000949-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: wrap porch widened/deepened around corner bay per photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

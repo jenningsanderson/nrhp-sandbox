@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000899.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000899.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000899
-  review: pipeline/manual-review/12000899-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -55,3 +54,30 @@ Status **finished**. GERS `2a25cb5d-40a7-48c1-ba53-c48fee2b2230`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**12000899 — Washington Elementary School (Medford, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: 1931 2st Stripped Classical school, asymmetrical U footprint, flat roof/continuous parapet, smooth stucco, symmetrical E fenestration, two formal E entrances, longer N wing with additions; photos embedded in Text viewed
+
+Model: Overture footprint/GERS `2a25cb5d-40a7-48c1-ba53-c48fee2b2230` roots shape/orientation/size; eave 9 m, total 10.2 m; model bbox approx 73.8 x 69.5 m plan, 9.7 m high. Packet `models/oregon/by-gers/2a25cb5d-40a7-48c1-ba53-c48fee2b2230/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Separate Photos PDF not digitized; embedded Text photos viewed; Unseen elevations inferred plain from footprint; secondary bay rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/12000899.py`, render1, render2, `models/oregon/by-gers/2a25cb5d-40a7-48c1-ba53-c48fee2b2230/model.gltf`, `models/oregon/by-gers/2a25cb5d-40a7-48c1-ba53-c48fee2b2230/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and embedded nomination photos in Text PDF viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: two formal E entrances given arched surrounds + parapet crests per embedded photos. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003460.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003460.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003460
-  review: pipeline/manual-review/100003460-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `7b663147-c4b8-4354-85d1-782945e9125a`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100003460 — Kiernan House, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+embedded photos Italian Villa 1st gray board low hip brackets segmental arch tall windows paired doors porch
+Model: eave 4.6m total 6.2m roof hip, rooted in Overture footprint/GERS 7b663147-c4b8-4354-85d1-782945e9125a, features archwin,porch,columns2,brackets.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100003460.py; models/oregon/by-gers/7b663147-c4b8-4354-85d1-782945e9125a/model.gltf + metadata.json; renders render1, render2, render3

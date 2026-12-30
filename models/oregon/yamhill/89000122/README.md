@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000122.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000122.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000122
-  review: pipeline/manual-review/89000122-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,39 @@ Status **finished**. GERS `32aa6f02-4add-4670-8e30-88e2ac0d7b81`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000122 — Kershaw, Dr. Andrew, House (Willamina)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Colonial Revival 2st hip-roof rectangular volume, 1.5st rear gabled wing, drop siding, wrap porch square posts+balustrade, hip dormers, oval leaded window, polygonal bay; photo front/side
+
+Model: bespoke `pipeline/manual/89000122.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 179 m2, GERS `32aa6f02-4add-4670-8e30-88e2ac0d7b81`).
+Eave 6.4 m, total 9.2 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (gablet(b,FRONT,t=0.5,w=2.0,h0=6.2,h=8.6); chimney_at(b,b.cx,b.cy,9.8)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/89000122.py`; packet `models/oregon/by-gers/32aa6f02-4add-4670-8e30-88e2ac0d7b81/model.gltf` +
+`metadata.json` (107745 bytes, sha256 970a325f51c4…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: bay glass slab split per story; bilateral hip dormers + oval window (Sec7 SE facade), azimuth to facade. Regenerated bespoke script; render3: render3. Verdict: Publishable.

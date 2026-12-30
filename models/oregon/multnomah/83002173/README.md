@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002173.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002173.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002173
-  review: pipeline/manual-review/83002173-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `2c5ffd1a-ac2c-49fd-8a0c-854e0dbe0610`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83002173 — Lytle, Robert F., House, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Mediterranean Colonial stucco red tile hip colossal Ionic portico loggia dormer chimney
+Model: eave 8.2m total 10.8m roof hip, rooted in Overture footprint/GERS 2c5ffd1a-ac2c-49fd-8a0c-854e0dbe0610, features portico6,dorm1,chim1,balustrade.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/83002173.py; models/oregon/by-gers/2c5ffd1a-ac2c-49fd-8a0c-854e0dbe0610/model.gltf + metadata.json; renders render1, render2, render3

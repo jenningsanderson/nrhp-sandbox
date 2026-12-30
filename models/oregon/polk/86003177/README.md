@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003177.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003177.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003177
-  review: pipeline/manual-review/86003177-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -251,3 +250,22 @@ Status **finished**. GERS `95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86003177 — Wheeler, J. A., House, Independence**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st vernacular/Italianate balloon frame, south front, intersecting gable boxed cornice, 2st polygonal front bay, two corner porches, lap siding; SW tower lost 1962 not modelled; photo south
+Model: eave 6.6 m, total 9.4 m, floors 2, roof gable, front azimuth 180, GERS 95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4, footprint area 205 m2, queue height 3.402059555053711, queue floors None, score 78.9. Bespoke features: porch_front(b,FRONT,0.9,1.9,3.2,5); bay_front(b,FRONT,2,EAVE,0.5,3.0); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; pediment_front(b,FRONT,EAVE,TOTAL-0.3,0.35,0.6)  # front gable ornament over polygonal bay. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/86003177.py; models/oregon/by-gers/95651cab-0ac9-4d7d-b2e1-dba7b5c3dee4/model.gltf + metadata.json; render1, render2, 86003177-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: 2st polygonal front bay enlarged + front gable pediment per south photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

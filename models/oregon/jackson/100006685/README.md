@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006685.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006685.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006685
-  review: pipeline/manual-review/100006685-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 790m2/58pts merged hospice wing+garage oversize
@@ -58,3 +57,17 @@ HELD footprint 790m2/58pts merged hospice wing+garage oversize
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — HELD footprint 790m2/58pts merged hospice wing+garage oversize
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100006685 — Holmes, Harry and Eleanor, House, Medford**
+
+Verdict: HELD — HELD footprint 790m2/58pts merged hospice wing+garage oversize
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://heritagedata.prd.state.or.us/historic/index.cfm?do=main.loadFile&load=NR_Noms/SG100006685.pdf
+Evidence: SUBSTITUTE Oregon SHPO nomination PDF: 1939 Paul R Williams Georgian/Colonial Revival 2st stucco masonry, 1st garage wing, pedimented column portico, stucco chimneys
+Model: eave 6.2m total 8.2m roof hip, rooted in Overture footprint/GERS 45e6ca30-e18c-42d0-9f20-0b7b750c6ae5, features portico4,chim2.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100006685.py; models/oregon/by-gers/45e6ca30-e18c-42d0-9f20-0b7b750c6ae5/model.gltf + metadata.json; renders render1, render2, render3

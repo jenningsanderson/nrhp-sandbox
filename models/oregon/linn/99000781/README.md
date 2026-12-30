@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000781.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000781.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000781
-  review: pipeline/manual-review/99000781-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -55,3 +54,42 @@ Status **finished**. GERS `d078374c-c4f7-44ab-9ef9-5eaab9d8a96e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: Gothic-arch end enlarged to photo profile (laminated rafters foundation-to-ridge), hayhood added, azimuth to north end; side shed in footprint retained
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000781 — Macpherson, Hector and Margaret, Barn (Albany)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1924-25 end-opening 3-aisle dairy barn 34x110ft, Gothic laminated-rafter roof metal-clad, hayhood, 16 windows side elevations, open shed rear east; footprint area matches
+
+Model: bespoke `pipeline/manual/99000781.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 341 m2, GERS `d078374c-c4f7-44ab-9ef9-5eaab9d8a96e`).
+Eave 4.2 m, total/ridge 9.5 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+gablet(b,FRONT,t=0.5,w=2.4,h0=5.5,h=9.8). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/99000781.py`; packet `models/oregon/by-gers/d078374c-c4f7-44ab-9ef9-5eaab9d8a96e/model.gltf` +
+`metadata.json` (84201 bytes, sha256 508f5aed44ac…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: Gothic-arch end enlarged to photo profile (laminated rafters foundation-to-ridge), hayhood added, azimuth to north end; side shed in footprint retained.
+
+Render3: render3. Verdict: publishable.

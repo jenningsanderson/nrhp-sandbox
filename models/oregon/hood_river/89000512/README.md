@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000512.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000512.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000512
-  review: pipeline/manual-review/89000512-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,42 @@ Status **finished**. GERS `7271ba75-c529-4214-b61c-5411decc859b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000512 — Duckwall, John C., House (Hood River)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/89000512-Text.pdf`, `89000512-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination: Vernacular/Colonial Revival 1.5st rectangular beveled siding full daylight basement south side Oak St hillside, intersecting gable composition roof boxed eaves, 2 brick chimneys corbelled caps, 1-over-1 sash cornice moldings black shutters upper, shallow bays north/west, curvilinear 1st porch north(front)/east eight large Tuscan posts; photos north/east bay porch gable
+
+Model: bespoke `pipeline/manual/89000512.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 239 m2, GERS `7271ba75-c529-4214-b61c-5411decc859b`).
+Eave 4.8 m, total 7.6 m, roof `gable_perp`, floors/opening rows 2,
+front azimuth ~0deg. Features written in script: porch, bay, chimney2.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Curvilinear porch approximated straight. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/89000512.py`; packet `models/oregon/by-gers/7271ba75-c529-4214-b61c-5411decc859b/model.gltf` +
+`metadata.json` (119151 bytes, sha256 6a86a2444d72…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/89000512-Text.pdf`), nomination photos viewed (`89000512-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: curvilinear porch wraps north and east elevations (Sec7/photo), only north porch was modelled; east porch added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

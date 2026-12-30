@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002507.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002507.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002507
-  review: pipeline/manual-review/87002507-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -62,3 +61,19 @@ MAJOR: Overture polygon is a 15.0x26.7m irregular blob, not the circular/semicir
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87002507 Northern Pacific Settling Tanks — manual review**
+
+Sources: nomination Text (read, S7/description) + Photos pp.1,3 (east, SW tank) (viewed). Script `pipeline/manual/87002507.py`; renders render1, render2.
+
+Render1: centre block blank east face, tank dormer oversized. Render2: two conical-roof round tanks (concrete lower/board upper) joined by 2-story gable centre + west shed, overhead doors. Remaining: footprint blob vs circular tanks flagged major; caretaker residence excluded; tank sizes estimated to extent.
+
+Note: shared render() is a painter's-sort preview; occasional triangle interleaving (window trim, sign panels) is a preview artifact, glTF geometry is depth-tested in viewers. Gaps/footprintMismatch/heights recorded in model metadata.json.
+
+### Independent review 2026-12-24 — verdict: fixed/held
+
+Render3 (az35) vs Photos pp.1,3 + text. Largest: tank walls 3.7m vs text 10ft to eaves (6ft concrete + 4ft frame); both tanks full circles vs 'semi-circular and circular'. Fixed walls to 3.05m (concrete 1.83m), north tank semicircular flat side to centre, lower cone apexes. footprintMismatch VERIFIED HONEST: footprint is 15.0x26.7m 6-point blob (x -8.4..6.6, y -13.3..13.4), not circular; extends ~4.5m north beyond semicircular tank, updated in metadata. HELD on tank diameters/positions (no plan dimensions in text, estimated) and shed orientation. Total 7.9m (centre) glTF-verified.

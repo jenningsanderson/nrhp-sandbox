@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000049.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000049.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000049
-  review: pipeline/manual-review/89000049-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -140,3 +139,31 @@ Status **finished**. GERS `34dec750-5e80-4a46-89b3-27c4016855c1`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000049 Elliott, Marion Reed, House - manual model review**
+
+Status: publishable
+GERS: 34dec750-5e80-4a46-89b3-27c4016855c1
+Script: pipeline/manual/89000049.py
+Packet: models/oregon/by-gers/34dec750-5e80-4a46-89b3-27c4016855c1/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 2.5-story Queen Anne/Colonial weatherboard, basalt foundation, cross-axial pedimented gables, south pavilion polygonal bay + wrap veranda Tuscan, tall narrow windows.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+NRHP point 12m from footprint; footprint dims plausible for house, publishable with note.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

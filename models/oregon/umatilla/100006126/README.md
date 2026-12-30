@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006126.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006126.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006126
-  review: pipeline/manual-review/100006126-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -152,3 +151,40 @@ Status **finished**. GERS `cb9773c7-30f8-4a38-b242-1bf272cbb86f`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Rice, Gonzalez M. and Maude R., House (100006126) — tranche 8 sculptor review**
+
+- Status: **publishable**
+- GERS: `cb9773c7-30f8-4a38-b242-1bf272cbb86f`
+- Script: `pipeline/manual/100006126.py`
+- Packet: `models/oregon/by-gers/cb9773c7-30f8-4a38-b242-1bf272cbb86f/model.gltf` + `metadata.json`
+- Renders: render1, render2
+- Source: SUBSTITUTE (labelled in metadata materials/evidence; nomination not digitized)
+- Method: bespoke manual sculpt from description + pictures; Overture footprint/GERS roots/orients and sizes the model; NRHP nomination is canonical for form/materials; no generic generator, no photo textures. Separate reviewer to follow (not this sculptor pass).
+
+### Materials
+- substituteSummaryPhoto: https://realestateagentpdx.com/10-new-oregon-homes-and-places-added-to-the-national-historic-registry/20864 
+- nrhpAsset: https://npgallery.nps.gov/AssetDetail/NRIS/100006126 
+
+### Evidence read/viewed
+SUBSTITUTE (NPS not digitized): 1915 side-gabled Colonial Revival; c1930 south photo viewed: pedimented south gable with Palladian window, 2.5-story white siding, full south porch with balcony above, east-slope dormers, tall brick chimney, east side porch.
+
+### Iterations
+1. Sculpted bespoke form/openings/roof/features from Section 7 + photos (or labelled substitute), rooted in the actual Overture footprint polygon; rendered render1 and compared against photos/text.
+2. Fixed largest render-vs-photo/text discrepancies (massing/roof/porch/tower/feature placement, viewpoint, floating or misplaced elements where seen); re-rendered render2 and re-checked.
+
+### Gaps / footprint
+Nomination Text/Photos return PNG placeholder; substitute summary+photo only, north/rear undocumented.
+- Footprint mismatch: None
+- Unseen/undocumented elevations are inferred only where stated in gaps; uncertainty is labelled rather than smoothed over.
+
+### Independent review (separate reviewer agent)
+- Reviewer: separate reviewer agent — did NOT sculpt this model (tranche 8 independent review).
+- Method: re-read nomination Section 7 in `conflation/oregon/cache` (substitute/text-only where not digitized, as labelled above), viewed nomination photos/substitute and render2, compared massing/roof/openings/footprint dimensions against text+photos.
+- Largest discrepancy fixed: south porch had only a floating slab/balcony rail in render2; added 6 porch columns, balcony rail with balusters, side-porch posts (substitute c.1930 photo).
+- Iteration: fix applied in `pipeline/manual/100006126.py`; regenerated `model.gltf`; rendered and re-checked render3 (iteration 3).
+- Verdict: **publishable**. Quality over count; no procedural generator used.

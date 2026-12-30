@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000677.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000677.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000677
-  review: pipeline/manual-review/87000677-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `c8db64bb-63ea-43af-9bef-9f410bb06d93`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000677 — Honeyman, David T. and Nan Wood, House, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination: 2st+attic Colonial Revival weatherboards low truncated hip full-length 2st portico 6 Composite columns entablature attic balustrade tripartite French doors 12/12 sash photo east
+Model: eave 7.6m total 9.2m roof hip, rooted in Overture footprint/GERS c8db64bb-63ea-43af-9bef-9f410bb06d93, features portico6,balustrade.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/87000677.py; models/oregon/by-gers/c8db64bb-63ea-43af-9bef-9f410bb06d93/model.gltf + metadata.json; renders render1, render2, render3

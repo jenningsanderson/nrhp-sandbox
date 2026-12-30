@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000900.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000900.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000900
-  review: pipeline/manual-review/97000900-REVIEW.md
 quality:
   verdict: held
   held_reason: 'footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2)'
@@ -60,3 +59,42 @@ footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2)
 ## Judge / review summary
 
 Review verdicts: Verdict: Held — footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2) independentReview: arched window narrowed, crenelated tower total corrected, azimuth to front; held confirmed (66m2 fragment vs 46x50ft church)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000900 — Echo Methodist Church (Echo)**
+
+Verdict: Held — footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2-story T-plan Gothic church 46x50ft, weatherboard stone foundation, moderately pitched gable wood shakes, crenelated corner tower 10x10ft (steeple removed), large arched N/W windows, hip east addition; footprint 66m2 fragment
+
+Model: bespoke `pipeline/manual/97000900.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 66 m2, GERS `93f0c0d1-034e-496c-ae5b-fe57e7993182`).
+Eave 6.4 m, total/ridge 10.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+HELD: footprint clearly wrong/merged/fragment vs nomination (see verdict); model exists but must be excluded from manifest.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+arch_front(b,FRONT,t=0.5,w=2.6,h0=1.8,h1=5.8). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/97000900.py`; packet `models/oregon/by-gers/93f0c0d1-034e-496c-ae5b-fe57e7993182/model.gltf` +
+`metadata.json` (107923 bytes, sha256 1a7d695b1b70…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: arched window narrowed, crenelated tower total corrected, azimuth to front; held confirmed (66m2 fragment vs 46x50ft church).
+
+Render3: render3. Verdict: held. Held reason: footprint-fragment: 66m2/10.1x6.5m vs church 46x50ft (~214m2).

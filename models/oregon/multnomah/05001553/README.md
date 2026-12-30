@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001553.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001553.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001553
-  review: pipeline/manual-review/05001553-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint one parcel vs two interconnected buildings
@@ -57,3 +56,17 @@ HELD footprint one parcel vs two interconnected buildings
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — HELD footprint one parcel vs two interconnected buildings
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**05001553 — Lombard Automobile Buildings, Portland**
+
+Verdict: HELD — HELD footprint one parcel vs two interconnected buildings
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos auto showrooms 3st red brick east 6 bays storefronts beltcourse grouped windows
+Model: eave 13.0m total 14.2m roof flat, rooted in Overture footprint/GERS 8da34bd5-04bf-4528-94b0-e7b05680a085, features storefront,beltcourse.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/05001553.py; models/oregon/by-gers/8da34bd5-04bf-4528-94b0-e7b05680a085/model.gltf + metadata.json; renders render1, render2, render3

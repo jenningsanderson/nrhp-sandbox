@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000680.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000680.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000680
-  review: pipeline/manual-review/87000680-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,23 @@ Status **finished**. GERS `99e8e6b9-c283-4dda-8023-f5c2933301f2`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000680 — Mt. Hood School House, Mt. Hood**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1st+basement frame school weatherboard,hip roof,W gable porch,square shingle belfry flared base hip cap,1925 gymnasium wing in T footprint,photo W+side
+Model: eave 4.6 m, total 8.2 m; GERS 99e8e6b9-c283-4dda-8023-f5c2933301f2; Overture footprint area 688 m2, queue height 4.990344524383545, floors None, match score 63.0. Bespoke script pipeline/manual/87000680.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/87000680.py; models/oregon/by-gers/99e8e6b9-c283-4dda-8023-f5c2933301f2/model.gltf; models/oregon/by-gers/99e8e6b9-c283-4dda-8023-f5c2933301f2/metadata.json; render1; render2; 87000680-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: square shingle belfry with hip cap repositioned/enlarged over W porch slope and porch widened per W photo/Sec7; TOTAL corrected 8.2->11.0 for belfry. Regenerated bespoke script (no procedural generator), render3 saved: render3.

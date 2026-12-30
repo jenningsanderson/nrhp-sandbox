@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001566.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001566.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001566
-  review: pipeline/manual-review/91001566-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -156,3 +155,31 @@ Status **finished**. GERS `f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91001566 Gamma Phi Beta Sorority House - manual model review**
+
+Status: publishable
+GERS: f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053
+Script: pipeline/manual/91001566.py
+Packet: models/oregon/by-gers/f8df46c4-f8f7-4f9a-8f53-23dfe2d0e053/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: Tudor Revival 2.5-story T-plan, brick first / stucco half-timber upper, octagonal tower Tudor arch conical roof, south terrace, complex gable/hip, 1959 wing in footprint.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Tower octagon approximated square; queue height 6.3m too low for 2.5 stories+tower, modelled from photos.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

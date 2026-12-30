@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001966.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001966.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001966
-  review: pipeline/manual-review/82001966-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,22 @@ Status **finished**. GERS `c5a0c780-80c9-40ae-b3d1-d3c8d6ef2a6c`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. | Verdict: publishable, held=false preserved (no demotion). independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82001966 Charles C. Babcock House, Oregon City — manual review**
+
+Sources: nomination Text+Photos cache read/viewed. Footprint rotated NW-SE, front NW, includes porches/bays vs 25x55ft body — publishable.
+Model: Queen Anne shiplap, rock foundation, steep front+side cross gables w/ shingle ends/ornament band, rear 1.5-story clipped-gable wing, front shed porch w/ pediment/posts/lattice, polygonal front bay, 2-story NE bay, side/rear porches, library hood, 2 chimneys, tall 1/1 sash.
+Render1: rear wing tray parapet, viewpoint side-on, chimney dominating. Fix: eave trim front-block only, rear overlay+hip covers wall top, AZ215, chimney moved/narrowed.
+Render2 vs photo: front gable/porch/bay match. Gaps: siding colour inferred, cross-gable positions photo-derived.
+Verdict: publishable.
+
+### Independent review (iteration 3)
+Reviewer did not sculpt original. Re-read cached nomination Text, viewed cached Photos (first 3 photo pages), render2, script and metadata.
+Largest discrepancy: Front facade blank above porch (missing 2nd-floor sash) and ornament band was a blank white bar; gable/chimney colours too flat/red vs photos.
+Fix: Added front 2nd-floor sash pair, segmented Eastlake ornament band, darker shingle gable material, narrowed/darkened exterior chimney. Reran script with render3 and viewed render3.
+Render3: steep front gable+ornament, upper sash, porch pediment/door, polygonal bay read. Remaining: siding colour inferred, cross-gable/porch positions photo-derived, painter artifacts on side porches.
+Verdict: publishable, held=false preserved (no demotion).

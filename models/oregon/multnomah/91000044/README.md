@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000044.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000044.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000044
-  review: pipeline/manual-review/91000044-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `7aa99234-60d1-41d1-879d-d2e9a24c156b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000044 — Regent Apartments, Portland**
+
+Verdict: publishable
+Source: Nomination text (Section 7) read + nomination photos viewed, cache-first sequential NPS fetch
+Evidence: 5st Moderne/Art Deco varicolored buff brick flat parapet chevron brickwork, strip pilasters rusticated headers, courtyard plan, steel windows; photo SW corner
+Model: eave 15.5m total 16.4m, rooted in Overture footprint/GERS 7aa99234-60d1-41d1-879d-d2e9a24c156b (964m2), bespoke script pipeline/manual/91000044.py.
+Iterations: render1 viewed vs photo/text (contact sheets); render2 fixes largest discrepancies — window scale reduced to sash proportions, dormers seated on roof slope (were floating), chimney moved to ridge, flat-roof cap slab tested then removed where rotated footprint caused overhang (fan+parapet geometry retained), turret enlarged, portico columns pulled to porch slab, Golf Club eave raised / Patton roof to hip where applicable. Separate reviewer to follow (not sculptor).
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/91000044.py; models/oregon/by-gers/7aa99234-60d1-41d1-879d-d2e9a24c156b/model.gltf + metadata.json; renders render1, render2
+
+
+### Independent review (separate agent, did not sculpt) — 2026-12-27
+- Sources re-read/viewed: nomination Text PDF Section 7 + Photos PDF in cache + render2. Scanned PDFs have no text layer; Section 7 pages and photo pages were rendered and read as images.
+- Largest discrepancy vs render2 fixed in bespoke script `pipeline/manual/91000044.py`: parapet deck cap respecting courtyard notch + chevron/strip-pilaster bands.
+- Regenerated glTF; render3: render3 (viewed on render2/render3 contact sheet; some azimuths show rear elevation, front features are on the script FRONT edge).
+- Verdict: **publishable**.
+- Remaining gaps: unseen elevations inferred plain; no photo textures; heights/footprint rooted in Overture queue geometry as before.

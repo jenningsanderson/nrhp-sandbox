@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001777.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001777.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001777
-  review: pipeline/manual-review/92001777-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -61,3 +60,19 @@ None major: 8.1x32.8m N-S footprint matches long block, narrow south false front
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001777 Baldwin Building — manual review**
+
+Sources: nomination Text (read, S7/description) + Photos pp.1,3,5 (SE) (viewed). Script `pipeline/manual/92001777.py`; renders render1, render2.
+
+Render1 (az35): false front edge-on, builder fan roof twisted, bowtie windows. Render2 (az0, SE like photo): planar gable prism, panel openings, false front + sign band + lattice piers + post canopy over recessed storefront dominate south end, long east wall recedes. Remaining: cutaway cant simplified, Greek-fret sash/molded panels omitted.
+
+Note: shared render() is a painter's-sort preview; occasional triangle interleaving (window trim, sign panels) is a preview artifact, glTF geometry is depth-tested in viewers. Gaps/footprintMismatch/heights recorded in model metadata.json.
+
+### Independent review 2026-12-24 — verdict: fixed
+
+Render3 (az0, SE) viewed vs Photos pp.3,5. Largest discrepancy was the storefront: sloped 62%-width awning + centred door vs photo full-width flat false-front soffit on posts, recessed displays and west double doors. Fixed canopy/posts/openings; east wall 6 evenly-spaced tall windows -> 3 windows + small multi-light band flanking sliding door (photo p.5/text). Remaining: cutaway cant, Greek-fret sash, lattice detail simplified; painter-sort roof interleaving in preview only. Heights: eave 3.8/total 6.45m estimate labelled, glTF maxY verified 6.45.

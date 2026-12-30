@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002780.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002780.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002780
-  review: pipeline/manual-review/86002780-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -59,3 +58,27 @@ Footprint 13.5x17.2m/170m2 likely includes porch; indep review: porch columns/ra
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002780 Hoyt House — manual review**
+
+Sources read/viewed: Text + Photo p1 looking NE. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
+
+Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
+
+- Iter1 dormers tiny slabs -> iter2 enlarged west+south hip dormers, full-width west porch, south bay, north 6 windows.
+
+Remaining gaps/inference: Leaded glass/lattice simplified; dormer caps slab-like.
+
+Script: pipeline/manual/86002780.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
+
+### Independent review (2026-12-24, not sculptor) — fixed
+
+Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
+
+Fixed largest discrepancies: Porch projected beyond porch-inclusive polygon - removed projecting slab, four columns + solid rail at west polygon edge under hip, front door/picture window inset 1.9m behind columns; south bay yaw sign corrected + glass. Bowtie openings fixed.
+
+Remaining gaps: Leaded/diamond glass + lattice simplified; dormer caps slab-like; west front not visible in az35 render3 (back-side view) - verify in 3D.

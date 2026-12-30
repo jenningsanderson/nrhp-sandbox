@@ -57,7 +57,7 @@ turret openings added (3 faces x 3 floors, was blank cylinder); wraparound
 porch given sloped shed roofs + fascia (was thin flat slab); stale extras
 heightNote claiming inferred/not-sited placeholder replaced with rematch
 truth. Held pending independent judge; index/models-by-gers untouched.
-`candidate.gltf`=stage7, `iteration-7.png` rendered.
+`candidate.gltf`=stage7, iteration 7 rendered.
 
 ## Judge reviews
 
@@ -69,7 +69,7 @@ truth. Held pending independent judge; index/models-by-gers untouched.
 - Pass rule: footprintFit>=3, no category<3, mean>=3.5. Else held.
 - Initial scores (stage 3): massingRoof 2.5, openingsBays 2.5, features 2, materials 2, footprintFit 1, mean 2.0
 - Largest discrepancy: Essentially all architectural detail is inferred placeholder massing (only 3-storey/20-room/address in available evidence); candidate footprint already finished as Kluge House 70000358 and 65 m2 cannot be the mansion. Nomination Section 7/photos not read in tranche evidence.
-- Judge fix: No stage-4 fix feasible: adding detail would fabricate unsourced architecture. No iteration-4-judge.png created; candidate left at stage 3.
+- Judge fix: No stage-4 fix feasible: adding detail would fabricate unsourced architecture. No iteration 4 (judge) created; candidate left at stage 3.
 - Final scores (stage 4 where applied): massingRoof 2.5, openingsBays 2.5, features 2, materials 2, footprintFit 1, mean 2.0
 - Verdict: HELD
 - Reason: FootprintFit=1.0 and every category <3, mean 2.0. Held; needs true-footprint rematch plus nomination text/photos read before any real sculpt.
@@ -77,7 +77,7 @@ truth. Held pending independent judge; index/models-by-gers untouched.
 
 
 ## Round 6 independent re-judge (2026-12-29, stage 6 candidate)
-Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration-6.png + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
+Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration 6 + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
 Candidate sha256 d06ed38697e8fc1c2c34e66661fd4235397cb4d3623e0c9eb84294cba1a9c18e.
 Rematch VERIFIED: 0b7daa55-8f2a-49f1-8b7c-5553a4ab61a4 'Original Governor's Mansion' (OSM w493738878, 251 m2, bbox 22.5x21.0 m, centroid -112.035122,46.587844) contains the 304 North Ewing Street address point, place point adjacent; index locator ~1.24 km off is superseded. Model bounds sit inside polygon bounds.
 Scores F/M/O/D: 4.0 / 3.5 / 3.0 / 2.5 = 3.25
@@ -88,7 +88,7 @@ Largest fix: apply pressed-brick wall baseColorFactor, add turret openings, give
 ## Round 7 independent re-judge (2026-12-29, stage 7 candidate)
 
 Independent critical re-judge agent `b8db2ab1-858d-451c-8f2d-70c019604c1b` (did not sculpt/fix this building).
-Viewed `iteration-7.png` + candidate.gltf materials/extras/bounds + prior
+Viewed iteration 7 + candidate.gltf materials/extras/bounds + prior
 JUDGE/README evidence. Rubric Footprint/anchor, Massing/roof,
 Openings/facade, Detail/material, each /5. Pass bar: footprint >= 3, no
 category < 3, mean >= 3.5. Append only; no sculpt/index/models-by-gers edits.
@@ -101,3 +101,35 @@ Pressed-brick baseColorFactor, turret openings 3 faces x 3 floors, sloped porch 
 Largest remaining fix: None blocking; optional fenestration/porch-column strengthening.
 
 **Verdict: PASS**
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**70000357 — Former Montana Executive Mansion (Helena)**
+
+Verdict: held (pending separate reviewer/judge)
+Match: held-wrong-footprint-duplicate-claim, score 26.2, tier X, assumptive=False, GERS `95eeca2a-095b-43b9-9284-6133eba8870c`, 22.6 m.
+
+Source: NPS nomination Text + Photos PDFs, cache-first sequential (see groupA.json materials). Section 7/description read and photos viewed before sculpting.
+
+Evidence: 3-story brick Victorian mansion, offset roof, turrets/cupolas/chimneys, wraparound porch, gabled dormer, arched north opening.
+
+Match evidence:
+- Candidate alreadyMatched=true; county index already finished this GERS as Kluge House 70000358
+- Candidate is 10.5x6.2 m rotated rectangle, area 65 m2 -- cannot be 3-story 20-room Chessman Mansion
+- Nomination: 3-story pressed brick Victorian, Cass Gilbert 1884-85, turrets/cupolas, wraparound porch; carriage house also stands (candidate may be a secondary building, but it is already claimed)
+
+Model: bespoke `pipeline/manual/70000357.py` (shared primitives `_lewis_clark_a_builder.py`, adapted from Oregon builder pattern; geometry decisions in the per-ref script; no generator, no Overpass).
+File: `conflation/lewis-clark-test/held/70000357.gltf` (144632 bytes, 962 tris, sha256 44b65cc0d1bb…).
+
+Iterations (2): Evidence-form model only (nominal 14x12 m, NOT candidate footprint, NOT sited): render1 porch/dormer crude render2: steeper roof, front gabled dormer, thinner porch roof; glTF extras held=true, overtureBuildingId=null
+Renders: render1, render2.
+
+Gaps:
+- Needs rematch to true mansion footprint (queue candidates 2/3 also implausible: 27 m2 shed; 145 m2 irregular at 59.8 m -- not verified)
+- Evidence-form dimensions inferred, nomination gives none; do not publish as sited
+- Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run.
+
+### Judge (separate, 2026-12-28)
+**Held confirmed.** Candidate already finished as Kluge House 70000358; 65 m2 cannot be the 3-story mansion. Evidence-form only, held=true/overtureBuildingId=null verified. Needs rematch to true footprint.

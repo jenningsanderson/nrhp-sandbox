@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003103.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003103.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003103
-  review: pipeline/manual-review/84003103-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,42 @@ Status **finished**. GERS `44583b6d-0c11-45b9-ac14-8f5911dd35cd`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: porch reduced to photo deck scale (later removed, noted), central front gable retained, azimuth to front; Sec7 78x50ft dims inconsistent with photo/footprint scale, flagged not demoted
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84003103 — Fanno, Augustus, Farmhouse (Beaverton)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1.5-story farmhouse steep gable asphalt over cedar, central front gable, rear ell, clapboard wide frieze boxed cornice returns, 6/6 windows, porch deck (later removed); photo front/side; nomination dims OCR 78x50ft treated as suspect vs footprint/photo scale
+
+Model: bespoke `pipeline/manual/84003103.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 106 m2, GERS `44583b6d-0c11-45b9-ac14-8f5911dd35cd`).
+Eave 4.4 m, total/ridge 7.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+gablet(b,FRONT,t=0.5,w=2.8,h0=4.2,h=7.9); chimney_at(b,b.cx+2,b.cy-2,8.4). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/84003103.py`; packet `models/oregon/by-gers/44583b6d-0c11-45b9-ac14-8f5911dd35cd/model.gltf` +
+`metadata.json` (83964 bytes, sha256 33ae983da918…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: porch reduced to photo deck scale (later removed, noted), central front gable retained, azimuth to front; Sec7 78x50ft dims inconsistent with photo/footprint scale, flagged not demoted.
+
+Render3: render3. Verdict: publishable.

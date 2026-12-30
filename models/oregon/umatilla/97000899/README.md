@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000899.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000899.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000899
-  review: pipeline/manual-review/97000899-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -142,3 +141,31 @@ Status **finished**. GERS `98bbfbc3-6532-45c2-879f-25450976bb39`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000899 Echo City Hall - manual model review**
+
+Status: publishable
+GERS: 98bbfbc3-6532-45c2-879f-25450976bb39
+Script: pipeline/manual/97000899.py
+Packet: models/oregon/by-gers/98bbfbc3-6532-45c2-879f-25450976bb39/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 50x80ft 2-story cast concrete, hip roof, corner bell tower pyramidal, bracketed cornice + square parapets, rusticated arched entrances E/S, west blind auditorium wall.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Footprint 15.3x27.3m vs text 50x80ft - slightly long, noted; tower corner from photos.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: {"type": "dimension-variance", "queueDimsM": "15.3x27.3", "textDimsFt": "50x80"}
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

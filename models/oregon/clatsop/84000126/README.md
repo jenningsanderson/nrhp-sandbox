@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000126.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000126.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000126
-  review: pipeline/manual-review/84000126-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,42 @@ Status **finished**. GERS `e726023f-f950-45bd-a5ad-3758f901aac6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84000126 — Staples, Norris, House (Astoria)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2.5st Craftsman Bungalow, low flared hip roofs, narrow weatherboard, 46ft east veranda wrapping north, square columns, bay windows, brick chimney; photo east elevation
+
+Model: bespoke `pipeline/manual/84000126.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 214 m2, GERS `e726023f-f950-45bd-a5ad-3758f901aac6`).
+Eave 6.2 m, total 9.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+veranda read as shallow slab; deepened porch and added bay/chimney. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/84000126.py`; packet `models/oregon/by-gers/e726023f-f950-45bd-a5ad-3758f901aac6/model.gltf` +
+`metadata.json` (119111 bytes, sha256 e5a460e13719…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/84000126-Text.pdf`), nomination photos viewed (`84000126-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: east veranda widened/deepened to Sec7 46ft wrap, dormers enlarged to gabled east dormer scale, tall brick chimney, azimuth to east front. Regenerated bespoke script (no procedural generator), render3 saved: render3.

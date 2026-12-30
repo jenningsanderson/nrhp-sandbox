@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000891.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000891.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000891
-  review: pipeline/manual-review/86000891-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -55,4 +54,30 @@ Status **finished**. GERS `7866c7ba-23a3-4950-8ed5-3b61450d99da`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/86000891-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000891 Southern Hotel — REVIEW (Tier C tranche4 S/Central 2026-12-28)**
+
+Match: matched GERS 7866c7ba-23a3-4950-8ed5-3b61450d99da assumptive=True tier X distanceM 18.19
+Evidence: 7866c7ba (18m,343m2,202 S Main) accepted assumptive SE Main/Central long block hotel+garage merged; fbcc165d rejected claimed Fire Hall 86000884/Town Hall; 3eede15b/dfc6c75a N-side Central rejected
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000891.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000891.pdf (cache conflation/tierc-t4/cache/86000891-*.pdf, text read, photos viewed; Mausoleum/Wold text-only)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments where applied: ridge/pavilion/tower/doors/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.5, 'features': 3.5, 'materials': 3.5, 'footprintFit': 3} mean 3.4. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Footprint merges hotel+garage/additions
+- Sign panel blank no lettering
+- Colours B/W
+
+Result: finished models/montana/carbon/models-by-gers/7866c7ba-23a3-4950-8ed5-3b61450d99da.gltf bytes=115970 sha256=bef6568c33870bba6f9e4e2de74ec7c49fe21aa4c0ec37b83df13988958123ad

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001115.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001115.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001115
-  review: pipeline/manual-review/88001115-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -58,3 +57,39 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Listing is pair of houses (2 contributing) on single 55m2 footprint; one house fragment only, needs split/rematch independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001115 — Lucas, Robert and Ruth, House and Mary E. Rose House (Ashland)**
+
+Verdict: HELD — Listing is pair of houses (2 contributing) on single 55m2 footprint; one house fragment only, needs split/rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Mirror-image pair 2.5st tri-gabled ell Queen Anne houses, wrap verandas weatherboard shingle gables oriel shed dormer; photo one gabled house porch
+
+Model: bespoke `pipeline/manual/88001115.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 55 m2, GERS `eacb0fb7-7fca-47b7-a4b7-bedb43ced708`).
+Eave 6.2 m, total 9.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (gablet(b,FRONT,t=0.5,w=3.2,h0=5.8,h=9.6); chimney_at(b,b.cx,b.cy-2,10.4)) and flipped azimuth to photo front. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor. HELD footprint caveat above; model exists but must be excluded from manifest pending rematch.
+
+Files: script `pipeline/manual/88001115.py`; packet `models/oregon/by-gers/eacb0fb7-7fca-47b7-a4b7-bedb43ced708/model.gltf` +
+`metadata.json` (76989 bytes, sha256 a7ff48b25f0e…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: held confirmed (pair on one footprint); upper bay kept, azimuth to front. Regenerated bespoke script; render3: render3. Verdict: HELD confirmed.

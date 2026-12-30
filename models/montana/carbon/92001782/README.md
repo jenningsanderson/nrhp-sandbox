@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001782.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001782.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001782
-  review: pipeline/manual-review/92001782-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -62,3 +61,19 @@ Footprint plan fits house incl. west rear wing step; Overture height 2.77m incon
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001782 Tracy McCall House — manual review**
+
+Sources: nomination Text (read, S7/description) + Photos pp.1,3,5 (S/W, E/S, N/W) (viewed). Script `pipeline/manual/92001782.py`; renders render1, render2.
+
+Render1: intersecting front-gambrel prism tangled over east face, oversized chimneys. Render2/3 (az70, east front): main flared gambrel with shingled east end, 3 gambrel openings, centred entry + cottage windows, two ridge chimneys, low west rear wing. Remaining: removed porch/balcony not restored, diamond lintels simplified, garage excluded.
+
+Note: shared render() is a painter's-sort preview; occasional triangle interleaving (window trim, sign panels) is a preview artifact, glTF geometry is depth-tested in viewers. Gaps/footprintMismatch/heights recorded in model metadata.json.
+
+### Independent review 2026-12-24 — verdict: fixed
+
+Render3 (az70, east) vs Photos pp.1,3. Largest: main gambrel ridge ran E-W with east end as show front, contradicting 'flared side-gambrel' + photo p.1 south shingled gambrel end. Rebuilt main gambrel ridge N-S (shingled N/S ends, south windows) with intersecting east front gambrel (3 openings), chimneys on primary ridge near end walls, frieze band. Remaining: removed porch/balcony not restored, diamond lintels simplified, garage excluded. Total 8.62m glTF-verified; Overture 2.77m rejection verified.

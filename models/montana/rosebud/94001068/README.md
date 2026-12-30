@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001068.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001068.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001068
-  review: pipeline/manual-review/94001068-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -51,4 +50,29 @@ Status **finished**. GERS `f0d646cb-9ecc-4372-9b73-6857ae054259`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/94001068-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**94001068 Ingomar Public School — REVIEW (Rosebud/Chouteau churn 2026-12-28)**
+
+Match: matched GERS f0d646cb-9ecc-4372-9b73-6857ae054259 assumptive=True tier B distanceM 69.3 areaM2 381.4
+Evidence: Nearest 258fd211 (22.7m, 120.2m2, contains 501 First Avenue) rejected: house NE, not L-plan school on Second Ave; Reassigned f0d646cb (69.3m, 381.4m2 L-plan, 403 Second Avenue at S edge) : L-shaped plan, S entrance/bell-tower/window-bank composition matches photos; boundary excludes gymnasium W; 59a416ab (523m2 NW, 306 Third Street) rejected: 1965 steel gymnasium excluded by nomination boundary
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001068.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001068.pdf (cache conflation/rosebud-chouteau-churn/cache/94001068-*.pdf, Section 7 read, photos viewed)
+
+### Iterations
+- render1 initial bespoke sculpt rooted in latest-Overture footprint, compared vs nomination photos
+- render2 judge fixes: Ingomar steeper hips/taller tower; Engine smaller bell tower/door+dormer reposition; Grand Union denser windows; Lonetree SE gable windows; BLE/Pumping unchanged (passed)
+- render3 same-agent critical judge re-render, no further change
+
+### Critical judge (same-agent second pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 4, 'openingsBays': 4, 'features': 4.5, 'materials': 4, 'footprintFit': 4} mean 4.1. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Porch/tower positions inferred within L footprint from S photos
+- Interior not modeled
+
+Result: finished models/montana/rosebud/models-by-gers/f0d646cb-9ecc-4372-9b73-6857ae054259.gltf bytes=81823 sha256=50c225af487928291668137aedec0ceb3445b059ac999e3a1b7ad55f7cceb06f

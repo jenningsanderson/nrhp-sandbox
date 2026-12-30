@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001725.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001725.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001725
-  review: pipeline/manual-review/74001725-REVIEW.md
 quality:
   verdict: held
   held_reason: 'HELD independent review: footprint 20x20m/194m2 irregular merged polygon contradicts 30x40ft
@@ -59,3 +58,24 @@ HELD independent review: footprint 20x20m/194m2 irregular merged polygon contrad
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: held (DEMOTED from publishable)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**74001725 — West Union Baptist Church, West Union**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: meeting-hall rectangular clapboard church,projecting vestibule,low gable,inset square louvered belfry no spire (low cap modelled),tall side windows 3/side,photo SW
+Model: eave 4.6 m, total 8.6 m; GERS c981bef3-5dde-44d2-ae1b-cd5cd8cc44ef; Overture footprint area 195 m2, queue height 7.3, floors None, match score 67.1. Bespoke script pipeline/manual/74001725.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/74001725.py; models/oregon/by-gers/c981bef3-5dde-44d2-ae1b-cd5cd8cc44ef/model.gltf; models/oregon/by-gers/c981bef3-5dde-44d2-ae1b-cd5cd8cc44ef/metadata.json; render1; render2; 74001725-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held (DEMOTED from publishable)
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: DEMOTED held: footprint 20x20m/194m2 irregular merged polygon vs 30x40ft (111m2) meeting-hall church+vestibule; inset belfry enlarged and tall side windows added per SW photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held reason: HELD independent review: footprint 20x20m/194m2 irregular merged polygon contradicts 30x40ft church+vestibule in Sec7 - rematch

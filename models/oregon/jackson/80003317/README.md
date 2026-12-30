@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003317.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003317.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003317
-  review: pipeline/manual-review/80003317-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,30 @@ Status **finished**. GERS `7b301a73-9a33-49d1-b1a8-c3d78e9c6302`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003317 — Coolidge, Orlando, House (Ashland, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: c1875 1.5st L Italianate, lap siding, bracketed cornice, three gables, E front door, 1929 bungalow porch with deck above, N/S bay windows, two brick chimneys; photos viewed
+
+Model: Overture footprint/GERS `7b301a73-9a33-49d1-b1a8-c3d78e9c6302` roots shape/orientation/size; eave 5.0 m, total 8.5 m; model bbox approx 21.5 x 17.0 m plan, 8.5 m high. Packet `models/oregon/by-gers/7b301a73-9a33-49d1-b1a8-c3d78e9c6302/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/80003317.py`, render1, render2, `models/oregon/by-gers/7b301a73-9a33-49d1-b1a8-c3d78e9c6302/model.gltf`, `models/oregon/by-gers/7b301a73-9a33-49d1-b1a8-c3d78e9c6302/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: steepened gables (TOTAL 8.5->9.8), bungalow porch widened, bay enlarged per photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001259.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001259.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001259
-  review: pipeline/manual-review/87001259-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,35 @@ Status **finished**. GERS `26df27a7-5504-4501-9ea9-e21ce1295a04`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001259 Cramer, Martin, House — manual review**
+
+- GERS: `26df27a7-5504-4501-9ea9-e21ce1295a04`  City: Stevensville
+- Script: `pipeline/manual/87001259.py`  Model: `models/montana/by-gers/26df27a7-5504-4501-9ea9-e21ce1295a04/model.gltf` (102143 bytes, 666 tris, eave 6.1m total 9.3m)
+- Sources viewed: nomination Text PDF (Section 7 / inventory description, pdftotext) + Photos PDF pages rendered pdftoppm and viewed. Photos west/south + Sec7.
+- Renders: render1, render2 (z-buffer review render in script; builder painter render had diagonal artifacts)
+
+### Evidence
+- Text: L 2st Mansard white/cream, dormers cutting eave, porch spans ell+balcony, roof skirt between stories, cottage window south, 1/1 windows
+- Photos west/south: dormers, skirt, porch/balcony, plate window
+
+### Iteration (render vs photo)
+Render1: east view hid porch. Fixed: south/west azimuth porch+balcony posts, skirt, dormers, cottage window.
+Render2 viewed and compared with nomination photo(s) above; largest discrepancies fixed. Remaining differences are simplification, not massing.
+
+### Footprint / mismatch
+Footprint L used as-is
+
+### Gaps / inference (labeled)
+- Mansard top simplified flat cap
+- Ornament (brackets/dentils/cresting) simplified to bands
+- Chimneys replaced 1983 per text; one shown
+
+### Independent review 2026-12-24 — FIXED
+- Sources re-read/re-viewed: nomination text cache `conflation/batch2/cache/87001259.pdf` + NPS Photos PDF (fetched, pages rendered and viewed) + render2 + script/metadata.
+- Porch was west-only; photo4 shows porch+balcony on west part of south facade with cottage window exposed east. Added south porch segment + balcony/porch rails wrapping SW corner; dormer flat diamond caps -> gabled caps (text).
+- Render3: render3 viewed against photo(s); metadata iterations=3, renders list updated.

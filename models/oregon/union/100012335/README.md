@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012335.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012335.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012335
-  review: pipeline/manual-review/100012335-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,23 @@ ML footprint 48.2x23.5m/711m2 stepped outline vs ~6350sqft building; shape match
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (substitute source labelled). | Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100012335 Methodist Episcopal Church of Union — manual review**
+
+Verdict: publishable (substitute source labelled).
+Sources: NPS cache .bad/not digitized — NOT NPS-photo-reviewed. Substitute: Oregon SHPO signed nomination SG100012335 read (Section 7) + Photographs 1–8 viewed; OPRD newsroom summary. URLs in metadata materials.
+Evidence: 1905, 2.5-story Late Gothic Revival, Greek-cross plan, steep intersecting cross-gables, stone foundation, red brick, imbricated-shingle gables/belfry, NW belltower (double-door entrance, paired lancets, slatted belfry, pyramidal roof + finials), stained-glass lancets; 1955 Fellowship Hall E, 1-story side-gabled brick/siding, peak ≈ church eaves.
+Footprint: ML outline 48.2×23.5 m/711 m² stepped, church+hall shape matches plan; rooted as-is. Eave 5.55, ridge 10.15, finial 15.45 (Overture 5.03 ≈ hall/eave).
+Iterations: render1 hall read tall red brick, N windows floated over notch, amber windows oversize → hall siding rects proud of brick, windows only on real walls, amber reduced, colours softened; render2 siding raised above eave. Remaining red hall wall in render is painter depth-sort artifact (siding geometry is proud in glTF).
+Gaps: tracery/imbrication simplified; E wing partly covered by hall; hall/church junction simplified.
+
+### Independent review — iteration 3
+Reviewer did not sculpt this model. Sources: substitute Oregon SHPO SG100012335 text read (Section 7) + Photographs 1-8 viewed (NPS cache .bad), render2 viewed; fixed largest discrepancies in `pipeline/manual/100012335.py`, reran with argument `3`, viewed render3.
+Verdict: **publishable**.
+Fixes: Church cross-gable/tower roof grey to brown composition shingle, stained glass softened pale (amber gable windows removed), hall roof separate metal grey-brown, white lap-siding upper band added on hall north facade (substitute photos 1-8, esp. 2/7).
+Remaining: Substitute SHPO source labelled, not NPS-photo-reviewed; ML footprint stepped/oversize rooted as-is; hall/church junction simplified; painter render3 overdraws hall siding/brick (geometry proud in glTF).
+Renders: render1, render2, render3.

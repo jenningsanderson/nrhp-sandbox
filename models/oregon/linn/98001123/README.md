@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001123.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001123.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001123
-  review: pipeline/manual-review/98001123-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,25 @@ footprint includes wings/additions/garage as noted in evidence; uniform eave is 
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Stellmacher, Gus and Emma, Farmstead (98001123) — Tangent**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: Farmstead house only modelled: Queen Anne 2st three-sided bay imbricated shingle gables balustrade, wrap porch turned posts spindle frieze shed roof pediment chamfered corner, faces E Tangent Loop, barn/outbuildings separate not in footprint, photos E/historic
+- Model: 2 modelled floors, eave 6.4 m, total 11.0 m, gable roof, principal-facade azimuth 90°
+- Root: Overture footprint/GERS `d4d0e1b9-150c-4311-b27d-73af58e62e38`, footprint area 215 m², queue height 4.368532180786133 m / floors None, match score 79.1 (medium), NRHP point distance 2.6 m
+- Bespoke features: porch_front(b,FRONT,0.8,2.1,3.1,6); bay_front(b,FRONT,2,EAVE,0.7,2.8); dormers_front(b,FRONT,1,EAVE,TOTAL); chimneys(b,1,TOTAL)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/98001123.py`, render1, render2, `models/oregon/by-gers/d4d0e1b9-150c-4311-b27d-73af58e62e38/model.gltf`, `models/oregon/by-gers/d4d0e1b9-150c-4311-b27d-73af58e62e38/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: three-sided parlor bay + wrap porch enlarged per Sec7/E facade. Regenerated bespoke script (no procedural generator), render3 saved: render3.
