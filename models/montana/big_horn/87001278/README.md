@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001278.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001278.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001278
-  review: pipeline/manual-review/87001278-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -51,4 +50,26 @@ Status **held** — held: Footprint 1259m2 merged zigzag polygon vs single-story
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/87001278-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001278 Pease's, George, Second Store — manual review (Tier B tranche 3/5)**
+
+Sources: nomination Text + Photos PDFs cache-first in `conflation/batch2/cache/` (sequential fetch, 2s pauses), text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/87001278.py`, footprint-rooted via `_batch2_builder.py` helpers copied/adapted from `90001204.py`. No generic generator, no photo textures.
+Packet: `models/montana/by-gers/5e7688f6-6879-496d-b19e-785986c09f72/` (metadata.json + model.gltf). No manifest edit.
+
+View compared: E false front + porch vs 1986/c1908 photos.
+
+### Iteration 1 -> 2
+Render1 false front low; raised false front + cap. HELD: 1259m2 merged zigzag footprint vs single-story store; sculpted at E portion only.
+Renders: render1, render2 (viewed vs photos; painter-sort fan artifacts on flat roofs are render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+Held pending rematch; porch restored from c1908 photo.
+
+### Iteration 3 — Independent review (tranche 3, reviewer did not sculpt)
+Re-read cache Text PDF, viewed cache Photos PDF pages and render2, checked REVIEW/script/metadata. Largest discrepancy fixed: HELD retained (only held in tranche). False front was full-width tall slab vs c.1908/1986 photos; narrowed upper false-front panel over full-width band and added porch posts.
+Rerun with arg 3; render3 (render3) viewed against photos. Metadata updated: iterations=3, independentReview recorded, renders include render3. Held: YES — held pending rematch, unchanged.

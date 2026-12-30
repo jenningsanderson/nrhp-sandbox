@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001097.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001097.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001097
-  review: pipeline/manual-review/74001097-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,34 @@ Status **finished**. GERS `35037030-74ca-4a59-81e2-208dd7d9080b`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**74001097 Superintendent's House — manual review**
+
+- GERS: `35037030-74ca-4a59-81e2-208dd7d9080b`  City: Philipsburg
+- Script: `pipeline/manual/74001097.py`  Model: `models/montana/by-gers/35037030-74ca-4a59-81e2-208dd7d9080b/model.gltf` (71567 bytes, 454 tris, eave 5.6m total 9.7m)
+- Sources viewed: nomination Text PDF (Section 7 / inventory description, pdftotext) + Photos PDF pages rendered pdftoppm and viewed. Photo looking NW + text 32x42ft.
+- Renders: render1, render2 (z-buffer review render in script; builder painter render had diagonal artifacts)
+
+### Evidence
+- Text: 32x42ft granite, 37deg wood-shingle gable, brick eyebrow trim, 2 west dormers, half-circle N gable, narrow S gable, brick chimney
+- Photo NW: stone, tall arched gable-end windows, steep roof
+
+### Iteration (render vs photo)
+Render1: hip-like roof, dormers hidden, arch fan artifacts. Fixed: true steep gable, west-front azimuth showing 2 dormers+entry, brick eyebrow trim boxes, gable-end tall windows.
+Render2 viewed and compared with nomination photo(s) above; largest discrepancies fixed. Remaining differences are simplification, not massing.
+
+### Footprint / mismatch
+Footprint 13x6.5m vs text 12.8x9.8m; width scaled toward text (9.0m), orientation/centroid rooted
+
+### Gaps / inference (labeled)
+- Dormer exact form simplified
+- Window count side elevations inferred from plan rooms
+
+### Independent review 2026-12-24 — FIXED
+- Sources re-read/re-viewed: nomination text cache `conflation/batch2/cache/74001097.pdf` + NPS Photos PDF (fetched, pages rendered and viewed) + render2 + script/metadata.
+- Gable-end windows were swapped vs footprint axis (e1=SE, e3=NW): half-circle moved to NW/north end, narrow window to SE/south end per text. Flat dormer boxes -> larger gabled dormers cutting eave, lowered toward wall plane (photo dormer).
+- Render3: render3 viewed against photo(s); metadata iterations=3, renders list updated.

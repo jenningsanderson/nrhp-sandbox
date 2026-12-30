@@ -35,7 +35,7 @@ Stages/improvements: 1 clipped-gable log massing, entrance/sun porch -> 2 openin
 Gaps: plan/heights estimated (no dims in text); complex buildings unmodelled; footprint identification required.
 
 ## Round 6 (fix loop, stage 6 — sculptor, not judge)
-REMATCHED/COMPLEX-IDENTIFIED (supersedes HELD above): latest Overture 2026-12-16.0 via STAC/range-read (no Overpass): only 2 footprints within 1.2km. Nomination UTM boundary A-E is NAD27 — converted (EPSG:26712->32612) both footprints fall inside it (as WGS84 they fall 84-197m outside, explaining prior confusion). Main house = larger north footprint c21c2542-f651-406c-87c6-4a6ff2d6646a (ML, 138m2, min-rect 10.2x14.6m, h3.42) at Bungalow Drive terminus (-112.067573,47.046300), east facade to road approach; south 649cbaa2 (68m2, ~123m SE, service spur) = outbuilding (library/garage, not distinguished), other 4 complex buildings still absent from Overture (trees/small). Anchor centroid -112.068161,47.046584, phi -31deg (long axis NNW-SSE), main block scaled 11x22est->9.7x15.0m; entrance/sun porches + pergola project beyond ML polygon (real features, labelled). Held=false in candidate extras. Stage6: north gable band+windows, entrance globe lights, pergola cross beams, sun-porch side glazing, wall baseColorFactor. `candidate.gltf`=stage6; `iteration-6.png` two-panel standard+opposite (east front/pergola west verifiable). Independent re-judge pending — no pass claimed; index/models-by-gers untouched.
+REMATCHED/COMPLEX-IDENTIFIED (supersedes HELD above): latest Overture 2026-12-16.0 via STAC/range-read (no Overpass): only 2 footprints within 1.2km. Nomination UTM boundary A-E is NAD27 — converted (EPSG:26712->32612) both footprints fall inside it (as WGS84 they fall 84-197m outside, explaining prior confusion). Main house = larger north footprint c21c2542-f651-406c-87c6-4a6ff2d6646a (ML, 138m2, min-rect 10.2x14.6m, h3.42) at Bungalow Drive terminus (-112.067573,47.046300), east facade to road approach; south 649cbaa2 (68m2, ~123m SE, service spur) = outbuilding (library/garage, not distinguished), other 4 complex buildings still absent from Overture (trees/small). Anchor centroid -112.068161,47.046584, phi -31deg (long axis NNW-SSE), main block scaled 11x22est->9.7x15.0m; entrance/sun porches + pergola project beyond ML polygon (real features, labelled). Held=false in candidate extras. Stage6: north gable band+windows, entrance globe lights, pergola cross beams, sun-porch side glazing, wall baseColorFactor. `candidate.gltf`=stage6; iteration 6 two-panel standard+opposite (east front/pergola west verifiable). Independent re-judge pending — no pass claimed; index/models-by-gers untouched.
 
 ## Stage 7 fix round (2026-12-29, sculptor not judge) — candidate for re-judge
 Judge items: chimneys rescaled (w 1.05->0.8) and relocated clear of dormers
@@ -47,7 +47,7 @@ lintels + shutters; chink courses reduced/less regular. Extras now carry
 overtureBuildingId=c21c2542 and complexPartial=true (main house only, other
 4 complex buildings unmodelled); held=true restored pending independent
 judge (held=false was premature). Index/models-by-gers untouched.
-`candidate.gltf`=stage7, `iteration-7.png` two-panel standard+opposite.
+`candidate.gltf`=stage7, iteration 7 two-panel standard+opposite.
 
 ## Round 8 fix round (2026-12-29, sculptor not judge) — candidate for re-judge
 Round-7 judge: pergola/balcony read thin in opposite panel; main-house-
@@ -60,7 +60,7 @@ separation. Footprint decomposition is explicit in candidate extras:
 main house scaled 9.7x15.0 m on ML polygon c21c2542, entrance/sun
 porch/pergola projections beyond the polygon labelled, other 4 complex
 buildings unmodelled (`complexPartial=true`, held=true retained — no
-promotion label dropped). `candidate.gltf`=stage8, `iteration-8.png`
+promotion label dropped). `candidate.gltf`=stage8, iteration 8
 two-panel standard+opposite. Held pending independent judge; JUDGE.md,
 index.yaml, models-by-gers untouched.
 
@@ -74,7 +74,7 @@ index.yaml, models-by-gers untouched.
 - Pass rule: footprintFit>=3, no category<3, mean>=3.5. Else held.
 - Initial scores (stage 3): massingRoof 3.5, openingsBays 3, features 4, materials 3, footprintFit 1.5, mean 3.0
 - Largest discrepancy: Main-bungalow form strong (clipped gable, dormers, stone chimneys, pergola/balcony) but 5-building complex with neither cached footprint identifiable as main house; south sun porch read as solid dark block; other 4 buildings unmodelled.
-- Judge fix: Stage 4 form-only: sun-porch glazing mullions/sill/head trim. Rendered iteration-4-judge.png. Complex/siting unchanged.
+- Judge fix: Stage 4 form-only: sun-porch glazing mullions/sill/head trim. Rendered iteration 4 (judge). Complex/siting unchanged.
 - Final scores (stage 4 where applied): massingRoof 3.5, openingsBays 3, features 4, materials 3.5, footprintFit 1.5, mean 3.1
 - Verdict: HELD
 - Reason: FootprintFit=1.5 <3. Held evidence-form (main house only); needs footprint identification within complex.
@@ -82,7 +82,7 @@ index.yaml, models-by-gers untouched.
 
 
 ## Round 6 independent re-judge (2026-12-29, stage 6 candidate)
-Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration-6.png + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
+Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration 6 + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
 Candidate sha256 2d061cb6dcab4ab722e0bfae9eff5734de7ae55a1486e2d5c989cae16042e747.
 Rematch PLAUSIBLE, verified by elimination: c21c2542-f651-406c-87c6-4a6ff2d6646a (ML, 138 m2, centroid -112.068161,47.046584) is the larger of only 2 footprints within ~1.2 km (south 649cbaa2 68 m2 at ~118 m; next footprint ~1.49 km away). NAD27 boundary conversion itself was not re-derived by judge. Model bounds exceed ML polygon bounds 2.1 m south / 1.8 m north (sun porch/pergola/porch projections, labelled). Candidate extras omit overtureBuildingId despite held=false; other 4 complex buildings remain unmodelled, so any promotion must label main-house-only/complex-partial.
 Scores F/M/O/D: 3.0 / 3.5 / 3.0 / 3.0 = 3.125
@@ -93,7 +93,7 @@ Largest fix: rescale chimneys/dormer relationship, glaze/read sun porch + south 
 ## Round 7 independent re-judge (2026-12-29, stage 7 candidate)
 
 Independent critical re-judge agent `b8db2ab1-858d-451c-8f2d-70c019604c1b` (did not sculpt/fix this building).
-Viewed `iteration-7.png` + candidate.gltf materials/extras/bounds + prior
+Viewed iteration 7 + candidate.gltf materials/extras/bounds + prior
 JUDGE/README evidence. Rubric Footprint/anchor, Massing/roof,
 Openings/facade, Detail/material, each /5. Pass bar: footprint >= 3, no
 category < 3, mean >= 3.5. Append only; no sculpt/index/models-by-gers edits.
@@ -109,10 +109,28 @@ Largest remaining fix: Label complex-partial on any promotion; strengthen pergol
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `c865a49be29ea936042e264c4203c81e0547ffd3a38e63f89db7dc6fa5368a15`
 - Scores: massingRoof 3.5, openingsBays 3.5, features 3.5, materials 3.5, footprintFit 2.5, mean 3.30
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **HELD**
 - Largest discrepancy: Log bungalow form is strong — clipped/hipped roof, shed dormers, stone chimneys, sun porch, entrance piers and now-substantial pergola all read — but this is main-house-only of a 5-building complex, porches/pergola project beyond the ML polygon, and identity is plausible-by-elimination, not proven.
 - Impossible / missing evidence: complexPartial=true / held=true retained in candidate extras; other 4 complex buildings unmodelled. FootprintFit below bar regardless of mean; label complex-partial on any promotion.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**95000380 — C. B. Power Bungalow, Wolf Creek**
+
+Verdict: HELD / unmatched — held model only
+Source: NPS nomination Text+Photos PDFs fetched cache-miss sequential 2026-12-28, Section 7 read, photos viewed (library, garage, ice house, bungalow SE/south/east)
+Evidence: 5-building contributing complex; main bungalow rectangular, extended clipped gable, cedar log walls, east shed dormers + 2 tall stone chimneys, recessed entry porch on flared stone piers, SE sun porch, south balcony under gable with French doors, west pergola + third chimney, stone foundation
+Footprint identity: queue candidate 649cbaa2-6f7f-42a4-a835-ee4ab5008706 (228.7 m SW, 67 m2) and c21c2542 (234.9 m SW, 137 m2) are the only cached footprints within 350 m of the circumscribed-polygon point; neither is identifiable as main bungalow vs library/garage and main house in photos is larger. Not forced.
+Model: held, main house only, plan 11x22 m and heights (eave 4.3, ridge 7.4, chimneys 8.08) estimated from photos/text (no dims in nomination). Bespoke pipeline/manual/95000380.py.
+Iterations: 2. Render1 (SE, cf SE-corner photo): chimneys tower-like, sun porch too dark. Render2: chimneys reduced, sun-porch glazing inverted to light screen. Judge: massing/features recognisable; footprint fit FAIL by design.
+Gaps: other 4 contributing buildings not modelled; plan/height estimates; needs latest-Overture/satellite identification of complex buildings before any GERS assignment.
+Files: pipeline/manual/95000380.py; conflation/lewis-clark-test/held/95000380.gltf; render1; render2; this file.
+
+### Judge (separate, 2026-12-28)
+**Held confirmed.** 5-building complex unidentifiable from 2 cached footprints within 350 m; main-house-only held model. Note extras overtureBuildingId=''.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002065.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002065.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002065
-  review: pipeline/manual-review/86002065-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,17 @@ Footprint 31.6x19.8m irregular area343 consistent with school+two additions merg
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/86002065.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002065 manual model review**
+
+Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/86002065.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+Swiss Chalet school long siding block cupola timbered entry sealed window band + addition wing. Render1 north view hid entry; south azimuth render2 shows entry/cupola. Irregular merged footprint composed, labeled.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): publishable. Entry + sealed-window band relocated onto actual diagonal south wall segment with matching yaw (were floating inside/off wall), addition windows relocated onto diagonal east wall (north row removed), cupola enlarged with louver faces + stepped pyramidal cap, addition ridge lowered. Remaining: merged footprint seams undocumented, paint inferred from B/W. Iterations: 3.

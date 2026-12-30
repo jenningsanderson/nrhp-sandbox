@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000088.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000088.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000088
-  review: pipeline/manual-review/92000088-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,22 @@ Status **finished**. GERS `48306f94-50a2-4b82-a76a-ca69392a9f8a`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92000088 — Autzen, Thomas J., House, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st Tudor brick+half-timber multi-gabled cement tile roof,angled bays leaded casements S/E,hipped dormers,2 brick chimneys,irregular angled plan,photo SE/S gable
+Model: eave 7.2 m, total 11.4 m; GERS 48306f94-50a2-4b82-a76a-ca69392a9f8a; Overture footprint area 413 m2, queue height 11.2, floors 2, match score 79.8. Bespoke features in script: dormers_front(b,FRONT,3,EAVE,TOTAL);bay_front(b,FRONT,2,EAVE,0.78,3.2);chimneys(b,2,TOTAL+0.4)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/92000088.py; models/oregon/by-gers/48306f94-50a2-4b82-a76a-ca69392a9f8a/model.gltf; models/oregon/by-gers/48306f94-50a2-4b82-a76a-ca69392a9f8a/metadata.json; render1; render2; 92000088-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: roof corrected gable sail->hip, TOTAL 11.4->9.7 (render roof towered over house); half-timber upper band added. Script pipeline/manual/92000088.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

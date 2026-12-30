@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002513.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002513.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002513
-  review: pipeline/manual-review/87002513-REVIEW.md
 quality:
   verdict: legacy-review-held
   package_verdict: UNJUDGED
@@ -54,3 +53,17 @@ Status **held** — held: Single irregular 148m2 footprint cannot contain Gothic
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/87002513.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87002513 manual model review**
+
+Verdict: HELD. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/87002513.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+Brick Gothic church parapeted gables crenelated tower arched windows. Render1 slope crenellation removed render2. Single 148m2 hexagon cannot hold church+1958 addition+parsonage: held, church only.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): HELD (unchanged). Azimuth to SW front/tower photo view, front triplet replaced by large arched stained window on nave west face (was floating at footprint vertex), phantom front door removed (entry in tower), tower louvers paired narrow slits, buttresses stepped/attached, side windows moved onto walls and limited to footprint, nave/transept roofs shrunk. Remaining: single hexagon cannot hold church+addition+parsonage; both not modeled. Iterations: 3.

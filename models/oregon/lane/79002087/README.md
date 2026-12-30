@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002087.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002087.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002087
-  review: pipeline/manual-review/79002087-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,25 @@ footprint 56.4x32.9m vs station 140x36ft (42.7x11.0m)
 ## Judge / review summary
 
 Review verdicts: Verdict: **HELD** — held preserved, needs footprint split. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002087 Oregon Electric Railway Passenger Station (Eugene) — REVIEW**
+
+Status: **HELD** — merged footprint (adjacent northern building)
+
+Evidence: Nomination Text read (Sec.7), Photos PDF rendered and viewed. 1914 Georgian Revival red brick, central block 58x36ft/25ft high with 3 arched lights N+S, wings 41x30ft, copper marquee over S entries, stone lintels/voussoirs/bas-reliefs, belt course, balustrade over cornice, hipped roofs, stone base.
+
+Iteration: Render1 flat front-on, arches/marquee weak; changed to 3/4 azimuth, widened Palladian arches, strengthened marquee. Render2 viewed: tall centre + lower wings + balustrade bands match photo (trim/marquee partly painter-sort-hidden in preview).
+
+Gaps/held: **HELD** — footprint 56.4x32.9m merges station with adjacent building north (text canopy connection). Only station south strip modelled (43.3m vs text 140ft=42.7m; central notch matches 58ft); northern complex omitted. Needs footprint split. Balustrade as band+posts; brick pattern not modelled.
+
+Script: `pipeline/manual/79002087.py` · Renders: render1, render2
+
+Independent review (iteration 3): Reviewer did not sculpt; cache Text re-read, Photos viewed, render2/script/metadata checked. Fix: Render azimuth changed 145->325 so south principal facade (marquee/arched entries) is shown instead of rear; stepped semicircular arch heads with voussoirs, deepened copper marquee, taller balusters + south balustrade top rails; render3 viewed — matches panoramic photo composition. HELD preserved: merged northern complex footprint.
+
+Verdict: **HELD** — held preserved, needs footprint split.
+
+Renders: render3 (added)

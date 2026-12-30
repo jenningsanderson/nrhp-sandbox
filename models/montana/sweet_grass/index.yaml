@@ -74,7 +74,6 @@ models:
       bestModel: true
       method: manual-bespoke-sculpted
       script: pipeline/manual/98001111.py
-      review: manual-review/98001111-REVIEW.md
       eaveHeightM: 4.8
       totalHeightM: 7.2
       heightNote: 1.5-story block eave 4.8m, 8:12 ridge 7.2m; wing/addition 1-story eave 3.1m; no Overture height
@@ -107,7 +106,6 @@ models:
       independentReview:
         date: '2026-12-24'
         verdict: fixed
-        render: manual-review/98001111-render3.png
         changes:
         - Stepped 1.5st/1st/1st masses replacing single-height extrusion
         - True N-S and E-W gables replacing hip-like fan roof
@@ -238,7 +236,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/02000725.py
-          review: public/data/nrhp-enrich/manual-review/02000725-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 1.0
@@ -265,13 +262,6 @@ models:
             eaveHeightM: 6.15
             totalHeightM: 9.9
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/02000725-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/02000725-render1.png
-            - public/data/nrhp-enrich/manual-review/02000725-render1-se.png
-            - public/data/nrhp-enrich/manual-review/02000725-render2.png
-            - public/data/nrhp-enrich/manual-review/02000725-render2-se.png
-            - public/data/nrhp-enrich/manual-review/02000725-photo-vs-render.png
             gaps:
             - 'MAJOR footprint mismatch (see footprintMismatch): model evidence-scaled inside oversized polygon.'
             - River-rock texture approximated with light stone material band (palette limit); no photo textures.
@@ -315,13 +305,6 @@ models:
               gersId: d3d10693-cbbb-4aa3-ab95-d5ac365931e3
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/02000725.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/02000725-render1.png
-              - public/data/nrhp-enrich/manual-review/02000725-render1-se.png
-              - public/data/nrhp-enrich/manual-review/02000725-render2.png
-              - public/data/nrhp-enrich/manual-review/02000725-render2-se.png
-              - public/data/nrhp-enrich/manual-review/02000725-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/02000725-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -349,13 +332,6 @@ models:
           eaveHeightM: 6.15
           totalHeightM: 9.9
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/02000725-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/02000725-render1.png
-          - public/data/nrhp-enrich/manual-review/02000725-render1-se.png
-          - public/data/nrhp-enrich/manual-review/02000725-render2.png
-          - public/data/nrhp-enrich/manual-review/02000725-render2-se.png
-          - public/data/nrhp-enrich/manual-review/02000725-photo-vs-render.png
           gaps:
           - 'MAJOR footprint mismatch (see footprintMismatch): model evidence-scaled inside oversized polygon.'
           - River-rock texture approximated with light stone material band (palette limit); no photo textures.
@@ -398,13 +374,6 @@ models:
             gersId: d3d10693-cbbb-4aa3-ab95-d5ac365931e3
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/02000725.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/02000725-render1.png
-            - public/data/nrhp-enrich/manual-review/02000725-render1-se.png
-            - public/data/nrhp-enrich/manual-review/02000725-render2.png
-            - public/data/nrhp-enrich/manual-review/02000725-render2-se.png
-            - public/data/nrhp-enrich/manual-review/02000725-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/02000725-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -441,7 +410,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/02000725.py
-        review: public/data/nrhp-enrich/manual-review/02000725-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 1.0
@@ -621,7 +589,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/85002424.py
-          review: public/data/nrhp-enrich/manual-review/85002424-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -643,12 +610,6 @@ models:
             eaveHeightM: 7.6
             totalHeightM: 8.7
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/85002424-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/85002424-render1.png
-            - public/data/nrhp-enrich/manual-review/85002424-render2.png
-            - public/data/nrhp-enrich/manual-review/85002424-render2-north.png
-            - public/data/nrhp-enrich/manual-review/85002424-photo-vs-render.png
             gaps:
             - Painted signs/HOTEL lettering represented as blank sign panels (no photo textures, no text geometry)
             - Rear fire escape simplified
@@ -683,12 +644,6 @@ models:
               gersId: e44a81ae-e570-4475-aa8e-80bc5a445286
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/85002424.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/85002424-render1.png
-              - public/data/nrhp-enrich/manual-review/85002424-render2.png
-              - public/data/nrhp-enrich/manual-review/85002424-render2-north.png
-              - public/data/nrhp-enrich/manual-review/85002424-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/85002424-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -715,12 +670,6 @@ models:
           eaveHeightM: 7.6
           totalHeightM: 8.7
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/85002424-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/85002424-render1.png
-          - public/data/nrhp-enrich/manual-review/85002424-render2.png
-          - public/data/nrhp-enrich/manual-review/85002424-render2-north.png
-          - public/data/nrhp-enrich/manual-review/85002424-photo-vs-render.png
           gaps:
           - Painted signs/HOTEL lettering represented as blank sign panels (no photo textures, no text geometry)
           - Rear fire escape simplified
@@ -755,12 +704,6 @@ models:
             gersId: e44a81ae-e570-4475-aa8e-80bc5a445286
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/85002424.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/85002424-render1.png
-            - public/data/nrhp-enrich/manual-review/85002424-render2.png
-            - public/data/nrhp-enrich/manual-review/85002424-render2-north.png
-            - public/data/nrhp-enrich/manual-review/85002424-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/85002424-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -792,7 +735,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/85002424.py
-        review: public/data/nrhp-enrich/manual-review/85002424-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -971,7 +913,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/98000125.py
-          review: public/data/nrhp-enrich/manual-review/98000125-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -993,14 +934,6 @@ models:
             eaveHeightM: 8.0
             totalHeightM: 12.25
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/98000125-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/98000125-render1.png
-            - public/data/nrhp-enrich/manual-review/98000125-render1-rear.png
-            - public/data/nrhp-enrich/manual-review/98000125-render2.png
-            - public/data/nrhp-enrich/manual-review/98000125-render2-front.png
-            - public/data/nrhp-enrich/manual-review/98000125-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/98000125-photo-vs-render.png
             gaps:
             - Footprint is merged commercial block; NW remainder (neighbours) left empty, strip width from polygon ~7.9m vs
               text 30ft=9.14m used
@@ -1043,14 +976,6 @@ models:
               gersId: e9aac07f-3c44-462f-8045-1abf1d09c29c
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/98000125.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/98000125-render1.png
-              - public/data/nrhp-enrich/manual-review/98000125-render1-rear.png
-              - public/data/nrhp-enrich/manual-review/98000125-render2.png
-              - public/data/nrhp-enrich/manual-review/98000125-render2-front.png
-              - public/data/nrhp-enrich/manual-review/98000125-render2-rear.png
-              - public/data/nrhp-enrich/manual-review/98000125-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/98000125-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1078,14 +1003,6 @@ models:
           eaveHeightM: 8.0
           totalHeightM: 12.25
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/98000125-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/98000125-render1.png
-          - public/data/nrhp-enrich/manual-review/98000125-render1-rear.png
-          - public/data/nrhp-enrich/manual-review/98000125-render2.png
-          - public/data/nrhp-enrich/manual-review/98000125-render2-front.png
-          - public/data/nrhp-enrich/manual-review/98000125-render2-rear.png
-          - public/data/nrhp-enrich/manual-review/98000125-photo-vs-render.png
           gaps:
           - Footprint is merged commercial block; NW remainder (neighbours) left empty, strip width from polygon ~7.9m vs
             text 30ft=9.14m used
@@ -1128,14 +1045,6 @@ models:
             gersId: e9aac07f-3c44-462f-8045-1abf1d09c29c
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/98000125.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/98000125-render1.png
-            - public/data/nrhp-enrich/manual-review/98000125-render1-rear.png
-            - public/data/nrhp-enrich/manual-review/98000125-render2.png
-            - public/data/nrhp-enrich/manual-review/98000125-render2-front.png
-            - public/data/nrhp-enrich/manual-review/98000125-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/98000125-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/98000125-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1170,7 +1079,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/98000125.py
-        review: public/data/nrhp-enrich/manual-review/98000125-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -1360,7 +1268,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/95000900.py
-          review: public/data/nrhp-enrich/manual-review/95000900-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -1382,13 +1289,6 @@ models:
             eaveHeightM: 4.8
             totalHeightM: 9.0
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/95000900-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/95000900-render1.png
-            - public/data/nrhp-enrich/manual-review/95000900-render1-sw.png
-            - public/data/nrhp-enrich/manual-review/95000900-render2.png
-            - public/data/nrhp-enrich/manual-review/95000900-render2-nw.png
-            - public/data/nrhp-enrich/manual-review/95000900-photo-vs-render.png
             gaps:
             - Ell dimensions estimated from photos; no dimensions in text.
             - Stained-glass colors/emblems not modeled; windows dark red-brown, doors bright red share accent material compromise.
@@ -1436,13 +1336,6 @@ models:
               gersId: f8bd0a4a-fceb-441c-b538-a22479132fa2
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/95000900.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/95000900-render1.png
-              - public/data/nrhp-enrich/manual-review/95000900-render1-sw.png
-              - public/data/nrhp-enrich/manual-review/95000900-render2.png
-              - public/data/nrhp-enrich/manual-review/95000900-render2-nw.png
-              - public/data/nrhp-enrich/manual-review/95000900-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/95000900-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1471,13 +1364,6 @@ models:
           eaveHeightM: 4.8
           totalHeightM: 9.0
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/95000900-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/95000900-render1.png
-          - public/data/nrhp-enrich/manual-review/95000900-render1-sw.png
-          - public/data/nrhp-enrich/manual-review/95000900-render2.png
-          - public/data/nrhp-enrich/manual-review/95000900-render2-nw.png
-          - public/data/nrhp-enrich/manual-review/95000900-photo-vs-render.png
           gaps:
           - Ell dimensions estimated from photos; no dimensions in text.
           - Stained-glass colors/emblems not modeled; windows dark red-brown, doors bright red share accent material compromise.
@@ -1525,13 +1411,6 @@ models:
             gersId: f8bd0a4a-fceb-441c-b538-a22479132fa2
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/95000900.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/95000900-render1.png
-            - public/data/nrhp-enrich/manual-review/95000900-render1-sw.png
-            - public/data/nrhp-enrich/manual-review/95000900-render2.png
-            - public/data/nrhp-enrich/manual-review/95000900-render2-nw.png
-            - public/data/nrhp-enrich/manual-review/95000900-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/95000900-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1569,7 +1448,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/95000900.py
-        review: public/data/nrhp-enrich/manual-review/95000900-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000091.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000091.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000091
-  review: pipeline/manual-review/89000091-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,32 @@ Status **finished**. GERS `180dd67b-e0ec-4eec-ae85-a9f51feba647`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000091 — Frigidaire Building (Portland)**
+
+Verdict: publishable (pending separate reviewer)
+
+Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/89000091-Text.pdf` / `89000091-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+
+Evidence: Frigidaire/Templeton concrete+buff brick 2-3st flat parapet, north Burnside front recessed entry, picture-window bays, cast parapet ornament/finial, loading docks sides; photo N.
+
+Model: bespoke `pipeline/manual/89000091.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `180dd67b-e0ec-4eec-ae85-a9f51feba647` (queue area 728 m2, height 7.6, floors 3, score 75.9). Eave 7.6 m, total 8.4 m, 2 modelled storey(s), roof form `flat`, front compass 90deg. Per-edge opening panels and features (store, band, parapetOrn) are literal in the script with evidence comments.
+
+Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
+
+Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
+
+Files: script `pipeline/manual/89000091.py`; packet `models/oregon/by-gers/180dd67b-e0ec-4eec-ae85-a9f51feba647/` (metadata.json + model.gltf only, 124342 bytes, sha256 3ddb74d80525ebf9...); renders render1, render2.
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: flat parapet roof read hollow/slab and recessed entry weak; ear-clipped cap, parapet band and arched entry added.
+
+Regenerated from bespoke `pipeline/manual/89000091.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001243.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001243.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001243
-  review: pipeline/manual-review/88001243-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `16fcb5b9-3ffb-4944-848a-cb32a88f3808`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001243 — Marion County Housing Committee Demonstration House, Salem**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st Cape Cod Colonial weatherboard, central block N-S gables + front wing east gable (cross-gable read), facade bay 3 centre +2 side 8-light windows, 6/6 sash louvered shutters, recessed formal wing entrance Tuscan architrave, asphalt shingle roof, interior chimney at gable junction, rear studio additions; photos historic completed north front + earlier cottage
+Model: eave 3.4 m, total 6.2 m, floors 1, roof gable-front, front azimuth 0, GERS 16fcb5b9-3ffb-4944-848a-cb32a88f3808, footprint area 91 m2, queue height 5.028465270996094, queue floors None, score 77.9. Bespoke features: pediment_front(b,FRONT,EAVE,TOTAL-0.4,width_frac=0.5,depth=0.6); bay_front(b,FRONT,1,EAVE,side=0.5,size=3.2); columns_front(b,FRONT,2,2.9,depth=0.9,width_frac=0.2,r=0.2)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: cross-gable + facade bay under-read; enlarged pediment gable + bay, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/88001243.py; models/oregon/by-gers/16fcb5b9-3ffb-4944-848a-cb32a88f3808/model.gltf + metadata.json; render1, render2, 88001243-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/88001243-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/88001243-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: facade window bay was an oversize dark block swallowing the recessed formal entrance; narrowed the bay and pulled the entrance architrave columns in to the facade.
+
+Regenerated from bespoke `pipeline/manual/88001243.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

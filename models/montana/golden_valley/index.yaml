@@ -132,7 +132,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/07001293.py
-          review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 2.0
@@ -159,13 +158,6 @@ models:
             eaveHeightM: 6.9
             totalHeightM: 8.5
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/07001293-render1.png
-            - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
-            - public/data/nrhp-enrich/manual-review/07001293-render2.png
-            - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
-            - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
             gaps:
             - Overture height 4.26m rejected as too low for two tall stories; eave 6.9m/roof 7.0m/chimney total 8.5m by photo
               proportion, not surveyed
@@ -202,13 +194,6 @@ models:
               gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/07001293.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/07001293-render1.png
-              - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
-              - public/data/nrhp-enrich/manual-review/07001293-render2.png
-              - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
-              - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -234,13 +219,6 @@ models:
           eaveHeightM: 6.9
           totalHeightM: 8.5
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/07001293-render1.png
-          - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
-          - public/data/nrhp-enrich/manual-review/07001293-render2.png
-          - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
-          - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
           gaps:
           - Overture height 4.26m rejected as too low for two tall stories; eave 6.9m/roof 7.0m/chimney total 8.5m by photo
             proportion, not surveyed
@@ -277,13 +255,6 @@ models:
             gersId: 0789a0cf-cac5-4038-82d1-bbba8975b407
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/07001293.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/07001293-render1.png
-            - public/data/nrhp-enrich/manual-review/07001293-render1-se.png
-            - public/data/nrhp-enrich/manual-review/07001293-render2.png
-            - public/data/nrhp-enrich/manual-review/07001293-render2-se.png
-            - public/data/nrhp-enrich/manual-review/07001293-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -310,7 +281,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/07001293.py
-        review: public/data/nrhp-enrich/manual-review/07001293-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 2.0
@@ -519,7 +489,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/00001567.py
-          review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -609,11 +578,6 @@ models:
               overtureRelease: 2026-11-18.0
               gersId: 95f828d2-5249-4367-a090-a53e082d9952
               footprintMismatch: true
-              review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
-              reviewRenders:
-              - public/data/nrhp-enrich/manual-review/00001567-render1.png
-              - public/data/nrhp-enrich/manual-review/00001567-render2.png
-              - public/data/nrhp-enrich/manual-review/00001567-render2-south.png
               script: pipeline/manual/00001567.py
             provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
               loop; documented two masses rooted at footprint east/south edges, undocumented north annex tab omitted and flagged.
@@ -706,11 +670,6 @@ models:
             overtureRelease: 2026-11-18.0
             gersId: 95f828d2-5249-4367-a090-a53e082d9952
             footprintMismatch: true
-            review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
-            reviewRenders:
-            - public/data/nrhp-enrich/manual-review/00001567-render1.png
-            - public/data/nrhp-enrich/manual-review/00001567-render2.png
-            - public/data/nrhp-enrich/manual-review/00001567-render2-south.png
             script: pipeline/manual/00001567.py
           provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
             loop; documented two masses rooted at footprint east/south edges, undocumented north annex tab omitted and flagged.
@@ -749,7 +708,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/00001567.py
-        review: public/data/nrhp-enrich/manual-review/00001567-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -954,7 +912,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/05001377.py
-          review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -976,14 +933,6 @@ models:
             eaveHeightM: 7.55
             totalHeightM: 8.35
             iterations: 2
-            review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/05001377-render1.png
-            - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
-            - public/data/nrhp-enrich/manual-review/05001377-render2.png
-            - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
-            - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
-            - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
             gaps:
             - Trapezoid plan not in ML footprint (see footprintMismatch)
             - Parapet/tower heights by photo proportion; Overture ML 5.21m rejected, manifest total 9.09m too high
@@ -1021,14 +970,6 @@ models:
               gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/05001377.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/05001377-render1.png
-              - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
-              - public/data/nrhp-enrich/manual-review/05001377-render2.png
-              - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
-              - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
-              - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1054,14 +995,6 @@ models:
           eaveHeightM: 7.55
           totalHeightM: 8.35
           iterations: 2
-          review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/05001377-render1.png
-          - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
-          - public/data/nrhp-enrich/manual-review/05001377-render2.png
-          - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
-          - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
-          - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
           gaps:
           - Trapezoid plan not in ML footprint (see footprintMismatch)
           - Parapet/tower heights by photo proportion; Overture ML 5.21m rejected, manifest total 9.09m too high
@@ -1099,14 +1032,6 @@ models:
             gersId: f12cb2ab-2e58-407d-a6ac-a12501f865ed
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/05001377.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/05001377-render1.png
-            - public/data/nrhp-enrich/manual-review/05001377-render1-east.png
-            - public/data/nrhp-enrich/manual-review/05001377-render2.png
-            - public/data/nrhp-enrich/manual-review/05001377-render2-east.png
-            - public/data/nrhp-enrich/manual-review/05001377-render2-nw.png
-            - public/data/nrhp-enrich/manual-review/05001377-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -1139,7 +1064,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/05001377.py
-        review: public/data/nrhp-enrich/manual-review/05001377-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -1438,7 +1362,6 @@ models:
         eaveHeightM: null
         totalHeightM: null
         script: null
-        review: pipeline/manual-review/80002419-REVIEW.md
         reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
           review)
         scores:
@@ -1454,7 +1377,6 @@ models:
           held census, no sculpt (footprint/complex not defensible)'
         phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
         overtureRelease: 2026-12-16.0
-        renders: []
   12fca804-d5b0-4c81-afd9-9a74ec97979c:
     gersId: 12fca804-d5b0-4c81-afd9-9a74ec97979c
     nrhpRefs:
@@ -1767,7 +1689,6 @@ models:
         eaveHeightM: 4.3
         totalHeightM: 10.4
         script: pipeline/manual/82003171.py
-        review: pipeline/manual-review/82003171-REVIEW.md
         reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
           review)
         scores:
@@ -1785,10 +1706,6 @@ models:
           no photo textures'
         phase1: conflation/tierc-t4/phase1.json (+phase1b/c corrected centers)
         overtureRelease: 2026-12-16.0
-        renders:
-        - pipeline/manual-review/82003171-render1.png
-        - pipeline/manual-review/82003171-render2.png
-        - pipeline/manual-review/82003171-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCT4:
   date: '2026-12-28'

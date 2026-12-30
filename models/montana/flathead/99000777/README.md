@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000777.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000777.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000777
-  review: pipeline/manual-review/99000777-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -54,4 +53,29 @@ Status **finished**. GERS `7a662e87-96e4-4a20-8b6d-ca04959c9b37`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/99000777-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000777 Coal Creek Patrol Cabin — REVIEW (Tier C tranche1 Flathead+Glacier 2026-12-28)**
+
+Match: matched GERS 7a662e87-96e4-4a20-8b6d-ca04959c9b37 assumptive=True tier C distanceM 97.62
+Evidence: Only building in 1km envelope: 7a662e87 (97.6m, 79.9m2) named Patrol Cabin; NRHP point locator offset, no competing candidate
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000777.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000777.pdf (cache conflation/tierc-t1/cache/99000777-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: doors/porch/dormer/sunroom/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 4, 'openingsBays': 3.5, 'features': 4, 'materials': 4, 'footprintFit': 3.5} mean 3.8. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Porch posts simplified
+- Colours from B/W photos
+
+Result: finished models/montana/flathead/models-by-gers/7a662e87-96e4-4a20-8b6d-ca04959c9b37.gltf bytes=31594 sha256=76f5304d056f838145489924132ee851dff2958eb4618f9e242ea1cbb3cb25a7

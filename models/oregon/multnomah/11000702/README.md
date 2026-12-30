@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000702.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000702.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000702
-  review: pipeline/manual-review/11000702-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,42 @@ Status **finished**. GERS `05aa916c-c1bb-4823-a80d-d80b5e9b35ab`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**11000702 — Bowers, George W. and Hetty A., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Photos embedded in Text PDF (Photos PDF is stub).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1910 Classical Revival poured-concrete stucco foursquare 2st raised basement, porch+balcony SW quadrant both stories, colossal Ionic columns, bracketed dentil metal cornice, butterfly roof, double-hung/casement sash; embedded photos porch/balcony
+
+Model: bespoke `pipeline/manual/11000702.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 114 m2, GERS `05aa916c-c1bb-4823-a80d-d80b5e9b35ab`).
+Eave 7.0 m, total 8.2 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+balcony deck slab between porch tiers; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/11000702.py`; packet `models/oregon/by-gers/05aa916c-c1bb-4823-a80d-d80b5e9b35ab/model.gltf` +
+`metadata.json` (94271 bytes, sha256 c68db7c19c3a…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/11000702-Text.pdf), embedded exterior photos in Text PDF viewed (Photos PDF is stub), render2 compared, render3 saved.
+Largest discrepancy fix: porch/balcony narrowed to SW-quadrant documented extent, dark slabs lightened to stucco, balcony deck reduced. Regenerated bespoke script (no procedural generator), render3 saved: render3.

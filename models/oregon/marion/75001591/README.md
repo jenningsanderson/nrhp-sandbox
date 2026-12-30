@@ -22,7 +22,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001591.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001591.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001591
-  review: pipeline/manual-review/75001591-REVIEW.md
 quality:
   verdict: held
   held_reason: 'footprint-merged-or-wrong: 1140m2/51x40m vs church ~30ft square (~84m2)'
@@ -61,3 +60,44 @@ footprint-mismatch
 ## Judge / review summary
 
 Review verdicts: Verdict: Held for rematch | Verdict: held independentReview: azimuth to porch front; held confirmed (1140m2 vs ~30ft-square meetinghouse)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**75001591 — Boon, John D., House (Salem)**
+
+Verdict: Held for rematch
+Held reason: Footprint 1140m2 bbox50.6x39.5m is merged Thomas Kay/Mission Mill complex shared by Boon/Lee/Methodist Parsonage (same GERS); nomination house 26x22ft (53m2); needs footprint split/rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1846/47 Boon House 1.5st slab/box construction 26x22ft, clapboard, formal front double-hung sash either side central door, brick stove flues offset ridge, medium-pitch gable exposed rafter eaves, rear addition; photo small gabled house
+
+Model: bespoke `pipeline/manual/75001591.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 1140 m2, GERS `b86785b9-b5d7-4f64-a8d1-ce2aaeaa4db1`).
+Eave 3.4 m, total 5.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+raised foundation plinth from photo; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor. HELD packet excluded from manifest by coordinator.
+
+Files: script `pipeline/manual/75001591.py`; packet `models/oregon/by-gers/b86785b9-b5d7-4f64-a8d1-ce2aaeaa4db1/model.gltf` +
+`metadata.json` (200459 bytes, sha256 3a66b64400d8…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/75001591-Text.pdf), nomination photos viewed (conflation/oregon/cache/75001591-Photos.pdf), render2 compared, render3 saved.
+Largest discrepancy fix: held confirmed (shared Thomas Kay packet); porch reduced to stoop scale per photo, stove flues reduced. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+
+Shared packet care: Boon/Lee/Methodist Parsonage share one merged Thomas Kay GERS packet; each script regenerated to its own render3, Methodist Parsonage (74001701) regenerated last as packet owner, all three held with machine-readable held flag, no promotion.

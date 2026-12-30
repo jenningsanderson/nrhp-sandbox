@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003180.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003180.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003180
-  review: pipeline/manual-review/82003180-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,40 @@ Footprint 206m2 stepped vs 31x42ft (121m2) excl porches; shape incl porches/bay 
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003180 Sargent, Charles C., House — manual review**
+
+- GERS: `47a586be-b34e-4f6a-ae5e-6382b05cd627`  City: Nashua  Address: 615 Front St.
+- Script: `pipeline/manual/82003180.py`  Model: `models/montana/by-gers/47a586be-b34e-4f6a-ae5e-6382b05cd627/model.gltf` (108470 bytes, 710 tris, eave 4.55m total 8.15m)
+- Sources viewed: nomination Text PDF Section 7/description (pdftotext, cache `conflation/batch2/cache/82003180-Text.pdf`) + Photos PDF pages rendered and viewed (cache `conflation/batch2/cache/82003180-Photos.pdf`; Photos PDF pp.1,3,5 (NW, S, W elevations); caption sheets interleaved). No text-only/substitute: both PDFs fetched 200, cache-first sequential.
+- Renders: render1, render2 in ``; iterations=2.
+- Held: False (publishable)
+
+### Evidence
+- Text: 1.5st Arts&Crafts shingle bungalow 31x42ft excl porches, gable projecting eaves, shed dormers N4/S3 casements, integral enclosed front porch band windows center door, east shed bay 6 narrow sash, paired 4/1 gable ends, 2 rear porches, 2 brick chimneys
+- Photos NW/S/W viewed: light shingle, dark steep gable, full-width enclosed porch, shed dormer, east bay
+
+### Iteration (render vs photo)
+Render1 (az35, SE rear) hid enclosed front porch; render2 az215 NW photo viewpoint: porch band windows, shed dormer, east bay, chimneys read vs NW photo.
+Render2 viewed and compared with nomination photo(s); largest discrepancies fixed above. Remaining differences are simplification, not massing.
+
+### Footprint / mismatch
+Footprint 206m2 stepped vs 31x42ft (121m2) excl porches; shape incl porches/bay plausible, not clearly wrong
+
+### Gaps / inference (labeled)
+- Exposed rafter ends / 4-over-1 lights simplified to panels
+- Footprint ML-inflated vs documented main-block dims; composed within envelope
+- Height: 1.5 stories + steep gable from text/photos; Overture height 4.34m approx eave; ridge/chimney estimated from photo proportions
+
+### Independent review tranche 4 (2026-12-27, reviewer did not sculpt)
+
+- Verdict: **fixed** — publishable; cache text read (`conflation/batch2/cache/82003180-Text.pdf`), photos + render2 viewed, script/metadata challenged.
+- Footprint fit: 206m2 vs documented 121m2 excl porches (~150 incl porches/bay): inflated but shape/address fit, not clearly wrong
+- Largest discrepancies fixed: Porch band windows narrowed with posts/mullions (was merged dark band); Dormer casements separated; west windows narrowed; Eave bracket/rafter ends added; chimneys slimmed/muted.
+- Render3: render3 (az215, z-buffer via _independent_review_helpers.render_z; viewed and iterated — painter render hid columns/panels, prism segment bug fixed in _t4_helpers).
+- Remaining gaps: Footprint 206m2 still ML-inflated vs 31x42ft+porches; identity/address/road match defensible, not held.
+- Output: model.gltf 121144 bytes, 798 tris, eave 4.55m total 8.15m; metadata iterations=3, independentReview+gaps recorded.

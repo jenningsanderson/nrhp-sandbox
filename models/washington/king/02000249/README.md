@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000249.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000249.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000249
-  review: pipeline/manual-review/02000249-REVIEW.md
 quality:
   verdict: finished
   held_reason: null

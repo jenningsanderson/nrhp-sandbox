@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003749.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003749.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003749
-  review: pipeline/manual-review/82003749-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -127,3 +126,31 @@ Status **finished**. GERS `5f9c3eab-d571-4e31-b9e7-79ef4e8da85f`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003749 Hamley and Company Leather Goods Store - manual model review**
+
+Status: publishable
+GERS: 5f9c3eab-d571-4e31-b9e7-79ef4e8da85f
+Script: pipeline/manual/82003749.py
+Packet: models/oregon/by-gers/5f9c3eab-d571-4e31-b9e7-79ef4e8da85f/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-scanned-text-page-images+photos
+
+### Evidence read/viewed
+Scanned text read + photos: main 50x100ft 2-story + adjoining 1-story, Italianate brick corbel cornice pedimented parapet, segmental upper windows strip pilasters, storefront canopy, east segmental side.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Excluded westerly single-story portion simplified; footprint merges volumes.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

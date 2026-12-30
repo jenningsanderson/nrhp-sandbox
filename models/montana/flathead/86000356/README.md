@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000356.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000356.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000356
-  review: pipeline/manual-review/86000356-REVIEW.md
 quality:
   verdict: held-unjudged-legacy
   package_verdict: UNJUDGED
@@ -51,4 +50,26 @@ Status **held** — held: Batch 2 independent review: footprint clearly wrong vs
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/86000356-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000356 Lower Nyack Snowshoe Cabin — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86000356.py`, footprint-rooted via `_batch2_builder.py`. No generic generator.
+
+View compared: Front gable porch vs Photo 1.
+
+### Iteration 1 -> 2
+Render1/2 porch roof planes were painter-sorted invisible at az35 (verified present at az90/270); added underside layer+fascia and final render az285 showing log walls/stripes, queen-post porch, tie beam, corrugated roof extension.
+
+Renders: render1, render2 (painter-sort artifacts on some openings are render-only; glTF is double-sided).
+
+### Remaining gaps / flags
+SEVERE footprint mismatch 245m2 vs ~39m2 nomination - flagged for match review; cabin at nomination size rooted to centroid/orientation. Woodpile/bars not modeled.
+
+### Independent review 2026-12-24 — HELD
+Independent review read Text+addendum cache, viewed Photo 1 + interior figures + render2. Geometry fixed in render3 (az55 front porch): planar gable, panel openings, woodpile. VERDICT HELD on match: footprint 19.8x13.4m/245m2 vs nomination ~8.5x4.6m/39m2 AND NRHP point ~5m east of footprint edge (13.8m from centroid) - polygon w83326258 is not this cabin as drawn. Cabin at nomination size centered on polygon centroid is placeholder rooting only; east porch orientation unverified. Do not pass as footprint-rooted pending match/footprint review.
+Render: render3 viewed and iterated (azimuth/painter-sort checks; glTF double-sided).

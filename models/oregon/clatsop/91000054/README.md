@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000054.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000054.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000054
-  review: pipeline/manual-review/91000054-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,30 @@ Status **finished**. GERS `f53e6dfd-3350-4cd5-859c-a6affcf3c6a9`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000054 — Flavel, George C. and Winona, House (Astoria, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: 1879 1.5st vernacular Gothic frame house, N-S plan, main gable, wraparound porch two sides turned posts/jigsaw braces, rear 1st kitchen addition flat roof in footprint, corbelled brick chimney; photos viewed
+
+Model: Overture footprint/GERS `f53e6dfd-3350-4cd5-859c-a6affcf3c6a9` roots shape/orientation/size; eave 5.5 m, total 9 m; model bbox approx 12.9 x 19.6 m plan, 9.8 m high. Packet `models/oregon/by-gers/f53e6dfd-3350-4cd5-859c-a6affcf3c6a9/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/91000054.py`, render1, render2, `models/oregon/by-gers/f53e6dfd-3350-4cd5-859c-a6affcf3c6a9/model.gltf`, `models/oregon/by-gers/f53e6dfd-3350-4cd5-859c-a6affcf3c6a9/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: wraparound porch deepened/widened, gable steepened (TOTAL 9->9.8). Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002149.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002149.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002149
-  review: pipeline/manual-review/79002149-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -58,3 +57,42 @@ footprint-oversize-merged
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: held (DEMOTED from publishable by reviewer)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002149 — U.S. Post Office and Federal Building (La Grande)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/79002149-Text.pdf`, `79002149-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination: 2st+basement rectangular dark-red Flemish-bond brick, stone string course/sills/lintels/keystones, quoins, low hipped metal roof small rounded dormers hidden by parapet/balustrade over wood cornice, entrances Adams Ave (north)+4th St, 5-bay main facade recessed centre; photos Adams facade
+
+Model: bespoke `pipeline/manual/79002149.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 422 m2, GERS `365d3fd2-6753-4192-82cd-a865123ce190`).
+Eave 8.6 m, total 10.2 m, roof `hip`, floors/opening rows 2,
+front azimuth ~0deg. Features written in script: band, chimney1, dormer3.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Balustrade/quoin detail schematic band. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/79002149.py`; packet `models/oregon/by-gers/365d3fd2-6753-4192-82cd-a865123ce190/model.gltf` +
+`metadata.json` (139353 bytes, sha256 7d467107ed35…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held (DEMOTED from publishable by reviewer)
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/79002149-Text.pdf`), nomination photos viewed (`79002149-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: DEMOTED publishable->held: footprint 422m2 rectangle ~33.7x12.3m (110x40ft) contradicts Sec7 80x47ft building; parapet/balustrade hiding low hip added, dormers (hidden by parapet) removed, single east chimney retained. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001486.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001486.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001486
-  review: pipeline/manual-review/02001486-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint 97m2 too small for 19-room 2st inn+ell; likely a cabin resource/wrong resource,
@@ -59,3 +58,39 @@ footprint-undersize
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Footprint 97m2 too small for 19-room 2st inn+ell; likely a cabin resource/wrong resource, needs rematch | Verdict: held
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02001486 — Log Cabin Inn Ensemble (McKenzie Bridge)**
+
+Verdict: HELD — Footprint 97m2 too small for 19-room 2st inn+ell; likely a cabin resource/wrong resource, needs rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, conflation/oregon/cache/02001486-Text.pdf, 02001486-Photos.pdf). Section 7 read and photos viewed before sculpting.
+
+Evidence: Sec7: Log Cabin Inn 2st gable dormers, log walls, 5-bay front, 1st ell, Rustic ensemble 9 resources; photo distant inn sign/buildings
+
+Model: bespoke `pipeline/manual/02001486.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 97 m2, GERS `39b75427-6b7f-4717-856c-6d4a12389578`).
+Eave 6.0 m, total 8.6 m, roof `gable`, floors/opening rows 2,
+front azimuth ~147deg. Features written in script: dormers:3, porch, logbands, chimneys:1.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
+render2.
+
+Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
+represented by bands/blocks, not literal detail. Palette from nomination
+material/photo tone where photos are B/W. HELD: Footprint 97m2 too small for 19-room 2st inn+ell; likely a cabin resource/wrong resource, needs rematch
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/02001486.py`; packet `models/oregon/by-gers/39b75427-6b7f-4717-856c-6d4a12389578/model.gltf` +
+`metadata.json` (108602 bytes, sha256 db5b505dd63d…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/02001486-Text.pdf`), nomination photos viewed (`02001486-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: held confirmed (97m2 too small for 19-room 2-story inn+ell, likely cabin/wrong resource); five-bay front rhythm and log porch posts per Sec7 emphasized; held flag retained. Regenerated bespoke script (no procedural generator), render3 saved: render3.

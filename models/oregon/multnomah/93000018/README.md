@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000018.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000018.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000018
-  review: pipeline/manual-review/93000018-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 1352m2 merges ~6 cordage buildings of varying heights/periods; uniform volume
@@ -61,3 +60,23 @@ HELD footprint 1352m2 merges ~6 cordage buildings of varying heights/periods; un
 ## Judge / review summary
 
 Review verdicts: Verdict: held — HELD footprint 1352m2 merges ~6 cordage buildings of varying heights/periods; uniform volume misrepresents complex | Verdict: held confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93000018 — Portland Cordage Company Building, Portland**
+
+Verdict: held — HELD footprint 1352m2 merges ~6 cordage buildings of varying heights/periods; uniform volume misrepresents complex
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: Industrial-Italianate red brick complex ~6 buildings varying heights full 200x200ft block,segmental windows,parapet gable ends,photo S/N factory elevations
+Model: eave 10.5 m, total 12.5 m; GERS 501f7bee-eb75-428f-bbe0-db27402e0847; Overture footprint area 1361 m2, queue height None, floors 3, match score 80.0. Bespoke features in script: crests(b,FRONT,EAVE,7);band(b,3.4,3.65,'trim',0.09)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/93000018.py; models/oregon/by-gers/501f7bee-eb75-428f-bbe0-db27402e0847/model.gltf; models/oregon/by-gers/501f7bee-eb75-428f-bbe0-db27402e0847/metadata.json; render1; render2; 93000018-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: held confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: held confirmed (~6 buildings merged); parapet gable pediment and segmental-arch factory windows added. Script pipeline/manual/93000018.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.
+Held reason retained: HELD footprint 1352m2 merges ~6 cordage buildings of varying heights/periods; uniform volume misrepresents complex

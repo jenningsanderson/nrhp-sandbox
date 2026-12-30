@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000131.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000131.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000131
-  review: pipeline/manual-review/84000131-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,39 @@ Status **finished**. GERS `5a00693c-e38e-40c7-96bf-b8214bfaf21d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84000131 — Shone-Charley House (Medford)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Queen Anne/Eastlake 1898, 1st rectangular steep hip roof gable ends N/S + east gable projection, lower hip kitchen wing/porch west, horizontal/vertical wood panels Eastlake ornament dentils, brick foundation, 2 front doors, porch onion dome lost 1920s, ridge cresting finials originally. Photos historic/SE/NE gables bay porch
+
+Model: bespoke `pipeline/manual/84000131.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 122 m2, GERS `5a00693c-e38e-40c7-96bf-b8214bfaf21d`).
+Eave 4.6 m, total 8.0 m, roof `hip_prism`.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fixed for render2: hip scaled 0.92 and east dormer reseated higher.
+Renders: render1,
+render2.
+
+Gaps: Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain; Render iteration in REVIEW.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/84000131.py`; packet `models/oregon/by-gers/5a00693c-e38e-40c7-96bf-b8214bfaf21d/model.gltf` +
+`metadata.json` (56786 bytes, sha256 f0555389391ed285…).
+
+### Independent review (tranche17, separate reviewer — did not sculpt)
+
+Section 7 cache re-read, nomination photos (embedded figures for 15000615/10000801) and render2 viewed. Largest discrepancy fixed in `pipeline/manual/84000131.py`: east gable projection and front porch were weak under the hip slab; added gablet, columned porch and bay. Regenerated; render3 viewed (render3). Verdict: Publishable.

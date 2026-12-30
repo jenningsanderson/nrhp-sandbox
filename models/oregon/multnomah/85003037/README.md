@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003037.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003037.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003037
-  review: pipeline/manual-review/85003037-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,22 @@ Status **finished**. GERS `dd2e003c-a776-43d0-9d68-c7fe33dba0db`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85003037 Imperial Hotel — REVIEW**
+
+Status: **publishable**
+Evidence: Cache Text+Photos read/viewed. 1894 6-story Richardsonian Romanesque, blue-sandstone base, red brick, corner pavilions, semicircular 5th/attic tiers, cornice+parapet projections, fire escapes S/W.
+Iteration: Render1 wrong (N/E) aspect, sparse bays, pale stone; AZ to S facade, 9 bays S/W, darkened stone. Render2 vs S/W photos: reads as stone-base red-brick hotel block.
+Gaps: Overture heightM 48 rejected vs 6-story text (labelled estimate); terra-cotta ornament simplified.
+Script: `pipeline/manual/85003037.py` · Renders: render1/render2
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **publishable**
+Evidence: cache Text read, Photos viewed, render2/script/REVIEW/metadata inspected; render3 viewed after fix.
+Largest discrepancy: Stone base was full-width through 2nd floor and S/W bays sparse single windows; text/photos: stone 1st floor only, carried to 3rd sills only at corner pavilions, pavilion(3)+A-B-B-B-A paired+pavilion(3) rhythm.
+Fix (iteration 3): Brick from 2nd floor, stone pavilion strips at S/W ends to 7.4m, 14-opening rows floors 2-5+attic on S/W. Render3 viewed: pavilions+brick centre+denser arched tiers read vs S/W photos. Footprint 32x30m vs 100x100ft text OK; Overture 48m height rejection stands.
+Renders: render1/render2/render3 · Metadata iterations=3, independentReview recorded.

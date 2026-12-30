@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000149.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000149.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000149
-  review: pipeline/manual-review/91000149-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,39 @@ Status **finished**. GERS `3ccbffba-5ebe-409a-89df-0304052f3231`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000149 — Prager--Lombard House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Queen Anne 1890, 2.5st asymmetrical, 2st tower NW corner conical roof, imbricated shingles, carved trim, boxed bays south/north(west in photos), horizontal siding/shingles/stucco frieze, steeply pitched multiple gables gable dormer, 1/1 sash pairs/triplets curved in tower, north main entrance brick facing 1922, south porch, chimney west gable. Photos west tower+front gable, south/east bays
+
+Model: bespoke `pipeline/manual/91000149.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 216 m2, GERS `3ccbffba-5ebe-409a-89df-0304052f3231`).
+Eave 7.2 m, total 10.6 m, roof `gable_prism`.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fixed for render2: NW tower moved to footprint NW corner after render1 misplacement.
+Renders: render1,
+render2.
+
+Gaps: Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain; Render iteration in REVIEW.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/91000149.py`; packet `models/oregon/by-gers/3ccbffba-5ebe-409a-89df-0304052f3231/model.gltf` +
+`metadata.json` (112986 bytes, sha256 a832e4c028c3262b…).
+
+### Independent review (tranche17, separate reviewer — did not sculpt)
+
+Section 7 cache re-read, nomination photos (embedded figures for 15000615/10000801) and render2 viewed. Largest discrepancy fixed in `pipeline/manual/91000149.py`: NW tower conical roof was swallowed by the main gable prism; raised tower and cone clear of the roof and added the boxed front bay. Regenerated; render3 viewed (render3). Verdict: Publishable.

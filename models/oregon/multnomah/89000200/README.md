@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000200.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000200.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000200
-  review: pipeline/manual-review/89000200-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,43 @@ Status **finished**. GERS `9573005e-1515-400d-ade1-6cd774181d58`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000200 — Flatiron Building (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/; embedded Text-PDF photos where Photos PDF not digitized).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Flatiron Building 2-story+mezzanine Chicago School/Classical, white Roman stone, triangular 32ft sides 21ft base, 2 bays pilasters N/S, entablature dentil cornice, undulating parapet medallions, flat roof, bay windows upper; photos west/north
+
+Model: bespoke `pipeline/manual/89000200.py` rooted on the Overture footprint from
+`conflation/oregon/final28-queue.json` (area 48 m2, GERS `9573005e-1515-400d-ade1-6cd774181d58`).
+Eave 8.2 m, total 9.4 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+parapet/cornice too subtle; strengthened bands. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/89000200.py`; packet `models/oregon/by-gers/9573005e-1515-400d-ade1-6cd774181d58/model.gltf` +
+`metadata.json` (51203 bytes, sha256 7e8527c9e4c3…).
+
+### Independent review (separate reviewer, render3)
+
+- Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/89000200-Text.pdf), nomination photos viewed (89000200-Photos.pdf), render2 compared, render3 saved.
+- Largest discrepancy fixed: azimuth to west point/SW corner; protruding 2-story bay box removed (upper convex bay windows are in facade plane), parapet/entablature band strengthened.
+- Status after review: publishable.
+- Remaining gaps: unseen/secondary elevations inferred plain where nomination text/photos do not document them; colours inferred where photos are B&W; footprint-rooted massing retained except where demoted/held above.

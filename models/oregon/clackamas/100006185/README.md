@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006185.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006185.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006185
-  review: pipeline/manual-review/100006185-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 528m2 likely merged house treehouse cabin garage
@@ -58,3 +57,17 @@ HELD footprint 528m2 likely merged house treehouse cabin garage
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — HELD footprint 528m2 likely merged house treehouse cabin garage
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100006185 — Kinsman, John and Elizabeth, House, Milwaukie**
+
+Verdict: HELD — HELD footprint 528m2 likely merged house treehouse cabin garage
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://heritagedata.prd.state.or.us/historic/index.cfm?do=v.dsp_siteSummary&resultDisplay=678828
+Evidence: SUBSTITUTE Oregon SHPO Contemporary multi-level irregular wood board glass log cabin treehouse garage site
+Model: eave 4.2m total 6.0m roof gable, rooted in Overture footprint/GERS e5d1a635-74d7-4ed7-8833-d00397c15cef, features glasswall,deck.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100006185.py; models/oregon/by-gers/e5d1a635-74d7-4ed7-8833-d00397c15cef/model.gltf + metadata.json; renders render1, render2, render3

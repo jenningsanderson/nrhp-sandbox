@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000475.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000475.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000475
-  review: pipeline/manual-review/84000475-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,48 @@ Status **finished**. GERS `b13bbeb3-719a-47fa-8ef6-095717cd875e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84000475 — Stratton, C. C., House (Salem)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: TEXT-ONLY: digitized Photos PDF contains only interior photos; exterior from Section 7 text only, labelled substitute.
+
+Evidence: TEXT-ONLY: digitized Photos PDF contains only interior photos 10-14, no exterior; 2st balloon-frame south-oriented, truncated pyramidal hip, full-height projecting S/E bays hip roofs 45deg SW bay, modest pedimented entrance porch, paired 1/1 sash Eastlake brackets
+
+Model: bespoke `pipeline/manual/84000475.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 195 m2, GERS `b13bbeb3-719a-47fa-8ef6-095717cd875e`).
+Eave 6.8 m, total 10.2 m.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+render1: truncated pyramidal hip read as gable slab (text-only evidence); ridge raised. Renders:
+render1, render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/84000475.py`; packet `models/oregon/by-gers/b13bbeb3-719a-47fa-8ef6-095717cd875e/model.gltf` +
+`metadata.json` (99222 bytes, sha256 779a5a561055…).
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text and viewed nomination photos/substitute
+and render2 before fixing. Largest discrepancy / fix: text-only exterior: truncated pyramidal hip and full-height S/E bays with hip roofs missing; truncated hip overlay, projecting bays and pedimented entrance porch added.
+
+Regenerated from bespoke `pipeline/manual/84000475.py`; render3:
+render3 (z-buffer preview). No
+procedural/generator output. Unseen elevations remain undocumented
+inference as noted above.

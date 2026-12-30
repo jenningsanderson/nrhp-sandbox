@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004547.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004547.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004547
-  review: pipeline/manual-review/80004547-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint 129m2/16.1x7.9m narrow slice of large 2.5st house with verandah/bay; fragment,
@@ -60,3 +59,33 @@ footprint-fragment
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Footprint 129m2/16.1x7.9m narrow slice of large 2.5st house with verandah/bay; fragment, needs rematch | Verdict: held — held confirmed for rematch: Footprint 129m2/16.1x7.9m narrow slice of large 2.5st house with verandah/bay; fragment, needs rematch
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80004547 — Smith, Milton W., House, Portland**
+
+Verdict: HELD — Footprint 129m2/16.1x7.9m narrow slice of large 2.5st house with verandah/bay; fragment, needs rematch
+
+Source: NPS nomination Text `conflation/oregon/cache/80004547-Text.pdf` + Photos `conflation/oregon/cache/80004547-Photos.pdf`. Section 7 read; exterior photos viewed.
+
+Evidence: Sec7+photos: Colonial Revival 1891-92 2.5st weatherboard hip roof wood shakes prominent dormers E/S/W, east 2st bay, long south verandah balcony round columns dentils, four chimneys; photos hip dormer verandah bay
+
+Model: bespoke script `pipeline/manual/80004547.py`, rooted in Overture footprint 129 m2, GERS `8ff32e40-213f-43ce-bb1f-846955a7993b`, front outward azimuth 180 deg, eave 7.2 m, total 10.6 m, 3 opening row(s). No generic/procedural generator, no photo textures.
+Footprint mismatch: footprint-fragment.
+
+Iterations: render1 render1 compared with nomination photos/text; largest discrepancy fixed in script (see '# render2 fix' line) and re-rendered as render2 render2.
+
+Gaps: unseen/secondary elevations inferred plain from footprint; fine ornament represented by bands/blocks; colours from nomination materials/photos (B&W where applicable labelled inference in metadata gaps).
+
+Files: packet `models/oregon/by-gers/8ff32e40-213f-43ce-bb1f-846955a7993b/` (metadata.json + model.gltf only, 138709 bytes, sha256 d8e6ab65ef4b2d98…).
+
+Sculptor pass only (render1/render2); separate reviewer follows. No render3/independent review by sculptor. No manifest/progress updated.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held — held confirmed for rematch: Footprint 129m2/16.1x7.9m narrow slice of large 2.5st house with verandah/bay; fragment, needs rematch
+Source checked: Section 7 re-read (cache `conflation/oregon/cache/80004547-Text.pdf`), nomination Text + Photos PDFs, exterior photos viewed, render2 compared with photo/text, render3 viewed after fix.
+Largest discrepancy fix: east two-story bay missing, verandah balcony not legible; added bay + balcony rail. Held narrow-slice fragment confirmed. Regenerated bespoke script (no procedural generator, no photo textures), render3 saved: render3.
+Remaining gaps: unseen/secondary elevations inferred plain from footprint; fine ornament as bands/blocks; fan-roof geometry simplifies cross-gables/hip masses where noted in metadata gaps. Footprint mismatch: footprint-fragment.
+Packet: `models/oregon/by-gers/8ff32e40-213f-43ce-bb1f-846955a7993b/` metadata.json + model.gltf only (143911 bytes, sha256 d312b1efbef3…). No manifest/sculpt-progress updated, no publishing.

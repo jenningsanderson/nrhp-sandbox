@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001119.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001119.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001119
-  review: pipeline/manual-review/88001119-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -63,3 +62,19 @@ Footprint ~61m long vs nomination 250ft (76.2m) x 45ft: polygon is short/truncat
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001119 Milwaukee Road Passenger Depot, Great Falls — manual review**
+
+Sources: nomination Text (read, S7/description) + Photos pp.1,3,5,7 (SE/NW/NE/tower) (viewed). Script `pipeline/manual/88001119.py`; renders render1, render2.
+
+Render1: tower cap unrotated, openings buried inside box walls, sign panels invisible. Render2/3 (az0, SE): yawed tile cap, manual arched/upper/baggage panels on box faces, stacked tower shaft so 17x10ft tile sign band at 100ft reads, baggage wing lower. Remaining: sign lettering plain, blind arcading simplified, footprint ~61m vs nomination 76.2m flagged.
+
+Note: shared render() is a painter's-sort preview; occasional triangle interleaving (window trim, sign panels) is a preview artifact, glTF geometry is depth-tested in viewers. Gaps/footprintMismatch/heights recorded in model metadata.json.
+
+### Independent review 2026-12-24 — verdict: fixed/held
+
+Render3 (az0, SE) vs Photos pp.1,7 + text. Largest: pyramidal tower cap vs flat parapet silhouette (p.7); baggage wing tile gable vs flat roof (p.1); blind arches as small dark windows. Fixed flat parapet cap, flat baggage roof+parapet, light blind-arch panels with waiting-room windows, 8 upper windows, arched trio + slit windows below sign, lower main ridge. VERIFIED tower 135ft=41.15m vs total/glTF maxY 41.1m; sign panels 5.2x3.0m=17x10ft centred 30.5m=100ft on 4 sides. footprintMismatch VERIFIED HONEST: model/footprint ~59.5-61m vs nomination 250ft=76.2m x 45ft, width ~13m matches; length flagged not stretched. HELD on truncated baggage length + sign lettering plain.

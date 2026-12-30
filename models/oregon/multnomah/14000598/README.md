@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000598.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000598.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000598
-  review: pipeline/manual-review/14000598-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `196edbb9-e48b-46ab-836f-da80b4bd6f94`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**14000598 — Honeyman, Walter B. & Myrtle E., House, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+embedded photos Tudor 2.5st 3-bay clapboard ground false half-timber upper jerkinhead 3 front dormers entry portico corbelled chimney multipane
+Model: eave 6.4m total 9.6m roof hip, rooted in Overture footprint/GERS 196edbb9-e48b-46ab-836f-da80b4bd6f94, features dorm3,portico,chim1,halftimber.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/14000598.py; models/oregon/by-gers/196edbb9-e48b-46ab-836f-da80b4bd6f94/model.gltf + metadata.json; renders render1, render2, render3

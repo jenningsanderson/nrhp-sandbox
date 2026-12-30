@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000085.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000085.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000085
-  review: pipeline/manual-review/89000085-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,42 @@ Status **finished**. GERS `fe71036b-3465-43f6-ae02-2c53166c898e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000085 — Jones, Clarence H., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1.5st Queen Anne cottage, main hip cross jerkinhead dormers, dentil frieze, polygonal bays leaded transoms, north porch, 2 brick chimneys, shingle walls; photo north/west
+
+Model: bespoke `pipeline/manual/89000085.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 112 m2, GERS `fe71036b-3465-43f6-ae02-2c53166c898e`).
+Eave 4.8 m, total 8.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+jerkin dormers/bay absent; dormers, bay, porch and chimney added. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/89000085.py`; packet `models/oregon/by-gers/fe71036b-3465-43f6-ae02-2c53166c898e/model.gltf` +
+`metadata.json` (93172 bytes, sha256 ee64219e6926…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/89000085-Text.pdf`), nomination photos viewed (`89000085-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: jerkinhead dormers enlarged, polygonal bay lowered, porch narrowed to north porch. Regenerated bespoke script (no procedural generator), render3 saved: render3.

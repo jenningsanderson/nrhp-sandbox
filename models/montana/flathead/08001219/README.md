@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001219.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001219.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001219
-  review: pipeline/manual-review/08001219-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -59,3 +58,25 @@ Footprint 19.1x9.1m rect = cabin+additions envelope; garage excluded
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**08001219 Beck, Alice, Cabin — manual review (Tier B tranche 3/5)**
+
+Sources: nomination Text + Photos PDFs cache-first in `conflation/batch2/cache/` (sequential fetch, 2s pauses), text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/08001219.py`, footprint-rooted via `_batch2_builder.py` helpers copied/adapted from `90001204.py`. No generic generator, no photo textures.
+Packet: `models/montana/by-gers/ebbdab5f-6a69-4e33-9613-c4f05aed09fd/` (metadata.json + model.gltf). No manifest edit.
+
+View compared: SW lake frontal gable + porch vs lake photo.
+
+### Iteration 1 -> 2
+Render1 porch far side, roof washed out; flipped azimuth, darkened aluminum roof, raised ridge.
+Renders: render1, render2 (viewed vs photos; painter-sort fan artifacts on flat roofs are render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+Screening as open porch; addition split inferred; garage excluded.
+
+### Iteration 3 — Independent review (tranche 3, reviewer did not sculpt)
+Re-read cache Text PDF, viewed cache Photos PDF pages and render2, checked REVIEW/script/metadata. Largest discrepancy fixed: Single roof over whole 19.1 m envelope erased main/addition split; split main frontal gable (porch under extended roof, knee wall/posts, no slab porch) from lower back addition, kept S cross gable.
+Rerun with arg 3; render3 (render3) viewed against photos. Metadata updated: iterations=3, independentReview recorded, renders include render3. Held: no.

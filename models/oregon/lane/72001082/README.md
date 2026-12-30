@@ -23,7 +23,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001082.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001082.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001082
-  review: pipeline/manual-review/72001082-REVIEW.md
 quality:
   verdict: held
   held_reason: Latest Overture footprint 9edd8339 2740m2 merges Villard Hall (115x69ft) with University
@@ -61,3 +60,32 @@ Footprint merged/oversize + duplicate GERS; see heldReason
 ## Judge / review summary
 
 Review verdicts: Verdict: **HELD (duplicate)**.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**72001082 Deady and Villard Halls, University of Oregon — REVIEW**
+
+Status: **HELD (duplicate)**
+
+Evidence: Text+Photos read/viewed: Deady and Villard are separate buildings. Same GERS 9edd8339-ccb2-4241-a01b-77e80563aee3 and identical footprint as 72001083 - modelled once in 72001083.py, both refs in packet metadata, renders copied.
+
+Iteration (render1 -> render2, vs photo): Same render1->2 fixes as 72001083.
+
+Gaps/held: HELD duplicate + merged footprint; Deady Hall not in this footprint. Needs own footprint/rematch.
+
+Script: `pipeline/manual/72001082.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Same model as 72001083: dark pointed caps vs pale truncated mansards; Deady Hall separate building not in footprint.
+
+Fix: Same mansard fix via delegated 72001083.py; HELD duplicate unchanged, needs own footprint/rematch. Reran `python3 pipeline/manual/72001082.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **HELD (duplicate)**.

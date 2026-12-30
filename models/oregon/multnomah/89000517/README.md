@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000517.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000517.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000517
-  review: pipeline/manual-review/89000517-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,22 @@ Status **finished**. GERS `b22f0e7d-f4af-44d0-9f00-ec835355c130`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000517 — Shogren, Fred A., May, and Ann, House, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2.5st shingle Arts&Crafts English cottage,S pergola porch stone piers diamond panes,2st apsidal W turret conical roof massive stone chimney,gable dormer,photo frontal
+Model: eave 7.0 m, total 10.8 m; GERS b22f0e7d-f4af-44d0-9f00-ec835355c130; Overture footprint area 180 m2, queue height 9.9, floors 2, match score 79.8. Bespoke features in script: porch_front(b,FRONT,0.62,2.0,3.4,4);tower_corner(b,FRONT,-1,3.0,7.2,2.8,octagon=True);dormers_front(b,FRONT,1,EAVE,TOTAL);chimneys(b,1,TOTAL+0.6)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/89000517.py; models/oregon/by-gers/b22f0e7d-f4af-44d0-9f00-ec835355c130/model.gltf; models/oregon/by-gers/b22f0e7d-f4af-44d0-9f00-ec835355c130/metadata.json; render1; render2; 89000517-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: apsidal turret enlarged/taller with conical cap, pergola porch widened, stone chimney raised (turret was hidden token). Script pipeline/manual/89000517.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000771.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000771.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000771
-  review: pipeline/manual-review/07000771-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `75427ce4-70f4-4849-a550-824e3584b9c6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**07000771 — Yeon, John, Speculative House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1st Northwest Regional plywood house, rectangular+garage L footprint, hip asphalt roof wide eaves, continuous window bands with louvers below glass, 16ft 8-pane living-room bank to courtyard, plywood panel cladding/fence, attached garage east; photos courtyard, fence/garage, window bands
+Model: eave 3.1 m, total 5.2 m, floors 1, roof hip, front azimuth 180, GERS 75427ce4-70f4-4849-a550-824e3584b9c6, footprint area 163 m2, queue height 5.0, queue floors 1, score 77.9. Bespoke features: band(b,2.85,3.15,'trim',0.2); bay_front(b,FRONT,1,EAVE,side=0.42,size=5.2); porch_front(b,FRONT,0.3,1.6,2.8,2)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: courtyard window bank too small; enlarged bank, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/07000771.py; models/oregon/by-gers/75427ce4-70f4-4849-a550-824e3584b9c6/model.gltf + metadata.json; render1, render2, 07000771-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/07000771-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/07000771-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: hip roof was too steep/tall for the low Northwest Regional house in the photo; lowered the ridge from 5.2m to 4.6m over the 3.1m eave.
+
+Regenerated from bespoke `pipeline/manual/07000771.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

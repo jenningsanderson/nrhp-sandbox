@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001121.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001121.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001121
-  review: pipeline/manual-review/98001121-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,39 @@ Status **finished**. GERS `0b877c17-db6d-4777-bcd2-0ac57567450d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98001121 — Povey, John E. G., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Queen Anne/Eastlake 2st 28x46ft shingle walls, steep gable, round art-glass window, ornate porch spindlework; photo gable front round window
+
+Model: bespoke `pipeline/manual/98001121.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 116 m2, GERS `0b877c17-db6d-4777-bcd2-0ac57567450d`).
+Eave 6.4 m, total 10.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (gablet(b,FRONT,t=0.5,w=3.4,h0=6.2,h=10.6); chimney_at(b,b.cx-2,b.cy-3,11.4)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/98001121.py`; packet `models/oregon/by-gers/0b877c17-db6d-4777-bcd2-0ac57567450d/model.gltf` +
+`metadata.json` (94778 bytes, sha256 fc1a8c14ef94…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: azimuth to south front 3/4; round art-glass arch kept at scale. Regenerated bespoke script; render3: render3. Verdict: Publishable.

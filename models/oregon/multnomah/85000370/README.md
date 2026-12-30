@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000370.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000370.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000370
-  review: pipeline/manual-review/85000370-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,29 @@ Status **finished**. GERS `6f66fe8c-a4c0-48dd-ae2f-d0100e12b925`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85000370 Seward Hotel — REVIEW**
+
+Status: **publishable**
+
+Evidence: Nomination text read, photos viewed (east + north elevations). 1909 Knighton, 100x100ft (footprint 30.5m square matches), greyish brick/terra cotta east+north, tripartite Chicago + bath windows, engaged columns, arched 5th, arched parapet, blue-mosaic cartouches, marquee, penthouse; plain red brick south/west. Overture height 22.1m = penthouse top.
+
+Iteration: Render1 penthouse rendered teal/oversize (colour overwrite); render2 dark, smaller, set back. Render2 vs east photo: 5 floors + storefront, column/cartouche rhythm reads.
+
+Gaps: U-shaped upper plan/light court not in solid footprint (modelled solid, labelled); fire escape/logo ornament simplified.
+
+Script: `pipeline/manual/85000370.py` · Renders: render1, render2
+
+### Independent review (iteration 3, reviewer did not sculpt) — verdict: publishable (held=false preserved)
+
+Read cached nomination Text; viewed nomination Photos (east + north elevations); viewed render2, script, metadata.
+
+Fixes: Cartouches were small blue squares on even column lines and Chicago windows oversize dark slabs vs photos/text (larger blue-mosaic centre feature in each of 3 bays): blue cartouches moved to bay centres k=1,3,5 and enlarged, intermediate ornaments smaller trim, arched parapet humps raised/widened, tripartite panels narrowed 2.1->1.55m. Render3 viewed: 3 blue bay-centre cartouches + narrower window groups read.
+
+Remaining: U-shaped upper plan/light court not in solid footprint, modelled solid labelled; fire escape/awnings/logo ornament simplified; penthouse visible in aerial render though hidden from street per text.
+
+Renders: render1, render2, render3 (painter-sort artifacts in PNG are render-only; glTF double-sided). Metadata iterations=3 with `independentReview`.

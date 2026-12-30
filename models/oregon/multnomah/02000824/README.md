@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000824.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000824.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000824
-  review: pipeline/manual-review/02000824-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,26 @@ Status **finished**. GERS `546e0c9d-64d7-42c8-a061-6d9730c2572c`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02000824 Balfour-Guthrie Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos cache read/viewed. Trapezoidal sandstone, Oak 3/Park 6/Ankeny 4 bays, columns to entablature, spandrels, plinth, flat parapet roof, entries east-adjacent.
+
+Iteration (render1 -> render2, vs photo): Render1 flat-roof fan read as sloped roof -> parapet band+flat deck, window mullions. Render2 vs corner photos: temple-like 2-story stone block.
+
+Gaps/held: Grade slope uniform plinth; mullions simplified.
+
+Script: `pipeline/manual/02000824.py` · Renders: render1, render2
+
+### Independent review — iteration 3
+Reviewer did not sculpt. Read cache Text, viewed Photos and render2, fixed largest discrepancies in `pipeline/manual/02000824.py`, reran argument `3`, viewed render3.
+Status: **publishable** (held preserved: False)
+Fixes: Projecting cornice band added above entablature and roof deck raised to parapet top (was open tray); stone columns widened; windows given 3-light dark mullions per bay and light spandrel insets between tiers (photos).
+Remaining: Grade slope uniform plinth; parapet inner face visible in render; mullions simplified.
+Renders: render1, render2, render3

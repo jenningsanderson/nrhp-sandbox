@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001864.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001864.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001864
-  review: pipeline/manual-review/89001864-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,22 @@ Status **finished**. GERS `90ee866e-2171-47c0-b22c-a35f31475802`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89001864 — Davidson--Childs House, Hood River**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1.5st Stick L-plan cross gable clipped dormers,central upper porch over hip front porch chamfered posts brackets circular/clover panels,leaded upper panes,sunburst gables,E sun porch,photo E/N
+Model: eave 5.0 m, total 8.8 m; GERS 90ee866e-2171-47c0-b22c-a35f31475802; Overture footprint area 134 m2, queue height 5.3737263679504395, floors None, match score 79.6. Bespoke features in script: porch_front(b,FRONT,0.72,2.0,3.1,5);dormers_front(b,FRONT,2,EAVE,TOTAL);bay_front(b,FRONT,1,EAVE,0.84,2.4)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/89001864.py; models/oregon/by-gers/90ee866e-2171-47c0-b22c-a35f31475802/model.gltf; models/oregon/by-gers/90ee866e-2171-47c0-b22c-a35f31475802/metadata.json; render1; render2; 89001864-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: 1.5st volume raised (EAVE 5.0->5.8, TOTAL 8.8->9.6), front gable pediment and upper central porch balcony added. Script pipeline/manual/89001864.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

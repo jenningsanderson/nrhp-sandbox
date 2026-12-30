@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000604.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000604.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000604
-  review: pipeline/manual-review/16000604-REVIEW.md
 quality:
   verdict: held
   held_reason: 'merged footprint: church + parsonage + 1973 annex in one Overture polygon'
@@ -58,3 +57,33 @@ footprint bbox 37x29m/741m2 vs church documented 26x18m; east block is annex/par
 ## Judge / review summary
 
 Review verdicts: Verdict: **HELD — merged footprint (church + moved parsonage + 1973 SE annex) | Verdict: **HELD preserved — merged footprint (church + 1958 addition + 1973 office; parsonage not in polygon) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**16000604 — Vancouver Avenue First Baptist Church — REVIEW**
+
+Verdict: **HELD — merged footprint (church + moved parsonage + 1973 SE annex)**
+Script: `pipeline/manual/16000604.py` · Renders: render1, render2 (viewed)
+Sources: Oregon SHPO record + Oregon Encyclopedia + substitute photo viewed. Nomination PDFs were NOT in `conflation/oregon/cache/` and NPS was not fetched per instruction; substitute sources are labelled in metadata materials. No claim of nomination photo review.
+
+### Evidence used
+1909 85x60ft Gothic; 1956-57 brick facade, tan/cedar upper panels; twin west spires; white cross; Povey pointed stained glass; raised west entry/stair; red south awnings
+
+### Iterations (render vs substitute photo)
+Render1: annex roof read hollow, spires short, awnings buried. Fix: annex roof slab, spires to 15.6m, awnings pushed out. Render2: west front/cross/tan gable + south pointed windows match photo; second spire occluded at this azimuth (geometry present); painter-sort shows annex interior walls through roof slab (renderer artifact).
+
+### Gaps / held reason
+Nomination cache ABSENT, NPS not fetched — nomination NOT read/photo-reviewed. Annex height/roof, north elevation unverified. Footprint bbox 37x29m vs church 26x18m.
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **HELD preserved — merged footprint (church + 1958 addition + 1973 office; parsonage not in polygon)**
+Sources now in cache: Nomination Text Sec.7 read; Text-appendix photos pp.119-125 viewed; Photos.pdf NOT digitized (.bad = 'Unknown Asset' placeholder, labelled substitute). This supersedes the sculptor's cache-absent/substitute-only claim above.
+Render2 viewed vs nomination; largest discrepancies fixed, script rerun as iteration 3, render3 viewed:
+- Brick corrected red-brown -> blond, upper ochre; towers brick to 7.6m with short ochre upper
+- Oversized dark spires (15.6m) replaced with small differing green-patina spires (S 12.5 / N 13.4)
+- Shaped/stepped gable parapets added W + N/S cross-gables with large Povey lancets; cross enlarged
+- Per-window red awnings removed (awnings only at doors); side windows regrouped as Povey flankers + N ground row
+- East flat-roof annex split: 1958 brick gable-on-hip addition (N, tall 5-part windows, NE elevator) + 1973 tan-siding truncated-hip office (S)
+Remaining gaps: Parsonage SW absent from polygon, not massed; south elevation partly obscured; heights estimated from appendix photos.

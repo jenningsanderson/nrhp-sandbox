@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001539.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001539.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001539
-  review: pipeline/manual-review/05001539-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint 573m2 bbox25x36m vs 2st French Renaissance house+1st garage wing/greenhouse terrace
@@ -59,3 +58,39 @@ footprint-mismatch
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**05001539 — Lewthwaite, Alexander and Cornelia, House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: French Renaissance 2st soft-white plaster, steep slate hip roof, formal west facade arched entry balcony pediment; photo entry + steep roof
+
+Model: bespoke `pipeline/manual/05001539.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 573 m2, GERS `eb87849c-bd73-434f-b77c-afdfc8d1533c`).
+Eave 6.8 m, total 11.2 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (gablet(b,FRONT,t=0.5,w=4.2,h0=6.6,h=10.6); chimney_at(b,b.cx-5,b.cy,11.8)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/05001539.py`; packet `models/oregon/by-gers/eb87849c-bd73-434f-b77c-afdfc8d1533c/model.gltf` +
+`metadata.json` (315054 bytes, sha256 cff5e1d23938…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: DEMOTED by reviewer; entry arch narrowed to pavilion scale, trim bay slab replaced by balcony band, azimuth to west front. Regenerated bespoke script; render3: render3. Verdict: HELD (demoted by reviewer, footprint contradicts nomination).

@@ -22,7 +22,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001522.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001522.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001522
-  review: pipeline/manual-review/90001522-REVIEW.md
 quality:
   verdict: held
   held_reason: 'Footprint contradicted by nomination: queue/Overture footprint 9.4x15.1m/143m2 vs nomination
@@ -65,3 +64,31 @@ Footprint contradicted by nomination: queue/Overture footprint 9.4x15.1m/143m2 v
 ## Judge / review summary
 
 Review verdicts: Verdict: **HELD FOR REMATCH** (held=true) — demoted by independent review, see below | Verdict: **HELD_FOR_REMATCH** (held=true) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001522 Kenton Hotel, Portland — manual model review**
+
+Verdict: **HELD FOR REMATCH** (held=true) — demoted by independent review, see below
+
+### Evidence
+Nomination Text (17pp, S7 read) + Photos (18pp viewed, contact sheet + east elevation full page). 1910 3-story cast-stone, mustard skim-coat, Denver Ave storefronts, 7 upper bays, cornice on 5 consoles east only, central fire escape, asphalt roof. Queue: 143m2, 12.8m/3fl, footprint 9.4x15.1m fits 7-bay east facade.
+
+### Iterations (render1 -> render2, both viewed)
+R1: east facade/cornice/fire escape read vs photo; roof parapet tray, south ground openings painter-covered. Fixed: roof slab, prouder south openings, slim fire-escape platforms. R2 viewed: matches photo massing/bays.
+
+Renders: render1, render2. Script: `pipeline/manual/90001522.py` (bespoke, Overture footprint-rooted via B class, no generic generator, no photo textures).
+
+### Gaps
+Block coursing/rock-face, storefront sash, 1924 skylight omitted. No held reason: footprint/address/name agree.
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **HELD_FOR_REMATCH** (held=true)
+
+Evidence: Cache Text S7 read + Photos viewed (corner/long elevations). Photos confirm long 3-story block far larger than footprint.
+
+Largest fix (render2 -> render3, render3 viewed): Segmented solid roof cap (render2 open-tray/triangle); geometry retained in packet but held.
+
+Remaining gaps: HELD: needs correct/full footprint rematch and resculpt at true 30.5x47.2m scale; bay counts in current model are fragment-scale.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003729.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003729.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003729
-  review: pipeline/manual-review/82003729-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,42 @@ Status **finished**. GERS `f6e93704-2a0b-4331-8241-5301edce235f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003729 — Kienlen-Harbeck Building (Grants Pass)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/82003729-Text.pdf`, `82003729-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination Sec7 + Photos viewed (initial 500, retry succeeded): rectangular 24x100ft brick common-bond, principal minor facade north G St cast-iron/galvanized sheet-metal front, square-domed tower curved slopes+iron cresting NW corner, 4 upper bays elongated sash, bracketed cornice/parapet swag, display windows centre entrance, west 5th St facade pilasters/belt courses 8 panels; photos north facade 4 bays storefront square-domed tower NW corner, west elevation pilaster panels
+
+Model: bespoke `pipeline/manual/82003729.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 238 m2, GERS `f6e93704-2a0b-4331-8241-5301edce235f`).
+Eave 7.6 m, total 8.1 m, roof `flat`, floors/opening rows 2,
+front azimuth ~0deg. Features written in script: tower, crest.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Cast-iron front ornament schematic; tower dome approximated pyramidal. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/82003729.py`; packet `models/oregon/by-gers/f6e93704-2a0b-4331-8241-5301edce235f/model.gltf` +
+`metadata.json` (165246 bytes, sha256 643297db4f39…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/82003729-Text.pdf`), nomination photos viewed (`82003729-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: floating front cresting removed; west 5th-St pilaster panels and parapet raised to total height per Sec7/photo (square-domed NW tower retained). Regenerated bespoke script (no procedural generator), render3 saved: render3.

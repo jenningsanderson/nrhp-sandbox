@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009989.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009989.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009989
-  review: pipeline/manual-review/100009989-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `a9ba71c3-b95c-41fe-8966-64a9e3b2bc16`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100009989 Beatrice Morrow Cannady House — REVIEW**
+
+Status: **publishable**
+
+Evidence: SUBSTITUTE SHPO Craftsman west porch cross gable chimney additions.
+
+Iteration (render1 -> render2, vs photos/text): Render1 cross gable high; lowered. Render2 vs text.
+
+Gaps: NPS photos not digitized.
+
+Script: `pipeline/manual/100009989.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

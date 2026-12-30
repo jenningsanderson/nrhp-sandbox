@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001453.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001453.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001453
-  review: pipeline/manual-review/97001453-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,17 @@ Footprint 14.5x11.8m L-shape consistent with T-plan+hall+tower envelope
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/97001453.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97001453 manual model review**
+
+Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/97001453.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+White Gothic church, transept triplet, SE tower octagonal spire, west hall. Render1 spire cone from ground + tower/triplet protruding; fixed manual spire, pulled tower/triplet to walls render2.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): publishable. Transept shrunk to footprint south wall so triplet sits on gable face (was hidden inside prism), south singles replacing 5-panel row overlapping triplet, tower narrowed, spire slimmed/tallened (r1.28, apex 14.3) + finial, belfry openings reduced. Remaining: broach/cut-shingle simplification, hall junction approximate. Iterations: 3.

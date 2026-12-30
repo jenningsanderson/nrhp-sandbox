@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000375.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000375.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000375
-  review: pipeline/manual-review/90000375-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,22 @@ Status **finished**. GERS `e21011ad-887b-4478-9276-c648b563d9a8`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000375 — Grace Episcopal Church Rectory, Old, Astoria**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st+daylight basement Italianate frame shiplap hipped roof bracketed cornice,E front offset entry+projecting bay,hip porch single Tuscan column,S veranda,2/2 elongated sash,photo NW/SE
+Model: eave 7.0 m, total 9.6 m; GERS e21011ad-887b-4478-9276-c648b563d9a8; Overture footprint area 133 m2, queue height 6.193985939025879, floors None, match score 55.0. Bespoke features in script: porch_front(b,FRONT,0.55,1.8,3.2,3);bay_front(b,FRONT,2,EAVE,0.72,2.6);chimneys(b,2,TOTAL)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/90000375.py; models/oregon/by-gers/e21011ad-887b-4478-9276-c648b563d9a8/model.gltf; models/oregon/by-gers/e21011ad-887b-4478-9276-c648b563d9a8/metadata.json; render1; render2; 90000375-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: hip porch widened/deepened and projecting bay enlarged (were token corner features vs E front photo); bracketed cornice band. Script pipeline/manual/90000375.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

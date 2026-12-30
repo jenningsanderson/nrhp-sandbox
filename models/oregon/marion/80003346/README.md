@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003346.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003346.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003346
-  review: pipeline/manual-review/80003346-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on lot; one
@@ -61,3 +60,23 @@ HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on
 ## Judge / review summary
 
 Review verdicts: Verdict: held — HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on lot; one gable volume cannot represent both | Verdict: held confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003346 — Jefferson Methodist Church, Jefferson**
+
+Verdict: held — HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on lot; one gable volume cannot represent both
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1871 Classic Revival meeting house 34x50ft clapboard gable eaves17ft ridge33ft,E front central double door Tuscan surround fanlight,octagonal louvered belfry,4 tall side windows
+Model: eave 5.2 m, total 10.1 m; GERS 5724550c-b54a-42fa-80c5-7dcb86016c62; Overture footprint area 411 m2, queue height 5.559001445770264, floors None, match score 55.0. Bespoke features in script: tower_corner(b,FRONT,1,2.2,7.6,2.4,octagon=True);pediment_front(b,FRONT,EAVE,TOTAL,0.7,0.4)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/80003346.py; models/oregon/by-gers/5724550c-b54a-42fa-80c5-7dcb86016c62/model.gltf; models/oregon/by-gers/5724550c-b54a-42fa-80c5-7dcb86016c62/metadata.json; render1; render2; 80003346-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: held confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: held confirmed (church+parsonage merged); corner turret replaced by octagonal belfry cupola centred on front ridge end per Section 7/photo. Script pipeline/manual/80003346.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.
+Held reason retained: HELD footprint 408m2/25x24m merges church (34x50ft=158m2) with 1891 parsonage on lot; one gable volume cannot represent both

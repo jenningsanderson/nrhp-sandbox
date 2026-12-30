@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000087.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000087.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000087
-  review: pipeline/manual-review/89000087-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,43 @@ Status **finished**. GERS `d3efee86-9ff9-4531-8d23-398c84729f33`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000087 — Italian Gardeners and Ranchers Association Market Building (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/; embedded Text-PDF photos where Photos PDF not digitized).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1922 Italian Gardeners market, reinforced concrete square plan full basement, flat roof full parapet, 8 bays stepped pilasters, east display windows upper multi-pane casements, loading bays north/south docks west, parapet frieze flower motifs; photo east elevation
+
+Model: bespoke `pipeline/manual/89000087.py` rooted on the Overture footprint from
+`conflation/oregon/final28-queue.json` (area 3331 m2, GERS `d3efee86-9ff9-4531-8d23-398c84729f33`).
+Eave 8.8 m, total 9.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+pilaster/frieze band too subtle; strengthened parapet band and glazing. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/89000087.py`; packet `models/oregon/by-gers/d3efee86-9ff9-4531-8d23-398c84729f33/model.gltf` +
+`metadata.json` (317708 bytes, sha256 1be8c8a2af53…).
+
+### Independent review (separate reviewer, render3)
+
+- Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/89000087-Text.pdf), nomination photos viewed (89000087-Photos.pdf), render2 compared, render3 saved.
+- Largest discrepancy fixed: eave raised 8.8->10.2m toward Overture height/photo proportions, parapet frieze band added, display/upper casement panels enlarged.
+- Status after review: publishable.
+- Remaining gaps: unseen/secondary elevations inferred plain where nomination text/photos do not document them; colours inferred where photos are B&W; footprint-rooted massing retained except where demoted/held above.

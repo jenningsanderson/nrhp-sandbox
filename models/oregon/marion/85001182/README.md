@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001182.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001182.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001182
-  review: pipeline/manual-review/85001182-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,28 @@ Footprint 9.4x17.5m = church incl porch/steeple (26x52ft=7.9x15.8m nave); parson
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85001182 Calvary Lutheran Church & Parsonage (Silverton) — manual review**
+
+GERS: 16d7590b-e83d-4524-ac05-46a9e88adfc1
+
+### Evidence (nomination text read + photos viewed)
+- Text: Gothic/Eastlake 26x52ft raised basement, shiplap/shingle, pointed-arch side windows, triple front window, sunburst crest/vergeboard, gabled entry porch, elaborate finialed steeple, rear pulpit addition
+- Photos viewed: white gabled church, triple front arch window, porch+steps, tall multi-stage steeple, shingled rear
+
+### Gaps / simplifications
+- Render1 fix: AZ to front/steeple elevation (was rear); jigsawn steeple panels/tracery/vergeboard simplified; steeple multi-gable projections simplified to pyramid spire
+- 1926 parsonage (contributing, west) and pastor study are separate buildings not in this footprint, not modeled
+
+### Footprint
+Footprint 9.4x17.5m = church incl porch/steeple (26x52ft=7.9x15.8m nave); parsonage excluded from GERS footprint
+
+### Iteration
+Render1 viewed against photos, largest discrepancies fixed, render2 viewed. Renders: render1, render2. Eave 5.8 m, total 15.9 m, 518 triangles, 79992 bytes. Held: False.
+
+### Independent review (render3, reviewer did not sculpt) — FIXED publishable
+Cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed. Steeple was squat/wide pyramid; slimmed 2.5->1.8m tower, spire to 15.9m total, triple front window raised above porch, gabled porch roof added (was flat slab), rear pulpit addition lowered. Footprint 166m2/9.4x17.5m church incl porch vs 26x52ft nave; parsonage/study separate excluded — stands. Iterations: 3. Output: 79992 bytes, 518 tris, eave 5.8m total 15.9m. Held: False.

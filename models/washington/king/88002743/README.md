@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002743.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002743.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002743
-  review: pipeline/manual-review/88002743-REVIEW.md
 quality:
   verdict: finished
   held_reason: null

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000504.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000504.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000504
-  review: pipeline/manual-review/81000504-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `3b335f18-2fee-47dc-b831-0456d036df15`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000504 R. P. Boise Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: 1913 brick 84x82ft, 8-bay S/W fronts, entablature, storefront, dock.
+
+Iteration (render1 -> render2, vs photos/text): Render1 viewed west dock; AZ to south-west. Render2 storefront/upper rhythm vs photo.
+
+Gaps: Garage-door alterations modelled back.
+
+Script: `pipeline/manual/81000504.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

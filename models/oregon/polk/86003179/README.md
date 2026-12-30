@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003179.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003179.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003179
-  review: pipeline/manual-review/86003179-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings,
@@ -61,3 +60,39 @@ footprint-mismatch
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86003179 — Polk County Bank (Monmouth)**
+
+Verdict: HELD — Footprint 670m2 25x27m block vs 22x100ft (204m2) bank; merges adjacent brick buildings, needs rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Queen Anne brick bank 1st 22x100ft, polygonal domed corner tower, Diocletian round-arch entrance, tall sash stone lintels; photo domed tower corner
+
+Model: bespoke `pipeline/manual/86003179.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 670 m2, GERS `f28a593d-1d26-411d-b3af-8355f1d73ebb`).
+Eave 5.2 m, total 6.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (band2(b,4.8,5.3,'trim',0.18); bay(b,FRONT,t=0.2,w=2.6,depth=0.7,h0=0.4,h1=4.6)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor. HELD footprint caveat above; model exists but must be excluded from manifest pending rematch.
+
+Files: script `pipeline/manual/86003179.py`; packet `models/oregon/by-gers/f28a593d-1d26-411d-b3af-8355f1d73ebb/model.gltf` +
+`metadata.json` (163230 bytes, sha256 578a73c94555…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: held confirmed; corner dome turret moved from floating interior point to front corner, bay glass slab removed, azimuth to front. Regenerated bespoke script; render3: render3. Verdict: HELD confirmed.

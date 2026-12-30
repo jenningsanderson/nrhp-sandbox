@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000280.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000280.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000280
-  review: pipeline/manual-review/11000280-REVIEW.md
 quality:
   verdict: finished
   held_reason: null

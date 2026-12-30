@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000698.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000698.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000698
-  review: pipeline/manual-review/87000698-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,30 @@ Status **finished**. GERS `b2246c17-c762-473b-8c58-dc56393cb4fe`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000698 — Ballou & Wright Company Building (Portland, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: 1921 5st reinforced-concrete warehouse 100x100ft, sand-gray brick E/N, strip pilasters, cast-stone string courses/parapet escutcheons, flat roof, elevator tower at NW; 1st S annex excluded from footprint; photos viewed
+
+Model: Overture footprint/GERS `b2246c17-c762-473b-8c58-dc56393cb4fe` roots shape/orientation/size; eave 20 m, total 21.5 m; model bbox approx 31.2 x 31.8 m plan, 26.0 m high. Packet `models/oregon/by-gers/b2246c17-c762-473b-8c58-dc56393cb4fe/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/87000698.py`, render1, render2, `models/oregon/by-gers/b2246c17-c762-473b-8c58-dc56393cb4fe/model.gltf`, `models/oregon/by-gers/b2246c17-c762-473b-8c58-dc56393cb4fe/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: industrial sash enlarged (spacing/w/win_h up), NW elevator tower raised to TOTAL 27. Regenerated bespoke script (no procedural generator), render3 saved: render3.

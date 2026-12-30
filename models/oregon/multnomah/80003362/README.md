@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003362.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003362.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003362
-  review: pipeline/manual-review/80003362-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint covers only one of four Couch/Irving ensemble houses; partial match
@@ -55,4 +54,22 @@ Status **held** — held: Footprint covers only one of four Couch/Irving ensembl
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/80003362-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003362 Couch Family Investment Development — REVIEW**
+
+Status: **held**
+
+Evidence: Text+photos four-house ensemble; footprint one house.
+
+Iteration (render1 -> render2, vs photos/text): Render1 cross volume high; lowered held render2.
+
+Gaps: Held partial ensemble.
+
+Script: `pipeline/manual/80003362.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **held**.

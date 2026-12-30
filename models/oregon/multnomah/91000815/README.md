@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000815.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000815.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000815
-  review: pipeline/manual-review/91000815-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `2db8f08d-743e-48ae-b367-7b12670156a5`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000815 George Earle Chamberlain House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos gambrel dormers east hip west sleeping porch.
+
+Iteration (render1 -> render2, vs photos/text): Render1 gable triangles wrong tone; corrected. Render2 south vs photo.
+
+Gaps: Gambrel two-pitch approximation.
+
+Script: `pipeline/manual/91000815.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

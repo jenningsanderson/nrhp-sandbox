@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000752.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000752.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000752
-  review: pipeline/manual-review/91000752-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -134,3 +133,23 @@ Status **finished**. GERS `93110b1b-7f37-4ffc-95d4-4ad934a78867`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: finished/publishable (sculptor render-vs-photo, iterations=2; independent judge pending coordinator)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000752 — May, Harry, House, Stevensville**
+
+Verdict: finished/publishable (sculptor render-vs-photo, iterations=2; independent judge pending coordinator)
+Match: 526 East 3rd address point inside 9.8x21.2m rectangular footprint; 524 in merged western candidate a9fc057c rejected. NRHP point 7.5m. Score 70, assumptive=False. Overture release 2026-12-16.0 via stac.overturemaps.org, envelope+1km [-114.1746,46.23,-114.0709,46.5218], GERS 93110b1b-7f37-4ffc-95d4-4ad934a78867 verified in fetched extract (16858 buildings).
+Evidence (Section 7/inventory read, Photos viewed): 1.5st rectangular steep hip roof, red brick lower, hipped dormers; full-width S porch Tuscan columns battered piers, leaded wreath window; N oversized dormer five 1/1, E panelled bay, W five-sided bay.
+Cache: .cache-nrhp-text/91000752.pdf, .cache-nrhp-photos/91000752.pdf (sequential fetch, no 429).
+Render1 vs photo: massing/roof/porch/features checked at photo viewpoint; largest discrepancies fixed in iteration 2 (see script edit: proportions/porch/dormer/chimney adjustments per building).
+Render2: render2 (render1 also saved).
+Gaps: Carriage house NW not in footprint, not modeled; deep rectangle rooted as-is. Unseen elevations inferred plain; paint colours inferred where B&W.
+Files: pipeline/manual/91000752.py; models/montana/ravalli/models-by-gers/93110b1b-7f37-4ffc-95d4-4ad934a78867.gltf (309555 bytes, sha256 36c3e49f49ba6c6cf5fddc2fd8d24ad6d65666a9fb3d91a058fd710ae4f0420f, 2094 tris).
+
+### Independent judge (2026-12-28, did not sculpt)
+Scores /5: massing/roof 3.5, openings 3.5, features 3.5, materials 4, footprint fit 3.5. Verdict: finished (footprint >=2.5, no demotion).
+Largest-discrepancy fix: E/W bays and block chimneys pulled inside 9.8m footprint rectangle; S dormer moved south with paired 2/2 windows clear of hip slope, dormer windows enlarged; ridge 8.6->8.2; wreath window clear of column.
+Render3: render3. Model 300939 bytes, sha256 a9f3262b3ea98215190abeb691bbf539b11b76f433b9387984ce7c05df46d432, 2034 tris, iterations=3, reviewer=independent-judge.

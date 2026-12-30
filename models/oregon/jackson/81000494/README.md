@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000494.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000494.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000494
-  review: pipeline/manual-review/81000494-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,42 @@ Status **finished**. GERS `a4268b6d-ef3a-4287-a7a2-972b172c4f41`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000494 — West Side Feed and Sale Stable (Medford)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2st commercial Italianate brick stable 40x70ft, southwest main facade, large arched wagon entry, segmental windows, corbelled cornice; historic photo front
+
+Model: bespoke `pipeline/manual/81000494.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 252 m2, GERS `a4268b6d-ef3a-4287-a7a2-972b172c4f41`).
+Eave 8.4 m, total 9.4 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+wagon arch missing; large arch front and cornice band added. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/81000494.py`; packet `models/oregon/by-gers/a4268b6d-ef3a-4287-a7a2-972b172c4f41/model.gltf` +
+`metadata.json` (105601 bytes, sha256 a549c12f1e87…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/81000494-Text.pdf`), nomination photos viewed (`81000494-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: floating awning removed, wagon arch reduced to ground-story opening, sign/cornice band on main facade. Regenerated bespoke script (no procedural generator), render3 saved: render3.

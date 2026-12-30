@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003744.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003744.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003744
-  review: pipeline/manual-review/82003744-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `24424ee2-cac7-4153-8bfd-81967940876e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003744 — Meier and Frank Building, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Meier Frank 15st white terra cotta full block 9 10 bays display partial upper setback
+Model: eave 57.0m total 63.0m roof flat, rooted in Overture footprint/GERS 24424ee2-cac7-4153-8bfd-81967940876e, features grid,cornice,setback.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/82003744.py; models/oregon/by-gers/24424ee2-cac7-4153-8bfd-81967940876e/model.gltf + metadata.json; renders render1, render2, render3

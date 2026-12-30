@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000364.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000364.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000364
-  review: pipeline/manual-review/81000364-REVIEW.md
 quality:
   verdict: held-unjudged-legacy
   package_verdict: UNJUDGED
@@ -51,4 +50,29 @@ Status **held** — held: Latest Overture splits double-length Trident School in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/81000364-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000364 Trident School — REVIEW (Tier C tranche 2 Gallatin 2026-12-28)**
+
+Match: matched GERS 9efa0320-f513-4814-a681-ca7fe9061d3c assumptive=True tier C distanceM 51.8
+Evidence: Nearest 9efa0320 (52m, 65.8m2) + d6d00dec (70m, 39.8m2 W) are ML split fragments of double-length school; neither roots whole form. Sculpted on 9efa, judge footprint-fit 2/5 HELD pending footprint merge/redraw; 380d8cb0/d122caa3 (>1100m2 S) rejected: Trident cement plant industrial scale
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000364.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000364.pdf (cache conflation/tierc-t2/cache/81000364-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: dormer/porch/vestibule/cupola/viewpoint)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: {'massingRoof': 3, 'openingsBays': 3, 'features': 3.5, 'materials': 3.5, 'footprintFit': 2} mean 3.0. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- HELD footprint-fit 2/5: split footprint, model is E fragment only
+- Needs footprint merge of 9efa+d6d0 or redraw
+
+Result: held — Latest Overture splits double-length Trident School into 9efa0320 (65.8m2) + d6d00dec (39.8m2); sculpted fragment footprint-fit 2/5, held from manifest pending footprint merge/redraw.

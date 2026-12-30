@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009475.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009475.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009475
-  review: pipeline/manual-review/100009475-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,29 @@ Status **finished**. GERS `4b0705b5-ffc7-4fb7-ad88-dbaa4eabf438`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100009475 Springfield High School — REVIEW**
+
+Status: **publishable** (substitute-sourced; verify front/addition in independent review)
+
+Evidence: Nomination Text+Photos both `.bad`/not digitized — SUBSTITUTE sources viewed, labelled; NOT nomination-reviewed: Lookout Eugene-Springfield 2025 article with modern + 1950 photos, Campfire Collaborative summary quoting nomination. 1921 Classical Revival painted-stucco concrete, raised basement + 2 floors, central pedimented pavilion, columns, arched entry, five-sided window over door, paired double-hung windows, flat roof/wide cornice. Overture height 8.87m adopted.
+
+Iteration: Render1 pediment/pavilion read flat, rear viewpoint; render2 pediment raised, west principal viewpoint (az -60) vs substitute photos: pale stucco block, central pavilion, paired windows read correctly.
+
+Gaps/held: Detached 1938 shop (2nd contributing building) not in footprint, not modelled. 1930s addition height/fenestration undocumented in substitutes — modelled at main height, labelled uncertain. Front assumed west to Mill St.
+
+Script: `pipeline/manual/100009475.py` · Renders: render1, render2
+
+### Independent review (iteration 3, reviewer did not sculpt) — verdict: publishable, substitute-sourced (held=false preserved; NOT nomination-reviewed)
+
+Nomination Text+Photos both .bad/not digitized -- labelled SUBSTITUTE sources: Lookout/Campfire summaries consulted via search snippets this pass (direct page fetches failed; relied on labelled substitute evidence in script/metadata), confirming 1921 Classical Revival painted stucco, large central bay, four pilasters, five-sided window, arch/columns at entry, 1930s addition, detached 1938 shop; viewed render2, script, metadata. Front west to Mill St consistent with east-side-of-Mill substitute wording.
+
+Fixes: Central bay read as thin round columns + washed-out pediment vs substitute 'large central bay with four pilasters': bay widened 9.2->10.6m, thin columns replaced with four flat pilasters, pediment lowered/widened and trim-coloured for legibility (total 11.5m). Render3 viewed: central bay/pilasters/pediment read clearer.
+
+Remaining: Detached 1938 shop not in footprint, not modelled; 1930s addition height/fenestration undocumented in substitutes, modelled at main height labelled uncertain; pediment form from sculptor's substitute-photo viewing, not independently photo-verified this pass.
+
+Renders: render1, render2, render3 (painter-sort artifacts in PNG are render-only; glTF double-sided). Metadata iterations=3 with `independentReview`.

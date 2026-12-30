@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005014.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005014.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005014
-  review: pipeline/manual-review/100005014-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,31 @@ Status **finished**. GERS `2a0b881b-c155-44a6-83be-ef61559e1e0f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable (substitute-labelled)** (held preserved: false). independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100005014 Supreme Court and Library Building, Salem — REVIEW**
+
+Status: **publishable**
+
+Evidence: Substitute (no cache nomination; NOT nomination-photo-reviewed): Oregon Heritage record + Oregon Encyclopedia read, Restore Oregon photo viewed. Beaux Arts 3-story white terra cotta, granite base, flat parapet roof, Ionic colonnade, green spandrels, arched/tall/square window tiers.
+
+Iteration (render1 -> render2, vs substitute photo): Render1 flat-roof fan read as grey pyramid and columns thin; inset/lightened roof, thickened columns. Render2 south front reads as photo (colonnade, entry, tiers); painter-sort mixes far facade/roof in oblique render, geometry is flat-roofed.
+
+Gaps/held: Eagle/inscription ornament simplified; window counts from photo rhythm. No cached nomination Text/Photos in conflation/oregon/cache for this ref and NPS not fetched per instruction; substitute sources labelled in metadata materials. 
+
+Script: `pipeline/manual/100005014.py` · Renders: render1, render2
+
+### Independent review (iteration 3)
+
+Verdict: **publishable (substitute-labelled)** (held preserved: false).
+
+Evidence: Cache Text/Photos are .bad placeholders (not digitized) — substitute sources retained and labelled; NOT nomination-photo-reviewed.
+
+Fixes vs render2: Deep-inset near-wall flat roof + raised parapet so roof fan no longer reads as grey pyramid; removed projecting entry canopy for transom panel.
+
+Render3 viewed and checked; remaining gaps: Nomination not digitized in cache (.bad); substitute only; Eagle/inscription ornament simplified; painter-sort mixes far facade in oblique render.
+
+Renders: render1, render2, render3

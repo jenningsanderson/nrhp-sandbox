@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002409.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002409.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002409
-  review: pipeline/manual-review/80002409-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -63,4 +62,21 @@ SEVERE: Overture polygon 2m2 (2.0x1.8m, heightM 1.75) vs nomination 60x30ft, 40f
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/80002409-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80002409 St. Paul's Episcopal Church, Fort Benton — manual review**
+
+Photo viewpoint compared: Front (north) & west / west & south 1979. Nomination Text+Photos PDFs read/viewed 2026-12-24 (cache conflation/batch2/cache/80002409-Text.pdf, 80002409-Photos.pdf).
+
+Iterations: Render1: form correct vs photos (5 lancets/side, vestibule, rose, chimneys, crosses). Render2: unchanged geometry, final render.
+
+Note: shared render() is a painter's-algorithm preview; diagonal wall triangles can cover openings in the PNG that are correctly placed in the glTF (depth-buffered viewers render them fine).
+
+Remaining gaps: SEVERE footprint mismatch: 2m2 polygon vs 60x30ft/40ft church; built to nomination dims centred on centroid, north front from captions. Needs re-match.
+
+### Independent review (render3) — HELD (severe footprint mismatch)
+Re-read Section 7 (60x30ft, 40ft high, 5 lancets/side, 2 lancets + rose window rear/front end, vestibule, 4 chimneys, Celtic crosses, south shed room, 2ft curb), viewed both photos vs render2. Footprint verified: Overture polygon 2m2 (2.0x1.8m, heightM 1.75) — cannot be this church; model is built to nomination dims centred on centroid only. Geometry fixes applied (2 front lancets per text, rose trim ring, taller vestibule, slimmer chimneys, longer side lancets; openings quad fix) and render3 viewed vs photo1, but verdict is HELD: needs re-match to a real church footprint before any pass/rooted presentation.

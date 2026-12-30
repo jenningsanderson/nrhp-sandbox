@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000282.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000282.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000282
-  review: pipeline/manual-review/90000282-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `d2ef80b2-09de-4aa9-857b-0cbb70f05779`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Voorhies, Amos E., House (90000282) — Grants Pass**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2.5st Colonial Cape Cod gable 36x25ft main faces N, wide weatherboard boxed cornice returns, broken-pediment door engaged columns, 6/6 sash shutters, sunporch, photo N front
+- Model: 2 modelled floors, eave 6.2 m, total 10.0 m, gable roof, principal-facade azimuth 0°
+- Root: Overture footprint/GERS `d2ef80b2-09de-4aa9-857b-0cbb70f05779`, footprint area 130 m², queue height 5.562149524688721 m / floors None, match score 79.5 (medium), NRHP point distance 1.5 m
+- Bespoke features: columns_front(b,FRONT,2,2.9,1.1,0.24); pediment_front(b,FRONT,2.9,3.7,0.26,1.0); chimneys(b,2,TOTAL); dormers_front(b,FRONT,2,EAVE,TOTAL)
+- Render1 → render2: Render1 dormers floated white on roof slope; removed, pedimented entry/chimneys retained.
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/90000282.py`, render1, render2, `models/oregon/by-gers/d2ef80b2-09de-4aa9-857b-0cbb70f05779/model.gltf`, `models/oregon/by-gers/d2ef80b2-09de-4aa9-857b-0cbb70f05779/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: Cape Cod roof lowered (TOTAL 10.0->8.7), 5-bay symmetrical facade and broken-pediment door enlarged per Sec7/N photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

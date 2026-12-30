@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000742.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000742.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000742
-  review: pipeline/manual-review/91000742-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -59,3 +58,27 @@ Footprint 15.0x17.5m/178m2 includes porches+SE additions and is larger than the 
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000742 Fulton House — manual review**
+
+Sources read/viewed: Text S7 + Photos pp1,3. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
+
+Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
+
+- Iter1 whole-footprint gable twisted over SE additions -> iter2 main prism over north block + low SE-addition roof + west/NE cross-gable prisms; porches NW/NE, 3 chimneys.
+
+Remaining gaps/inference: Cross-gable valleys approximated by intersecting prisms; spindle frieze simplified; garage/root cellar excluded.
+
+Script: pipeline/manual/91000742.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
+
+### Independent review (2026-12-24, not sculptor) — fixed
+
+Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
+
+Fixed largest discrepancies: SE-addition roof prism overhung walls >1m (shrunk); no porch doors (added two per porch per text); porch end-posts only (intermediate posts); saturated-red chimneys muted to photo. Bowtie openings fixed in shared builder (quad openings, trim expanded both dims, min-depth painter sort).
+
+Remaining gaps: Cross-gable valleys approximated; spindle frieze simplified; garage/root cellar excluded; footprint includes porches+SE additions.

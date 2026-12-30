@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002157.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002157.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002157
-  review: pipeline/manual-review/83002157-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `2beaf817-c2f2-45ef-88dd-ec46d0725ea0`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83002157 Nevada-California-Oregon Railway Passenger Station (Lakeview) — REVIEW**
+
+Status: **publishable**
+
+Evidence: Nomination Text read (Sec.7), Photos PDF (4pp) rendered and viewed. 1912, ~30x60ft, 2-story red brick, ashlar belt course/trim, mission-tile hip roof, broad bracketed eaves, west polygonal telegraph bay, south arcaded Mission pavilion with curvilinear gable, segmental-arch ground openings, upper window banks, marquee portals with LAKEVIEW sign, 2 chimneys.
+
+Iteration: Render1 roof overhang/pavilion gable/brackets read wrong vs photo; reduced hip overhang, seated gable steps flush, enlarged then darkened/offset eave brackets, sign fields flush. Render2 viewed: bracketed hip-roof brick station with south arcade (far-side sign is painter-sort artifact in preview render only).
+
+Gaps/held: Footprint 11.5x18.8m wider than text 9.1x18.3m (pavilion/bay absorbed); main/pavilion split inferred. Overture heightM 5.67 rejected vs 2 stories+hip; eave 6.4/ridge 9.0/chimney 10.15 estimated.
+
+Script: `pipeline/manual/83002157.py` · Renders: render1, render2
+
+Independent review (iteration 3): Reviewer did not sculpt; cache Text re-read, Photos viewed, render2/script/metadata checked. Fix: Pale eave brackets shifted between upper windows, ground openings narrowed/raised, wide segmental-arch portal overlay E+W and enlarged LAKEVIEW sign fields; render3 viewed — portal/brackets read closer to photo, far-side sign painter-sort artifact remains preview-only.
+
+Verdict: **publishable**.
+
+Renders: render3 (added)

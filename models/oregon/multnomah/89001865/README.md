@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001865.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001865.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001865
-  review: pipeline/manual-review/89001865-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -220,3 +219,30 @@ Status **finished**. GERS `25de9797-c86c-4558-9579-324dc1b983f4`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89001865 — Miller, Henry B., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Tudor Revival/Arts&Crafts irregular plan (footprint rectangle caveat), white-painted brick 1st floor, half-timbered upper + projecting east gable over 2st bowed bay, multiple composition gables, east portico/terrace, double-gable north dormer, 2 chimneys; photos east front, north, south, west
+Model: eave 6.6 m, total 10.4 m, floors 2, roof gable-front, front azimuth 90, GERS 25de9797-c86c-4558-9579-324dc1b983f4, footprint area 230 m2, queue height 11.6, queue floors 3, score 77.9. Bespoke features: band(b,3.3,6.55,'accent',0.05); pediment_front(b,FRONT,EAVE,TOTAL-0.2,width_frac=0.55,depth=0.9); bay_front(b,FRONT,2,EAVE,side=0.5,size=3.6); porch_front(b,FRONT,0.36,1.9,3.2,3); dormers_front(b,FRONT,2,EAVE,TOTAL)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: bowed bay/chimneys under-read; enlarged bay, raised chimneys. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/89001865.py; models/oregon/by-gers/25de9797-c86c-4558-9579-324dc1b983f4/model.gltf + metadata.json; render1, render2, 89001865-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/89001865-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/89001865-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: half-timbered upper storey rendered as a solid dark-brown band over the whole second floor; reduced it to a gable-level timber band and enlarged the two-storey bowed bay under the projecting gable.
+
+Regenerated from bespoke `pipeline/manual/89001865.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007457.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007457.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007457
-  review: pipeline/manual-review/100007457-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,22 @@ Status **finished**. GERS `0b6afb9d-e996-4f83-9ba0-d6053f6965d5`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable, held=false preserved. SUBSTITUTE SHPO text re-read independently; nomination photos NOT viewed, not claimed. T footprint + NW castellated tower match text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100007457 Mt. Olivet Baptist Church (Portland) — MANUAL REVIEW**
+
+Publishable (held=false). GERS 0b6afb9d-e996-4f83-9ba0-d6053f6965d5, T footprint 334 m², heightM 7.6 adopted as ridge.
+SUBSTITUTE SOURCE: NPS cache Text/Photos .bad (not digitized). Oregon SHPO nomination copy MP100007457 read via web (heritagedata.prd.state.or.us). Nomination photos NOT viewed — never claimed photo-reviewed.
+Evidence (text): 1923 Romanesque Revival, T-plan, medium-gray brick, buff quoins/buttresses/surrounds/water table, concrete daylight basement, cross-gabled parapeted roof, castellated NW tower with primary entrance + bell openings, round-arched stained glass all facades (large gable windows N/E/W, 3 S), chimney near E end of S gable.
+Iterations: render1 windows/buttresses oversized tan slabs, chimney pale; render2 narrower arched panels, wall-colour buttresses/chimney, cross-gable + tower read vs text description.
+Gaps: photo-unverified tower size/height (9.45 m), roof pitch, colours; parapeted gable detail simplified; non-contributing shed omitted.
+
+### INDEPENDENT REVIEW (render3)
+Reviewer did not sculpt. Cache Text re-read; Photos viewed where digitized, labelled SHPO substitute re-read where cache .bad (photos NOT viewed there). Render2/script/REVIEW/metadata checked.
+Largest fix: E/W gable ends per substitute SHPO text: one large central stained window, rectangular side bays (W north bay bricked-in stone panel), buff buttresses dividing ends into 3 bays (was 3 equal arched panels + corner slabs); tower narrow arched window added between transom and bell opening.
+Verdict: Publishable, held=false preserved. SUBSTITUTE SHPO text re-read independently; nomination photos NOT viewed, not claimed. T footprint + NW castellated tower match text.
+Remaining gaps: Photo-unverified tower/roof pitch/colours; parapeted gables, S/E stucco cladding simplified.
+Iterations: 3. Renders: render1, render2, render3.

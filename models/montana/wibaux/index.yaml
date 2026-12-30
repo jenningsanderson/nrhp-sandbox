@@ -126,7 +126,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/90000356.py
-          review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
@@ -152,12 +151,6 @@ models:
             - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
             - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
             - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
-            review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/90000356-render1.png
-            - public/data/nrhp-enrich/manual-review/90000356-render2.png
-            - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
             footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for
               projecting entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation
               interpreted.'
@@ -187,12 +180,6 @@ models:
               gersId: 431ce6d7-159c-4257-9632-197c50771b6e
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/90000356.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/90000356-render1.png
-              - public/data/nrhp-enrich/manual-review/90000356-render2.png
-              - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
-              - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
               publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -220,12 +207,6 @@ models:
           - Side window count (5/side) inferred; ivy obscures bays in photos and ivy itself not modeled
           - Front placed at south end (W. Orgain Ave interpretation); orientation not dimensioned in text
           - Heights by photo proportion (eave 4.6m, ridge 8.6m, cross 14.0m)
-          review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/90000356-render1.png
-          - public/data/nrhp-enrich/manual-review/90000356-render2.png
-          - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
-          - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
           footprintMismatch: 'Minor/moderate: 25.9x8.8m rectangle fits nave+rear addition overall but does not step for projecting
             entry tower or 1938 shed side additions, which are modeled within the rectangle; front-at-south orientation interpreted.'
           materials:
@@ -254,12 +235,6 @@ models:
             gersId: 431ce6d7-159c-4257-9632-197c50771b6e
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/90000356.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/90000356-render1.png
-            - public/data/nrhp-enrich/manual-review/90000356-render2.png
-            - public/data/nrhp-enrich/manual-review/90000356-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/90000356-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
             publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
@@ -288,7 +263,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/90000356.py
-        review: public/data/nrhp-enrich/manual-review/90000356-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -725,7 +699,6 @@ models:
         eaveHeightM: null
         totalHeightM: null
         script: null
-        review: pipeline/manual-review/71000483-REVIEW.md
         reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
           review)
         scores:
@@ -741,7 +714,6 @@ models:
           unmatched, no sculpt (footprint not defensible)'
         phase1: conflation/montana-tierc-batchc/phase1.json
         overtureRelease: 2026-12-16.0
-        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCBatchC:
   date: '2026-12-28'

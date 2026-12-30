@@ -22,7 +22,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000279.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000279.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000279
-  review: pipeline/manual-review/05000279-REVIEW.md
 quality:
   verdict: held-unjudged-legacy
   package_verdict: UNJUDGED
@@ -53,4 +52,29 @@ Status **held** — held: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal 
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/05000279-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**05000279 LaPierre Barn — REVIEW (Tier C tranche5 east/north 2026-12-28)**
+
+Match: matched GERS d9896f9f-1d0f-466f-9b9b-d04f15424dba assumptive=True tier C distanceM 96.6
+Evidence: Candidate d9896f9f ML rectangle 9.3x30.8m/285m2 (97m SW, contains 140 Tande Lane) sculpted for judge: length fits 84ft N-S axis but width 9.3m vs 54ft/16.5m, longitudinal ML split/partial; footprint-fit 2/5 <2.5 demoted held; 6ad7f5c6 (65m, 120m2 diagonal) and 2e2035c2 (101m, 156m2) rejected split/ancillary fragments; place 'LaPierre Barn' 45m E of NRHP point has no footprint
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000279.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000279.pdf (cache conflation/tierc-t5/cache/05000279-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: tower/dormer/garage/gable/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3, 'features': 3.5, 'materials': 3.5, 'footprintFit': 2} mean 3.1. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- HELD footprint-fit 2/5: thin split polygon cannot contain 54ft width + E/N additions
+- Ramps/addition volumes omitted on narrow polygon
+
+Result: held — ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m) gambrel barn; identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit 2/5, sculpted model held from manifest pending footprint redraw/rematch in latest Overture.

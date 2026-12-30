@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000748.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000748.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000748
-  review: pipeline/manual-review/91000748-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -58,3 +57,27 @@ Footprint 11.3x13.7m/95m2 L-plan matches text; Overture h4.80 below truncated-py
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000748 Lancaster House — manual review**
+
+Sources read/viewed: Text S7 + Photo p1. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
+
+Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
+
+- Iter1 hip fan read as barn -> iter2 truncated pyramid (flat top) over main mass + south hip extension, steepened/narrowed.
+
+Remaining gaps/inference: Leaded headers not modeled; SE enclosed porch/shed simplified boxes.
+
+Script: pipeline/manual/91000748.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
+
+### Independent review (2026-12-24, not sculptor) — fixed
+
+Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
+
+Fixed largest discrepancies: Main truncated pyramid was axis-aligned against -12.8deg rotated footprint (corners overhung) - rotated to footprint; south extension was a gable prism, text says hip - now intersecting truncated pyramid. Bowtie openings fixed (shared builder).
+
+Remaining gaps: Leaded headers/diamond door light not modeled; SE enclosed porch/shed simplified; ashlar texture flat.

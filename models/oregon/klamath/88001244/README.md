@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001244.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001244.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001244
-  review: pipeline/manual-review/88001244-REVIEW.md
 quality:
   verdict: held
   held_reason: Footprint 342m2 bbox26x33m, 3 contributing, merges house with outbuildings/additions vs
@@ -61,3 +60,39 @@ footprint-mismatch
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Footprint 342m2 bbox26x33m, 3 contributing, merges house with outbuildings/additions vs photo massing, needs rematch
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001244 — Richardson--Ulrich House (Klamath Falls)**
+
+Verdict: HELD — Footprint 342m2 bbox26x33m, 3 contributing, merges house with outbuildings/additions vs photo massing, needs rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Queen Anne/Shingle+Craftsman house, hip/pitched roofs octagonal tower, irregular bays large porch, river-rock foundation/chimney, shed dormers wide eaves; photo low shingled porch
+
+Model: bespoke `pipeline/manual/88001244.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 342 m2, GERS `b7281648-b382-4aa8-a991-d2118ca783d5`).
+Eave 5.6 m, total 9.2 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (chimney_at(b,b.cx-6,b.cy,9.8,s=1.3); gablet(b,FRONT,t=0.35,w=3.2,h0=5.4,h=8.6)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor. HELD footprint caveat above; model exists but must be excluded from manifest pending rematch.
+
+Files: script `pipeline/manual/88001244.py`; packet `models/oregon/by-gers/b7281648-b382-4aa8-a991-d2118ca783d5/model.gltf` +
+`metadata.json` (187001 bytes, sha256 55ad03a1d75c…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: held confirmed; octagonal tower moved to front corner, azimuth to facade. Regenerated bespoke script; render3: render3. Verdict: HELD confirmed.

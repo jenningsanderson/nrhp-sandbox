@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001499.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001499.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001499
-  review: pipeline/manual-review/93001499-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -55,3 +54,33 @@ Footprint 18.8x16.5m/313m2 vs 60x110ft lot; building depth approx, frontages cor
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93001499 Gotter Hotel (Enterprise) — manual review**
+
+Sources: nomination Text + Photos cached sequentially in `conflation/oregon/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/93001499.py`, footprint-rooted via `_oregon_builder.py` + `_oregon_helpers.py`. No generic generator, no photo textures.
+Packet: `models/oregon/by-gers/83ccb336-2463-4f1d-93f2-2da6a44c88a6/` (metadata.json + model.gltf, 1016 tris, 151674 bytes).
+Status: **publishable**
+
+View compared: SE corner vs south/east photo.
+
+### Iteration 1 -> 2
+Render1 fan roof; iter2 slab roof inside parapet. Corner door/pediment, white bands, awning retained. Kitchen addition inside footprint.
+Renders: render1, render2 (painter-sort artifacts on some roof/wall triangles are render-only; glTF double-sided).
+
+### Evidence / gaps
+- Text: 3-story red brick, white string courses/parapet, beveled corner entrance bay w/ pediment, 3 storefront bays/facade, flat-arch windows
+- Photos viewed: SE corner composition, white bands, awning, painted storefront piers
+- Gap: 1-story kitchen addition on alley (N) inside footprint, not separate mass
+- Footprint: Footprint 18.8x16.5m/313m2 vs 60x110ft lot; building depth approx, frontages correct
+
+### Independent review — iteration 3
+Reviewer did not sculpt this model. Read cached nomination text in `conflation/oregon/cache/`, viewed photo pages (pdftoppm) and render2, fixed largest discrepancies in `pipeline/manual/93001499.py`, reran with argument `3`.
+Status: **publishable**
+Packet after iter3: `models/oregon/by-gers/83ccb336-2463-4f1d-93f2-2da6a44c88a6/` (1124 tris, 167228 bytes, metadata iterations=3).
+Fixes: Footprint flat roof replacing inset slab trench; beveled corner bay + pediment pulled flush to chamfer; E awning added; white storefront piers both facades (photo 1).
+Remaining: 1-story kitchen addition on alley inside footprint, not separate mass; corner bay still panel massing, not true chamfer cut in footprint.
+Renders: render1, render2, render3 (painter-sort artifacts on some roof/wall triangles are render-only; glTF double-sided).

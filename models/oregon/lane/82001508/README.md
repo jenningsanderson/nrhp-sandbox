@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001508.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001508.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001508
-  review: pipeline/manual-review/82001508-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,30 @@ Footprint solid 48.4x47.5m rectangle does not cut north light court; U composed 
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82001508 Eugene Hotel — manual review (Oregon tranche 1, sculpt 4/5)**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially to
+`conflation/oregon/cache/82001508-Text.pdf` / `82001508-Photos.pdf`, text read
+(pdftotext), photo pages rendered and viewed. Bespoke script
+`pipeline/manual/82001508.py` via `_oregon_builder.py` + `_or4_helpers.py`,
+rooted in Overture footprint/GERS `68339864-76b3-4fef-aa02-3a753d946ce9`. No generic generator, no photo textures.
+
+View compared: 1926 historic + entrance portico. Matched: U wings, recessed centre, portico, parapet gables, window grid.
+
+### Iteration 1 -> 2
+flat-roof fan read as pitched roof -> slab roofs; court/portico retained. Renders: render1, render2 (render2 viewed
+against nomination photos; painter-sort diagonal shading on flat slabs is
+render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+solid footprint does not cut light court; Overture height contradicted by 7 stories. Evidence, footprint mismatch and provenance in packet
+`models/oregon/by-gers/68339864-76b3-4fef-aa02-3a753d946ce9/metadata.json` (iterations=2).
+
+### Independent review (render3) — publishable
+Reviewer did not sculpt. Cache nomination Text read (pdftotext) + Photos pages rendered/viewed + render2 viewed. Largest: brown clay-tile colour on flat roof slabs read as pitched roofs; semicircular parapet gables were horizontal cylinders (blobs); portico undersized vs 1926 photo. Fixed: pale flat-roof material, vertical semicircular parapet fans on north front, portico enlarged (9.2m, arch 4.4x5.1m, arcade raised). Render3 viewed vs 1926 photo. Remaining: solid footprint does not cut light court (U composed in envelope); Overture height contradicted by 7 stories; balcony infill/sign simplified.
+Metadata iterations=3, renders render1-3.

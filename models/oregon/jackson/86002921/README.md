@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002921.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002921.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002921
-  review: pipeline/manual-review/86002921-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,24 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: held | Verdict: held independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002921 — Jackson County Courthouse, Medford**
+
+Verdict: held
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 3st+basement/attic Art Deco limestone courthouse 197x75ft,flat roof small parapet,stepped roofline,fluted pilasters,eagles,NE facade,photo facade
+Model: eave 13.5 m, total 14.2 m; GERS 06dbf032-0e00-4e9e-939e-5da6d1de6d57; Overture footprint area 727 m2, queue height 7.748457431793213, floors None, match score 71.3. Bespoke script pipeline/manual/86002921.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: HELD footprint 38x34m/723m2 is fragment of 197x75ft (60x23m) building; modelled volume would misstate length/plan
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/86002921.py; models/oregon/by-gers/06dbf032-0e00-4e9e-939e-5da6d1de6d57/model.gltf; models/oregon/by-gers/06dbf032-0e00-4e9e-939e-5da6d1de6d57/metadata.json; render1; render2; 86002921-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: held confirmed (footprint fragment of 197x75ft main volume+annex); fluted-pilaster cornice band and stepped parapet crests added per NE photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held reason: HELD footprint 38x34m/723m2 is fragment of 197x75ft (60x23m) building; modelled volume would misstate length/plan

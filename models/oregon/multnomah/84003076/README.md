@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003076.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003076.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003076
-  review: pipeline/manual-review/84003076-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,26 @@ Status **finished**. GERS `656d7d90-a4a4-415d-bfe8-e06abb20c5a3`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84003076 Commodore Hotel, Portland — publishable**
+
+Manual bespoke sculpt (`pipeline/manual/84003076.py`) from nomination Text read (Section 7/5) + Photos viewed (pdftoppm sheets), Overture footprint/GERS rooted via `_oregon_builder`/`_oregon_finish`. No generic generator, no photo textures, no NPS fetch (cached PDFs in `conflation/oregon/cache/`).
+
+### Evidence
+1927 Art Deco concrete, 4-story 100x100 ft U-plan, south+east 7-bay facades, rounded belt with pendants, bay pilasters with bird blocks, frieze band, ball-capped parapet piers, storefront/lobby base, canopy, east fire escape.
+
+### Render-vs-photo iteration (2)
+- Render1: render1 viewed vs nomination photos.
+- Render2: render2 viewed; fixes: Render2: fire-escape decks thinned, roof fan at parapet level. Birds/volutes approximated; Overture floors=5 vs text 4-story+base, modelled per text; height 17.71 vs caps 16.95.
+
+### Gaps
+See metadata.json `bestModel.gaps`/`evidence`, held flag and height note. Independent review completed (render3, below).
+
+### Independent review (iteration 3, 2026-12-27)
+Reviewer did not sculpt this model. Cache Text read, Photos viewed, render2/script/REVIEW/metadata checked. Largest discrepancy fixed: Pilasters protruded as sticks with chimney-like caps and fire escape rendered as solid black slabs; photos 1-2 show flush wide pilaster strips, small ball caps, open iron fire escape. Made pilasters flush (0.95x0.30m), caps r=0.30, fire-escape decks tight to facade with rail lines only. Render3 viewed: vertical bay rhythm matches south/east elevations.
+- Render3: render3 viewed vs nomination photos.
+- Verdict: **publishable**.

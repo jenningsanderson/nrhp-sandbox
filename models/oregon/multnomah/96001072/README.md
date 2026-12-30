@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001072.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001072.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001072
-  review: pipeline/manual-review/96001072-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,42 @@ Status **finished**. GERS `bc51a385-1cec-4269-828e-63bdff0401ba`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96001072 — Tunturi, Fred, House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1st Craftsman bungalow 1031sqft, wide overhanging roof, deep full porch brick piers, lap siding, brick chimney; nomination photos are largely family/porch views, form from Sec7
+
+Model: bespoke `pipeline/manual/96001072.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 142 m2, GERS `bc51a385-1cec-4269-828e-63bdff0401ba`).
+Eave 3.6 m, total 6.2 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+deep porch absent; full porch, chimney and dormer added. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/96001072.py`; packet `models/oregon/by-gers/bc51a385-1cec-4269-828e-63bdff0401ba/model.gltf` +
+`metadata.json` (65500 bytes, sha256 5f203952c241…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/96001072-Text.pdf`), nomination photos viewed (`96001072-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: deep full porch raised/widened with brick piers implied, eyebrow dormers enlarged/flattened. Regenerated bespoke script (no procedural generator), render3 saved: render3.

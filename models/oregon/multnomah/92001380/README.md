@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001380.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001380.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001380
-  review: pipeline/manual-review/92001380-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `dfbf85f0-cb6b-4e45-adf3-8d91698ff9f5`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001380 — Mann, Anna Lewis, Old People's Home, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Tudor Elizabethan red brick U steep gables parapet bay windows sun porches cast stone
+Model: eave 9.2m total 12.8m roof gable, rooted in Overture footprint/GERS dfbf85f0-cb6b-4e45-adf3-8d91698ff9f5, features gables,bays,sunporch.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/92001380.py; models/oregon/by-gers/dfbf85f0-cb6b-4e45-adf3-8d91698ff9f5/model.gltf + metadata.json; renders render1, render2, render3

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000354.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000354.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000354
-  review: pipeline/manual-review/81000354-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -61,3 +60,19 @@ None major: near-square footprint matches square hip-roofed type; east entry por
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000354 Anderson School — manual review**
+
+Sources: nomination Text (read, S7/description) + Photo p.1 (from SE) (viewed). Script `pipeline/manual/81000354.py`; renders render1, render2.
+
+Render1: hip fan roof flat/warped, chimney floated above slope. Render2 (az35, SE): planar hip, east dormer + entry porch, south 4 small square windows, chimney seated. Remaining: north fenestration inferred, stable excluded, siding colour from B/W tone.
+
+Note: shared render() is a painter's-sort preview; occasional triangle interleaving (window trim, sign panels) is a preview artifact, glTF geometry is depth-tested in viewers. Gaps/footprintMismatch/heights recorded in model metadata.json.
+
+### Independent review 2026-12-24 — verdict: fixed
+
+Render3 (az35, SE) vs Photo p.1 + text. Largest: south windows evenly spaced vs grouped band of 4 + 1 square; east entry 3 openings vs door flanked by large+small each side; dormer window tiny/buried; porch posts/roof illegible. Fixed all + narrower chimney. Remaining: north fenestration inferred, stable excluded, siding colour from B/W. Eave 3.45/total 7.05m glTF-verified.

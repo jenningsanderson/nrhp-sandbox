@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002903.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002903.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002903
-  review: pipeline/manual-review/86002903-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,39 @@ Status **finished**. GERS `42befd6d-168d-4ba5-a39a-961872e02073`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002903 — Wesely, Joseph, House and Barn (Scio)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Craftsman/Colonial 2.5st house 5600sqft, intersecting flared roofs porches columns bays dormers; barn separate contributing; photo elaborate gabled porch front
+
+Model: bespoke `pipeline/manual/86002903.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 200 m2, GERS `42befd6d-168d-4ba5-a39a-961872e02073`).
+Eave 6.8 m, total 11.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (bay(b,FRONT,t=0.25,w=2.8,depth=0.9,h0=0.3,h1=6.2); chimney_at(b,b.cx+4,b.cy-2,11.6)) and flipped azimuth to photo front. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/86002903.py`; packet `models/oregon/by-gers/42befd6d-168d-4ba5-a39a-961872e02073/model.gltf` +
+`metadata.json` (118709 bytes, sha256 4532f2344325…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: bay glass slab split per story, azimuth to north front 3/4. Regenerated bespoke script; render3: render3. Verdict: Publishable.

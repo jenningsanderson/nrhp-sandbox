@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000514.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000514.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000514
-  review: pipeline/manual-review/81000514-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `fdc18c7a-4ac1-4a0d-9ebe-cbabe6a05dba`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000514 Corkish Apartments — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos Queen Anne hip cross gables slant bays shingle.
+
+Iteration (render1 -> render2, vs photos/text): Render1 gable boxes high; lowered. Render2 west vs photo.
+
+Gaps: Vergeboards simplified.
+
+Script: `pipeline/manual/81000514.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

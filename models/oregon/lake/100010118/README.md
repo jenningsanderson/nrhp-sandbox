@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010118.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010118.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010118
-  review: pipeline/manual-review/100010118-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,32 @@ Status **finished**. GERS `4bd46967-fd6b-4779-8860-1dbba51cd3f3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable (substitute source)**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100010118 Alger Theatre — REVIEW**
+
+Status: **publishable (substitute source)**
+
+Evidence: NPS Text/Photos NOT digitized (placeholder PNG both URLs). Substitute: Restore Oregon (nomination author) + HABS OR-176-21 + DPLA photos viewed. 1940 Art Deco stepped pylon, teal tile, ALGER blade sign, marquee, tile ground floor.
+
+Iteration (render1 -> render2, vs photo): Render1 blade sign edge-on; changed azimuth oblique, parapet band. Blade/marquee read render2.
+
+Gaps/held: Recheck when NPS posts nomination; sign lettering as blocks.
+
+Script: `pipeline/manual/100010118.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Auditorium read hollow/open (flat-roof fan lost), facade compressed at frame edge, marquee weak (substitute source, NPS not digitized).
+
+Fix: Explicit roof slab over auditorium box, deeper/wider marquee, AZ212->262 facade-front oblique. Reran `python3 pipeline/manual/100010118.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **publishable (substitute source)**.

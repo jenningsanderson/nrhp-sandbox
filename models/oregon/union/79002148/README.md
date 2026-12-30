@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002148.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002148.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002148
-  review: pipeline/manual-review/79002148-REVIEW.md
 quality:
   verdict: held
   held_reason: HELD footprint rectangle 2899m2 fills U courtyard and includes solarium/Georgian residence;
@@ -60,3 +59,23 @@ footprint fills U court
 ## Judge / review summary
 
 Review verdicts: Verdict: held — HELD footprint rectangle 2899m2 fills U courtyard and includes solarium/Georgian residence; single-volume model would misrepresent plan | Verdict: held
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002148 — Hot Lake Resort, La Grande**
+
+Verdict: held — HELD footprint rectangle 2899m2 fills U courtyard and includes solarium/Georgian residence; single-volume model would misrepresent plan
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: 3st U brick/concrete 216x148ft Free Classic hipped ribbed metal,bracket eaves,corner+central pavilions quoining,full-length 1st solarium paired columns small panes,2st portico 4 Tuscan cols,photo historic pre-1906 frame (not brick sanatorium)
+Model: eave 10.5 m, total 13.5 m, 3 modelled floor(s), hip roof; GERS 045acfb0-5b15-4988-9705-92445c47f870; Overture footprint area 2899 m2, queue height 7.675942897796631, floors None, match score 96.6. Bespoke features in script: columns_front(b,FRONT,4,7.0,2.2,0.22); porch_front(b,FRONT,0.95,2.4,3.4,14); band(b,10.2,10.7,'trim',0.12)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Footprint mismatch: footprint fills U court. Separate reviewer follows.
+Files: pipeline/manual/79002148.py; models/oregon/by-gers/045acfb0-5b15-4988-9705-92445c47f870/model.gltf; models/oregon/by-gers/045acfb0-5b15-4988-9705-92445c47f870/metadata.json; render1; render2; 79002148-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: held confirmed: U courtyard filled by footprint; added solarium glass band + corner pavilions to held model. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held reason: HELD footprint rectangle 2899m2 fills U courtyard and includes solarium/Georgian residence; single-volume model would misrepresent plan

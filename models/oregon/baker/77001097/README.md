@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001097.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001097.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001097
-  review: pipeline/manual-review/77001097-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,26 @@ Status **finished**. GERS `e449648e-a32b-4864-a654-83f1a1c21d81`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**77001097 Baker Municipal Natatorium — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos cache read/viewed. Cruciform brick, west triangular portal/double piazza, cross gables, paired bays/piers, belt course, circular vents, south 1-story unit.
+
+Iteration (render1 -> render2, vs photo): Render1 roofs pale/shallow, caps floated, portal triangle misplaced -> darkened/steepened roofs, brick caps, portal in west plane. Render2 vs NW/west photos: reads as brick natatorium.
+
+Gaps/held: Overture height treated as eave; south unit depth inferred from footprint step.
+
+Script: `pipeline/manual/77001097.py` · Renders: render1, render2
+
+### Independent review — iteration 3
+Reviewer did not sculpt. Read cache Text, viewed Photos and render2, fixed largest discrepancies in `pipeline/manual/77001097.py`, reran argument `3`, viewed render3.
+Status: **publishable** (held preserved: False)
+Fixes: Portal boxes had sx/sy swapped (thin fin instead of 5.6m-wide west portal/doors/rail) - corrected; main 2-story walls/bands now exclude 1-story south strip, modelled as brick box+shed roof+coping with lower-tier windows only and no full-height piers (text: 20ft-wide single-story unit length of stem).
+Remaining: Roof intersection painter artifacts render-only; south unit depth from footprint step; Overture height as eave.
+Renders: render1, render2, render3

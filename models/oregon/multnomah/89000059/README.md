@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000059.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000059.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000059
-  review: pipeline/manual-review/89000059-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -97,3 +96,31 @@ Status **finished**. GERS `089db15e-763f-4b5a-b3e7-745321ee237f`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000059 Electric Building - manual model review**
+
+Status: publishable
+GERS: 089db15e-763f-4b5a-b3e7-745321ee237f
+Script: pipeline/manual/89000059.py
+Packet: models/oregon/by-gers/089db15e-763f-4b5a-b3e7-745321ee237f/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 9-story, buff terra-cotta 2-story arched base, orange-brown brick shaft, corner paired + inner triple windows, cartouches, wide dentilled cornice, fire escapes, marquee.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Cartouche ornament simplified to cornice band.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

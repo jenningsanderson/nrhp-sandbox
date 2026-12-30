@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002170.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002170.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002170
-  review: pipeline/manual-review/83002170-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `a3bc7b09-3b12-488c-9640-92bbab8d1627`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83002170 Charles F. Berg Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: 1929 Moderne 3st, black/cream terra cotta 3-bay east facade, display glass, industrial sash, zigzag parapet.
+
+Iteration (render1 -> render2, vs photos/text): Render1 facade matched 1930 photo; retained for render2, side windows checked sparse.
+
+Gaps: Motifs simplified; sides undocumented.
+
+Script: `pipeline/manual/83002170.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001522.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001522.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001522
-  review: pipeline/manual-review/88001522-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -54,3 +53,39 @@ Status **finished**. GERS `b844b87c-adc6-4aec-863c-c9cfb7f8f5f6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001522 — Hall--Chaney House (Milwaukie)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Mediterranean 2.5st beige stucco red clay tile roof, central stair tower, arched windows wrought-iron balconies, irregular wings; photo stucco tile roofs tower
+
+Model: bespoke `pipeline/manual/88001522.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 360 m2, GERS `b844b87c-adc6-4aec-863c-c9cfb7f8f5f6`).
+Eave 7.0 m, total 10.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (bay(b,FRONT,t=0.75,w=3.4,depth=0.8,h0=3.8,h1=4.5,mat='accent'); chimney_at(b,b.cx-6,b.cy,11.2)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/88001522.py`; packet `models/oregon/by-gers/b844b87c-adc6-4aec-863c-c9cfb7f8f5f6/model.gltf` +
+`metadata.json` (284279 bytes, sha256 ebad4142ced2…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: central polygonal stair tower kept, tall arched tower window added (Sec7), accent bay slab removed, azimuth to west front. Regenerated bespoke script; render3: render3. Verdict: Publishable.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000371.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000371.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000371
-  review: pipeline/manual-review/90000371-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,48 @@ Status **finished**. GERS `aeca700d-c39a-4d7c-b1a1-af64de39082d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000371 Blake McFall Company Building, Portland — manual model review (tranche 23)**
+
+Verdict: **publishable**
+
+Source: NPS nomination Text + Photos, cache-first sequential fetch
+(`conflation/oregon/cache/90000371-Text.pdf`, `90000371-Photos.pdf`; see metadata
+materials for stub/embedded/substitute labelling where applicable).
+Section 7 read; nomination photos viewed (contact sheet / embedded Text pages).
+
+Evidence: Sec7: 5st red brick Commercial, concrete base, cast-stone trim, monumental pilasters 6 bays E/W + 12 bays S, soldier courses, 5th-floor stone capitals/course, brick parapet corner towers, NE sheet-metal water tower on steel, S loading dock; photos S/E elevations + water tower
+
+Model: bespoke script `pipeline/manual/90000371.py`, rooted in Overture footprint
+aeca700d-c39a-4d7c-b1a1-af64de39082d (1813 m2, Overture height 20.3 m, 5 floors,
+match score 55.0). Eave 18.6 m, total 19.4 m, roof
+flat, front azimuth 180 deg. Features coded explicitly in the
+script from the evidence above (porch/columns/bays/dormers/chimneys/bands/
+parapet/crest/awning/balconies as documented). No generic generator, no photo
+textures; inference labelled in gaps.
+
+Iterations: render1 (render1) compared with nomination photos.
+Largest discrepancy: front-edge selection chose the longest edge within 60 deg
+of the front azimuth, putting porch/bay/crest features on a side elevation for
+short-front houses, and a few height/azimuth calls (Holmes piazza front,
+Honeyman warehouse height, Jantzen sawtooth tone, Imperial Garage azimuth).
+Fix applied before render2: front edge = closest-azimuth edge (tie: longest),
+plus those per-building corrections. Render2 (render2) re-checked
+against photos; remaining differences are footprint mismatch (if held above),
+fine ornament simplification, and unseen-elevation inference.
+
+Gaps: Unseen elevations inferred from footprint bay rhythm; undocumented inference; Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour
+
+Files: packet `models/oregon/by-gers/aeca700d-c39a-4d7c-b1a1-af64de39082d/` (model.gltf, 585167 bytes,
+sha256 bcb6596f45371d29..., metadata.json with held flags/evidence/materials);
+script `pipeline/manual/90000371.py`; renders in ``.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/90000371-Text.pdf`), nomination photos viewed (`90000371-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: NE sheet-metal water tower missing/small in render2; added tank on steel legs at roof corner plus monumental pilasters and corner parapet towers; length-weighted front-edge selection (tiny segments skipped) and render3 principal-front azimuth (render2 generally showed rear/side). Regenerated bespoke script (no procedural generator), render3 saved: render3.

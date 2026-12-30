@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000844.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000844.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000844
-  review: pipeline/manual-review/90000844-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,3 +51,25 @@ Status **finished**. GERS `eff91202-6c68-4af5-8369-5a29cfb4f8ff`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000844 — Multnomah County Poor Farm, Troutdale**
+
+Verdict: publishable
+Source: Nomination text (Section 7) read + nomination photos viewed, cache-first sequential NPS fetch
+Evidence: Georgian main building H plan red brick, hip roof dormers+central belvedere, large stepped/curvilinear central dormer flanked barrel dormers, wide porch, arched window heads; photo main facade (complex: main bldg modelled)
+Model: eave 9.0m total 12.5m, rooted in Overture footprint/GERS eff91202-6c68-4af5-8369-5a29cfb4f8ff (3642m2), bespoke script pipeline/manual/90000844.py.
+Iterations: render1 viewed vs photo/text (contact sheets); render2 fixes largest discrepancies — window scale reduced to sash proportions, dormers seated on roof slope (were floating), chimney moved to ridge, flat-roof cap slab tested then removed where rotated footprint caused overhang (fan+parapet geometry retained), turret enlarged, portico columns pulled to porch slab, Golf Club eave raised / Patton roof to hip where applicable. Separate reviewer to follow (not sculptor).
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/90000844.py; models/oregon/by-gers/eff91202-6c68-4af5-8369-5a29cfb4f8ff/model.gltf + metadata.json; renders render1, render2
+
+
+### Independent review (separate agent, did not sculpt) — 2026-12-27
+- Sources re-read/viewed: nomination Text PDF Section 7 + Photos PDF in cache + render2. Scanned PDFs have no text layer; Section 7 pages and photo pages were rendered and read as images.
+- Largest discrepancy vs render2 fixed in bespoke script `pipeline/manual/90000844.py`: central belvedere + stepped central dormer + wide porch (S7 H-plan main bldg).
+- Regenerated glTF; render3: render3 (viewed on render2/render3 contact sheet; some azimuths show rear elevation, front features are on the script FRONT edge).
+- Verdict: **publishable**.
+- Remaining gaps: unseen elevations inferred plain; no photo textures; heights/footprint rooted in Overture queue geometry as before.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000848.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000848.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000848
-  review: pipeline/manual-review/97000848-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,31 @@ Status **finished**. GERS `cba8aed0-6178-4f82-bf73-a389b8c213fb`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable** (held preserved: false). independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000848 Umatilla County Library, Pendleton — REVIEW**
+
+Status: **publishable**
+
+Evidence: Substitute (no cache nomination; NOT nomination-photo-reviewed): Oregon Encyclopedia + Heritage record read (V-plan wings, Ionic pedimented portico, five arches/wing, clay tile), photo viewed (yellow stucco, tan basement, green tile roof, red-trim arches, white portico).
+
+Iteration (render1 -> render2, vs substitute photo): Render1 viewed NE rear, roof dominant; changed to west portico viewpoint, lowered ridge, thickened columns. Render2 portico+wings read vs photo; painter-sort shows far-wing windows over roof.
+
+Gaps/held: Overture height 3.11 contradicted, heights estimated; roof over solid V/stack footprint simplified; portico projects west per photo. No cached nomination Text/Photos in conflation/oregon/cache for this ref and NPS not fetched per instruction; substitute sources labelled in metadata materials. 
+
+Script: `pipeline/manual/97000848.py` · Renders: render1, render2
+
+### Independent review (iteration 3)
+
+Verdict: **publishable** (held preserved: false).
+
+Evidence: Nomination Text read (V-plan, 109x64x82ft, portico ~24ft, low greenish clay-tile gable, five fanlight windows SW+SE, apsidal/reading porch east, three chimneys, full basement SE) + Photos viewed (corner portico+wings, river elevation). Sculptor had missed cache.
+
+Fixes vs render2: Portico narrowed 12.6->7.6m (~24ft per nomination) with central arch head/keystone + paired pilasters; roof ridge lowered 8.35->7.55 low-pitched; wing windows taller/wider five-per-wing; added three chimneys (footprint-rooted after render check).
+
+Render3 viewed and checked; remaining gaps: Roof over solid V/stack footprint simplified hip-gable; painter-sort shows far-wing windows over roof; Heights estimated; Overture 3.11 rejected; apsidal porch simplified.
+
+Renders: render1, render2, render3

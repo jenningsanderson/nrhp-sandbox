@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000288.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000288.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000288
-  review: pipeline/manual-review/90000288-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,32 @@ Status **finished**. GERS `d75459a0-9047-40ce-b76c-5c8e0105b541`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000288 — Reed, Rosamond Coursen and Walter R., House (Portland)**
+
+Verdict: publishable (pending separate reviewer)
+
+Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/90000288-Text.pdf` / `90000288-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+
+Evidence: Queen Anne duplex 2st weatherboard, twin front gables sunburst, steep truncated hip behind, north Main facade, recessed porch battered columns, angled corner bay, shingle bands; photos N.
+
+Model: bespoke `pipeline/manual/90000288.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `d75459a0-9047-40ce-b76c-5c8e0105b541` (queue area 167 m2, height 4.3, floors 2, score 75.1). Eave 7.0 m, total 10.6 m, 2 modelled storey(s), roof form `hipsteep`, front compass 90deg. Per-edge opening panels and features (porch, balcony, bay, dorm2) are literal in the script with evidence comments.
+
+Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
+
+Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
+
+Files: script `pipeline/manual/90000288.py`; packet `models/oregon/by-gers/d75459a0-9047-40ce-b76c-5c8e0105b541/` (metadata.json + model.gltf only, 88339 bytes, sha256 0a92d8877f216559...); renders render1, render2.
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: twin front gables and recessed porch flattened; both front gablets + columned porch added.
+
+Regenerated from bespoke `pipeline/manual/90000288.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.

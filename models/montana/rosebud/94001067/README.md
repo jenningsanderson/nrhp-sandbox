@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001067.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001067.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001067
-  review: pipeline/manual-review/94001067-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -52,4 +51,30 @@ Status **finished**. GERS `b12993ba-f23a-4816-a2cb-69ea10e88da4`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/94001067-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**94001067 Bookman, J. A., General Store — REVIEW (Tier C tranche5 east/north 2026-12-28)**
+
+Match: matched GERS b12993ba-f23a-4816-a2cb-69ea10e88da4 assumptive=True tier X distanceM 95.1
+Evidence: Nearest 56b80823 (8m, contains 305 First Avenue + USPS place, claimed by Wiley Clark & Greening Bank 94001069) rejected: east post-office polygon, not Main St row; bank entry/model on that GERS appears mis-sited -- FLAG for bank rematch, not edited in this tranche; Reassigned b12993ba named 'Jersey Lilly' (95m W, 476m2) containing Jersey Lilly/Beans places at 105 Main St: polygon articulates Bookman north block 23.5m deep x 14.9m wide (49ft frontage) + bank south block 8.5x14.6m; Bookman modeled on north block only, assumptive shared polygon
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001067.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001067.pdf (cache conflation/tierc-t5/cache/94001067-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: tower/dormer/garage/gable/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 4, 'openingsBays': 4.5, 'features': 4, 'materials': 4, 'footprintFit': 3} mean 3.9. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Shared polygon with bank south block; split/redraw needed for clean GERS
+- Bank 94001069 model sits on 56b80823 USPS polygon east -- rematch flagged, untouched here
+- Diamond accents simplified blocks, no signage lettering
+
+Result: finished models/montana/rosebud/models-by-gers/b12993ba-f23a-4816-a2cb-69ea10e88da4.gltf bytes=51348 sha256=47b10dab66a1805d64bb932f6d7cec8a04a47a5f72bd903a09eaa4cd925f9563

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000725.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000725.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000725
-  review: pipeline/manual-review/100000725-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -240,3 +239,31 @@ Status **finished**. GERS `84c27ab7-0347-4dec-b7ac-8f0c4ddc95e8`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100000725 Harris, Dr. Homer H., House - manual model review**
+
+Status: publishable
+GERS: 84c27ab7-0347-4dec-b7ac-8f0c4ddc95e8
+Script: pipeline/manual/100000725.py
+Packet: models/oregon/by-gers/84c27ab7-0347-4dec-b7ac-8f0c4ddc95e8/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text-embedded-or-separate-photos
+
+### Evidence read/viewed
+Scanned text read as page images + embedded interior/exterior photos: 1-story over raised basement Northwest Regional, shallow asymmetrical gable exposed rafters deep fascia, shingle/vertical wood, south entry, fixed window banks, west clerestory + garage, east deck.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Text footprint 130x60ft vs queue 21.7x9.8m/212m2 discrepancy (decks/lot in text figure); NRHP point 29.7m away; footprint area matches house floor area, publishable with mismatch note.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: {"type": "dimension-variance", "textFootprintFt": "130x60", "queueDimsM": "21.7x9.8", "distanceM": 29.7}
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

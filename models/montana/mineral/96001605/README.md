@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001605.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001605.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001605
-  review: pipeline/manual-review/96001605-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,41 @@ Footprint 18.3x8.2m rectangle fits porch+house+rear-addition length and gable-fr
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96001605 Thorn House — manual review (Tier B tranche 1/5)**
+
+Verdict: **publishable**
+GERS: 85063c86-5e6e-4e97-9aad-1f891d317a7d · Alberton, Mineral County · 140 2nd St.
+Sources: nomination Text+Photos PDFs fetched cache-first 2026-12-27 into
+`conflation/batch2/cache/96001605-Text.pdf` / `96001605-Photos.pdf` (sequential, 2s
+pauses, no 429); pdftotext Section 7 read; photo pages pdftoppm-rendered and viewed.
+Photo viewpoint compared: front (view looking NW) + side photos; 2 of 6 pages BAD PAGE.
+URLs: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001605.pdf · https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001605.pdf · https://npgallery.nps.gov/AssetDetail/NRIS/96001605
+Script: `pipeline/manual/96001605.py` (bespoke; helpers copied/adapted from
+90001204 pattern, no generic generator). Packet:
+`models/montana/by-gers/85063c86-5e6e-4e97-9aad-1f891d317a7d/metadata.json` + `model.gltf` only.
+Manifest not edited (coordinator).
+
+Evidence:
+- Text: 1.5-story Craftsman clapboard, gable-front, full-width hip-roof porch w/ lattice+steps, central door, large fixed windows, gable pair 1/1, shed dormer south, green asphalt roof, exposed rafters, concrete daylight basement, rear T1-11 addition
+- Photos viewed: white gable-front house, porch across front, long side 4 windows, rear addition; 2 photo pages are BAD PAGE in scan
+
+Footprint fit: Footprint 18.3x8.2m rectangle fits porch+house+rear-addition length and gable-front width; front SE per photo caption (view looking northwest).
+Match: tier B, distance 5.1m, area 150m2, evidence ['5.1m', 'road match 2nd street north', 'address number near 104~140'].
+
+Iterations (2; independent reviewer to add 3rd):
+Render1: rear addition flat slab roof read as tray. Render2: low gable on rear addition + gable-triangle fix; front porch/gable pair/shed dormer read vs photo.
+Renders: render1, render2 in this directory.
+Note: shared render() is a painter's-algorithm preview; diagonal wall
+triangles can cover openings in the PNG that are correctly placed in the
+glTF (depth-buffered viewers render them fine).
+
+Remaining gaps:
+- Historic open shed at rear is separate contributing building, not in matched footprint, not modelled; rafter tails/transom lights simplified; 2 of 6 photo pages unreadable (BAD PAGE)
+
+### Independent review (render3) — publishable (unchanged)
+Cache text read; 6 photo pages (2 BAD PAGE) + render2 viewed. Largest: render2 side-on hid gable-front/porch; rear-addition roof above main eave; dormer flat-topped/boxy; side windows squat. Fixed: AZ to S/SE front+south dormer, lowered rear addition below main eave, shed-dormer slope, tall narrow side sash, transom bands over front fixed windows, lattice slats, slim brick chimney. Render3 viewed vs front/side photos. Remaining: rear open shed separate/not modelled; rafter tails simplified; chimney inferred from photo (not in text). Footprint 18.3x8.2m fits porch+house+addition - publishable.

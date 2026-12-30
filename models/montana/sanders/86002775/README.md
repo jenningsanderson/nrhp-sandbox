@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002775.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002775.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002775
-  review: pipeline/manual-review/86002775-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -56,3 +55,29 @@ Footprint 16.7x10m incl. east porch; main+porch composed within
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002775 Norby House — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially (2s pauses) into `conflation/batch2/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86002775.py`, footprint-rooted via `_batch2_builder.py`. No generic generator, no photo textures. Palette inferred from B&W photos + text materials (labeled in metadata).
+
+View compared: east screen porch + hip + dormer vs photo looking west.
+
+### Iteration 1 -> 2
+Render1 screen porch read as solid dark slab; added trim mullions/rail and posts so porch reads glazed.
+Renders: render1, render2 (painter-sort artifacts on some roof/opening planes are render-only; glTF is double-sided).
+
+### Evidence
+- Text: foursquare hip-roof bungalow, wood shingles, flared eaves, N+S dormers w/ fixed+cames windows, east enclosed screen porch, east window bays, concrete foundation, brick stack
+- Photo looking west: full-width screen porch, hip roof, south dormer, light siding
+
+### Remaining gaps / flags
+- Palette inferred from B&W
+- Cames/beveled glass simplified; west garage/shed (separate) omitted
+- Footprint: Footprint 16.7x10m incl. east porch; main+porch composed within
+
+### Independent review (render3, 2026-12-27) — publishable
+Reviewer did not sculpt. Re-read cached nomination text, viewed nomination photos vs render2, fixed largest discrepancies, reran script arg 3 and viewed render3 (render3). Wide gabled dormers (paired windows, photo) replacing flat-slab dormer boxes; screen porch given white mullion/rail grid, glazed light screen door and foundation skirt so it reads as enclosed screen porch, not solid slab. Footprint 16.7x10m incl. east porch; long plan flagged but consistent with porch+bays, publishable.

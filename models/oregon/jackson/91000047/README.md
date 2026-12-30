@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000047.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000047.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000047
-  review: pipeline/manual-review/91000047-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -57,3 +56,28 @@ Footprint 29.3x14m = roof outline incl 6ft eaves; wall rect 25.7x10.3m matches 8
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000047 Ashland Depot Hotel, South Wing (Ashland) — manual review**
+
+GERS: 061fe9b0-1dc7-4349-8cc9-27b5821af937
+
+### Evidence (nomination text read + photos viewed)
+- Text: 1-story 33'7x85'5 wood frame, hipped shingle roof 6ft overhangs, shiplap, stickwork, brackets, paired tall sash bays 6 east/7 west, transoms, grey lower/reddish trim
+- Photos viewed: long low depot volume, broad hip roof, tall paired windows, trackside elevation
+
+### Gaps / simplifications
+- Render1 fix: hip ridge raised 7.0->7.8m for photo roof pitch; stickwork rectangles below sills and transom lights simplified to trim/brackets
+- Footprint includes eaves; walls inset to nomination dimensions inside footprint envelope
+
+### Footprint
+Footprint 29.3x14m = roof outline incl 6ft eaves; wall rect 25.7x10.3m matches 85'5x33'7 text dims
+
+### Iteration
+Render1 viewed against photos, largest discrepancies fixed, render2 viewed. Renders: render1, render2. Eave 4.5 m, total 6.9 m, 606 triangles, 92668 bytes. Held: False.
+
+### Independent review (render3, reviewer did not sculpt) — FIXED publishable
+Cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed. Hip ridge 7.8->6.9m (photo pitch), single windows -> paired sash density (14 west/12 east panels = 7/6 bays), eave brackets lowered/inset (were tabs through roof slope). Footprint 403m2 is roof outline incl 6ft eaves; walls inset to 85'5x33'7 text dims — challenged, stands. Iterations: 3. Output: 92668 bytes, 606 tris, eave 4.5m total 6.9m. Held: False.

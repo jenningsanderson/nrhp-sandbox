@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001567.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001567.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001567
-  review: pipeline/manual-review/91001567-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `23c3805c-dfb7-419f-ab1f-d53c2b847377`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91001567 Christian-Patterson Rental Property — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos Italianate hip bay brackets wings.
+
+Iteration (render1 -> render2, vs photos/text): Render1 brackets toothy; reduced. Render2 north vs photo.
+
+Gaps: Additions simplified.
+
+Script: `pipeline/manual/91001567.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

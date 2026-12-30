@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000260.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000260.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000260
-  review: pipeline/manual-review/98000260-REVIEW.md
 quality:
   verdict: held
   held_reason: 'Footprint oversize/contradicted: 11.4x11.4m square (130m2) vs nomination 25x33ft + 7ft
@@ -49,4 +48,31 @@ Status **held** — held: Footprint oversize/contradicted: 11.4x11.4m square (13
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/98000260-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98000260 First Wasco County Courthouse — manual review (Oregon tranche 1, sculpt 4/5)**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially to
+`conflation/oregon/cache/98000260-Text.pdf` / `98000260-Photos.pdf`, text read
+(pdftotext), photo pages rendered and viewed. Bespoke script
+`pipeline/manual/98000260.py` via `_oregon_builder.py` + `_or4_helpers.py`,
+rooted in Overture footprint/GERS `2516f6fa-d23d-4fb2-b7ec-b22555254dbc`. No generic generator, no photo textures.
+
+View compared: front 3-bay porch view. Matched: white end-gable 25x33ft, 3 bays, full-width 7ft porch 4 posts.
+
+### Iteration 1 -> 2
+porch posts thickened. Renders: render1, render2 (render2 viewed
+against nomination photos; painter-sort diagonal shading on flat slabs is
+render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+HELD: footprint 11.4x11.4m square contradicts text dims; sculpted true dims, held flag in metadata. Evidence, footprint mismatch and provenance in packet
+`models/oregon/by-gers/2516f6fa-d23d-4fb2-b7ec-b22555254dbc/metadata.json` (iterations=2, held=true + heldReason).
+
+### Independent review (render3) — HELD (unchanged)
+Reviewer did not sculpt. Cache nomination Text read (pdftotext) + Photos pages rendered/viewed + render2 viewed. Largest: 6/6 windows oversize plain; chimney white (wall colour) vs brick flue text; porch posts heavy; roof overhang large. Fixed: windows 1.0->0.85m with muntin crosses, brick chimney, posts 0.30->0.22m, overhang 0.4->0.25m. Render3 viewed vs photo (white end-gable, 3 bays, full-width porch). HELD unchanged: 11.4x11.4m square footprint contradicts 25x33ft+7ft porch; held=true+heldReason in metadata, do not publish as sited.
+Metadata iterations=3, renders render1-3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003736.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003736.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003736
-  review: pipeline/manual-review/79003736-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,23 @@ Status **finished**. GERS `824a34aa-462b-49a8-902d-3fedec9de7ed`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79003736 — Columbia Gorge Hotel, Hood River**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 3-4st stucco Italian Villa/Mission hotel,low hipped tile roofs,arched openings,S veranda between ells,square observation tower 100ft with arcades+octagonal mirador,photo SE
+Model: eave 11.5 m, total 30.5 m; GERS 824a34aa-462b-49a8-902d-3fedec9de7ed; Overture footprint area 1259 m2, queue height 10.170881271362305, floors None, match score 55.0. Bespoke script pipeline/manual/79003736.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/79003736.py; models/oregon/by-gers/824a34aa-462b-49a8-902d-3fedec9de7ed/model.gltf; models/oregon/by-gers/824a34aa-462b-49a8-902d-3fedec9de7ed/metadata.json; render1; render2; 79003736-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: observation tower arcades + octagonal mirador added to reach 100ft tower (TOTAL 30.5 kept) per SE photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

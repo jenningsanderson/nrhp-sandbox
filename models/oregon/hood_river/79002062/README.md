@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002062.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002062.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002062
-  review: pipeline/manual-review/79002062-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -55,3 +54,42 @@ Status **finished**. GERS `1c726033-26cb-44aa-9226-38b7222d39f3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: bell-tower cupola raised to Sec7 50ft (15.2m total; cornice 25ft eave retained), spurious chimney removed, cornice band added, azimuth to front
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002062 — Oak Grove Schoolhouse (Hood River)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2-story school 50x100ft, hipped roof, cornice 25ft, bell-tower cupola 50ft, arched brick lintels, large window walls; photo side/front
+
+Model: bespoke `pipeline/manual/79002062.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 538 m2, GERS `1c726033-26cb-44aa-9226-38b7222d39f3`).
+Eave 7.6 m, total/ridge 10.5 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+band2(b,3.6,4.0,'brick',0.14); chimney_at(b,b.cx-6,b.cy,11.2). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/79002062.py`; packet `models/oregon/by-gers/1c726033-26cb-44aa-9226-38b7222d39f3/model.gltf` +
+`metadata.json` (276091 bytes, sha256 620d054da318…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: bell-tower cupola raised to Sec7 50ft (15.2m total; cornice 25ft eave retained), spurious chimney removed, cornice band added, azimuth to front.
+
+Render3: render3. Verdict: publishable.

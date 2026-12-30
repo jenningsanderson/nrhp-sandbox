@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001068.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001068.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001068
-  review: pipeline/manual-review/03001068-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,42 @@ Status **finished**. GERS `816410ac-18f7-4da9-af84-af412d613b32`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**03001068 — New Imperial Hotel (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 9st Commercial New Imperial, L-plan 100ft legs, cream terra-cotta 2st base, buff brick upper with quoins, detailed top story, marquise entry; photo corner
+
+Model: bespoke `pipeline/manual/03001068.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 1016 m2, GERS `816410ac-18f7-4da9-af84-af412d613b32`).
+Eave 28.0 m, total 30.7 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+two-story terra-cotta base not distinguished; base band and arched entry added. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/03001068.py`; packet `models/oregon/by-gers/816410ac-18f7-4da9-af84-af412d613b32/model.gltf` +
+`metadata.json` (898341 bytes, sha256 4148057f2da0…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/03001068-Text.pdf`), nomination photos viewed (`03001068-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: azimuth to west/north corner, oversize arch + floating awning removed, cream terra-cotta 2-story base and top-story capital bands. Regenerated bespoke script (no procedural generator), render3 saved: render3.

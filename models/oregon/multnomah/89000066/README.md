@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000066.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000066.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000066
-  review: pipeline/manual-review/89000066-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,21 @@ Status **finished**. GERS `07aeae70-40f7-4bcf-a46f-efe375fd8fd9`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000066 Bedell Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: 1925 12st terra cotta, W7/S8 bays over 5-bay base, pilasters/entablature/belt, corner towers.
+
+Iteration (render1 -> render2, vs photos/text): Render1 west grid matched photo; retained, verified bay counts vs text for render2.
+
+Gaps: Awnings omitted; ornament simplified.
+
+Script: `pipeline/manual/89000066.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

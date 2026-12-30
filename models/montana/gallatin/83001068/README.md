@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001068.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001068.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001068
-  review: pipeline/manual-review/83001068-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
@@ -54,4 +53,29 @@ Status **finished**. GERS `39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/83001068-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83001068 Upper Madison School — REVIEW (Tier C tranche 2 Gallatin 2026-12-28)**
+
+Match: matched GERS 39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9 assumptive=True tier N distanceM 459.8
+Evidence: Nearest 32c23a48/d2c7ce11 (348/360m, 10900 Buffalo Jump Rd) rejected farm cluster; Reassigned 39ab8cd8 (460m W, 100.2m2 14.7x7.1, CONTAINS 10975 Buffalo Jump Rd, place Old Madisson Valley School House 0.9m): definite name/address convergence. Queue tier N noted
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001068.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001068.pdf (cache conflation/tierc-t2/cache/83001068-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: dormer/porch/vestibule/cupola/viewpoint)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: {'massingRoof': 4, 'openingsBays': 4, 'features': 4, 'materials': 3.5, 'footprintFit': 4} mean 3.9. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Queue point 460m E; identity convergence definite
+- Privies W not modeled
+
+Result: finished models/montana/gallatin/models-by-gers/39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9.gltf bytes=34375 sha256=fd9af722b9d9363b5415357c03077737c14c1e7fc4198014e558459d5686dffa

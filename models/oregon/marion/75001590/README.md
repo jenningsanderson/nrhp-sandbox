@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001590.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001590.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001590
-  review: pipeline/manual-review/75001590-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,42 @@ Status **finished**. GERS `04734890-d700-4c2e-945a-d58aceb849ea`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**75001590 — Boon Brick Store (Salem)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/75001590-Text.pdf`, `75001590-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination: 2st brick store 25x80ft, long blank tapered side walls, squat west storefront vernacular Italianate plastered delicate moldings/brackets, upper double 3-light casements heavy cast iron shutters, east back 3 casements, north wall mostly blind; photos west Italianate front storefront + historic side
+
+Model: bespoke `pipeline/manual/75001590.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 191 m2, GERS `04734890-d700-4c2e-945a-d58aceb849ea`).
+Eave 7.0 m, total 7.6 m, roof `flat`, floors/opening rows 2,
+front azimuth ~321deg. Features written in script: band.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Iron shutters/plaster ornament schematic; side walls get inferred windows contrary to blank - noted. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/75001590.py`; packet `models/oregon/by-gers/04734890-d700-4c2e-945a-d58aceb849ea/model.gltf` +
+`metadata.json` (122020 bytes, sha256 d063416c83ec…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/75001590-Text.pdf`), nomination photos viewed (`75001590-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: plastered Italianate front with delicate moldings/brackets and parapet to total height (Sec7/photo) added; long blank side walls retained. Regenerated bespoke script (no procedural generator), render3 saved: render3.

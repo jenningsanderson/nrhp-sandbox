@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002957.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002957.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002957
-  review: pipeline/manual-review/86002957-REVIEW.md
 quality:
   verdict: held-unjudged-legacy
   package_verdict: UNJUDGED
@@ -51,4 +50,32 @@ Status **held** — held: Footprint clearly wrong vs nomination/photos (41m2 vs 
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/86002957-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002957 Eagle's Store — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially (2s pauses) into `conflation/batch2/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86002957.py`, footprint-rooted via `_batch2_builder.py`. No generic generator, no photo textures. Palette inferred from B&W photos + text materials (labeled in metadata).
+
+View compared: three log sections + gas canopy vs W/NW/S photos.
+
+### Iteration 1 -> 2
+Render1 canopy detached/oversized; moved canopy closer and shrank, wings/dormers/balconies retained.
+Renders: render1, render2 (painter-sort artifacts on some roof/opening planes are render-only; glTF is double-sided).
+
+### Evidence
+- Text: three log/shingle sections 1927/1928/1929-30, gable-end entries w/ plate glass+transoms, balconies under bracketed eaves, tripled dormers, steep central gable, 1961 gas canopy on log columns, 1965 mansard NW addition
+- Photos W/NW/S: rustic log store, steep roofs, dormers, canopy island in front, signs
+
+### Remaining gaps / flags
+- HELD footprint mismatch; overall dims estimated from photos/text (no dims in nomination)
+- Signage/bracket detail simplified; palette dark log/shingle from text+B&W
+- Footprint: MAJOR: footprint 41m2 4.8x8.5m vs three-section store ~30m across in photos; model at estimated true scale at centroid, needs rematch
+
+HELD: Footprint clearly wrong vs nomination/photos (41m2 vs three-section store); sculpted at estimated scale, held pending rematch.
+
+### Independent review (render3, 2026-12-27) — HELD
+Reviewer did not sculpt. Re-read cached nomination text, viewed nomination photos vs render2, fixed largest discrepancies, reran script arg 3 and viewed render3 (render3). Camera to SW; gas canopy moved from detached slab to directly in front of central section on 4 log columns (text/photos) with fascia; 1965 mansard addition shrunk; large tripled dormers widened/gabled; balcony doors narrowed. Footprint challenge stands: 41m2 vs three-section store ~30m across - HELD pending rematch.

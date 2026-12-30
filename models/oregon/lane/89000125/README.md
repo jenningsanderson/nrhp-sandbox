@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000125.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000125.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000125
-  review: pipeline/manual-review/89000125-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -53,3 +52,17 @@ Status **finished**. GERS `ea0ae1f7-8504-496f-8cd2-54112d689036`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000125 — McMorran and Washburne Department Store Building, Eugene**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Commercial 4st stucco brick south 7 bays sides 3 belt courses sash parapet storefront
+Model: eave 13.6m total 14.6m roof flat, rooted in Overture footprint/GERS ea0ae1f7-8504-496f-8cd2-54112d689036, features belt3,storefront,cornice.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/89000125.py; models/oregon/by-gers/ea0ae1f7-8504-496f-8cd2-54112d689036/model.gltf + metadata.json; renders render1, render2, render3

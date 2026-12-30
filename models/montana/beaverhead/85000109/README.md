@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000109.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000109.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000109
-  review: pipeline/manual-review/85000109-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
@@ -62,3 +61,20 @@ L-shaped Overture footprint (42.3x25.4m, SW notch) followed as-is; text calls bu
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85000109 Barrett Hospital, Dillon — manual review**
+
+Photo viewpoint compared: North front photo1 / south back photo5 / west photo3. Nomination Text+Photos PDFs read/viewed 2026-12-24 (cache conflation/batch2/cache/85000109-Text.pdf, 85000109-Photos.pdf).
+
+Iterations: Render1: builder gable-infill triangle covered east facade, dormers buried. Render2: custom E-W gable roof + SE wing slope, north arched entrance. Render3: dormers enlarged/moved out of slope (3N+3S per text).
+
+Note: shared render() is a painter's-algorithm preview; diagonal wall triangles can cover openings in the PNG that are correctly placed in the glTF (depth-buffered viewers render them fine).
+
+Remaining gaps: Overture height 6.66 rejected (basement+2+attic); L-footprint vs text 'rectangular'; brick colour inferred B&W; fire escape/solarium simplified.
+
+### Independent review (render3) — FIXED, pass with gaps
+Re-read Section 7, viewed all photo pages (north front, west gable/fire escape, south back/solarium) vs render2. Largest discrepancies: roof pitch far too shallow vs photo, dormers buried/tiny, entrance porch slab wrong, bowtie openings (shared builder). Fixed: ridge 13.2→14.8m, dormers enlarged and moved proud of slopes (3N+3S per text), entrance pilasters, chimney slimmed; openings now single quads via shared builder. Render3 viewed: north facade, dormers, white band, basement row read correctly. Remaining: L-footprint vs text "rectangular", heightM 6.66 rejected, brick colour inferred (B&W), solarium/fire escape simplified.

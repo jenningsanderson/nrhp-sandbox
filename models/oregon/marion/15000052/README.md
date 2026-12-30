@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000052.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000052.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000052
-  review: pipeline/manual-review/15000052-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -47,3 +46,39 @@ Status **finished**. GERS `9b1d9468-e7a1-439b-a069-f39070ff3cfc`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**15000052 — Adams, Louise, House (Silverton)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text PDF with embedded photos (Photos PDF not digitized/placeholder); Section 7 read and embedded photos viewed.
+
+Evidence: Sec7: 1.5st Craftsman side-gable jerkinhead bungalow lap siding, centered octagonal front porch, NW front, wide eaves, 2 brick chimneys; embedded photo pale house jerkinhead (Photos PDF placeholder)
+
+Model: bespoke `pipeline/manual/15000052.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 178 m2, GERS `9b1d9468-e7a1-439b-a069-f39070ff3cfc`).
+Eave 3.9 m, total 6.6 m, roof `gable`, floors/opening rows 2,
+front azimuth ~331deg. Features written in script: octporch, chimneys:2.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
+render2.
+
+Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
+represented by bands/blocks, not literal detail. Palette from nomination
+material/photo tone where photos are B/W.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/15000052.py`; packet `models/oregon/by-gers/9b1d9468-e7a1-439b-a069-f39070ff3cfc/model.gltf` +
+`metadata.json` (90387 bytes, sha256 e60b46d8141d…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/15000052-Text.pdf`), embedded Text-PDF photos viewed (Photos PDF placeholder/not digitized), render2 compared with photo/text.
+Largest discrepancy fix: mint wall color and flattened octagon porch were wrong vs embedded photos (white lap siding, octagonal porch with hip roof, jerkinhead); wall recolored white, octagon porch raised with posts/rail and jerkinhead eave clips added. Regenerated bespoke script (no procedural generator), render3 saved: render3.
