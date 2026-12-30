@@ -12,8 +12,8 @@ gers_id: 59d8f92a-f730-4867-8244-103ac14f91b7
 status: finished
 publishable: true
 held_reason: null
-lon: -105.3202371
-lat: 45.09505
+lon: -105.32022604
+lat: 45.09506722
 eave_height_m: 5.0
 total_height_m: 8.7
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96000118.py
 model_file: models/montana/powder_river/models-by-gers/59d8f92a-f730-4867-8244-103ac14f91b7.gltf
 index: models/montana/powder_river/index.yaml
+anchor:
+  lon: -105.32022604
+  lat: 45.09506722
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000025b1a4dc7d545ac036d5496c2d8c4640129c9f877f545ac0bf8a42812d8c4640b3aa6faa7f545ac051e740c5278c4640c5bf74ff7d545ac05df11eb1278c464025b1a4dc7d545ac036d5496c2d8c4640
+  bbox:
+  - -105.3202921
+  - 45.0949613
+  - -105.320182
+  - 45.0951387
+  index_anchor_offset_m: 2.09
 ---
 
 # 96000118 — Cross Ranch Headquarters

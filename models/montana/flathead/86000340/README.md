@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000340.py
 model_file: models/montana/flathead/models-by-gers/047b89eb-a3e0-4111-8624-8c9366c8964b.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.192876
+  lat: 48.82767988
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000001ab27048598c5cc05aec9ba0f2694840147f6f2e598c5cc08044b86eef6948402d12c946568c5cc0fcefd297ef6948403345ca60568c5cc06c578dcaf26948401ab27048598c5cc05aec9ba0f2694840
+  bbox:
+  - -114.1929494
+  - 48.8276194
+  - -114.1927659
+  - 48.8277219
+  index_anchor_offset_m: 1.69
 ---
 
 # 86000340 — Bowman Lake Patrol Cabin

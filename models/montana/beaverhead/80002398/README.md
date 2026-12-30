@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002398.py
 model_file: models/montana/beaverhead/models-by-gers/4d22e24a-78fe-41ca-b212-3bf4c3c761ea.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.64032085
+  lat: 45.2089603
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000014000000dc572fd0ff285cc086657d14bf9a46406fc0424104295cc0a8ca5246b79a4640411a040c01295cc00f5ab4a5b39a4640e465f272fd285cc024b2b4f8b99a46401463f437fc285cc0a2630795b89a464079115c9bfc285cc0b4ba8be6b79a46406a2edc5ef7285cc04cee66fcb19a46401d273becf4285cc014c9fc48b69a4640eb0324f5f9285cc05ef23ff9bb9a4640c4680c29f5285cc0487da367c49a4640f5995885f2285cc0872c770bc99a4640340411f3f6285cc04fed670cce9a46408050cd9bf9285cc040c23060c99a4640e0302cdaf7285cc082ffad64c79a46409e0d5421f9285cc0425e0f26c59a4640320c0ee5fa285cc0531fed24c79a4640d8440b75fd285cc0ea1e7ea3c29a464020b58993fb285cc02c2ee983c09a4640ae2182bbfd285cc0171230babc9a4640dc572fd0ff285cc086657d14bf9a4640
+  bbox:
+  - -112.6408847
+  - 45.2085567
+  - -112.6398023
+  - 45.2094131
+  index_anchor_offset_m: 5.77
 ---
 
 # 80002398 — Montana State Normal School

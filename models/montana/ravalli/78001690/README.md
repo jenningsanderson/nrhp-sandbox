@@ -12,8 +12,8 @@ gers_id: 98a9bfa9-f18f-4f58-89ad-d46c96b7bab7
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1603949
-lat: 46.2451571
+lon: -114.16041359285714
+lat: 46.24511901428571
 eave_height_m: 6.94
 total_height_m: 13.2
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/78001690.py
 model_file: models/montana/ravalli/models-by-gers/98a9bfa9-f18f-4f58-89ad-d46c96b7bab7.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.16041359285714
+  lat: 46.24511901428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000e0000002baf4b43438a5cc0bb140d08631f4740ef4ee383438a5cc0422e2757671f47402fea494f478a5cc042a4f0ea661f474088a87812478a5cc015ea44dd621f47400ce9f010468a5cc06e1ba1fa621f47406b67f393458a5cc04f07b29e5a1f4740cb2a114d458a5cc08ac33ea65a1f4740d734ef38458a5cc0e428e55a591f474008944db9428a5cc0857cd0b3591f47405bc0bae0428a5cc0adad8ed25b1f474037a2201d438a5cc070cbec985f1f47401a8fadc2418a5cc0c3f759c05f1f47405b9544f6418a5cc05002f62c631f47402baf4b43438a5cc0bb140d08631f4740
+  bbox:
+  - -114.1606024
+  - 46.2449144
+  - -114.1602637
+  - 46.2453412
+  index_anchor_offset_m: 4.45
 ---
 
 # 78001690 — Daly, Marcus, Memorial Hospital

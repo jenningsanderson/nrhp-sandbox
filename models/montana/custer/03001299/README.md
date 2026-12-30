@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03001299.py
 model_file: models/montana/custer/models-by-gers/8284c81f-307b-4778-929b-dc14030a3113.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.83247646
+  lat: 46.40335852
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000891e42a646755ac02a3520e7a233474070ed444948755ac04177eee2a23347409450fa4248755ac09d4429c69e334740ac81f79f46755ac01ac231cb9e334740891e42a646755ac02a3520e7a2334740
+  bbox:
+  - -105.832537
+  - 46.4032829
+  - -105.8324356
+  - 46.4034089
+  index_anchor_offset_m: 1.58
 ---
 
 # 03001299 — Shore, Thomas and Beulah, House

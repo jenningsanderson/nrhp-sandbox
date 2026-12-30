@@ -12,8 +12,8 @@ gers_id: 0a084818-706d-4292-bf3a-aeb6f3634b9e
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3184835
-lat: 48.1892125
+lon: -114.31846279999999
+lat: 48.1892064
 eave_height_m: 4.16
 total_height_m: 9.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000893.py
 model_file: models/montana/flathead/models-by-gers/0a084818-706d-4292-bf3a-aeb6f3634b9e.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31846279999999
+  lat: 48.1892064
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000d5ec815660945cc0f67ea31d3718484051f4c0c760945cc0f4160fef39184840917bbaba63945cc09bff571d3918484015747b4963945cc09d67ec4b36184840d5ec815660945cc0f67ea31d37184840
+  bbox:
+  - -114.318587
+  - 48.189157
+  - -114.31838
+  - 48.189268
+  index_anchor_offset_m: 1.68
 ---
 
 # 94000893 — Houtz House

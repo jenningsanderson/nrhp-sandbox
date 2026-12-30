@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07000816.py
 model_file: models/montana/lake/models-by-gers/40419e2e-1048-44d5-a399-656e099e8b48.gltf
 index: models/montana/lake/index.yaml
+anchor:
+  lon: -114.29584581428571
+  lat: 47.796688114285715
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000700000086d6790aef925cc03fa65ab0f9e54740a53d14bbec925cc045ab49a6f9e54740930035b5ec925cc02672c119fce547402b2680acf1925cc0af27ba2efce54740252191b6f1925cc09f86b9eef7e547406e94ab0eef925cc010ccd1e3f7e5474086d6790aef925cc03fa65ab0f9e54740
+  bbox:
+  - -114.296003
+  - 47.7966275
+  - -114.2956975
+  - 47.7967585
+  index_anchor_offset_m: 3.45
 ---
 
 # 07000816 — Big Arm School

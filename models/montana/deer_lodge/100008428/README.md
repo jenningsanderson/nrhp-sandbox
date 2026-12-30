@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100008428.py
 model_file: models/montana/deer_lodge/models-by-gers/ad4d1ef3-2020-4ea5-9a7d-ea8a54084170.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.9521458
+  lat: 46.130345160000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/missoula-singles-churn/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000d4efc2d6ec3c5cc06642dd51ad1047407b794b83ec3c5cc0414c1d3faf1047402aecfda1f43c5cc099b9c0e5b11047404dc2e0f5f43c5cc029f0a9f7af104740d4efc2d6ec3c5cc06642dd51ad104740
+  bbox:
+  - -112.9524512
+  - 46.1302893
+  - -112.9519356
+  - 46.130429
+  index_anchor_offset_m: 3.98
 ---
 
 # 100008428 — Driver’s Saloon and Café

@@ -12,8 +12,8 @@ gers_id: fb40bf3a-8638-4e0b-8042-7ff16b1a601e
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0373396
-lat: 45.6774863
+lon: -111.03750170909092
+lat: 45.67751089090909
 eave_height_m: 3.99
 total_height_m: 24.38
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001841.py
 model_file: models/montana/gallatin/models-by-gers/fb40bf3a-8638-4e0b-8042-7ff16b1a601e.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03750170909092
+  lat: 45.67751089090909
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000b0000008b2b781b65c25bc07a522635b4d64640ce99a37d62c25bc01517ec2bb4d64640ebe0606f62c25bc0ed5003bcbbd64640b5650ae764c25bc0538c3dc5bbd64640970744e364c25bc028bfa0e0bdd64640820ea9586bc25bc06fb31df8bdd646408e4699686bc25bc0c78d113fb5d646403b3a090069c25bc0f711ae36b5d64640413ff8f568c25bc00c282f8dbad6464067b1b90f65c25bc02a6fec7ebad646408b2b781b65c25bc07a522635b4d64640
+  bbox:
+  - -111.0378057
+  - 45.6773734
+  - -111.037258
+  - 45.6776724
+  index_anchor_offset_m: 12.9
 ---
 
 # 87001841 — St. James Episcopal Church and Rectory

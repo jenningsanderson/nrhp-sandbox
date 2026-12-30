@@ -12,8 +12,8 @@ gers_id: 2a1e6b68-9d92-4cdc-8854-bbeb5371dac6
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3355201
-lat: 48.1973467
+lon: -114.33550171111112
+lat: 48.197358433333335
 eave_height_m: 5.62
 total_height_m: 8.38
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/06000041.py
 model_file: models/montana/flathead/models-by-gers/2a1e6b68-9d92-4cdc-8854-bbeb5371dac6.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.33550171111112
+  lat: 48.197358433333335
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000447a9b487a955cc00c6256de44194840bbdbab457a955cc07ac8940f4119484051e9712978955cc0cdc6ef1241194840e6a8482a78955cc0556243dc4119484063f83e0b78955cc0556243dc41194840c317810c78955cc04f571c73431948407b7f283d78955cc04f571c7343194840103fff3d78955cc0cba0dae044194840447a9b487a955cc00c6256de44194840
+  bbox:
+  - -114.3355886
+  - 48.197298
+  - -114.3354519
+  - 48.1974145
+  index_anchor_offset_m: 1.88
 ---
 
 # 06000041 — Boles, Charles, House

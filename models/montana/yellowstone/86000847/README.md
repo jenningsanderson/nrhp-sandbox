@@ -12,8 +12,8 @@ gers_id: 2d4c9247-fd13-4670-ada7-f4b681409c76
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5076713
-lat: 45.7835133
+lon: -108.50755741428573
+lat: 45.783548214285716
 eave_height_m: 5.0
 total_height_m: 16.82
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000847.py
 model_file: models/montana/yellowstone/models-by-gers/2d4c9247-fd13-4670-ada7-f4b681409c76.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50755741428573
+  lat: 45.783548214285716
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000f20baf2479205bc039b46dbd4be446404bcadde778205bc0eb1626f84be446409e66dc2f7a205bc0cc0bb08f4ee44640af5b04c67a205bc0d7b331c04fe446402343d83a82205bc0edc6719648e44640beb1b15c80205bc0012a66ce44e44640f20baf2479205bc039b46dbd4be44640
+  bbox:
+  - -108.5079486
+  - 45.7833498
+  - -108.5073795
+  - 45.7836838
+  index_anchor_offset_m: 9.65
 ---
 
 # 86000847 — Masonic Temple

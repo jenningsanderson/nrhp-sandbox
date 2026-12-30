@@ -12,8 +12,8 @@ gers_id: 1e6fdf63-89fb-43a9-b4d9-8b34d2e4c5eb
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5115969
-lat: 45.7811845
+lon: -108.51153736
+lat: 45.78123257
 eave_height_m: 6.82
 total_height_m: 18.35
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005389.py
 model_file: models/montana/yellowstone/models-by-gers/1e6fdf63-89fb-43a9-b4d9-8b34d2e4c5eb.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.51153736
+  lat: 45.78123257
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000a0000000b0852cebc205bc09415c3d501e44640d54d1883bd205bc0645ddc4603e44640679f22e2c1205bc07231ab1cffe3464021dfef61c0205bc0d878550cfce34640aa8317d8be205bc04bcadde7f8e346408f7c1464ba205bc09c2c5a25fde34640d023eb15bb205bc05a379490fee34640d1121a77b9205bc030b2ae1b00e446404da1f31abb205bc05d86ff7403e446400b0852cebc205bc09415c3d501e44640
+  bbox:
+  - -108.5118337
+  - 45.7810335
+  - -108.5113199
+  - 45.7813555
+  index_anchor_offset_m: 7.04
 ---
 
 # 100005389 — Kate Fratt Memorial Parochial School

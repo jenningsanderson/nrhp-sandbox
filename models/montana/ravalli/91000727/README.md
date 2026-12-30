@@ -12,8 +12,8 @@ gers_id: ed038770-27fa-4239-835f-e3c5b949a046
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0949434
-lat: 46.5107499
+lon: -114.09495197777778
+lat: 46.51074393333333
 eave_height_m: 5.07
 total_height_m: 6.02
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000727.py
 model_file: models/montana/ravalli/models-by-gers/ed038770-27fa-4239-835f-e3c5b949a046.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09495197777778
+  lat: 46.51074393333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000090fe4ea11865cc04d0faf905e414740df3312a111865cc0939b97796141474049de944d14865cc0861bf0f9614147406753646314865cc0c8c8fe1e6141474019856e4015865cc0da33f04861414740078daa7015865cc0a62666625f414740f0ac383014865cc0c94400265f4147400d0bff3314865cc0761893fe5e414740090fe4ea11865cc04d0faf905e414740
+  bbox:
+  - -114.0950586
+  - 46.5106984
+  - -114.094826
+  - 46.5108025
+  index_anchor_offset_m: 0.93
 ---
 
 # 91000727 — Buck, Charles Amos, House

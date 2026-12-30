@@ -12,8 +12,8 @@ gers_id: 303ded1e-bba8-417c-8aa4-0f72e4b73fea
 status: finished
 publishable: true
 held_reason: null
-lon: -104.6214875
-lat: 47.6838455
+lon: -104.6214666
+lat: 47.683858
 eave_height_m: 5.0
 total_height_m: 5.45
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/04001434.py
 model_file: models/montana/richland/models-by-gers/303ded1e-bba8-417c-8aa4-0f72e4b73fea.gltf
 index: models/montana/richland/index.yaml
+anchor:
+  lon: -104.6214666
+  lat: 47.683858
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000095d233bdc4275ac0543882548ad7474052616c21c8275ac024b4e55c8ad7474023ddcf29c8275ac0f7cb272b86d74740664e97c5c4275ac056d4601a86d7474095d233bdc4275ac0543882548ad74740
+  bbox:
+  - -104.621592
+  - 47.68378
+  - -104.621383
+  - 47.68391
+  index_anchor_offset_m: 2.09
 ---
 
 # 04001434 — Burgess Garage

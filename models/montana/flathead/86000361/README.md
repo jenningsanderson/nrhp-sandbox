@@ -12,8 +12,8 @@ gers_id: 679a993b-4bf2-4c19-95c1-34c4e0b9a52b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1358375
-lat: 48.8221315
+lon: -114.13585456000001
+lat: 48.82213818
 eave_height_m: 5.0
 total_height_m: 4.52
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000361.py
 model_file: models/montana/flathead/models-by-gers/679a993b-4bf2-4c19-95c1-34c4e0b9a52b.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.13585456000001
+  lat: 48.82213818
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000006372b4f4b2885cc0a5b50eb33c694840ce9bd4e1b2885cc01e20f35c3a6948406af6402bb0885cc047cdb2823a694840ffcc203eb0885cc0cf62ced83c6948406372b4f4b2885cc0a5b50eb33c694840
+  bbox:
+  - -114.1359226
+  - 48.8220936
+  - -114.1357525
+  - 48.8221694
+  index_anchor_offset_m: 1.45
 ---
 
 # 86000361 — Quartz Lake Patrol Cabin

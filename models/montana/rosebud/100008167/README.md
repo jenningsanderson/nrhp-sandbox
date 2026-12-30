@@ -12,8 +12,8 @@ gers_id: 50de6561-f772-4f9c-b888-01c3eed0ca24
 status: finished
 publishable: true
 held_reason: null
-lon: -106.365636
-lat: 45.324818
+lon: -106.36564539999999
+lat: 45.324811
 eave_height_m: 5.0
 total_height_m: 13.2
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100008167.py
 model_file: models/montana/rosebud/models-by-gers/50de6561-f772-4f9c-b888-01c3eed0ca24.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.36564539999999
+  lat: 45.324811
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000016dab5967975ac0fca5457d92a94640c0b167cf65975ac0fca5457d92a94640c0b167cf65975ac0f58079c894a94640016dab5967975ac0f58079c894a94640016dab5967975ac0fca5457d92a94640
+  bbox:
+  - -106.365683
+  - 45.324783
+  - -106.365589
+  - 45.324853
+  index_anchor_offset_m: 1.07
 ---
 
 # 100008167 — Poker Jim Butte Fire Lookout

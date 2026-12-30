@@ -12,8 +12,8 @@ gers_id: 0236ca5d-649b-4900-a9f3-667070ee7a83
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1760388
-lat: 46.0906716
+lon: -114.17605466
+lat: 46.0906635
 eave_height_m: 3.23
 total_height_m: 9.6
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100008424.py
 model_file: models/montana/ravalli/models-by-gers/0236ca5d-649b-4900-a9f3-667070ee7a83.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.17605466
+  lat: 46.0906635
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000f4eed984458b5cc07c80eecb990b4740badffce1428b5cc046f762de990b4740ea7aa2eb428b5cc027ecec759c0b4740248a7f8e458b5cc0c8b5a1629c0b4740f4eed984458b5cc07c80eecb990b4740
+  bbox:
+  - -114.1761204
+  - 46.090631
+  - -114.1759572
+  - 46.0907123
+  index_anchor_offset_m: 1.52
 ---
 
 # 100008424 — Como School

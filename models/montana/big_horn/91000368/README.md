@@ -12,8 +12,8 @@ gers_id: bc1395f3-e5ff-4823-8685-15eb7281528f
 status: finished
 publishable: true
 held_reason: null
-lon: -107.6108606
-lat: 45.7345095
+lon: -107.6108837142857
+lat: 45.73453945714285
 eave_height_m: 4.73
 total_height_m: 8.45
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000368.py
 model_file: models/montana/big_horn/models-by-gers/bc1395f3-e5ff-4823-8685-15eb7281528f.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.6108837142857
+  lat: 45.73453945714285
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/big-horn-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000007000000ff4a9d3619e75ac0b6977ed305de4640b1f270a719e75ac0f758fad005de46404cb7369e19e75ac058c9c7ee02de46406bc2ac0617e75ac06401b8fe02de4640ee5bad1317e75ac091e9753007de4640e708cf3a19e75ac044f0092307de4640ff4a9d3619e75ac0b6977ed305de4640
+  bbox:
+  - -107.6109408
+  - 45.7344645
+  - -107.6107804
+  - 45.7345944
+  index_anchor_offset_m: 3.77
 ---
 
 # 91000368 — Burke, Thomas H., House

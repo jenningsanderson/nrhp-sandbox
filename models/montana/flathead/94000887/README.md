@@ -12,8 +12,8 @@ gers_id: 223e1a86-718f-4444-b60e-adbf084c0cd5
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3103524
-lat: 48.206333
+lon: -114.31035242857142
+lat: 48.206348428571424
 eave_height_m: 5.45
 total_height_m: 8.16
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000887.py
 model_file: models/montana/flathead/models-by-gers/223e1a86-718f-4444-b60e-adbf084c0cd5.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31035242857142
+  lat: 48.206348428571424
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000048a30227db935cc0a164726a671a4840079acfb9db935cc0a585cb2a6c1a484023658ba4dd935cc0103cbebd6b1a48409baf928fdd935cc0299831056b1a4840643a747ade935cc046b1dcd26a1a48402ff99ffcdd935cc02b3410cb661a484048a30227db935cc0a164726a671a4840
+  bbox:
+  - -114.310454
+  - 48.206262
+  - -114.310251
+  - 48.206426
+  index_anchor_offset_m: 1.71
 ---
 
 # 94000887 — Gibson--Lebert House

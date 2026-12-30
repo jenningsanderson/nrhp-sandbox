@@ -12,8 +12,8 @@ gers_id: a16aa998-9cc8-4207-890e-ee262051b5d8
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3148076
-lat: 48.1876652
+lon: -114.31478526000001
+lat: 48.18767738
 eave_height_m: 6.34
 total_height_m: 11.65
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003673.py
 model_file: models/montana/flathead/models-by-gers/a16aa998-9cc8-4207-890e-ee262051b5d8.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31478526000001
+  lat: 48.18767738
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000114cdaf923945cc0850daa6807184840aa5db81828945cc050e67a36061848400ff8b2a327945cc0638bee6a031848404146408523945cc098b21d9d04184840114cdaf923945cc0850daa6807184840
+  bbox:
+  - -114.3149473
+  - 48.1876043
+  - -114.314668
+  - 48.1877261
+  index_anchor_offset_m: 2.14
 ---
 
 # 86003673 — Ringleberg, Cornelius, House

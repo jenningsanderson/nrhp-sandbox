@@ -12,8 +12,8 @@ gers_id: a8e8ac50-4306-48b2-89f7-f5ea39acc5e4
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9098974
-lat: 45.3920667
+lon: -108.9098831
+lat: 45.3920789
 eave_height_m: 6.66
 total_height_m: 10.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001784.py
 model_file: models/montana/carbon/models-by-gers/a8e8ac50-4306-48b2-89f7-f5ea39acc5e4.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.9098831
+  lat: 45.3920789
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/carbon-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000005000000a603fe953a3a5bc088ad8f3d31b24640ff2b86063d3a5bc02e7c332031b24640b73709ef3c3a5bc03cac263e2db2464095af157e3a3a5bc095dd825b2db24640a603fe953a3a5bc088ad8f3d31b24640
+  bbox:
+  - -108.9099747
+  - 45.3920057
+  - -108.9098201
+  - 45.3921277
+  index_anchor_offset_m: 1.75
 ---
 
 # 92001784 — Greenblatt, Samuel, House

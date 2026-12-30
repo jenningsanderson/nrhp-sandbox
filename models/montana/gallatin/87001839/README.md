@@ -12,8 +12,8 @@ gers_id: 42417ea9-0372-4b79-a4f7-eabc07287beb
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0391545
-lat: 45.6774846
+lon: -111.0391042
+lat: 45.67751012
 eave_height_m: 6.5
 total_height_m: 20.5
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001839.py
 model_file: models/montana/gallatin/models-by-gers/42417ea9-0372-4b79-a4f7-eabc07287beb.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0391042
+  lat: 45.67751012
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000d82d02637dc25bc047b071fdbbd64640aa317c9f85c25bc005eff5ffbbd646400951bea085c25bc07a9adda4b3d64640374d44647dc25bc0bc5b59a2b3d64640d82d02637dc25bc047b071fdbbd64640
+  bbox:
+  - -111.039406
+  - 45.677357
+  - -111.038903
+  - 45.6776123
+  index_anchor_offset_m: 4.82
 ---
 
 # 87001839 — Methodist Episcopal Church

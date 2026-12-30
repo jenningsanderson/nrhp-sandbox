@@ -12,8 +12,8 @@ gers_id: 88ad4d15-5888-4828-8c7b-b57d358d5189
 status: finished
 publishable: true
 held_reason: null
-lon: -114.2446265
-lat: 46.0653981
+lon: -114.24458381111111
+lat: 46.06541765555556
 eave_height_m: 5.0
 total_height_m: 7.1
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/15000216.py
 model_file: models/montana/ravalli/models-by-gers/88ad4d15-5888-4828-8c7b-b57d358d5189.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.24458381111111
+  lat: 46.06541765555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000a999ffa1aa8f5cc02e4cf097600847401a805715ab8f5cc0ff8b0c175e0847401cc3adcca58f5cc0003620425c08474094b1906fa58f5cc0f9b42f455e084740beda519ca38f5cc004858b2661084740a079ef5ea48f5cc0210ec81462084740403d6cd8a58f5cc058b730c15f084740c27174f0a78f5cc07c03dda85f084740a999ffa1aa8f5cc02e4cf09760084740
+  bbox:
+  - -114.2448171
+  - 46.0653155
+  - -114.244361
+  - 46.0654932
+  index_anchor_offset_m: 3.94
 ---
 
 # 15000216 — Hayward Lodge

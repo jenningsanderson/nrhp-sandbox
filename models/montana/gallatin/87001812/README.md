@@ -12,8 +12,8 @@ gers_id: 6e01cd68-e6c1-424d-b6d2-1ed4f06b3181
 status: finished
 publishable: true
 held_reason: null
-lon: -111.035354
-lat: 45.6713551
+lon: -111.03537506
+lat: 45.671348720000005
 eave_height_m: 7.3
 total_height_m: 8.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001812.py
 model_file: models/montana/gallatin/models-by-gers/6e01cd68-e6c1-424d-b6d2-1ed4f06b3181.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03537506
+  lat: 45.671348720000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/gallatin-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000005000000b37515f744c25bc0e6852aebedd546401a4a928c41c25bc04b9352d0edd546407f6ec38341c25bc0d3fa5b02f0d54640189a46ee44c25bc06ded331df0d54640b37515f744c25bc0e6852aebedd54640
+  bbox:
+  - -111.0354593
+  - 45.67132
+  - -111.0352487
+  - 45.6713902
+  index_anchor_offset_m: 1.78
 ---
 
 # 87001812 — Kolble House

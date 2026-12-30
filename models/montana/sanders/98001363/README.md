@@ -12,8 +12,8 @@ gers_id: 6a21d400-2a3a-4336-ad30-b8a2f4d6dbda
 status: finished
 publishable: true
 held_reason: null
-lon: -114.6720676
-lat: 47.6103595
+lon: -114.67205344999999
+lat: 47.610330966666666
 eave_height_m: 4.79
 total_height_m: 8.8
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98001363.py
 model_file: models/montana/sanders/models-by-gers/6a21d400-2a3a-4336-ad30-b8a2f4d6dbda.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -114.67205344999999
+  lat: 47.610330966666666
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000001200000023febc0402ab5cc05b41d3122bce474081423d7d04ab5cc0cc86eb072bce4740e64f656204ab5cc04310316f1fce47407477425406ab5cc07394cd661fce474032b6c65606ab5cc04352b06b20ce47408b54185b08ab5cc072d64c6320ce4740c6f99b5008ab5cc0ceeb3eb61bce47403f259d3704ab5cc06fe305c71bce4740930cef2804ab5cc06695e35f15ce4740b78ce5a702ab5cc00d92996615ce4740e7278bb102ab5cc052ea37b819ce474064a593b602ab5cc051ca5af91bce4740ea6ae168fdaa5cc06f3f2a0f1cce474025276e70fdaa5cc031d351691fce47400d553195feaa5cc0b45549641fce474036d4de96feaa5cc01977de2120ce47401dcbbbea01ab5cc037be9b1320ce474023febc0402ab5cc05b41d3122bce4740
+  bbox:
+  - -114.672385
+  - 47.6100273
+  - -114.6717169
+  - 47.6106895
+  index_anchor_offset_m: 3.33
 ---
 
 # 98001363 — Symes Hotel

@@ -12,8 +12,8 @@ gers_id: 72419ff4-adf9-4981-9068-dbae1a14b8df
 status: finished
 publishable: true
 held_reason: null
-lon: -114.4801653
-lat: 47.0039412
+lon: -114.48016154545454
+lat: 47.0039589
 eave_height_m: 5.14
 total_height_m: 6.38
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96001602.py
 model_file: models/montana/mineral/models-by-gers/72419ff4-adf9-4981-9068-dbae1a14b8df.gltf
 index: models/montana/mineral/index.yaml
+anchor:
+  lon: -114.48016154545454
+  lat: 47.0039589
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000b885f8d1ba9e5cc09382b8bc83804740b2ae1b00bb9e5cc04cd6f214838047400565bf93bb9e5cc09f30726083804740ab8ceb84bc9e5cc01226d6f37f8047400593d1b7bb9e5cc0659afa8a7f8047404d9e57e1bb9e5cc02a2625f37e804740531caca4ba9e5cc0f5b63e517e80474066e9f989b99e5cc0bd35b05582804740891b0126ba9e5cc0f94d61a5828047408ff2ddf7b99e5cc040fa264d83804740b885f8d1ba9e5cc09382b8bc83804740
+  bbox:
+  - -114.4802563
+  - 47.0038549
+  - -114.4800744
+  - 47.0040203
+  index_anchor_offset_m: 1.98
 ---
 
 # 96001602 — Chadwick House

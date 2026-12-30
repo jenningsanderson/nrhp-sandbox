@@ -12,8 +12,8 @@ gers_id: 0450c0e1-d7c0-448c-9ee0-7b9dd719fada
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0421925
-lat: 45.6797266
+lon: -111.04224265714286
+lat: 45.679632985714285
 eave_height_m: 5.74
 total_height_m: 8.88
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001064.py
 model_file: models/montana/gallatin/models-by-gers/0450c0e1-d7c0-448c-9ee0-7b9dd719fada.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04224265714286
+  lat: 45.679632985714285
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000700000086b58c2fb5c25bc00facf424fad6464099e7d209b2c25bc0d3ef671dfad64640818efbfbb1c25bc0aaeffca204d746405c678d8bb4c25bc051ecb2a904d74640c1a2c794b4c25bc084d0e6ddfdd6464003339534b5c25bc0fb4800edfdd6464086b58c2fb5c25bc00facf424fad64640
+  bbox:
+  - -111.0423099
+  - 45.6795079
+  - -111.0421133
+  - 45.6798298
+  index_anchor_offset_m: 11.06
 ---
 
 # 83001064 — Gallatin County Jail

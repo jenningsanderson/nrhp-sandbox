@@ -12,8 +12,8 @@ gers_id: af9a81af-c328-43b8-8c0f-498d423c316b
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0406815
-lat: 45.6777071
+lon: -111.0409408142857
+lat: 45.677772714285716
 eave_height_m: 7.4
 total_height_m: 11.2
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90001212.py
 model_file: models/montana/gallatin/models-by-gers/af9a81af-c328-43b8-8c0f-498d423c316b.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0409408142857
+  lat: 45.677772714285716
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000007000000135be619a0c25bc0308e80c0b9d646406006befd94c25bc0a7d887abb9d64640e98da4ee94c25bc052d1fd41c9d64640ec3b759ba6c25bc028806264c9d6464069b97da0a6c25bc0e36f7b82c4d646404f006a0fa0c25bc02a36e675c4d64640135be619a0c25bc0308e80c0b9d64640
+  bbox:
+  - -111.0414201
+  - 45.6775412
+  - -111.0403401
+  - 45.678021
+  index_anchor_offset_m: 21.43
 ---
 
 # 90001212 — Emerson School

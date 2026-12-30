@@ -12,8 +12,8 @@ gers_id: a6ab747c-1cfb-43b7-8bbc-4cb0a7c2557f
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9160149
-lat: 45.2942504
+lon: -108.91602863333333
+lat: 45.29423688888889
 eave_height_m: 3.16
 total_height_m: 5.45
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001243.py
 model_file: models/montana/carbon/models-by-gers/a6ab747c-1cfb-43b7-8bbc-4cb0a7c2557f.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91602863333333
+  lat: 45.29423688888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000026fdbd149e3a5bc039d62027a7a546408505f7039e3a5bc0deacc1fbaaa546400de02d90a03a5bc0fc219111aba546405bc2908ba03a5bc001971128aca546406cb41ce8a13a5bc02511d033aca54640830df4f5a13a5bc074e89903a9a5464048991e5ea13a5bc0f76a91fea8a546408455ab65a13a5bc0fe47a643a7a5464026fdbd149e3a5bc039d62027a7a54640
+  bbox:
+  - -108.9161353
+  - 45.2941636
+  - -108.9158945
+  - 45.2943177
+  index_anchor_offset_m: 1.84
 ---
 
 # 87001243 — Marcus, Dr. Carl, House

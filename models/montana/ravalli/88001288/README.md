@@ -12,8 +12,8 @@ gers_id: fd31f68c-7663-4960-b48e-d816c4f6dbd5
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1583009
-lat: 46.2530625
+lon: -114.15826784444445
+lat: 46.25309336666666
 eave_height_m: 6.99
 total_height_m: 10.73
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001288.py
 model_file: models/montana/ravalli/models-by-gers/fd31f68c-7663-4960-b48e-d816c4f6dbd5.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15826784444445
+  lat: 46.25309336666666
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000197442e8208a5cc013c42fab662047400b02d0cd238a5cc0deb06d5166204740cafb389a238a5cc0d384ed2763204740678aef7a1f8a5cc0c70446a863204740ae7e6c921f8a5cc014ca671e6520474067704a2f208a5cc04953f30b65204740ea094b3c208a5cc0e42b26db652047406c5b94d9208a5cc084f5dac765204740197442e8208a5cc013c42fab66204740
+  bbox:
+  - -114.1584353
+  - 46.253026
+  - -114.1581714
+  - 46.2531332
+  index_anchor_offset_m: 4.26
 ---
 
 # 88001288 — Bean, Daniel V., House

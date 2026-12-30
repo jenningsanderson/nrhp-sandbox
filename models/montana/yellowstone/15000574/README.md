@@ -12,8 +12,8 @@ gers_id: 90ab9762-7ef9-4277-8eb1-b12373ac1b61
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5218285
-lat: 45.7966069
+lon: -108.52184597894738
+lat: 45.79660326842105
 eave_height_m: 11.79
 total_height_m: 30.2
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/15000574.py
 model_file: models/montana/yellowstone/models-by-gers/90ab9762-7ef9-4277-8eb1-b12373ac1b61.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.52184597894738
+  lat: 45.79660326842105
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000130000005426eb2667215bc06eb42d14fae546404c0f54d76b215bc0624e2be0f9e54640fefedeb76b215bc000112c58f4e54640aeb607c666215bc0cab5b28ef4e54640c5f8d5c166215bc07dd6ebccf3e54640788c3c5a66215bc0fa53f4d1f3e546405b2e765666215bc0a76f3e1af3e546405bbee43565215bc060a9d326f3e546409d514e0f65215bc09b1da9bef3e5464061dd787764215bc05a5c2dc1f3e54640f69c4f7864215bc089981249f4e54640585b0c795f215bc07d8e345df4e546407cd5ca845f215bc06eb42d14fae5464061f1e54f65215bc027c0b0fcf9e54640b4ef405365215bc0f030ed9bfbe54640f5c4292966215bc09d329298fbe5464055127e4e66215bc09dd66d50fbe54640fb22a12d67215bc0389b3347fbe546405426eb2667215bc06eb42d14fae54640
+  bbox:
+  - -108.5222071
+  - 45.7964814
+  - -108.5214522
+  - 45.796741
+  index_anchor_offset_m: 1.41
 ---
 
 # 15000574 — McMullen Hall

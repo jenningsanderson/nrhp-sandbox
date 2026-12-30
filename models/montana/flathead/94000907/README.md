@@ -12,8 +12,8 @@ gers_id: 7f419e16-8d79-4a5b-8889-f6488575818f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3249073
-lat: 48.1941354
+lon: -114.32492264
+lat: 48.19413982
 eave_height_m: 2.82
 total_height_m: 8.43
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000907.py
 model_file: models/montana/flathead/models-by-gers/7f419e16-8d79-4a5b-8889-f6488575818f.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32492264
+  lat: 48.19413982
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000dfad878acc945cc0a264cd23da1848407ae81615cc945cc003bbf5f5d7184840f2ae1f07ca945cc0e45993b8d81848406fb65e78ca945cc0ae8218e8da184840dfad878acc945cc0a264cd23da184840
+  bbox:
+  - -114.3249842
+  - 48.1940906
+  - -114.3248308
+  - 48.1941805
+  index_anchor_offset_m: 1.24
 ---
 
 # 94000907 — Reid--Kent House

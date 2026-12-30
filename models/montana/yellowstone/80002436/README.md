@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002436.py
 model_file: models/montana/yellowstone/models-by-gers/a883e83d-249a-4357-93d2-39f04ceefc7f.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50404461999999
+  lat: 45.77749662
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000004fa26f1c42205bc0eb93371b86e34640490d124743205bc0f156a71485e346407fb0428042205bc04c32175d83e346408545a05541205bc0456fa76384e346404fa26f1c42205bc0eb93371b86e34640
+  bbox:
+  - -108.5041063
+  - 45.7774464
+  - -108.5039877
+  - 45.7775301
+  index_anchor_offset_m: 0.95
 ---
 
 # 80002436 — Fire House No. 2

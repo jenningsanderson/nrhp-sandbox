@@ -12,8 +12,8 @@ gers_id: 808eac3c-32a9-4705-8325-65494803105c
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2598589
-lat: 45.6397933
+lon: -109.2598551
+lat: 45.63981304285714
 eave_height_m: 5.72
 total_height_m: 8.98
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003676.py
 model_file: models/montana/stillwater/models-by-gers/808eac3c-32a9-4705-8325-65494803105c.gltf
 index: models/montana/stillwater/index.yaml
+anchor:
+  lon: -109.2598551
+  lat: 45.63981304285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000ada00ed0a2505bc08ca77922e3d146401f4b1fbaa0505bc0f12a6b9be2d146401389f83da0505bc0a20bea5be6d14640e3bca4d6a0505bc060788082e6d14640723271aba0505bc05a1135d1e7d146403054b428a2505bc03621ad31e8d14640ada00ed0a2505bc08ca77922e3d14640
+  bbox:
+  - -109.2599373
+  - 45.639728
+  - -109.2597804
+  - 45.6398985
+  index_anchor_offset_m: 2.2
 ---
 
 # 86003676 — Jacobs, Michael, House

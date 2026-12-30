@@ -12,8 +12,8 @@ gers_id: a3ceb93a-0ba2-4a50-bd7c-ed2cf519ea63
 status: finished
 publishable: true
 held_reason: null
-lon: -111.031297
-lat: 45.679672
+lon: -111.03130867777777
+lat: 45.67973696666667
 eave_height_m: 10.9
 total_height_m: 10.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001817.py
 model_file: models/montana/gallatin/models-by-gers/a3ceb93a-0ba2-4a50-bd7c-ed2cf519ea63.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03130867777777
+  lat: 45.67973696666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000009000000b719b84d02c25bc02c353113fbd64640e3a4d535ffc15bc014f36217fbd64640e9c0cd3dffc15bc0f7860cf505d7464077bd344500c25bc0cd075ff305d74640e2fd5d4400c25bc0ce97cdd204d74640a6b1625d01c25bc0a41820d104d7464011f28b5c01c25bc06f4d15e703d746405e166e5402c25bc045ce67e503d74640b719b84d02c25bc02c353113fbd64640
+  bbox:
+  - -111.0313922
+  - 45.6795372
+  - -111.0312018
+  - 45.6798693
+  index_anchor_offset_m: 7.24
 ---
 
 # 87001817 — Hamill Apartments

@@ -12,8 +12,8 @@ gers_id: 4c4decf8-2e29-4a0b-b4da-ffc5d8b1ee15
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3103758
-lat: 48.2055595
+lon: -114.31038094285714
+lat: 48.205562314285714
 eave_height_m: 6.81
 total_height_m: 8.73
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000915.py
 model_file: models/montana/flathead/models-by-gers/4c4decf8-2e29-4a0b-b4da-ffc5d8b1ee15.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31038094285714
+  lat: 48.205562314285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000047ae9b52de935cc0020b05114e1a484024ca8399db935cc06155bdfc4e1a4840fbbd03f2db935cc0c5e6e3da501a4840c548e5dcdc935cc0728c648f501a48402ab2310add935cc0c4cc3e8f511a4840882760e0de935cc0895869f7501a484047ae9b52de935cc0020b05114e1a4840
+  bbox:
+  - -114.3104783
+  - 48.2055074
+  - -114.3102783
+  - 48.205614
+  index_anchor_offset_m: 0.49
 ---
 
 # 94000915 — Smith House

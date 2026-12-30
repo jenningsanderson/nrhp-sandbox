@@ -12,8 +12,8 @@ gers_id: 5496d719-74a9-40e6-97f0-d9a209bc5174
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9703767
-lat: 46.1299059
+lon: -112.9703679
+lat: 46.1298872
 eave_height_m: 4.94
 total_height_m: 7.37
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98001298.py
 model_file: models/montana/deer_lodge/models-by-gers/5496d719-74a9-40e6-97f0-d9a209bc5174.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.9703679
+  lat: 46.1298872
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000522f53ee193e5cc0c14e56b19d104740e1d5cd20193e5cc07d8f9f32a310474022776c5f1b3e5cc0f4bf01d2a310474092d0f12c1c3e5cc0387fb8509e104740522f53ee193e5cc0c14e56b19d104740
+  bbox:
+  - -112.9704697
+  - 46.1298124
+  - -112.9702837
+  - 46.1299994
+  index_anchor_offset_m: 2.18
 ---
 
 # 98001298 — Eck, Theodore, House

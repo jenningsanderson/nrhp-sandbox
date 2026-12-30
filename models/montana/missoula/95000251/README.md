@@ -12,8 +12,8 @@ gers_id: 3e43d389-2377-46a3-be07-e3388fb2e916
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9922551
-lat: 46.858851
+lon: -113.99223872
+lat: 46.85886478
 eave_height_m: 6.47
 total_height_m: 9.88
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000251.py
 model_file: models/montana/missoula/models-by-gers/3e43d389-2377-46a3-be07-e3388fb2e916.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99223872
+  lat: 46.85886478
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ee7d05c47f7f5cc019315816f16d474064496f6e827f5cc097ae601bf16d474017670c73827f5cc0f2f16492ec6d4740a19ba2c87f7f5cc075745c8dec6d4740ee7d05c47f7f5cc019315816f16d4740
+  bbox:
+  - -113.992337
+  - 46.8587815
+  - -113.9921732
+  - 46.8589205
+  index_anchor_offset_m: 1.97
 ---
 
 # 95000251 — Christie, Thomas J., House

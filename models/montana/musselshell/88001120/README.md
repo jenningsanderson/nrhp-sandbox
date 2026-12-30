@@ -12,8 +12,8 @@ gers_id: 4fa346df-811b-4ed0-a1ef-d4f2281252cd
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5430678
-lat: 46.4465838
+lon: -108.54304457777778
+lat: 46.44659563333333
 eave_height_m: 5.29
 total_height_m: 11.3
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001120.py
 model_file: models/montana/musselshell/models-by-gers/4fa346df-811b-4ed0-a1ef-d4f2281252cd.gltf
 index: models/montana/musselshell/index.yaml
+anchor:
+  lon: -108.54304457777778
+  lat: 46.44659563333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000dfbeb3e2c0225bc06c02b1112d3947408aa07b20c3225bc06c02b1112d39474031862815c3225bc0759549682639474020ae4104c1225bc07b6c263a2639474091f359f9c0225bc0815770e4263947401b7edc23c0225bc0754d92f8263947401b7edc23c0225bc0d75c7f5c2c39474038d906eec0225bc0ef9e4d582c394740dfbeb3e2c0225bc06c02b1112d394740
+  bbox:
+  - -108.5431596
+  - 46.4464791
+  - -108.5429773
+  - 46.4466879
+  index_anchor_offset_m: 2.21
 ---
 
 # 88001120 — St. Benedict's Catholic School

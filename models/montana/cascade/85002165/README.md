@@ -12,8 +12,8 @@ gers_id: a9310083-b1dd-40ac-89ad-c0fd6cdfbf92
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2977018
-lat: 47.5049446
+lon: -111.29766034
+lat: 47.50498554
 eave_height_m: 6.5
 total_height_m: 15.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85002165.py
 model_file: models/montana/cascade/models-by-gers/a9310083-b1dd-40ac-89ad-c0fd6cdfbf92.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.29766034
+  lat: 47.50498554
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000c54f88250ad35bc033cbf9bda8c04740bcd3f8e010d35bc03e03eacda8c04740f18a96f210d35bc0ecbfce4d9bc04740fb0626370ad35bc04bc8073d9bc04740c54f88250ad35bc033cbf9bda8c04740
+  bbox:
+  - -111.2979094
+  - 47.5047375
+  - -111.2974943
+  - 47.5051515
+  index_anchor_offset_m: 5.5
 ---
 
 # 85002165 — Roberts Building

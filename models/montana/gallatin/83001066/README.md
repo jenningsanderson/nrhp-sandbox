@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001066.py
 model_file: models/montana/gallatin/models-by-gers/362855c2-af1a-4924-8817-c06fd9371d3f.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04029141999999
+  lat: 45.679995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000075f984c95c25bc003bffc0406d74640a38bf27192c25bc0c70270fd05d74640f772446392c25bc069ef422910d746405a46ea3d95c25bc0a4abcf3010d74640075f984c95c25bc003bffc0406d74640
+  bbox:
+  - -111.0403625
+  - 45.6798703
+  - -111.0401848
+  - 45.6801816
+  index_anchor_offset_m: 3.7
 ---
 
 # 83001066 — Ketterer, Emil, House

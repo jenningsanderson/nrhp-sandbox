@@ -12,8 +12,8 @@ gers_id: 7a1f27eb-fa42-4bd4-89e4-167d197076c7
 status: finished
 publishable: true
 held_reason: null
-lon: -106.4508127
-lat: 48.0055693
+lon: -106.45094950769231
+lat: 48.00560355384615
 eave_height_m: 6.4
 total_height_m: 9.95
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002066.py
 model_file: models/montana/valley/models-by-gers/7a1f27eb-fa42-4bd4-89e4-167d197076c7.gltf
 index: models/montana/valley/index.yaml
+anchor:
+  lon: -106.45094950769231
+  lat: 48.00560355384615
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d000000be9c7ef5dd9c5ac0c1882249b5004840c8a87c19d69c5ac00b05114eb00048402e49af17d49c5ac044f174f8b5004840f55cf0b3db9c5ac0128942cbba0048407e88b25cdb9c5ac06ace0bc1bb004840bffedab0dc9c5ac0d522a298bc0048406b73ad07dd9c5ac07cddd8a2bb004840591c29b6dd9c5ac03ba69311bc004840ed48f59ddf9c5ac097d52ab0b6004840ffb68201df9c5ac0fc862e4db600484040d42247df9c5ac0f168e388b5004840fa861d21de9c5ac04a86d2cdb4004840be9c7ef5dd9c5ac0c1882249b5004840
+  bbox:
+  - -106.4511485
+  - 48.0053804
+  - -106.4504451
+  - 48.0057555
+  index_anchor_offset_m: 10.87
 ---
 
 # 86002066 — Recreation Hall

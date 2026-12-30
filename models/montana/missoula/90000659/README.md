@@ -12,8 +12,8 @@ gers_id: e9ba32db-bcbf-4d95-bf8d-41378e95181e
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9947393
-lat: 46.8715264
+lon: -113.99478151999999
+lat: 46.87150038
 eave_height_m: 10.31
 total_height_m: 10.31
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000659.py
 model_file: models/montana/missoula/models-by-gers/e9ba32db-bcbf-4d95-bf8d-41378e95181e.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99478151999999
+  lat: 46.87150038
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000ad084845ad7f5cc054ae4be8896f47409748b3c3a97f5cc0143bbfcd876f4740695d5958a67f5cc002ab3473926f47407f1deed9a97f5cc0431ec18d946f4740ad084845ad7f5cc054ae4be8896f4740
+  bbox:
+  - -113.9949506
+  - 46.8713319
+  - -113.9945279
+  - 46.871721
+  index_anchor_offset_m: 4.31
 ---
 
 # 90000659 — Montgomery Ward

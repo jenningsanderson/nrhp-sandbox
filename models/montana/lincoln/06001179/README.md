@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/06001179.py
 model_file: models/montana/lincoln/models-by-gers/33ae7394-73a8-4ac0-9236-d039abc0b784.gltf
 index: models/montana/lincoln/index.yaml
+anchor:
+  lon: -115.8901545
+  lat: 48.46298718
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000063c790adf8f85cc046c1429c3d3b4840bf38a748f4f85cc0805df2e43f3b4840e1021ab6f7f85cc09e93837e4b3b48408591031bfcf85cc063f7d335493b484063c790adf8f85cc046c1429c3d3b4840
+  bbox:
+  - -115.8903873
+  - 48.4628177
+  - -115.8899099
+  - 48.4632414
+  index_anchor_offset_m: 4.71
 ---
 
 # 06001179 — Troy Jail

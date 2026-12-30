@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00001567.py
 model_file: models/montana/golden_valley/models-by-gers/95f828d2-5249-4367-a090-a53e082d9952.gltf
 index: models/montana/golden_valley/index.yaml
+anchor:
+  lon: -108.93842003846154
+  lat: 46.294787638461536
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d000000fee263c10e3c5bc001b4f7f3b72547404285d9ba0a3c5bc0f5a91908b8254740305f03c70a3c5bc088855ad3bc25474093a23ac20e3c5bc0bd0ee6c0bc254740703f85c80e3c5bc00311983dbf2547404b1e4fcb0f3c5bc086938f38bf254740f81ff4c70f3c5bc0e6fd24e3bd254740390f82e90f3c5bc0513e4ee2bd2547401cb1bbe50f3c5bc01788f94dbc254740f1b270a3123c5bc05e4e6441bc254740b5f6e39b123c5bc06c92c437b925474052e1bec40e3c5bc03609394ab9254740fee263c10e3c5bc001b4f7f3b7254740
+  bbox:
+  - -108.9386376
+  - 46.2946763
+  - -108.9381549
+  - 46.2948987
+  index_anchor_offset_m: 3.33
 ---
 
 # 00001567 — Slayton Mercantile Co.

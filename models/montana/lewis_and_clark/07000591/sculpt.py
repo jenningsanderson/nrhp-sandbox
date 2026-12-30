@@ -11,7 +11,7 @@ and candidate.gltf in this directory. It does NOT touch
 models-by-gers/ or index.yaml. No generic generator, no photo textures.
 Plan coords x=east, y=north (m); glTF [x, height, -y]. Local frame:
 u at -28 deg from east, v = u rotated +90 deg. Sculpt origin =
-footprint ring vertex-mean = anchor (-112.0327232, 46.5876813) (models/model-anchors.json),
+footprint ring vertex-mean = anchor (-112.0327232, 46.5876813) (county index.yaml anchor),
 never the NRHP locator point.
 """
 import json, math, struct, sys
@@ -24,13 +24,13 @@ ANCHOR = (-112.0327232, 46.5876813)
 HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
-from sculpt_lib import UVSculptor, footprint_cached_or_anchor, uv_transform, ModelSpec, write_model, run_uv_stages
+from sculpt_lib import UVSculptor, footprint_from_wkb, uv_transform, ModelSpec, write_model, run_uv_stages
 import manual_lib as ml
 import build_nrhp_models as bm
 import render_gltf_png
 
 def footprint_pts():
-    return footprint_cached_or_anchor(ROOT, GERS)
+    return footprint_from_wkb("01030000000100000017000000f340bf4a19025cc029c8748d3b4b4740224f92ae19025cc058a835cd3b4b474052fea4901a025cc01ede7360394b47408e4aa07719025cc084054191384b4740f9a1d28819025cc048ed8f41384b4740ff33942419025cc0016fdcbd374b4740ac1e300f19025cc02b926577374b4740354af2b718025cc0de6ae745374b4740472bad7518025cc0c0232a54374b47407d410b0918025cc03d450e11374b474071f211e717025cc0d260095a374b474071c79bfc16025cc0fcf95ba7364b47407d19315816025cc0ba049612384b47406c38769a16025cc0bf65a950384b474000b3316516025cc0b3e501d1384b47402444f98216025cc04ed8d9eb384b4740952ded2f16025cc02a7288b8394b4740fa4e82ed16025cc006b0123d3a4b474036f405e316025cc000d9356b3a4b47407d13f9e417025cc03b7b1d273b4b474059de550f18025cc05361c7da3a4b47405e6adf3719025cc0caed4dc23b4b4740f340bf4a19025cc029c8748d3b4b4740", -112.03272324782608, 46.58768132608695)  # embedded footprint+anchor (county index)
 
 PTS = footprint_pts()
 T, _th = uv_transform(ANG); _U = (math.cos(_th), math.sin(_th)); _V = (-math.sin(_th), math.cos(_th))

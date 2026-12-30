@@ -12,8 +12,8 @@ gers_id: 74fc85d4-e358-458e-8d98-0d9644327180
 status: finished
 publishable: true
 held_reason: null
-lon: -104.886062
-lat: 48.1280345
+lon: -104.88604178
+lat: 48.12804056
 eave_height_m: 21.1
 total_height_m: 6.95
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100009561.py
 model_file: models/montana/richland/models-by-gers/74fc85d4-e358-458e-8d98-0d9644327180.gltf
 index: models/montana/richland/index.yaml
+anchor:
+  lon: -104.88604178
+  lat: 48.12804056
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000039c25895b3385ac0a9a3e36a64104840a85725ecb6385ac08b2e145564104840025b6fe5b6385ac0fd1d40756210484092c5a28eb3385ac086d3388a6210484039c25895b3385ac0a9a3e36a64104840
+  bbox:
+  - -104.8861647
+  - 48.1280047
+  - -104.8859593
+  - 48.1280645
+  index_anchor_offset_m: 1.64
 ---
 
 # 100009561 — Ruffatto School

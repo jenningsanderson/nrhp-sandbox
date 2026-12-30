@@ -12,8 +12,8 @@ gers_id: 24106a59-efa8-4091-8935-49df67520916
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8468136
-lat: 46.4099922
+lon: -105.84685188571429
+lat: 46.41002701428572
 eave_height_m: 7.33
 total_height_m: 12.67
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002747.py
 model_file: models/montana/custer/models-by-gers/24106a59-efa8-4091-8935-49df67520916.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.84685188571429
+  lat: 46.41002701428572
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000008676a96c33765ac0ae9ae7887c344740f185240e34765ac0674a46297c34474099b624ac32765ac0b7836cb4773447407c61325530765ac00f536c16793447400a44f41032765ac0bf89d7ab7e344740f12900c633765ac0ae0a79a97d3447408676a96c33765ac0ae9ae7887c344740
+  bbox:
+  - -105.8469272
+  - 46.4099031
+  - -105.8467
+  - 46.4101157
+  index_anchor_offset_m: 4.84
 ---
 
 # 86002747 — Harmon, William, House

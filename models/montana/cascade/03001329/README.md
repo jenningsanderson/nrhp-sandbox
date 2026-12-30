@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03001329.py
 model_file: models/montana/cascade/models-by-gers/f3b1ecb1-4997-484c-baec-d8a6fc87ba61.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.29683724545454
+  lat: 47.507187200000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000001ee8fc6f00d35bc0db25602aecc047401ee8fc6f00d35bc053be56f8e9c04740a1140896fed25bc08242f3efe9c04740a1140896fed25bc0ff2f8d15ebc04740ba707bddfdd25bc0ff2f8d15ebc04740a22eade1fdd25bc0c0dcddb9e6c0474080c05ebcfad25bc0ef607ab1e6c04740c786c9affad25bc0021d9c3ef1c047408cbf48c304d35bc07390c657f1c04740757d7ac704d35bc0aba1c332ecc047401ee8fc6f00d35bc0db25602aecc04740
+  bbox:
+  - -111.2971667
+  - 47.5070402
+  - -111.2965507
+  - 47.5073652
+  index_anchor_offset_m: 8.3
 ---
 
 # 03001329 — First United Methodist Church Parsonage

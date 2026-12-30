@@ -12,8 +12,8 @@ gers_id: ed8c5e30-0f4e-4892-be61-8751d17c960e
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5325625
-lat: 45.797132
+lon: -108.53257479999999
+lat: 45.797144
 eave_height_m: 4.91
 total_height_m: 7.55
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/15000160.py
 model_file: models/montana/yellowstone/models-by-gers/ed8c5e30-0f4e-4892-be61-8751d17c960e.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.53257479999999
+  lat: 45.797144
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000002444f98216225bc0015130630ae646402444f98216225bc056478e7406e646409605137f14225bc056478e7406e646409605137f14225bc0015130630ae646402444f98216225bc0015130630ae64640
+  bbox:
+  - -108.532624
+  - 45.797072
+  - -108.532501
+  - 45.797192
+  index_anchor_offset_m: 1.63
 ---
 
 # 15000160 — Graf, Arnold, House

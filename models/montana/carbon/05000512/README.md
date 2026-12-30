@@ -12,8 +12,8 @@ gers_id: 508c210f-8a96-4685-ae11-2bf0b60abbed
 status: finished
 publishable: true
 held_reason: null
-lon: -108.906067
-lat: 45.3542125
+lon: -108.90605218181818
+lat: 45.354158454545455
 eave_height_m: 6.5
 total_height_m: 16.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/05000512.py
 model_file: models/montana/carbon/models-by-gers/508c210f-8a96-4685-ae11-2bf0b60abbed.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90605218181818
+  lat: 45.354158454545455
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b0000001f679ab0fd395bc08a1c226e4ead4640925cfe43fa395bc0c51a2e724fad46404a7cee04fb395bc04c1aa37554ad4640f1643733fa395bc0fe7c5bb054ad4640f14a92e7fa395bc061a6ed5f59ad4640deab5626fc395bc09dd843fb58ad46400e164ed2fc395bc01e1b81785dad464024d6e253003a5bc012a1116c5cad4640548ec9e2fe395bc00b5f5feb52ad46401f4df564fe395bc01dca501553ad46401f679ab0fd395bc08a1c226e4ead4640
+  bbox:
+  - -108.90627
+  - 45.353956
+  - -108.905896
+  - 45.354415
+  index_anchor_offset_m: 6.09
 ---
 
 # 05000512 — Gebo Barn

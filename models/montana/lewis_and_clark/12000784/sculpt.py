@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(REPO/"pipeline")); sys.path.insert(0, str(REPO/"pipeline/manual"))
-from sculpt_lib import Frame, install_panelization, footprint_anchor, ModelSpec, write_model, run_frame_stages
+from sculpt_lib import Frame, install_panelization, ModelSpec, write_model, run_frame_stages
 import build_nrhp_models as bm
 from manual_lib import Builder, plain_texture, P
 from render_gltf_png import render
@@ -20,10 +20,17 @@ REF, GERS, NAME = "12000784", "f694e3dd-9961-4e0a-b44a-28711f529ed7", "Western L
 WALL, ROOF, ACCENT, TEXTURE = [0.72, 0.48, 0.32, 1], [0.64, 0.53, 0.5, 1], [0.25, 0.62, 0.62, 1], "brick"
 EAVE, TOTAL = 4.3, 7.2
 NOTE = "One-story eave 4.3m (Overture ML 4.49m); two-story 7.2m by photo ratio (inferred). Index total 7.35m."
-ANCHOR = (-112.04095275555557, 46.59371322222222)  # verified sculpt origin, models/model-anchors.json
+ANCHOR = (-112.04095275555557, 46.59371322222222)  # verified sculpt origin, county index.yaml anchor
 
 def footprint_pts():
-    return footprint_anchor(REPO, GERS, ANCHOR)
+    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
+    # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
+    # explicit bespoke geometry below is unchanged by this substitution.
+    return [
+    [8.09, 8.62], [-11.08, 8.399], [-10.98, -0.036], [-5.84, 0.02],
+    [-5.679, -13.864], [4.693, -13.743], [4.525, 0.97], [8.182, 1.015],
+    ]
 
 
 SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, NOTE, photo_credit='NRHP nomination (see README.md)')
@@ -31,7 +38,7 @@ def write_candidate(B, slug, stage=3):
     return write_model(SPEC, B.g, HERE, slug, stage=stage,
                        texture_from_stage=5, wall_color_from_stage=5,
                        extras={"nrhpRef": REF, "gersId": GERS, "anchorLonLat": list(ANCHOR),
-        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/model-anchors.json",
+        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), county index.yaml anchor",
         "heightNote": NOTE,
         "inference": "Bespoke manual sculpt from nomination evidence (README.md); "
                      "no photo textures; unseen elevations inferred and labelled.", **({"stage": 5} if stage >= 5 else {})})

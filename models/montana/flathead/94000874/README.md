@@ -12,8 +12,8 @@ gers_id: 31ee7744-5f16-4fdc-879e-a2fe81a14967
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3173931
-lat: 48.1973481
+lon: -114.3173971
+lat: 48.19732502
 eave_height_m: 3.98
 total_height_m: 6.61
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000874.py
 model_file: models/montana/flathead/models-by-gers/31ee7744-5f16-4fdc-879e-a2fe81a14967.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.3173971
+  lat: 48.19732502
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000635327e50945cc0d419ceeb3e194840de488f954e945cc021cb82893f194840b36785d84f945cc0ac53e57b46194840dc5328c151945cc05fa230de451948400635327e50945cc0d419ceeb3e194840
+  bbox:
+  - -114.3174899
+  - 48.1972327
+  - -114.3172964
+  - 48.1974635
+  index_anchor_offset_m: 2.57
 ---
 
 # 94000874 — Boyd's Shop

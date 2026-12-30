@@ -12,8 +12,8 @@ gers_id: 6d95e207-707a-4b59-8b3d-2f874a02b0ed
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5110203
-lat: 45.7739234
+lon: -108.51100266
+lat: 45.77394406
 eave_height_m: 5.59
 total_height_m: 11.2
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79003779.py
 model_file: models/montana/yellowstone/models-by-gers/6d95e207-707a-4b59-8b3d-2f874a02b0ed.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.51100266
+  lat: 45.77394406
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000b69e211cb3205bc08b5d914e13e346403da13259b7205bc0d41bff4f0fe34640146dd800b6205bc0653e7b890ce3464058ca32c4b1205bc01b800d8810e34640b69e211cb3205bc08b5d914e13e34640
+  bbox:
+  - -108.5111907
+  - 45.7738201
+  - -108.51085
+  - 45.7740267
+  index_anchor_offset_m: 2.66
 ---
 
 # 79003779 — Yegen, Christian, House

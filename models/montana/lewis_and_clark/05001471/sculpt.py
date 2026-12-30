@@ -11,7 +11,7 @@ and candidate.gltf in this directory. It does NOT touch
 models-by-gers/ or index.yaml. No generic generator, no photo textures.
 Plan coords x=east, y=north (m); glTF [x, height, -y]. Local frame:
 u at -7.8 deg from east, v = u rotated +90 deg. Sculpt origin =
-footprint ring vertex-mean = anchor (-112.0445913, 46.5872857) (models/model-anchors.json),
+footprint ring vertex-mean = anchor (-112.0445913, 46.5872857) (county index.yaml anchor),
 never the NRHP locator point.
 """
 import json, math, struct, sys
@@ -24,13 +24,13 @@ ANCHOR = (-112.0445913, 46.5872857)
 HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
-from sculpt_lib import UVSculptor, footprint_cached_or_anchor, uv_transform, ModelSpec, write_model, run_uv_stages
+from sculpt_lib import UVSculptor, footprint_from_wkb, uv_transform, ModelSpec, write_model, run_uv_stages
 import manual_lib as ml
 import build_nrhp_models as bm
 import render_gltf_png
 
 def footprint_pts():
-    return footprint_cached_or_anchor(ROOT, GERS)
+    return footprint_from_wkb("01030000000100000007000000de37633dda025cc01e3757282d4b47402accd655dc025cc0e304018d2d4b4740d124b1a4dc025cc0f64d50792a4b47403810374cd9025cc0c1de69d7294b4740deb0c80ad9025cc0909614692c4b474061d1634ada025cc06c787aa52c4b4740de37633dda025cc01e3757282d4b4740", -112.04459131428573, 46.58728567142857)  # embedded footprint+anchor (county index)
 
 PTS = footprint_pts()
 T, _th = uv_transform(ANG); _U = (math.cos(_th), math.sin(_th)); _V = (-math.sin(_th), math.cos(_th))

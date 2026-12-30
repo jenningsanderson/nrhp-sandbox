@@ -12,8 +12,8 @@ gers_id: c24b2b82-3ff7-4ef6-85e6-734dcb2ffd5f
 status: finished
 publishable: true
 held_reason: null
-lon: -115.3462804
-lat: 47.594067
+lon: -115.34628286
+lat: 47.59408398
 eave_height_m: 5.0
 total_height_m: 9.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002767.py
 model_file: models/montana/sanders/models-by-gers/c24b2b82-3ff7-4ef6-85e6-734dcb2ffd5f.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.34628286
+  lat: 47.59408398
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-tierc-batchc/phase1.json
+  footprint_wkb_hex: 0103000000010000000500000032f66fa829d65cc005ee8a2a0dcc4740d879c0e12ad65cc0b4d3c55c08cc474044a9184229d65cc0fcb3d59b07cc47406985330928d65cc0e28d716a0ccc474032f66fa829d65cc005ee8a2a0dcc4740
+  bbox:
+  - -115.3463673
+  - 47.5939822
+  - -115.3461936
+  - 47.5941518
+  index_anchor_offset_m: 1.89
 ---
 
 # 86002767 — Gem Saloon

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003694.py
 model_file: models/montana/flathead/models-by-gers/f555ad2a-136e-42c1-b0c4-f555b8c33b7d.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.76698489999998
+  lat: 48.785589
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000003cb4d9a216715cc0a5f622da8e6448405f5caad216715cc06a6ee0698d644840e38519bf15715cc0f9cca32c8d6448408a3db48f15715cc09f950f9c8e6448403cb4d9a216715cc0a5f622da8e644840
+  bbox:
+  - -113.767018
+  - 48.7855583
+  - -113.766941
+  - 48.7856095
+  index_anchor_offset_m: 0.7
 ---
 
 # 86003694 — Swiftcurrent Fire Lookout

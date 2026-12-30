@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="100005163"; NAME="Quinn's Garage"; GERS="b40365db-31a6-4744-ae17-12da8232b6df"
-ANCHOR_LON=-112.39237454; ANCHOR_LAT=47.49263952  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.39237454; ANCHOR_LAT=47.49263952  # sculpt origin (county index.yaml anchor, footprint ring vertex-mean)
 PHI_DEG=-32.9  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.68, 0.67, 0.64, 1]; ROOF=[0.32, 0.32, 0.32, 1]; ACCENT=[0.14, 0.16, 0.18, 1]; TEXTURE="ashlar"
 EAVE=5.32; TOTAL=5.32

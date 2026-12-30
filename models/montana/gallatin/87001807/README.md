@@ -12,8 +12,8 @@ gers_id: ada5385d-e77a-4a37-96b2-d511409b3fb9
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0346685
-lat: 45.6835592
+lon: -111.03466213846153
+lat: 45.68355884615384
 eave_height_m: 4.62
 total_height_m: 9.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001807.py
 model_file: models/montana/gallatin/models-by-gers/ada5385d-e77a-4a37-96b2-d511409b3fb9.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03466213846153
+  lat: 45.68355884615384
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000d0000007f654a9036c25bc0b9c667b27fd74640a9e4f79136c25bc0c9b557d581d7464030606e9c39c25bc0e1f725d181d7464006e1c09a39c25bc0cb0347b87fd746400c9ef8203ac25bc0364470b77fd74640ad7eb61f3ac25bc0609b43087ed7464006b3ae7639c25bc0f55a1a097ed74640dd33017539c25bc04a4b40a77bd74640c614ac7136c25bc0c7c848ac7bd746402634ee7236c25bc0073cd5c67dd74640f0db10e335c25bc09cfbabc77dd7464050fb52e435c25bc04e863eb37fd746407f654a9036c25bc0b9c667b27fd74640
+  bbox:
+  - -111.0347979
+  - 45.6834611
+  - -111.034539
+  - 45.6836497
+  index_anchor_offset_m: 0.5
 ---
 
 # 87001807 — Beall Park Community Center

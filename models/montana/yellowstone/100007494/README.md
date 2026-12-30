@@ -12,8 +12,8 @@ gers_id: b2a9c7d4-6a1c-4db4-a5f7-5a668b92ca16
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5063342
-lat: 45.7833042
+lon: -108.5064884625
+lat: 45.783256625
 eave_height_m: 5.0
 total_height_m: 12.8
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100007494.py
 model_file: models/montana/yellowstone/models-by-gers/b2a9c7d4-6a1c-4db4-a5f7-5a668b92ca16.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.5064884625
+  lat: 45.783256625
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000008000000e1fc3cfc6b205bc0f6cfd38041e44640938d075b6c205bc097adf54542e446400f92aa926d205bc0443f092241e446409ff6a5c86b205bc08d599b6b3de446408e322c906a205bc04b08b18e3ee4464061c66f6564205bc09c64f55844e4464055713ed065205bc01dad6a4947e44640e1fc3cfc6b205bc0f6cfd38041e44640
+  bbox:
+  - -108.5066878
+  - 45.7831244
+  - -108.5061277
+  - 45.7834255
+  index_anchor_offset_m: 13.08
 ---
 
 # 100007494 — Montana National Bank

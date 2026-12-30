@@ -12,8 +12,8 @@ gers_id: e4d27f99-e4a0-467f-9714-6084cf4f6e37
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0397466
-lat: 45.6774779
+lon: -111.03978016
+lat: 45.67746522
 eave_height_m: 7.56
 total_height_m: 12.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001803.py
 model_file: models/montana/gallatin/models-by-gers/e4d27f99-e4a0-467f-9714-6084cf4f6e37.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03978016
+  lat: 45.67746522
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000050000002349b5f48dc25bc09d6a8885b5d64640c00bb66c88c25bc0a39d899fb5d64640f0a65b7688c25bc01219b1aab9d646408884effd8dc25bc0a1a58691b9d646402349b5f48dc25bc09d6a8885b5d64640
+  bbox:
+  - -111.0399165
+  - 45.6774146
+  - -111.0395767
+  - 45.6775411
+  index_anchor_offset_m: 2.96
 ---
 
 # 87001803 — First Baptist Church

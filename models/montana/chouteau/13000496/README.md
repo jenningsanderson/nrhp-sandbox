@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/13000496.py
 model_file: models/montana/chouteau/models-by-gers/1e542544-2b88-45fc-8602-750c2aaa592e.gltf
 index: models/montana/chouteau/index.yaml
+anchor:
+  lon: -110.20214605555556
+  lat: 47.516575055555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000020c95125ef8c5bc0784bcd7921c247407e079a2af38c5bc05a04108821c2474042621635f38c5bc0032d13341cc24740e523ce2fef8c5bc02174d0251cc24740fd659c2bef8c5bc04a777c201ec247403e9de1bcee8c5bc020f8ce1e1ec24740805e5dbaee8c5bc09d418d8c1fc247403e271829ef8c5bc03101648d1fc2474020c95125ef8c5bc0784bcd7921c24740
+  bbox:
+  - -110.2023442
+  - 47.516484
+  - -110.2020708
+  - 47.5166483
+  index_anchor_offset_m: 4.69
 ---
 
 # 13000496 — Square Butte School

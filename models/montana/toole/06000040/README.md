@@ -12,8 +12,8 @@ gers_id: 58c0271b-3772-47ec-b390-1a041a3ebff8
 status: finished
 publishable: true
 held_reason: null
-lon: -111.8549144
-lat: 48.5045995
+lon: -111.85490460000001
+lat: 48.504585199999994
 eave_height_m: 3.34
 total_height_m: 7.7
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/06000040.py
 model_file: models/montana/toole/models-by-gers/58c0271b-3772-47ec-b390-1a041a3ebff8.gltf
 index: models/montana/toole/index.yaml
+anchor:
+  lon: -111.85490460000001
+  lat: 48.504585199999994
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000af5fb01bb6f65bc01971016894404840d369dd06b5f65bc0d619df179740484078d0ecbab7f65bc00b2769fe9840484054c6bfcfb8f65bc01efaee5696404840af5fb01bb6f65bc01971016894404840
+  bbox:
+  - -111.85503
+  - 48.504529
+  - -111.854799
+  - 48.504669
+  index_anchor_offset_m: 1.74
 ---
 
 # 06000040 — Shelby Town Hall

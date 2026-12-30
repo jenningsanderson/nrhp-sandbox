@@ -12,8 +12,8 @@ gers_id: 4c1a625f-2424-41f1-aca9-0279873ed62e
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3220801
-lat: 48.197539
+lon: -114.32207175135136
+lat: 48.197549175675675
 eave_height_m: 16.0
 total_height_m: 27.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000896.py
 model_file: models/montana/flathead/models-by-gers/4c1a625f-2424-41f1-aca9-0279873ed62e.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32207175135136
+  lat: 48.197549175675675
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000025000000684b0cb89d945cc0df0c480c4c19484074df20109e945cc068942efd4b194840ea0f83af9e945cc021729fc14b1948400ee665039f945cc051e2cee04a194840e438a6dd9e945cc0da835a1d4a1948402642d94a9e945cc02ef87eb44919484091de26929e945cc0937b702d49194840615a8a9a9e945cc0b1dcd26a48194840f6bd3c539e945cc0521c51eb4719484091f8cbdd9d945cc0763aebae4719484056c675429e945cc0177a692f47194840cd107d2d9e945cc0be62b25d4619484062742fe69d945cc024e6a3d64519484074f9c55b9d945cc0dcc3149b451948403fb8f1dd9c945cc09b5ebde545194840eb5d72929c945cc01e3dd928461948408698011d9c945cc03b84961a4619484010689f7d9b945cc059f965304619484004d48a259b945cc023ccfe8a4619484022ed35f39a945cc0dcbddc274719484063dcc3149b945cc0a0e7aad447194840e6badf579b945cc0d5fa6c2e48194840aa8889bc9b945cc0882f1345481948409ff474649b945cc0ab3308bd481948405d05e7429b945cc0816ca34b49194840e6badf579b945cc057a53eda4919484051572d9f9b945cc07ba933524a194840ce5e6c109c945cc0a456f3774a1948400a91c2ab9b945cc051e2cee04a1948406999fb9a9b945cc074e6c3584b194840c2ca57b89b945cc086dbebee4b194840a4b1acea9b945cc0f7aa3a504c1948402790c82d9c945cc0b545e39a4c194840a497079f9c945cc07a8956934c19484080a77fff9c945cc0bbeead484c19484074f9c55b9d945cc05685611b4c194840684b0cb89d945cc0df0c480c4c194840
+  bbox:
+  - -114.3222054
+  - 48.1974367
+  - -114.3219574
+  - 48.1976503
+  index_anchor_offset_m: 1.28
 ---
 
 # 94000896 — Kalispell Flour Mill

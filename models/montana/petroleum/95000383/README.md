@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000383.py
 model_file: models/montana/petroleum/models-by-gers/824b82be-4065-4f3a-ae2c-4f17d702096a.gltf
 index: models/montana/petroleum/index.yaml
+anchor:
+  lon: -108.35393031999999
+  lat: 47.003523359999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000111b2c9ca4165bc0f4a78dea74804740eaa2320faa165bc02f641af27480474073412212aa165bc01f7b6242718047409ab91b9fa4165bc0e4bed53a71804740111b2c9ca4165bc0f4a78dea74804740
+  bbox:
+  - -108.3541303
+  - 47.0034555
+  - -108.353797
+  - 47.0035689
+  index_anchor_offset_m: 2.81
 ---
 
 # 95000383 — Winnett School

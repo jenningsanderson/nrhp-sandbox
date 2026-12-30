@@ -12,8 +12,8 @@ gers_id: eab3177e-3e40-45b0-9b53-3f9294663a9c
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3182179
-lat: 48.1945505
+lon: -114.31819920000001
+lat: 48.1945444
 eave_height_m: 4.64
 total_height_m: 9.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000918.py
 model_file: models/montana/flathead/models-by-gers/eab3177e-3e40-45b0-9b53-3f9294663a9c.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31819920000001
+  lat: 48.1945444
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000008fc2f5285c945cc04fb16a10e6184840e31c75745c945cc02a73f38de818484040bd19355f945cc0543a58ffe718484005a568e55e945cc0a8fc6b79e51848408fc2f5285c945cc04fb16a10e6184840
+  bbox:
+  - -114.318311
+  - 48.194503
+  - -114.318125
+  - 48.194597
+  index_anchor_offset_m: 1.54
 ---
 
 # 94000918 — Thierwechter House

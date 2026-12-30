@@ -12,8 +12,8 @@ gers_id: f01eda73-b841-4328-a6e8-156c75dae69e
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0454263
-lat: 45.6814862
+lon: -111.04544117999998
+lat: 45.68147004
 eave_height_m: 7.7
 total_height_m: 7.5
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001813.py
 model_file: models/montana/gallatin/models-by-gers/f01eda73-b841-4328-a6e8-156c75dae69e.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04544117999998
+  lat: 45.68147004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000500000047fc2f7ce9c25bc01969f34938d7464001fa7dffe6c25bc01364045438d7464025743c0be7c25bc05e0311983dd74640a0168387e9c25bc0cf48298d3dd7464047fc2f7ce9c25bc01969f34938d74640
+  bbox:
+  - -111.0455035
+  - 45.6814053
+  - -111.045349
+  - 45.6815672
+  index_anchor_offset_m: 2.13
 ---
 
 # 87001813 — Colburn House

@@ -12,8 +12,8 @@ gers_id: 7f690847-f64a-45f7-9fff-1b405a994ef1
 status: finished
 publishable: true
 held_reason: null
-lon: -114.181509
-lat: 46.1714546
+lon: -114.18150820000001
+lat: 46.171441619999996
 eave_height_m: 3.12
 total_height_m: 5.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100004710.py
 model_file: models/montana/ravalli/models-by-gers/7f690847-f64a-45f7-9fff-1b405a994ef1.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.18150820000001
+  lat: 46.171441619999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000001464bac69d8b5cc0852f0219f0154740922c16759c8b5cc0a16a4f24f3154740b5728ae99d8b5cc02a90d959f41547406d4ac33a9f8b5cc00d558c4ef11547401464bac69d8b5cc0852f0219f0154740
+  bbox:
+  - -114.1815936
+  - 46.1713897
+  - -114.1814244
+  - 46.1715195
+  index_anchor_offset_m: 1.44
 ---
 
 # 100004710 — McCrossin, James, Cabin

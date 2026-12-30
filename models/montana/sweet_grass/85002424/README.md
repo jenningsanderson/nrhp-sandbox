@@ -12,8 +12,8 @@ gers_id: e44a81ae-e570-4475-aa8e-80bc5a445286
 status: finished
 publishable: true
 held_reason: null
-lon: -109.9543302
-lat: 45.8344218
+lon: -109.95431874
+lat: 45.83444872
 eave_height_m: 6.59
 total_height_m: 8.7
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85002424.py
 model_file: models/montana/sweet_grass/models-by-gers/e44a81ae-e570-4475-aa8e-80bc5a445286.gltf
 index: models/montana/sweet_grass/index.yaml
+anchor:
+  lon: -109.95431874
+  lat: 45.83444872
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000cd7dcdcd127d5bc09ad42bc0d2ea464036221807177d5bc014d5b6bccdea4640e42c91b0147d5bc0997dc3e9c9ea46407b884677107d5bc01f7d38edceea4640cd7dcdcd127d5bc09ad42bc0d2ea4640
+  bbox:
+  - -109.9545305
+  - 45.8342869
+  - -109.95413
+  - 45.8345566
+  index_anchor_offset_m: 3.11
 ---
 
 # 85002424 — Grand Hotel

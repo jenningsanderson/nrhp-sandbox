@@ -12,8 +12,8 @@ gers_id: aca5bd77-a45d-41cc-8bfc-b007fe6356e7
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8498253
-lat: 46.4078432
+lon: -105.84980106666666
+lat: 46.4078853
 eave_height_m: 5.0
 total_height_m: 10.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000686.py
 model_file: models/montana/custer/models-by-gers/aca5bd77-a45d-41cc-8bfc-b007fe6356e7.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.84980106666666
+  lat: 46.4078853
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000006000000f14174ad62765ac0bfa7284d3934474054e1cff066765ac0d24c9c813634474002a72d6464765ac035fd231d2f3447409f07d22060765ac02258b0e831344740d4145c0762765ac00d1d966137344740f14174ad62765ac0bfa7284d39344740
+  bbox:
+  - -105.850033
+  - 46.4076878
+  - -105.8496172
+  - 46.4079987
+  index_anchor_offset_m: 5.01
 ---
 
 # 86000686 — US Post Office--Miles City Main

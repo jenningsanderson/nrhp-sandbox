@@ -12,8 +12,8 @@ gers_id: 7a69305e-3db3-46a6-94ad-8c4775a88010
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3239637
-lat: 48.1915927
+lon: -114.32399718571428
+lat: 48.1915757
 eave_height_m: 5.06
 total_height_m: 8.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000916.py
 model_file: models/montana/flathead/models-by-gers/7a69305e-3db3-46a6-94ad-8c4775a88010.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32399718571428
+  lat: 48.1915757
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000221c0ea6bc945cc092aa926d851848408754ac75bd945cc0924e6e25851848403a162532bd945cc02e7590d7831848401e650e93ba945cc0f2fa82cc84184840ca1efc1fbb945cc061aaf46e871848404cf7dfefbc945cc06efc89ca86184840221c0ea6bc945cc092aa926d85184840
+  bbox:
+  - -114.3240637
+  - 48.1915235
+  - -114.3238876
+  - 48.1916331
+  index_anchor_offset_m: 3.12
 ---
 
 # 94000916 — Snyder House

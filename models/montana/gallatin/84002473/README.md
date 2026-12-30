@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/84002473.py
 model_file: models/montana/gallatin/models-by-gers/f20e4adb-f1cf-4ec8-b7cc-0bbdcd29248a.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03306124000001
+  lat: 45.67911416
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000681a5e5a1ec25bc00856d5cbefd6464062e75c401ec25bc0fad4b14ae9d6464068f283a91cc25bc00c129150e9d6464045a6d7c11cc25bc03e0d73ddefd64640681a5e5a1ec25bc00856d5cbefd64640
+  bbox:
+  - -111.0331026
+  - 45.6789945
+  - -111.0329994
+  - 45.6791951
+  index_anchor_offset_m: 2.36
 ---
 
 # 84002473 — Spieth and Krug Brewery

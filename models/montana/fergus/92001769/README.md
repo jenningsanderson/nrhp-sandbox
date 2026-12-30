@@ -12,8 +12,8 @@ gers_id: 4b32daad-76c6-4cfc-9243-c88389333fd0
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4302096
-lat: 47.0603175
+lon: -109.4302308
+lat: 47.0603214
 eave_height_m: 4.43
 total_height_m: 6.2
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001769.py
 model_file: models/montana/fergus/models-by-gers/4b32daad-76c6-4cfc-9243-c88389333fd0.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4302308
+  lat: 47.0603214
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000009bfeec478a5b5bc08fde701fb98747401497e315885b5bc07fdb1324b68747403e78edd2865b5bc0d20149d8b7874740ae9d2809895b5bc0e204a6d3ba8747409bfeec478a5b5bc08fde701fb9874740
+  bbox:
+  - -109.430315
+  - 47.060246
+  - -109.430104
+  - 47.060389
+  index_anchor_offset_m: 1.66
 ---
 
 # 92001769 — House at 813 W. Watson

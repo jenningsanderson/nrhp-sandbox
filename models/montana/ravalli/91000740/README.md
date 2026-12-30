@@ -12,8 +12,8 @@ gers_id: 4180d7b2-b5b8-4d4d-9154-798db10104c9
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0966935
-lat: 46.5085416
+lon: -114.09667265555557
+lat: 46.50854354444445
 eave_height_m: 2.94
 total_height_m: 6.2
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000740.py
 model_file: models/montana/ravalli/models-by-gers/4180d7b2-b5b8-4d4d-9154-798db10104c9.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09667265555557
+  lat: 46.50854354444445
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000eed7f8a72f865cc03b94fce31841474093e57f4d31865cc053d6cadf184147400b47904a31865cc036afeaac164147402966738b2f865cc01e6d1cb116414740f4c5de8b2f865cc065bdbd10174147406598c9262f865cc08f3c6b12174147405977e2282f865cc0ffa95db81841474023788da72f865cc0d62ab0b618414740eed7f8a72f865cc03b94fce318414740
+  bbox:
+  - -114.0967592
+  - 46.5085045
+  - -114.0966279
+  - 46.5085721
+  index_anchor_offset_m: 1.61
 ---
 
 # 91000740 — Foust, Perry, House

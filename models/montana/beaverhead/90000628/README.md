@@ -12,8 +12,8 @@ gers_id: f570699e-3634-44aa-9e79-0cce358bb1e1
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6390597
-lat: 45.2167576
+lon: -112.63901234
+lat: 45.21677848
 eave_height_m: 5.0
 total_height_m: 9.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000628.py
 model_file: models/montana/beaverhead/models-by-gers/f570699e-3634-44aa-9e79-0cce358bb1e1.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.63901234
+  lat: 45.21677848
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000000f5b1f7be2285cc03760a120c29b4640de718a8ee4285cc0245f09a4c49b46400b3d073bea285cc02f88484dbb9b4640e8274124e8285cc04289e0c9b89b46400f5b1f7be2285cc03760a120c29b4640
+  bbox:
+  - -112.6392963
+  - 45.2165768
+  - -112.6388233
+  - 45.2169385
+  index_anchor_offset_m: 4.37
 ---
 
 # 90000628 — Oregon Short Line Passenger Depot

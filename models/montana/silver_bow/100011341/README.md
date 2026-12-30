@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100011341.py
 model_file: models/montana/silver_bow/models-by-gers/1397a7cc-6655-4238-8bec-91282bc26460.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.5793592
+  lat: 45.8953968
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000499c155113255cc05d19541b9cf246403140a20914255cc0f12e17f19df2464072fbe59315255cc0d449b6ba9cf246408a5759db14255cc010b056ed9af24640499c155113255cc05d19541b9cf24640
+  bbox:
+  - -112.579442
+  - 45.895353
+  - -112.579304
+  - 45.895445
+  index_anchor_offset_m: 1.08
 ---
 
 # 100011341 — Castle Rock Lodge

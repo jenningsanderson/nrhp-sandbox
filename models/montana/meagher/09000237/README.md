@@ -12,8 +12,8 @@ gers_id: 0cc567af-9735-4808-b13a-a326fde4b0eb
 status: finished
 publishable: true
 held_reason: null
-lon: -110.9028386
-lat: 46.5479797
+lon: -110.90282102
+lat: 46.54800224
 eave_height_m: 5.0
 total_height_m: 9.35
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/09000237.py
 model_file: models/montana/meagher/models-by-gers/0cc567af-9735-4808-b13a-a326fde4b0eb.gltf
 index: models/montana/meagher/index.yaml
+anchor:
+  lon: -110.90282102
+  lat: 46.54800224
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000069c4aabc6b95bc0695721e52746474016719582c9b95bc00f54d7eb27464740b14c648bc9b95bc03748d27f204647406bd784b4c6b95bc0250bf37920464740069c4aabc6b95bc0695721e527464740
+  bbox:
+  - -110.9029263
+  - 46.5478661
+  - -110.9027508
+  - 46.5480933
+  index_anchor_offset_m: 2.83
 ---
 
 # 09000237 — Parberry Block East

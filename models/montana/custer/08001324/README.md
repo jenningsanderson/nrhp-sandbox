@@ -12,8 +12,8 @@ gers_id: e881bd00-1ae2-4124-b1b0-27e984a16b16
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8351447
-lat: 46.4113319
+lon: -105.83512644347826
+lat: 46.411329726086954
 eave_height_m: 7.79
 total_height_m: 13.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/08001324.py
 model_file: models/montana/custer/models-by-gers/e881bd00-1ae2-4124-b1b0-27e984a16b16.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.83512644347826
+  lat: 46.411329726086954
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000170000001fa9746671755ac052c2024ea534474013888d6871755ac00adcba9ba734474008814bb670755ac0335b689da7344740911f3bb970755ac097d2e92faa34474013888d6871755ac00213132faa3447400767a66a71755ac0cc3b985eac344740dd578a8972755ac0a2bcea5cac344740dd578a8972755ac00dcf0138ac344740b9f1385673755ac0e34f5436ac344740b9f1385673755ac04fbe8f59ac344740536baba374755ac0907f0b57ac344740e20e8a9c74755ac094b1906fa53447405326906d74755ac094b1906fa53447402aa7e26b74755ac07714e7a8a33447405d667d6f78755ac0a69883a0a33447400a68226c78755ac07ec9213da03447402b2680ac71755ac03703b749a03447402b2680ac71755ac0b452ad2aa03447409db6eb4a70755ac07391312da0344740c735994c70755ac09b66cb03a234474013cda89e71755ac0dd274701a234474067cb03a271755ac0bd022c4da53447401fa9746671755ac052c2024ea5344740
+  bbox:
+  - -105.8354758
+  - 46.4111379
+  - -105.8349788
+  - 46.4115103
+  index_anchor_offset_m: 1.42
 ---
 
 # 08001324 — Holy Rosary Hospital

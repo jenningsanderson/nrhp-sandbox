@@ -12,8 +12,8 @@ gers_id: 3041311f-6e53-4cbd-91df-67b6b5186f8a
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0911201
-lat: 46.5122697
+lon: -114.09109842000001
+lat: 46.51227632
 eave_height_m: 5.88
 total_height_m: 8.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000754.py
 model_file: models/montana/ravalli/models-by-gers/3041311f-6e53-4cbd-91df-67b6b5186f8a.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09109842000001
+  lat: 46.51227632
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000006ac3bc22d3855cc08513872293414740da2a7755d6855cc0ea341ce093414740a4fd0fb0d6855cc0ce27e1f8904147403596557dd3855cc0fec5223c904147406ac3bc22d3855cc08513872293414740
+  bbox:
+  - -114.0912285
+  - 46.5122142
+  - -114.0910117
+  - 46.5123253
+  index_anchor_offset_m: 1.81
 ---
 
 # 91000754 — May, Louis, House

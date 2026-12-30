@@ -12,8 +12,8 @@ gers_id: 056c9146-550e-42ba-804f-229c57b1443d
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9919934
-lat: 46.8734819
+lon: -113.9919538
+lat: 46.8734880125
 eave_height_m: 6.11
 total_height_m: 7.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000651.py
 model_file: models/montana/missoula/models-by-gers/056c9146-550e-42ba-804f-229c57b1443d.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9919538
+  lat: 46.8734880125
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000080000003c0444777f7f5cc09e57e13bd66f474004e275fd827f5cc03f462f59cb6f47404af2b7987a7f5cc0838f1c44c66f47405c3233d8797f5cc0b726dd96c86f4740f783cb74797f5cc0db44775ac86f4740ff0758ab767f5cc00c207c28d16f474014ae47e17a7f5cc02f7a5d75d36f47403c0444777f7f5cc09e57e13bd66f4740
+  bbox:
+  - -113.99237
+  - 46.8732381
+  - -113.991618
+  - 46.8737254
+  index_anchor_offset_m: 3.09
 ---
 
 # 90000651 — Missoula Laundry Company

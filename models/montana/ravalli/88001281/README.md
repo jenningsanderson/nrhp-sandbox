@@ -12,8 +12,8 @@ gers_id: 37826a25-6ca8-45c8-92e7-1a06820ba26f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1599021
-lat: 46.2545539
+lon: -114.15989565714287
+lat: 46.2545861
 eave_height_m: 5.7
 total_height_m: 9.6
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001281.py
 model_file: models/montana/ravalli/models-by-gers/37826a25-6ca8-45c8-92e7-1a06820ba26f.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15989565714287
+  lat: 46.2545861
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000004d4233993b8a5cc06bbf10cd9720474082806bdd3c8a5cc02fd571a1972047409a6615913c8a5cc05bf0fd689320474012a04bdd3a8a5cc0a3128da493204740faa298173b8a5cc0fa3779db962047404d2b2a873b8a5cc083bf5fcc962047404d4233993b8a5cc06bbf10cd97204740
+  bbox:
+  - -114.1599649
+  - 46.2544986
+  - -114.1598428
+  - 46.2546326
+  index_anchor_offset_m: 3.59
 ---
 
 # 88001281 — Ellis, E. G., House

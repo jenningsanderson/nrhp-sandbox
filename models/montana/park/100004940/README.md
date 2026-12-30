@@ -12,8 +12,8 @@ gers_id: eaae181f-0dd5-4b74-950e-befdc26fb700
 status: finished
 publishable: true
 held_reason: null
-lon: -110.7852575
-lat: 45.328807
+lon: -110.78527060000002
+lat: 45.32879440000001
 eave_height_m: 5.14
 total_height_m: 8.6
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100004940.py
 model_file: models/montana/park/models-by-gers/eaae181f-0dd5-4b74-950e-befdc26fb700.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.78527060000002
+  lat: 45.32879440000001
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000fc7266bb42b25bc0cc608c4814aa4640096f0f4240b25bc061aa99b514aa46402c45f29540b25bc05951836918aa46401f49490f43b25bc0c40776fc17aa4640fc7266bb42b25bc0cc608c4814aa4640
+  bbox:
+  - -110.785343
+  - 45.328744
+  - -110.785172
+  - 45.32887
+  index_anchor_offset_m: 1.73
 ---
 
 # 100004940 — Bottler, Frederick and Josephine, House

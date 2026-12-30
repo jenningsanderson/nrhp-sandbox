@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91001446.py
 model_file: models/montana/cascade/models-by-gers/b381096d-4db2-477f-8344-ba883f79effa.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.3048952857143
+  lat: 47.50382414285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000022fb20cb82d35bc02d3e05c078c04740a9f7544e7bd35bc0bccadaa678c0474050c6f8307bd35bc0df89592f86c0474053ea92718cd35bc092ec116a86c04740dc9f8b868cd35bc0d97bf1457bc047403a3defc682d35bc0978c63247bc0474022fb20cb82d35bc02d3e05c078c04740
+  bbox:
+  - -111.305452
+  - 47.503682
+  - -111.304394
+  - 47.504102
+  index_anchor_offset_m: 11.73
 ---
 
 # 91001446 — Arvon Block

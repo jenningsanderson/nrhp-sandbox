@@ -12,8 +12,8 @@ gers_id: 52b35b29-0782-45c4-adf3-da7fa278d26c
 status: finished
 publishable: true
 held_reason: null
-lon: -111.5178274
-lat: 46.3192069
+lon: -111.5177546
+lat: 46.31921097142857
 eave_height_m: 5.4
 total_height_m: 10.09
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100004236.py
 model_file: models/montana/broadwater/models-by-gers/52b35b29-0782-45c4-adf3-da7fa278d26c.gltf
 index: models/montana/broadwater/index.yaml
+anchor:
+  lon: -111.5177546
+  lat: 46.31921097142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000e32fd23021e15bc0bddb61b8df28474028f801a326e15bc0895e46b1dc2847405266de0525e15bc0fda19927d728474077bb5e9a22e15bc0f0355f80d82847400c61904f23e15bc0547fceeeda284740a243e04820e15bc09568249ddc284740e32fd23021e15bc0bddb61b8df284740
+  bbox:
+  - -111.5179832
+  - 46.319066
+  - -111.5175955
+  - 46.3193274
+  index_anchor_offset_m: 5.62
 ---
 
 # 100004236 — Valley Masonic Lodge No. 21

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85001409.py
 model_file: models/montana/fergus/models-by-gers/2199c384-9af2-4eea-8226-d04ffadd5f39.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.426524
+  lat: 47.0603096
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000c1c58a1a4c5b5bc09df4bef1b58747401c45d61a4a5b5bc02a1900aab8874740d3307c444c5b5bc03b1c5da5bb87474079b130444e5b5bc0adf71bedb8874740c1c58a1a4c5b5bc09df4bef1b5874740
+  bbox:
+  - -109.426652
+  - 47.06024
+  - -109.426398
+  - 47.060414
+  index_anchor_offset_m: 1.92
 ---
 
 # 85001409 — Fergus County High School

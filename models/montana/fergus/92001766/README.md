@@ -12,8 +12,8 @@ gers_id: ebd85d5d-7ac9-43cb-8e86-1f81708a78bf
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4326675
-lat: 47.063787
+lon: -109.43265860000001
+lat: 47.063768
 eave_height_m: 4.5
 total_height_m: 8.18
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001766.py
 model_file: models/montana/fergus/models-by-gers/ebd85d5d-7ac9-43cb-8e86-1f81708a78bf.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43265860000001
+  lat: 47.063768
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000d61f6118b05b5bc02882380f2788474095641d8eae5b5bc06efab31f298847408d25ac8db15b5bc0cb660e492d884740cee0ef17b35b5bc085ee92382b884740d61f6118b05b5bc02882380f27884740
+  bbox:
+  - -109.432806
+  - 47.063692
+  - -109.432529
+  - 47.063882
+  index_anchor_offset_m: 2.21
 ---
 
 # 92001766 — Bright House

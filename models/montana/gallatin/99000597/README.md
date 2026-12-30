@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/99000597.py
 model_file: models/montana/gallatin/models-by-gers/bb6a3375-6835-42f3-8e47-07499456ece5.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.55195348181819
+  lat: 45.893358172727275
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000ff6b8a1153e35bc0f2199afc60f24640270a3e1757e35bc0f81e89f260f2464027f3340557e35bc0295e656d53f246404ef8003851e35bc0a0d67e7c53f24640d696f03a51e35bc0f8b9ebb655f24640c559113551e35bc0f8b9ebb655f246404ef8003851e35bc080f3e2c457f24640e1ae038c53e35bc06eb603bf57f2464035ad5e8f53e35bc025fecd305af246406490bb0853e35bc04f7d7b325af24640ff6b8a1153e35bc0f2199afc60f24640
+  bbox:
+  - -111.5521906
+  - 45.893171
+  - -111.5518315
+  - 45.8935848
+  index_anchor_offset_m: 16.13
 ---
 
 # 99000597 — Adams Block

@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96000881.py
 model_file: models/montana/missoula/models-by-gers/9fca79ca-0bf4-4724-b1a9-11816fd9715c.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99410764
+  lat: 46.87131694
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000019e76f42a17f5cc09a82eb408c6f4740be1f6dd2a37f5cc033d6a315846f4740ce44c7c49c7f5cc0e87816ce7f6f474076ee2c309a7f5cc0310cb32b886f474019e76f42a17f5cc09a82eb408c6f4740
+  bbox:
+  - -113.9943739
+  - 46.8710878
+  - -113.9937859
+  - 46.8714677
+  index_anchor_offset_m: 4.54
 ---
 
 # 96000881 — Bluebird Building

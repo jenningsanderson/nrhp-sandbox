@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/04000978.py
 model_file: models/montana/park/models-by-gers/81815a6e-ee0c-4cb1-8092-e2506ddacd9a.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.49892460000001
+  lat: 45.7918754
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a3906456ef9f5bc08448861c5be54640109546ccec9f5bc0a81e69705be54640394206f2ec9f5bc0717500c45de54640cd3d247cef9f5bc04d9f1d705de54640a3906456ef9f5bc08448861c5be54640
+  bbox:
+  - -110.498992
+  - 45.791843
+  - -110.498828
+  - 45.791924
+  index_anchor_offset_m: 1.44
 ---
 
 # 04000978 — Bonnell, Oliver and Lucy, Gothic Arch Roofed Barn

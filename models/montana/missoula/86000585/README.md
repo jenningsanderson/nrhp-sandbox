@@ -12,8 +12,8 @@ gers_id: 3b276a44-7028-44b6-b52f-e7554942e27f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.2285379
-lat: 47.0130029
+lon: -114.2284885888889
+lat: 47.01306626666667
 eave_height_m: 7.08
 total_height_m: 18.05
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000585.py
 model_file: models/montana/missoula/models-by-gers/3b276a44-7028-44b6-b52f-e7554942e27f.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.2284885888889
+  lat: 47.01306626666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000055617d4da08e5cc01eec037fae8147406baee474a38e5cc068ca4e3fa88147401f060484a08e5cc04ceb257ca58147408c248b459d8e5cc0677627e9ab814740df1f4a0f9e8e5cc0cb97bca6ac81474038995d9c9d8e5cc0c5a63a89ad814740730a97fa9e8e5cc0ad0210d2ae8147400266be839f8e5cc0b9ca6ec1ad81474055617d4da08e5cc01eec037fae814740
+  bbox:
+  - -114.2287266
+  - 47.0128627
+  - -114.2283491
+  - 47.0131476
+  index_anchor_offset_m: 7.94
 ---
 
 # 86000585 — Saint John the Baptist Catholic Church

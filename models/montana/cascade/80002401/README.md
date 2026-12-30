@@ -12,8 +12,8 @@ gers_id: 88d4d0ef-0481-419f-a1db-1403fa2f2cd7
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2999234
-lat: 47.5080983
+lon: -111.29986318000002
+lat: 47.50812732
 eave_height_m: 10.34
 total_height_m: 41.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002401.py
 model_file: models/montana/cascade/models-by-gers/88d4d0ef-0481-419f-a1db-1403fa2f2cd7.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.29986318000002
+  lat: 47.50812732
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000054a9d9032dd35bc05e3354200ec1474031c802cb36d35bc088e013460ec14740f01d90df36d35bc045b4c29904c1474013ff66182dd35bc01b07037404c1474054a9d9032dd35bc05e3354200ec14740
+  bbox:
+  - -111.3002242
+  - 47.5079484
+  - -111.2996225
+  - 47.5082481
+  index_anchor_offset_m: 5.55
 ---
 
 # 80002401 — Cascade County Courthouse

@@ -12,8 +12,8 @@ gers_id: 9ae0527f-1ac1-44a1-b1eb-8b1d72cb1e10
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0082969
-lat: 46.8782962
+lon: -114.00828066363637
+lat: 46.87829674545455
 eave_height_m: 5.34
 total_height_m: 11.65
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85002164.py
 model_file: models/montana/missoula/models-by-gers/9ae0527f-1ac1-44a1-b1eb-8b1d72cb1e10.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.00828066363637
+  lat: 46.87829674545455
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000fc82273e88805cc04b68dce56c70474025d126e288805cc075e789e76c704740016e71e888805cc03694da8b687047400e982c9386805cc08f97248568704740f139668f86805cc09a0b5c1e6b7047401a434afd86805cc02ecb321f6b7047405c04c6fa86805cc0519bddff6c704740de10f46187805cc0e65ab4006d704740b591466087805cc039c9a0246e70474008a40e3c88805cc0f70725276e704740fc82273e88805cc04b68dce56c704740
+  bbox:
+  - -114.0083562
+  - 46.8781897
+  - -114.0082129
+  - 46.8783616
+  index_anchor_offset_m: 1.24
 ---
 
 # 85002164 — Herzog, J. M., House

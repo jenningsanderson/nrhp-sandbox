@@ -13,8 +13,8 @@ gers_id: 83c9d970-6bea-4d05-993f-9fba135d09c7
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9939201
-lat: 46.8715404
+lon: -113.99381504444445
+lat: 46.871504188888885
 eave_height_m: 6.5
 total_height_m: 19.9
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79003720.py
 model_file: models/montana/missoula/models-by-gers/83c9d970-6bea-4d05-993f-9fba135d09c7.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99381504444445
+  lat: 46.871504188888885
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000a66494c2977f5cc03982af43906f4740f04284c99e7f5cc0d2aa9674946f474019e76f42a17f5cc09a82eb408c6f474076ee2c309a7f5cc0310cb32b886f4740c3d32b65997f5cc0897956d28a6f4740fea325459a7f5cc06bbccf4c8b6f474052ea37b8997f5cc0e761b2028d6f47404199ebd9987f5cc0ca62ac808c6f4740a66494c2977f5cc03982af43906f4740
+  bbox:
+  - -113.9942175
+  - 46.8713431
+  - -113.9936377
+  - 46.871718
+  index_anchor_offset_m: 8.94
 ---
 
 # 79003720 — Higgins Block

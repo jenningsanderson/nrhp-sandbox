@@ -12,8 +12,8 @@ gers_id: b16b2007-dfed-4d4e-ab55-78a826ac5690
 status: finished
 publishable: true
 held_reason: null
-lon: -113.2178773
-lat: 48.442762
+lon: -113.21784840000001
+lat: 48.44277098
 eave_height_m: 3.52
 total_height_m: 6.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100004092.py
 model_file: models/montana/glacier/models-by-gers/b16b2007-dfed-4d4e-ab55-78a826ac5690.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -113.21784840000001
+  lat: 48.44277098
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000ed18d55ef4d5cc0b9f880e5ad3848409b62c4f4f34d5cc04e147c2eae3848402a34b511f44d5cc0a3f034f4aa3848409da27e72ef4d5cc00ed539abaa3848400ed18d55ef4d5cc0b9f880e5ad384840
+  bbox:
+  - -113.2180218
+  - 48.4427084
+  - -113.2177328
+  - 48.4428156
+  index_anchor_offset_m: 2.35
 ---
 
 # 100004092 — Glacier Park Women's Club

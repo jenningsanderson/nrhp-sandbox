@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001062.py
 model_file: models/montana/lincoln/models-by-gers/8a4f6778-d6f0-4d69-948b-69e9fba62f4c.gltf
 index: models/montana/lincoln/index.yaml
+anchor:
+  lon: -115.05355622222221
+  lat: 48.880608333333335
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000522b4cdf6bc35cc03579ca6aba704840c7f319506fc35cc07d59daa9b97048408cdb68006fc35cc07313b534b77048409755d80c70c35cc0c0b0fcf9b6704840bb4560ac6fc35cc0b0ad9ffeb3704840580229b16bc35cc0d940bad8b4704840ec4b361e6cc35cc00d1afa27b8704840e78efe976bc35cc04e098849b8704840522b4cdf6bc35cc03579ca6aba704840
+  bbox:
+  - -115.053714
+  - 48.880493
+  - -115.053442
+  - 48.880689
+  index_anchor_offset_m: 2.64
 ---
 
 # 95001062 — Farmers and Merchants State Bank

@@ -12,8 +12,8 @@ gers_id: 6243868e-96c1-418d-80c5-069c794b058d
 status: finished
 publishable: true
 held_reason: null
-lon: -114.15896650299999
-lat: 46.25475540300005
+lon: -114.15882556
+lat: 46.2547437
 eave_height_m: 6.0
 total_height_m: 9.4
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001280.py
 model_file: models/montana/ravalli/models-by-gers/6243868e-96c1-418d-80c5-069c794b058d.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15882556
+  lat: 46.2547437
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000091e79f85298a5cc00f90792e9d204740a8ad6c7a2b8a5cc0092f66f09c204740c6af0e362b8a5cc0f9bb77d4982047407a49ad41298a5cc094dc61139920474091e79f85298a5cc00f90792e9d204740
+  bbox:
+  - -114.1589037
+  - 46.254664
+  - -114.1587681
+  - 46.2547968
+  index_anchor_offset_m: 10.93
 ---
 
 # 88001280 — Allison--Reinkeh House

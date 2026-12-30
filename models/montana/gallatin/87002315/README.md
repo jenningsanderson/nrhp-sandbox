@@ -12,8 +12,8 @@ gers_id: a03ef25d-28d6-4863-b5fc-ed4056ce5ccb
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0369985
-lat: 45.6871599
+lon: -111.03701482
+lat: 45.68715338
 eave_height_m: 4.69
 total_height_m: 7.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002315.py
 model_file: models/montana/gallatin/models-by-gers/a03ef25d-28d6-4863-b5fc-ed4056ce5ccb.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03701482
+  lat: 45.68715338
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000050000007cd5ca845fc25bc02ad890c9f3d74640fae879dc5cc25bc0ee1b04c2f3d74640714a8ad95cc25bc03bc780ecf5d7464028d76f815fc25bc076830df4f5d746407cd5ca845fc25bc02ad890c9f3d74640
+  bbox:
+  - -111.03708
+  - 45.6871264
+  - -111.0369171
+  - 45.6871934
+  index_anchor_offset_m: 1.46
 ---
 
 # 87002315 — House at 714 North Tracy

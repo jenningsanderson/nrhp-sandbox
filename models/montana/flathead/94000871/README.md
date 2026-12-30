@@ -12,8 +12,8 @@ gers_id: 5f41470a-4cdd-4302-aebb-f88cb859294e
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3211931
-lat: 48.1966596
+lon: -114.32117573999999
+lat: 48.196672639999996
 eave_height_m: 6.2
 total_height_m: 9.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000871.py
 model_file: models/montana/flathead/models-by-gers/5f41470a-4cdd-4302-aebb-f88cb859294e.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32117573999999
+  lat: 48.196672639999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000001d0247028d945cc0f4273b472e194840daa7887890945cc0b9cd0afb2c194840ceb74fd88f945cc0d3495b012a19484011120e628c945cc00ea48b4d2b1948401d0247028d945cc0f4273b472e194840
+  bbox:
+  - -114.3213178
+  - 48.1965944
+  - -114.3210683
+  - 48.1967248
+  index_anchor_offset_m: 1.93
 ---
 
 # 94000871 — Bader--Jaquette and Westwang Houses and Rental Property

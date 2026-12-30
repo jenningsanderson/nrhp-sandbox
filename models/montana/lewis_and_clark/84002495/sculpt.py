@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/84002495.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Murphy House: 1.5-story intersecting-gable front (east), full 2-story rear west, wrap porch east+south paired Doric columns, rubble foundation, shed dormer south slope, south fixed-glass bay, hipped kitchen addition + exterior chimney west. Photos east/north/south/west viewed.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -112.0416742, lat 46.591055788888895; GERS 1fabe462-4751-414e-9a25-9f5a03c8ddca;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -97,5 +97,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, compact=False, catch_value_error=True, final_stage=4)
+             wall_color=WALL4, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

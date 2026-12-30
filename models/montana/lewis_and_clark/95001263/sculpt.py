@@ -13,7 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(REPO/"pipeline")); sys.path.insert(0, str(REPO/"pipeline/manual"))
-from sculpt_lib import Frame, install_panelization, footprint_anchor, ModelSpec, write_model, run_frame_stages
+from sculpt_lib import Frame, install_panelization, ModelSpec, write_model, run_frame_stages
 import build_nrhp_models as bm
 from manual_lib import Builder, plain_texture, P
 from render_gltf_png import render
@@ -21,7 +21,7 @@ REF, GERS, NAME = "95001263", "b51f0a49-6558-4dbf-9bbe-78dd14246cd1", "Childs Ca
 WALL, ROOF, ACCENT, TEXTURE = [0.62, 0.55, 0.45, 1], [0.38, 0.3, 0.22, 1], [0.16, 0.14, 0.12, 1], "stone"
 EAVE, TOTAL = 4.3, 7.05
 NOTE = "Eave 4.3m/ridge 7.05m: index total 7.05m (Overture height); 1.5-story stone barn proportions from nomination photos."
-ANCHOR = (-112.0339291125, 46.587280625)  # verified sculpt origin, models/model-anchors.json
+ANCHOR = (-112.0339291125, 46.587280625)  # verified sculpt origin, county index.yaml anchor
 
 PANEL = [False, 1.6]  # stage 6: panelize large planes (<=1.6 m panels). The
 # painter renderer (and any centroid-sorted viewer) mis-sorts single-quad
@@ -30,7 +30,14 @@ PANEL = [False, 1.6]  # stage 6: panelize large planes (<=1.6 m panels). The
 install_panelization(Builder, PANEL)
 
 def footprint_pts():
-    return footprint_anchor(REPO, GERS, ANCHOR)
+    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
+    # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
+    # explicit bespoke geometry below is unchanged by this substitution.
+    return [
+    [2.158, -5.099], [9.602, 8.675], [-0.55, 14.058], [-8.537, -0.732],
+    [-3.052, -4.358], [-2.042, -3.087], [0.261, -4.358],
+    ]
 
 
 SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, NOTE, photo_credit='NRHP nomination (see README.md)')
@@ -38,7 +45,7 @@ def write_candidate(B, slug, stage=3):
     return write_model(SPEC, B.g, HERE, slug, stage=stage,
                        texture_from_stage=5, wall_color_from_stage=5,
                        extras={"nrhpRef": REF, "gersId": GERS, "anchorLonLat": list(ANCHOR),
-        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/model-anchors.json",
+        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), county index.yaml anchor",
         "heightNote": NOTE,
         "inference": "Bespoke manual sculpt from nomination evidence (README.md); "
                      "no photo textures; unseen elevations inferred and labelled.", **({"stage": stage} if stage >= 5 else {})})

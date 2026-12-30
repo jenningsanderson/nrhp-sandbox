@@ -12,8 +12,8 @@ gers_id: a2b9415b-37a3-4dba-8197-89148aba6858
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1622427
-lat: 47.6910615
+lon: -114.16224157777778
+lat: 47.69108683333334
 eave_height_m: 4.43
 total_height_m: 7.92
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002423.py
 model_file: models/montana/lake/models-by-gers/a2b9415b-37a3-4dba-8197-89148aba6858.gltf
 index: models/montana/lake/index.yaml
+anchor:
+  lon: -114.16224157777778
+  lat: 47.69108683333334
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000003c70a23628a5cc0aa45443179d84740ec843c27628a5cc0821abe8575d84740614d0a98658a5cc05396218e75d84740614d0a98658a5cc01900aab871d84740d4426e2b628a5cc0498446b071d84740d4426e2b628a5cc0d1eb4fe273d8474017b435c75e8a5cc00070ecd973d847402ff603c35e8a5cc0aa45443179d8474003c70a23628a5cc0aa45443179d84740
+  bbox:
+  - -114.1624508
+  - 47.6909695
+  - -114.1620338
+  - 47.6911985
+  index_anchor_offset_m: 2.8
 ---
 
 # 80002423 — Polson Feed Mill

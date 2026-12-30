@@ -12,8 +12,8 @@ gers_id: 011fe79d-1edc-457e-a769-bbbc407a0521
 status: finished
 publishable: true
 held_reason: null
-lon: -111.9730196
-lat: 46.1470245
+lon: -111.97302366666666
+lat: 46.14709195555556
 eave_height_m: 3.5
 total_height_m: 5.82
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100007197.py
 model_file: models/montana/jefferson/models-by-gers/011fe79d-1edc-457e-a769-bbbc407a0521.gltf
 index: models/montana/jefferson/index.yaml
+anchor:
+  lon: -111.97302366666666
+  lat: 46.14709195555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000000069499146fe5bc05d82f865d5124740115bd5ed47fe5bc045402a6ad512474076960ff747fe5bc0a8188cb6cf12474060353bf743fe5bc0849ecdaacf124740663a2aed43fe5bc0c8a87c19d6124740d146095545fe5bc0b066ae1dd6124740eea4cf5845fe5bc0b75d68aed3124740bea7cd9346fe5bc00b5cc3b1d31247400069499146fe5bc05d82f865d5124740
+  bbox:
+  - -111.9731424
+  - 46.1469625
+  - -111.9728959
+  - 46.1471593
+  index_anchor_offset_m: 7.46
 ---
 
 # 100007197 — Hall Bungalow

@@ -11,7 +11,7 @@ and candidate.gltf in this directory. It does NOT touch
 models-by-gers/ or index.yaml. No generic generator, no photo textures.
 Plan coords x=east, y=north (m); glTF [x, height, -y]. Local frame:
 u at -29.4 deg from east, v = u rotated +90 deg. Sculpt origin =
-footprint ring vertex-mean = anchor (-112.0336073, 46.5901208) (models/model-anchors.json),
+footprint ring vertex-mean = anchor (-112.0336073, 46.5901208) (county index.yaml anchor),
 never the NRHP locator point.
 """
 import json, math, struct, sys
@@ -24,13 +24,13 @@ ANCHOR = (-112.0336073, 46.5901208)
 HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
-from sculpt_lib import UVSculptor, footprint_cached_or_anchor, uv_transform, ModelSpec, write_model, run_uv_stages
+from sculpt_lib import UVSculptor, footprint_from_wkb, uv_transform, ModelSpec, write_model, run_uv_stages
 import manual_lib as ml
 import build_nrhp_models as bm
 import render_gltf_png
 
 def footprint_pts():
-    return footprint_cached_or_anchor(ROOT, GERS)
+    return footprint_from_wkb("0103000000010000001900000044a9184229025cc03fcf55a98f4b47409c5e73582b025cc06848cb37914b47400785f70b2c025cc0222c746f8f4b47405405fe4b2d025cc0eeae58688c4b4740602349102e025cc0485cb68c8a4b4740e93d3a1a2c025cc0ef5ea406894b4740b44181d22b025cc0fb7cefca894b474098dbbddc27025cc026080db3864b474015562aa828025cc0e0bda3c6844b4740ec7df49727025cc0f2e615f4834b47402283818c25025cc011340b59824b4740a664390925025cc0c320faff824b47402fc1a90f24025cc09a8ddf25824b4740a137706223025cc0765bd889814b4740712c393822025cc004dc3d8a844b474036b5c76622025cc0217f1fc4844b47407e7ece9321025cc056e8cdf2864b4740ef67c24021025cc0c1ccd2a9864b4740c64a71fa1f025cc05a8528ba894b474096a9937d21025cc0adf314de8a4b47401871a6ae21025cc06b4606b98b4b474094cb35bb24025cc0f9e010058e4b4740642df47725025cc0f485353a8c4b474038b6436829025cc0f87eb4498f4b474044a9184229025cc03fcf55a98f4b4740", -112.033607292, 46.590120832000004)  # embedded footprint+anchor (county index)
 
 PTS = footprint_pts()
 T, _th = uv_transform(ANG); _U = (math.cos(_th), math.sin(_th)); _V = (-math.sin(_th), math.cos(_th))

@@ -9,8 +9,8 @@ gers_id: ab334da4-b814-4b84-8ddb-99f58ac975d3
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0210211
-lat: 46.584332
+lon: -112.02101922
+lat: 46.5843466
 eave_height_m: 4.64
 total_height_m: 8.9
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.02101922
+  lat: 46.5843466
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000f000000d9c81a9a57015cc03d5464becd4a4740df3d9bb058015cc0ea5509bbcd4a47404a7ec4af58015cc02cbb6070cd4a4740c0971d3d59015cc0023cb36ecd4a474038f92d3a59015cc01b84b9ddcb4a474073fad57759015cc086c4e2dccb4a4740b4bb517559015cc05da79196ca4a4740a339573959015cc0f2666897ca4a4740af5a3e3759015cc07baccf8bc94a47408cb8a57a57015cc022a98592c94a47404af7297d57015cc0807d74eaca4a4740aae8595a57015cc0153d4bebca4a47409ec7725c57015cc015addc0bcc4a474086cabf9657015cc080ed050bcc4a4740d9c81a9a57015cc03d5464becd4a4740
+  bbox:
+  - -112.0210857
+  - 46.5842757
+  - -112.0209566
+  - 46.5844038
+  index_anchor_offset_m: 1.62
 ---
 
 # 05000408 Armitage, Joshua and Martha, House — sculpting candidate (rebuild)
@@ -67,11 +80,11 @@ foundation height simplified; nine-light grids simplified to mullions.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100011503.py
 model_file: models/montana/carbon/models-by-gers/1ddc54b2-6bd2-4f1f-99a0-3f21afe95ec6.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91463115714285
+  lat: 45.2949609
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000007739db928b3a5bc0b9605fa1c5a54640ee9aeb8f8b3a5bc020240b98c0a54640c563f5fd8a3a5bc0b5e3e198c0a546403cc505fb8a3a5bc035bb4967bba546403920ae41843a5bc07077d66ebba546404b5d8d47843a5bc089dcc2a9c5a546407739db928b3a5bc0b9605fa1c5a54640
+  bbox:
+  - -108.9147689
+  - 45.2947816
+  - -108.9143223
+  - 45.2950947
+  index_anchor_offset_m: 13.67
 ---
 
 # 100011503 — Farmers Trading Company

@@ -12,8 +12,8 @@ gers_id: 8896236e-19f7-442a-8b0d-51f39caab819
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3108695
-lat: 48.1964001
+lon: -114.31082378
+lat: 48.1964322
 eave_height_m: 9.16
 total_height_m: 10.05
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000882.py
 model_file: models/montana/flathead/models-by-gers/8896236e-19f7-442a-8b0d-51f39caab819.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31082378
+  lat: 48.1964322
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000ecccf396e1935cc02c39382229194840a646e867ea935cc0165ffe5426194840dc03beece8935cc0565348e81d194840c381902ce0935cc0480fe8f120194840ecccf396e1935cc02c39382229194840
+  bbox:
+  - -114.311182
+  - 48.1962252
+  - -114.3105575
+  - 48.1965678
+  index_anchor_offset_m: 4.91
 ---
 
 # 94000882 — Federal Building

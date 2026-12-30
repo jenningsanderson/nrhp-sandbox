@@ -12,8 +12,8 @@ gers_id: 68628902-af19-4c5c-b0de-429ed6e8f72c
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9963029
-lat: 46.8719885
+lon: -113.99629072
+lat: 46.87194638
 eave_height_m: 6.5
 total_height_m: 9.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000355.py
 model_file: models/montana/missoula/models-by-gers/68628902-af19-4c5c-b0de-429ed6e8f72c.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99629072
+  lat: 46.87194638
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000009df7ff71c27f5cc08f6d1970966f4740aadf3b20bf7f5cc0a85c3c17a16f47408422275dc47f5cc0e811482ea46f474040b15fc1c77f5cc04ca02d8c996f47409df7ff71c27f5cc08f6d1970966f4740
+  bbox:
+  - -113.9965671
+  - 46.8717785
+  - -113.9960404
+  - 46.8721979
+  index_anchor_offset_m: 4.75
 ---
 
 # 97000355 — Studebaker Building

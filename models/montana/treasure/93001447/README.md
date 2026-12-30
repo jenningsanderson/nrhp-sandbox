@@ -12,8 +12,8 @@ gers_id: 0f74e25e-ce06-47cc-a149-9c89cb0ae45e
 status: finished
 publishable: true
 held_reason: null
-lon: -107.2326299
-lat: 46.2933839
+lon: -107.23264184545455
+lat: 46.2933735
 eave_height_m: 5.37
 total_height_m: 10.85
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/93001447.py
 model_file: models/montana/treasure/models-by-gers/0f74e25e-ce06-47cc-a149-9c89cb0ae45e.gltf
 index: models/montana/treasure/index.yaml
+anchor:
+  lon: -107.23264184545455
+  lat: 46.2933735
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b0000002125d126e2ce5ac006f75ed78a254740c80a7e1be2ce5ac0f610e8a79325474008c08932e5ce5ac031cd74af93254740f07dbb36e5ce5ac01b3bf251902547400e2439aae4ce5ac0f2bb4450902547407f805ab1e4ce5ac054f0cae48a25474002486de2e4ce5ac054f0cae48a2547402cc71ae4e4ce5ac0a279a5d1892547400f8ccdd8e1ce5ac066bd18ca89254740b06c8bd7e1ce5ac0723788d68a2547402125d126e2ce5ac006f75ed78a254740
+  bbox:
+  - -107.2327401
+  - 46.2932675
+  - -107.2325343
+  - 46.2935695
+  index_anchor_offset_m: 1.47
 ---
 
 # 93001447 — Yucca Theatre

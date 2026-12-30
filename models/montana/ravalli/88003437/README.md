@@ -12,8 +12,8 @@ gers_id: 34e26e10-4004-4da1-a347-4ee69105cb59
 status: finished
 publishable: true
 held_reason: null
-lon: -114.4934288
-lat: 46.1307258
+lon: -114.49342063333334
+lat: 46.13074348888889
 eave_height_m: 2.45
 total_height_m: 4.85
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88003437.py
 model_file: models/montana/ravalli/models-by-gers/34e26e10-4004-4da1-a347-4ee69105cb59.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.49342063333334
+  lat: 46.13074348888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000007eda4d95949f5cc01ccf6740bd104740a2ad94af959f5cc0e7035d56bc1047400dac3eb2949f5cc0ee28290bba104740a9e96976939f5cc0bee60b10bb1047407f98ce98939f5cc0f9febc5fbb1047405045e0fe929f5cc058bf3edfbb1047400865d0bf939f5cc03aa05b9ebd104740ae47e17a949f5cc0ab2d2b03bd1047407eda4d95949f5cc01ccf6740bd104740
+  bbox:
+  - -114.4935111
+  - 46.1306776
+  - -114.4933469
+  - 46.1307867
+  index_anchor_offset_m: 2.05
 ---
 
 # 88003437 — Lost Horse Fireman's Cabin (24RA197)

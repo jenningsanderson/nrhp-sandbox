@@ -12,8 +12,8 @@ gers_id: 81b9c512-9e65-4a60-9104-1026795f628f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0901454
-lat: 46.5069954
+lon: -114.09012531538461
+lat: 46.50700178461538
 eave_height_m: 4.35
 total_height_m: 7.3
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000731.py
 model_file: models/montana/ravalli/models-by-gers/81b9c512-9e65-4a60-9104-1026795f628f.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09012531538461
+  lat: 46.50700178461538
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d0000009046aa94c3855cc078cebb56e7404740481b47acc5855cc08a0b9b5ce7404740719af4adc5855cc00df0ee12e6404740bea7cd93c6855cc0cc2e7315e64047407de65196c6855cc0e4486760e4404740f4eed984c5855cc0260ae35de44047401e6e8786c5855cc04a141049e3404740d70c1588c3855cc038d73043e3404740ae8d6786c3855cc0914a0c5de44047404f290a4fc3855cc0914a0c5de4404740c68a1a4cc3855cc00d1e0137e6404740ef65ec95c3855cc0a2ddd737e64047409046aa94c3855cc078cebb56e7404740
+  bbox:
+  - -114.0902458
+  - 46.5069355
+  - -114.090045
+  - 46.5070606
+  index_anchor_offset_m: 1.69
 ---
 
 # 91000731 — Clark, Jennie, House

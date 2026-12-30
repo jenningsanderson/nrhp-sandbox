@@ -12,8 +12,8 @@ gers_id: a6b96fff-21e7-499e-b923-e346d5ab9629
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9972096
-lat: 46.8732825
+lon: -113.99716642000001
+lat: 46.873281
 eave_height_m: 8.06
 total_height_m: 11.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00000874.py
 model_file: models/montana/missoula/models-by-gers/a6b96fff-21e7-499e-b923-e346d5ab9629.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99716642000001
+  lat: 46.873281
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000005bf4a9bece7f5cc0e135f977c76f474063e6a7ddd47f5cc0032e7e09cb6f474093acc3d1d57f5cc0ff34fff9c76f47408abac5b2cf7f5cc0dd3c7a68c46f47405bf4a9bece7f5cc0e135f977c76f4740
+  bbox:
+  - -113.9974255
+  - 46.8731814
+  - -113.9969937
+  - 46.8733837
+  index_anchor_offset_m: 3.29
 ---
 
 # 00000874 — Lenox Flats

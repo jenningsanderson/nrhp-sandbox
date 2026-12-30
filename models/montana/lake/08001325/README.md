@@ -12,8 +12,8 @@ gers_id: d8dca7f5-0c96-4d75-bab9-10cf433d4643
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1034848
-lat: 47.5268723
+lon: -114.10349154444445
+lat: 47.5268834
 eave_height_m: 4.38
 total_height_m: 6.05
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/08001325.py
 model_file: models/montana/lake/models-by-gers/d8dca7f5-0c96-4d75-bab9-10cf433d4643.gltf
 index: models/montana/lake/index.yaml
+anchor:
+  lon: -114.10349154444445
+  lat: 47.5268834
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000007806b243a1865cc078d4981073c34740a8734529a1865cc015ab06616ec3474025afce31a0865cc00fa6176b6ec3474037ecad37a0865cc02025766d6fc3474062461dc29d865cc09198a0866fc3474086c0dbcd9d865cc0964fa09971c34740aff7d15f9e865cc08412c19371c3474014330c699e865cc0d105f52d73c347407806b243a1865cc078d4981073c34740
+  bbox:
+  - -114.1035928
+  - 47.526806
+  - -114.1033788
+  - 47.5269525
+  index_anchor_offset_m: 1.33
 ---
 
 # 08001325 — Olsson, Don E., House and Garage

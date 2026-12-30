@@ -12,8 +12,8 @@ gers_id: 25202282-837c-4618-8901-d6e10ed407d7
 status: finished
 publishable: true
 held_reason: null
-lon: -109.84977
-lat: 47.0264415
+lon: -109.849782
+lat: 47.02635728571429
 eave_height_m: 5.0
 total_height_m: 13.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91001938.py
 model_file: models/montana/judith_basin/models-by-gers/25202282-837c-4618-8901-d6e10ed407d7.gltf
 index: models/montana/judith_basin/index.yaml
+anchor:
+  lon: -109.849782
+  lat: 47.02635728571429
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000338d261763765bc07e5704ff5b8347401b4b581b63765bc023d8b8fe5d83474057b1f84d61765bc0f4531c075e834740f8a8bf5e61765bc0b4e908e06683474044de72f563765bc0e36da5d766834740bb287ae063765bc07e5704ff5b834740338d261763765bc07e5704ff5b834740
+  bbox:
+  - -109.849851
+  - 47.026245
+  - -109.849689
+  - 47.026577
+  index_anchor_offset_m: 9.35
 ---
 
 # 91001938 — Meadowbrook Stock Farm

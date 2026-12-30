@@ -12,8 +12,8 @@ gers_id: b3cbe4eb-610c-4f9a-8b28-cef2e44305ba
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0300043
-lat: 45.6821507
+lon: -111.03000296666667
+lat: 45.6821331
 eave_height_m: 7.0
 total_height_m: 8.87
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001835.py
 model_file: models/montana/gallatin/models-by-gers/b3cbe4eb-610c-4f9a-8b28-cef2e44305ba.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03000296666667
+  lat: 45.6821331
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000009000000b222b42feac15bc00c93a98251d7464069ddabfbecc15bc09b4d918d51d74640bcdb06ffecc15bc07edef9ea4fd746403f02dab1ecc15bc0e91e23ea4fd74640fe405eb4ecc15bc013002da74ed7464094ef6316ebc15bc001c34da14ed74640a0104b14ebc15bc01370bec74fd7464005210f33eac15bc0bf7163c44fd74640b222b42feac15bc00c93a98251d74640
+  bbox:
+  - -111.0300901
+  - 45.6820871
+  - -111.0299186
+  - 45.6821763
+  index_anchor_offset_m: 1.95
 ---
 
 # 87001835 — Newman House

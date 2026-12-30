@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000761.py
 model_file: models/montana/ravalli/models-by-gers/f55f3b8d-175d-4031-8d31-338f053cf900.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.0904249142857
+  lat: 46.50919948571429
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000860c9a4ccb855cc0718b9e002f41474050c82995cb855cc090f238b12c414740b70c384bc9855cc03737a6272c414740a5b84f33c9855cc05a97bfe72c414740dca6d315c7855cc0909614692c4147408e7f55e4c6855cc0e38e37f92d414740860c9a4ccb855cc0718b9e002f414740
+  bbox:
+  - -114.0905507
+  - 46.50916
+  - -114.0902644
+  - 46.5092469
+  index_anchor_offset_m: 1.39
 ---
 
 # 91000761 — Sharp, John, House

@@ -12,8 +12,8 @@ gers_id: 875e29d8-ff0c-4876-8ae4-cfbaeb1a9393
 status: finished
 publishable: true
 held_reason: null
-lon: -108.6734483
-lat: 47.9766897
+lon: -108.67350645555555
+lat: 47.97667655555556
 eave_height_m: 5.29
 total_height_m: 13.85
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005403.py
 model_file: models/montana/blaine/models-by-gers/875e29d8-ff0c-4876-8ae4-cfbaeb1a9393.gltf
 index: models/montana/blaine/index.yaml
+anchor:
+  lon: -108.67350645555555
+  lat: 47.97667655555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000035f169a9172b5bc04a3db08806fd47408c27277f1c2b5bc0819e61c504fd4740f2063d401c2b5bc08d38ae9003fd47406249b9fb1c2b5bc0e1dae44b03fd4740aaca08b91c2b5bc023febc0402fd474039888cfd1b2b5bc03a9caf4802fd474069de16d11b2b5bc0a6c86b6f01fd4740dc07c5fb162b5bc06f67ba3203fd474035f169a9172b5bc04a3db08806fd4740
+  bbox:
+  - -108.673644
+  - 47.9766063
+  - -108.6732778
+  - 47.9767619
+  index_anchor_offset_m: 4.57
 ---
 
 # 100005403 — St. Paul’s Mission Church

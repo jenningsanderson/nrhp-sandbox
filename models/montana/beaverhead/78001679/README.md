@@ -12,8 +12,8 @@ gers_id: 4cca3563-b58b-4aff-9fd5-7e6c7fb6f7e5
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6378259
-lat: 45.216354
+lon: -112.637836275
+lat: 45.216436275
 eave_height_m: 6.73
 total_height_m: 12.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/78001679.py
 model_file: models/montana/beaverhead/models-by-gers/4cca3563-b58b-4aff-9fd5-7e6c7fb6f7e5.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.637836275
+  lat: 45.216436275
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000008000000a60c1cd0d2285cc0327216f6b49b46405e2c0c91d3285cc08b89cdc7b59b464046b6f3fdd4285cc00fd07d39b39b46403b8a73d4d1285cc0ca8b4cc0af9b4640849ecdaacf285cc0a4198ba6b39b46400c9645bcd0285cc01b0236d6b49b4640eeec2b0fd2285cc09146054eb69b4640a60c1cd0d2285cc0327216f6b49b4640
+  bbox:
+  - -112.638
+  - 45.216301
+  - -112.637675
+  - 45.216501
+  index_anchor_offset_m: 9.13
 ---
 
 # 78001679 — Dillon City Library

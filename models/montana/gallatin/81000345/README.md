@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/81000345.py
 model_file: models/montana/gallatin/models-by-gers/fa5fe3da-1bfd-47d1-8868-c98c0a3721c6.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0352124
+  lat: 45.83909234
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000dfc14f1c40c25bc01aa144f064eb46405c56613340c25bc0f30ea6176beb464061df4e2242c25bc0115663096beb4640e44a3d0b42c25bc038e801e264eb4640dfc14f1c40c25bc01aa144f064eb4640
+  bbox:
+  - -111.0352865
+  - 45.8390162
+  - -111.035163
+  - 45.8392057
+  index_anchor_offset_m: 2.27
 ---
 
 # 81000345 — Springhill School

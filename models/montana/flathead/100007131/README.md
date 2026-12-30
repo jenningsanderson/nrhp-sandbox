@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100007131.py
 model_file: models/montana/flathead/models-by-gers/b0ed7afa-fa8c-4f70-b2b7-f19bee9ace50.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.45508380000001
+  lat: 48.9437816
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000f5108dee209d5cc0b6d8edb3ca78484015ac71361d9d5cc009ff2268cc784840de1caed51e9d5cc03b70ce88d2784840bf81c98d229d5cc0e94999d4d0784840f5108dee209d5cc0b6d8edb3ca784840
+  bbox:
+  - -114.455234
+  - 48.943686
+  - -114.454908
+  - 48.943925
+  index_anchor_offset_m: 2.8
 ---
 
 # 100007131 — Kruse, Billy, Cabin

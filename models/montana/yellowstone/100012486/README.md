@@ -12,8 +12,8 @@ gers_id: 530074ee-1f7a-4927-a7e5-53bbe470e9fd
 status: finished
 publishable: true
 held_reason: null
-lon: -108.4963196
-lat: 45.7857504
+lon: -108.49631386666667
+lat: 45.785756388888885
 eave_height_m: 6.67
 total_height_m: 9.05
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100012486.py
 model_file: models/montana/yellowstone/models-by-gers/530074ee-1f7a-4927-a7e5-53bbe470e9fd.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.49631386666667
+  lat: 45.785756388888885
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000c9714cbbbd1f5bc00926edfc91e44640deb87b6fc21f5bc0f24ef4af9be44640ea3587b5c21f5bc00430af6d9be446402a4def87c41f5bc05e0b1fb699e44640d4dd2ba9c91f5bc09cab41f394e44640ed6de987c71f5bc0d4a2998290e446406cddbc27c51f5bc0835ac2908be44640ddf4c2f8c41f5bc06b8ebd288be44640c9714cbbbd1f5bc00926edfc91e44640
+  bbox:
+  - -108.4966834
+  - 45.7854968
+  - -108.4959553
+  - 45.7860012
+  index_anchor_offset_m: 0.8
 ---
 
 # 100012486 — Carpenter Paper Company

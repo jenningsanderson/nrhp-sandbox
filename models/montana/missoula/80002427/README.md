@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002427.py
 model_file: models/montana/missoula/models-by-gers/47c20818-b591-4e51-9605-8ea409d86725.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.0284518
+  lat: 46.85992056
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000011363cbdd2815cc015a930b6106e4740f4f4b63ed1815cc05165bdbd106e4740c5701a47d1815cc0f0f4ef9f136e4740175234c5d2815cc0b4386398136e474011363cbdd2815cc015a930b6106e4740
+  bbox:
+  - -114.0284894
+  - 46.859885
+  - -114.0283963
+  - 46.8599739
+  index_anchor_offset_m: 1.19
 ---
 
 # 80002427 — Gibson, A. J., House

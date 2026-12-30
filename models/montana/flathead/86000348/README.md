@@ -12,8 +12,8 @@ gers_id: 8598a4ec-57a9-41a7-8175-b00e0e54246e
 status: finished
 publishable: true
 held_reason: null
-lon: -113.7641135
-lat: 48.7238362
+lon: -113.7641075
+lat: 48.723848200000006
 eave_height_m: 5.0
 total_height_m: 4.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000348.py
 model_file: models/montana/flathead/models-by-gers/8598a4ec-57a9-41a7-8175-b00e0e54246e.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.7641075
+  lat: 48.723848200000006
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000965d30b8e6705cc0b61fdf94a85c48403694da8be8705cc0044d9539a75c4840bf3566c8e7705cc035c3fccba45c4840f06316ebe5705cc02e5cb11aa65c4840965d30b8e6705cc0b61fdf94a85c4840
+  bbox:
+  - -113.7641935
+  - 48.7237792
+  - -113.7640331
+  - 48.7238947
+  index_anchor_offset_m: 1.4
 ---
 
 # 86000348 — Logan Creek Patrol Cabin

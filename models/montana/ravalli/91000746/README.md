@@ -12,8 +12,8 @@ gers_id: 4f7d4ff9-4f06-4115-9dc8-4904ba612cb7
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0856866
-lat: 46.5074395
+lon: -114.08572605555554
+lat: 46.50744332222222
 eave_height_m: 4.97
 total_height_m: 7.65
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000746.py
 model_file: models/montana/ravalli/models-by-gers/4f7d4ff9-4f06-4115-9dc8-4904ba612cb7.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.08572605555554
+  lat: 46.50744332222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000004917f60f7d855cc03b8501f0f44047406c49fdab7d855cc03b8501f0f4404740a2e991ab7d855cc09cad179ef240474037da160a7d855cc09cad179ef240474037da160a7d855cc0d70d805df240474015b1e31a7a855cc06ccd565ef2404740aa70ba1b7a855cc01767672cf54047404917f60f7d855cc083a7902bf54047404917f60f7d855cc03b8501f0f4404740
+  bbox:
+  - -114.0857954
+  - 46.5073964
+  - -114.0855777
+  - 46.5074821
+  index_anchor_offset_m: 3.05
 ---
 
 # 91000746 — Howe, John G., House

@@ -12,8 +12,8 @@ gers_id: a7d4aa1d-88ba-42d8-b66e-ac396e420f7a
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3070687
-lat: 48.205073
+lon: -114.3070892
+lat: 48.2050778
 eave_height_m: 6.16
 total_height_m: 7.58
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000873.py
 model_file: models/montana/flathead/models-by-gers/a7d4aa1d-88ba-42d8-b66e-ac396e420f7a.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.3070892
+  lat: 48.2050778
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000e5d18db0a8935cc0cd3cb9a6401a4840575f5d15a8935cc06f9c14e63d1a4840f9beb854a5935cc01b0e4b033f1a484070ef1af4a5935cc0a9328cbb411a4840e5d18db0a8935cc0cd3cb9a6401a4840
+  bbox:
+  - -114.307171
+  - 48.205014
+  - -114.306966
+  - 48.205131
+  index_anchor_offset_m: 1.61
 ---
 
 # 94000873 — Billsborough House

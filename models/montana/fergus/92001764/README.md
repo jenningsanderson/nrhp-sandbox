@@ -12,8 +12,8 @@ gers_id: 3161c23c-15a5-45af-92e4-ab6ab89d94ff
 status: finished
 publishable: true
 held_reason: null
-lon: -109.3582475
-lat: 47.0193792
+lon: -109.35821274545455
+lat: 47.019373990909095
 eave_height_m: 3.77
 total_height_m: 9.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001764.py
 model_file: models/montana/fergus/models-by-gers/3161c23c-15a5-45af-92e4-ab6ab89d94ff.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.35821274545455
+  lat: 47.019373990909095
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000c23c1a3ded565bc0e6351bd0778247409303d1eeeb565bc00a96349078824740755d537bec565bc0bbf2b4577a824740d0697121ea565bc0444651b17b824740cf38c3c3ea565bc0cc7f48bf7d82474016270868ec565bc0f0b787ce7c8247407b0382efec565bc06c5d6a847e8247401a1deb3df0565bc0cc0fb79e7c824740df1edf39ef565bc015b47f547982474098a3c7efed565bc07ad514127a824740c23c1a3ded565bc0e6351bd077824740
+  bbox:
+  - -109.3584132
+  - 47.0192814
+  - -109.3580402
+  - 47.019486
+  index_anchor_offset_m: 2.7
 ---
 
 # 92001764 — Mill House

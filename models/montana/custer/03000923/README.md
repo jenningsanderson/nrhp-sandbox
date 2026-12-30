@@ -12,8 +12,8 @@ gers_id: c8dd9bcb-eedd-44d8-a5a1-7311a16fbec8
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8379651
-lat: 46.4043543
+lon: -105.83794521818182
+lat: 46.40434581818182
 eave_height_m: 4.21
 total_height_m: 8.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03000923.py
 model_file: models/montana/custer/models-by-gers/c8dd9bcb-eedd-44d8-a5a1-7311a16fbec8.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.83794521818182
+  lat: 46.40434581818182
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000fbb9579ca0755ac0923b1169c03347409c58969e9f755ac0bbbabe6ac033474025f785a19f755ac0a8435d5ac3334740d2f58e64a0755ac013848659c333474066b56565a0755ac03612b23dc43347406bdf92d2a2755ac04e548039c433474018e137cfa2755ac02c00d75fc0334740d1f2f22aa1755ac080fe3163c03347407edd8e15a1755ac0c1919b3cc03347404fcfbbb1a0755ac0c1919b3cc0334740fbb9579ca0755ac0923b1169c0334740
+  bbox:
+  - -105.8380629
+  - 46.4043041
+  - -105.8378674
+  - 46.4044263
+  index_anchor_offset_m: 1.79
 ---
 
 # 03000923 — Snell, Walrond and Elizabeth, House

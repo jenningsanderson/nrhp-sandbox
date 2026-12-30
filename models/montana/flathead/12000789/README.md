@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/12000789.py
 model_file: models/montana/flathead/models-by-gers/42a1449a-1765-423d-9ef9-febbe2402272.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.33725805833332
+  lat: 48.41116768333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000c00000076f464a398955cc0c9a76cfd99344840f81ff4c78f955cc028b0a5ec99344840450257c38f955cc0749da1139d3448405d2d1cad8f955cc0cbc5cecaac344840f4d6659d96955cc0ef3f8dd6ac344840d173b0a396955cc06e2b627da83448408e08217b98955cc0eba86a82a8344840dc018d8898955cc091966f229f3448409516e41d96955cc0ea99b91b9f3448401eb5d32096955cc0f7f186ea9c3448408e36339f98955cc09eee3cf19c34484076f464a398955cc0c9a76cfd99344840
+  bbox:
+  - -114.3374413
+  - 48.4109474
+  - -114.3368943
+  - 48.4115246
+  index_anchor_offset_m: 11.32
 ---
 
 # 12000789 — Lockridge Medical Clinic

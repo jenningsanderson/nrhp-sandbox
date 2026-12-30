@@ -12,8 +12,8 @@ gers_id: fec2b6ee-848f-4724-aa88-24203df92dca
 status: finished
 publishable: true
 held_reason: null
-lon: -109.7502352
-lat: 46.7507873
+lon: -109.75023048
+lat: 46.750802199999995
 eave_height_m: 4.09
 total_height_m: 5.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100011024.py
 model_file: models/montana/fergus/models-by-gers/fec2b6ee-848f-4724-aa88-24203df92dca.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.75023048
+  lat: 46.750802199999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000e624ef7703705bc027a7d13f1c6047402dfc2a0a05705bc0392c68b51b604740bca2a53c04705bc03c9a345717604740402bd5aa02705bc0bed474e217604740e624ef7703705bc027a7d13f1c604740
+  bbox:
+  - -109.7503076
+  - 46.7507123
+  - -109.7501628
+  - 46.7508621
+  index_anchor_offset_m: 1.69
 ---
 
 # 100011024 — Manley’s General Store

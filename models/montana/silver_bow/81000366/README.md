@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/81000366.py
 model_file: models/montana/silver_bow/models-by-gers/9e5c2815-4edf-43c4-a63b-afc4915f2d91.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.48651485999999
+  lat: 45.98441226
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000089fbd9d9211f5cc09d07c1f407fe4640ff7e8c14251f5cc03dd175e107fe464094f947df241f5cc0db2ed91df7fd46401e7695a4211f5cc0cf24fb31f7fd464089fbd9d9211f5cc09d07c1f407fe4640
+  bbox:
+  - -112.4866382
+  - 45.9841039
+  - -112.4864284
+  - 45.9846178
+  index_anchor_offset_m: 5.85
 ---
 
 # 81000366 — Silver Bow County Poor Farm Hospital

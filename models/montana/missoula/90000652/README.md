@@ -12,8 +12,8 @@ gers_id: ee1179e2-46b1-4780-b5de-178cc416f9a6
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9928258
-lat: 46.8747187
+lon: -113.99282868333334
+lat: 46.874734466666666
 eave_height_m: 9.0
 total_height_m: 11.9
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000652.py
 model_file: models/montana/missoula/models-by-gers/ee1179e2-46b1-4780-b5de-178cc416f9a6.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99282868333334
+  lat: 46.874734466666666
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000600000001964b998a7f5cc0990b0165f86f47407073cf5f8d7f5cc0a40fa7ddf96f47401c72d8228e7f5cc0704ad466f76f474073fedc86877f5cc0f4f2e093f36f4740cd1bcccb867f5cc017a9e628f66f474001964b998a7f5cc0990b0165f86f4740
+  bbox:
+  - -113.9930503
+  - 46.8746209
+  - -113.9926023
+  - 46.8748128
+  index_anchor_offset_m: 1.76
 ---
 
 # 90000652 — Atlantic Hotel

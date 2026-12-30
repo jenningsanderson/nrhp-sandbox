@@ -12,8 +12,8 @@ gers_id: 50974928-6cfd-46f8-9219-887d5f323802
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1132788
-lat: 46.3127696
+lon: -114.11325916666667
+lat: 46.31275967777778
 eave_height_m: 5.33
 total_height_m: 14.1
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002430.py
 model_file: models/montana/ravalli/models-by-gers/50974928-6cfd-46f8-9219-887d5f323802.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.11325916666667
+  lat: 46.31275967777778
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000009372f7393e875cc0795ff0c407284740ec7541333e875cc0428875f4092847402c00d75f40875cc0fbc10a010a284740f75f426040875cc0781101e209284740af377bb141875cc0488d64ea09284740a9328cbb41875cc07a1d71c80628474063d4b5f63e875cc0d925aab7062847400fd65af33e875cc0611d22c9072847409372f7393e875cc0795ff0c407284740
+  bbox:
+  - -114.113387
+  - 46.312705
+  - -114.1131714
+  - 46.3128053
+  index_anchor_offset_m: 1.87
 ---
 
 # 80002430 — Brooks Hotel

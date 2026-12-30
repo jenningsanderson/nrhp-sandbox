@@ -12,8 +12,8 @@ gers_id: cbb15199-a367-4aff-9e88-cdca7b77aed7
 status: finished
 publishable: true
 held_reason: null
-lon: -106.4506225
-lat: 48.0076086
+lon: -106.45057814444445
+lat: 48.00753941111111
 eave_height_m: 8.03
 total_height_m: 14.55
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001077.py
 model_file: models/montana/valley/models-by-gers/cbb15199-a367-4aff-9e88-cdca7b77aed7.gltf
 index: models/montana/valley/index.yaml
+anchor:
+  lon: -106.45057814444445
+  lat: 48.00753941111111
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000007777ae39d19c5ac0f7b1dd98f900484067bf492eda9c5ac0b9dd70c4ff0048407d5468c5dc9c5ac08cb96b09f90048400ef3e505d89c5ac0be1b66c3f5004840d9f39084d89c5ac0d6bf907af4004840bce6559dd59c5ac0313fdc7af2004840ab083719d59c5ac0fa53f4d1f3004840462f59cbd39c5ac0ad461becf20048407777ae39d19c5ac0f7b1dd98f9004840
+  bbox:
+  - -106.4509748
+  - 48.0073999
+  - -106.4502701
+  - 48.0078054
+  index_anchor_offset_m: 8.33
 ---
 
 # 83001077 — Fort Peck Theatre

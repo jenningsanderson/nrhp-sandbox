@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000315.py
 model_file: models/montana/chouteau/models-by-gers/f4ce56cd-7660-4a2a-aebf-f0d71ddfc257.gltf
 index: models/montana/chouteau/index.yaml
+anchor:
+  lon: -110.2493387
+  lat: 48.0148212
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000f4932012f48f5bc0543a58ffe701484017612fb9f68f5bc089f1f510e80148406a7693cef68f5bc0b6e4a727e201484048a98427f48f5bc015ede016e2014840f4932012f48f5bc0543a58ffe7014840
+  bbox:
+  - -110.2494389
+  - 48.0147122
+  - -110.2492719
+  - 48.0148946
+  index_anchor_offset_m: 2.33
 ---
 
 # 97000315 — Virgelle Mercantile and Virgelle State Bank

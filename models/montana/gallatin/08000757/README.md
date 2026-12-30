@@ -12,8 +12,8 @@ gers_id: 9bf55aeb-df42-48f4-b266-019b8790243e
 status: finished
 publishable: true
 held_reason: null
-lon: -111.6452841
-lat: 45.8254879
+lon: -111.64524868571428
+lat: 45.82551454285714
 eave_height_m: 6.06
 total_height_m: 11.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/08000757.py
 model_file: models/montana/gallatin/models-by-gers/9bf55aeb-df42-48f4-b266-019b8790243e.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.64524868571428
+  lat: 45.82551454285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000002d9622f94ae95bc08bdc781cabe94640b63412fc4ae95bc0deee40f8abe94640c06092254ee95bc0c07971e2abe94640a807bb174ee95bc0696e2af7a7e94640454eba884ae95bc045227e0fa8e94640d408a2934ae95bc0491bfd1eabe946402d9622f94ae95bc08bdc781cabe94640
+  bbox:
+  - -111.6453947
+  - 45.8254384
+  - -111.6451742
+  - 45.8255606
+  index_anchor_offset_m: 4.03
 ---
 
 # 08000757 — Stateler Memorial Methodist Church

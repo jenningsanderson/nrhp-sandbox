@@ -12,8 +12,8 @@ gers_id: 1d9b595b-14aa-4aee-9adf-07f16705437a
 status: finished
 publishable: true
 held_reason: null
-lon: -110.1994006
-lat: 47.5182013
+lon: -110.19939356
+lat: 47.51820606
 eave_height_m: 3.0
 total_height_m: 3.84
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98000888.py
 model_file: models/montana/chouteau/models-by-gers/1d9b595b-14aa-4aee-9adf-07f16705437a.gltf
 index: models/montana/chouteau/index.yaml
+anchor:
+  lon: -110.19939356
+  lat: 47.51820606
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000e3d1867c28c5bc0b13b383355c247403d484f91c38c5bc0c97d062f55c24740b4a95f8ec38c5bc0f302eca353c24740859e2864c28c5bc0dbc01da853c247400e3d1867c28c5bc0b13b383355c24740
+  bbox:
+  - -110.1994365
+  - 47.5181775
+  - -110.1993647
+  - 47.5182251
+  index_anchor_offset_m: 0.75
 ---
 
 # 98000888 — Square Butte Jail

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002416.py
 model_file: models/montana/gallatin/models-by-gers/5f93691a-b6e9-44c1-8f86-0599b0bdd439.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03759413333334
+  lat: 45.67839845
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000006000000ca92944f6ac25bc0406f850bd4d64640af0793e263c25bc06aee320dd4d646407a67fee263c25bc08cb8a57ad7d6464024e131f268c25bc06239f878d7d646405e526b506ac25bc0cd792178d7d64640ca92944f6ac25bc0406f850bd4d64640
+  bbox:
+  - -111.0377389
+  - 45.6783461
+  - -111.0373465
+  - 45.6784509
+  index_anchor_offset_m: 4.0
 ---
 
 # 80002416 — Barnett, R. T., and Company Building

@@ -12,8 +12,8 @@ gers_id: 9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5183058
-lat: 45.780419
+lon: -108.51829742857142
+lat: 45.78039985714286
 eave_height_m: 6.42
 total_height_m: 13.4
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/77000823.py
 model_file: models/montana/yellowstone/models-by-gers/9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.51829742857142
+  lat: 45.78039985714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000001a6cea3c2a215bc084d89942e7e34640d7fa22a12d215bc0b35c363ae7e34640067fbf982d215bc09ed0eb4fe2e34640782634492c215bc09ed0eb4fe2e34640782634492c215bc063d2df4be1e3464032aeb8382a215bc0334e4354e1e346401a6cea3c2a215bc084d89942e7e34640
+  bbox:
+  - -108.51841
+  - 45.780313
+  - -108.518202
+  - 45.780495
+  index_anchor_offset_m: 2.21
 ---
 
 # 77000823 — O'Donnell, I. D., House

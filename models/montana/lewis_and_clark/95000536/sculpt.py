@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/95000536.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Cuthbert House: 2.5-story Queen Anne red brick, slate foundation, hipped main + gable rear wing, full 2-story octagonal south bay, east porch spans front wraps SE to bay with pedimented entry gable, oval window angled NE corner, projecting gable dormer/balconet, angled front corners. Photos east/south/NE/west viewed.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -112.03236554285715, lat 46.59104094285714; GERS 301834de-2657-4572-9031-9a15a055e085;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -97,5 +97,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, compact=False, catch_value_error=True, final_stage=4)
+             wall_color=WALL4, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

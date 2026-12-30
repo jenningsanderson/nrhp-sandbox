@@ -12,8 +12,8 @@ gers_id: c9084bf9-e6a3-4c4e-91d5-40b890476409
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4293061
-lat: 47.0624854
+lon: -109.4292889
+lat: 47.0624844
 eave_height_m: 5.81
 total_height_m: 5.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000062.py
 model_file: models/montana/fergus/models-by-gers/c9084bf9-e6a3-4c4e-91d5-40b890476409.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4292889
+  lat: 47.0624844
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000004b129557785b5bc036d1425dff8747407a79f0c9795b5bc06407f071018847404aaa00297b5b5bc071e9f3acff8747401b43a5b6795b5bc043b34698fd8747404b129557785b5bc036d1425dff874740
+  bbox:
+  - -109.4293921
+  - 47.0624266
+  - -109.4292201
+  - 47.0625441
+  index_anchor_offset_m: 1.31
 ---
 
 # 86000062 — House at 618 West Janeaux

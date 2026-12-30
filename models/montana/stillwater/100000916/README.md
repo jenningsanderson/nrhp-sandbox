@@ -12,8 +12,8 @@ gers_id: 556aac8b-87c8-458e-b703-bf75a65aac5e
 status: finished
 publishable: true
 held_reason: null
-lon: -109.5244643
-lat: 45.4078873
+lon: -109.52444402
+lat: 45.407885480000004
 eave_height_m: 4.89
 total_height_m: 10.35
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100000916.py
 model_file: models/montana/stillwater/models-by-gers/556aac8b-87c8-458e-b703-bf75a65aac5e.gltf
 index: models/montana/stillwater/index.yaml
+anchor:
+  lon: -109.52444402
+  lat: 45.407885480000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000081ef91288f615bc0565f025c35b446405753a3a190615bc0314f9dfd37b44640fca5457d92615bc03ed57cf035b446402742340491615bc063e5e14e33b4464081ef91288f615bc0565f025c35b44640
+  bbox:
+  - -109.524566
+  - 45.4078158
+  - -109.5243627
+  - 45.4079587
+  index_anchor_offset_m: 1.6
 ---
 
 # 100000916 — Pelton, Charles and Gladys, House

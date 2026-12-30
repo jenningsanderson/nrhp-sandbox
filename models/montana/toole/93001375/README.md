@@ -12,8 +12,8 @@ gers_id: 11161fc4-7681-4b91-8e1e-344314172024
 status: finished
 publishable: true
 held_reason: null
-lon: -111.6450985
-lat: 48.6938305
+lon: -111.64508000000001
+lat: 48.6938354
 eave_height_m: 5.0
 total_height_m: 12.3
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/93001375.py
 model_file: models/montana/toole/models-by-gers/11161fc4-7681-4b91-8e1e-344314172024.gltf
 index: models/montana/toole/index.yaml
+anchor:
+  lon: -111.64508000000001
+  lat: 48.6938354
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000052ee3ec747e95bc042959a3dd05848401b2b31cf4ae95bc042959a3dd05848401b2b31cf4ae95bc061e28fa2ce58484052ee3ec747e95bc061e28fa2ce58484052ee3ec747e95bc042959a3dd0584840
+  bbox:
+  - -111.645191
+  - 48.693806
+  - -111.645006
+  - 48.693855
+  index_anchor_offset_m: 1.46
 ---
 
 # 93001375 — Bethany Lutheran Church

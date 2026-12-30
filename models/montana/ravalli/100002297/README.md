@@ -12,8 +12,8 @@ gers_id: 25256328-6c01-41cd-a32b-60923447afc4
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9114722
-lat: 46.2074697
+lon: -113.9114636
+lat: 46.20746924
 eave_height_m: 3.0
 total_height_m: 7.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100002297.py
 model_file: models/montana/ravalli/models-by-gers/25256328-6c01-41cd-a32b-60923447afc4.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -113.9114636
+  lat: 46.20746924
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000db47b8da547a5cc03afeb04a8e1a4740f88bd992557a5cc06ff7cd588f1a47406fd34444567a5cc0f96a47718e1a47401cef8e8c557a5cc0c4712a638d1a4740db47b8da547a5cc03afeb04a8e1a4740
+  bbox:
+  - -113.9115153
+  - 46.2074398
+  - -113.9114291
+  - 46.2074996
+  index_anchor_offset_m: 0.66
 ---
 
 # 100002297 — Gird Point Lookout

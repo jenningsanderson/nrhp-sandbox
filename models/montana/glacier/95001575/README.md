@@ -12,8 +12,8 @@ gers_id: 16f3c54c-2077-40e2-9e1f-3cce7ee87a23
 status: finished
 publishable: true
 held_reason: null
-lon: -113.5211328
-lat: 48.6941944
+lon: -113.52114672
+lat: 48.694195920000006
 eave_height_m: 3.0
 total_height_m: 5.23
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001575.py
 model_file: models/montana/glacier/models-by-gers/16f3c54c-2077-40e2-9e1f-3cce7ee87a23.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -113.52114672
+  lat: 48.694195920000006
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000d16f044e5b615cc078b1d58adb584840fb647be35a615cc0ba02c067da5848406161d22959615cc0191f662fdb584840a8df85ad59615cc0e3056c62dc584840d16f044e5b615cc078b1d58adb584840
+  bbox:
+  - -113.5211978
+  - 48.6941652
+  - -113.5210671
+  - 48.6942256
+  index_anchor_offset_m: 1.04
 ---
 
 # 95001575 — Roes Creek Campground Camptender's Cabin

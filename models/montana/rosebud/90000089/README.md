@@ -12,8 +12,8 @@ gers_id: 4eca5637-8133-46dd-9259-db183c9e2db5
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6762342
-lat: 46.2675614
+lon: -106.67625625555556
+lat: 46.26760477777778
 eave_height_m: 8.55
 total_height_m: 12.3
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000089.py
 model_file: models/montana/rosebud/models-by-gers/4eca5637-8133-46dd-9259-db183c9e2db5.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.67625625555556
+  lat: 46.26760477777778
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 010300000001000000090000002a08d45144ab5ac07573f1b73d224740b227261447ab5ac05a47551344224740ab64b61a48ab5ac031b43a3943224740db72897e48ab5ac07ec1131f44224740997dc3e949ab5ac0c617edf142224740ab306c8349ab5ac0d20d5e0542224740870f36864aab5ac09138752f41224740be2e68c647ab5ac0bea1f0d93a2247402a08d45144ab5ac07573f1b73d224740
+  bbox:
+  - -106.6764236
+  - 46.267421
+  - -106.6760449
+  - 46.2677039
+  index_anchor_offset_m: 5.09
 ---
 
 # 90000089 — First Presbyterian Church and Manse

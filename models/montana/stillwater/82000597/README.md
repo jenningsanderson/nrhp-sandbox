@@ -13,8 +13,8 @@ gers_id: fa0c2d6d-f0c9-4a25-b19a-8b9430468138
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2536516
-lat: 45.6409834
+lon: -109.25364551818183
+lat: 45.64097030909091
 eave_height_m: 6.22
 total_height_m: 9.7
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82000597.py
 model_file: models/montana/stillwater/models-by-gers/fa0c2d6d-f0c9-4a25-b19a-8b9430468138.gltf
 index: models/montana/stillwater/index.yaml
+anchor:
+  lon: -109.25364551818183
+  lat: 45.64097030909091
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000ed365e703c505bc0b71cf9cd0ed246404b395fec3d505bc07541d8840fd24640b600231e3f505bc0e30973710ad246402e6b07c83c505bc031934d5e09d24640705a95e93c505bc0f01989d008d24640c4471f4e3b505bc08bf8f31208d24640d656ec2f3b505bc01338239408d24640060fd3be39505bc00e4dd9e907d2464013a91f8a38505bc0823d810b0dd24640d1feac9e38505bc064f6c3190dd24640ed365e703c505bc0b71cf9cd0ed24640
+  bbox:
+  - -109.2538524
+  - 45.6408665
+  - -109.2534509
+  - 45.6410986
+  index_anchor_offset_m: 1.52
 ---
 
 # 82000597 — Norton, W. H., House

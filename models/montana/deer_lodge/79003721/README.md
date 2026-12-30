@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79003721.py
 model_file: models/montana/deer_lodge/models-by-gers/e8e177cd-4d16-4fcf-a3eb-be87b8170d8d.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.94927322000001
+  lat: 46.12930812
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/missoula-singles-churn/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000048761d1be3c5cc0e911fea089104740e6b809adbd3c5cc0092c25709010474090d0e000c43c5cc0a9a7ea799210474077fea325c53c5cc01e4d9aab8b104740048761d1be3c5cc0e911fea089104740
+  bbox:
+  - -112.9495329
+  - 46.1292001
+  - -112.9490769
+  - 46.1294701
+  index_anchor_offset_m: 3.86
 ---
 
 # 79003721 — Ancient Order of Hibernians Hall

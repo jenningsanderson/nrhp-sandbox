@@ -12,8 +12,8 @@ gers_id: eee6f413-02d5-416e-85c4-163d35225910
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9809624
-lat: 46.8614808
+lon: -113.98098672
+lat: 46.86148896
 eave_height_m: 5.0
 total_height_m: 11.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85002515.py
 model_file: models/montana/missoula/models-by-gers/eee6f413-02d5-416e-85c4-163d35225910.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.98098672
+  lat: 46.86148896
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000aae8b413ca7e5cc01866fc56466e4740aae8b413ca7e5cc0aebb79aa436e4740a7c4bf19c67e5cc0aebb79aa436e4740a7c4bf19c67e5cc01866fc56466e4740aae8b413ca7e5cc01866fc56466e4740
+  bbox:
+  - -113.9810838
+  - 46.86144
+  - -113.9808411
+  - 46.8615216
+  index_anchor_offset_m: 2.06
 ---
 
 # 85002515 — Prescott, Clarence R., House

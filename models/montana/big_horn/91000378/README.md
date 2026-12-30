@@ -12,8 +12,8 @@ gers_id: bded8cdd-af32-4da5-a4f9-5cd40a8a5404
 status: finished
 publishable: true
 held_reason: null
-lon: -107.6071886
-lat: 45.7360193
+lon: -107.60714182857143
+lat: 45.73604808571429
 eave_height_m: 5.3
 total_height_m: 10.57
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000378.py
 model_file: models/montana/big_horn/models-by-gers/bded8cdd-af32-4da5-a4f9-5cd40a8a5404.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.60714182857143
+  lat: 45.73604808571429
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000857cd0b3d9e65ac013c6600f37de4640605b9ab6dae65ac06dc9aa0837de4640a8380ebcdae65ac09c7521b138de46404d3dc1b4dee65ac00183499638de464035e4e9a6dee65ac009803b9a34de46407f60d8abd9e65ac0b5aff2ba34de4640857cd0b3d9e65ac013c6600f37de4640
+  bbox:
+  - -107.6073429
+  - 45.7359803
+  - -107.6070356
+  - 45.7361051
+  index_anchor_offset_m: 4.83
 ---
 
 # 91000378 — Reno Apartments

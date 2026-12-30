@@ -12,8 +12,8 @@ gers_id: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
 status: finished
 publishable: true
 held_reason: null
-lon: -105.4650081
-lat: 48.7730938
+lon: -105.46501917777778
+lat: 48.77314176666667
 eave_height_m: 4.31
 total_height_m: 10.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000503.py
 model_file: models/montana/daniels/models-by-gers/9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5.gltf
 index: models/montana/daniels/index.yaml
+anchor:
+  lon: -105.46501917777778
+  lat: 48.77314176666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000e35b0eaac35d5ac0ab7c2a02f7624840673dc626c35d5ac06a317898f6624840d7c1c1dec45d5ac01f8c33e1f26248405bd7c3f2c25d5ac049111956f1624840b054bc36c05d5ac01c1e673ff7624840a977a7f1c15d5ac09f6c14a3f86248405503835ac25d5ac0a55d96c0f762484055e9dd0ec35d5ac03ad5b551f8624840e35b0eaac35d5ac0ab7c2a02f7624840
+  bbox:
+  - -105.465141
+  - 48.77299
+  - -105.4648568
+  - 48.7732128
+  index_anchor_offset_m: 5.36
 ---
 
 # 97000503 — Daniels, Mansfield A., House

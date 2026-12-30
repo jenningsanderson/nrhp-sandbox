@@ -12,8 +12,8 @@ gers_id: 083dddf4-14df-4406-ab59-80d4c134e1a2
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0948305
-lat: 46.4329537
+lon: -114.09479244444444
+lat: 46.4329636
 eave_height_m: 5.7
 total_height_m: 9.1
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000504.py
 model_file: models/montana/ravalli/models-by-gers/083dddf4-14df-4406-ab59-80d4c134e1a2.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09479244444444
+  lat: 46.4329636
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000ceb4b39e10865cc02159c0046e3747408ba2ac8413865cc06e241aee6d374740afee586c13865cc01e9ac3ff67374740f200608610865cc0d1ce691668374740ce9daa8c10865cc07dcad69f693747406faf16e90f865cc0fa47dfa469374740c8c969f40f865cc02864e76d6c37474027b8fd9710865cc0abe6de686c374740ceb4b39e10865cc02159c0046e374740
+  bbox:
+  - -114.0949413
+  - 46.4328613
+  - -114.0947211
+  - 46.433045
+  index_anchor_offset_m: 3.12
 ---
 
 # 97000504 — Etna School

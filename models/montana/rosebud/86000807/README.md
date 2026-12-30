@@ -12,8 +12,8 @@ gers_id: 09201d6c-a003-40da-aa30-2fda4cefe8ba
 status: finished
 publishable: true
 held_reason: null
-lon: -106.675213
-lat: 46.2677702
+lon: -106.67522256666666
+lat: 46.26780951111111
 eave_height_m: 5.0
 total_height_m: 18.6
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000807.py
 model_file: models/montana/rosebud/models-by-gers/09201d6c-a003-40da-aa30-2fda4cefe8ba.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.67522256666666
+  lat: 46.26780951111111
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 01030000000100000009000000ceb2ddf332ab5ac0831cefe94522474085cc954135ab5ac0fd3f98254b224740c1caa14536ab5ac03feda64a4a224740cc47ad8b36ab5ac0b61d09ea4a224740307777ae39ab5ac0466e9747482247402aff5a5e39ab5ac01d098f9147224740f4b74e6d3aab5ac0fa7a63ad462247403799a72938ab5ac0328c608841224740ceb2ddf332ab5ac0831cefe945224740
+  bbox:
+  - -106.6754411
+  - 46.2676249
+  - -106.6749849
+  - 46.2679183
+  index_anchor_offset_m: 4.41
 ---
 
 # 86000807 — Rosebud County Courthouse

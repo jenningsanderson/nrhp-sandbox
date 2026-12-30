@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82000592.py
 model_file: models/montana/gallatin/models-by-gers/d4503b43-6797-4130-b0bd-298e586946a7.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.176541
+  lat: 45.775705040000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000105839b448cb5bc07abda02a4be34640318fa1084ecb5bc0d1c2afa250e34640e8d0330752cb5bc04654f2fb48e34640c7b0d4c44ccb5bc013c9a18f43e34640105839b448cb5bc07abda02a4be34640
+  bbox:
+  - -111.1768816
+  - 45.7754993
+  - -111.1763125
+  - 45.7758983
+  index_anchor_offset_m: 4.45
 ---
 
 # 82000592 — Belgrade City Hall and Jail

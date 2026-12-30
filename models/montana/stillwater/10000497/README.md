@@ -12,8 +12,8 @@ gers_id: a53fa712-7730-4ac0-8d47-1243d43eab3f
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9151768
-lat: 45.6304626
+lon: -108.91520572857142
+lat: 45.63048312857143
 eave_height_m: 2.62
 total_height_m: 11.59
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/10000497.py
 model_file: models/montana/stillwater/models-by-gers/a53fa712-7730-4ac0-8d47-1243d43eab3f.gltf
 index: models/montana/stillwater/index.yaml
+anchor:
+  lon: -108.91520572857142
+  lat: 45.63048312857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000a88aa9f4933a5bc003644392b4d04640af642200933a5bc0abb420efb0d0464027e60fbc903a5bc0a51fc319b2d0464056500768913a5bc021d912a8b4d04640eaf29ce3923a5bc0aa7a9ee4b3d04640b5ae2c2c933a5bc0f1b09af8b4d04640a88aa9f4933a5bc003644392b4d04640
+  bbox:
+  - -108.9152805
+  - 45.6303996
+  - -108.9150839
+  - 45.6305228
+  index_anchor_offset_m: 3.2
 ---
 
 # 10000497 — United Methodist Episcopal Church

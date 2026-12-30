@@ -12,8 +12,8 @@ gers_id: 32e4711f-c941-4473-8f40-a4317236a8e4
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9944407
-lat: 46.8763375
+lon: -113.99441772
+lat: 46.87634142
 eave_height_m: 7.69
 total_height_m: 7.69
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000645.py
 model_file: models/montana/missoula/models-by-gers/32e4711f-c941-4473-8f40-a4317236a8e4.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99441772
+  lat: 46.87634142
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000005a187d60a27f5cc03dcc03fd2a70474010296101a77f5cc00503be912f70474080b0f8f2a77f5cc0e9f582aa2c704740dc69c6fda27f5cc0eb01f390297047405a187d60a27f5cc03dcc03fd2a704740
+  bbox:
+  - -113.9946258
+  - 46.8762685
+  - -113.9942857
+  - 46.8764517
+  index_anchor_offset_m: 1.8
 ---
 
 # 90000645 — Brunswick Hotel

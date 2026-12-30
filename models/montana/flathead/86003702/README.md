@@ -12,8 +12,8 @@ gers_id: acc2a5e6-9eca-4141-bfdc-77b7e2df4e43
 status: finished
 publishable: true
 held_reason: null
-lon: -113.4602728
-lat: 48.4151139
+lon: -113.46026212
+lat: 48.41510562
 eave_height_m: 5.0
 total_height_m: 4.41
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003702.py
 model_file: models/montana/flathead/models-by-gers/acc2a5e6-9eca-4141-bfdc-77b7e2df4e43.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.46026212
+  lat: 48.41510562
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000006ff113c745d5cc0ddfcd016213548407156444d745d5cc0f4d60ae4233548407c9f05fc755d5cc0296096d1233548401148d3ea755d5cc013865c042135484006ff113c745d5cc0ddfcd01621354840
+  bbox:
+  - -113.4603262
+  - 48.4150701
+  - -113.4602194
+  - 48.4151578
+  index_anchor_offset_m: 1.21
 ---
 
 # 86003702 — Upper Park Creek Patrol Cabin

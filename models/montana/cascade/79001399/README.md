@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001399.py
 model_file: models/montana/cascade/models-by-gers/b22561e9-6e57-4ab8-abe4-cdc0936a7c4d.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.68687493333333
+  lat: 47.54058373333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000f00000044a2d0b2eeeb5bc09be5b2d139c5474097ae601bf1eb5bc02a7288b839c5474055bfd2f9f0eb5bc0ce39782634c54740a515df50f8eb5bc07adff8da33c54740041e1840f8eb5bc09f1d705d31c54740bedc274701ec5bc0abcb290131c54740dcf5d21401ec5bc0a489778027c54740bf44bc75feeb5bc015fda19927c5474001344a97feeb5bc06687f8872dc547403a799109f8eb5bc0e96514cb2dc54740f2b22616f8eb5bc0f3ab394030c5474028f1b913eceb5bc05871aab530c54740b1a6b228eceb5bc0b020cd5834c5474003b34291eeeb5bc03fada23f34c5474044a2d0b2eeeb5bc09be5b2d139c54740
+  bbox:
+  - -111.687578
+  - 47.540268
+  - -111.686284
+  - 47.540827
+  index_anchor_offset_m: 18.54
 ---
 
 # 79001399 — Adam's, J. C., Stone Barn

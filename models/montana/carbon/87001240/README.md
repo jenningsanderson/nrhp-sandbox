@@ -12,8 +12,8 @@ gers_id: 4f7f798f-3d95-4f05-b572-ba4e5ac9559c
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9120478
-lat: 45.2959602
+lon: -108.91205904
+lat: 45.295952
 eave_height_m: 2.55
 total_height_m: 8.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001240.py
 model_file: models/montana/carbon/models-by-gers/4f7f798f-3d95-4f05-b572-ba4e5ac9559c.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91205904
+  lat: 45.295952
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000040a374e95f3a5bc0816154ade0a546404769801c5e3a5bc03468e89fe0a54640820e04125e3a5bc06889df5ee3a546407c48f8de5f3a5bc04a42226de3a5464040a374e95f3a5bc0816154ade0a54640
+  bbox:
+  - -108.912104
+  - 45.2959175
+  - -108.9119916
+  - 45.296003
+  index_anchor_offset_m: 1.26
 ---
 
 # 87001240 — Heatherington Boarding House

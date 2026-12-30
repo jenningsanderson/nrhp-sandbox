@@ -12,8 +12,8 @@ gers_id: aa05111a-103d-46ff-94c2-7f50cfb70e3b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0208487
-lat: 48.5180922
+lon: -114.02085502
+lat: 48.518096639999996
 eave_height_m: 3.0
 total_height_m: 6.95
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003695.py
 model_file: models/montana/flathead/models-by-gers/aa05111a-103d-46ff-94c2-7f50cfb70e3b.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.02085502
+  lat: 48.518096639999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000005d68531a56815cc0414a4794514248404526851e56815cc0b3c3a92050424840a5ec3e1155815cc03646a11b50424840bd2e0d0d55815cc0c4cc3e8f514248405d68531a56815cc0414a479451424840
+  bbox:
+  - -114.0208813
+  - 48.5180697
+  - -114.0208161
+  - 48.5181146
+  index_anchor_offset_m: 0.68
 ---
 
 # 86003695 — Apgar Fire Lookout

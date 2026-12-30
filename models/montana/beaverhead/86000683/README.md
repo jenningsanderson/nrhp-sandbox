@@ -12,8 +12,8 @@ gers_id: 22a5c24b-5518-4ae5-a8ee-09237654fa20
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6382938
-lat: 45.2160569
+lon: -112.63834096000001
+lat: 45.216057660000004
 eave_height_m: 7.32
 total_height_m: 10.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000683.py
 model_file: models/montana/beaverhead/models-by-gers/22a5c24b-5518-4ae5-a8ee-09237654fa20.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.63834096000001
+  lat: 45.216057660000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000005f2118acdd285cc04bf95ae1a79b4640c13bf9f4d8285cc006312b6fa29b4640819df6efd5285cc0f299ec9fa79b46401f8315a7da285cc0a2a24511ad9b46405f2118acdd285cc04bf95ae1a79b4640
+  bbox:
+  - -112.6385298
+  - 45.2158946
+  - -112.6380577
+  - 45.2162191
+  index_anchor_offset_m: 3.7
 ---
 
 # 86000683 — US Post Office--Dillon Main

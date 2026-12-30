@@ -12,8 +12,8 @@ gers_id: 4872de5f-e292-4f41-b440-141a7929b95f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0921922
-lat: 46.3457727
+lon: -114.09218252000001
+lat: 46.34577854
 eave_height_m: 2.27
 total_height_m: 4.15
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88003141.py
 model_file: models/montana/ravalli/models-by-gers/4872de5f-e292-4f41-b440-141a7929b95f.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09218252000001
+  lat: 46.34577854
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000dee11bafe5855cc0ae31433e432c4740e3f7db43e7855cc06c70c740432c474042171e45e7855cc03e682c50412c47403d015eb0e5855cc07f29a84d412c4740dee11bafe5855cc0ae31433e432c4740
+  bbox:
+  - -114.0922406
+  - 46.3457429
+  - -114.0921438
+  - 46.3458024
+  index_anchor_offset_m: 0.98
 ---
 
 # 88003141 — Popham Ranch

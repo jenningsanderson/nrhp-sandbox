@@ -12,8 +12,8 @@ gers_id: b4001dca-e04e-455d-9024-fdace2f53f4b
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9701775
-lat: 45.4848715
+lon: -108.97019459999999
+lat: 45.4848724
 eave_height_m: 5.0
 total_height_m: 6.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000885.py
 model_file: models/montana/carbon/models-by-gers/b4001dca-e04e-455d-9024-fdace2f53f4b.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.97019459999999
+  lat: 45.4848724
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t4/phase1.json
+  footprint_wkb_hex: 010300000001000000050000003561fbc9183e5bc0c24eb16a10be46401d39d219183e5bc02e39ee940ebe46401e87c1fc153e5bc06ff4311f10be464036afeaac163e5bc0030af5f411be46403561fbc9183e5bc0c24eb16a10be4640
+  bbox:
+  - -108.970263
+  - 45.48482
+  - -108.970092
+  - 45.484923
+  index_anchor_offset_m: 1.34
 ---
 
 # 86000885 — Baker and Lovering Store

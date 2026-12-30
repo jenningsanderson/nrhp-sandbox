@@ -12,8 +12,8 @@ gers_id: 6e782de1-3187-48d3-9a76-c9f0e43d7a1f
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9145863
-lat: 45.2959042
+lon: -108.91468757777778
+lat: 45.29594367777778
 eave_height_m: 6.45
 total_height_m: 11.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001237.py
 model_file: models/montana/carbon/models-by-gers/6e782de1-3187-48d3-9a76-c9f0e43d7a1f.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91468757777778
+  lat: 45.29594367777778
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000296849368d3a5bc0dc700e8ddda546407b8505f7833a5bc0e275fd82dda546402887aaf3833a5bc07a0e76d4e2a546409bfeec478a3a5bc0210b2cdbe2a546403cdfaa468a3a5bc0266607a6e4a54640a65eb7088c3a5bc0e4a48ba8e4a54640067ef9098c3a5bc0df49b0dde2a54640a0c959338d3a5bc0740987dee2a54640296849368d3a5bc0dc700e8ddda54640
+  bbox:
+  - -108.9148689
+  - 45.2958225
+  - -108.9143037
+  - 45.2960406
+  index_anchor_offset_m: 9.05
 ---
 
 # 87001237 — Glidden Mercantile

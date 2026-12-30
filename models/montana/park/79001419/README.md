@@ -12,8 +12,8 @@ gers_id: 70df7e7f-5b1a-4262-a4de-dcb1feaae771
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5458966
-lat: 45.6670645
+lon: -110.5459204
+lat: 45.6670634
 eave_height_m: 2.63
 total_height_m: 6.85
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001419.py
 model_file: models/montana/park/models-by-gers/70df7e7f-5b1a-4262-a4de-dcb1feaae771.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.5459204
+  lat: 45.6670634
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000efc517edf1a25bc08044132862d546402b1213d4f0a25bc02861a6ed5fd546402d7aa702eea25bc0158e209562d54640f12dac1befa25bc03eedf0d764d54640efc517edf1a25bc08044132862d54640
+  bbox:
+  - -110.546016
+  - 45.66699
+  - -110.545777
+  - 45.66714
+  index_anchor_offset_m: 1.86
 ---
 
 # 79001419 — Trowbridge Dairy

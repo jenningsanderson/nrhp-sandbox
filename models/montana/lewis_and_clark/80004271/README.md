@@ -9,8 +9,8 @@ gers_id: a0b57902-2ef9-4687-a2ae-ddc6125c5e8b
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0415516
-lat: 46.5906696
+lon: -112.04154597647059
+lat: 46.590658805882356
 eave_height_m: 4.71
 total_height_m: 8.38
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.04154597647059
+  lat: 46.590658805882356
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000001100000003475dc6a8025cc0150b32b89c4b474085a97702ab025cc0f7f186ea9c4b474085d78926ab025cc0b1378cdd994b47404a4cab7caa025cc03abf72ce994b474091291f82aa025cc070bec74f994b474014538e6ea9025cc0940a7437994b47409e7e5017a9025cc08ea960f9984b4740b67b03dda8025cc0f3e49a02994b474009d91e62a8025cc02ffd4b52994b4740a4b789a4a7025cc0c3bc2253994b47406f17f5a4a7025cc0a5d189a9994b474022aef776a6025cc0cf5037ab994b474081cd3978a6025cc0b045c1429c4b47403904334ba7025cc01b86ea419c4b47403904334ba7025cc021e7fd7f9c4b47408c721f6fa8025cc08c27277f9c4b474003475dc6a8025cc0150b32b89c4b4740
+  bbox:
+  - -112.0416962
+  - 46.5906059
+  - -112.0414102
+  - 46.5907262
+  index_anchor_offset_m: 1.27
 ---
 
 # 80004271 Evans, Christmas Gift, House — sculpting candidate (rebuild from scratch)
@@ -70,11 +83,11 @@ rear wing fenestration inferred.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

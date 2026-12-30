@@ -12,8 +12,8 @@ gers_id: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
 status: finished
 publishable: true
 held_reason: null
-lon: -111.5696791
-lat: 46.6294082
+lon: -111.5696131888889
+lat: 46.6294192
 eave_height_m: 4.18
 total_height_m: 6.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/76001119.py
 model_file: models/montana/broadwater/models-by-gers/1206b7d7-ea35-47f7-9cbd-e9e132f1e761.gltf
 index: models/montana/broadwater/index.yaml
+anchor:
+  lon: -111.5696131888889
+  lat: 46.6294192
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000cc7c073f71e45bc002d9469792504740f3fd79bf76e45bc0b47d7ece935047408e356d1077e45bc039961c1c915047405206b3ae76e45bc01b214d069150474005977d0d77e45bc03a747ade8d5047401e1032da74e45bc02fb253628d504740c482b17474e45bc05781b5c590504740f657d98871e45bc0ce13742090504740cc7c073f71e45bc002d9469792504740
+  bbox:
+  - -111.5697671
+  - 46.6293147
+  - -111.569412
+  - 46.6295107
+  index_anchor_offset_m: 5.18
 ---
 
 # 76001119 — Rankin Ranch

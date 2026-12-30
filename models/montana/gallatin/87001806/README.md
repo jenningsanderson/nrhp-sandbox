@@ -12,8 +12,8 @@ gers_id: ae55add7-bc6d-426d-86bd-7498cc1c0b75
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0383787
-lat: 45.6811276
+lon: -111.03836745999999
+lat: 45.68114224
 eave_height_m: 6.5
 total_height_m: 8.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001806.py
 model_file: models/montana/gallatin/models-by-gers/ae55add7-bc6d-426d-86bd-7498cc1c0b75.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03836745999999
+  lat: 45.68114224
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000dd0c37e073c25bc028017b9631d74640b2fa7ec575c25bc09946938b31d746409aa1a7b775c25bc0016663ca2cd74640c5b35fd273c25bc090204bd52cd74640dd0c37e073c25bc028017b9631d74640
+  bbox:
+  - -111.0384382
+  - 45.6810544
+  - -111.0383192
+  - 45.6812008
+  index_anchor_offset_m: 1.84
 ---
 
 # 87001806 — House at 22 West Lamme

@@ -12,8 +12,8 @@ gers_id: d05d5dfb-e81f-40d7-9031-006eb850658c
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5338385
-lat: 45.6679756
+lon: -110.53383762000001
+lat: 45.66798874
 eave_height_m: 4.17
 total_height_m: 6.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001413.py
 model_file: models/montana/park/models-by-gers/d05d5dfb-e81f-40d7-9031-006eb850658c.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.53383762000001
+  lat: 45.66798874
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000209feb562aa25bc0e1af6e6182d54640f5300ff42ba25bc071b8454f80d5464020cdfd7a2aa25bc03117a7107ed5464080db6edd28a25bc036cea62380d54640209feb562aa25bc0e1af6e6182d54640
+  bbox:
+  - -110.5339327
+  - 45.6679097
+  - -110.5337442
+  - 45.6680414
+  index_anchor_offset_m: 1.45
 ---
 
 # 79001413 — Harvat Ranch

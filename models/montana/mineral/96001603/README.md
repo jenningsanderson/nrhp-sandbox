@@ -12,8 +12,8 @@ gers_id: 0cbc9038-483b-4c81-b503-a0d76c00ea49
 status: finished
 publishable: true
 held_reason: null
-lon: -114.476281
-lat: 47.0024021
+lon: -114.47623805999999
+lat: 47.0023805
 eave_height_m: 4.37
 total_height_m: 8.03
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96001603.py
 model_file: models/montana/mineral/models-by-gers/0cbc9038-483b-4c81-b503-a0d76c00ea49.gltf
 index: models/montana/mineral/index.yaml
+anchor:
+  lon: -114.47623805999999
+  lat: 47.0023805
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000934ec9de779e5cc0a43c4e2c4b8047405279e008779e5cc01f80d4264e804740d10bd2e77e9e5cc071b43e405280474012e1babd7f9e5cc0f570b8454f804740934ec9de779e5cc0a43c4e2c4b804740
+  bbox:
+  - -114.4765467
+  - 47.0022941
+  - -114.4760153
+  - 47.0025101
+  index_anchor_offset_m: 4.04
 ---
 
 # 96001603 — Railroad Depot

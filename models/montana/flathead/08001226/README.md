@@ -12,8 +12,8 @@ gers_id: dd0576e4-d9eb-4010-84c0-6d89025254a5
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9952967
-lat: 48.5369203
+lon: -113.99531196000001
+lat: 48.536936780000005
 eave_height_m: 5.0
 total_height_m: 7.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/08001226.py
 model_file: models/montana/flathead/models-by-gers/dd0576e4-d9eb-4010-84c0-6d89025254a5.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.99531196000001
+  lat: 48.536936780000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000009294f430b47f5cc08e2e2581bc4448404b896e07b47f5cc0ea2faafbb6444840f893e7b0b17f5cc06de0b31ab7444840409f6ddab17f5cc011df2ea0bc4448409294f430b47f5cc08e2e2581bc444840
+  bbox:
+  - -113.995373
+  - 48.5368342
+  - -113.9952204
+  - 48.5370064
+  index_anchor_offset_m: 2.14
 ---
 
 # 08001226 — Sherwood Lodge

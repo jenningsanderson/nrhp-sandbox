@@ -12,8 +12,8 @@ gers_id: 6dc38878-1e2f-4fe7-8928-6f8727af9c3e
 status: finished
 publishable: true
 held_reason: null
-lon: -108.4842994
-lat: 45.8058585
+lon: -108.48426260000001
+lat: 45.805857
 eave_height_m: 5.0
 total_height_m: 8.9
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07000578.py
 model_file: models/montana/yellowstone/models-by-gers/6dc38878-1e2f-4fe7-8928-6f8727af9c3e.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.48426260000001
+  lat: 45.805857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000032207bbdfb1e5bc0a5bdc11726e746409a0645f3001f5bc06823d74d29e74640dbdb2dc9011f5bc07bf65ca626e7464073f56393fc1e5bc0890cab7823e7464032207bbdfb1e5bc0a5bdc11726e74640
+  bbox:
+  - -108.484484
+  - 45.80577
+  - -108.484115
+  - 45.805948
+  index_anchor_offset_m: 2.86
 ---
 
 # 07000578 — Ruth, Harold and Marion, House

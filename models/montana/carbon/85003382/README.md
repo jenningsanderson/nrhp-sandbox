@@ -12,8 +12,8 @@ gers_id: 2c558c2d-a17e-4245-ad8b-eb477e122a50
 status: finished
 publishable: true
 held_reason: null
-lon: -109.244681
-lat: 45.1876544
+lon: -109.24470386666667
+lat: 45.187655299999996
 eave_height_m: 5.0
 total_height_m: 8.05
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85003382.py
 model_file: models/montana/carbon/models-by-gers/2c558c2d-a17e-4245-ad8b-eb477e122a50.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -109.24470386666667
+  lat: 45.187655299999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000bbd6dea7aa4f5bc0323d618907984640d218ada3aa4f5bc0f8a6e9b303984640088ecbb8a94f5bc0f8a6e9b303984640088ecbb8a94f5bc0a0c37c790198464033a31f0da74f5bc0a0c37c79019846401c615111a74f5bc086cb2a6c06984640d9c7afc4a84f5bc0c78ca669069846406e8786c5a84f5bc0323d618907984640bbd6dea7aa4f5bc0323d618907984640
+  bbox:
+  - -109.244791
+  - 45.187545
+  - -109.244571
+  - 45.18773
+  index_anchor_offset_m: 1.8
 ---
 
 # 85003382 — Warila Boarding House and Sauna

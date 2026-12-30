@@ -12,8 +12,8 @@ gers_id: a98d4f48-9b7e-4db4-a764-b2a1e587e8e9
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0941498
-lat: 46.5079703
+lon: -114.09424013333334
+lat: 46.50798966666667
 eave_height_m: 4.99
 total_height_m: 15.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000762.py
 model_file: models/montana/ravalli/models-by-gers/a98d4f48-9b7e-4db4-a764-b2a1e587e8e9.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09424013333334
+  lat: 46.50798966666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000013d6c6d809865cc0cd49deef0641474013d6c6d809865cc0108d936703414740e5a2b5fd06865cc0108d936703414740e5a2b5fd06865cc0052dc9a6014147401c80684103865cc0706df2a5014147405220fd4003865cc0d72da7a90a4147407193ac1e0b865cc06ced7daa0a4147403cf3171f0b865cc0cd49deef0641474013d6c6d809865cc0cd49deef06414740
+  bbox:
+  - -114.0944288
+  - 46.5078628
+  - -114.0939486
+  - 46.508138
+  index_anchor_offset_m: 7.24
 ---
 
 # 91000762 — Stevensville Feed Mill

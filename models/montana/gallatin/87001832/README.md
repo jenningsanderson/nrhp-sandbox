@@ -12,8 +12,8 @@ gers_id: 5b6c2866-d781-4b75-b1e0-4e4d57145bfb
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0299828
-lat: 45.6781709
+lon: -111.02999616
+lat: 45.67816364
 eave_height_m: 4.3
 total_height_m: 8.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001832.py
 model_file: models/montana/gallatin/models-by-gers/5b6c2866-d781-4b75-b1e0-4e4d57145bfb.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.02999616
+  lat: 45.67816364
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000500000081502855ecc15bc032642b1ecdd6464088a3062eeac15bc0bbeb110fcdd646402368cc24eac15bc08a75aa7ccfd646401c15ee4becc15bc096ad9a8ccfd6464081502855ecc15bc032642b1ecdd64640
+  bbox:
+  - -111.0300496
+  - 45.6781329
+  - -111.029916
+  - 45.6782089
+  index_anchor_offset_m: 1.31
 ---
 
 # 87001832 — Rouse House

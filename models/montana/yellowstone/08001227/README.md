@@ -12,8 +12,8 @@ gers_id: 5601c4c2-c51b-47a4-ab53-79c0f3e3c984
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5025377
-lat: 45.7809051
+lon: -108.50251531428572
+lat: 45.78089162857143
 eave_height_m: 2.99
 total_height_m: 9.05
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/08001227.py
 model_file: models/montana/yellowstone/models-by-gers/5601c4c2-c51b-47a4-ab53-79c0f3e3c984.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50251531428572
+  lat: 45.78089162857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000006943b40c27205bc0fb73d190f1e34640202922c32a205bc0156f641ef9e346404f93196f2b205bc022c1f979f8e346407efd101b2c205bc02e138fd5f7e34640c817a36428205bc07f582547f0e346409eb29aae27205bc06d01a1f5f0e346406943b40c27205bc0fb73d190f1e34640
+  bbox:
+  - -108.502692
+  - 45.7807702
+  - -108.5023834
+  - 45.78104
+  index_anchor_offset_m: 2.29
 ---
 
 # 08001227 — L and L Building

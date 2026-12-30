@@ -12,8 +12,8 @@ gers_id: 5db72624-a8db-4146-807c-b345fe3437e8
 status: finished
 publishable: true
 held_reason: null
-lon: -114.2889909
-lat: 45.8377973
+lon: -114.28898224
+lat: 45.83780388
 eave_height_m: 3.32
 total_height_m: 7.5
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100002044.py
 model_file: models/montana/ravalli/models-by-gers/5db72624-a8db-4146-807c-b345fe3437e8.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.28898224
+  lat: 45.83780388
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000e9503c1d7e925cc05d8d47043eeb4640b9af5ea07f925cc0b15d90e33deb46409b3a8f8a7f925cc08e5fd3de3beb4640cbdb6c077e925cc0a6cfb3fe3beb4640e9503c1d7e925cc05d8d47043eeb4640
+  bbox:
+  - -114.2890397
+  - 45.8377646
+  - -114.2889422
+  - 45.8378301
+  index_anchor_offset_m: 0.99
 ---
 
 # 100002044 — Boulder Point Lookout

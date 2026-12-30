@@ -12,8 +12,8 @@ gers_id: 59ffd6c3-1c7c-4d0b-8ab1-7ff2e89e60ed
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3356323
-lat: 48.4135888
+lon: -114.33568215555556
+lat: 48.413598844444444
 eave_height_m: 6.5
 total_height_m: 10.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/02000766.py
 model_file: models/montana/flathead/models-by-gers/59ffd6c3-1c7c-4d0b-8ab1-7ff2e89e60ed.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.33568215555556
+  lat: 48.413598844444444
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000006747aaef7c955cc001a19a37f33448400b4c5de880955cc0837fb67af33448408ee55df580955cc0b62fa017ee3448408fa67a327f955cc062314514ee344840141b3dc87c955cc00f05d8eced3448407758970975955cc087c5a86bed3448406532c11575955cc036ce01ddf234484028ddf18178955cc0d1c0d9f7f23448406747aaef7c955cc001a19a37f3344840
+  bbox:
+  - -114.335996
+  - 48.4134955
+  - -114.3352684
+  - 48.4136804
+  index_anchor_offset_m: 3.85
 ---
 
 # 02000766 — Great Northern Railway Passenger and Freight Depot and Division Office

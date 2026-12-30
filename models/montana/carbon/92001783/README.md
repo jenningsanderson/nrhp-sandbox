@@ -12,8 +12,8 @@ gers_id: a3f2ddab-8b07-417c-9649-4c4462e89423
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9095245
-lat: 45.3920647
+lon: -108.90950108571428
+lat: 45.392098471428575
 eave_height_m: 4.53
 total_height_m: 9.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001783.py
 model_file: models/montana/carbon/models-by-gers/a3f2ddab-8b07-417c-9649-4c4462e89423.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90950108571428
+  lat: 45.392098471428575
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/carbon-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000007000000090d0e40343a5bc04c39baa530b2464097ad50ff343a5bc023ba0ca430b246408c8c6901353a5bc022e2e65432b24640d204e511373a5bc03a24b55032b246405587dc0c373a5bc0b9b365af2db24640b60eb33c343a5bc060b01bb62db24640090d0e40343a5bc04c39baa530b24640
+  bbox:
+  - -108.9096112
+  - 45.3920192
+  - -108.9094383
+  - 45.392161
+  index_anchor_offset_m: 4.16
 ---
 
 # 92001783 — Suydam, Hester E., Boarding House

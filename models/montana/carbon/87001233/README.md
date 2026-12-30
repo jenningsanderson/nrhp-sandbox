@@ -12,8 +12,8 @@ gers_id: 417e47f0-b142-48be-a3fb-ea43bbb9c791
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9086665
-lat: 45.2931771
+lon: -108.90870140909091
+lat: 45.29318355454546
 eave_height_m: 4.47
 total_height_m: 8.85
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001233.py
 model_file: models/montana/carbon/models-by-gers/417e47f0-b142-48be-a3fb-ea43bbb9c791.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90870140909091
+  lat: 45.29318355454546
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b000000d40a783e283a5bc0fe1e060484a54640c3a5be87263a5bc0635a400d84a54640993d1a98263a5bc0bf1c870b8aa54640395dbb59283a5bc05ae14c028aa546407a1e3757283a5bc0b4a217ff88a54640568ad3ff283a5bc061a4bcfb88a54640038c78fc283a5bc0264a8caf87a5464003194ba2283a5bc04fc939b187a5464050fbad9d283a5bc056a64ef685a5464051888043283a5bc08025fcf785a54640d40a783e283a5bc0fe1e060484a54640
+  bbox:
+  - -108.9087524
+  - 45.2930913
+  - -108.9086017
+  - 45.2932753
+  index_anchor_offset_m: 2.83
 ---
 
 # 87001233 — Forsman House

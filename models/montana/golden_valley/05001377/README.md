@@ -12,8 +12,8 @@ gers_id: f12cb2ab-2e58-407d-a6ac-a12501f865ed
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9383754
-lat: 46.2954505
+lon: -108.93834340000001
+lat: 46.29546626
 eave_height_m: 5.21
 total_height_m: 8.35
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/05001377.py
 model_file: models/montana/golden_valley/models-by-gers/f12cb2ab-2e58-407d-a6ac-a12501f865ed.gltf
 index: models/montana/golden_valley/index.yaml
+anchor:
+  lon: -108.93834340000001
+  lat: 46.29546626
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000a1e69ab80b3c5bc017c2c5e5d325474063d0aee7103c5bc0db334b02d4254740da48c8f6103c5bc0ba13ecbfce254740185fb4c70b3c5bc0f6a166a3ce254740a1e69ab80b3c5bc017c2c5e5d3254740
+  bbox:
+  - -108.9385354
+  - 46.2953686
+  - -108.9382154
+  - 46.2955325
+  index_anchor_offset_m: 3.02
 ---
 
 # 05001377 — Adams Hotel

@@ -9,8 +9,8 @@ gers_id: a1bba443-eab6-4fcb-8560-0017c169fe9c
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0324695
-lat: 46.5898489
+lon: -112.03236787777777
+lat: 46.58981124444445
 eave_height_m: 5.88
 total_height_m: 12.4
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.03236787777777
+  lat: 46.58981124444445
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000390ce6af10025cc000e9f6ed7f4b47403ca06cca15025cc0f2e615f4834b4740d042024617025cc0e22b7068804b4740fd49213512025cc055698b6b7c4b474056da3dd411025cc06d63a2f77c4b4740eb6e9eea10025cc01a7fec3f7c4b474069064c3b10025cc0606d31e47d4b4740d388f43611025cc0960a2aaa7e4b4740390ce6af10025cc000e9f6ed7f4b4740
+  bbox:
+  - -112.0326705
+  - 46.5897293
+  - -112.0322407
+  - 46.5899644
+  index_anchor_offset_m: 8.82
 ---
 
 # 02000724 Temple Emanu-El — sculpting candidate (rebuild from scratch)
@@ -71,11 +84,11 @@ metal rear stair simplified.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00000335.py
 model_file: models/montana/missoula/models-by-gers/e7482634-40c3-4e56-8307-d2f61698c4bb.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99849552222223
+  lat: 46.87659262222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000078472124e67f5cc0b4bd2720377047401e9ac3ffe77f5cc09cbdd82038704740b8e287efe97f5cc0ab55606d317047408fc536a9e87f5cc0942d37bd307047403078e283e87f5cc01c6d663e317047406607a6e4e67f5cc0e19c6c5e307047403184526ae57f5cc0d90f0c7b357047407ebf3d74e67f5cc0d8c7540b3670474078472124e67f5cc0b4bd272037704740
+  bbox:
+  - -113.9986533
+  - 46.8764761
+  - -113.9983774
+  - 46.8767129
+  index_anchor_offset_m: 2.89
 ---
 
 # 00000335 — Mrs. Lydia McCaffery's Furnished Rooms

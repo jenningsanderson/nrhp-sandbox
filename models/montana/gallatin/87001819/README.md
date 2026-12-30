@@ -12,8 +12,8 @@ gers_id: a5b18019-ba3c-4033-a95e-7c92db9b740b
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0375092
-lat: 45.6779465
+lon: -111.03749040000001
+lat: 45.6779897
 eave_height_m: 10.36
 total_height_m: 11.96
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001819.py
 model_file: models/montana/gallatin/models-by-gers/a5b18019-ba3c-4033-a95e-7c92db9b740b.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03749040000001
+  lat: 45.6779897
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000070000002d5a25fd62c25bc02a36e675c4d64640865d6ff662c25bc002e08e26cdd6464090f9804067c25bc0141d6e2ccdd646401998704367c25bc0e6bee666c9d64640e7ab3f1d6ac25bc0cf7c186bc9d64640050a06216ac25bc02431f77fc4d646402d5a25fd62c25bc02a36e675c4d64640
+  bbox:
+  - -111.0377276
+  - 45.6778705
+  - -111.0372902
+  - 45.6781364
+  index_anchor_offset_m: 4.99
 ---
 
 # 87001819 — Bozeman YMCA

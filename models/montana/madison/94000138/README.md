@@ -12,8 +12,8 @@ gers_id: 5d01b323-0235-49ae-94a4-2835e9bee1eb
 status: finished
 publishable: true
 held_reason: null
-lon: -112.1967245
-lat: 45.4558385
+lon: -112.1966682
+lat: 45.455862
 eave_height_m: 3.18
 total_height_m: 8.45
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000138.py
 model_file: models/montana/madison/models-by-gers/5d01b323-0235-49ae-94a4-2835e9bee1eb.gltf
 index: models/montana/madison/index.yaml
+anchor:
+  lon: -112.1966682
+  lat: 45.455862
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000b5dfda89920c5cc01e3526c45cba46403929cc7b9c0c5cc0b51a12f758ba4640994baab69b0c5cc0da8cd31055ba4640fdbfeac8910c5cc044a7e7dd58ba4640b5dfda89920c5cc01e3526c45cba4640
+  bbox:
+  - -112.197051
+  - 45.455721
+  - -112.196398
+  - 45.455956
+  index_anchor_offset_m: 5.11
 ---
 
 # 94000138 — Rossiter, H. D., Building

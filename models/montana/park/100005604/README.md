@@ -12,8 +12,8 @@ gers_id: 606d596f-b6b1-4ef3-a7c8-5db44b77fbc2
 status: finished
 publishable: true
 held_reason: null
-lon: -110.554191
-lat: 45.6663787
+lon: -110.55419971428572
+lat: 45.66632031428571
 eave_height_m: 11.19
 total_height_m: 22.86
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005604.py
 model_file: models/montana/park/models-by-gers/606d596f-b6b1-4ef3-a7c8-5db44b77fbc2.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.55419971428572
+  lat: 45.66632031428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000093c4927277a35bc0976eb7c94dd546402630421d7ba35bc03f9182024ad546405d91f35979a35bc0e83d84a746d54640cff34cd477a35bc0e7374c3448d546400a3dac8177a35bc01704a09b47d546403b0f385c75a35bc06fe70cd649d5464093c4927277a35bc0976eb7c94dd54640
+  bbox:
+  - -110.5543893
+  - 45.6662187
+  - -110.5540381
+  - 45.6664364
+  index_anchor_offset_m: 6.49
 ---
 
 # 100005604 — Billy Miles & Bros. Grain Elevator

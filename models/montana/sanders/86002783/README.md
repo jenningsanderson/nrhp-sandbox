@@ -12,8 +12,8 @@ gers_id: e1f3d238-d657-49d5-8f26-b9232a35d748
 status: finished
 publishable: true
 held_reason: null
-lon: -115.3465975
-lat: 47.5966076
+lon: -115.34657108000002
+lat: 47.59661236
 eave_height_m: 4.25
 total_height_m: 7.6
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002783.py
 model_file: models/montana/sanders/models-by-gers/e1f3d238-d657-49d5-8f26-b9232a35d748.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.34657108000002
+  lat: 47.59661236
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ba2ccb7c2cd65cc08ea2186a5ecc47402347df4930d65cc09f7d9bb45fcc47401de32fd230d65cc08fa850dd5ccc4740e968b0042dd65cc0e90df7915bcc4740ba2ccb7c2cd65cc08ea2186a5ecc4740
+  bbox:
+  - -115.3467298
+  - 47.5965445
+  - -115.3464653
+  - 47.5966707
+  index_anchor_offset_m: 2.05
 ---
 
 # 86002783 — Bedard House

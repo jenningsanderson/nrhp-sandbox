@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001778.py
 model_file: models/montana/carbon/models-by-gers/00cb6ed1-e36c-4667-b881-fb92db0e125e.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90841576666668
+  lat: 45.39204498888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/carbon-churn/phase1.json
+  footprint_wkb_hex: 0103000000010000001b0000008065a549293a5bc040715bb631b246401333b1af2b3a5bc01cf79caa31b24640de7b139e2b3a5bc09188df032ab2464001bcaa58213a5bc02071d9322ab24640136f53f2203a5bc0035e66d828b246409c0d43f5203a5bc05c2d663a2ab2464007db3e9a203a5bc0d307dc0429b2464072ed5575203a5bc0f17cab1a29b2464038dbdc981e3a5bc0c1f80e2329b24640f71cfdd41d3a5bc0d3bf249529b24640f1170edf1d3a5bc0a19fa9d72db246407369577c1e3a5bc04ea14ed42db246405c2789801e3a5bc0be3c539e2fb24640ba6ea532203a5bc08280c6962fb24640dee8633e203a5bc0aa49f08634b24640d70b4ff9213a5bc0d9cd8c7e34b24640a770a9ef213a5bc04177932930b246409bf39da9213a5bc04d6d043d2fb2464048f542a6213a5bc06ce80bc62db24640bd8ffef2243a5bc0f56ff2b62db2464064e8d841253a5bc06b2a8bc22eb24640ec246c89263a5bc059edabbc2eb24640f2406491263a5bc034f1b33632b24640c2b68f26283a5bc08df4fd2f32b24640b695a828283a5bc087318e3633b246409dc36b4d293a5bc00ab4853133b246408065a549293a5bc040715bb631b24640
+  bbox:
+  - -108.9089164
+  - 45.3918715
+  - -108.9080708
+  - 45.392228
+  index_anchor_offset_m: 23.41
 ---
 
 # 92001778 — IOOF Hall and Fromberg Co-operative Mercantile Building

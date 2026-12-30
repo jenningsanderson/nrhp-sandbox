@@ -12,8 +12,8 @@ gers_id: 19f9440c-6dcd-473b-a9cf-eb05076f33ff
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7351091
-lat: 46.3960206
+lon: -112.7350812
+lat: 46.39599716
 eave_height_m: 6.06
 total_height_m: 9.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100009074.py
 model_file: models/montana/powell/models-by-gers/19f9440c-6dcd-473b-a9cf-eb05076f33ff.gltf
 index: models/montana/powell/index.yaml
+anchor:
+  lon: -112.7350812
+  lat: 46.39599716
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000042435abe092f5cc007b06df6ac32474043fe3e88092f5cc0dfbb7262b4324740b77bb94f0e2f5cc0cddab7a4b4324740ed6069850e2f5cc0f5ceb238ad32474042435abe092f5cc007b06df6ac324740
+  bbox:
+  - -112.7352613
+  - 46.3959034
+  - -112.7349568
+  - 46.3961378
+  index_anchor_offset_m: 3.36
 ---
 
 # 100009074 — Robworth Apartments

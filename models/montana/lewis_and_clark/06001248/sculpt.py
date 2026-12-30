@@ -13,7 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(REPO/"pipeline")); sys.path.insert(0, str(REPO/"pipeline/manual"))
-from sculpt_lib import Frame, install_panelization, footprint_anchor, ModelSpec, write_model, run_frame_stages
+from sculpt_lib import Frame, install_panelization, ModelSpec, write_model, run_frame_stages
 import build_nrhp_models as bm
 from manual_lib import Builder, plain_texture, P
 from render_gltf_png import render
@@ -21,17 +21,27 @@ REF, GERS, NAME = "06001248", "bb0ba44d-3e99-4917-aba3-054748655028", "Fisk, Rob
 WALL, ROOF, ACCENT, TEXTURE = [0.9, 0.85, 0.72, 1], [0.3, 0.26, 0.22, 1], [0.2, 0.22, 0.26, 1], "clapboard"
 EAVE, TOTAL = 6.6, 9.6
 NOTE = "TEXT-ONLY (Photos PDF not digitized). Eave 6.6m/ridge 9.6m inferred from two stories + attic; Overture ML height 4.12m set aside."
-ANCHOR = (-112.03294478947369, 46.58741396842105)  # verified sculpt origin, models/model-anchors.json
+ANCHOR = (-112.03294478947369, 46.58741396842105)  # verified sculpt origin, county index.yaml anchor
 
 def footprint_pts():
-    return footprint_anchor(REPO, GERS, ANCHOR)
+    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
+    # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
+    # explicit bespoke geometry below is unchanged by this substitution.
+    return [
+    [1.483, 5.221], [-2.763, 7.664], [-5.8, 3.088], [-4.101, 2.115],
+    [-5.042, 0.037], [-6.963, 0.7], [-8.386, 0.435], [-9.64, -1.655],
+    [-9.151, -2.981], [1.124, -8.972], [3.534, -4.805], [6.525, -6.529],
+    [6.755, -6.043], [8.139, -6.751], [11.528, -0.77], [4.383, 3.673],
+    [4.383, 4.69], [2.509, 5.663],
+    ]
 
 
 SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, NOTE, photo_credit='NRHP nomination (see README.md)')
-def write_candidate(B, slug, stage=3):
-    return write_model(SPEC, B.g, HERE, slug, stage=stage, extras={
+def write_candidate(B, slug):
+    return write_model(SPEC, B.g, HERE, slug, extras={
         "nrhpRef": REF, "gersId": GERS, "anchorLonLat": list(ANCHOR),
-        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), models/model-anchors.json",
+        "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), county index.yaml anchor",
         "heightNote": NOTE,
         "inference": "Bespoke manual sculpt from nomination evidence (README.md); "
                      "no photo textures; unseen elevations inferred and labelled."})

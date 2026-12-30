@@ -12,8 +12,8 @@ gers_id: 872030d9-6951-41f6-a6fa-9f3ac54239d2
 status: finished
 publishable: true
 held_reason: null
-lon: -105.3090967
-lat: 46.7912638
+lon: -105.30907154444445
+lat: 46.79122198888889
 eave_height_m: 5.77
 total_height_m: 12.6
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/78001689.py
 model_file: models/montana/prairie/models-by-gers/872030d9-6951-41f6-a6fa-9f3ac54239d2.gltf
 index: models/montana/prairie/index.yaml
+anchor:
+  lon: -105.30907154444445
+  lat: 46.79122198888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000059411da0c5535ac0f1ed02ca4b65474051f9d7f2ca535ac0b0fe74a84b6547403fa5efdaca535ac0fbc8529044654740db58e432c9535ac08a833a9b4465474052baf42fc9535ac09074bcb8436547403b53e8bcc6535ac09cacacc8436547402f3201bfc6535ac060d67a7544654740b32d5e87c5535ac09b92077d4465474059411da0c5535ac0f1ed02ca4b654740
+  bbox:
+  - -105.309262
+  - 46.7911292
+  - -105.3089312
+  - 46.7913754
+  index_anchor_offset_m: 5.0
 ---
 
 # 78001689 — Grandey Elementary School

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/01000116.py
 model_file: models/montana/flathead/models-by-gers/dadd18da-f37f-4792-8d0e-34e6b80a20ba.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.75590362
+  lat: 48.52724574
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000cf4653e25f705cc0ad1ee6817e4348409e8bd01962705cc07e6c37667e434840455a74fc61705cc07a0327367a4348407615f7c45f705cc015f6fe507a434840cf4653e25f705cc0ad1ee6817e434840
+  bbox:
+  - -113.7559876
+  - 48.5271671
+  - -113.7558453
+  - 48.5272982
+  index_anchor_offset_m: 1.73
 ---
 
 # 01000116 — Harrison Lake Patrol Cabin

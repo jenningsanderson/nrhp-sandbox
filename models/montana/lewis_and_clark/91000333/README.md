@@ -9,8 +9,8 @@ gers_id: 47ba322d-a181-4887-b4e3-c09b0ec0b99a
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0406163
-lat: 46.5924572
+lon: -112.04059304545454
+lat: 46.59245614545455
 eave_height_m: 5.85
 total_height_m: 9.58
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.04059304545454
+  lat: 46.59245614545455
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000001ec6a4bf97025cc0ab819ce6d34b4740ac808cca97025cc0279710bdd64b4740dc77561c98025cc068588cbad64b474071372d1d98025cc080f67efed64b4740bdce3c6f99025cc01bbb44f5d64b4740290f666e99025cc0a41419c2d64b4740c2120f289b025cc0ebda83b5d64b4740f296ab1f9b025cc0b771d586d44b474005dac29899025cc0462cbd91d44b47407c3bd39599025cc05e8830d9d34b47401ec6a4bf97025cc0ab819ce6d34b4740
+  bbox:
+  - -112.04072
+  - 46.5924026
+  - -112.040512
+  - 46.5924986
+  index_anchor_offset_m: 1.78
 ---
 
 # 91000333 Olsen House — sculpting candidate (rebuild from scratch, tranche A)
@@ -37,7 +50,7 @@ Agent: daca2d77-0bf2-45e0-8194-379bd69eef83 (subagent session).
   `python3 sculpt.py --stage 1|2|3 --out <path>` (1=massing/roof,
   2=+openings/features/materials, 3=+sculptor refinement; default stage 3
   to `candidate.gltf`).
-- iteration 1 / iteration 2 / iteration 3 — renders via
+- `iteration-1.png` / `iteration-2.png` / `iteration-3.png` — renders via
   `pipeline/render_gltf_png.py` (small isometric; wall texture not shaded).
 - `candidate.gltf` — stage 3, 1132 triangles, 169540 bytes.
 
@@ -65,7 +78,7 @@ and viewed (contact sheets) where digitized. Text and Photos PDFs digitized; pho
 ## Anchor / footprint
 - GERS `47ba322d-a181-4887-b4e3-c09b0ec0b99a`, confidence medium, provisional False.
 - Sculpt origin (anchor): lon -112.04059304545454, lat 46.59245614545455
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (county index.yaml anchor, footprint ring vertex-mean,
   verified=True, source cache:overture-montana.json).
 - Footprint bbox metres E/N of anchor: x[-9.71, 6.2],
   y[-5.92, 4.69]; ring embedded in `sculpt.py`.
@@ -90,13 +103,13 @@ and viewed (contact sheets) where digitized. Text and Photos PDFs digitized; pho
 
 - Sculptor agent: `daca2d77-0bf2-45e0-8194-379bd69eef83` (did not judge)
 - Judge agent: `e434ac8d-275a-42c6-b403-dc3c6b850020 (independent blind judge; did not sculpt)`
-- Method: independent blind critical judge. Initial scores from index evidence/materials + iteration 3 + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
+- Method: independent blind critical judge. Initial scores from index evidence/materials + `iteration-3.png` + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Evidence/bounds: Front east 2-story Italianate bluestone/limestone, low-pitched hip, deep single-bracketed eaves, full-width porch Tuscan columns in groups on stone piers, oval window, Palladian dormer; rear west 2.5-story gabled stone wing, arched brick lintels, ashlar chimneys, one-story laundry west. Footprint 15.9x10.6 m; candidate 21.9x11.2x9.6 m (porch east, laundry west beyond footprint).
 - Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000333.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000333.pdf
 - Scores (massing / openings / features / materials / footprintFit, /5):
   - Initial (iteration-3): 3.5 / 3.0 / 3.5 / 2.0 / 3.0 (mean 3.00)
   - Final (iteration-4-judge): 3.5 / 3.0 / 4.0 / 4.0 / 3.0 (mean 3.50)
 - Largest discrepancy: Bluestone rendered beige (largest material miss in tranche); bracketed eaves, porch piers and oval window weak.
-- Fix applied: Stage 4: wall baseColorFactor (bluestone blue) + light ashlar pattern; bracket rows east/south, stone porch piers, trim oval-window ring. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered iteration 4 (judge). `models-by-gers/` and county `index.yaml` not overwritten.
+- Fix applied: Stage 4: wall baseColorFactor (bluestone blue) + light ashlar pattern; bracket rows east/south, stone porch piers, trim oval-window ring. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered `iteration-4-judge.png`. `models-by-gers/` and county `index.yaml` not overwritten.
 - Common material note: iteration-3 wall material carried a coloured pattern texture but no `baseColorFactor`, so the preview renderer defaulted every wall to beige. Stage 4 sets `baseColorFactor` to the wall colour with a light pattern texture, so colour reads in preview and multiplies correctly in texture viewers.
 - Verdict: **publishable**

@@ -12,8 +12,8 @@ gers_id: a46df713-1d5e-4d3d-883f-d6f88829dab4
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9929859
-lat: 46.8693404
+lon: -113.99297963333333
+lat: 46.86935081666667
 eave_height_m: 8.42
 total_height_m: 9.41
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/04000266.py
 model_file: models/montana/missoula/models-by-gers/a46df713-1d5e-4d3d-883f-d6f88829dab4.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99297963333333
+  lat: 46.86935081666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000060000006304f97e8f7f5cc0203e552a4d6f4740dfbd480d927f5cc025c40199426f4740a7a90ab28a7f5cc06e68ca4e3f6f47401f0eb7e8897f5cc0de2ba9c9426f4740b4a5b338887f5cc0fe2b2b4d4a6f47406304f97e8f7f5cc0203e552a4d6f4740
+  bbox:
+  - -113.9932893
+  - 46.8691195
+  - -113.9926893
+  - 46.8695424
+  index_anchor_offset_m: 1.25
 ---
 
 # 04000266 — Missoula Mercantile Warehouse

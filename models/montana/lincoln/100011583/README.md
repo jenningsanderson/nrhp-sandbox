@@ -12,8 +12,8 @@ gers_id: 00e6a772-ab44-488e-bdc1-eaca2910f9bc
 status: finished
 publishable: true
 held_reason: null
-lon: -114.862861
-lat: 48.7091777
+lon: -114.86288328
+lat: 48.70917824
 eave_height_m: 2.79
 total_height_m: 8.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100011583.py
 model_file: models/montana/lincoln/models-by-gers/00e6a772-ab44-488e-bdc1-eaca2910f9bc.gltf
 index: models/montana/lincoln/index.yaml
+anchor:
+  lon: -114.86288328
+  lat: 48.70917824
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000071d696f03ab75cc041fcb26ac65a48401202a89839b75cc084aff902c45a4840c628194a37b75cc0c4509841c65a484025fd07a238b75cc0829d51a9c85a484071d696f03ab75cc041fcb26ac65a4840
+  bbox:
+  - -114.8629724
+  - 48.7091068
+  - -114.8627496
+  - 48.7092487
+  index_anchor_offset_m: 1.64
 ---
 
 # 100011583 — Fortin Ranch House

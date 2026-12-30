@@ -12,8 +12,8 @@ gers_id: 36879ef6-397c-4001-85eb-f117c48b01a2
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1676769
-lat: 46.9280292
+lon: -114.16768134444445
+lat: 46.928037055555556
 eave_height_m: 11.42
 total_height_m: 13.6
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/14000394.py
 model_file: models/montana/missoula/models-by-gers/36879ef6-397c-4001-85eb-f117c48b01a2.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.16768134444445
+  lat: 46.928037055555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000008375d2b1b98a5cc0eddd7aa8c876474089c27817b98a5cc0cfde7426c87647406cf420f3b78a5cc0bcdddca9ca7647403470f6bdbc8a5cc0131736b9ce764740dac534d3bd8a5cc0d3478556cc764740ff428f18bd8a5cc0f1d6f9b7cb7647407570557ebe8a5cc0052049a4c8764740832a7f08bb8a5cc0421658b6c57647408375d2b1b98a5cc0eddd7aa8c8764740
+  bbox:
+  - -114.1678768
+  - 46.9279087
+  - -114.1674774
+  - 46.9281837
+  index_anchor_offset_m: 0.93
 ---
 
 # 14000394 — Milwaukee Road Railroad Substation No. 10

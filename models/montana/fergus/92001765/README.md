@@ -12,8 +12,8 @@ gers_id: f12fe584-bee9-4fab-91e4-725082054027
 status: finished
 publishable: true
 held_reason: null
-lon: -109.433092
-lat: 47.064318
+lon: -109.43306128571429
+lat: 47.06432385714286
 eave_height_m: 5.41
 total_height_m: 9.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001765.py
 model_file: models/montana/fergus/models-by-gers/f12fe584-bee9-4fab-91e4-725082054027.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43306128571429
+  lat: 47.06432385714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000007461a417b55b5bc0ca4faa7d3a88474019e25817b75b5bc0b77c24253d884740847ea65eb75b5bc0c32adec83c884740c539eae8b85b5bc00aa359d93e884740eeb25f77ba5b5bc0823b50a73c8847401fb935e9b65b5bc04f965aef378847407461a417b55b5bc0ca4faa7d3a884740
+  bbox:
+  - -109.433256
+  - 47.064207
+  - -109.432928
+  - 47.064418
+  index_anchor_offset_m: 2.42
 ---
 
 # 92001765 — Lewis House

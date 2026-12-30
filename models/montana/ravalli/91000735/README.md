@@ -12,8 +12,8 @@ gers_id: 1cc1fc2b-ab3a-4c89-8890-024ec868ef7b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0922632
-lat: 46.5107823
+lon: -114.09228530000001
+lat: 46.510767188888885
 eave_height_m: 5.56
 total_height_m: 5.65
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000735.py
 model_file: models/montana/ravalli/models-by-gers/1cc1fc2b-ab3a-4c89-8890-024ec868ef7b.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09228530000001
+  lat: 46.510767188888885
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000059220670e9855cc01b796a3f634147408e35c8c9e9855cc075b6364360414740d68ba19ce8855cc0f3d71a0060414740dca799a4e8855cc005b9d5bd5f4147405a87fe64e7855cc09a1c88765f414740b38a485ee7855cc0b7bf69b05f414740f04c0dd9e5855cc0d5aa025a5f4147405b1a097ee5855cc04be9995e6241474059220670e9855cc01b796a3f63414740
+  bbox:
+  - -114.0923943
+  - 46.5107224
+  - -114.0921321
+  - 46.5108413
+  index_anchor_offset_m: 2.38
 ---
 
 # 91000735 — Williams, John and Ann, House

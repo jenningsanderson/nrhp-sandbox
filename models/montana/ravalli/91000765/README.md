@@ -12,8 +12,8 @@ gers_id: 3b26f958-cb3c-4698-8636-234932f44e95
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0925494
-lat: 46.5096115
+lon: -114.09252964
+lat: 46.50962864
 eave_height_m: 6.51
 total_height_m: 10.45
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000765.py
 model_file: models/montana/ravalli/models-by-gers/3b26f958-cb3c-4698-8636-234932f44e95.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09252964
+  lat: 46.50962864
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000b8dfebb5ea855cc099edafc33d4147408d9c853ded855cc0b0e7c64f3e4147404bc164f4ed855cc0317daf213841474022067069eb855cc01983989537414740b8dfebb5ea855cc099edafc33d414740
+  bbox:
+  - -114.0926486
+  - 46.5095088
+  - -114.0924506
+  - 46.5097141
+  index_anchor_offset_m: 2.43
 ---
 
 # 91000765 — Thornton Hospital

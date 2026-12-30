@@ -9,8 +9,8 @@ gers_id: 900044ba-8465-4e32-a152-5e3bde05721c
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0324435
-lat: 46.588809
+lon: -112.03241681428571
+lat: 46.58877834285715
 eave_height_m: 6.13
 total_height_m: 11.2
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.03241681428571
+  lat: 46.58877834285715
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000e0000001327f73b14025cc0c339d9bc604b4740bff451a115025cc0d04f278f5d4b4740b46675bc13025cc0dd8d4f125c4b4740084ec7ad13025cc013bbb6b75b4b4740e48eed6b13025cc090dc9a745b4b4740e449d23513025cc09ce678605b4b4740c18af8f312025cc090dc9a745b4b47403ec3e5c212025cc013bbb6b75b4b4740afacd96f12025cc03016e1815c4b4740034f102b12025cc0482a9d595c4b4740cd2445bf11025cc000a6b1625d4b474092add3ed11025cc07d51cc8b5d4b47409e44847f11025cc0c487c89f5e4b47401327f73b14025cc0c339d9bc604b4740
+  bbox:
+  - -112.0325702
+  - 46.5887261
+  - -112.032318
+  - 46.5888897
+  index_anchor_offset_m: 3.96
 ---
 
 # 82004636 Silverman, Morris, House — sculpting candidate (rebuild from scratch)
@@ -48,7 +61,7 @@ Red brick lower two stories (brick texture), dark shingle steep roof + turret co
 granite/cream trim, dark accent glass/porch wood. No photo textures.
 
 ## Anchor / footprint
-GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = model-anchors.json anchor
+GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = county index.yaml anchor anchor
 (-112.0324168, 46.5887783), verified. Local frame x=east/front at -31.3 deg in plan;
 footprint local x[-10.85,5.08] y[-5.45,8.35] incl. porch/turret. Main block inset to
 12.2x9.2 m (text 40x30 ft); porch/turret account for excess, labeled. North footprint
@@ -73,11 +86,11 @@ east+south window count approximate vs text 27; dormer cheeks simplified.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)
@@ -88,7 +101,7 @@ SE turret+cone, wrap/stacked porches, dormers, fan pediment read; roof reads hip
 Claims align (30x40ft main inset, porch/turret excess, 1935-lost chimneys/cresting not restored). North footprint tail unexplained - flagged, not built.
 
 ## Stage-4 largest fix
-No geometry fix; iteration 4 (judge) is z-buffer verification render. Largest residual: steep-gable read.
+No geometry fix; iteration-4-judge.png is z-buffer verification render. Largest residual: steep-gable read.
 
 ## Final verdict
 Final scores F/M/O/D: 4 / 3.5 / 4 / 3.5 = 3.75

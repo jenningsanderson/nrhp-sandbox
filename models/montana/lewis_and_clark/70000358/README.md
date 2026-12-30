@@ -9,8 +9,8 @@ gers_id: 95eeca2a-095b-43b9-9284-6133eba8870c
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0479659
-lat: 46.581063
+lon: -112.0479728
+lat: 46.581052799999995
 eave_height_m: 5.0
 total_height_m: 8.3
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.0479728
+  lat: 46.581052799999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000508d976e12035cc082c64ca25e4a4740ecfb709010035cc0a568e55e604a4740a41b615111035cc015a8c5e0614a474008ad872f13035cc0c381902c604a4740508d976e12035cc082c64ca25e4a4740
+  bbox:
+  - -112.048046
+  - 46.581013
+  - -112.047886
+  - 46.581112
+  index_anchor_offset_m: 1.24
 ---
 
 # 70000358 Kluge House — sculpting candidate (rebuild from scratch)
@@ -66,11 +79,11 @@ counts partly inferred from oblique photos. X-braces are flat panels, not framed
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

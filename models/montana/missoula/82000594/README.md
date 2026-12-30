@@ -12,8 +12,8 @@ gers_id: 4211ad1c-7f83-489f-9f9e-b543e9554337
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9955001
-lat: 46.8721424
+lon: -113.99542910000001
+lat: 46.87219365714286
 eave_height_m: 5.0
 total_height_m: 18.6
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82000594.py
 model_file: models/montana/missoula/models-by-gers/4211ad1c-7f83-489f-9f9e-b543e9554337.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99542910000001
+  lat: 46.87219365714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000081012956b27f5cc015fa0560a86f4740918ebcbdb57f5cc085f12e72aa6f4740187d6022b97f5cc0ea7f14d09f6f474061bfcc1cb77f5cc0f619619b9e6f4740387469b2b57f5cc0f705f4c29d6f4740c837256ab37f5cc023b42feaa46f474081012956b27f5cc015fa0560a86f4740
+  bbox:
+  - -113.9956747
+  - 46.872002
+  - -113.9952598
+  - 46.8723891
+  index_anchor_offset_m: 7.83
 ---
 
 # 82000594 — Palace Hotel

@@ -12,8 +12,8 @@ gers_id: 635f6c3a-5213-4302-a383-1bc2d1190e1b
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6789273
-lat: 46.2609956
+lon: -106.6789278
+lat: 46.260951385714286
 eave_height_m: 4.74
 total_height_m: 8.1
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000088.py
 model_file: models/montana/rosebud/models-by-gers/635f6c3a-5213-4302-a383-1bc2d1190e1b.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.6789278
+  lat: 46.260951385714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 010300000001000000070000001f78c60872ab5ac0785b8efc66214740840c892073ab5ac083a1b3716921474041b566d075ab5ac0480504296721474006e56cf074ab5ac049810530652147400014c89173ab5ac043eca75a66214740a1af6a5a73ab5ac0a26aaadd652147401f78c60872ab5ac0785b8efc66214740
+  bbox:
+  - -106.6790658
+  - 46.2609005
+  - -106.6788351
+  - 46.2610304
+  index_anchor_offset_m: 4.89
 ---
 
 # 90000088 — Marcyes, Claude O., House

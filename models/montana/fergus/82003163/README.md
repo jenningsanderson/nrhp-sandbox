@@ -12,8 +12,8 @@ gers_id: 8f65c471-81cf-40a0-84f1-2bfd46f395dd
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4258367
-lat: 47.0670413
+lon: -109.42591842
+lat: 47.067097526666664
 eave_height_m: 8.51
 total_height_m: 29.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003163.py
 model_file: models/montana/fergus/models-by-gers/8f65c471-81cf-40a0-84f1-2bfd46f395dd.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.42591842
+  lat: 47.067097526666664
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000f000000ae34df77425b5bc07ff4f2e093884740cd284cce3f5b5bc07be706f98f884740b1602c1d3d5b5bc08b749a6093884740e5af3500405b5bc04717409d97884740d91b21a83f5b5bc09a9fd10c9888474091f359f9405b5bc09f28bffb998847402c877192415b5bc05249f83999884740907758f2425b5bc0e087de3d9b884740123933b0445b5bc02fa1270a99884740484cf509455b5bc0761fdb8d99884740fa4fedc2455b5bc04154d0a398884740b44a9f0c445b5bc0e9143f2196884740ef62505c445b5bc0254795bc95884740904946ce425b5bc0eaaae57393884740ae34df77425b5bc07ff4f2e093884740
+  bbox:
+  - -109.4261329
+  - 47.0668937
+  - -109.4256051
+  - 47.0672376
+  index_anchor_offset_m: 8.78
 ---
 
 # 82003163 — St. Leo's Catholic Church

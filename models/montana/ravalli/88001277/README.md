@@ -12,8 +12,8 @@ gers_id: f3ebe1f7-79d2-4d5d-a839-850d6bf24fea
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1579885
-lat: 46.2387304
+lon: -114.15798275333333
+lat: 46.23875420666666
 eave_height_m: 4.75
 total_height_m: 8.35
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001277.py
 model_file: models/montana/ravalli/models-by-gers/f3ebe1f7-79d2-4d5d-a839-850d6bf24fea.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15798275333333
+  lat: 46.23875420666666
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000f0000005759805b1c8a5cc0eb820bc3911e47405c2a25ba1d8a5cc044584398911e474098cfa8af1d8a5cc0a4a833f7901e4740ebfb15d71d8a5cc0272b2bf2901e4740cd58349d1d8a5cc0edf0d7648d1e4740eb2cc4341d8a5cc0a62a6d718d1e4740097481261d8a5cc0001a4a928c1e47404b3b35971b8a5cc0b881f1c28c1e47402df477a51b8a5cc0f351eba28d1e4740e68ccd331b8a5cc0d50a2eb18d1e4740287c5b551b8a5cc05d4425bf8f1e4740a55824dc1a8a5cc03ffd67cd8f1e4740b7ac0cf41a8a5cc0dfc0e446911e474092fe03511c8a5cc0ce55f31c911e47405759805b1c8a5cc0eb820bc3911e4740
+  bbox:
+  - -114.1580713
+  - 46.2386649
+  - -114.1578894
+  - 46.2388233
+  index_anchor_offset_m: 2.67
 ---
 
 # 88001277 — Hoffman, Charles, House

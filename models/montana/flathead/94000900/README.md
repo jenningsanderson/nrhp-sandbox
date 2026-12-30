@@ -12,8 +12,8 @@ gers_id: 5d85e609-3bef-4848-b545-55d22bf79faa
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3100929
-lat: 48.2048525
+lon: -114.31007480000001
+lat: 48.2048652
 eave_height_m: 5.38
 total_height_m: 9.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000900.py
 model_file: models/montana/flathead/models-by-gers/5d85e609-3bef-4848-b545-55d22bf79faa.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31007480000001
+  lat: 48.2048652
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000005caad216d7935cc0ac36ffaf3a1a484043e6caa0da935cc0ef59d768391a4840b4739a05da935cc04fcaa486361a4840b6f5d37fd6935cc00da7cccd371a48405caad216d7935cc0ac36ffaf3a1a4840
+  bbox:
+  - -114.310219
+  - 48.204789
+  - -114.309967
+  - 48.204916
+  index_anchor_offset_m: 1.94
 ---
 
 # 94000900 — Leibig House

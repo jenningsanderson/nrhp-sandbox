@@ -12,8 +12,8 @@ gers_id: 2891934c-c448-4a93-8f26-a19d36e521b1
 status: finished
 publishable: true
 held_reason: null
-lon: -104.7178713
-lat: 47.1059702
+lon: -104.7178453
+lat: 47.10594014444444
 eave_height_m: 5.0
 total_height_m: 9.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002512.py
 model_file: models/montana/dawson/models-by-gers/2891934c-c448-4a93-8f26-a19d36e521b1.gltf
 index: models/montana/dawson/index.yaml
+anchor:
+  lon: -104.7178453
+  lat: 47.10594014444444
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000007a9e89faee2d5ac068d201a4918d4740b933b852f42d5ac06876dd5b918d47405f196547f42d5ac0bdc85fb58d8d474019a1e936f22d5ac0465046a68d8d4740c01369d1f12d5ac02893bf208e8d4740f0106b96f02d5ac01684f23e8e8d4740f0106b96f02d5ac06391cb248f8d474086915ed4ee2d5ac057e311818f8d47407a9e89faee2d5ac068d201a4918d4740
+  bbox:
+  - -104.7180373
+  - 47.1058853
+  - -104.717702
+  - 47.1060071
+  index_anchor_offset_m: 3.86
 ---
 
 # 87002512 — Glendive City Water Filtration Plant

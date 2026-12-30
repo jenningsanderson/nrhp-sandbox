@@ -12,8 +12,8 @@ gers_id: e9a533dd-86d1-4440-8fcc-5e496112ea85
 status: finished
 publishable: true
 held_reason: null
-lon: -107.727775
-lat: 45.4632962
+lon: -107.72774356
+lat: 45.46330802
 eave_height_m: 5.0
 total_height_m: 13.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90001214.py
 model_file: models/montana/big_horn/models-by-gers/e9a533dd-86d1-4440-8fcc-5e496112ea85.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.72774356
+  lat: 45.46330802
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000fd1eab4a91ee5ac0a8774c384fbb4640a193ef6396ee5ac0c0e72c584fbb46408f6d197096ee5ac05ca4f55c4bbb4640b658405791ee5ac04534153d4bbb4640fd1eab4a91ee5ac0a8774c384fbb4640
+  bbox:
+  - -107.727932
+  - 45.4632336
+  - -107.7276179
+  - 45.4633589
+  index_anchor_offset_m: 2.78
 ---
 
 # 90001214 — St. Xavier Mission Church and Rectory

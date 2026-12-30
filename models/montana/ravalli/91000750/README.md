@@ -12,8 +12,8 @@ gers_id: c68d1f25-40e2-423a-8786-65323309c82f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0963772
-lat: 46.5101015
+lon: -114.09638317777778
+lat: 46.51010115555555
 eave_height_m: 5.15
 total_height_m: 8.3
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000750.py
 model_file: models/montana/ravalli/models-by-gers/c68d1f25-40e2-423a-8786-65323309c82f.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09638317777778
+  lat: 46.51010115555555
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000096b5a8aa2b865cc038c8da954c4147406c787aa52c865cc00e773fb84c4147408a3265f12c865cc058079b954841474067c17a922a865cc05eb06543484147404a4cab7c2a865cc093d7947549414740d391127129865cc093a98251494147408c6f833529865cc0684c778d4c4147404fd834a52b865cc020e230e24c41474096b5a8aa2b865cc038c8da954c414740
+  bbox:
+  - -114.0964931
+  - 46.5100178
+  - -114.0962652
+  - 46.5101588
+  index_anchor_offset_m: 0.46
 ---
 
 # 91000750 — Lockridge House

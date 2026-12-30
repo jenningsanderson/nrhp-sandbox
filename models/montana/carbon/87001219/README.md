@@ -12,8 +12,8 @@ gers_id: 75363cb5-3059-4d44-ad9f-22fa3d31007d
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9070215
-lat: 45.295966
+lon: -108.90702762857143
+lat: 45.295984014285715
 eave_height_m: 5.45
 total_height_m: 10.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001219.py
 model_file: models/montana/carbon/models-by-gers/75363cb5-3059-4d44-ad9f-22fa3d31007d.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90702762857143
+  lat: 45.295984014285715
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000024f900930a3a5bc0ec87d860e1a54640a79201a00a3a5bc0e4d29dcce4a546402260be060e3a5bc0de9f9cb2e4a5464046c373000e3a5bc0ebafb211e3a546407b4963b40e3a5bc06e32aa0ce3a54640d54cadad0e3a5bc069d7ce41e1a5464024f900930a3a5bc0ec87d860e1a54640
+  bbox:
+  - -108.9071475
+  - 45.2959368
+  - -108.9068954
+  - 45.2960449
+  index_anchor_offset_m: 2.05
 ---
 
 # 87001219 — Corey House

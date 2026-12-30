@@ -12,8 +12,8 @@ gers_id: efd2078c-b697-4fbe-abf9-11550e23f31f
 status: finished
 publishable: true
 held_reason: null
-lon: -114.18631
-lat: 48.3739345
+lon: -114.1862826
+lat: 48.3739226
 eave_height_m: 4.19
 total_height_m: 18.29
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002414.py
 model_file: models/montana/flathead/models-by-gers/efd2078c-b697-4fbe-abf9-11550e23f31f.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.1862826
+  lat: 48.3739226
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000007c992842ea8b5cc060e5d022db2f48407c992842ea8b5cc03b730f09df2f4840fddb65bfee8b5cc03b730f09df2f4840fddb65bfee8b5cc060e5d022db2f48407c992842ea8b5cc060e5d022db2f4840
+  bbox:
+  - -114.186447
+  - 48.373875
+  - -114.186173
+  - 48.373994
+  index_anchor_offset_m: 2.42
 ---
 
 # 80002414 — St. Richard's Church

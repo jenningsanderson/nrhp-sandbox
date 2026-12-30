@@ -12,8 +12,8 @@ gers_id: fb6fa8b8-077a-43a6-8569-d630b5add3a6
 status: finished
 publishable: true
 held_reason: null
-lon: -108.3488561
-lat: 47.0043363
+lon: -108.34888375999999
+lat: 47.0043571
 eave_height_m: 8.15
 total_height_m: 11.3
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/09000815.py
 model_file: models/montana/petroleum/models-by-gers/fb6fa8b8-077a-43a6-8569-d630b5add3a6.gltf
 index: models/montana/petroleum/index.yaml
+anchor:
+  lon: -108.34888375999999
+  lat: 47.0043571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000002d9f9bec55165bc068a4ef7f918047401058defa55165bc054c2b8c08a8047401ea2766451165bc01e0b1baf8a8047403ce9335651165bc033ed516e918047402d9f9bec55165bc068a4ef7f91804740
+  bbox:
+  - -108.3489978
+  - 47.0042323
+  - -108.3487144
+  - 47.0044403
+  index_anchor_offset_m: 3.11
 ---
 
 # 09000815 — Winnett Block

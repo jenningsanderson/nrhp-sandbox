@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000884.py
 model_file: models/montana/flathead/models-by-gers/aa28236c-51a9-4b50-aaff-284b22f8e96d.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31869756153846
+  lat: 48.19611279230769
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d0000009810189062945cc0c1ef952f1e194840e1eb6b5d6a945cc045c07c0d1c194840701c1dfc69945cc0947da191191948408468082266945cc004334ba71a194840902dcbd765945cc029290bba181948401dd9a6c269945cc0b87361a417194840dca4fd6a69945cc0bfc63f7d151948407b42c06b61945cc071adf6b0171948400970d5d061945cc08d30fb2b1a194840490ed8d564945cc076dabf5719194840558be31b65945cc0b1ec38341b19484057dc6e3862945cc063073aff1b1948409810189062945cc0c1ef952f1e194840
+  bbox:
+  - -114.318992
+  - 48.1959683
+  - -114.3184461
+  - 48.1962337
+  index_anchor_offset_m: 14.55
 ---
 
 # 94000884 — Fisher House

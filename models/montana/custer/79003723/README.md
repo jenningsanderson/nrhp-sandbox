@@ -12,8 +12,8 @@ gers_id: 6856713d-5838-496b-ab6d-bb81f55fbe12
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8693784
-lat: 46.4057817
+lon: -105.8693515
+lat: 46.40578486
 eave_height_m: 5.0
 total_height_m: 8.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79003723.py
 model_file: models/montana/custer/models-by-gers/6856713d-5838-496b-ab6d-bb81f55fbe12.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.8693515
+  lat: 46.40578486
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000247b849aa1775ac0f03be180f1334740d64a32bca3775ac07da8d9a8f3334740db8b683ba6775ac032d582cdef33474029bcba19a4775ac015527e52ed334740247b849aa1775ac0f03be180f1334740
+  bbox:
+  - -105.869521
+  - 46.40568
+  - -105.8692385
+  - 46.4058734
+  index_anchor_offset_m: 2.09
 ---
 
 # 79003723 — Miles City Waterworks Building and Pumping Plant Park

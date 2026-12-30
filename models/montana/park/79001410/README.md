@@ -12,8 +12,8 @@ gers_id: a9ba494a-7b85-498a-aae6-19277b2b126a
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5613885
-lat: 45.6671689
+lon: -110.56142154285715
+lat: 45.667164185714284
 eave_height_m: 5.85
 total_height_m: 8.49
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001410.py
 model_file: models/montana/park/models-by-gers/a9ba494a-7b85-498a-aae6-19277b2b126a.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.56142154285715
+  lat: 45.667164185714284
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000bcbec579eea35bc07f9afffc63d54640991c2dbdeca35bc00245d1a865d546408c54cecdeda35bc0b93077d267d54640c17bfdffeea35bc03d43ddac66d54640cd29b7a3eea35bc08423edeb65d54640bba4202eefa35bc07f66b56565d54640bcbec579eea35bc07f9afffc63d54640
+  bbox:
+  - -110.5614734
+  - 45.6671139
+  - -110.5613244
+  - 45.6672309
+  index_anchor_offset_m: 2.62
 ---
 
 # 79001410 — Detention Hospital

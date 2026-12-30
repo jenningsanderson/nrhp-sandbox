@@ -12,8 +12,8 @@ gers_id: 06fbd80c-76b6-4e78-a6da-a09af08095a3
 status: finished
 publishable: true
 held_reason: null
-lon: -105.4206116
-lat: 48.7908475
+lon: -105.42065584545453
+lat: 48.7908212
 eave_height_m: 5.88
 total_height_m: 9.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000535.py
 model_file: models/montana/daniels/models-by-gers/06fbd80c-76b6-4e78-a6da-a09af08095a3.gltf
 index: models/montana/daniels/index.yaml
+anchor:
+  lon: -105.42065584545453
+  lat: 48.7908212
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000c32ee5d7ea5a5ac007ea9447376548403aec191deb5a5ac0a7ad11c13865484012efa595e75a5ac0125ecce03965484083482b63e85a5ac0ce2e84413e654840f1a611e9ed5a5ac02e0fe37f3c6548402d1e83baed5a5ac02fcd63833b654840a9392f04ef5a5ac08341881a3b6548407afd497cee5a5ac0fbf3233438654840daacfa5ced5a5ac05a86938f38654840e65ab400ed5a5ac0f0c16b9736654840c32ee5d7ea5a5ac007ea944737654840
+  bbox:
+  - -105.4208384
+  - 48.7907285
+  - -105.4203848
+  - 48.7909624
+  index_anchor_offset_m: 4.36
 ---
 
 # 95000535 — Daniels County Courthouse

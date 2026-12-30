@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002774.py
 model_file: models/montana/sanders/models-by-gers/0901ee08-6fe2-4d7c-b571-21555f956355.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.35043086
+  lat: 47.594906560000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000017725b116bd65cc092a2844f29cc4740b5430df06ed65cc05be5aeca2acc474055d6db0b71d65cc037a4f6c720cc4740b6042a2d6dd65cc0d8a1f54b1fcc474017725b116bd65cc092a2844f29cc4740
+  bbox:
+  - -115.3506498
+  - 47.5947051
+  - -115.3502849
+  - 47.5950559
+  index_anchor_offset_m: 3.97
 ---
 
 # 86002774 — Sanders County Jail

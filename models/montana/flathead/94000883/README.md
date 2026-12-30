@@ -12,8 +12,8 @@ gers_id: b7fa7ad3-3b42-4562-8e54-15cd0a363b11
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3153791
-lat: 48.1875719
+lon: -114.31538902222223
+lat: 48.18760404444444
 eave_height_m: 5.13
 total_height_m: 6.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000883.py
 model_file: models/montana/flathead/models-by-gers/b7fa7ad3-3b42-4562-8e54-15cd0a363b11.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31538902222223
+  lat: 48.18760404444444
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000006b8313d12f945cc0da177552041848406a38c02731945cc045ce67e503184840c383c19030945cc065f3829900184840b94038552d945cc088afc0a1011848409595cbeb2d945cc0aa4b21eb04184840656ab7022f945cc00af8359204184840a7e617ca2e945cc06f95cc5603184840acff73982f945cc016365e15031848406b8313d12f945cc0da17755204184840
+  bbox:
+  - -114.3155002
+  - 48.1875183
+  - -114.3152669
+  - 48.1876501
+  index_anchor_offset_m: 3.63
 ---
 
 # 94000883 — Ferguson House

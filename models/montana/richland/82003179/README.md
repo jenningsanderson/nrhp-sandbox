@@ -12,8 +12,8 @@ gers_id: 2c7b816a-7c99-41ed-8655-fcec58b25c17
 status: finished
 publishable: true
 held_reason: null
-lon: -104.1597085
-lat: 47.714662
+lon: -104.159685
+lat: 47.7146466
 eave_height_m: 3.16
 total_height_m: 14.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003179.py
 model_file: models/montana/richland/models-by-gers/2c7b816a-7c99-41ed-8655-fcec58b25c17.gltf
 index: models/montana/richland/index.yaml
+anchor:
+  lon: -104.159685
+  lat: 47.7146466
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000001a6f2bbd360a5ac0289b728577db4740614f3bfc350a5ac0f1f109d979db47403bc3d4963a0a5ac07f164b917cdb4740f3e2c4573b0a5ac0b6bfb33d7adb47401a6f2bbd360a5ac0289b728577db4740
+  bbox:
+  - -104.159872
+  - 47.714585
+  - -104.159545
+  - 47.714739
+  index_anchor_offset_m: 2.45
 ---
 
 # 82003179 — Peoples' Congregational Church

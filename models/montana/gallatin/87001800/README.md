@@ -12,8 +12,8 @@ gers_id: a88127c3-7951-4e90-bdd4-3801c7a0b8bc
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0380434
-lat: 45.6800451
+lon: -111.03808491666666
+lat: 45.68004513333333
 eave_height_m: 29.5
 total_height_m: 10.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001800.py
 model_file: models/montana/gallatin/models-by-gers/a88127c3-7951-4e90-bdd4-3801c7a0b8bc.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03808491666666
+  lat: 45.68004513333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000600000095bc958073c25bc0c159a54f06d74640522ee8186bc25bc08098295206d746407cad951a6bc25bc0ebb3b92011d746401ac4622f6fc25bc056f4e21f11d74640bf3b438273c25bc02d75351e11d7464095bc958073c25bc0c159a54f06d74640
+  bbox:
+  - -111.0383001
+  - 45.6798801
+  - -111.0377867
+  - 45.6802102
+  index_anchor_offset_m: 3.23
 ---
 
 # 87001800 — Bozeman Armory

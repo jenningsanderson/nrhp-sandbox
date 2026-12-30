@@ -12,8 +12,8 @@ gers_id: 50e1dbc5-a05e-4822-94be-7db210b16659
 status: finished
 publishable: true
 held_reason: null
-lon: -107.102163
-lat: 46.2906709
+lon: -107.10214834000001
+lat: 46.29065206
 eave_height_m: 5.0
 total_height_m: 7.35
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000976.py
 model_file: models/montana/treasure/models-by-gers/50e1dbc5-a05e-4822-94be-7db210b16659.gltf
 index: models/montana/treasure/index.yaml
+anchor:
+  lon: -107.10214834000001
+  lat: 46.29065206
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000008ab03ca388c65ac064bd079e312547406d52769f88c65ac0fb69edc737254740b33d1f0a8bc65ac0baa871ca37254740d19be50d8bc65ac022fc8ba0312547408ab03ca388c65ac064bd079e31254740
+  bbox:
+  - -107.1022372
+  - 46.2905767
+  - -107.1020888
+  - 46.2907651
+  index_anchor_offset_m: 2.37
 ---
 
 # 97000976 — Sanders Gynmasium and Community Hall

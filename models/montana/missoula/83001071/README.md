@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001071.py
 model_file: models/montana/missoula/models-by-gers/c6ce9672-b73f-4a20-bef4-2e6747706a05.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9925737875
+  lat: 46.87362875
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000008000000a0f18e9d817f5cc088974cbad26f4740e32318bd897f5cc04af7297dd76f47407e5b0b0e8a7f5cc063f7787cd66f4740d744b0bb8a7f5cc052088959d46f4740cbc4083c8b7f5cc0175234c5d26f4740e1acd227837f5cc0de793df3cd6f4740b142db7b827f5cc0a16fc108d06f4740a0f18e9d817f5cc088974cbad26f4740
+  bbox:
+  - -113.9928732
+  - 46.8734726
+  - -113.9922861
+  - 46.8737637
+  index_anchor_offset_m: 6.93
 ---
 
 # 83001071 — Belmont Hotel

@@ -12,8 +12,8 @@ gers_id: 607c677b-aea8-4ce2-a596-be708335e1cb
 status: finished
 publishable: true
 held_reason: null
-lon: -112.929745
-lat: 45.603434
+lon: -112.92973080000002
+lat: 45.6034412
 eave_height_m: 5.0
 total_height_m: 6.05
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/05000885.py
 model_file: models/montana/beaverhead/models-by-gers/607c677b-aea8-4ce2-a596-be708335e1cb.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.92973080000002
+  lat: 45.6034412
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000427c60c77f3b5cc0fe0e45813ecd46400bd3f71a823b5cc0fe0e45813ecd46400bd3f71a823b5cc0643c4a253ccd4640427c60c77f3b5cc0643c4a253ccd4640427c60c77f3b5cc0fe0e45813ecd4640
+  bbox:
+  - -112.929816
+  - 45.603398
+  - -112.929674
+  - 45.60347
+  index_anchor_offset_m: 1.36
 ---
 
 # 05000885 — Hecla House

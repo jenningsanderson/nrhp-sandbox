@@ -12,8 +12,8 @@ gers_id: 39dfd9dd-ed3d-48ae-a243-6d2342cf4daf
 status: finished
 publishable: true
 held_reason: null
-lon: -111.3037744
-lat: 47.5069519
+lon: -111.30362878235294
+lat: 47.506829988235296
 eave_height_m: 9.44
 total_height_m: 16.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000681.py
 model_file: models/montana/cascade/models-by-gers/39dfd9dd-ed3d-48ae-a243-6d2342cf4daf.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.30362878235294
+  lat: 47.506829988235296
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000011000000dc6223b575d35bc0903e9c76e7c047403aaddba076d35bc0b9bd4978e7c04740f3e670ad76d35bc0d8d9eb38d9c04740024e4a9c70d35bc0dededa2ed9c04740970d219d70d35bc09d37047dd8c04740217365506dd35bc08bfa2477d8c04740b6323c516dd35bc0e5e90198d7c047403bdb487e69d35bc0d3ac2292d7c04740717bdd7d69d35bc079bd4571d8c04740905bddfb65d35bc06880666bd8c04740ea5e27f565d35bc0cfa2772ae0c0474052a115736bd35bc034deb133e0c047407604cb6c6bd35bc0ef46d565e7c0474004183b866cd35bc0ad855968e7c04740103922846cd35bc07c0ff2d5e9c04740e8830ab375d35bc0f3870be5e9c04740dc6223b575d35bc0903e9c76e7c04740
+  bbox:
+  - -111.3041185
+  - 47.5065787
+  - -111.303098
+  - 47.5071379
+  index_anchor_offset_m: 17.36
 ---
 
 # 86000681 — US Post Office and Courthouse--Great Falls

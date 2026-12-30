@@ -12,8 +12,8 @@ gers_id: 86d9e915-3d11-4d85-8c04-b0288d2f7544
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9482225
-lat: 46.1292809
+lon: -112.94819282
+lat: 46.12930342
 eave_height_m: 6.2
 total_height_m: 13.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79003722.py
 model_file: models/montana/deer_lodge/models-by-gers/86d9e915-3d11-4d85-8c04-b0288d2f7544.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.94819282
+  lat: 46.12930342
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/missoula-singles-churn/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000662bd43fad3c5cc0bca882f68f104740ff5657aab03c5cc0681ab913911047403adf991ab23c5cc09cd6129788104740a1b316b0ae3c5cc08524b37a87104740662bd43fad3c5cc0bca882f68f104740
+  bbox:
+  - -112.9483706
+  - 46.1291345
+  - -112.9480743
+  - 46.1294274
+  index_anchor_offset_m: 3.38
 ---
 
 # 79003722 — City Hall

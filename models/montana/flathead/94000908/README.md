@@ -12,8 +12,8 @@ gers_id: 9543ea5c-191f-463b-97d6-671e6d2d1e29
 status: finished
 publishable: true
 held_reason: null
-lon: -114.30865
-lat: 48.2050845
+lon: -114.30863199999999
+lat: 48.2050942
 eave_height_m: 3.63
 total_height_m: 8.48
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000908.py
 model_file: models/montana/flathead/models-by-gers/9543ea5c-191f-463b-97d6-671e6d2d1e29.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30863199999999
+  lat: 48.2050942
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a4367172bf935cc0492a53cc411a48403718eab0c2935cc0027e8d24411a4840e4bd6a65c2935cc05740a19e3e1a484051dcf126bf935cc09eec66463f1a4840a4367172bf935cc0492a53cc411a4840
+  bbox:
+  - -114.308758
+  - 48.205036
+  - -114.308542
+  - 48.205133
+  index_anchor_offset_m: 1.71
 ---
 
 # 94000908 — Rogers House

@@ -12,8 +12,8 @@ gers_id: 03a7fc3f-ee9b-4ebb-9944-e327e904c3e9
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1650867
-lat: 46.2414391
+lon: -114.16508062222222
+lat: 46.2414426
 eave_height_m: 4.61
 total_height_m: 8.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001276.py
 model_file: models/montana/ravalli/models-by-gers/03a7fc3f-ee9b-4ebb-9944-e327e904c3e9.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.16508062222222
+  lat: 46.2414426
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000006d44e680938a5cc012bb5bfee81e474014fc8051938a5cc00114234be61e474099d53bdc8e8a5cc013094be1e61e4740b10001c68e8a5cc0d2a92b9fe51e474040be840a8e8a5cc0ae5d7fb7e51e47409906ea398e8a5cc0e883656ce81e4740f78f85e8908a5cc0b370a312e81e4740150555fe908a5cc0ca501553e91e47406d44e680938a5cc012bb5bfee81e4740
+  bbox:
+  - -114.1652529
+  - 46.2413825
+  - -114.1649195
+  - 46.2414955
+  index_anchor_offset_m: 0.61
 ---
 
 # 88001276 — McGlauflin House

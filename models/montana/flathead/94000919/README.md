@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000919.py
 model_file: models/montana/flathead/models-by-gers/f7734276-1175-4723-9594-1310f144b370.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31642143076922
+  lat: 48.19597023846154
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d000000d4a93ccb3d945cc0682096cd1c194840caf6c6b546945cc0829ce6d319194840e29af16c45945cc0569286641219484030f31dfc44945cc09340de0610194840efdbb52943945cc08cf337a1101948404f571c7343945cc0cdae7b2b12194840c269c18b3e945cc0971fb8ca1319484081632a583e945cc0bb29e5b51219484099d942eb3c945cc073edb02e13194840b177352f3d945cc0c6b7c19a14194840b8c777ce3b945cc096bd5b0f15194840e700c11c3d945cc086af0a2f1c194840d4a93ccb3d945cc0682096cd1c194840
+  bbox:
+  - -114.3168158
+  - 48.1958016
+  - -114.3161503
+  - 48.1961915
+  index_anchor_offset_m: 7.89
 ---
 
 # 94000919 — Waggener & Campbell Funeral Home

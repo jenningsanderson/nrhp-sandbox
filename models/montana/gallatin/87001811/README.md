@@ -12,8 +12,8 @@ gers_id: 7104fe43-08ba-400c-98bc-4ae446a816ca
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0413793
-lat: 45.6683716
+lon: -111.04136218888888
+lat: 45.66834803333333
 eave_height_m: 4.46
 total_height_m: 6.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001811.py
 model_file: models/montana/gallatin/models-by-gers/7104fe43-08ba-400c-98bc-4ae446a816ca.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04136218888888
+  lat: 45.66834803333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000001d56b8e5a3c25bc0009013268cd5464005fde0d7a3c25bc00b4c022f8ed54640ec072b04a8c25bc0d5f088658ed5464063804413a8c25bc0009013268cd546405d6a847ea6c25bc077da1a118cd54640dae78c83a6c25bc0953b7d4e8bd5464058b0e831a5c25bc0f443b63d8bd546407c139e2ba5c25bc0a087da368cd546401d56b8e5a3c25bc0009013268cd54640
+  bbox:
+  - -111.0415085
+  - 45.6683118
+  - -111.0412502
+  - 45.6684081
+  index_anchor_offset_m: 2.93
 ---
 
 # 87001811 — Graf Building

@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100002043.py
 model_file: models/montana/missoula/models-by-gers/799f906d-34c9-4b81-88a6-b41810d67adc.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.4158097
+  lat: 46.735750540000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000bc4f9f2e9c9a5cc0efcc5f7c2c5e47407b8e23319c9a5cc04ecf60f82d5e4740d301ff4a9d9a5cc066112ff42d5e47404a630f489d9a5cc09cce04792c5e4740bc4f9f2e9c9a5cc0efcc5f7c2c5e4740
+  bbox:
+  - -114.4158504
+  - 46.7357322
+  - -114.4157826
+  - 46.7357779
+  index_anchor_offset_m: 0.72
 ---
 
 # 100002043 — West Fork Butte Lookout

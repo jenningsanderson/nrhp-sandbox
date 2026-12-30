@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000895.py
 model_file: models/montana/flathead/models-by-gers/dd7bc128-c103-44b1-9cd9-aa361f274178.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31130978888889
+  lat: 48.197598955555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/flathead-churn/phase1.json
+  footprint_wkb_hex: 010300000001000000090000006ae3e36eeb935cc06d0377a04e19484037ba9404f2935cc044d2b8814c1948405b20e637f1935cc04c45741948194840c2c3b46fee935cc0049376fe4819484033969f0aee935cc065e99ed046194840a0168387e9935cc0f36f3c44481948409b8d9598e7935cc06aa09ee348194840065559cae8935cc09696917a4f1948406ae3e36eeb935cc06d0377a04e194840
+  bbox:
+  - -114.3116466
+  - 48.1974736
+  - -114.3110105
+  - 48.197738
+  index_anchor_offset_m: 1.55
 ---
 
 # 94000895 — Kalispell--American Laundry

@@ -12,8 +12,8 @@ gers_id: cf0ac32a-bfb8-47f8-9294-265bcb86f37d
 status: finished
 publishable: true
 held_reason: null
-lon: -113.987652
-lat: 48.5064094
+lon: -113.98763614285714
+lat: 48.506412242857145
 eave_height_m: 3.2
 total_height_m: 5.05
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001581.py
 model_file: models/montana/flathead/models-by-gers/cf0ac32a-bfb8-47f8-9294-265bcb86f37d.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.98763614285714
+  lat: 48.506412242857145
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000004b7265f5337f5cc0dc0b7151d240484073ce99fe367f5cc035ad5e8fd34048400dc17119377f5cc0f9669b1bd34048408ab1a778377f5cc0d6f21483d14048406255736f347f5cc07e512745d0404840b6e0a018347f5cc0355772bad14048404b7265f5337f5cc0dc0b7151d2404840
+  bbox:
+  - -113.9877607
+  - 48.5063559
+  - -113.9875463
+  - 48.5064563
+  index_anchor_offset_m: 1.21
 ---
 
 # 95001581 — West Entrance Station

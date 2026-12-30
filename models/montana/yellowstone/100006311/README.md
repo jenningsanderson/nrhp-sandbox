@@ -12,8 +12,8 @@ gers_id: bb6b623e-c6b3-4215-8b00-d9fc43dc5ec5
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5165272
-lat: 45.7865534
+lon: -108.51672864285713
+lat: 45.78661115714286
 eave_height_m: 9.81
 total_height_m: 15.6
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100006311.py
 model_file: models/montana/yellowstone/models-by-gers/bb6b623e-c6b3-4215-8b00-d9fc43dc5ec5.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.51672864285713
+  lat: 45.78661115714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000015000000b82baa3418215bc089eaad81ade446400bcb44b618215bc0e968b004ade44640e268d83917215bc0d9655309aae44640663387a416215bc0d81d9c99aae44640adcbdf7316215bc0674e4d38aae446403246da7c12215bc0f4e21f11aee44640db3d2fcb0d215bc0a0d513a7a4e44640c0c3fefc08215bc0f1c1c650a9e446400639ded30b215bc0656ab702afe44640487023650b215bc0d034176eafe446406a40ce450d215bc069d3c732b3e446409b6be22e0c215bc09ecce440b4e44640cf053fbb0d215bc0c63f225cb7e44640286211c30e215bc073ff475cb6e4464016dd7a4d0f215bc0f63988e7b6e446407f9b6ad212215bc051ed1d7fb3e446407360de8813215bc062f6b2edb4e44640012c973215215bc0ec83d151b3e446402bc5e97f14215bc01637c9eab1e446408e08217b18215bc0cb63720faee44640b82baa3418215bc089eaad81ade44640
+  bbox:
+  - -108.5171333
+  - 45.7862748
+  - -108.5161736
+  - 45.7868457
+  index_anchor_offset_m: 16.89
 ---
 
 # 100006311 — McKinley Elementary School

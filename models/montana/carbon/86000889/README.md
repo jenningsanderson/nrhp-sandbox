@@ -12,8 +12,8 @@ gers_id: b6ee1793-2adf-4065-a6eb-3ef9f24d8826
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9706954
-lat: 45.4860585
+lon: -108.97069179999998
+lat: 45.4860738
 eave_height_m: 4.83
 total_height_m: 8.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000889.py
 model_file: models/montana/carbon/models-by-gers/b6ee1793-2adf-4065-a6eb-3ef9f24d8826.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.97069179999998
+  lat: 45.4860738
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ae7e6c921f3e5bc0a1bc8fa339be46405ad6fd63213e5bc025cff57d38be46403df19c2d203e5bc08c3045b934be464091990b5c1e3e5bc038a27bd635be4640ae7e6c921f3e5bc0a1bc8fa339be4640
+  bbox:
+  - -108.970788
+  - 45.485984
+  - -108.970603
+  - 45.486134
+  index_anchor_offset_m: 1.71
 ---
 
 # 86000889 — House on Railroad Avenue

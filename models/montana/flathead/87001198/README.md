@@ -12,8 +12,8 @@ gers_id: 3861d0d2-424e-4fd9-bf94-25afde219ac6
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3048239
-lat: 48.1943915
+lon: -114.30482171428571
+lat: 48.194431571428574
 eave_height_m: 6.65
 total_height_m: 11.2
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001198.py
 model_file: models/montana/flathead/models-by-gers/3861d0d2-424e-4fd9-bf94-25afde219ac6.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30482171428571
+  lat: 48.194431571428574
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000004162bb7b80935cc0c6151747e518484004e275fd82935cc0206118b0e4184840db34b6d782935cc014e7a8a3e31848409ece15a584935cc0809d9b36e31848409911de1e84935cc017838769df184840fab5f5d37f935cc05281936de01848404162bb7b80935cc0c6151747e5184840
+  bbox:
+  - -114.304971
+  - 48.194318
+  - -114.304677
+  - 48.194497
+  index_anchor_offset_m: 4.43
 ---
 
 # 87001198 — Keith, Harry C., House

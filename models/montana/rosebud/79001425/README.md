@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001425.py
 model_file: models/montana/rosebud/models-by-gers/00c2083f-d51f-412c-bda6-d8fb7ee00bfa.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.67021942222222
+  lat: 46.27137712222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 0103000000010000001b000000c68844a1e5aa5ac03e7cf4e1b4224740a4a42ce8e2aa5ac08a558330b722474011c3b3a9dfaa5ac011aedbfbaf22474030134548ddaa5ac046e97706b2224740c339d9bce0aa5ac0cb5246b7b922474039984d80e1aa5ac01261681ab9224740ce99a37de2aa5ac03bee4a81bb2247404501ecede0aa5ac0db83b5d6bc2247400fbadffce1aa5ac09ed55d34bf2247402306cb22deaa5ac0c071be7dc22247406af40fc7dfaa5ac0121cf22ac62247403e7ac37de4aa5ac0b4dda925c22247407ebf3d74e6aa5ac0596c938ac6224740175eee38eaaa5ac00147a753c32247405864856ceaaa5ac0a8cd93c6c322474057cede19edaa5ac06d31e47dc12247402234828debaa5ac0516c6006be22474019af7955e7aa5ac0af20729fc1224740b41ab73de6aa5ac06319d12cbf224740aecd10d8e6aa5ac01b9b1da9be224740e4422fede5aa5ac0ffa14f9abc224740e92d7997e6aa5ac06a2a3009bc2247401f16c506e6aa5ac06b8c8cc4ba22474054f8d802e7aa5ac095f7ccedb9224740fbb20f0de6aa5ac0310a82c7b722474066c28aaee6aa5ac0438f183db7224740c68844a1e5aa5ac03e7cf4e1b4224740
+  bbox:
+  - -106.6707215
+  - 46.2709956
+  - -106.669756
+  - 46.271684
+  index_anchor_offset_m: 5.37
 ---
 
 # 79001425 — Rosebud County Deaconess Hospital

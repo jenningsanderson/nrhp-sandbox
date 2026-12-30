@@ -12,8 +12,8 @@ gers_id: 0d44b003-8ec4-4ebf-a9af-73d6f37d4587
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4316684
-lat: 47.068305
+lon: -109.43170442857142
+lat: 47.068308
 eave_height_m: 3.38
 total_height_m: 10.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001773.py
 model_file: models/montana/fergus/models-by-gers/0d44b003-8ec4-4ebf-a9af-73d6f37d4587.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43170442857142
+  lat: 47.068308
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000048de3994a15b5bc033ddeba4be884740d7506a2fa25b5bc00a4ad1cabd884740ba85ae44a05b5bc0be141e34bb8847407fa1478c9e5b5bc058e71890bd88474072a59e05a15b5bc02cb81ff0c08847401e17d522a25b5bc0bc783f6ebf88474048de3994a15b5bc033ddeba4be884740
+  bbox:
+  - -109.431774
+  - 47.068213
+  - -109.431552
+  - 47.068388
+  index_anchor_offset_m: 2.75
 ---
 
 # 92001773 — House at 324 W. Corcoran

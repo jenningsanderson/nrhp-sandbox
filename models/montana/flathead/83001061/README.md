@@ -12,8 +12,8 @@ gers_id: 93283ba1-a4b4-445a-afd1-2f0db2948b09
 status: finished
 publishable: true
 held_reason: null
-lon: -114.5130345
-lat: 48.8796582
+lon: -114.51302667999998
+lat: 48.879662960000005
 eave_height_m: 3.0
 total_height_m: 6.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001061.py
 model_file: models/montana/flathead/models-by-gers/93283ba1-a4b4-445a-afd1-2f0db2948b09.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.51302667999998
+  lat: 48.879662960000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000e67fa8ead4a05cc00bb19f6a997048403317b83cd6a05cc0ff78af5a99704840391ca732d6a05cc00cb7d7dd97704840ec8497e0d4a05cc0832ff1ec97704840e67fa8ead4a05cc00bb19f6a99704840
+  bbox:
+  - -114.513076
+  - 48.8796346
+  - -114.512993
+  - 48.8796819
+  index_anchor_offset_m: 0.78
 ---
 
 # 83001061 — Hornet Lookout

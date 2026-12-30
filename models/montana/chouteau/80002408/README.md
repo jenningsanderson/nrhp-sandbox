@@ -12,8 +12,8 @@ gers_id: b0ccd476-8edd-455e-8405-65d1dc51f555
 status: finished
 publishable: true
 held_reason: null
-lon: -110.6680459
-lat: 47.817389
+lon: -110.66807032499999
+lat: 47.817359175
 eave_height_m: 3.2
 total_height_m: 9.62
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002408.py
 model_file: models/montana/chouteau/models-by-gers/b0ccd476-8edd-455e-8405-65d1dc51f555.gltf
 index: models/montana/chouteau/index.yaml
+anchor:
+  lon: -110.66807032499999
+  lat: 47.817359175
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 0103000000010000000c000000b935e9b6c4aa5bc0fca886fd9ee84740d76839d0c3aa5bc0c1d88c1d9ee847402593533bc3aa5bc02c616d8c9de8474080bcb266bfaa5bc08ebdcdd199e8474010c2ed1abeaa5bc0f2063d409ce84740a5b27279bdaa5bc0d32f116f9de8474070438cd7bcaa5bc04a18bc9e9ee847404f5d54e6c1aa5bc08923b48aa3e84740a22a018cc2aa5bc029d3c32ba4e8474037887bd1c3aa5bc08f00c9cfa1e847408afc9f68c3aa5bc0a2b37169a1e84740b935e9b6c4aa5bc0fca886fd9ee84740
+  bbox:
+  - -110.6682565
+  - 47.8171942
+  - -110.667776
+  - 47.8175101
+  index_anchor_offset_m: 3.77
 ---
 
 # 80002408 — Masonic Building

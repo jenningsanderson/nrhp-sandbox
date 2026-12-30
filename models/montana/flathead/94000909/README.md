@@ -12,8 +12,8 @@ gers_id: f4a69179-0577-4b9e-8b34-ae08ac968894
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3179904
-lat: 48.1961785
+lon: -114.31801519999999
+lat: 48.1961658
 eave_height_m: 5.69
 total_height_m: 8.32
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000909.py
 model_file: models/montana/flathead/models-by-gers/f4a69179-0577-4b9e-8b34-ae08ac968894.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31801519999999
+  lat: 48.1961658
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000007e5704ff5b945cc0a5a0db4b1a19484044db317557945cc0c2853c821b194840c1e270e657945cc0020d36751e194840e31c75745c945cc0e527d53e1d1948407e5704ff5b945cc0a5a0db4b1a194840
+  bbox:
+  - -114.318143
+  - 48.196115
+  - -114.317838
+  - 48.196242
+  index_anchor_offset_m: 2.31
 ---
 
 # 94000909 — Roose--Eckelberry House

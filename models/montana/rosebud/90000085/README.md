@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000085.py
 model_file: models/montana/rosebud/models-by-gers/7b52a396-6a75-4d86-9262-13902c154a00.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.67577875
+  lat: 46.26721625
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 01030000000100000006000000e0e12cdb3dab5ac08104c58f312247401a33897a41ab5ac08f7fb09d3922474096653ed642ab5ac00155377238224740986e128340ab5ac092697e46332247405d14e2363fab5ac0f3d94b6430224740e0e12cdb3dab5ac08104c58f31224740
+  bbox:
+  - -106.6759544
+  - 46.2671018
+  - -106.6756504
+  - 46.2673833
+  index_anchor_offset_m: 6.84
 ---
 
 # 90000085 — Blue Front Rooming House

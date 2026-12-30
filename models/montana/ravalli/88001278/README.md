@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001278.py
 model_file: models/montana/ravalli/models-by-gers/00577488-da5f-438c-8432-4fb571aef09e.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.16381113636363
+  lat: 46.24305351818182
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b0000003959b44a7a8a5cc0912342c81e1f47404fc35cf77b8a5cc0f0fd68931e1f4740c70d64e27b8a5cc074e2bc491d1f474031e994ec7d8a5cc04402fc091d1f474031bb82c87d8a5cc0fe5b6ed51a1f474008e34cb87c8a5cc0404bfcf61a1f47402b4602b27c8a5cc0e6bd7b911a1f4740a93c70847b8a5cc07bab64b61a1f474079b8d38c7b8a5cc06f2bbd361b1f47400f95eb127a8a5cc06954e0641b1f47403959b44a7a8a5cc0912342c81e1f4740
+  bbox:
+  - -114.1639358
+  - 46.2429983
+  - -114.1637008
+  - 46.2431269
+  index_anchor_offset_m: 0.77
 ---
 
 # 88001278 — Granke, Charles, House

@@ -12,8 +12,8 @@ gers_id: 63f71021-06de-47fb-b2b7-80e035173e72
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9483029
-lat: 46.127642
+lon: -112.94829244444445
+lat: 46.12768422222222
 eave_height_m: 6.46
 total_height_m: 8.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00001519.py
 model_file: models/montana/deer_lodge/models-by-gers/63f71021-06de-47fb-b2b7-80e035173e72.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.94829244444445
+  lat: 46.12768422222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000635e471cb23c5cc06d3a02b85910474093c83ec8b23c5cc0ecf7c43a55104740e2cd1abcaf3c5cc0c364aa6054104740dc10e335af3c5cc0a9a0a2ea57104740ed612f14b03c5cc02c7fbe2d5810474035289a07b03c5cc07fd93d79581047404c50c3b7b03c5cc0323cf6b358104740c39acaa2b03c5cc0d8f0f44a59104740635e471cb23c5cc06d3a02b859104740
+  bbox:
+  - -112.948412
+  - 46.127575
+  - -112.948194
+  - 46.127738
+  index_anchor_offset_m: 4.74
 ---
 
 # 00001519 — Sheehan Boardinghouse

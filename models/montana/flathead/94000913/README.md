@@ -12,8 +12,8 @@ gers_id: 09b8a9a6-b50a-4a6d-a00f-064710c55b28
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3187661
-lat: 48.1941355
+lon: -114.31874459999999
+lat: 48.194145400000004
 eave_height_m: 4.83
 total_height_m: 8.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000913.py
 model_file: models/montana/flathead/models-by-gers/09b8a9a6-b50a-4a6d-a00f-064710c55b28.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31874459999999
+  lat: 48.194145400000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000f62686e464945cc007b47405db18484047ffcbb568945cc07e18213cda184840c520b07268945cc0e54526e0d71848408b8a389d64945cc09d6516a1d8184840f62686e464945cc007b47405db184840
+  bbox:
+  - -114.318891
+  - 48.194088
+  - -114.318641
+  - 48.194184
+  index_anchor_offset_m: 1.93
 ---
 
 # 94000913 — Scott--Forhan House

@@ -12,8 +12,8 @@ gers_id: 721f9c32-68b6-4547-89a5-58550d520f43
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4278923
-lat: 47.0655872
+lon: -109.42785322
+lat: 47.06557932
 eave_height_m: 8.57
 total_height_m: 12.84
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001401.py
 model_file: models/montana/fergus/models-by-gers/721f9c32-68b6-4547-89a5-58550d520f43.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.42785322
+  lat: 47.06557932
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c36d23545f5b5bc0c73258cc63884740bbcc5598635b5bc0dc0022b369884740c6cd5fd7655b5bc07ed646866688474039c65fa4615b5bc0347ff1b160884740c36d23545f5b5bc0c73258cc63884740
+  bbox:
+  - -109.4280909
+  - 47.0654509
+  - -109.4276934
+  - 47.0657257
+  index_anchor_offset_m: 3.09
 ---
 
 # 79001401 — Masonic Temple

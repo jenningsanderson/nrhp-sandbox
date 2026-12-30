@@ -12,8 +12,8 @@ gers_id: fccbebf2-8615-4353-94e0-4824c1eb16e3
 status: finished
 publishable: true
 held_reason: null
-lon: -104.7147308
-lat: 47.1063935
+lon: -104.71474428571427
+lat: 47.10643042857142
 eave_height_m: 5.0
 total_height_m: 6.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002509.py
 model_file: models/montana/dawson/models-by-gers/fccbebf2-8615-4353-94e0-4824c1eb16e3.gltf
 index: models/montana/dawson/index.yaml
+anchor:
+  lon: -104.71474428571427
+  lat: 47.10643042857142
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000aaf3a8f8bf2d5ac079b0c56e9f8d4740ec3026fdbd2d5ac021cd58349d8d47405ed89aadbc2d5ac0a83462669f8d4740467c2766bd2d5ac031d0b52fa08d4740c95a43a9bd2d5ac09c86a8c29f8d47409e7939ecbe2d5ac09c525e2ba18d4740aaf3a8f8bf2d5ac079b0c56e9f8d4740
+  bbox:
+  - -104.714842
+  - 47.10636
+  - -104.714641
+  - 47.106481
+  index_anchor_offset_m: 4.21
 ---
 
 # 87002509 — McCone Residence

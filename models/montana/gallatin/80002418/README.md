@@ -12,8 +12,8 @@ gers_id: c1b9c595-1dcb-43cb-9d2f-fb5d148186c9
 status: finished
 publishable: true
 held_reason: null
-lon: -111.551989
-lat: 45.8953618
+lon: -111.551768
+lat: 45.895344336363635
 eave_height_m: 7.39
 total_height_m: 10.59
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002418.py
 model_file: models/montana/gallatin/models-by-gers/c1b9c595-1dcb-43cb-9d2f-fb5d148186c9.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.551768
+  lat: 45.895344336363635
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/gallatin-churn/phase1.json
+  footprint_wkb_hex: 0103000000010000000b000000eaae91c94ee35bc0ea0f83af9ef24640ecf7c43a55e35bc09d4429c69ef246404b2e104e55e35bc03ce5870096f24640386cb64d4ce35bc0b9347ee195f2464050ae84494ce35bc0419c871398f246401f662fdb4ee35bc0a6d7c11c98f24640cc67d4d74ee35bc0465387269af246403b2bb35252e35bc06acd45329af246401dcdec4e52e35bc02dc3c9479cf246409ccc2ece4ee35bc07589343b9cf24640eaae91c94ee35bc0ea0f83af9ef24640
+  bbox:
+  - -111.5520816
+  - 45.895199
+  - -111.5515312
+  - 45.8954704
+  index_anchor_offset_m: 17.23
 ---
 
 # 80002418 — Sacajawea Hotel

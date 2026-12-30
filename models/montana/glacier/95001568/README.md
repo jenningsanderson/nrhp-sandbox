@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001568.py
 model_file: models/montana/glacier/models-by-gers/649d0264-1cee-4d51-a286-02e760036b35.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -113.89892064
+  lat: 48.96085486
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000001b46e63686795cc0839c9c46ff7a484061037d7d88795cc09b7c0e87007b4840bfa6bd778a795cc04a969350fa7a484079e9263188795cc0c875f810f97a48401b46e63686795cc0839c9c46ff7a4840
+  bbox:
+  - -113.8990764
+  - 48.9607259
+  - -113.8988168
+  - 48.9609536
+  index_anchor_offset_m: 2.53
 ---
 
 # 95001568 — Goathaunt Bunkhouse

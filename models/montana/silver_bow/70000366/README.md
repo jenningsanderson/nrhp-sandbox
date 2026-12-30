@@ -12,8 +12,8 @@ gers_id: 080d6f69-f7cd-4be4-acc1-b941b1ecd581
 status: finished
 publishable: true
 held_reason: null
-lon: -112.5402444
-lat: 46.0144645
+lon: -112.54024930666667
+lat: 46.01446378666667
 eave_height_m: 5.0
 total_height_m: 17.0
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/70000366.py
 model_file: models/montana/silver_bow/models-by-gers/080d6f69-f7cd-4be4-acc1-b941b1ecd581.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.54024930666667
+  lat: 46.01446378666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000f000000cdf3966192225cc0886c7b16df014740c03fa54a94225cc058baccfade0147406d2a413594225cc042b28009dc014740015aa95695225cc0a1bab9f8db014740c686133d95225cc03e2fcb8dd801474078b81d1a96225cc0502a2b97d7014740a8cc28f194225cc016ea9f96d501474049b0822994225cc0bcfac275d6014740a257a8da93225cc0f8fe06edd5014740eb820bc391225cc0e6ef390bd6014740d35746d991225cc0fcf785fcd801474074aecd6b91225cc00e356502d901474021c77b7a91225cc00db963fbda0147404a438d4292225cc0e93ea5efda014740cdf3966192225cc0886c7b16df014740
+  bbox:
+  - -112.5404115
+  - 46.0143307
+  - -112.5401258
+  - 46.0146206
+  index_anchor_offset_m: 0.39
 ---
 
 # 70000366 — Clark, W. A., Mansion

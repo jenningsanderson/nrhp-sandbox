@@ -12,8 +12,8 @@ gers_id: bffc0ee2-406b-4894-9b76-e62fcd2f9be2
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0298664
-lat: 45.6851011
+lon: -111.02986691111111
+lat: 45.68509857777778
 eave_height_m: 6.7
 total_height_m: 7.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001810.py
 model_file: models/montana/gallatin/models-by-gers/bffc0ee2-406b-4894-9b76-e62fcd2f9be2.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.02986691111111
+  lat: 45.68509857777778
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000009000000ee9cc13ae9c15bc0eccb88c1b2d74640bee4daabeac15bc00a4158d7b2d7464011fa3ec1eac15bc0a068c306b0d74640717bdd7de9c15bc0413278f3afd74640a0168387e9c15bc000d358b1aed74640ee152708e8c15bc0e25d899baed74640e3c62de6e7c15bc081e7830ab3d7464065fed137e9c15bc075dda51eb3d74640ee9cc13ae9c15bc0eccb88c1b2d74640
+  bbox:
+  - -111.0299533
+  - 45.6850161
+  - -111.029779
+  - 45.6851538
+  index_anchor_offset_m: 0.28
 ---
 
 # 87001810 — Bohart House

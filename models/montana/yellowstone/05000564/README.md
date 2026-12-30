@@ -12,8 +12,8 @@ gers_id: 995d04fd-08fc-4c3a-bb91-45fadce80ae1
 status: finished
 publishable: true
 held_reason: null
-lon: -108.7764536
-lat: 45.669821
+lon: -108.7764047
+lat: 45.66985828888889
 eave_height_m: 4.16
 total_height_m: 6.74
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/05000564.py
 model_file: models/montana/yellowstone/models-by-gers/995d04fd-08fc-4c3a-bb91-45fadce80ae1.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.7764047
+  lat: 45.66985828888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000006b9db81caf315bc0ab1386b7bdd54640be9b1320af315bc08018d7aebfd546403acb2c42b1315bc0d91b21a8bfd54640dbabea40b1315bc0e61192bbbed546402d003219b3315bc0d4d4b2b5bed54640b0822914b3315bc0119dafa3bbd5464041ed5cbdaf315bc0a05797aebbd5464094ebb7c0af315bc08194d8b5bdd546406b9db81caf315bc0ab1386b7bdd54640
+  bbox:
+  - -108.7765563
+  - 45.6697888
+  - -108.776313
+  - 45.6699122
+  index_anchor_offset_m: 5.61
 ---
 
 # 05000564 — Erb, Abraham and Carrie, House

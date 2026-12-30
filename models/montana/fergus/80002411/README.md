@@ -12,8 +12,8 @@ gers_id: 7ea82ebb-dd74-425b-b110-0d0f77b98960
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4302389
-lat: 47.0622655
+lon: -109.430352
+lat: 47.06226
 eave_height_m: 6.5
 total_height_m: 10.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002411.py
 model_file: models/montana/fergus/models-by-gers/7ea82ebb-dd74-425b-b110-0d0f77b98960.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.430352
+  lat: 47.06226
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000700000029232e008d5b5bc01d9430d3f687474001de02098a5b5bc04eb4ab90f2874740e57adb4c855b5bc051a1bab9f88747408aada069895b5bc001344a97fe8747407c7dad4b8d5b5bc0da3c0e83f9874740e84d452a8c5b5bc0f88903e8f787474029232e008d5b5bc01d9430d3f6874740
+  bbox:
+  - -109.430499
+  - 47.06209
+  - -109.430011
+  - 47.062457
+  index_anchor_offset_m: 8.6
 ---
 
 # 80002411 — Lewistown Carnegie Library

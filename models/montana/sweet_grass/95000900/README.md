@@ -12,8 +12,8 @@ gers_id: f8bd0a4a-fceb-441c-b538-a22479132fa2
 status: finished
 publishable: true
 held_reason: null
-lon: -109.9536732
-lat: 45.8315032
+lon: -109.95365039999999
+lat: 45.831495419999996
 eave_height_m: 4.62
 total_height_m: 9.0
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000900.py
 model_file: models/montana/sweet_grass/models-by-gers/f8bd0a4a-fceb-441c-b538-a22479132fa2.gltf
 index: models/montana/sweet_grass/index.yaml
+anchor:
+  lon: -109.95365039999999
+  lat: 45.831495419999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000032b32a1d077d5bc05125146c6dea4640ddd90d91097d5bc0139f967a71ea4640fad577d90a7d5bc0a35fb6f86fea46404faf9465087d5bc0e1e533ea6bea464032b32a1d077d5bc05125146c6dea4640
+  bbox:
+  - -109.9537872
+  - 45.8314183
+  - -109.9535592
+  - 45.8315881
+  index_anchor_offset_m: 1.97
 ---
 
 # 95000900 — St. Mark's Episcopal Church

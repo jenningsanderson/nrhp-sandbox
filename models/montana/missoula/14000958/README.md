@@ -12,8 +12,8 @@ gers_id: 36302336-6b7f-472b-935a-951957dd48a3
 status: finished
 publishable: true
 held_reason: null
-lon: -113.4577281
-lat: 47.1515447
+lon: -113.45762747692308
+lat: 47.15156330000001
 eave_height_m: 4.38
 total_height_m: 9.18
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/14000958.py
 model_file: models/montana/missoula/models-by-gers/36302336-6b7f-472b-935a-951957dd48a3.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.45762747692308
+  lat: 47.15156330000001
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d0000005d0652184a5d5cc0ed1ae3795f9347402f8e2507475d5cc06f4feb9161934740bd70e7c2485d5cc02577d8446693474030c50bd8445d5cc08f215bf168934740959ee925465d5cc04bdea5796c9347409fb6fc76485d5cc07c687ae46a934740c3ff0c25495d5cc0cebcc1bc6c93474015de8a694b5d5cc0cfc2f92f6b934740a43fea654a5d5cc006e22b7068934740d89fc4e74e5d5cc01a2b7b5c659347402640a8e64d5d5cc0f74663a362934740500d45cb4b5d5cc032cfa513649347405d0652184a5d5cc0ed1ae3795f934740
+  bbox:
+  - -113.457941
+  - 47.1513512
+  - -113.4573269
+  - 47.1517559
+  index_anchor_offset_m: 7.89
 ---
 
 # 14000958 — Double Arrow Lodge

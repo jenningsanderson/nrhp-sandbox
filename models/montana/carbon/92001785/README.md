@@ -12,8 +12,8 @@ gers_id: 030f5b0c-df11-4f2c-9668-6caf6e9e93f0
 status: finished
 publishable: true
 held_reason: null
-lon: -108.910225
-lat: 45.3919699
+lon: -108.91023891428571
+lat: 45.39199672857143
 eave_height_m: 3.88
 total_height_m: 5.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001785.py
 model_file: models/montana/carbon/models-by-gers/030f5b0c-df11-4f2c-9668-6caf6e9e93f0.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91023891428571
+  lat: 45.39199672857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/carbon-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000007000000b054bc36403a5bc0a3ab19be2ab24640d9ea724a403a5bc0595d3ddd2fb24640c65fa461423a5bc04d254dcd2fb2464061246a58423a5bc08fd893652db24640bacb8f09423a5bc0b95741672db24640c0d07eff413a5bc055b2adb02ab24640b054bc36403a5bc0a3ab19be2ab24640
+  bbox:
+  - -108.9103016
+  - 45.3919278
+  - -108.9101693
+  - 45.3920857
+  index_anchor_offset_m: 3.16
 ---
 
 # 92001785 — Gibson, John, House

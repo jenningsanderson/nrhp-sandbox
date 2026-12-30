@@ -12,8 +12,8 @@ gers_id: dc696923-7fac-46c3-bf68-4b9211e4e6b9
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0943984
-lat: 46.5066264
+lon: -114.0943703857143
+lat: 46.506633185714286
 eave_height_m: 2.95
 total_height_m: 10.4
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000734.py
 model_file: models/montana/ravalli/models-by-gers/dc696923-7fac-46c3-bf68-4b9211e4e6b9.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.0943703857143
+  lat: 46.506633185714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000002558c1140a865cc0605b9ab6da404740422619390b865cc0666089acda404740950d6b2a0b865cc0d9b11188d740474001e19e4209865cc07aa9d898d7404740723dc04909865cc079a3a025d9404740e99b340d0a865cc03ee7131ed94047402558c1140a865cc0605b9ab6da404740
+  bbox:
+  - -114.094435
+  - 46.5065775
+  - -114.0943152
+  - 46.5066746
+  index_anchor_offset_m: 2.27
 ---
 
 # 91000734 — Cook, Calvin and Maggie, House

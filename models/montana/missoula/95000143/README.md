@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000143.py
 model_file: models/montana/missoula/models-by-gers/d12f3ec3-19b6-4335-93e8-2a6c0f4ed4a3.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9978978
+  lat: 46.87121883636364
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000adf2a908dc7f5cc04cf09760826f4740d8abd914d97f5cc03ec0a442866f4740c50666e0db7f5cc02486d3388a6f4740be99e2bbde7f5cc080af3264866f47407c4b9418df7f5cc09e6cb9e9856f474075caa31be17f5cc010768a55836f474099ebd918e07f5cc0d5ed47e5816f4740ed3488c5de7f5cc0220f8ea3836f474077f0b84ddd7f5cc01d588e90816f47409bf749ffdc7f5cc0e211cb1c816f4740adf2a908dc7f5cc04cf09760826f4740
+  bbox:
+  - -113.9981145
+  - 46.8711277
+  - -113.9976246
+  - 46.8714057
+  index_anchor_offset_m: 3.13
 ---
 
 # 95000143 — Gleim Building II

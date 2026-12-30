@@ -12,8 +12,8 @@ gers_id: 54dd1bfa-8bf2-4e0c-8478-8c474f37f0c7
 status: finished
 publishable: true
 held_reason: null
-lon: -110.8840519
-lat: 45.808403
+lon: -110.88404254
+lat: 45.8084185
 eave_height_m: 7.38
 total_height_m: 9.45
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98000229.py
 model_file: models/montana/gallatin/models-by-gers/54dd1bfa-8bf2-4e0c-8478-8c474f37f0c7.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -110.88404254
+  lat: 45.8084185
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000d27f208a93b85bc0a939d44a7ce74640f563384396b85bc0984ae4277ae74640e9bbb61295b85bc058c3ea3477e74640c7d79e5992b85bc0d4f2035779e74640d27f208a93b85bc0a939d44a7ce74640
+  bbox:
+  - -110.8841713
+  - 45.8083254
+  - -110.8839325
+  - 45.8084806
+  index_anchor_offset_m: 1.86
 ---
 
 # 98000229 — Flaming Arrow Ranch House and Office

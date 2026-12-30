@@ -12,8 +12,8 @@ gers_id: 4263403d-ac8c-41ef-91b7-9047375b2e24
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5051666
-lat: 45.7820325
+lon: -108.50517107142856
+lat: 45.78213325714286
 eave_height_m: 39.0
 total_height_m: 39.3
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/13000369.py
 model_file: models/montana/yellowstone/models-by-gers/4263403d-ac8c-41ef-91b7-9047375b2e24.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50517107142856
+  lat: 45.78213325714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000001c203dea54205bc01943948a21e44640e9279cdd5a205bc0fe9dedd11be44640e620e86855205bc03923efc110e446401fdcf86e4e205bc02a8b677517e44640ed1406c053205bc0306bbd3a22e44640873254c554205bc05aa8eb3f21e446401c203dea54205bc01943948a21e44640
+  bbox:
+  - -108.505546
+  - 45.7817614
+  - -108.5047872
+  - 45.7822946
+  index_anchor_offset_m: 11.14
 ---
 
 # 13000369 — Northern Hotel

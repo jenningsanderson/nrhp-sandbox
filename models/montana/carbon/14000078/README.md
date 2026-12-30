@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/14000078.py
 model_file: models/montana/carbon/models-by-gers/855397d7-107d-4c4d-8706-c0af1ae82f23.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -109.2477824
+  lat: 45.182516
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000007dca3159dc4f5bc0addba0f65b9746402ba4fca4da4f5bc0addba0f65b9746402ba4fca4da4f5bc0717500c45d9746407dca3159dc4f5bc0717500c45d9746407dca3159dc4f5bc0addba0f65b974640
+  bbox:
+  - -109.247824
+  - 45.182494
+  - -109.24772
+  - 45.182549
+  index_anchor_offset_m: 1.02
 ---
 
 # 14000078 — Yodeler Motel

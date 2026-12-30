@@ -12,8 +12,8 @@ gers_id: 90d07447-c9ea-4490-8c8d-f08a84ff5722
 status: finished
 publishable: true
 held_reason: null
-lon: -109.0081133
-lat: 45.1427475
+lon: -109.008132
+lat: 45.1427308
 eave_height_m: 5.56
 total_height_m: 8.25
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/13000152.py
 model_file: models/montana/carbon/models-by-gers/90d07447-c9ea-4490-8c8d-f08a84ff5722.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -109.008132
+  lat: 45.1427308
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000004a26a77686405bc085285fd04292464069a7e67283405bc0e43098bf42924640b16d516683405bc070ed444948924640a92ee06586405bc011e50b5a489246404a26a77686405bc085285fd042924640
+  bbox:
+  - -109.008207
+  - 45.142662
+  - -109.00802
+  - 45.142833
+  index_anchor_offset_m: 2.36
 ---
 
 # 13000152 — Kose Hall

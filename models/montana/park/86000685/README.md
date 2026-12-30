@@ -12,8 +12,8 @@ gers_id: 775dedea-690e-478d-bc98-543f16dcb250
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5616527
-lat: 45.6608938
+lon: -110.56166065555556
+lat: 45.66086372222222
 eave_height_m: 5.0
 total_height_m: 15.1
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000685.py
 model_file: models/montana/park/models-by-gers/775dedea-690e-478d-bc98-543f16dcb250.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.56166065555556
+  lat: 45.66086372222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000092b5fe1eea35bc0cb85cabf96d44640319e9cfcf1a35bc07aea47799cd44640294822eaf4a35bc0e736e15e99d44640654c6661f4a35bc07cb4386398d44640dc37adcaf4a35bc0292ca7f397d4464048ddcebef2a35bc0fccd1f2e94d4464001310917f2a35bc03d75f6df94d4464031146690f1a35bc025f1a8e793d44640092b5fe1eea35bc0cb85cabf96d44640
+  bbox:
+  - -110.5618234
+  - 45.6607637
+  - -110.5614551
+  - 45.6610252
+  index_anchor_offset_m: 3.38
 ---
 
 # 86000685 — US Post Office--Livingston Main

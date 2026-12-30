@@ -12,8 +12,8 @@ gers_id: 695f95b0-5fab-4015-a2bc-786771674dce
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1640924
-lat: 46.2451247
+lon: -114.16408845714285
+lat: 46.24510731428571
 eave_height_m: 4.38
 total_height_m: 6.1
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001275.py
 model_file: models/montana/ravalli/models-by-gers/695f95b0-5fab-4015-a2bc-786771674dce.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.16408845714285
+  lat: 46.24510731428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000029a787b2818a5cc05755d405611f4740eda5df74818a5cc0dc87179f5d1f4740548b2da97f8a5cc0e2e82add5d1f4740833ddcc47f8a5cc023a46e675f1f4740ad1b4a487f8a5cc0c39b35785f1f4740ee0ad8697f8a5cc0feadae54611f474029a787b2818a5cc05755d405611f4740
+  bbox:
+  - -114.1641661
+  - 46.2450446
+  - -114.1640187
+  - 46.2451578
+  index_anchor_offset_m: 1.95
 ---
 
 # 88001275 — Trosdahl, Erick, House

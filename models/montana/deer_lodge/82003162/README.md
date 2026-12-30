@@ -12,8 +12,8 @@ gers_id: 1167efa6-6dda-4767-aba4-9734c4da48d3
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9530823
-lat: 46.1277696
+lon: -112.95310040000001
+lat: 46.12784123076923
 eave_height_m: 5.83
 total_height_m: 13.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003162.py
 model_file: models/montana/deer_lodge/models-by-gers/1167efa6-6dda-4767-aba4-9734c4da48d3.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95310040000001
+  lat: 46.12784123076923
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d000000b998558eff3c5cc0fdef2d51621047409a5fcd01023d5cc0f1cbaa19631047405d1036e1033d5cc05ca736dd57104740cb06e3f1fe3c5cc021f1e148561047406c15b314ff3c5cc05d99017855104740c680913cfc3c5cc0bd8dcd8e54104740bb09be69fa3c5cc06a98eb7e5f10474078f17edcfe3c5cc05122d3eb60104740c58b2a68ff3c5cc0eec4f6a45d104740be0a3a6b013d5cc0e27261495e1047406bdecc43013d5cc0d57cf0355f104740d6ae6422003d5cc0e12aaad95e104740b998558eff3c5cc0fdef2d5162104740
+  bbox:
+  - -112.9533618
+  - 46.1275805
+  - -112.952784
+  - 46.1280243
+  index_anchor_offset_m: 8.04
 ---
 
 # 82003162 — Washoe Theater

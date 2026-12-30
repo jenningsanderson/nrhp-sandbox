@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94001505.py
 model_file: models/montana/flathead/models-by-gers/003b6772-1e4d-462e-b28c-2ea560dd949b.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.28984161999999
+  lat: 48.77862702
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a142bf008c925cc0bbc271cfa9634840887082258d925cc0a27a6b60ab634840346f8be88d925cc020b6f468aa6348404d41c8c38c925cc038fefad7a8634840a142bf008c925cc0bbc271cfa9634840
+  bbox:
+  - -114.2899114
+  - 48.7785902
+  - -114.2897951
+  - 48.7786675
+  index_anchor_offset_m: 0.88
 ---
 
 # 94001505 — Vance Lodge

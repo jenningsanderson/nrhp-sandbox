@@ -12,8 +12,8 @@ gers_id: 4ed213fa-50bd-4276-af6c-3f3f6d85ad11
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9934044
-lat: 46.8724184
+lon: -113.99346974999999
+lat: 46.87243141666667
 eave_height_m: 10.48
 total_height_m: 10.48
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00000047.py
 model_file: models/montana/missoula/models-by-gers/4ed213fa-50bd-4276-af6c-3f3f6d85ad11.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99346974999999
+  lat: 46.87243141666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000060000004d92f826977f5cc09c1320afac6f4740be614788977f5cc03d6d437bab6f474074aecd6b917f5cc0757808e3a76f4740f8d73c58907f5cc07f00ad54ab6f47404eac9d72967f5cc0dcb4beedae6f47404d92f826977f5cc09c1320afac6f4740
+  bbox:
+  - -113.9936238
+  - 46.872311
+  - -113.9931851
+  - 46.8725259
+  index_anchor_offset_m: 5.18
 ---
 
 # 00000047 — Simons Block

@@ -12,8 +12,8 @@ gers_id: 65117029-c6f4-4107-8a88-ea6cadff0eb6
 status: finished
 publishable: true
 held_reason: null
-lon: -113.3696975
-lat: 48.4831718
+lon: -113.36967899999999
+lat: 48.483179840000005
 eave_height_m: 5.0
 total_height_m: 5.35
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001577.py
 model_file: models/montana/glacier/models-by-gers/65117029-c6f4-4107-8a88-ea6cadff0eb6.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -113.36967899999999
+  lat: 48.483179840000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000751ce49aa7575cc0dec435e3d93d4840e46c95bbaa575cc0c0c52f61d93d484085364aa8aa575cc02d544843d73d48406fe9e280a7575cc0b59377c4d73d4840751ce49aa7575cc0dec435e3d93d4840
+  bbox:
+  - -113.3697957
+  - 48.4831318
+  - -113.3695986
+  - 48.4832119
+  index_anchor_offset_m: 1.63
 ---
 
 # 95001577 — Swanson Boathouse

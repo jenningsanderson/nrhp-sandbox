@@ -12,8 +12,8 @@ gers_id: 8c7eb205-c7a0-4d40-b872-a47d8c34c49c
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3205675
-lat: 48.1967905
+lon: -114.32054000000001
+lat: 48.1968034
 eave_height_m: 4.03
 total_height_m: 8.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000869.py
 model_file: models/montana/flathead/models-by-gers/8c7eb205-c7a0-4d40-b872-a47d8c34c49c.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32054000000001
+  lat: 48.1968034
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000011aad4ec81945cc0ec866d8b32194840c72de6e786945cc0abcb2901311948407aaa436e86945cc0ee224c512e194840c426327381945cc02fde8fdb2f19484011aad4ec81945cc0ec866d8b32194840
+  bbox:
+  - -114.320734
+  - 48.196726
+  - -114.320401
+  - 48.196855
+  index_anchor_offset_m: 2.49
 ---
 
 # 94000869 — Alexander and Busey Houses

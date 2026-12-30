@@ -12,8 +12,8 @@ gers_id: fc841b41-bd2f-4ab4-83b1-7ca02f7342e4
 status: finished
 publishable: true
 held_reason: null
-lon: -112.513043
-lat: 45.9937967
+lon: -112.51301198000002
+lat: 45.99381516
 eave_height_m: 6.59
 total_height_m: 9.5
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000661.py
 model_file: models/montana/silver_bow/models-by-gers/fc841b41-bd2f-4ab4-83b1-7ca02f7342e4.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.51301198000002
+  lat: 45.99381516
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000001de15927d3205cc07eece4c237ff4640f6f29606d9205cc0c834893034ff464038b7ae3dd8205cc058b329b231ff46409445065ed2205cc00e6b854435ff46401de15927d3205cc07eece4c237ff4640
+  bbox:
+  - -112.5132462
+  - 45.9937041
+  - -112.5128398
+  - 45.9938892
+  index_anchor_offset_m: 3.15
 ---
 
 # 95000661 — Socialist Hall

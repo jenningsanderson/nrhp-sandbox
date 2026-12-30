@@ -12,8 +12,8 @@ gers_id: dea198f1-6e6b-462a-92a4-6681bb91c274
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9159731
-lat: 45.2931117
+lon: -108.91596945714286
+lat: 45.2930991
 eave_height_m: 4.72
 total_height_m: 10.15
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001242.py
 model_file: models/montana/carbon/models-by-gers/dea198f1-6e6b-462a-92a4-6681bb91c274.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91596945714286
+  lat: 45.2930991
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000f792c6689d3a5bc05cab3dec85a54640d1f2f22aa13a5bc07a200d0286a546400daf7f32a13a5bc069a7e67283a54640dea34808a03a5bc0c3aa306c83a54640d282610aa03a5bc0bd91d49d82a54640f18dd7729d3a5bc04619bb8e82a54640f792c6689d3a5bc05cab3dec85a54640
+  bbox:
+  - -108.9160887
+  - 45.2930468
+  - -108.9158575
+  - 45.2931521
+  index_anchor_offset_m: 1.42
 ---
 
 # 87001242 — Hough, Raymond, House

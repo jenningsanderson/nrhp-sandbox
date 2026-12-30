@@ -12,8 +12,8 @@ gers_id: a9430b02-c8d3-4e37-97e5-a7098ff91627
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5058325
-lat: 45.782634
+lon: -108.50580953636364
+lat: 45.782671436363636
 eave_height_m: 6.5
 total_height_m: 12.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/05001279.py
 model_file: models/montana/yellowstone/models-by-gers/a9430b02-c8d3-4e37-97e5-a7098ff91627.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50580953636364
+  lat: 45.782671436363636
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b00000087a8c29f61205bc0a129e0432ee4464092369f8463205bc03793ca6f2ce446400a2bba9a61205bc0ebbf739428e44640c2363d8361205bc0d37da59828e446401ff9de3a5a205bc09ac294922fe4464013aae5185a205bc047f24bb32fe44640addba0f65b205bc02152787533e44640ee68d25c5d205bc099fedb1b32e446407763e6a75d205bc03fb3dab232e44640c8ae59d361205bc0b8f5e4ab2ee4464087a8c29f61205bc0a129e0432ee44640
+  bbox:
+  - -108.5060741
+  - 45.7824884
+  - -108.5054991
+  - 45.7828204
+  index_anchor_offset_m: 4.51
 ---
 
 # 05001279 — Acme Building

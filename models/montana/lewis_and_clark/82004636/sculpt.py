@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bespoke rebuild from scratch: Morris Silverman House, Helena (82004636). Evidence: index.yaml + old manual script docstring only (1980 appearance; 1935-lost chimneys/cresting not restored). Local x=east/front, y=north, frame -31.3deg to Rodney St; footprint local x[-10.85,5.08] y[-5.45,8.35] incl. porch/turret; main block 12.2x9.2m = text approx 40x30ft. Anchor: model-anchors sculpt origin."""
+"""Bespoke rebuild from scratch: Morris Silverman House, Helena (82004636). Evidence: index.yaml + old manual script docstring only (1980 appearance; 1935-lost chimneys/cresting not restored). Local x=east/front, y=north, frame -31.3deg to Rodney St; footprint local x[-10.85,5.08] y[-5.45,8.35] incl. porch/turret; main block 12.2x9.2m = text approx 40x30ft. Anchor: county-index anchor sculpt origin."""
 import math, subprocess, sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="82004636"; NAME="Silverman, Morris, House"; GERS="900044ba-8465-4e32-a152-5e3bde05721c"
-ANCHOR_LON=-112.03241681428571; ANCHOR_LAT=46.58877834285715  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.03241681428571; ANCHOR_LAT=46.58877834285715  # sculpt origin (county index.yaml anchor, footprint ring vertex-mean)
 PHI_DEG=-31.3  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.55, 0.27, 0.2, 1]; ROOF=[0.16, 0.15, 0.16, 1]; ACCENT=[0.1, 0.14, 0.18, 1]; TEXTURE="brick"
 EAVE=7.0; TOTAL=11.2
@@ -37,7 +37,7 @@ Red brick lower two stories (brick texture), dark shingle steep roof + turret co
 granite/cream trim, dark accent glass/porch wood. No photo textures.
 
 ## Anchor / footprint
-GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = model-anchors.json anchor
+GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = county index.yaml anchor anchor
 (-112.0324168, 46.5887783), verified. Local frame x=east/front at -31.3 deg in plan;
 footprint local x[-10.85,5.08] y[-5.45,8.35] incl. porch/turret. Main block inset to
 12.2x9.2 m (text 40x30 ft); porch/turret account for excess, labeled. North footprint

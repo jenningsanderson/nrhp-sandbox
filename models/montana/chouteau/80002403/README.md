@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002403.py
 model_file: models/montana/chouteau/models-by-gers/705f6643-e338-440a-abbb-5fafc82ecc85.gltf
 index: models/montana/chouteau/index.yaml
+anchor:
+  lon: -110.66628622272728
+  lat: 47.81882850454545
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 0103000000010000001600000053f9e81ea3aa5bc05a8fb1c9d0e847405e3f0e94a5aa5bc023e6481dd3e847409f115b30a7aa5bc060ae450bd0e847405df4baeaa6aa5bc0728f00c9cfe8474004368c27a7aa5bc0cc081456cfe84740cf818a4fa6aa5bc0f06e6589cee84740f29f2413a6aa5bc02bb528fdcee8474094cb35bba4aa5bc09757aeb7cde847403539c65fa4aa5bc085002a66cee847409a01d30ea4aa5bc09de6d319cee847404703780ba4aa5bc049e87816cee84740712601c5a3aa5bc04fa5b09ccee847407d47e8c2a3aa5bc03763e2a0cee84740acb47ba8a3aa5bc0194a37d3cee84740b8be5994a3aa5bc0d8b6cdf9cee84740a66a717ca3aa5bc03d201a27cfe84740b28b587aa3aa5bc025de4b2bcfe84740a70e4d34a3aa5bc096dbacb0cfe84740e8cfc831a3aa5bc01359b5b5cfe847403bce2335a3aa5bc0665710b9cfe84740d6051786a3aa5bc04e716605d0e8474053f9e81ea3aa5bc05a8fb1c9d0e84740
+  bbox:
+  - -110.6664544
+  - 47.818778
+  - -110.6662061
+  - 47.8189427
+  index_anchor_offset_m: 4.83
 ---
 
 # 80002403 — Baker, I. G., House

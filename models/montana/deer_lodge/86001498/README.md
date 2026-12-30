@@ -12,8 +12,8 @@ gers_id: da87f1dc-ae32-4cb7-aff9-a135a874b44a
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9427904
-lat: 46.1273461
+lon: -112.94279362
+lat: 46.12736794
 eave_height_m: 5.0
 total_height_m: 6.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86001498.py
 model_file: models/montana/deer_lodge/models-by-gers/da87f1dc-ae32-4cb7-aff9-a135a874b44a.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.94279362
+  lat: 46.12736794
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000689da7f0563c5cc042dab57350104740a9ceb40e583c5cc06fe70cd6491047402d40db6a563c5cc040ab274e4910474022af624c553c5cc07edef9ea4f104740689da7f0563c5cc042dab57350104740
+  bbox:
+  - -112.9428746
+  - 46.1272371
+  - -112.9427062
+  - 46.1274552
+  index_anchor_offset_m: 2.43
 ---
 
 # 86001498 — Club Moderne

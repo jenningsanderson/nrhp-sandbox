@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/84002469.py
 model_file: models/montana/gallatin/models-by-gers/782a500f-1947-44c4-b19f-1758f81f2f1f.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.07773641818181
+  lat: 45.679506554545455
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b00000044a51133fbc45bc07c40457af6d64640fefe83fef8c45bc017050b71f6d64640aa0029fbf8c45bc06f021df7f7d64640c28aae66f8c45bc046836ff5f7d64640e6ed6360f8c45bc056e2f038fbd646405df0b3dbf8c45bc07f619e3afbd64640161340d6f8c45bc0729307d8fdd64640fd4003fbf9c45bc05a5139dcfdd64640bc7f87fdf9c45bc014ed2aa4fcd646408b6b7c26fbc45bc0916a33a9fcd6464044a51133fbc45bc07c40457af6d64640
+  bbox:
+  - -111.077832
+  - 45.6793958
+  - -111.0776597
+  - 45.6796222
+  index_anchor_offset_m: 1.76
 ---
 
 # 84002469 — Hotel Baxter

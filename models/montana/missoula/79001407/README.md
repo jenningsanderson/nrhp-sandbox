@@ -12,8 +12,8 @@ gers_id: f0f685c8-b0fd-48c7-97c9-c0c6e6e49ee9
 status: finished
 publishable: true
 held_reason: null
-lon: -113.996105
-lat: 46.869672
+lon: -113.99611014285713
+lat: 46.86970964285714
 eave_height_m: 31.4
 total_height_m: 31.4
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001407.py
 model_file: models/montana/missoula/models-by-gers/f0f685c8-b0fd-48c7-97c9-c0c6e6e49ee9.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99611014285713
+  lat: 46.86970964285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000700000075875e90be7f5cc0f9ed354e546f4740074c9649c37f5cc04908fb1b596f474066aabb0dc57f5cc0f88bd992556f4740838f1c44c67f5cc011c07229536f474082830717bc7f5cc0345fca65486f474077c7180eba7f5cc0b93e62aa4f6f474075875e90be7f5cc0f9ed354e546f4740
+  bbox:
+  - -113.9964762
+  - 46.8693969
+  - -113.9957309
+  - 46.8699069
+  index_anchor_offset_m: 4.18
 ---
 
 # 79001407 — Wilma Theatre

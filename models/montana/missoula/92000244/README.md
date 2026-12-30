@@ -12,8 +12,8 @@ gers_id: d6808904-605c-490e-baec-30d6f8f710fb
 status: finished
 publishable: true
 held_reason: null
-lon: -113.5796423
-lat: 46.881569
+lon: -113.57960036666667
+lat: 46.88158213333333
 eave_height_m: 6.4
 total_height_m: 13.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92000244.py
 model_file: models/montana/missoula/models-by-gers/d6808904-605c-490e-baec-30d6f8f710fb.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.57960036666667
+  lat: 46.88158213333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000657506a117655cc078279f1edb704740e0e302861b655cc013ec6415db704740b0485d7c1b655cc06403e962d37047401277ab9d17655cc0c93e236cd37047409b159ba017655cc00a0ed4ced5704740484b8a3416655cc05d0c2fd2d570474066a9503816655cc067dc8ab3d87047401277ab9d17655cc014de2fb0d8704740657506a117655cc078279f1edb704740
+  bbox:
+  - -113.5798049
+  - 46.881451
+  - -113.5794803
+  - 46.881687
+  index_anchor_offset_m: 3.51
 ---
 
 # 92000244 — Potomac School

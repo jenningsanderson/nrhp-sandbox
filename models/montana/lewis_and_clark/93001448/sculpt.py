@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/93001448.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 House of Good Shepherd CONVENT only (chapel/dormitory/church separate footprints, flagged): 1.5-story brick Second Empire, mansard 2nd story interrupting windows, hipped cap projecting eaves, east central square bay, wrap porches NE/SE corners, relieving arches/rosettes, field-stone foundation, west rear addition. Photos east facade viewed.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -112.026056, lat 46.587530599999994; GERS 2272e46d-b8dc-4efd-9ae8-ed2338888052;
 verified=False. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -248,5 +248,5 @@ def main():
     spec = ModelSpec(REF, NAME, GERS, WALL, ROOF, [0.55,0.50,0.44,1], TEXTURE, EAVE, TOTAL, HEIGHT_NOTE, photo_credit='NRHP nomination Photos PDF') if "--stage" in sys.argv and sys.argv[sys.argv.index("--stage")+1] in ("7","8") else SPEC
     cli_main(spec, build, HERE, choices=[1,2,3,4,5,6,7,8], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, extras_factory=lambda stage: {"held":True,"stage":stage,"overtureBuildingId":GERS,"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"districtPartial":True,"stage8":"hipped cap rebuilt smaller/steeper inset (hip to 7.85 over trim shelf, ridge cap); dormers slimmed with narrow glass+sash bars; east fenestration regular rect glass+sash bars over X-glazed arches, brick pilasters; decomposition plinths bay/west addition; two-panel iteration-8; held pending judge","footprintDecomposition":{"convent":"8.42x15.03m rectangle, anchor verified=False","projections":"east bay + NE/SE porches proud east, west rear addition","district":"convent only of 4 primary buildings; chapel/dormitory/church unmodelled, no candidate anchors in local registry"}}, compact=False, catch_value_error=True, final_stage=8)
+             wall_color=WALL4, extras_factory=lambda stage: {"held":True,"stage":stage,"overtureBuildingId":GERS,"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"districtPartial":True,"stage8":"hipped cap rebuilt smaller/steeper inset (hip to 7.85 over trim shelf, ridge cap); dormers slimmed with narrow glass+sash bars; east fenestration regular rect glass+sash bars over X-glazed arches, brick pilasters; decomposition plinths bay/west addition; two-panel iteration-8; held pending judge","footprintDecomposition":{"convent":"8.42x15.03m rectangle, anchor verified=False","projections":"east bay + NE/SE porches proud east, west rear addition","district":"convent only of 4 primary buildings; chapel/dormitory/church unmodelled, no candidate anchors in local registry"}}, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

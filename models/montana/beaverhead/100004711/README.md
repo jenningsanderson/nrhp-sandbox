@@ -12,8 +12,8 @@ gers_id: 7036c83d-7bfa-4988-9bf5-0e9fdb854461
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6375315
-lat: 45.216693
+lon: -112.63758588
+lat: 45.2166985
 eave_height_m: 8.48
 total_height_m: 11.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100004711.py
 model_file: models/montana/beaverhead/models-by-gers/7036c83d-7bfa-4988-9bf5-0e9fdb854461.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.63758588
+  lat: 45.2166985
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000065f217c4d1285cc0e773ee76bd9b46408c0eed08cc285cc055e69c8eb69b4640ed2296dec8285cc0c4d155babb9b4640fca65599ce285cc025db0aabc29b464065f217c4d1285cc0e773ee76bd9b4640
+  bbox:
+  - -112.6378031
+  - 45.2165087
+  - -112.6372601
+  - 45.2168783
+  index_anchor_offset_m: 4.31
 ---
 
 # 100004711 — Andrus Hotel

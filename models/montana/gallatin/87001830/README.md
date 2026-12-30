@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001830.py
 model_file: models/montana/gallatin/models-by-gers/e735b194-fdfd-4f0f-ad86-3217576d4bd3.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.02901120909091
+  lat: 45.67709978181818
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000b000000da160a7dd5c15bc0abaee87bb2d64640bfe7d19edcc15bc0d4ff8359b2d6464060b1868bdcc15bc0b5d1efb1aad6464005bf0d31dec15bc0791563aaaad646408841052cdec15bc02765f789a8d646405816f142dfc15bc015281884a8d646407058bf3edfc15bc0998235cea6d646402a70b20ddcc15bc0a5ba25dea6d64640e9ae3610dcc15bc0633b29dda7d64640d4e30863d5c15bc00f6be0fda7d64640da160a7dd5c15bc0abaee87bb2d64640
+  bbox:
+  - -111.0292518
+  - 45.6769655
+  - -111.0286491
+  - 45.6773219
+  index_anchor_offset_m: 15.65
 ---
 
 # 87001830 — Gallatin Valley Seed Company

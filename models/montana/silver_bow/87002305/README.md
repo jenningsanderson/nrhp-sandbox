@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002305.py
 model_file: models/montana/silver_bow/models-by-gers/b0e84954-75e0-47fd-853e-aec49ac90623.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.5157878
+  lat: 45.979574
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a680b4ff01215cc0fe65f7e461fd4640a680b4ff01215cc0d36a48dc63fd4640282b86ab03215cc0d36a48dc63fd4640282b86ab03215cc0fe65f7e461fd4640a680b4ff01215cc0fe65f7e461fd4640
+  bbox:
+  - -112.515849
+  - 45.97955
+  - -112.515747
+  - 45.97961
+  index_anchor_offset_m: 1.03
 ---
 
 # 87002305 — Longfellow Grade School

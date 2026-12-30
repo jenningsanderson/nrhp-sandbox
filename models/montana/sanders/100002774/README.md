@@ -12,8 +12,8 @@ gers_id: c197e784-6244-46ff-a91d-8092d13c3d87
 status: finished
 publishable: true
 held_reason: null
-lon: -115.3835203
-lat: 47.744662
+lon: -115.3835268
+lat: 47.7446548
 eave_height_m: 3.0
 total_height_m: 4.75
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100002774.py
 model_file: models/montana/sanders/models-by-gers/c197e784-6244-46ff-a91d-8092d13c3d87.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.3835268
+  lat: 47.7446548
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000018d2e1218cd85cc02ae09ee74fdf4740faec80eb8ad85cc06ccf2c0950df47403cdc0e0d8bd85cc0c4b2994352df4740417fa1478cd85cc083c30b2252df474018d2e1218cd85cc02ae09ee74fdf4740
+  bbox:
+  - -115.383562
+  - 47.744626
+  - -115.383479
+  - 47.744698
+  index_anchor_offset_m: 0.93
 ---
 
 # 100002774 — Cougar Peak Lookout

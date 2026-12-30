@@ -12,8 +12,8 @@ gers_id: c7999216-8a1b-4dec-b58c-fb2cfba16c57
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4303397
-lat: 47.083764
+lon: -109.43030920000001
+lat: 47.083739200000004
 eave_height_m: 3.85
 total_height_m: 6.14
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100001895.py
 model_file: models/montana/fergus/models-by-gers/c7999216-8a1b-4dec-b58c-fb2cfba16c57.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43030920000001
+  lat: 47.083739200000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000850a0e2f885b5bc098512cb7b48a474049be1248895b5bc099d6a6b1bd8a4740234c512e8d5b5bc070438cd7bc8a474047567e198c5b5bc06ebe11ddb38a4740850a0e2f885b5bc098512cb7b48a4740
+  bbox:
+  - -109.430492
+  - 47.083614
+  - -109.430187
+  - 47.083914
+  index_anchor_offset_m: 3.59
 ---
 
 # 100001895 — Draft Horse Barn, Fergus County Fairgrounds

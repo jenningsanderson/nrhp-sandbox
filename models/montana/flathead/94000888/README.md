@@ -12,8 +12,8 @@ gers_id: 3cfcd146-5d27-44fc-8905-dbc998432ff0
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3015977
-lat: 48.192047
+lon: -114.30157514285715
+lat: 48.19206357142857
 eave_height_m: 4.44
 total_height_m: 4.91
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000888.py
 model_file: models/montana/flathead/models-by-gers/3cfcd146-5d27-44fc-8905-dbc998432ff0.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30157514285715
+  lat: 48.19206357142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000009eefa7c64b935cc08ab0e1e99518484020b41ebe4c935cc03656629e95184840a3923a014d935cc07711a62897184840252367614f935cc08f6d1970961848401f662fdb4e935cc00ef7915b931848401b118c834b935cc049f59d5f941848409eefa7c64b935cc08ab0e1e995184840
+  bbox:
+  - -114.30172
+  - 48.191997
+  - -114.301484
+  - 48.192113
+  index_anchor_offset_m: 2.48
 ---
 
 # 94000888 — Graham House

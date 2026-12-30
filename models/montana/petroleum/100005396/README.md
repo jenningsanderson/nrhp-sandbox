@@ -12,8 +12,8 @@ gers_id: 4db8229f-9d76-478f-96b8-64fa986d5645
 status: finished
 publishable: true
 held_reason: null
-lon: -108.4003696
-lat: 46.8331114
+lon: -108.40037804444445
+lat: 46.833099144444446
 eave_height_m: 5.0
 total_height_m: 7.7
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005396.py
 model_file: models/montana/petroleum/models-by-gers/4db8229f-9d76-478f-96b8-64fa986d5645.gltf
 index: models/montana/petroleum/index.yaml
+anchor:
+  lon: -108.40037804444445
+  lat: 46.833099144444446
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000068a730009e195bc07f6dfdf49f6a4740bba58b039e195bc0b7c9f2bfa66a474072bf4351a0195bc08d4a45bea66a474013a00150a0195bc0c4978922a46a47403c612e4ea1195bc09a18dc20a46a4740a8a1574da1195bc08f1436a8a26a4740b4aed172a0195bc024d40ca9a26a4740558f8f71a0195bc0c02e79f29f6a474068a730009e195bc07f6dfdf49f6a4740
+  bbox:
+  - -108.4004703
+  - 46.8330062
+  - -108.4002686
+  - 46.8332138
+  index_anchor_offset_m: 1.5
 ---
 
 # 100005396 — Howard Lepper Memorial Hall

@@ -12,8 +12,8 @@ gers_id: 804780eb-bca1-449c-901a-ae9c043e9e28
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9390277
-lat: 46.8541354
+lon: -108.93901488000002
+lat: 46.85414858
 eave_height_m: 4.26
 total_height_m: 6.81
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000881.py
 model_file: models/montana/fergus/models-by-gers/804780eb-bca1-449c-901a-ae9c043e9e28.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -108.93901488000002
+  lat: 46.85414858
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000d0285dfa173c5bc04599b278566d4740a52a12b81a3c5bc02e156580556d4740dbfb54151a3c5bc041029024526d47403c9a3457173c5bc0ed45b41d536d4740d0285dfa173c5bc04599b278566d4740
+  bbox:
+  - -108.9391308
+  - 46.8540693
+  - -108.9389246
+  - 46.8542014
+  index_anchor_offset_m: 1.75
 ---
 
 # 91000881 — N-Bar Ranch

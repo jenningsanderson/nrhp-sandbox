@@ -12,8 +12,8 @@ gers_id: 0a640338-fc73-4545-bf27-a7fc23068dfa
 status: finished
 publishable: true
 held_reason: null
-lon: -113.772412
-lat: 48.7708456
+lon: -113.77238952307692
+lat: 48.770866899999994
 eave_height_m: 5.92
 total_height_m: 10.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001060.py
 model_file: models/montana/flathead/models-by-gers/0a640338-fc73-4545-bf27-a7fc23068dfa.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.77238952307692
+  lat: 48.770866899999994
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d0000007a6ddb9c6f715cc02ae27492ad6248407e3be4c171715cc0f664598baa624840cdf56c0c70715cc0b6f1cc70a86248402c465d6b6f715cc08154d4aaa7624840e69fcf366d715cc0d246bfc7aa6248403914f4cd6c715cc025fd625bab62484033c74d686d715cc01fdece19ac624840da1f28b76d715cc0fbed467aac6248402187d2286e715cc05b3e37d9ab624840a95038166f715cc0adac23fdac624840eb9e86b96e715cc0606b0080ad624840df1edf396f715cc0ad1cb51dae6248407a6ddb9c6f715cc02ae27492ad624840
+  bbox:
+  - -113.7725682
+  - 48.7707418
+  - -113.7722659
+  - 48.7709386
+  index_anchor_offset_m: 2.87
 ---
 
 # 83001060 — Granite Park Chalet

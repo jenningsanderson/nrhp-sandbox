@@ -12,8 +12,8 @@ gers_id: 68a3ed7a-1a8a-42e4-b8a5-3a70e87fd58e
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0384041
-lat: 45.6719204
+lon: -111.03838024
+lat: 45.671939099999996
 eave_height_m: 7.2
 total_height_m: 9.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85000643.py
 model_file: models/montana/gallatin/models-by-gers/68a3ed7a-1a8a-42e4-b8a5-3a70e87fd58e.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03838024
+  lat: 45.671939099999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c5fb164273c25bc04bb9b18f04d646401c1e673f77c25bc04586b07504d646405ec8d92a77c25bc0724b5068fed5464007a6892d73c25bc00d3e2883fed54640c5fb164273c25bc04bb9b18f04d64640
+  bbox:
+  - -111.0385283
+  - 45.6718264
+  - -111.0382799
+  - 45.6720142
+  index_anchor_offset_m: 2.78
 ---
 
 # 85000643 — Fisher, Burr, House

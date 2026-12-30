@@ -12,8 +12,8 @@ gers_id: 574c7517-1bff-4bc1-9d06-0c8f35cc3d93
 status: finished
 publishable: true
 held_reason: null
-lon: -111.034613
-lat: 45.6801681
+lon: -111.03463093999999
+lat: 45.680148859999996
 eave_height_m: 7.01
 total_height_m: 12.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001402.py
 model_file: models/montana/gallatin/models-by-gers/574c7517-1bff-4bc1-9d06-0c8f35cc3d93.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03463093999999
+  lat: 45.680148859999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000b9a5d59038c25bc0dcb694980cd74640afbe709d35c25bc059349d9d0cd746402c3c79a235c25bc073918ce612d746403623de9538c25bc0f61384e112d74640b9a5d59038c25bc0dcb694980cd74640
+  bbox:
+  - -111.0347037
+  - 45.6800719
+  - -111.0345224
+  - 45.6802643
+  index_anchor_offset_m: 2.54
 ---
 
 # 79001402 — Bozeman Carnegie Library

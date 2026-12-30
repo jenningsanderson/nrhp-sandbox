@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001416.py
 model_file: models/montana/park/models-by-gers/756e0bbd-67ad-4da0-ab26-c3782a971351.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.54864036666667
+  lat: 45.66305072222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000099ad06721aa35bc0d6517a4bded44640b045c1421ca35bc04bbe2374e1d4464062180b9e1da35bc01c40bfefdfd44640387fb8501ea35bc0f863a428e1d446401960d50f20a35bc046d9113ddfd446403291d26c1ea35bc024c7e75fdcd4464051dec7d11ca35bc0231dd434ded44640ce305aec1ba35bc024230ca8dcd4464099ad06721aa35bc0d6517a4bded44640
+  bbox:
+  - -110.5488319
+  - 45.6629753
+  - -110.5484891
+  - 45.6631303
+  index_anchor_offset_m: 1.59
 ---
 
 # 79001416 — Krohne Spring House

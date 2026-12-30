@@ -12,8 +12,8 @@ gers_id: 81b74d7e-cea0-4df5-8bd1-d0e531c031e2
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4333463
-lat: 47.065309
+lon: -109.43334333333333
+lat: 47.06533133333333
 eave_height_m: 3.98
 total_height_m: 9.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07000465.py
 model_file: models/montana/fergus/models-by-gers/81b74d7e-cea0-4df5-8bd1-d0e531c031e2.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43334333333333
+  lat: 47.06533133333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000ed7e15e0bb5b5bc0dbdd03745f88474022a64412bd5b5bc0dc114e0b5e8847406a865451bc5b5bc0bf2cedd45c884740c95a43a9bd5b5bc0aef545425b88474047b071fdbb5b5bc0c1c8cb9a58884740e21e4b1fba5b5bc04930d5cc5a88474088b9a46abb5b5bc08fa850dd5c884740594fadbeba5b5bc0e8bf07af5d884740ed7e15e0bb5b5bc0dbdd03745f884740
+  bbox:
+  - -109.433451
+  - 47.065204
+  - -109.433235
+  - 47.065413
+  index_anchor_offset_m: 2.48
 ---
 
 # 07000465 — Hogeland, Abraham and Mary Walton, House

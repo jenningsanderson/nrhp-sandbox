@@ -12,8 +12,8 @@ gers_id: 11c7566b-c18d-4c4c-a9d0-7d7b9efff68e
 status: finished
 publishable: true
 held_reason: null
-lon: -110.7316401
-lat: 46.929226
+lon: -110.73156544444446
+lat: 46.929197333333335
 eave_height_m: 5.22
 total_height_m: 10.39
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03000089.py
 model_file: models/montana/cascade/models-by-gers/11c7566b-c18d-4c4c-a9d0-7d7b9efff68e.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -110.73156544444446
+  lat: 46.929197333333335
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000baf94674cfae5bc08a00a777f17647408484285fd0ae5bc03e97a949f0764740e6797077d6ae5bc0cea8f92af97647404af1f109d9ae5bc06a4b1de4f57647403b70ce88d2ae5bc063096b63ec764740b2a03028d3ae5bc00af2b391eb764740bf9cd9aed0ae5bc083bef4f6e776474032ace28dccae5bc08d9c853ded764740baf94674cfae5bc08a00a777f1764740
+  bbox:
+  - -110.731997
+  - 46.928954
+  - -110.731235
+  - 46.929479
+  index_anchor_offset_m: 6.5
 ---
 
 # 03000089 — Neihart School

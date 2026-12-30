@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000661.py
 model_file: models/montana/missoula/models-by-gers/d9cbee4d-bf70-48ab-825d-a89ac5b52f12.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99298281428571
+  lat: 46.870291214285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000200000007000000d3b0cee7927f5cc068cefa94636f4740654117c38b7f5cc0c3c9479c5f6f4740540a70308a7f5cc097f03ad1646f4740d8a9a8b0887f5cc0d9cb5b1a646f4740b5352218877f5cc0d0c831a3696f47409fee97aa8f7f5cc0b6d0df956e6f4740d3b0cee7927f5cc068cefa94636f474005000000943545db8c7f5cc0e5efde51636f47405d137761907f5cc0fcb5ab46656f4740286211c38e7f5cc0f3b281cf6a6f474071aab5308b7f5cc071ac8bdb686f4740943545db8c7f5cc0e5efde51636f4740
+  bbox:
+  - -113.9933414
+  - 46.8701053
+  - -113.9926205
+  - 46.8705623
+  index_anchor_offset_m: 15.77
 ---
 
 # 90000661 — Hellgate Lodge 383 BPOE

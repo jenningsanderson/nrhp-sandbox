@@ -12,8 +12,8 @@ gers_id: b65b830f-08f4-4a4d-9433-2fd1156861ac
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4272661
-lat: 47.0617515
+lon: -109.4272884
+lat: 47.0617472
 eave_height_m: 5.22
 total_height_m: 9.12
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000061.py
 model_file: models/montana/fergus/models-by-gers/b65b830f-08f4-4a4d-9433-2fd1156861ac.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4272884
+  lat: 47.0617472
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000002840f255a5b5bc04e97c5c4e68747405be9b5d9585b5bc05b79c9ffe4874740aad4ec81565b5bc04e637b2de8874740382d78d1575b5bc0418177f2e987474002840f255a5b5bc04e97c5c4e6874740
+  bbox:
+  - -109.427377
+  - 47.061676
+  - -109.427155
+  - 47.061827
+  index_anchor_offset_m: 1.76
 ---
 
 # 86000061 — Ayers House

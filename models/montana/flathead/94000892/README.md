@@ -12,8 +12,8 @@ gers_id: 96e86cf8-b3e4-4f03-95d8-db50e063e72c
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3155476
-lat: 48.1978261
+lon: -114.31557335714287
+lat: 48.19780492857143
 eave_height_m: 3.2
 total_height_m: 8.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000892.py
 model_file: models/montana/flathead/models-by-gers/96e86cf8-b3e4-4f03-95d8-db50e063e72c.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31557335714287
+  lat: 48.19780492857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000abf303b232945cc0c54840964f194840669e019a2d945cc0e8ead85251194840c5d1b0732e945cc0b0f380c35519484020d3da3436945cc082058b1e531948405cee27be35945cc09b3924b55019484010a26b1533945cc0a785819d51194840abf303b232945cc0c54840964f194840
+  bbox:
+  - -114.3158085
+  - 48.1977413
+  - -114.3152833
+  - 48.1979298
+  index_anchor_offset_m: 3.02
 ---
 
 # 94000892 — Hotel Norden

@@ -12,8 +12,8 @@ gers_id: 21aa64e9-eb9e-49cb-9765-7c0fb1ea19a0
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0948395
-lat: 46.5065592
+lon: -114.09481688000001
+lat: 46.506551380000005
 eave_height_m: 4.66
 total_height_m: 6.89
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000760.py
 model_file: models/montana/ravalli/models-by-gers/21aa64e9-eb9e-49cb-9765-7c0fb1ea19a0.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09481688000001
+  lat: 46.506551380000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c2c47afe0f865cc0e06014a9d5404740454772f90f865cc0fde31824d8404740430a54b513865cc0df9c5b32d8404740c0875cba13865cc057d92db8d5404740c2c47afe0f865cc0e06014a9d5404740
+  bbox:
+  - -114.0949541
+  - 46.5065204
+  - -114.094725
+  - 46.5065978
+  index_anchor_offset_m: 1.94
 ---
 
 # 91000760 — Morr, Philip and Ella, House

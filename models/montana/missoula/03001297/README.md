@@ -12,8 +12,8 @@ gers_id: ec404ced-520a-4f46-82f4-54ceeb704705
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9880584
-lat: 46.8691758
+lon: -113.98804205714285
+lat: 46.869158542857136
 eave_height_m: 6.25
 total_height_m: 11.62
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03001297.py
 model_file: models/montana/missoula/models-by-gers/ec404ced-520a-4f46-82f4-54ceeb704705.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.98804205714285
+  lat: 46.869158542857136
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000a6e9584a3b7f5cc0ae4be889426f47409f3a56293d7f5cc0aea70cd2426f4740408e41823d7f5cc0c252b8793e6f47400bf4e4f53b7f5cc010f0ff3e3e6f47408843dbd63b7f5cc068ed11c53f6f4740c48c3a843b7f5cc0b0b37cb83f6f4740a6e9584a3b7f5cc0ae4be889426f4740
+  bbox:
+  - -113.9881292
+  - 46.8690871
+  - -113.9879938
+  - 46.8692267
+  index_anchor_offset_m: 2.28
 ---
 
 # 03001297 — Reid House

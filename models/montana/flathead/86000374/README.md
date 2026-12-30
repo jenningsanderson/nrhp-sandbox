@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000374.py
 model_file: models/montana/flathead/models-by-gers/e0e83911-b82e-4cfd-a75d-4439b9bd5191.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.24717716
+  lat: 48.97718288
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000b8358efdd18f5cc02b210ec8147d4840899ae8f3d18f5cc0c675429e137d484053420b64d18f5cc097f1a5a6137d484083ddb06dd18f5cc066dd9acf147d4840b8358efdd18f5cc02b210ec8147d4840
+  bbox:
+  - -114.2471918
+  - 48.9771612
+  - -114.2471552
+  - 48.9771976
+  index_anchor_offset_m: 0.46
 ---
 
 # 86000374 — Upper Kintla Lake Patrol Cabin

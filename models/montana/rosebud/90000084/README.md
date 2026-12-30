@@ -12,8 +12,8 @@ gers_id: eda07fc5-7d3b-4af4-b163-3669acf0da41
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6795465
-lat: 46.2625854
+lon: -106.67953576666667
+lat: 46.262563911111116
 eave_height_m: 5.57
 total_height_m: 9.72
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000084.py
 model_file: models/montana/rosebud/models-by-gers/eda07fc5-7d3b-4af4-b163-3669acf0da41.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.67953576666667
+  lat: 46.262563911111116
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 010300000001000000090000007d38edce7fab5ac0e0c95d3a9c214740cbefd9df7eab5ac0ed212b099a2147405a2327b87dab5ac0c9e9ebf99a214740c6ab07277dab5ac0bd1358a59921474067d718cf7bab5ac0ec0786bd9a21474079b537537cab5ac00aede6f39b2147408bf5b2927bab5ac0c2dec4909c214740f6775b8e7cab5ac0a3772ae09e2147407d38edce7fab5ac0e0c95d3a9c214740
+  bbox:
+  - -106.6796758
+  - 46.2625014
+  - -106.6794173
+  - 46.262661
+  index_anchor_offset_m: 2.51
 ---
 
 # 90000084 — Anderson, Herman and Hannah, House

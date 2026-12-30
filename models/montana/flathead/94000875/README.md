@@ -12,8 +12,8 @@ gers_id: 4f31b1eb-0c63-413a-a2d6-348a32ddbf26
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3102624
-lat: 48.1967152
+lon: -114.31029870588235
+lat: 48.196685541176464
 eave_height_m: 6.42
 total_height_m: 7.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000875.py
 model_file: models/montana/flathead/models-by-gers/4f31b1eb-0c63-413a-a2d6-348a32ddbf26.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31029870588235
+  lat: 48.196685541176464
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000110000004a6a57d7d7935cc08a35012b2c194840ea47799cd8935cc0ed026f9230194840ba75edc1da935cc0e71725e82f194840666089acda935cc07115d56c2f194840839e72f1dc935cc0712f7ab82e1948400c546b06dd935cc029f345312f1948406a847ea6de935cc0a1b316b02e194840a6e4e665de935cc03cac263e2d1948408250830edf935cc09c864d092d19484082dd55b4de935cc0798890042b194840e25b5837de935cc037f5262b2b194840e8323509de935cc0eab93b212a194840e3c0502cdc935cc0d22fb6b52a194840cb958b42dc935cc0c6af0e362b194840eae51ce1d9935cc09611cdf22b194840b42e7fcfd9935cc0d243238e2b1948404a6a57d7d7935cc08a35012b2c194840
+  bbox:
+  - -114.3104893
+  - 48.1965982
+  - -114.3100489
+  - 48.1967948
+  index_anchor_offset_m: 4.24
 ---
 
 # 94000875 — Brice Apartments

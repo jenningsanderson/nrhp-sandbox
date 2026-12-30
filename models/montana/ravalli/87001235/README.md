@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001235.py
 model_file: models/montana/ravalli/models-by-gers/99ae763b-eee3-4b84-9b6e-9d4e45e90f7a.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.14132692000001
+  lat: 46.26608462
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000007d586fd40a895cc07675221c0e22474066a3737e0a895cc08db1b8a40f2247405f2283810c895cc0f8054f7c1022474076d77ed70c895cc075898ff40e2247407d586fd40a895cc07675221c0e224740
+  bbox:
+  - -114.1414088
+  - 46.2660556
+  - -114.1412655
+  - 46.2661281
+  index_anchor_offset_m: 1.12
 ---
 
 # 87001235 — Riverside

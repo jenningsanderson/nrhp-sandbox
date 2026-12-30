@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000370.py
 model_file: models/montana/flathead/models-by-gers/ea5f742f-3d90-492f-aa18-9e5bb5a26a52.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.59983617999998
+  lat: 48.91017942
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000d972d30b63665cc0be69faec8074484097c5c4e663665cc05e752ed681744840f0dc7bb864665cc0e85e718280744840328a8add63665cc048533d997f744840d972d30b63665cc0be69faec80744840
+  bbox:
+  - -113.5998975
+  - 48.910144
+  - -113.5997953
+  - 48.9102123
+  index_anchor_offset_m: 0.76
 ---
 
 # 86000370 — Slide Lake-Otatso Creek Patrol Cabin and Woodshed

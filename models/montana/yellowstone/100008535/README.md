@@ -12,8 +12,8 @@ gers_id: 3b40bc70-1521-4836-9622-9dbc1d947583
 status: finished
 publishable: true
 held_reason: null
-lon: -108.505806
-lat: 45.7852891
+lon: -108.5057041
+lat: 45.78524716
 eave_height_m: 19.86
 total_height_m: 19.86
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100008535.py
 model_file: models/montana/yellowstone/models-by-gers/3b40bc70-1521-4836-9622-9dbc1d947583.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.5057041
+  lat: 45.78524716
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000005732b6c656205bc08a62a8797de44640287513c660205bc0f78ce9ae91e44640e33cf77967205bc0cbc4083c8be44640479a2e7a5d205bc05e9ac70677e446405732b6c656205bc08a62a8797de44640
+  bbox:
+  - -108.5063157
+  - 45.7848824
+  - -108.5052964
+  - 45.7856959
+  index_anchor_offset_m: 9.17
 ---
 
 # 100008535 — James F. Battin Federal Building (Courthouse & Federal Office Building)

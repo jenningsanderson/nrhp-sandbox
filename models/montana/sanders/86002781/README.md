@@ -12,14 +12,15 @@ gers_id: ffde5631-d9a1-44e3-bec4-2bd594e85836
 status: finished
 publishable: true
 held_reason: null
-lon: -115.34939977899995
-lat: 47.59681950400005
+lon: -115.3493012
+lat: 47.59672637142857
 eave_height_m: 3.55
 total_height_m: 7.5
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002781.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002781.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002781
+  review: pipeline/manual-review/86002781-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -35,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002781.py
 model_file: models/montana/sanders/models-by-gers/ffde5631-d9a1-44e3-bec4-2bd594e85836.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.3493012
+  lat: 47.59672637142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000008bf7883d59d65cc09e4319aa62cc4740eede9bf05cd65cc0fdbbe3b963cc4740a1b481855dd65cc0edd22b0a60cc4740b9162d405bd65cc03ae63c635fcc4740a87d29f25ad65cc0aaaf535161cc47402c346b8459d65cc0fe2378e860cc47408bf7883d59d65cc09e4319aa62cc4740
+  bbox:
+  - -115.3494581
+  - 47.596661
+  - -115.3491968
+  - 47.5967934
+  index_anchor_offset_m: 12.68
 ---
 
 # 86002781 — Thayer House
@@ -58,27 +72,3 @@ Footprint 19.6x14.6m/176m2 L-shape includes encircling porch + pantry; indep rev
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**86002781 Thayer House — manual review**
-
-Sources read/viewed: Text + Photo p1 looking north. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
-
-Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
-
-- Iter1 porch columns invisible -> iter2 bolder encircling columns+balustrade, hip roof, dormer, NE brick chimney, west pantry.
-
-Remaining gaps/inference: Stone core smaller than footprint (porch-inclusive polygon) flagged; round columns square.
-
-Script: pipeline/manual/86002781.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
-
-### Independent review (2026-12-24, not sculptor) — fixed
-
-Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
-
-Fixed largest discrepancies: Stone walls followed porch-inclusive polygon with columns outside it - stone core now inset ~1.6m, columns at polygon edge, openings on core walls, balustrade only slope sides, pantry pulled onto footprint. Bowtie openings fixed.
-
-Remaining gaps: HELD: SE footprint notch vs square-plan/encircling-porch text unresolved - no posts on notch edges, hip roof spans notch; primary-facade orientation (east e5 vs south photo dormer, looking north) inferred; round columns square.

@@ -12,8 +12,8 @@ gers_id: b19c43ad-2a21-4699-bfd0-6a38e02b8555
 status: finished
 publishable: true
 held_reason: null
-lon: -107.8949037
-lat: 45.4138577
+lon: -107.89492346
+lat: 45.413865439999995
 eave_height_m: 3.73
 total_height_m: 6.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91001940.py
 model_file: models/montana/big_horn/models-by-gers/b19c43ad-2a21-4699-bfd0-6a38e02b8555.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.89492346
+  lat: 45.413865439999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a6d590b847f95ac050f7a68efab44640b8fb66ac47f95ac0f88903e8f7b446403c73c57b44f95ac051bb5f05f8b446402a4def8744f95ac0a92803acfab44640a6d590b847f95ac050f7a68efab44640
+  bbox:
+  - -107.8950025
+  - 45.4138155
+  - -107.8948049
+  - 45.4138999
+  index_anchor_offset_m: 1.77
 ---
 
 # 91001940 — Camp Four

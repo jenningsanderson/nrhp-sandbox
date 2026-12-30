@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="100000915"; NAME="Dorsey Grocery and Residence"; GERS="923f7d11-38ad-4454-9543-973d681a7a55"
-ANCHOR_LON=-112.025461; ANCHOR_LAT=46.5879568  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.025461; ANCHOR_LAT=46.5879568  # sculpt origin (county index.yaml anchor, footprint ring vertex-mean)
 PHI_DEG=0  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.72, 0.7, 0.66, 1]; ROOF=[0.25, 0.24, 0.24, 1]; ACCENT=[0.12, 0.16, 0.2, 1]; TEXTURE="clapboard"
 EAVE=5.7; TOTAL=8.6

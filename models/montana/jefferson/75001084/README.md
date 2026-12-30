@@ -12,8 +12,8 @@ gers_id: 4872116e-28b0-40b0-9ff9-e69b3c832f15
 status: finished
 publishable: true
 held_reason: null
-lon: -111.9461723
-lat: 46.2750954
+lon: -111.94617559999999
+lat: 46.275114759999994
 eave_height_m: 4.01
 total_height_m: 10.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/75001084.py
 model_file: models/montana/jefferson/models-by-gers/4872116e-28b0-40b0-9ff9-e69b3c832f15.gltf
 index: models/montana/jefferson/index.yaml
+anchor:
+  lon: -111.94617559999999
+  lat: 46.275114759999994
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000f365587b8efc5bc08fadc2c13923474069345e5f90fc5bc048ed8f4138234740dbf813958dfc5bc09fbb13a23223474041de61c98bfc5bc0fd19396634234740f365587b8efc5bc08fadc2c139234740
+  bbox:
+  - -111.9463118
+  - 46.2749827
+  - -111.9460319
+  - 46.2752001
+  index_anchor_offset_m: 2.16
 ---
 
 # 75001084 — Fraternity Hall

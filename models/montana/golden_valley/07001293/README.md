@@ -12,8 +12,8 @@ gers_id: 0789a0cf-cac5-4038-82d1-bbba8975b407
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9382582
-lat: 46.2944715
+lon: -108.93827958
+lat: 46.29447836
 eave_height_m: 4.26
 total_height_m: 8.5
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07001293.py
 model_file: models/montana/golden_valley/models-by-gers/0789a0cf-cac5-4038-82d1-bbba8975b407.gltf
 index: models/montana/golden_valley/index.yaml
+anchor:
+  lon: -108.93827958
+  lat: 46.29447836
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000082ad122c0e3c5bc0e63c635fb22547401151f1240e3c5bc035289a07b0254740956c2bac0a3c5bc0291ebc1bb0254740d128b8b30a3c5bc0da328573b225474082ad122c0e3c5bc0e63c635fb2254740
+  bbox:
+  - -108.938365
+  - 46.2944345
+  - -108.9381514
+  - 46.2945084
+  index_anchor_offset_m: 1.81
 ---
 
 # 07001293 — Lavina State Bank

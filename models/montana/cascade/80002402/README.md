@@ -12,8 +12,8 @@ gers_id: 534cfb90-8c9a-480e-b5ac-573839a27d05
 status: finished
 publishable: true
 held_reason: null
-lon: -111.3295455
-lat: 47.510004
+lon: -111.32956622222223
+lat: 47.509965666666666
 eave_height_m: 4.82
 total_height_m: 13.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002402.py
 model_file: models/montana/cascade/models-by-gers/534cfb90-8c9a-480e-b5ac-573839a27d05.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.32956622222223
+  lat: 47.509965666666666
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000ed80eb8a19d55bc0e012807f4ac147403447567e19d55bc09545611745c14740a6eeca2e18d55bc066c1c41f45c14740be30992a18d55bc09679abae43c14740bf64e3c116d55bc066f50eb743c14740a72215c616d55bc0b35e0ce544c14740b404190115d55bc083da6fed44c147406c3eae0d15d55bc0810a47904ac14740ed80eb8a19d55bc0e012807f4ac14740
+  bbox:
+  - -111.329684
+  - 47.509878
+  - -111.329407
+  - 47.510088
+  index_anchor_offset_m: 4.51
 ---
 
 # 80002402 — Collins, Timothy Edwards, Mansion

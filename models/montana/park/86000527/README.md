@@ -12,8 +12,8 @@ gers_id: bd149156-e84d-4699-a41f-644ca9c92ccd
 status: finished
 publishable: true
 held_reason: null
-lon: -109.9345636
-lat: 45.019233
+lon: -109.93457436666667
+lat: 45.01927873333333
 eave_height_m: 9.0
 total_height_m: 7.9
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000527.py
 model_file: models/montana/park/models-by-gers/bd149156-e84d-4699-a41f-644ca9c92ccd.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -109.93457436666667
+  lat: 45.01927873333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000006000000725e526bd07b5bc0c181dab97a8246403b8a73d4d17b5bc0df104f1b7a824640d1dc54eecf7b5bc0ea1fe97871824640de793df3cd7b5bc090300c587282464048275cd9cf7b5bc0862172fa7a824640725e526bd07b5bc0c181dab97a824640
+  bbox:
+  - -109.934682
+  - 45.0190879
+  - -109.9344452
+  - 45.019378
+  index_anchor_offset_m: 5.13
 ---
 
 # 86000527 — Cooke City Store

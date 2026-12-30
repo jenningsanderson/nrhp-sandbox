@@ -12,8 +12,8 @@ gers_id: 20046251-18d0-4cac-af32-410c897929e4
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0928939
-lat: 46.5081887
+lon: -114.09289264285714
+lat: 46.50823417142857
 eave_height_m: 4.78
 total_height_m: 8.1
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000736.py
 model_file: models/montana/ravalli/models-by-gers/20046251-18d0-4cac-af32-410c897929e4.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09289264285714
+  lat: 46.50823417142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000fb1175d5f2855cc0c89b57d00f41474036ce01ddf2855cc09b43087e0a414740cc4ef51af1855cc01ec6ff780a41474085718115f1855cc0c36e8e290e414740defe017bf1855cc0582e652a0e4147401fc07d78f1855cc0759dfccc0f414740fb1175d5f2855cc0c89b57d00f414740
+  bbox:
+  - -114.0929482
+  - 46.5081321
+  - -114.0928396
+  - 46.5082951
+  index_anchor_offset_m: 5.03
 ---
 
 # 91000736 — Emhoff House

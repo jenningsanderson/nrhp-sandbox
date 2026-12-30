@@ -12,8 +12,8 @@ gers_id: cbc2bfc3-2a03-4c74-8e2f-35521cc1c6bf
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5069353
-lat: 45.7845481
+lon: -108.5069578625
+lat: 45.784558024999995
 eave_height_m: 5.0
 total_height_m: 17.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100012464.py
 model_file: models/montana/yellowstone/models-by-gers/cbc2bfc3-2a03-4c74-8e2f-35521cc1c6bf.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.5069578625
+  lat: 45.784558024999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000008000000c83e6df96d205bc01b6e765a6de44640023addc36f205bc03d940d1071e44640e9d1f99573205bc08ce1a0736de446402a79d04774205bc06fb488cd6ce44640a1f4859073205bc0b7ae3d586be4464077418ef774205bc08259fc016ae44640b38d89de73205bc03cb36ecd67e44640c83e6df96d205bc01b6e765a6de44640
+  bbox:
+  - -108.5071391
+  - 45.7844178
+  - -108.5067123
+  - 45.7847004
+  index_anchor_offset_m: 2.07
 ---
 
 # 100012464 — Billings First Congregational Church

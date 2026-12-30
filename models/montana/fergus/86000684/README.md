@@ -12,8 +12,8 @@ gers_id: 635f621d-60fa-46b7-ab20-748b8957793d
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4267915
-lat: 47.065275
+lon: -109.42678345714286
+lat: 47.06527662857143
 eave_height_m: 9.0
 total_height_m: 10.05
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000684.py
 model_file: models/montana/fergus/models-by-gers/635f621d-60fa-46b7-ab20-748b8957793d.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.42678345714286
+  lat: 47.06527662857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000000d99e1f54f5b5bc00db6c7c15b884740b21996f5515b5bc0ac17e87f5e88474011c07229535b5bc04ee7d4df5c88474024624a24515b5bc00789fe1a5a8847406c76a4fa4e5b5bc04a84fc2257884740d82f33c74d5b5bc0a9b40fc3588847400d99e1f54f5b5bc00db6c7c15b884740
+  bbox:
+  - -109.4269508
+  - 47.0651592
+  - -109.4266222
+  - 47.0653839
+  index_anchor_offset_m: 0.64
 ---
 
 # 86000684 — US Post Office and Federal Building--Lewistown

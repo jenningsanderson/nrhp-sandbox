@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001802.py
 model_file: models/montana/gallatin/models-by-gers/8039bd39-e079-47f9-8552-f9b5a227238f.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03976390000001
+  lat: 45.678054442857146
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000070000001168fa368ec25bc0e4da5031ced646406a6b44308ec25bc089aeb085c5d64640f63581d888c25bc0c56a3d8dc5d646404934dcdb88c25bc09f82b2dfc9d64640b3fb9f0d8ac25bc0750305dec9d6464007fafa108ac25bc0f6173037ced646401168fa368ec25bc0e4da5031ced64640
+  bbox:
+  - -111.0399301
+  - 45.6779029
+  - -111.0396024
+  - 45.6781682
+  index_anchor_offset_m: 3.67
 ---
 
 # 87001802 — Gifford House

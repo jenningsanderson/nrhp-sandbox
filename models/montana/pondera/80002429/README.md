@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002429.py
 model_file: models/montana/pondera/models-by-gers/cdbbaac3-ddc5-4d6b-ad9a-d8b80de806f2.gltf
 index: models/montana/pondera/index.yaml
+anchor:
+  lon: -111.94780457272728
+  lat: 48.16956505454546
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b00000078c4d78dadfc5bc0f0202c19b61548400c5064f7aefc5bc088821953b0154840c951256fa5fc5bc0e954432cac154840716eb834a3fc5bc0c1882249b5154840c9c452c9a5fc5bc02c39dd68b6154840047e4397a6fc5bc09e5c5320b3154840ce7b52dca7fc5bc04b1641adb3154840e08dbbf7a6fc5bc01f436c55b7154840df56d526a9fc5bc0ba49b148b8154840eaa2320faafc5bc098231a93b415484078c4d78dadfc5bc0f0202c19b6154840
+  bbox:
+  - -111.9481791
+  - 48.1693168
+  - -111.9474613
+  - 48.1696864
+  index_anchor_offset_m: 9.03
 ---
 
 # 80002429 — Conrad City Hall

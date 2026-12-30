@@ -12,8 +12,8 @@ gers_id: 3f145eac-e391-4033-9428-f022738131cf
 status: finished
 publishable: true
 held_reason: null
-lon: -113.990576
-lat: 46.8726192
+lon: -113.9905474
+lat: 46.87263266
 eave_height_m: 6.5
 total_height_m: 9.25
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/84000570.py
 model_file: models/montana/missoula/models-by-gers/3f145eac-e391-4033-9428-f022738131cf.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9905474
+  lat: 46.87263266
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000af384140637f5cc0d355702eb46f47404fc87322667f5cc0328683ceb56f47401262d3ef677f5cc0594634cbaf6f47405b90d211657f5cc08fd5f72bae6f4740af384140637f5cc0d355702eb46f4740
+  bbox:
+  - -113.9907188
+  - 46.8725028
+  - -113.9904328
+  - 46.8727358
+  index_anchor_offset_m: 2.64
 ---
 
 # 84000570 — Forkenbrock Funeral Home

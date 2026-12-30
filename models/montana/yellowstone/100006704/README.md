@@ -12,8 +12,8 @@ gers_id: 83cbb1bc-52d9-4131-8dbc-c2f67340c4d7
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5612255
-lat: 45.767814
+lon: -108.5612102
+lat: 45.7677798
 eave_height_m: 4.68
 total_height_m: 6.3
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100006704.py
 model_file: models/montana/yellowstone/models-by-gers/83cbb1bc-52d9-4131-8dbc-c2f67340c4d7.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.5612102
+  lat: 45.7677798
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000b8cb7edde9235bc09d84d21742e24640a089b0e1e9235bc06760e4654de246407b4b395fec235bc097e4805d4de24640938d075bec235bc09d84d21742e24640b8cb7edde9235bc09d84d21742e24640
+  bbox:
+  - -108.561302
+  - 45.767642
+  - -108.561149
+  - 45.767987
+  index_anchor_offset_m: 3.96
 ---
 
 # 100006704 — Billings Communal Mausoleum

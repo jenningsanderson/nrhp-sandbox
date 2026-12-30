@@ -12,8 +12,8 @@ gers_id: 1633a050-83ed-49e5-a0b9-ef91f07589af
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1578127
-lat: 46.2444027
+lon: -114.15777695555556
+lat: 46.24443342222222
 eave_height_m: 6.5
 total_height_m: 20.1
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001424.py
 model_file: models/montana/ravalli/models-by-gers/1633a050-83ed-49e5-a0b9-ef91f07589af.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15777695555556
+  lat: 46.24443342222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000170335c6188a5cc06d65d35b4d1f4740b6300bed1c8a5cc01aaf2fc84c1f474021d0f46d1c8a5cc012d7d6f4451f474071653f41188a5cc0fa4c5189461f47401762f547188a5cc0acdd1be8461f47401e28017b168a5cc0dcbddc27471f47403ccbe2b4168a5cc0572f75464a1f474011a22188188a5cc0fecf06054a1f4740170335c6188a5cc06d65d35b4d1f4740
+  bbox:
+  - -114.1580155
+  - 46.2443224
+  - -114.1576221
+  - 46.2445483
+  index_anchor_offset_m: 4.37
 ---
 
 # 79001424 — Ravalli County Courthouse

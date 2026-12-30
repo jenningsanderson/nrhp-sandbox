@@ -12,8 +12,8 @@ gers_id: 206412b5-865f-41b4-b168-5c0bc3436b36
 status: finished
 publishable: true
 held_reason: null
-lon: -114.315207
-lat: 48.1945608
+lon: -114.31518700000001
+lat: 48.194578039999996
 eave_height_m: 4.12
 total_height_m: 5.25
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000917.py
 model_file: models/montana/flathead/models-by-gers/206412b5-865f-41b4-b168-5c0bc3436b36.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31518700000001
+  lat: 48.194578039999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000324ff8b62a945cc005210f33ea1848405904b5ce2e945cc05953b4cde8184840368d92fc2d945cc0cd34ab88e4184840d93741e529945cc0790206eee5184840324ff8b62a945cc005210f33ea184840
+  bbox:
+  - -114.3153569
+  - 48.1944743
+  - -114.3150571
+  - 48.1946472
+  index_anchor_offset_m: 2.42
 ---
 
 # 94000917 — Thibodeau Electric Shop

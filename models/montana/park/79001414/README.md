@@ -12,8 +12,8 @@ gers_id: b6f5a64a-d0a2-474a-8dd6-8f5fb0876c2c
 status: finished
 publishable: true
 held_reason: null
-lon: -110.5406964
-lat: 45.6727291
+lon: -110.54067300000001
+lat: 45.672729880000006
 eave_height_m: 4.41
 total_height_m: 11.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001414.py
 model_file: models/montana/park/models-by-gers/b6f5a64a-d0a2-474a-8dd6-8f5fb0876c2c.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.54067300000001
+  lat: 45.672729880000006
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000004199ebd998a25bc051f86c1d1cd64640ed97f49c99a25bc0df3653211ed64640da4ea5b09ca25bc0f898fedb1bd6464063f030ed9ba25bc06a5a18d819d646404199ebd998a25bc051f86c1d1cd64640
+  bbox:
+  - -110.5408136
+  - 45.6726637
+  - -110.5405793
+  - 45.6727945
+  index_anchor_offset_m: 1.82
 ---
 
 # 79001414 — KPRK Radio

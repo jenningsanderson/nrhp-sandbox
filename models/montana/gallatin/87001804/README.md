@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001804.py
 model_file: models/montana/gallatin/models-by-gers/9fe72d79-3cfd-4f2c-98b3-06abdb541c43.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0396495
+  lat: 45.68056584
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000050000007e2a5db08ac25bc0069bdfd517d7464037cc86eb87c25bc00096f0df17d74640a93fb10488c25bc09a2fe53224d7464006e055c58ac25bc035f4aa2924d746407e2a5db08ac25bc0069bdfd517d74640
+  bbox:
+  - -111.0397199
+  - 45.6804149
+  - -111.0395459
+  - 45.6807922
+  index_anchor_offset_m: 4.36
 ---
 
 # 87001804 — Brandenburg House

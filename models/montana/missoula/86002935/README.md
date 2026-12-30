@@ -12,8 +12,8 @@ gers_id: bfa76b05-5d2f-4f7e-b67e-cbb4a218df14
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0075115
-lat: 46.860798
+lon: -114.00751500000001
+lat: 46.8608122
 eave_height_m: 6.78
 total_height_m: 7.9
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002935.py
 model_file: models/montana/missoula/models-by-gers/bfa76b05-5d2f-4f7e-b67e-cbb4a218df14.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.00751500000001
+  lat: 46.8608122
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000006231ea5a7b805cc0f39194f4306e474061fd9fc37c805cc0ee08a7052f6e4740a33a1dc87a805cc060e4654d2c6e4740a46e675f79805cc0656d533c2e6e47406231ea5a7b805cc0f39194f4306e4740
+  bbox:
+  - -114.007615
+  - 46.860727
+  - -114.007408
+  - 46.860869
+  index_anchor_offset_m: 1.59
 ---
 
 # 86002935 — Paxson, Edgar, House

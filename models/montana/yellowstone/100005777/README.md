@@ -12,8 +12,8 @@ gers_id: bb4ea6d7-5171-4c0b-ace5-2778a5544f66
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5200721
-lat: 45.779886
+lon: -108.52009114285714
+lat: 45.77984985714286
 eave_height_m: 5.31
 total_height_m: 10.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005777.py
 model_file: models/montana/yellowstone/models-by-gers/bb4ea6d7-5171-4c0b-ace5-2778a5544f66.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.52009114285714
+  lat: 45.77984985714286
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000016889e9449215bc0c5591135d1e34640fe45d09849215bc05ad76839d0e346402f185c7347215bc0b9dfa128d0e346408e20956247215bc022c66b5ed5e34640166ef9484a215bc0c2bd326fd5e34640cea78e554a215bc095d5743dd1e3464016889e9449215bc0c5591135d1e34640
+  bbox:
+  - -108.520162
+  - 45.77979
+  - -108.519982
+  - 45.779951
+  index_anchor_offset_m: 4.26
 ---
 
 # 100005777 — Fratt-Link House

@@ -12,8 +12,8 @@ gers_id: 9d9532b6-6b6f-4e00-be06-32d4bec0eb96
 status: finished
 publishable: true
 held_reason: null
-lon: -115.3426195
-lat: 47.5955955
+lon: -115.34264060000001
+lat: 47.59559238
 eave_height_m: 4.19
 total_height_m: 6.6
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002784.py
 model_file: models/montana/sanders/models-by-gers/9d9532b6-6b6f-4e00-be06-32d4bec0eb96.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.34264060000001
+  lat: 47.59559238
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000cde1ff33efd55cc0ffd2fdf73bcc4740b1bdbb3aecd55cc04729d7ca3acc4740643a19c1ebd55cc07c9285f93ccc4740805e5dbaeed55cc0343cac263ecc4740cde1ff33efd55cc0ffd2fdf73bcc4740
+  bbox:
+  - -115.3427248
+  - 47.5955442
+  - -115.3425143
+  - 47.5956467
+  index_anchor_offset_m: 1.62
 ---
 
 # 86002784 — Preston House

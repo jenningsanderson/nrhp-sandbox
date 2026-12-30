@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/91000333.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Olsen House: front east 1908-09 2-story Italianate bluestone broken-face ashlar, low hip deep bracketed eaves, full-width east porch Tuscan columns groups 2/3 stone piers central pediment, oval window between paired upper, Palladian dormer east slope; rear west 1884-85 2.5-story gabled stone wing 2-over-2 arched brick lintels, chimneys N/S, 1959 laundry+deck west. Photos east/west/south/north viewed.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -112.04059304545454, lat 46.59245614545455; GERS 47ba322d-a181-4887-b4e3-c09b0ec0b99a;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -94,5 +94,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, compact=False, catch_value_error=True, final_stage=4)
+             wall_color=WALL4, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

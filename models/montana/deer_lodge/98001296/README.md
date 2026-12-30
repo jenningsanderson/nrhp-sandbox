@@ -12,8 +12,8 @@ gers_id: b2067bf4-a04e-401c-89ab-1dd9e81859d7
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9723075
-lat: 46.131281
+lon: -112.97231280000001
+lat: 46.131299999999996
 eave_height_m: 4.26
 total_height_m: 9.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98001296.py
 model_file: models/montana/deer_lodge/models-by-gers/b2067bf4-a04e-401c-89ab-1dd9e81859d7.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.97231280000001
+  lat: 46.131299999999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000007db262b83a3e5cc05abdc3edd0104740ca1b60e63b3e5cc0b0e76b96cb1047406b6116da393e5cc0b6d8edb3ca1047401ff818ac383e5cc060ae450bd01047407db262b83a3e5cc05abdc3edd0104740
+  bbox:
+  - -112.972406
+  - 46.131186
+  - -112.972209
+  - 46.131376
+  index_anchor_offset_m: 2.14
 ---
 
 # 98001296 — Furst, John, House

@@ -12,8 +12,8 @@ gers_id: baf6c6f3-928c-4b78-acbd-5000f43263cf
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5122031
-lat: 45.786323
+lon: -108.51220903999999
+lat: 45.786309700000004
 eave_height_m: 5.0
 total_height_m: 11.78
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/77000822.py
 model_file: models/montana/yellowstone/models-by-gers/baf6c6f3-928c-4b78-acbd-5000f43263cf.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.51220903999999
+  lat: 45.786309700000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000052bd9069c8205bc0d0a1670ea4e44640a609db4fc6205bc064b72ae4a5e4464076f5cf78c7205bc051b69267a8e446403aeb538ec9205bc05160a692a6e4464052bd9069c8205bc0d0a1670ea4e44640
+  bbox:
+  - -108.512302
+  - 45.7862566
+  - -108.512104
+  - 45.7863893
+  index_anchor_offset_m: 1.54
 ---
 
 # 77000822 — North, Austin, House

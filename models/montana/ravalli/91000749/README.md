@@ -12,8 +12,8 @@ gers_id: c78de2ca-9b1e-4576-a3c3-254a046015b4
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0906586
-lat: 46.511604
+lon: -114.09064812222222
+lat: 46.51158813333333
 eave_height_m: 4.74
 total_height_m: 6.7
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000749.py
 model_file: models/montana/ravalli/models-by-gers/c78de2ca-9b1e-4576-a3c3-254a046015b4.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09064812222222
+  lat: 46.51158813333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000068380ab5cb855cc0733a7fc97c414740eaae91c9ce855cc0cc2324777d4147408ad46afece855cc0af867ab07b41474061133e00ce855cc050221d797b414740a2ebc20fce855cc074e492f47a4147404417d4b7cc855cc0208a13a97a414740085b47b0cc855cc0e529abe97a4147400f7adbf1cb855cc0d3beb9bf7a41474068380ab5cb855cc0733a7fc97c414740
+  bbox:
+  - -114.0907589
+  - 46.5115558
+  - -114.0905583
+  - 46.5116414
+  index_anchor_offset_m: 1.93
 ---
 
 # 91000749 — Landram, John A., House

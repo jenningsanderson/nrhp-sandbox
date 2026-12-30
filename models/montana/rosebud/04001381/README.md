@@ -12,8 +12,8 @@ gers_id: ef0ab277-4a07-4ad5-b402-9126313a9121
 status: finished
 publishable: true
 held_reason: null
-lon: -106.8990102
-lat: 46.2699156
+lon: -106.89901072
+lat: 46.26989989
 eave_height_m: 6.4
 total_height_m: 10.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/04001381.py
 model_file: models/montana/rosebud/models-by-gers/ef0ab277-4a07-4ad5-b402-9126313a9121.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.89901072
+  lat: 46.26989989
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000a000000efb72c158ab95ac0073f16478a224740cc57135589b95ac01f25c0fa892247404f39cbd188b95ac013bfbdc68922474026789ed387b95ac03a5ad5928e224740085ff30588b95ac02e50f7a68e2247409d63e53c88b95ac04cc5c6bc8e2247404ea95cf289b95ac0a5ae6b6a8f22474042caf4f08ab95ac0e9537d9d8a224740dd32969f8ab95ac0d1e39c7d8a224740efb72c158ab95ac0073f16478a224740
+  bbox:
+  - -106.8991053
+  - 46.2698296
+  - -106.8989152
+  - 46.2700017
+  index_anchor_offset_m: 1.74
 ---
 
 # 04001381 — Howard School

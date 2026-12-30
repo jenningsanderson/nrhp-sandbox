@@ -12,8 +12,8 @@ gers_id: da523c07-54db-43da-a393-87be92145093
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4298945
-lat: 47.0604685
+lon: -109.4298826
+lat: 47.0604492
 eave_height_m: 4.08
 total_height_m: 6.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001767.py
 model_file: models/montana/fergus/models-by-gers/da523c07-54db-43da-a393-87be92145093.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4298826
+  lat: 47.0604492
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000046eba86a825b5bc00ccc0a45ba874740e816ba12815b5bc0a0e1cd1abc8747403332c85d845b5bc020240b98c08747409206b7b5855b5bc08d0e48c2be87474046eba86a825b5bc00ccc0a45ba874740
+  bbox:
+  - -109.430036
+  - 47.060372
+  - -109.429753
+  - 47.060565
+  index_anchor_offset_m: 2.32
 ---
 
 # 92001767 — House at 805 W. Watson

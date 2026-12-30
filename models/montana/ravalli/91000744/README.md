@@ -12,8 +12,8 @@ gers_id: 61683b5f-f52b-4d80-9326-d61551daa5a6
 status: finished
 publishable: true
 held_reason: null
-lon: -114.092781
-lat: 46.5110871
+lon: -114.09280208333332
+lat: 46.5110898
 eave_height_m: 5.0
 total_height_m: 8.8
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000744.py
 model_file: models/montana/ravalli/models-by-gers/61683b5f-f52b-4d80-9326-d61551daa5a6.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09280208333332
+  lat: 46.5110898
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000006000000a7583508f3855cc092280f666e414740f409eaa5f3855cc0c4ec65db694147405697f848ef855cc0eefb81bc684147407b5fa637ed855cc0bfbf9c34684147402eaef199ec855cc08dfb45bf6c414740a7583508f3855cc092280f666e414740
+  bbox:
+  - -114.0929961
+  - 46.5109926
+  - -114.092566
+  - 46.5111816
+  index_anchor_offset_m: 1.64
 ---
 
 # 91000744 — Gleason Building

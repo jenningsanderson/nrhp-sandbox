@@ -12,8 +12,8 @@ gers_id: 3be83b52-0116-4e78-a061-ad43e01cd220
 status: finished
 publishable: true
 held_reason: null
-lon: -106.440497
-lat: 46.2758448
+lon: -106.44047256666666
+lat: 46.275810222222226
 eave_height_m: 5.0
 total_height_m: 9.62
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07001232.py
 model_file: models/montana/rosebud/models-by-gers/3be83b52-0116-4e78-a061-ad43e01cd220.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -106.44047256666666
+  lat: 46.275810222222226
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000d6da45e22f9c5ac085a7a1574d234740589fbcd9309c5ac030833122512347409943f751329c5ac0725e526b50234740ab3e575b319c5ac0f10170a24c234740abb420ef309c5ac0912749d74c234740b7a7f5c8309c5ac015f2f7414c234740b8c19a14309c5ac08bc635994c234740e16e5a3a309c5ac0de7cd92c4d234740d6da45e22f9c5ac085a7a1574d234740
+  bbox:
+  - -106.4405713
+  - 46.2757647
+  - -106.4404226
+  - 46.2759135
+  index_anchor_offset_m: 4.26
 ---
 
 # 07001232 — St. Philip's Episcopal Church

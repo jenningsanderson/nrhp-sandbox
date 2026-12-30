@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000867.py
 model_file: models/montana/blaine/models-by-gers/16ede446-4105-410c-810f-92010263de76.gltf
 index: models/montana/blaine/index.yaml
+anchor:
+  lon: -109.23256163333333
+  lat: 48.593717911111106
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000007db08c0ddd4e5bc07a23a93b054c48409c06fb65e64e5bc08cfe2b86064c4840dd651aa8e74e5bc06a317898f64b484014b35e0ce54e5bc076df313cf64b4840a9d1f58ee44e5bc03106d671fc4b4840394dfad6e24e5bc055247035fc4b48404b17ac82e24e5bc0dc0f7860004c48409b98897ddd4e5bc0302878afff4b48407db08c0ddd4e5bc07a23a93b054c4840
+  bbox:
+  - -109.2328892
+  - 48.593452
+  - -109.232242
+  - 48.5939491
+  index_anchor_offset_m: 12.01
 ---
 
 # 94000867 — Young Brothers Chevrolet Garage

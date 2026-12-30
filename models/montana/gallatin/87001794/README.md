@@ -12,8 +12,8 @@ gers_id: 861079b4-dad1-47a5-bb89-25c832a54cf0
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0418018
-lat: 45.6796098
+lon: -111.04188463076922
+lat: 45.67974720769231
 eave_height_m: 8.33
 total_height_m: 14.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001794.py
 model_file: models/montana/gallatin/models-by-gers/861079b4-dad1-47a5-bb89-25c832a54cf0.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04188463076922
+  lat: 45.67974720769231
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000000d000000ac5b98e0afc25bc0c242f7f6f8d646409143c4cda9c25bc0f2f4a512f9d6464056b549eaa9c25bc098c68a7505d74640076eeef9abc25bc0338b506c05d74640678d30fbabc25bc0d33a600d06d746407ddd335caec25bc04480780206d74640e81d5d5baec25bc06e75ef9705d74640a63fa0d8afc25bc0c878399105d746401da1b0d5afc25bc02de8bd3104d746406a9780a9b0c25bc0dae9622e04d74640b779e3a4b0c25bc09471e71d02d74640a051baf4afc25bc09415c3d501d74640ac5b98e0afc25bc0c242f7f6f8d64640
+  bbox:
+  - -111.0420326
+  - 45.6794728
+  - -111.041614
+  - 45.6798722
+  index_anchor_offset_m: 16.5
 ---
 
 # 87001794 — Gallatin County Courthouse

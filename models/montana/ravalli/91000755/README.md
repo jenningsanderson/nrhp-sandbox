@@ -12,8 +12,8 @@ gers_id: 8615ab23-7b97-4b57-b3f9-f232f6babed3
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0901548
-lat: 46.5107323
+lon: -114.09011671818183
+lat: 46.510724554545455
 eave_height_m: 5.09
 total_height_m: 8.6
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000755.py
 model_file: models/montana/ravalli/models-by-gers/8615ab23-7b97-4b57-b3f9-f232f6babed3.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09011671818183
+  lat: 46.510724554545455
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b00000025bec925c4855cc051f4c0c7604147400083eedcc5855cc057b1f84d6141474059277854c6855cc0b821c66b5e4147401fe7ec53c4855cc00030e8ce5d41474019cbf44bc4855cc0b8978fff5d414740d7964bf4c3855cc01da5b7e45d414740316c83c9c3855cc0d520cced5e414740a23bd22ac4855cc02f52280b5f414740cb7564f6c3855cc004711e4e60414740fb552536c4855cc064a769616041474025bec925c4855cc051f4c0c760414740
+  bbox:
+  - -114.0902301
+  - 46.5106753
+  - -114.0900749
+  - 46.510782
+  index_anchor_offset_m: 3.04
 ---
 
 # 91000755 — McFarlane House

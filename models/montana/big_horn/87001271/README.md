@@ -12,8 +12,8 @@ gers_id: c4ffcbeb-06e4-4b8f-a5c3-9f0bd40e115e
 status: finished
 publishable: true
 held_reason: null
-lon: -107.3637705
-lat: 45.3149516
+lon: -107.36380052
+lat: 45.31495712
 eave_height_m: 3.79
 total_height_m: 8.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001271.py
 model_file: models/montana/big_horn/models-by-gers/c4ffcbeb-06e4-4b8f-a5c3-9f0bd40e115e.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.36380052
+  lat: 45.31495712
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ced5a0794ad75ac089b48d3f51a8464010dfd3e649d75ac0979cc9ed4da84640248a7f8e45d75ac08a5ea16a4fa84640e2804c2146d75ac0e8b68ebb52a84640ced5a0794ad75ac089b48d3f51a84640
+  bbox:
+  - -107.3639206
+  - 45.3148782
+  - -107.3636204
+  - 45.3150248
+  index_anchor_offset_m: 2.43
 ---
 
 # 87001271 — Cammock's Hotel

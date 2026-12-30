@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98000946.py
 model_file: models/montana/fallon/models-by-gers/ba819061-68a4-42b4-8746-8dbf6938593d.gltf
 index: models/montana/fallon/index.yaml
+anchor:
+  lon: -104.27635734347825
+  lat: 46.360473534782614
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000170000001de96745af115ac0dcb75a272e2e474050fb52e4b5115ac083b4102e2e2e47401a2dacc0b5115ac0a58faff3252e47406d116278b6115ac0c3d66ce5252e4740e4897b87b6115ac0266d4f351f2e4740f13ad164b5115ac0266d4f351f2e474038ea3246b5115ac02bc5e97f142e4740d4cb39c2b3115ac067817687142e4740d4cb39c2b3115ac0a8cc28f1142e4740b0b03b38b3115ac0a8cc28f1142e47407be29414b3115ac0cc69053c1f2e47401d700278b0115ac0eab0c22d1f2e47409aed0a7db0115ac04c1cd4d9242e47405fc1ec54af115ac06a6391cb242e4740dc3ef559af115ac099b3e32b262e474062abbafda8115ac0d5415e0f262e474062abbafda8115ac081fb4b9c262e4740583dbbd7a4115ac09f42098e262e4740cfb5d4e6a4115ac013190c642c2e474062abbafda8115ac06c1c565d2c2e47401bce46f8a8115ac084447f0d2d2e47409a66704aaf115ac0a28b3cff2c2e47401de96745af115ac0dcb75a272e2e4740
+  bbox:
+  - -104.2767657
+  - 46.3600006
+  - -104.2756862
+  - 46.3607843
+  index_anchor_offset_m: 18.39
 ---
 
 # 98000946 — Fallon County Jail

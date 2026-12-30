@@ -12,8 +12,8 @@ gers_id: 83365781-ed6c-4f02-85c4-fd843525c60f
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2418726
-lat: 45.219375
+lon: -109.2418812
+lat: 45.21941382
 eave_height_m: 5.0
 total_height_m: 10.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95000381.py
 model_file: models/montana/carbon/models-by-gers/83365781-ed6c-4f02-85c4-fd843525c60f.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -109.2418812
+  lat: 45.21941382
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000140000000ed1329c7c4f5bc00dda50d6149c4640d28a6f287c4f5bc0baf59a1e149c46400d897b2c7d4f5bc08c971359109c46405c5a0d897b4f5bc0bd0743780f9c464003e7316f7a4f5bc04ffd288f139c464003bcbb84794f5bc002bc0512149c4640276728ee784f5bc049f20126159c4640da87612c784f5bc03d8cfff1149c46402e58aa0b784f5bc00112f2e6159c4640337106da784f5bc0cbb6781d169c4640fefe83fe784f5bc0959d7e50179c4640f783cb74794f5bc07ccb4175189c464003fe3a817a4f5bc06a74bd23199c4640c73e12407b4f5bc0dbe7e73c199c4640d22e4be07b4f5bc01d4d3ff2189c4640ae9ae7887c4f5bc071935165189c46405b0fbadf7c4f5bc0b26e72ae179c46402bd0381e7d4f5bc0d1a1c2c7169c46408ac168fb7c4f5bc05ae729bc159c46400ed1329c7c4f5bc00dda50d6149c4640
+  bbox:
+  - -109.242015
+  - 45.2192221
+  - -109.241702
+  - 45.2195202
+  index_anchor_offset_m: 4.34
 ---
 
 # 95000381 — Kent Dairy Round Barn

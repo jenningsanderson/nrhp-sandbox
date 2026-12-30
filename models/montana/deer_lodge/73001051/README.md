@@ -12,8 +12,8 @@ gers_id: f0ad56e4-13b9-4443-a8db-981ac54afbee
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9534048
-lat: 46.1269571
+lon: -112.9533662
+lat: 46.126974080000004
 eave_height_m: 9.93
 total_height_m: 10.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/73001051.py
 model_file: models/montana/deer_lodge/models-by-gers/f0ad56e4-13b9-4443-a8db-981ac54afbee.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.9533662
+  lat: 46.126974080000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000e789e76c013d5cc0cc1cdce74210474086e2337e063d5cc00d063296441047400803cfbd073d5cc08121ab5b3d1047406aaa82ac023d5cc0413855ad3b104740e789e76c013d5cc0cc1cdce742104740
+  bbox:
+  - -112.9535975
+  - 46.1268212
+  - -112.953212
+  - 46.1270931
+  index_anchor_offset_m: 3.52
 ---
 
 # 73001051 — Hearst Free Library

@@ -12,8 +12,8 @@ gers_id: 390a6b27-9059-4690-ab19-6978026b292a
 status: finished
 publishable: true
 held_reason: null
-lon: -111.030568
-lat: 45.6770015
+lon: -111.03054115999998
+lat: 45.67699076
 eave_height_m: 6.9
 total_height_m: 9.94
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001814.py
 model_file: models/montana/gallatin/models-by-gers/390a6b27-9059-4690-ab19-6978026b292a.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03054115999998
+  lat: 45.67699076
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000050000005aec9ba0f2c15bc0db8b683ba6d646404ecbb4a2f2c15bc0d9092fc1a9d64640933a5c06f7c15bc05c8c26bca9d646409f5b4304f7c15bc05e0e6036a6d646405aec9ba0f2c15bc0db8b683ba6d64640
+  bbox:
+  - -111.0307022
+  - 45.6769474
+  - -111.0304338
+  - 45.6770555
+  index_anchor_offset_m: 2.4
 ---
 
 # 87001814 — Hamill House

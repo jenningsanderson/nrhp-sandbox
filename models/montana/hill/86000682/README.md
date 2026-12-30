@@ -12,8 +12,8 @@ gers_id: d36ad1f3-5209-4867-ac98-26d1b9c57174
 status: finished
 publishable: true
 held_reason: null
-lon: -109.6791975
-lat: 48.5512418
+lon: -109.67923059166667
+lat: 48.551240666666665
 eave_height_m: 9.94
 total_height_m: 15.2
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000682.py
 model_file: models/montana/hill/models-by-gers/d36ad1f3-5209-4867-ac98-26d1b9c57174.gltf
 index: models/montana/hill/index.yaml
+anchor:
+  lon: -109.67923059166667
+  lat: 48.551240666666665
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000c00000095151e8f746b5bc0727f3f468a46484066660bad736b5bc0e4011bc693464840cf215ff8776b5bc0ba68c8789446484045f69c4f786b5bc0fd7d6bcc90464840c741ae797a6b5bc0c850042791464840155223997a6b5bc0bc7a70d28f464840262da6e37b6b5bc0ce2d196c8f4648400ea6bcb17b6b5bc0e1fa66518e464840271cd5447a6b5bc05e02a6c28e4648406928a4eb786b5bc06ade718a8e464840c29e1b3f796b5bc07d9d8a0a8b46484095151e8f746b5bc0727f3f468a464840
+  bbox:
+  - -109.6794366
+  - 48.5510948
+  - -109.6789353
+  - 48.551406
+  index_anchor_offset_m: 2.44
 ---
 
 # 86000682 — US Post Office and Courthouse--Havre Main

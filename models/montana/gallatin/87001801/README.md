@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001801.py
 model_file: models/montana/gallatin/models-by-gers/629ced3d-1a61-4831-8ac6-cffaa0049235.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0409957235294
+  lat: 45.67888481764706
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000011000000cc69053c9fc25bc01fe516a9e6d646402068603f9fc25bc05008d3e6eed64640007157afa2c25bc092c94ee4eed64640e21291aba2c25bc0d8800871e5d64640769e1d15a4c25bc043c13170e5d6464082bf0413a4c25bc0e1df5630e0d646403628f5c0a2c25bc0759f2d31e0d646409b38b9dfa1c25bc05211024ddfd646407edd8e15a1c25bc05211024ddfd64640c6c03a8e9fc25bc0635c16b8e1d64640692332079cc25bc0b65a71bbe1d646405d024b099cc25bc090fc1c7ae6d646403fd532639bc25bc025bcf37ae6d646406954e0649bc25bc03b06bf68ead64640b5ff5c8f9dc25bc011871167ead6464056e01a8e9dc25bc0b4a4eda9e6d64640cc69053c9fc25bc01fe516a9e6d64640
+  bbox:
+  - -111.0412648
+  - 45.6786896
+  - -111.0407341
+  - 45.6791657
+  index_anchor_offset_m: 11.33
 ---
 
 # 87001801 — Holy Rosary Church Rectory

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000363.py
 model_file: models/montana/flathead/models-by-gers/ef39890e-42de-4f5b-8978-e93c625e4e2f.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.57451662000001
+  lat: 48.30022404
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000002abd80a8c5645cc05652dd126f2648400c48b192c5645cc08786c5a86b2648409c95a3b6c3645cc0a5fb94be6b264840ba0a73ccc3645cc0df07d6276f2648402abd80a8c5645cc05652dd126f264840
+  bbox:
+  - -113.5745641
+  - 48.3001605
+  - -113.5744454
+  - 48.3002672
+  index_anchor_offset_m: 1.42
 ---
 
 # 86000363 — Scalplock Mountain Fire Lookout

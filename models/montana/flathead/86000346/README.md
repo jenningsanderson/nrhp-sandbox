@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000346.py
 model_file: models/montana/flathead/models-by-gers/a2b9762e-e73d-43e0-8e31-a273f5e84bb7.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.13449075999999
+  lat: 48.60042362
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000b0e99cfa9b885cc036c24769db4c484051ca5af99b885cc0376c5b94d94c4840bd83e9c59a885cc061eb0896d94c48401ca32bc79a885cc06041f56adb4c4840b0e99cfa9b885cc036c24769db4c4840
+  bbox:
+  - -114.1345202
+  - 48.60039
+  - -114.1344466
+  - 48.6004461
+  index_anchor_offset_m: 0.82
 ---
 
 # 86000346 — Huckleberry Fire Outlook

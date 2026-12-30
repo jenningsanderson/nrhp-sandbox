@@ -12,8 +12,8 @@ gers_id: 94741101-56e2-401f-b2b5-be04963ee77d
 status: finished
 publishable: true
 held_reason: null
-lon: -107.3686381
-lat: 45.3136922
+lon: -107.36862532
+lat: 45.31368518000001
 eave_height_m: 5.0
 total_height_m: 5.95
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001273.py
 model_file: models/montana/big_horn/models-by-gers/94741101-56e2-401f-b2b5-be04963ee77d.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.36862532
+  lat: 45.31368518000001
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t4/phase1.json
+  footprint_wkb_hex: 01030000000100000005000000fa0967b796d75ac06ad322ec25a846402aa50cc196d75ac04567994528a84640701d88d198d75ac0a46fd23428a846404182e2c798d75ac0c9db5bdb25a84640fa0967b796d75ac06ad322ec25a84640
+  bbox:
+  - -107.3687023
+  - 45.3136553
+  - -107.368574
+  - 45.313729
+  index_anchor_offset_m: 1.27
 ---
 
 # 87001273 — Simmonsen's House

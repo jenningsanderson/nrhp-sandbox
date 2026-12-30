@@ -12,8 +12,8 @@ gers_id: b40f7f62-438e-48f5-8640-9b62a5719dbb
 status: finished
 publishable: true
 held_reason: null
-lon: -111.9690016
-lat: 45.3077343
+lon: -111.96901577999999
+lat: 45.3077314
 eave_height_m: 5.26
 total_height_m: 6.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/02000104.py
 model_file: models/montana/madison/models-by-gers/b40f7f62-438e-48f5-8640-9b62a5719dbb.gltf
 index: models/montana/madison/index.yaml
+anchor:
+  lon: -111.96901577999999
+  lat: 45.3077314
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000068fdd24705fe5bc09e29745e63a74640fe4c182804fe5bc02d46b82462a7464028452bf702fe5bc05072874d64a7464093f5e51604fe5bc0c055438765a7464068fdd24705fe5bc09e29745e63a74640
+  bbox:
+  - -111.9690723
+  - 45.3076826
+  - -111.968931
+  - 45.3077859
+  index_anchor_offset_m: 1.16
 ---
 
 # 02000104 — Finney House

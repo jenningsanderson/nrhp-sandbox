@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000063.py
 model_file: models/montana/fergus/models-by-gers/67446062-d961-41e6-bc69-90399d5e176b.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4271892
+  lat: 47.061082084615386
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d000000d10da8925c5b5bc0e9633e20d0874740061eceb25d5b5bc00de4349fce87474089eb18575c5b5bc0c194dcbccc87474060fcd9345b5b5bc05b536a40ce8747407a50508a565b5bc0c94f4fc4c7874740958dbdcd515b5bc00827fd18ce874740752387e3545b5bc07d033862d287474005fbaf73535b5bc099cef34cd4874740ef963f3a505b5bc0d7ca3ad2cf8747406fe4709c4a5b5bc0398c3853d7874740e729bc15535b5bc0276c3f19e3874740b2a60de25e5b5bc0170a7d55d3874740d10da8925c5b5bc0e9633e20d0874740
+  bbox:
+  - -109.4276662
+  - 47.0607839
+  - -109.4264289
+  - 47.061618
+  index_anchor_offset_m: 19.03
 ---
 
 # 86000063 — Clark-Cardwell House

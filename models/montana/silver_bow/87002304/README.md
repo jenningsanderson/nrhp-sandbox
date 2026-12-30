@@ -12,8 +12,8 @@ gers_id: f6d72a77-7c1f-47a6-bfc9-1ff6cceade22
 status: finished
 publishable: true
 held_reason: null
-lon: -112.4884194
-lat: 45.9744785
+lon: -112.48825696923078
+lat: 45.97445816153846
 eave_height_m: 7.59
 total_height_m: 12.2
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002304.py
 model_file: models/montana/silver_bow/models-by-gers/f6d72a77-7c1f-47a6-bfc9-1ff6cceade22.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.48825696923078
+  lat: 45.97445816153846
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d0000009d42531b411f5cc0d8fb43e9c1fc464071b1fdbf451f5cc002a9030fc2fc464059b44afa451f5cc0dfbb7262b4fc464091c547d5401f5cc0cd508138b4fc464069f6e5713d1f5cc08297cfa8affc464082e2c7983b1f5cc06fc44950b2fc46402860e05e3e1f5cc0a327c00bb6fc46402860e05e3e1f5cc0f695ac2fb7fc46403f5af7ea3e1f5cc096a1e018b8fc46403fb9b76c3e1f5cc021866753bffc464041c527533b1f5cc04e9c37a9c3fc46401c42959a3d1f5cc005ca5ccfc6fc46409d42531b411f5cc0d8fb43e9c1fc4640
+  bbox:
+  - -112.4886461
+  - 45.9741107
+  - -112.4879959
+  - 45.9748172
+  index_anchor_offset_m: 12.77
 ---
 
 # 87002304 — Hawthorne Grade School

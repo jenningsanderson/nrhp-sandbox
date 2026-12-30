@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/10000133.py
 model_file: models/montana/hill/models-by-gers/5c7cd8f6-14d1-4350-ba03-cb0c90b123c5.gltf
 index: models/montana/hill/index.yaml
+anchor:
+  lon: -109.66446991999999
+  lat: 48.29374328
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000430477fb876a5bc0fee208089c2548403728ab33886a5bc00dd7b49c95254840d485b3b6846a5bc0d7f1046795254840aac1ea7e846a5bc0c8fd58d29b254840430477fb876a5bc0fee208089c254840
+  bbox:
+  - -109.6645631
+  - 48.2936219
+  - -109.6643369
+  - 48.2938242
+  index_anchor_offset_m: 2.68
 ---
 
 # 10000133 — Kiwanis Meeting Hall

@@ -12,8 +12,8 @@ gers_id: e0ee7971-4b1d-4447-85dc-b9da76bcd3b4
 status: finished
 publishable: true
 held_reason: null
-lon: -114.303461
-lat: 48.197687
+lon: -114.30347925999999
+lat: 48.19770082
 eave_height_m: 6.83
 total_height_m: 12.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002415.py
 model_file: models/montana/flathead/models-by-gers/e0ee7971-4b1d-4447-85dc-b9da76bcd3b4.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30347925999999
+  lat: 48.19770082
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000a48a0666d935cc0d10a671250194840bdf5ab4a6c935cc057e7bdd64a1948403b06bf686a935cc056cd188b4b1948408858b3846b935cc0d1f0c1c6501948400a48a0666d935cc0d10a671250194840
+  bbox:
+  - -114.3035523
+  - 48.1975964
+  - -114.3033697
+  - 48.1977776
+  index_anchor_offset_m: 2.04
 ---
 
 # 80002415 — Dean, A. J., House

@@ -12,8 +12,8 @@ gers_id: 10057456-121e-44f0-9142-85dc0c2556eb
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0403517
-lat: 45.679067
+lon: -111.0403687
+lat: 45.67902687142857
 eave_height_m: 11.3
 total_height_m: 9.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001837.py
 model_file: models/montana/gallatin/models-by-gers/10057456-121e-44f0-9142-85dc0c2556eb.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0403687
+  lat: 45.67902687142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000007000000ae16331d95c25bc0e2ac889ae8d64640d92b877192c25bc0a1eb0c9de8d646402c2ae27492c25bc0d35cb8bdeed64640a05fa5cc97c25bc056dfafb8eed646404d614ac997c25bc08fae2d97e8d646400cba731797c25bc0246e0498e8d64640ae16331d95c25bc0e2ac889ae8d64640
+  bbox:
+  - -111.0405151
+  - 45.6789731
+  - -111.0401882
+  - 45.6791608
+  index_anchor_offset_m: 4.63
 ---
 
 # 87001837 — Story Motor Company

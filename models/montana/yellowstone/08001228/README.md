@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/08001228.py
 model_file: models/montana/yellowstone/models-by-gers/12e8e46d-3d80-471b-8925-932de5eb6e28.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50405341999999
+  lat: 45.78143758
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000e717ca2e3d205bc0873c388e0ee4464038691a144d205bc089a18b3cffe34640105201414a205bc057ba1688f9e34640be00b15b3a205bc0ea149ada08e44640e717ca2e3d205bc0873c388e0ee44640
+  bbox:
+  - -108.5047045
+  - 45.7810526
+  - -108.5035619
+  - 45.7816942
+  index_anchor_offset_m: 9.41
 ---
 
 # 08001228 — Oliver Building

@@ -12,8 +12,8 @@ gers_id: 362e05b5-b5eb-4e28-998d-782ce305c792
 status: finished
 publishable: true
 held_reason: null
-lon: -110.0104288
-lat: 45.004528
+lon: -110.01038642857144
+lat: 45.004509142857145
 eave_height_m: 4.12
 total_height_m: 6.16
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001435.py
 model_file: models/montana/park/models-by-gers/362e05b5-b5eb-4e28-998d-782ce305c792.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.01038642857144
+  lat: 45.004509142857145
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000bbd6dea7aa805bc060e97c7896804640e9263108ac805bc0d74d29af9580464079e75086aa805bc0fef334609080464045dac69fa8805bc0d9e9077591804640a99f3715a9805bc0bb9c121093804640971aa19fa9805bc0684293c492804640bbd6dea7aa805bc060e97c7896804640
+  bbox:
+  - -110.0105
+  - 45.004406
+  - -110.010292
+  - 45.004592
+  index_anchor_offset_m: 3.93
 ---
 
 # 87001435 — Northeast Entrance Station

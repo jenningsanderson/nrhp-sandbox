@@ -13,8 +13,8 @@ gers_id: 44556bbd-9f5d-41d2-b32e-b503a93ce15a
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3206005
-lat: 48.194838
+lon: -114.32062166
+lat: 48.19482476
 eave_height_m: 5.84
 total_height_m: 8.75
 materials:
@@ -25,7 +25,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000886.py
 model_file: models/montana/flathead/models-by-gers/44556bbd-9f5d-41d2-b32e-b503a93ce15a.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32062166
+  lat: 48.19482476
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c187b77386945cc03f13ab50ee1848406a7c708882945cc0eb56cf49ef184840a5c233fc82945cc09075278ef2184840fccd7ae786945cc0b4ad669df1184840c187b77386945cc03f13ab50ee184840
+  bbox:
+  - -114.3207339
+  - 48.1947728
+  - -114.3204671
+  - 48.1949022
+  index_anchor_offset_m: 2.15
 ---
 
 # 94000886 — Gay, Edward, House

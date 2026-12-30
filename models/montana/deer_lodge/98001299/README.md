@@ -12,8 +12,8 @@ gers_id: 59346680-9b91-4419-9399-f2d9ecd59ae2
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9548725
-lat: 46.12936
+lon: -112.95496855555557
+lat: 46.12925422222222
 eave_height_m: 5.69
 total_height_m: 11.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98001299.py
 model_file: models/montana/deer_lodge/models-by-gers/59346680-9b91-4419-9399-f2d9ecd59ae2.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95496855555557
+  lat: 46.12925422222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000f0879fff1e3d5cc0022cf2eb871047400ea14acd1e3d5cc0e3defc868910474075029a081b3d5cc0eacf7ea48810474082caf8f7193d5cc01bd9959691104740a304fd851e3d5cc0265305a3921047402ca0504f1f3d5cc0bea085048c10474002d9ebdd1f3d5cc0009013268c1047404f5c8e57203d5cc05586713788104740f0879fff1e3d5cc0022cf2eb87104740
+  bbox:
+  - -112.955099
+  - 46.129148
+  - -112.95471
+  - 46.129475
+  index_anchor_offset_m: 13.84
 ---
 
 # 98001299 — Alpine Apartments

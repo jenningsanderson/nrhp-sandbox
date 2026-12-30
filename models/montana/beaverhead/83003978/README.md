@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83003978.py
 model_file: models/montana/beaverhead/models-by-gers/ac1a2700-0c70-4d14-895a-52cfe14fa4d7.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.63885239999999
+  lat: 45.217907600000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000016d9733ee1285cc07f83f6eae39b464026c5c727e4285cc05a87fe64e79b4640c0554387e5285cc0b4aa251de59b4640b069ef9de2285cc0daa61da3e19b464016d9733ee1285cc07f83f6eae39b4640
+  bbox:
+  - -112.6390093
+  - 45.2178234
+  - -112.6387478
+  - 45.2179991
+  index_anchor_offset_m: 2.09
 ---
 
 # 83003978 — Hotel Metlen

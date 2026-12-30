@@ -12,8 +12,8 @@ gers_id: fbcc165d-3bbc-4282-98fd-2e8cdffdaf75
 status: finished
 publishable: true
 held_reason: null
-lon: -108.970137
-lat: 45.4846495
+lon: -108.97015117999999
+lat: 45.48463554
 eave_height_m: 6.39
 total_height_m: 11.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000884.py
 model_file: models/montana/carbon/models-by-gers/fbcc165d-3bbc-4282-98fd-2e8cdffdaf75.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.97015117999999
+  lat: 45.48463554
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t4/phase1.json
+  footprint_wkb_hex: 010300000001000000050000008934e0e2173e5bc01ae725b506be464007a74fbc143e5bc0de38ce1209be4640549d1f90153e5bc0b99e32480bbe4640d62ab0b6183e5bc0f54c8aea08be46408934e0e2173e5bc01ae725b506be4640
+  bbox:
+  - -108.9702584
+  - 45.4845797
+  - -108.9700156
+  - 45.4847193
+  index_anchor_offset_m: 1.9
 ---
 
 # 86000884 — Fire Hall

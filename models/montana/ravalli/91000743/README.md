@@ -12,8 +12,8 @@ gers_id: 719caf1e-8152-4ee0-85ad-91db2b95459d
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0911543
-lat: 46.5099432
+lon: -114.09115736666666
+lat: 46.50992415333334
 eave_height_m: 4.09
 total_height_m: 7.24
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000743.py
 model_file: models/montana/ravalli/models-by-gers/719caf1e-8152-4ee0-85ad-91db2b95459d.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09115736666666
+  lat: 46.50992415333334
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000f000000399270c6d5855cc04718ab7246414740aa8c3512d7855cc04da7d0d4464147408685a460d7855cc0a1212ddf444147401b8d32d1d6855cc0fbf664b4444147404b56eafed6855cc03d484f9143414740ec3ce070d5855cc043c3071b4341474022af624cd5855cc0788e12054441474057f3d203d5855cc0efd819f04341474004c765dcd4855cc05a5bc2eb44414740f25b74b2d4855cc0a1212ddf444147403a22dfa5d4855cc006b98b304541474028e89bd9d3855cc02ad725f444414740520b2593d3855cc088354bb846414740ce2335a3d5855cc0ac67525447414740399270c6d5855cc04718ab7246414740
+  bbox:
+  - -114.0912706
+  - 46.5098604
+  - -114.0910385
+  - 46.5099893
+  index_anchor_offset_m: 2.12
 ---
 
 # 91000743 — Gavin House

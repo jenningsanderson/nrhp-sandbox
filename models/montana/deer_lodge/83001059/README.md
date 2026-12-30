@@ -12,8 +12,8 @@ gers_id: a33e227c-b85f-4646-a10f-66f8b37fb603
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9499984
-lat: 46.1284817
+lon: -112.9500319
+lat: 46.12844802
 eave_height_m: 5.4
 total_height_m: 12.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001059.py
 model_file: models/montana/deer_lodge/models-by-gers/a33e227c-b85f-4646-a10f-66f8b37fb603.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.9500319
+  lat: 46.12844802
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000025517985cf3c5cc0fe124c906c1047400fbff627cc3c5cc06ae3e36e6b1047405def4806ca3c5cc0044fc69d771047407381cb63cd3c5cc0997e2ebf7810474025517985cf3c5cc0fe124c906c104740
+  bbox:
+  - -112.9501661
+  - 46.1282786
+  - -112.9498306
+  - 46.1286849
+  index_anchor_offset_m: 4.53
 ---
 
 # 83001059 — Davidson Building

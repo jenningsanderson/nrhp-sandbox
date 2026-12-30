@@ -12,8 +12,8 @@ gers_id: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
 status: finished
 publishable: true
 held_reason: null
-lon: -113.6604596
-lat: 48.9967713
+lon: -113.66038452727274
+lat: 48.9967829
 eave_height_m: 5.0
 total_height_m: 8.55
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/06000744.py
 model_file: models/montana/glacier/models-by-gers/087d5211-bc3a-4a74-b7bf-54b5aa9702c3.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -113.66038452727274
+  lat: 48.9967829
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b000000fd0571d4406a5cc06045a1c0967f48402668dd50426a5cc06a9f330e9a7f4840245c6d6a456a5cc0d6d127a8977f4840ace0b721466a5cc06486d73f997f4840b8e45d9a476a5cc0a6d7c11c987f4840e943bc1a456a5cc0325de38e927f48405ad427b9436a5cc0ba545ba0937f48400dd81f72446a5cc031c73c3c957f4840d2c5a695426a5cc0000f56ad967f4840731c2e28426a5cc0660811ba957f4840fd0571d4406a5cc06045a1c0967f4840
+  bbox:
+  - -113.6606203
+  - 48.9966601
+  - -113.6602069
+  - 48.9968889
+  index_anchor_offset_m: 5.63
 ---
 
 # 06000744 — Chief Mountain Border Station and Quarters

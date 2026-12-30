@@ -12,8 +12,8 @@ gers_id: 8c50bbd0-0be1-4911-905e-5c2a6af22a89
 status: finished
 publishable: true
 held_reason: null
-lon: -112.6411801
-lat: 45.2109669
+lon: -112.6411836
+lat: 45.2109861
 eave_height_m: 5.83
 total_height_m: 9.97
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003675.py
 model_file: models/montana/beaverhead/models-by-gers/8c50bbd0-0be1-4911-905e-5c2a6af22a89.gltf
 index: models/montana/beaverhead/index.yaml
+anchor:
+  lon: -112.6411836
+  lat: 45.2109861
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000008491a86109295cc03ff78a13049b4640891a96500b295cc0ac1512d5009b4640c69adbce08295cc06c8e18e2fd9a4640c111eedf06295cc02ff42d18019b46408491a86109295cc03ff78a13049b4640
+  bbox:
+  - -112.6413156
+  - 45.2108729
+  - -112.6410446
+  - 45.2110619
+  index_anchor_offset_m: 2.14
 ---
 
 # 86003675 — Barrett, Martin, House

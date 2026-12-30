@@ -12,8 +12,8 @@ gers_id: 9ef2d611-4979-4a81-8272-40bb54c57cfc
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3201571
-lat: 48.1937166
+lon: -114.32020978571428
+lat: 48.193730442857145
 eave_height_m: 5.07
 total_height_m: 11.15
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000905.py
 model_file: models/montana/flathead/models-by-gers/9ef2d611-4979-4a81-8272-40bb54c57cfc.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32020978571428
+  lat: 48.193730442857145
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000004750a15f80945cc0fc5069c4cc18484065df15c17f945cc0da86f656c918484080924c987a945cc021753bfbca18484056b4de147b945cc0495e42aacd18484095664ef27e945cc0867c2b6dcc184840897379187f945cc0ea9dc02acd1848404750a15f80945cc0fc5069c4cc184840
+  bbox:
+  - -114.3203353
+  - 48.1936444
+  - -114.3199826
+  - 48.1937764
+  index_anchor_offset_m: 4.2
 ---
 
 # 94000905 — Norwegian Evangelical Lutheran Church and Parsonage

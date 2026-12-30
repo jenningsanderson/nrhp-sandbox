@@ -12,8 +12,8 @@ gers_id: 4924d724-4388-4498-9cd6-01cc95fbf83b
 status: finished
 publishable: true
 held_reason: null
-lon: -108.510304
-lat: 45.7743525
+lon: -108.51029880000002
+lat: 45.77437
 eave_height_m: 7.08
 total_height_m: 9.59
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002437.py
 model_file: models/montana/yellowstone/models-by-gers/4924d724-4388-4498-9cd6-01cc95fbf83b.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.51029880000002
+  lat: 45.77437
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000007a354069a8205bc06c5b94d920e3464055f7c8e6aa205bc0f1a1444b1ee34640eb8ec536a9205bc0feb7921d1be34640f88a6ebda6205bc07a71e2ab1de346407a354069a8205bc06c5b94d920e34640
+  bbox:
+  - -108.510431
+  - 45.774265
+  - -108.510177
+  - 45.77444
+  index_anchor_offset_m: 1.98
 ---
 
 # 80002437 — Yegen, Peter, House

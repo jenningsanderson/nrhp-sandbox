@@ -12,8 +12,8 @@ gers_id: ff9bb03c-edef-4dd8-a837-1af622948ef4
 status: finished
 publishable: true
 held_reason: null
-lon: -111.5171663
-lat: 46.3203531
+lon: -111.51716712
+lat: 46.32033282
 eave_height_m: 5.0
 total_height_m: 8.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91001941.py
 model_file: models/montana/broadwater/models-by-gers/ff9bb03c-edef-4dd8-a837-1af622948ef4.gltf
 index: models/montana/broadwater/index.yaml
+anchor:
+  lon: -111.51716712
+  lat: 46.32033282
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000649de05119e15bc0433d7d04fe2847408377a85c17e15bc06c5ace4aff2847408eee7b2f19e15bc0aaeffca2042947406f14b4241be15bc01692825d03294740649de05119e15bc0433d7d04fe284740
+  bbox:
+  - -111.5172817
+  - 46.320252
+  - -111.5170509
+  - 46.320454
+  index_anchor_offset_m: 2.24
 ---
 
 # 91001941 — State Bank of Townsend

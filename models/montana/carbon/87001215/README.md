@@ -12,8 +12,8 @@ gers_id: 078da921-1761-43a1-8e0f-a0eff1f52202
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9173961
-lat: 45.2960334
+lon: -108.91740999999999
+lat: 45.29604028
 eave_height_m: 3.83
 total_height_m: 7.1
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001215.py
 model_file: models/montana/carbon/models-by-gers/078da921-1761-43a1-8e0f-a0eff1f52202.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91740999999999
+  lat: 45.29604028
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000001fcda2c1b73a5bc00833b78ce5a54640370f71bdb73a5bc038d73043e3a546400eb0a07ab53a5bc00953944be3a54640f66dd27eb53a5bc0d8ae1a95e5a546401fcda2c1b73a5bc00833b78ce5a54640
+  bbox:
+  - -108.9174656
+  - 45.295998
+  - -108.9173266
+  - 45.2960688
+  index_anchor_offset_m: 1.33
 ---
 
 # 87001215 — Bridger Coal Company House

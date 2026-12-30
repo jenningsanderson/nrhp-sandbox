@@ -12,8 +12,8 @@ gers_id: e90fa60d-9ce6-44f6-816d-8fb5fbe51479
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0921916
-lat: 46.5079095
+lon: -114.09217917999999
+lat: 46.50791998
 eave_height_m: 3.12
 total_height_m: 15.9
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000737.py
 model_file: models/montana/ravalli/models-by-gers/e90fa60d-9ce6-44f6-816d-8fb5fbe51479.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09217917999999
+  lat: 46.50791998
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000000200b672e5855cc06f8f94e304414740a7977384e7855cc009545ada044147406cdbe67ce7855cc00b04a67801414740fce3bd6ae5855cc0703fe081014147400200b672e5855cc06f8f94e304414740
+  bbox:
+  - -114.0922557
+  - 46.5078574
+  - -114.0921275
+  - 46.5079617
+  index_anchor_offset_m: 1.5
 ---
 
 # 91000737 — First Baptist Church

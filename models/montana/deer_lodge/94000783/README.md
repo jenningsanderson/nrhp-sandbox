@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000783.py
 model_file: models/montana/deer_lodge/models-by-gers/5a3e2c21-031e-4253-9f5c-fe2ae04ab4c4.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95123900000002
+  lat: 46.1283322
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000004b766c04e23c5cc0a585cb2a6c10474087c267ebe03c5cc0ed65db696b104740529b38b9df3c5cc0213f1bb96e104740164f3dd2e03c5cc0d95e0b7a6f1047404b766c04e23c5cc0a585cb2a6c104740
+  bbox:
+  - -112.951295
+  - 46.128278
+  - -112.951155
+  - 46.128402
+  index_anchor_offset_m: 1.38
 ---
 
 # 94000783 — Methodist Episcopal Church of Anaconda

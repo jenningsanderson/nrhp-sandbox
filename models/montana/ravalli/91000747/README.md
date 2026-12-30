@@ -12,8 +12,8 @@ gers_id: 800e1dea-854c-4bf8-9075-28e4b6bf9e77
 status: finished
 publishable: true
 held_reason: null
-lon: -114.093742
-lat: 46.510521
+lon: -114.09373068571428
+lat: 46.51052777142858
 eave_height_m: 5.0
 total_height_m: 10.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000747.py
 model_file: models/montana/ravalli/models-by-gers/800e1dea-854c-4bf8-9075-28e4b6bf9e77.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09373068571428
+  lat: 46.51052777142858
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000002ab3f798fe855cc03d6eae505a4147407c1574d602865cc06c62dc685b414740dbd5f55503865cc09835b1c05741474041310d1e01865cc06efeba2e5741474037ac04e6fc855cc069893a1856414740d8eb8266fc855cc0a8f68ebf594147402ab3f798fe855cc03d6eae505a414740
+  bbox:
+  - -114.0939536
+  - 46.5104399
+  - -114.0935303
+  - 46.5106021
+  index_anchor_offset_m: 1.15
 ---
 
 # 91000747 — IOOF Hall

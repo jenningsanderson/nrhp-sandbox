@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003174.py
 model_file: models/montana/missoula/models-by-gers/63e5741f-55b1-490e-9f64-642b0470e12b.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99245822727272
+  lat: 46.87238287272728
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b0000003ec0a442867f5cc014927131ab6f4740a9595650877f5cc0fdffeed3a76f47400a12dbdd837f5cc070c108d0a56f47400a5a924d837f5cc00adcba9ba76f4740347a7fcd837f5cc05d363ae7a76f4740c9af1f62837f5cc0264b523ea96f4740939c5d08837f5cc01be54f0aa96f47408209922d817f5cc018714bf5ae6f474027fad74d847f5cc017c737cab06f47406e162f16867f5cc00e5f7017ab6f47403ec0a442867f5cc014927131ab6f4740
+  bbox:
+  - -113.9926339
+  - 46.8722477
+  - -113.9922594
+  - 46.8725827
+  index_anchor_offset_m: 10.29
 ---
 
 # 82003174 — Carnegie Public Library

@@ -12,8 +12,8 @@ gers_id: 66b4cbd1-685d-4cf7-988d-236c846ef7ef
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0982446
-lat: 45.9772254
+lon: -111.09827755714286
+lat: 45.97723978571429
 eave_height_m: 2.7
 total_height_m: 5.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/81000341.py
 model_file: models/montana/gallatin/models-by-gers/66b4cbd1-685d-4cf7-988d-236c846ef7ef.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.09827755714286
+  lat: 45.97723978571429
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000003f1bb96e4ac65bc0195af85514fd4640931f4ce548c65bc0cc608c4814fd464028c819d448c65bc07d410b0918fd4640aa413d224bc65bc071372d1d18fd464092ff6e264bc65bc03034322317fd464087e123624ac65bc089377c1c17fd46403f1bb96e4ac65bc0195af85514fd4640
+  bbox:
+  - -111.0983368
+  - 45.9771815
+  - -111.0981951
+  - 45.9772984
+  index_anchor_offset_m: 3.0
 ---
 
 # 81000341 — Pass Creek School

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100010108.py
 model_file: models/montana/cascade/models-by-gers/b9ed7183-14e2-42c7-99df-8b5113c7d347.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.30002743636364
+  lat: 47.502814309090915
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b0000009a04148f30d35bc0aaaf535161c04740b61ac8693ed35bc0282d5c5661c0474075594c6c3ed35bc0881ee7ec53c0474057aa550534d35bc034208ce953c04740f78a130434d35bc079fc28345ac04740d51cc5de30d35bc0e43c52335ac047400bbd59de30d35bc0dde9735a5cc047402ff598ed2fd35bc0dde9735a5cc0474065952ded2fd35bc04738d2be5ec0474064647f8f30d35bc04738d2be5ec047409a04148f30d35bc0aaaf535161c04740
+  bbox:
+  - -111.300685
+  - 47.5025608
+  - -111.2998002
+  - 47.5029705
+  index_anchor_offset_m: 18.6
 ---
 
 # 100010108 — Baatz Block

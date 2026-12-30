@@ -12,8 +12,8 @@ gers_id: c9a5dfed-a776-420a-9abe-88acf0a486dd
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0395009
-lat: 45.6796116
+lon: -111.03950964
+lat: 45.679573
 eave_height_m: 5.0
 total_height_m: 8.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00001611.py
 model_file: models/montana/gallatin/models-by-gers/c9a5dfed-a776-420a-9abe-88acf0a486dd.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03950964
+  lat: 45.679573
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000050000005b2f3ce587c25bc0cf24fb31f7d6464086e2337e86c25bc0a5a54d30f7d646403e05c07886c25bc01017cad303d746401452c8df87c25bc03a9677d503d746405b2f3ce587c25bc0cf24fb31f7d64640
+  bbox:
+  - -111.0395444
+  - 45.6794186
+  - -111.0394575
+  - 45.6798045
+  index_anchor_offset_m: 4.32
 ---
 
 # 00001611 — Lundwall, Charles, Building

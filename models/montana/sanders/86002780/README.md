@@ -12,14 +12,15 @@ gers_id: 39ef2e39-f054-4810-ab1a-738b1e4e2c84
 status: finished
 publishable: true
 held_reason: null
-lon: -115.35083418399995
-lat: 47.59773995900008
+lon: -115.35066226
+lat: 47.59776792
 eave_height_m: 3.85
 total_height_m: 6.9
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002780.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002780.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002780
+  review: pipeline/manual-review/86002780-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -35,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002780.py
 model_file: models/montana/sanders/models-by-gers/39ef2e39-f054-4810-ab1a-738b1e4e2c84.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.35066226
+  lat: 47.59776792
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000037a38bf271d65cc0d3c732b385cc47409c960e8c72d65cc09a4b602981cc4740b5e1b03470d65cc09a93179980cc4740858ec29a6fd65cc0d40fea2285cc474037a38bf271d65cc0d3c732b385cc4740
+  bbox:
+  - -115.3507414
+  - 47.5976745
+  - -115.3505618
+  - 47.5978302
+  index_anchor_offset_m: 13.27
 ---
 
 # 86002780 — Hoyt House
@@ -58,27 +72,3 @@ Footprint 13.5x17.2m/170m2 likely includes porch; indep review: porch columns/ra
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**86002780 Hoyt House — manual review**
-
-Sources read/viewed: Text + Photo p1 looking NE. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
-
-Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
-
-- Iter1 dormers tiny slabs -> iter2 enlarged west+south hip dormers, full-width west porch, south bay, north 6 windows.
-
-Remaining gaps/inference: Leaded glass/lattice simplified; dormer caps slab-like.
-
-Script: pipeline/manual/86002780.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
-
-### Independent review (2026-12-24, not sculptor) — fixed
-
-Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
-
-Fixed largest discrepancies: Porch projected beyond porch-inclusive polygon - removed projecting slab, four columns + solid rail at west polygon edge under hip, front door/picture window inset 1.9m behind columns; south bay yaw sign corrected + glass. Bowtie openings fixed.
-
-Remaining gaps: Leaded/diamond glass + lattice simplified; dormer caps slab-like; west front not visible in az35 render3 (back-side view) - verify in 3D.

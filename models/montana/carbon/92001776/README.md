@@ -12,8 +12,8 @@ gers_id: eb72ad93-ac22-4a30-931e-8f7756137f48
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9063268
-lat: 45.3920147
+lon: -108.90632678
+lat: 45.39203466
 eave_height_m: 3.16
 total_height_m: 6.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001776.py
 model_file: models/montana/carbon/models-by-gers/eb72ad93-ac22-4a30-931e-8f7756137f48.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90632678
+  lat: 45.39203466
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000076ffb341013a5bc0c9e4d4ce30b24640465ed6c4023a5bc04904f40c2bb246400bbf8a42013a5bc0562877442ab246403c6068bfff395bc0d608580630b2464076ffb341013a5bc0c9e4d4ce30b24640
+  bbox:
+  - -108.906419
+  - 45.3919149
+  - -108.9062346
+  - 45.3921145
+  index_anchor_offset_m: 2.21
 ---
 
 # 92001776 — Northern Pacific Railroad Depot--Fromberg

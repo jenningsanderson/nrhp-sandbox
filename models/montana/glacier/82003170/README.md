@@ -12,8 +12,8 @@ gers_id: acf5f14f-9a5f-4acc-a681-1e28b963874b
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7444188
-lat: 48.4818283
+lon: -112.74441911428572
+lat: 48.48179972857143
 eave_height_m: 4.17
 total_height_m: 12.35
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003170.py
 model_file: models/montana/glacier/models-by-gers/acf5f14f-9a5f-4acc-a681-1e28b963874b.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -112.74441911428572
+  lat: 48.48179972857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000004dc0af91a42f5cc0fc3b365daa3d4840643090b1a42f5cc05b58dc24ab3d4840061a225da22f5cc0a204a2ccab3d484071e481c8a22f5cc0bfb5b86bae3d48404b89c9c0a62f5cc0e9c4d44cad3d4840feee1d35a62f5cc002b7eee6a93d48404dc0af91a42f5cc0fc3b365daa3d4840
+  bbox:
+  - -112.7445528
+  - 48.4817475
+  - -112.7442849
+  - 48.4818854
+  index_anchor_offset_m: 3.16
 ---
 
 # 82003170 — Holy Family Mission

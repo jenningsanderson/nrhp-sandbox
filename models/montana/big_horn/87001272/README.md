@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001272.py
 model_file: models/montana/big_horn/models-by-gers/57d59d66-d31d-4a03-9db7-dfd9509ba3df.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.36177746153847
+  lat: 45.31416438461539
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d00000088bebb9525d75ac035d252793ba84640361d01dc2cd75ac0ad6a494739a84640ba15c26a2cd75ac06de34f5436a84640fd6ce4ba29d75ac0c6fa062637a84640d9b0a6b228d75ac0db696b4430a8464046b5882826d75ac094895b0531a84640f240649126d75ac021ae9cbd33a84640cae1934e24d75ac039d6c56d34a8464005fa449e24d75ac0de567a6d36a84640d427b9c326d75ac0672618ce35a8464081b3942c27d75ac0f54a598638a846407c2aa73d25d75ac0cb83f41439a8464088bebb9525d75ac035d252793ba84640
+  bbox:
+  - -107.362113
+  - 45.313973
+  - -107.361591
+  - 45.314315
+  index_anchor_offset_m: 4.25
 ---
 
 # 87001272 — Chivers Memorial Church

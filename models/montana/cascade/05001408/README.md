@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/05001408.py
 model_file: models/montana/cascade/models-by-gers/baa51687-9d04-45a8-ab1c-9aaa13f02cd3.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.698775
+  lat: 47.269775
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000072c5c551b9ec5bc0d2730b5d89a247405f402fdcb9ec5bc0444fcaa486a24740d20149d8b7ec5bc05cab3dec85a24740e486df4db7ec5bc0eacf7ea488a2474072c5c551b9ec5bc0d2730b5d89a24740
+  bbox:
+  - -111.698844
+  - 47.269712
+  - -111.698688
+  - 47.269817
+  index_anchor_offset_m: 1.35
 ---
 
 # 05001408 — Russell, Charlie and Nancy, Honeymoon Cabin

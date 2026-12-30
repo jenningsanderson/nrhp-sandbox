@@ -12,8 +12,8 @@ gers_id: b6f6eeda-9aff-4874-978e-bcfb60709ef3
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8469288
-lat: 46.4060845
+lon: -105.84694834
+lat: 46.40609328000001
 eave_height_m: 3.27
 total_height_m: 9.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001400.py
 model_file: models/montana/custer/models-by-gers/b6f6eeda-9aff-4874-978e-bcfb60709ef3.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.84694834
+  lat: 46.40609328000001
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000afd579af35765ac0327c9f05fc33474092c2065534765ac0b1c398f4f7334740b7cfcf7932765ac0d4ade820f9334740d4e242d433765ac05566ef31fd334740afd579af35765ac0327c9f05fc334740
+  bbox:
+  - -105.8470267
+  - 46.4060045
+  - -105.8468308
+  - 46.4061644
+  index_anchor_offset_m: 1.79
 ---
 
 # 79001400 — Miles City Steam Laundry

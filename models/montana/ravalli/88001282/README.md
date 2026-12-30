@@ -12,8 +12,8 @@ gers_id: 63af0443-3d4e-471e-a070-86d5387a13ce
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1596726
-lat: 46.2525986
+lon: -114.15965033636365
+lat: 46.25259991818182
 eave_height_m: 4.5
 total_height_m: 7.0
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001282.py
 model_file: models/montana/ravalli/models-by-gers/63af0443-3d4e-471e-a070-86d5387a13ce.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15965033636365
+  lat: 46.25259991818182
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b00000042b456b4398a5cc03ff0e7ca56204740b9e7548d398a5cc0f9ed354e54204740134dfb41388a5cc0b75acc74542047403db59f31388a5cc0949e8e6c53204740f60b76c3368a5cc03ac9569753204740024466d3368a5cc075c7629b54204740918b2084368a5cc0db029da4542047409dc31094368a5cc08141d2a7552047401ae5f450368a5cc0bcfd5eaf552047402c39dd68368a5cc06efeba2e5720474042b456b4398a5cc03ff0e7ca56204740
+  bbox:
+  - -114.159772
+  - 46.2525459
+  - -114.1595652
+  - 46.2526606
+  index_anchor_offset_m: 1.72
 ---
 
 # 88001282 — Gill, Sherman, House

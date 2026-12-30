@@ -12,8 +12,8 @@ gers_id: 4e9566c7-d79d-4b53-b7f2-4d24e9cde438
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9070633
-lat: 45.2963379
+lon: -108.90708577999999
+lat: 45.2963489
 eave_height_m: 4.64
 total_height_m: 8.98
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001236.py
 model_file: models/montana/carbon/models-by-gers/4e9566c7-d79d-4b53-b7f2-4d24e9cde438.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.90708577999999
+  lat: 45.2963489
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000e00ed4290f3a5bc0f6a22c32f0a546406fb2b2220f3a5bc0e0b4858ceca5464059c40b7d0b3a5bc0572d9f9beca54640ca202d840b3a5bc06d1b4641f0a54640e00ed4290f3a5bc0f6a22c32f0a54640
+  bbox:
+  - -108.9071755
+  - 45.2962814
+  - -108.9069512
+  - 45.2963945
+  index_anchor_offset_m: 2.14
 ---
 
 # 87001236 — Glidden House

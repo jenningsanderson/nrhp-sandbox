@@ -12,8 +12,8 @@ gers_id: 0ba8c52a-5b02-49bf-a805-0a1777b49666
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3032161
-lat: 48.1969591
+lon: -114.30318584285715
+lat: 48.19690961428571
 eave_height_m: 6.9
 total_height_m: 14.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/75001083.py
 model_file: models/montana/flathead/models-by-gers/0ba8c52a-5b02-49bf-a805-0a1777b49666.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30318584285715
+  lat: 48.19690961428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000009dad725765935cc0a536cc2b3219484025462ae766935cc05938a4ac3a194840a646e8676a935cc006cab78839194840069a740069935cc0e69b23e131194840b9bd497867935cc0da1b7c61321948409c31715067935cc0b1886187311948409dad725765935cc0a536cc2b32194840
+  bbox:
+  - -114.3033695
+  - 48.196824
+  - -114.3030604
+  - 48.1971031
+  index_anchor_offset_m: 5.91
 ---
 
 # 75001083 — Conrad, Charles E., Mansion

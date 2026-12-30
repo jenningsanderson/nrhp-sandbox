@@ -12,8 +12,8 @@ gers_id: 110c5bf5-4c46-43e7-907d-96ccdd130393
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9956267
-lat: 46.8704956
+lon: -113.99571607777777
+lat: 46.87060358888888
 eave_height_m: 26.5
 total_height_m: 28.45
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92000782.py
 model_file: models/montana/missoula/models-by-gers/110c5bf5-4c46-43e7-907d-96ccdd130393.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99571607777777
+  lat: 46.87060358888888
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000046239f57bc7f5cc01747e5266a6f47404481e3d7b47f5cc0c7bc8e38646f47403bb7bf69b07f5cc0de9f41f9716f4740f5d72b2cb87f5cc0edb60bcd756f47402a4712ceb87f5cc030dae385746f474017b9a7abbb7f5cc0ed82c135776f4740d5c3e116bd7f5cc0a17b20c3746f474050bfb0a1c07f5cc056c8a6a66e6f474046239f57bc7f5cc01747e5266a6f4740
+  bbox:
+  - -113.9961323
+  - 46.870246
+  - -113.9951424
+  - 46.8708255
+  index_anchor_offset_m: 13.74
 ---
 
 # 92000782 — Florence Hotel

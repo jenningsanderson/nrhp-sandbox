@@ -12,8 +12,8 @@ gers_id: 8310cff2-ceaf-44fa-9db8-e20a56061a82
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9109451
-lat: 45.3941925
+lon: -108.91091781111112
+lat: 45.39419552222222
 eave_height_m: 4.63
 total_height_m: 10.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001787.py
 model_file: models/montana/carbon/models-by-gers/8310cff2-ceaf-44fa-9db8-e20a56061a82.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91091781111112
+  lat: 45.39419552222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000383ea4294c3a5bc02917748c75b24640c7e182224c3a5bc0dbe9bde776b24640f62e39494e3a5bc022de3aff76b2464049449d5e4e3a5bc0bf9a030473b24640d90759164c3a5bc0e3e6afeb72b246409e4bcc0e4c3a5bc095b9f94674b24640cd2e29884b3a5bc0837c1a4174b246405cd207814b3a5bc0821abe8575b24640383ea4294c3a5bc02917748c75b24640
+  bbox:
+  - -108.9110333
+  - 45.3941321
+  - -108.9108584
+  - 45.3942565
+  index_anchor_offset_m: 2.16
 ---
 
 # 92001787 — Brooder, Frank, House

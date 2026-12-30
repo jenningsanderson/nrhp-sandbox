@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001277.py
 model_file: models/montana/big_horn/models-by-gers/eb8d5b95-2e1c-4b56-8bfd-c676777061d0.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.36451134285714
+  lat: 45.31439267142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000645f0dab53d75ac0f338b12c3da846409989d81654d75ac076bba8273da84640161eea2d54d75ac0b5b2333b41a84640347914f854d75ac0e536d03241a846406f078fdb54d75ac09ac5d5123ca8464052222ea553d75ac0e7be41203ca84640645f0dab53d75ac0f338b12c3da84640
+  bbox:
+  - -107.3645611
+  - 45.3143333
+  - -107.3644803
+  - 45.3144907
+  index_anchor_offset_m: 4.33
 ---
 
 # 87001277 — Ryan's, John, House

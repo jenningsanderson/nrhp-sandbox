@@ -12,8 +12,8 @@ gers_id: 4532be32-6bd9-4c41-ac13-f45660d4b4e3
 status: finished
 publishable: true
 held_reason: null
-lon: -112.1967739
-lat: 45.4535035
+lon: -112.19679599999999
+lat: 45.453531428571424
 eave_height_m: 5.29
 total_height_m: 11.9
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003672.py
 model_file: models/montana/madison/models-by-gers/4532be32-6bd9-4c41-ac13-f45660d4b4e3.gltf
 index: models/montana/madison/index.yaml
+anchor:
+  lon: -112.19679599999999
+  lat: 45.453531428571424
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000f9872d3d9a0c5cc0ffe89b340dba46400b0dc4b2990c5cc01f6adb300aba464007d2c5a6950c5cc01e3691990bba4640d7338463960c5cc04b1e4fcb0fba464059de550f980c5cc0a56950340fba464077f700dd970c5cc0580053060eba4640f9872d3d9a0c5cc0ffe89b340dba4640
+  bbox:
+  - -112.196914
+  - 45.453436
+  - -112.196634
+  - 45.453607
+  index_anchor_offset_m: 3.54
 ---
 
 # 86003672 — Christ Episcopal Church and Rectory

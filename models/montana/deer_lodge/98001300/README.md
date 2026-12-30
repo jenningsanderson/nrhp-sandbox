@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98001300.py
 model_file: models/montana/deer_lodge/models-by-gers/87b60244-0823-408e-a320-15f0bcc2c8d6.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95952079999999
+  lat: 46.129609800000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000006c239eec663d5cc0b20fb22c9810474022c154336b3d5cc0ac1e300f99104740e78efe976b3d5cc0b477465b951047404833164d673d5cc08ae42b81941047406c239eec663d5cc0b20fb22c98104740
+  bbox:
+  - -112.959692
+  - 46.129532
+  - -112.959407
+  - 46.129671
+  index_anchor_offset_m: 2.4
 ---
 
 # 98001300 — Waddell, George, House

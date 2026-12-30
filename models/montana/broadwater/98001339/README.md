@@ -12,8 +12,8 @@ gers_id: d7eee485-0bf3-4e78-bba7-dd740aa965c2
 status: finished
 publishable: true
 held_reason: null
-lon: -111.4493491
-lat: 46.4089498
+lon: -111.44938216666667
+lat: 46.40895508888889
 eave_height_m: 5.0
 total_height_m: 13.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98001339.py
 model_file: models/montana/broadwater/models-by-gers/d7eee485-0bf3-4e78-bba7-dd740aa965c2.gltf
 index: models/montana/broadwater/index.yaml
+anchor:
+  lon: -111.44938216666667
+  lat: 46.40895508888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000621635f3bfdc5bc04fc532a2593447401f5db6e7c3dc5bc0c63d4cb159344740319a95edc3dc5bc03ea2f8e758344740bfc7aa52c4dc5bc03ea2f8e75834474019e2fd5dc4dc5bc032569bff57344740d77f42e2c3dc5bc06e12280758344740d77f42e2c3dc5bc01b5c84735734474009fce1e7bfdc5bc02794748357344740621635f3bfdc5bc04fc532a259344740
+  bbox:
+  - -111.4494853
+  - 46.4089188
+  - -111.449213
+  - 46.4089872
+  index_anchor_offset_m: 2.6
 ---
 
 # 98001339 — St. Joseph's Catholic Mission Church

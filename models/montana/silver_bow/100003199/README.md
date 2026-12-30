@@ -12,8 +12,8 @@ gers_id: 31ff7344-04e5-4a7f-9640-5076795b68cf
 status: finished
 publishable: true
 held_reason: null
-lon: -112.540084
-lat: 46.0067085
+lon: -112.5401022
+lat: 46.0067168
 eave_height_m: 4.33
 total_height_m: 7.6
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100003199.py
 model_file: models/montana/silver_bow/models-by-gers/31ff7344-04e5-4a7f-9640-5076795b68cf.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.5401022
+  lat: 46.0067168
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000007ac7293a92225cc0be9f1a2fdd004740a94bc63192225cc090831266da00474069c4cc3e8f225cc0317bd976da0047403a4030478f225cc05f97e13fdd0047407ac7293a92225cc0be9f1a2fdd004740
+  bbox:
+  - -112.540175
+  - 46.006665
+  - -112.539993
+  - 46.006752
+  index_anchor_offset_m: 1.68
 ---
 
 # 100003199 — Shaffer's Chapel African Methodist Episcopal Church

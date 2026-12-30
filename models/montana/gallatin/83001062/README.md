@@ -12,8 +12,8 @@ gers_id: 79a74556-db9b-44e4-8c85-0fe5ec3db4bd
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0352656
-lat: 45.677566
+lon: -111.03543061111111
+lat: 45.677545788888885
 eave_height_m: 10.5
 total_height_m: 11.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001062.py
 model_file: models/montana/gallatin/models-by-gers/79a74556-db9b-44e4-8c85-0fe5ec3db4bd.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03543061111111
+  lat: 45.677545788888885
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000090000002f04ef9a46c25bc0381be1a3b4d64640af230ed940c25bc0508bc1c3b4d646405c53c5f940c25bc0920dff44c0d6464071f37cbc46c25bc07a9d1e25c0d646406bd784b446c25bc02202695abdd646408b1645b442c25bc0d5360f71bdd64640ea1e7ea342c25bc0f51fe39bb7d64640008052a346c25bc043eb3c85b7d646402f04ef9a46c25bc0381be1a3b4d64640
+  bbox:
+  - -111.0355674
+  - 45.6773877
+  - -111.035208
+  - 45.6777426
+  index_anchor_offset_m: 13.03
 ---
 
 # 83001062 — Blackmore Apartments

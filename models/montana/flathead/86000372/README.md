@@ -12,8 +12,8 @@ gers_id: b7666c7b-dab2-4bf3-86dd-6c76d8b9ef4a
 status: finished
 publishable: true
 held_reason: null
-lon: -113.3698731
-lat: 48.4848738
+lon: -113.36990977999999
+lat: 48.484891880000006
 eave_height_m: 7.85
 total_height_m: 10.78
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000372.py
 model_file: models/montana/flathead/models-by-gers/b7666c7b-dab2-4bf3-86dd-6c76d8b9ef4a.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.36990977999999
+  lat: 48.484891880000006
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000023d74d29af575cc08be7c7ba133e48402bd1a3f3ab575cc078256eba0a3e4840cdbdd1d8a8575cc0d008dbf40c3e4840553948e3ab575cc00dc0ab8a153e484023d74d29af575cc08be7c7ba133e4840
+  bbox:
+  - -113.370066
+  - 48.4847024
+  - -113.3696806
+  - 48.4850324
+  index_anchor_offset_m: 3.36
 ---
 
 # 86000372 — Two Medicine General Store

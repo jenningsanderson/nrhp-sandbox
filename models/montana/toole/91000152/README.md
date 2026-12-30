@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000152.py
 model_file: models/montana/toole/models-by-gers/4de21dad-cfab-45a2-ad1f-7505e905de0a.gltf
 index: models/montana/toole/index.yaml
+anchor:
+  lon: -111.95943878571428
+  lat: 48.998150371428565
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000121db8b967fd5bc0d6a71c93c57f48407755568968fd5bc0eee9ea8ec57f484000dd3c7a68fd5bc021f6f873c07f48400c01c0b167fd5bc074f45377c07f48402b20a3f265fd5bc0d92f8e80c07f48406df8270266fd5bc03ce3569cc57f4840121db8b967fd5bc0d6a71c93c57f4840
+  bbox:
+  - -111.9595054
+  - 48.9980607
+  - -111.9593474
+  - 48.9982181
+  index_anchor_offset_m: 1.51
 ---
 
 # 91000152 — US Customs Building

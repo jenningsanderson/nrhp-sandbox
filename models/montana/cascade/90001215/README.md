@@ -12,8 +12,8 @@ gers_id: 7846f20d-a408-4203-afab-6c702dfd45dd
 status: finished
 publishable: true
 held_reason: null
-lon: -111.3003906
-lat: 47.5100061
+lon: -111.30042314545454
+lat: 47.510000781818185
 eave_height_m: 6.78
 total_height_m: 11.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90001215.py
 model_file: models/montana/cascade/models-by-gers/7846f20d-a408-4203-afab-6c702dfd45dd.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.30042314545454
+  lat: 47.510000781818185
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000000b39002c3cd35bc05aa3795b44c14740b4a382d437d35bc0b9abb24a44c14740fb69edc737d35bc0b11e526749c14740c60e74fe37d35bc0b11e526749c14740c60e74fe37d35bc06ffb79ae4ac14740d62b76453ad35bc03f77ddb64ac14740bee9a7493ad35bc0e0a2ee5e49c14740829dac623bd35bc0b11e526749c147405319106b3bd35bc0d09f916346c14740237bce273cd35bc0d09f916346c147400b39002c3cd35bc05aa3795b44c14740
+  bbox:
+  - -111.3005476
+  - 47.5098966
+  - -111.3002796
+  - 47.5100926
+  index_anchor_offset_m: 2.52
 ---
 
 # 90001215 — Ford, Lee M., House

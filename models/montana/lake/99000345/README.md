@@ -12,8 +12,8 @@ gers_id: 68b4f542-be35-4651-bea3-11043b1cb300
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1975595
-lat: 47.3850954
+lon: -114.1975530846154
+lat: 47.38510451538461
 eave_height_m: 5.0
 total_height_m: 9.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/99000345.py
 model_file: models/montana/lake/models-by-gers/68b4f542-be35-4651-bea3-11043b1cb300.gltf
 index: models/montana/lake/index.yaml
+anchor:
+  lon: -114.1975530846154
+  lat: 47.38510451538461
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d0000009a498a7ea38c5cc0f7065f984cb1474035255987a38c5cc091c5ec1b4eb147408da90540a68c5cc0379490fe4db14740286ecb36a68c5cc056e185634cb14740cfe04ad1a58c5cc03e9fb7674cb147403a0a6bbea58c5cc07b39a23149b14740b7b82121a58c5cc02236583849b147403a3b191ca58c5cc0469ca96b48b1474076fa415da48c5cc08258367348b147405fb87361a48c5cc07b39a23149b1474035817dcfa38c5cc08d76813749b1474029779fe3a38c5cc00e492d944cb147409a498a7ea38c5cc0f7065f984cb14740
+  bbox:
+  - -114.1976471
+  - 47.3850226
+  - -114.1974789
+  - 47.3851962
+  index_anchor_offset_m: 1.12
 ---
 
 # 99000345 — St. Joseph's Catholic Church

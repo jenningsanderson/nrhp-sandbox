@@ -12,8 +12,8 @@ gers_id: 2828b06b-4ed3-4e58-9087-91c004f03565
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0288004
-lat: 48.0950397
+lon: -114.02883704444444
+lat: 48.095035644444444
 eave_height_m: 3.81
 total_height_m: 8.37
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/02000567.py
 model_file: models/montana/flathead/models-by-gers/2828b06b-4ed3-4e58-9087-91c004f03565.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.02883704444444
+  lat: 48.095035644444444
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000000a117008d5815cc0e5e896c2280c4840570adc15d5815cc03104a50d2c0c48401f9dbaf2d9815cc05b5540eb2b0c48402bbea1f0d9815cc0f05cce5b2b0c48404f1ebbb0da815cc073dfc5562b0c4840b442eca7da815cc0d335ee28290c484025a2a9e8d9815cc050b3f62d290c484031c390e6d9815cc07a7a5b9f280c48400a117008d5815cc0e5e896c2280c4840
+  bbox:
+  - -114.0289728
+  - 48.0949897
+  - -114.0286275
+  - 48.0950944
+  index_anchor_offset_m: 2.76
 ---
 
 # 02000567 — Swan River Community Hall

@@ -12,8 +12,8 @@ gers_id: 0c604f4c-54bb-4439-ac71-a68910825b25
 status: finished
 publishable: true
 held_reason: null
-lon: -112.5213107
-lat: 46.0055084
+lon: -112.52129768
+lat: 46.00552118
 eave_height_m: 5.0
 total_height_m: 9.1
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/76001129.py
 model_file: models/montana/silver_bow/models-by-gers/0c604f4c-54bb-4439-ac71-a68910825b25.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.52129768
+  lat: 46.00552118
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000005a0b58175c215cc091a22996b600474065f558445e215cc043a9bd88b6004740e25b58375e215cc075f74a6ab2004740d771570a5c215cc0c2f0b677b20047405a0b58175c215cc091a22996b6004740
+  bbox:
+  - -112.5213786
+  - 46.0054448
+  - -112.5212427
+  - 46.0055721
+  index_anchor_offset_m: 1.73
 ---
 
 # 76001129 — Wheeler, Burton K., House

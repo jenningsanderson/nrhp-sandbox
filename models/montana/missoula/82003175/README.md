@@ -12,8 +12,8 @@ gers_id: 147b0363-d075-47c6-a447-83269d2b36b2
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9983409
-lat: 46.8675559
+lon: -113.99845433636364
+lat: 46.86758690909091
 eave_height_m: 8.69
 total_height_m: 17.78
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003175.py
 model_file: models/montana/missoula/models-by-gers/147b0363-d075-47c6-a447-83269d2b36b2.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99845433636364
+  lat: 46.86758690909091
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000ae5d7fb7e57f5cc076ff58880e6f4740a26aaadde57f5cc034b4a61e0e6f47403c293861e77f5cc02ef136250f6f474016e2ec31ec7f5cc03e50b868126f4740690bbe1fed7f5cc09917bbd80f6f47408f52094fe87f5cc088b839950c6f4740f5937bcbe67f5cc08f7ba98e0b6f4740b35c363ae77f5cc0ef13515d0a6f4740ec70cf4ee17f5cc050148d5a066f4740e77118ccdf7f5cc0d7ff94850a6f4740ae5d7fb7e57f5cc076ff58880e6f4740
+  bbox:
+  - -113.9988479
+  - 46.8673814
+  - -113.9980345
+  - 46.8677493
+  index_anchor_offset_m: 9.29
 ---
 
 # 82003175 — Milwaukee Depot

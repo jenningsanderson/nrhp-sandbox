@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/11000588.py
 model_file: models/montana/stillwater/models-by-gers/0f4993de-73cd-42a5-b4b0-e08c95706075.gltf
 index: models/montana/stillwater/index.yaml
+anchor:
+  lon: -109.25267983636364
+  lat: 45.6372867
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000768a558330505bc07ddf09078cd1464051b6926728505bc0314e322889d1464046cc913a26505bc090cf752b95d146401a868f8829505bc01efaee5696d1464008eaef002a505bc01486b7bd93d14640258799c72b505bc0b435c75e94d1464043e55fcb2b505bc096c0f74894d146405adcda1d2d505bc0bac4ecc094d1464031d3f6af2c505bc07d16951e97d14640e2186e652e505bc00c89c5b997d14640768a558330505bc07ddf09078cd14640
+  bbox:
+  - -109.252961
+  - 45.6369982
+  - -109.2523333
+  - 45.6374428
+  index_anchor_offset_m: 9.4
 ---
 
 # 11000588 — Atlas Block

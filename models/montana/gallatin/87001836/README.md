@@ -12,8 +12,8 @@ gers_id: b9bcce27-7af6-4160-9eae-e8d9504a6e68
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0398658
-lat: 45.6785967
+lon: -111.03983955999999
+lat: 45.67858582
 eave_height_m: 4.8
 total_height_m: 4.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001836.py
 model_file: models/montana/gallatin/models-by-gers/b9bcce27-7af6-4160-9eae-e8d9504a6e68.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03983955999999
+  lat: 45.67858582
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000050000000c4169038bc25bc0c63ab077dad64640c563f5fd8ac25bc083f7faffddd64640405c284f8fc25bc03b31900cded64640bdd930548fc25bc07e744584dad646400c4169038bc25bc0c63ab077dad64640
+  bbox:
+  - -111.0399981
+  - 45.6785421
+  - -111.0397334
+  - 45.6786514
+  index_anchor_offset_m: 2.37
 ---
 
 # 87001836 — Bozeman Sheet Metal Works

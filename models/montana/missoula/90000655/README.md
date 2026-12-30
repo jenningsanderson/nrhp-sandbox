@@ -12,8 +12,8 @@ gers_id: d7e1f345-4f5e-4be4-a1d0-80e57da1c56f
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9952451
-lat: 46.8751156
+lon: -113.99519516666666
+lat: 46.8751355
 eave_height_m: 4.97
 total_height_m: 10.3
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000655.py
 model_file: models/montana/missoula/models-by-gers/d7e1f345-4f5e-4be4-a1d0-80e57da1c56f.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99519516666666
+  lat: 46.8751355
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000900000035b56cadaf7f5cc01ab3db1d08704740f8a75489b27f5cc019dbb5ce09704740f684db90b57f5cc047228f3b007047406f206e98b27f5cc0a702ee79fe6f4740edd1c034b17f5cc04c91d7de027047404daf8339b07f5cc0641b5d4a02704740d6500f76af7f5cc04be7c3b3047047403be5d18db07f5cc0d45405590570474035b56cadaf7f5cc01ab3db1d08704740
+  bbox:
+  - -113.9954569
+  - 46.8749535
+  - -113.9950843
+  - 46.8752993
+  index_anchor_offset_m: 4.39
 ---
 
 # 90000655 — Marsh and Powell Funeral Home

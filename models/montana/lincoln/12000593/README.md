@@ -12,8 +12,8 @@ gers_id: b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba
 status: finished
 publishable: true
 held_reason: null
-lon: -115.5526068
-lat: 48.3932985
+lon: -115.55271727142858
+lat: 48.3932761
 eave_height_m: 8.41
 total_height_m: 13.2
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/12000593.py
 model_file: models/montana/lincoln/models-by-gers/b4ad8b1a-1ab3-4cd3-baf8-e9956e58ecba.gltf
 index: models/montana/lincoln/index.yaml
+anchor:
+  lon: -115.55271727142858
+  lat: 48.3932761
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000000a5f043260e35cc08e23d6e25332484006aba0585de35cc01250e10852324840311c19f55ae35cc0bb95ca805832484098e2056c62e35cc0ee68d25c5d3248408b76cbc463e35cc0d87a2bb759324840296442275fe35cc0b63aefb5563248400a5f043260e35cc08e23d6e253324840
+  bbox:
+  - -115.5529644
+  - 48.3931285
+  - -115.5524266
+  - 48.3934742
+  index_anchor_offset_m: 8.53
 ---
 
 # 12000593 — Coram Hotel, The

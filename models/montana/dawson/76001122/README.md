@@ -12,8 +12,8 @@ gers_id: f2ba103b-230f-4305-93ce-81052adb1973
 status: finished
 publishable: true
 held_reason: null
-lon: -104.716955
-lat: 47.10598
+lon: -104.7169778
+lat: 47.1059664
 eave_height_m: 3.75
 total_height_m: 12.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/76001122.py
 model_file: models/montana/dawson/models-by-gers/f2ba103b-230f-4305-93ce-81052adb1973.gltf
 index: models/montana/dawson/index.yaml
+anchor:
+  lon: -104.7169778
+  lat: 47.1059664
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000006dfe5f75e42d5ac0812040868e8d4740bd1de1b4e02d5ac0529ca38e8e8d4740a5db12b9e02d5ac032e719fb928d474056bc9179e42d5ac0616bb6f2928d47406dfe5f75e42d5ac0812040868e8d4740
+  bbox:
+  - -104.71707
+  - 47.105912
+  - -104.71684
+  - 47.106048
+  index_anchor_offset_m: 2.29
 ---
 
 # 76001122 — Krug, Charles, House

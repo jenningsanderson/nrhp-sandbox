@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002399.py
 model_file: models/montana/blaine/models-by-gers/19923fd9-e1f1-41fd-8632-b2a1020bd13d.gltf
 index: models/montana/blaine/index.yaml
+anchor:
+  lon: -109.2311669
+  lat: 48.5931671
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000003e88ae55cc4e5bc0a52c431ceb4b484038c8da95cc4e5bc09c1a683ee74b4840c4c3c59bc64e5bc0ae71ec8fe64b4840d61a4aedc54e5bc008f47810f14b4840098cf50dcc4e5bc0de5a26c3f14b4840b5bbac2ecc4e5bc09d15acccef4b484056dee929cd4e5bc0f64608eaef4b4840796fb147cd4e5bc086ab0320ee4b4840a3080495cc4e5bc0fdf50a0bee4b4840911040c5cc4e5bc05e66d828eb4b48403e88ae55cc4e5bc0a52c431ceb4b4840
+  bbox:
+  - -109.2312793
+  - 48.5929737
+  - -109.2308305
+  - 48.5933155
+  index_anchor_offset_m: 9.01
 ---
 
 # 80002399 — Lohman Block

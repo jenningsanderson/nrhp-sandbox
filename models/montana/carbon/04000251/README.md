@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/04000251.py
 model_file: models/montana/carbon/models-by-gers/1ce39548-e4ef-43c5-a795-b64cc6741b0c.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -109.15831619999999
+  lat: 45.1611158
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000e97c7896204a5bc0f44f70b1a2944640232d95b7234a5bc0c5cbd3b9a2944640f4a8f8bf234a5bc01c5e10919a944640baf8db9e204a5bc04ce2ac889a944640e97c7896204a5bc0f44f70b1a2944640
+  bbox:
+  - -109.158432
+  - 45.160966
+  - -109.158239
+  - 45.161216
+  index_anchor_offset_m: 3.13
 ---
 
 # 04000251 — Bearcreek Bank

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001275.py
 model_file: models/montana/big_horn/models-by-gers/fdb5700f-8646-40e1-817b-fe4f3d5601fb.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.3654992
+  lat: 45.31537162
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c71b4fba63d75ac00b62a06b5fa8464084f5dac765d75ac0d091a68b5ea84640b4d8374165d75ac0d788601c5ca84640c15e173463d75ac0a71831fd5ca84640c71b4fba63d75ac00b62a06b5fa84640
+  bbox:
+  - -107.3655872
+  - 45.315311
+  - -107.3654299
+  - 45.315412
+  index_anchor_offset_m: 1.33
 ---
 
 # 87001275 — Lodge Grass Merchandise Company Store

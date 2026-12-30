@@ -12,8 +12,8 @@ gers_id: f6415dd6-1f89-416c-9edb-29fc7194a144
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9482543
-lat: 46.1304187
+lon: -112.94825684
+lat: 46.130436939999996
 eave_height_m: 5.0
 total_height_m: 7.72
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00001514.py
 model_file: models/montana/deer_lodge/models-by-gers/f6415dd6-1f89-416c-9edb-29fc7194a144.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.94825684
+  lat: 46.130436939999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000011381268b03c5cc0f126648cb4104740f937c368b13c5cc0dce2d011af1047403b2d89fdaf3c5cc07d224f92ae104740532dd8fcae3c5cc09266e20cb410474011381268b03c5cc0f126648cb4104740
+  bbox:
+  - -112.9483282
+  - 46.1303275
+  - -112.9481804
+  - 46.1305099
+  index_anchor_offset_m: 2.03
 ---
 
 # 00001514 — New Brunswick House, The

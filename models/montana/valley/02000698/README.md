@@ -12,8 +12,8 @@ gers_id: f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6366004
-lat: 48.1946894
+lon: -106.6366242125
+lat: 48.194716625
 eave_height_m: 7.17
 total_height_m: 10.4
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/02000698.py
 model_file: models/montana/valley/models-by-gers/f2f549fd-87c1-4ba8-aed0-fd1c64e59ec1.gltf
 index: models/montana/valley/index.yaml
+anchor:
+  lon: -106.6366242125
+  lat: 48.194716625
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000080000001b6a6f4bbfa85ac0725c7cc0f21848407fb3deb9c1a85ac03457bc47ec184840aa245756bfa85ac011e335afea184840f78d5484c0a85ac018f4948be718484052f932acbda85ac0e4e60aa5e5184840b29476b4bba85ac0f3c98ae1ea184840a146c60fbaa85ac01adb6b41ef1848401b6a6f4bbfa85ac0725c7cc0f2184840
+  bbox:
+  - -106.6368241
+  - 48.1945082
+  - -106.6363563
+  - 48.1949082
+  index_anchor_offset_m: 3.49
 ---
 
 # 02000698 — First National Bank of Glasgow

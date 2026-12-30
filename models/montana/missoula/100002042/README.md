@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100002042.py
 model_file: models/montana/missoula/models-by-gers/6c9716f0-b2d5-4e4a-a0b6-65cbf7cc3b69.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.81317208
+  lat: 47.003517599999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000b9b8d7930a745cc03c2c79e173804740dc8b1eae0b745cc0952fc3da738047402a6e81a90b745cc0fb70355772804740079b3a8f0a745cc0a26deb5d72804740b9b8d7930a745cc03c2c79e173804740
+  bbox:
+  - -113.8132129
+  - 47.0034894
+  - -113.8131445
+  - 47.0035364
+  index_anchor_offset_m: 0.72
 ---
 
 # 100002042 — Mineral Peak Lookout

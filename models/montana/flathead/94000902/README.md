@@ -12,8 +12,8 @@ gers_id: e8e76151-85a8-4e1c-8262-05d035c2d91a
 status: finished
 publishable: true
 held_reason: null
-lon: -114.317717
-lat: 48.1871895
+lon: -114.31773720000001
+lat: 48.1871932
 eave_height_m: 4.18
 total_height_m: 7.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000902.py
 model_file: models/montana/flathead/models-by-gers/e8e76151-85a8-4e1c-8262-05d035c2d91a.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31773720000001
+  lat: 48.1871932
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000021054f2157945cc058c6866ef617484015713ac956945cc042d2a755f4174840ed2b0fd253945cc03be12538f5174840f9bf232a54945cc052d50451f717484021054f2157945cc058c6866ef6174840
+  bbox:
+  - -114.317818
+  - 48.187144
+  - -114.317616
+  - 48.187235
+  index_anchor_offset_m: 1.55
 ---
 
 # 94000902 — McMannamy House and Rental Properties

@@ -12,8 +12,8 @@ gers_id: c5d43719-d47c-4e6c-9a90-d873b12a6955
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3071855
-lat: 48.228161
+lon: -114.30720020000001
+lat: 48.228151000000004
 eave_height_m: 5.0
 total_height_m: 13.5
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/06000937.py
 model_file: models/montana/flathead/models-by-gers/c5d43719-d47c-4e6c-9a90-d873b12a6955.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30720020000001
+  lat: 48.228151000000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000b519a721aa935cc0ce6dc2bd321d4840630d17b9a7935cc0ce6dc2bd321d4840630d17b9a7935cc032cb9e04361d4840b519a721aa935cc032cb9e04361d4840b519a721aa935cc0ce6dc2bd321d4840
+  bbox:
+  - -114.307259
+  - 48.228111
+  - -114.307112
+  - 48.228211
+  index_anchor_offset_m: 1.55
 ---
 
 # 06000937 — Bruyer Granary

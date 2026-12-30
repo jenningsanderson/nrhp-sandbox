@@ -12,8 +12,8 @@ gers_id: ed681c7e-5c21-4cc6-8e48-80c00ed812ca
 status: finished
 publishable: true
 held_reason: null
-lon: -111.3266333
-lat: 47.50657
+lon: -111.32660200000001
+lat: 47.506588199999996
 eave_height_m: 7.24
 total_height_m: 10.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100012075.py
 model_file: models/montana/cascade/models-by-gers/ed681c7e-5c21-4cc6-8e48-80c00ed812ca.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.32660200000001
+  lat: 47.506588199999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000032fa1bfee4d45bc04f948444dac04740112bed1eead45bc01f10e84cdac04740112bed1eead45bc02e8eca4dd4c047401ab84d02e5d45bc05e126745d4c0474032fa1bfee4d45bc04f948444dac04740
+  bbox:
+  - -111.3267896
+  - 47.506478
+  - -111.3264766
+  - 47.506662
+  index_anchor_offset_m: 3.1
 ---
 
 # 100012075 — Franklin School

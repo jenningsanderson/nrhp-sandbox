@@ -12,8 +12,8 @@ gers_id: 654d4c20-353d-4846-b774-3192c7cb02d5
 status: finished
 publishable: true
 held_reason: null
-lon: -105.846218
-lat: 46.4073065
+lon: -105.84624025999999
+lat: 46.40731344
 eave_height_m: 8.11
 total_height_m: 9.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001118.py
 model_file: models/montana/custer/models-by-gers/654d4c20-353d-4846-b774-3192c7cb02d5.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.84624025999999
+  lat: 46.40731344
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000097e9f2412a765ac0b2e77cc2233447402d0b26fe28765ac0070cedf71f344740e01a8e9d26765ac00d0ba47a213447408099efe027765ac023275d442534474097e9f2412a765ac0b2e77cc223344740
+  bbox:
+  - -105.8463292
+  - 46.4072256
+  - -105.8461069
+  - 46.4073873
+  index_anchor_offset_m: 1.87
 ---
 
 # 88001118 — Mountain States Telephone and Telegraph Company

@@ -12,8 +12,8 @@ gers_id: 20e658ce-fd8c-47de-8507-cbbb09c9b388
 status: finished
 publishable: true
 held_reason: null
-lon: -112.1218617
-lat: 46.236222
+lon: -112.12182910000001
+lat: 46.23623228
 eave_height_m: 9.97
 total_height_m: 18.95
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002422.py
 model_file: models/montana/jefferson/models-by-gers/20e658ce-fd8c-47de-8507-cbbb09c9b388.gltf
 index: models/montana/jefferson/index.yaml
+anchor:
+  lon: -112.12182910000001
+  lat: 46.23623228
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000997dc3e9c9075cc0d43373373e1e4740fc1c1f2dce075cc0e5982cee3f1e4740ae934440cf075cc017a53ad33a1e474080947dfcca075cc07280aa1b391e4740997dc3e9c9075cc0d43373373e1e4740
+  bbox:
+  - -112.1220246
+  - 46.2361178
+  - -112.1216988
+  - 46.236326
+  index_anchor_offset_m: 2.76
 ---
 
 # 80002422 — Jefferson County Courthouse

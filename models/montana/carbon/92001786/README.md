@@ -12,8 +12,8 @@ gers_id: 1b8aa29e-bd42-4c5e-8342-71101ebfc881
 status: finished
 publishable: true
 held_reason: null
-lon: -108.9112797
-lat: 45.3930648
+lon: -108.91125341428572
+lat: 45.39312061428571
 eave_height_m: 3.32
 total_height_m: 6.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001786.py
 model_file: models/montana/carbon/models-by-gers/1b8aa29e-bd42-4c5e-8342-71101ebfc881.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.91125341428572
+  lat: 45.39312061428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000012818f66513a5bc046b98f3754b24640b2135e82533a5bc040b4a04154b24640298c7791533a5bc073501d064eb2464024905c48513a5bc0e49535fb4db24640bf54223f513a5bc06b2519de51b2464024be6e6c513a5bc000e5efde51b2464012818f66513a5bc046b98f3754b24640
+  bbox:
+  - -108.9113506
+  - 45.3930048
+  - -108.9112089
+  - 45.3931963
+  index_anchor_offset_m: 6.5
 ---
 
 # 92001786 — Rahrer, Francis, House

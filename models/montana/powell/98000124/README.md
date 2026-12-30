@@ -12,8 +12,8 @@ gers_id: 9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7356876
-lat: 46.3982398
+lon: -112.73560864285714
+lat: 46.398183485714284
 eave_height_m: 6.5
 total_height_m: 12.55
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98000124.py
 model_file: models/montana/powell/models-by-gers/9bcf7af0-97d2-4ed4-8b2c-c232bfb545bc.gltf
 index: models/montana/powell/index.yaml
+anchor:
+  lon: -112.73560864285714
+  lat: 46.398183485714284
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000700000080fdc68d112f5cc05928e329f532474086ebac71112f5cc008872870fc32474005acb074192f5cc06d1e87c1fc3247407c3bd395192f5cc0bd2fd39bf63247400e6d5bef122f5cc0a691e057f6324740564acff4122f5cc0ca9b0d43f532474080fdc68d112f5cc05928e329f5324740
+  bbox:
+  - -112.7359366
+  - 46.3981068
+  - -112.7354397
+  - 46.3983385
+  index_anchor_offset_m: 8.69
 ---
 
 # 98000124 — Rialto Theater

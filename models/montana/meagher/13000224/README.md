@@ -12,8 +12,8 @@ gers_id: 8b092cf6-3599-4402-885c-be4e18005821
 status: finished
 publishable: true
 held_reason: null
-lon: -110.3150571
-lat: 46.4586526
+lon: -110.31503273999999
+lat: 46.45865818
 eave_height_m: 5.0
 total_height_m: 4.9
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/13000224.py
 model_file: models/montana/meagher/models-by-gers/8b092cf6-3599-4402-885c-be4e18005821.gltf
 index: models/montana/meagher/index.yaml
+anchor:
+  lon: -110.31503273999999
+  lat: 46.45865818
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000092d6cee627945bc0e4e83b09b63a474001f6d1a92b945bc097d52ab0b63a4740553948e32b945bc062105839b43a4740b079b02028945bc0b0236992b33a474092d6cee627945bc0e4e83b09b63a4740
+  bbox:
+  - -110.3151787
+  - 46.4586051
+  - -110.3149354
+  - 46.4587002
+  index_anchor_offset_m: 1.97
 ---
 
 # 13000224 — Stockmen's Bank of Martinsdale

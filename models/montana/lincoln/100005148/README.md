@@ -12,8 +12,8 @@ gers_id: a6834987-98e1-4b86-a312-c828b4a483ce
 status: finished
 publishable: true
 held_reason: null
-lon: -115.5432601
-lat: 48.3721598
+lon: -115.5432584153846
+lat: 48.37217374615385
 eave_height_m: 5.43
 total_height_m: 13.2
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005148.py
 model_file: models/montana/lincoln/models-by-gers/a6834987-98e1-4b86-a312-c828b4a483ce.gltf
 index: models/montana/lincoln/index.yaml
+anchor:
+  lon: -115.5432584153846
+  lat: 48.37217374615385
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d0000004e548039c4e25cc07a1b9b1da92f4840b29defa7c6e25cc00f513bb2a82f4840bd42d59ec8e25cc0f2576da3a62f4840b11e5267c9e25cc0a0c1a6cea32f484016e75e16c9e25cc03d64ca87a02f48402f2f6585c7e25cc074b10eec9d2f4840428c214ac5e25cc0b0cff7ae9c2f48409caf4802c3e25cc0df0bdd369d2f48406286c613c1e25cc0379325299f2f48407a9d1e25c0e25cc02a21b30ea22f48402c17e071c0e25cc058c7f143a52f484061b13cfec1e25cc0a4fca4daa72f48404e548039c4e25cc07a1b9b1da92f4840
+  bbox:
+  - -115.5435427
+  - 48.3719691
+  - -115.5429776
+  - 48.3723485
+  index_anchor_offset_m: 1.55
 ---
 
 # 100005148 — Heritage Museum, The

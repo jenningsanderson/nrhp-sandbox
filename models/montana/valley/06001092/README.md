@@ -12,8 +12,8 @@ gers_id: 13753afb-59fe-40a0-aa4f-79f8a882bdc7
 status: finished
 publishable: true
 held_reason: null
-lon: -106.6373001
-lat: 48.1938445
+lon: -106.63731775384615
+lat: 48.19384949999999
 eave_height_m: 10.11
 total_height_m: 11.15
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/06001092.py
 model_file: models/montana/valley/models-by-gers/13753afb-59fe-40a0-aa4f-79f8a882bdc7.gltf
 index: models/montana/valley/index.yaml
+anchor:
+  lon: -106.63731775384615
+  lat: 48.19384949999999
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d000000fff27ffdc6a85ac0baff7ee7cd184840dd39de2ec5a85ac04dadad8ed21848405afc016ac5a85ac0d5a425a0d31848401c5cdf2ccaa85ac0f74086e9d61848400f7adbf1cba85ac0d606825bd218484069f68ab8caa85ac0d6f21483d1184840aafc21eccaa85ac065f5b3fdd018484038279b17cca85ac000cee6ccd11848406732d241cda85ac0070d58cdce184840a450bb04cca85ac049ba66f2cd184840af9c18edcca85ac0c2244b9ccb184840e118b8f2c8a85ac0f8437ddcc8184840fff27ffdc6a85ac0baff7ee7cd184840
+  bbox:
+  - -106.6375279
+  - 48.1936298
+  - -106.6370351
+  - 48.1940586
+  index_anchor_offset_m: 1.42
 ---
 
 # 06001092 — Rundle Building

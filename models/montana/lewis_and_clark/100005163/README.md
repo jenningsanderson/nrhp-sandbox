@@ -9,8 +9,8 @@ gers_id: b40365db-31a6-4744-ae17-12da8232b6df
 status: finished
 publishable: true
 held_reason: null
-lon: -112.3923573
-lat: 47.4926075
+lon: -112.39237453999999
+lat: 47.49263952
 eave_height_m: 5.32
 total_height_m: 5.32
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.39237453999999
+  lat: 47.49263952
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000fd21ecca1d195cc0a3433b0213bf47409667148120195cc0a613645f0dbf474069caa9f81a195cc00800338408bf47409ae4ec4218195cc005300a270ebf4740fd21ecca1d195cc0a3433b0213bf4740
+  bbox:
+  - -112.3926089
+  - 47.4924474
+  - -112.3921058
+  - 47.4927676
+  index_anchor_offset_m: 3.77
 ---
 
 # 100005163 Quinn's Garage — sculpting candidate (rebuild from scratch)
@@ -66,11 +79,11 @@ into plate-glass rhythm.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

@@ -12,8 +12,8 @@ gers_id: 09bd7002-e4db-4064-8928-7606eca3b33e
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0440242
-lat: 45.6801175
+lon: -111.04403906
+lat: 45.680103540000005
 eave_height_m: 7.9
 total_height_m: 8.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002310.py
 model_file: models/montana/gallatin/models-by-gers/09bd7002-e4db-4064-8928-7606eca3b33e.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04403906
+  lat: 45.680103540000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000005000000f4925a83d2c25bc02a9c93cd0bd7464019e8da17d0c25bc0185fb4c70bd7464007abfb11d0c25bc0c853a06010d74640e2557b7dd2c25bc0da907f6610d74640f4925a83d2c25bc02a9c93cd0bd74640
+  bbox:
+  - -111.0440987
+  - 45.680047
+  - -111.0439496
+  - 45.680188
+  index_anchor_offset_m: 1.93
 ---
 
 # 87002310 — Harris House

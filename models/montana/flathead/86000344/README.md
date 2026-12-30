@@ -12,8 +12,8 @@ gers_id: db2bab72-d4af-4cac-ba74-aca4782c3d2d
 status: finished
 publishable: true
 held_reason: null
-lon: -113.7385023
-lat: 48.6093149
+lon: -113.73850262
+lat: 48.609321220000005
 eave_height_m: 3.0
 total_height_m: 4.05
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000344.py
 model_file: models/montana/flathead/models-by-gers/db2bab72-d4af-4cac-ba74-aca4782c3d2d.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.73850262
+  lat: 48.609321220000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000905db3a6436f5cc078369a12ff4d48406ce05861446f5cc02b57d350fe4d48404f852e97436f5cc01f813ffcfc4d4840730289dc426f5cc06c6006befd4d4840905db3a6436f5cc078369a12ff4d4840
+  bbox:
+  - -113.7385486
+  - 48.609283
+  - -113.7384559
+  - 48.6093467
+  index_anchor_offset_m: 0.7
 ---
 
 # 86000344 — Gunsight Pass Shelter

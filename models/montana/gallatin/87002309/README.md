@@ -12,8 +12,8 @@ gers_id: 54e62ea1-d303-422b-a54c-755b79a343b1
 status: finished
 publishable: true
 held_reason: null
-lon: -111.042718
-lat: 45.6787206
+lon: -111.04278232258063
+lat: 45.67874367419355
 eave_height_m: 14.2
 total_height_m: 14.2
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002309.py
 model_file: models/montana/gallatin/models-by-gers/54e62ea1-d303-422b-a54c-755b79a343b1.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.04278232258063
+  lat: 45.67874367419355
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 0103000000010000001f000000c85d8429cac25bc080dcd9b2d7d646403f575bb1bfc25bc020d4a0c3d7d6464027158db5bfc25bc037dcecb4dad6464028637c98bdc25bc08ada47b8dad6464040a54a94bdc25bc0bb229d26d8d64640befa78e8bbc25bc07a612129d8d64640befa78e8bbc25bc025b9b2fad9d6464018946934b9c25bc00d77e4fed9d6464000529b38b9c25bc04e603aaddbd64640e36c3a02b8c25bc078dfe7aedbd64640cc2a6c06b8c25bc016078662e1d64640f168e388b5c25bc06905e165e1d64640d926158db5c25bc032d2414de3d6464058ca32c4b1c25bc0440f2153e3d64640408864c8b1c25bc065e7c825e9d64640ea5dbc1fb7c25bc0292b3c1ee9d64640b4024356b7c25bc08214e1cbe9d64640a85489b2b7c25bc0c48da559ead646407e8d2441b8c25bc0355df4baead6464082ae7d01bdc25bc00bde46b9ead64640876bb587bdc25bc02fcece58ead646401cb5c2f4bdc25bc0bed06dd3e9d646408751103cbec25bc09b9e6637e9d646403e096ccec1c25bc089618731e9d64640554b3acac1c25bc086feae74e3d64640c80c54c6bfc25bc0d9fc0978e3d64640f790f0bdbfc25bc06c031ce7dbd6464078edd286c3c25bc05ac63ce1dbd6464078edd286c3c25bc00518963fdfd6464099d9e731cac25bc0765dae34dfd64640c85d8429cac25bc080dcd9b2d7d64640
+  bbox:
+  - -111.043591
+  - 45.6784576
+  - -111.0421
+  - 45.6790384
+  index_anchor_offset_m: 5.62
 ---
 
 # 87002309 — Gallatin County High School

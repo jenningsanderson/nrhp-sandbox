@@ -12,8 +12,8 @@ gers_id: eaf4cd8d-9ab4-46a4-b7ee-07f97234b4aa
 status: finished
 publishable: true
 held_reason: null
-lon: -113.997918
-lat: 46.8713755
+lon: -113.99792996000001
+lat: 46.8713569
 eave_height_m: 9.0
 total_height_m: 9.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000653.py
 model_file: models/montana/missoula/models-by-gers/eaf4cd8d-9ab4-46a4-b7ee-07f97234b4aa.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99792996000001
+  lat: 46.8713569
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000be99e2bbde7f5cc080af3264866f4740c50666e0db7f5cc02486d3388a6f4740d6e1e82add7f5cc00034efdd8b6f4740764309e9df7f5cc0fc82273e886f4740be99e2bbde7f5cc080af3264866f4740
+  bbox:
+  - -113.9980414
+  - 46.8712888
+  - -113.9977952
+  - 46.8714559
+  index_anchor_offset_m: 2.25
 ---
 
 # 90000653 — Gleim Building

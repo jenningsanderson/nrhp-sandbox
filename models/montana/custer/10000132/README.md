@@ -12,8 +12,8 @@ gers_id: 92530787-4804-40d3-bfa2-a495ebb65e4f
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8487332
-lat: 46.4030912
+lon: -105.84870498000001
+lat: 46.40313022
 eave_height_m: 3.72
 total_height_m: 9.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/10000132.py
 model_file: models/montana/custer/models-by-gers/92530787-4804-40d3-bfa2-a495ebb65e4f.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.84870498000001
+  lat: 46.40313022
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000006ce9d1544f765ac061b6aee29e3347401b79c5f855765ac06d9d6e8f9433474022fab5f553765ac0cd97721992334740a90a57514d765ac0c2b0b26c9c3347406ce9d1544f765ac061b6aee29e334740
+  bbox:
+  - -105.8489973
+  - 46.4028961
+  - -105.8484691
+  - 46.4032863
+  index_anchor_offset_m: 4.83
 ---
 
 # 10000132 — Northern Pacific Railway Depot

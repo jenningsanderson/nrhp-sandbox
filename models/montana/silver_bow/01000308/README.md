@@ -12,8 +12,8 @@ gers_id: 3b83f317-b691-433e-996b-201cbf5e5225
 status: finished
 publishable: true
 held_reason: null
-lon: -112.5383743
-lat: 45.9898397
+lon: -112.53841577777777
+lat: 45.98984965555556
 eave_height_m: 5.0
 total_height_m: 10.34
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/01000308.py
 model_file: models/montana/silver_bow/models-by-gers/3b83f317-b691-433e-996b-201cbf5e5225.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.53841577777777
+  lat: 45.98984965555556
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000008892dad575225cc093f650ecb2fe46402f19c74876225cc004842051b2fe46407da2a13575225cc0c3c8dcc6b0fe46408368ad6873225cc027124c35b3fe4640003f3e7c74225cc0d30db9beb4fe4640358012fa74225cc062e24515b4fe4640edcd14df75225cc020bf6d5cb5fe464040e0dcba76225cc0e5924f34b4fe46408892dad575225cc093f650ecb2fe4640
+  bbox:
+  - -112.5384967
+  - 45.9897698
+  - -112.538294
+  - 45.9899097
+  index_anchor_offset_m: 3.39
 ---
 
 # 01000308 — Matt's Place Drive-In

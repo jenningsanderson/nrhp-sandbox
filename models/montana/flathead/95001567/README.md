@@ -12,8 +12,8 @@ gers_id: cea477cf-0b47-4e84-a176-5d16dc55b6a1
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9809284
-lat: 48.5514486
+lon: -113.98093275714287
+lat: 48.551457885714285
 eave_height_m: 5.14
 total_height_m: 7.2
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001567.py
 model_file: models/montana/flathead/models-by-gers/cea477cf-0b47-4e84-a176-5d16dc55b6a1.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.98093275714287
+  lat: 48.551457885714285
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000c93846b2c77e5cc08f9b2b94964648401ca4969cc97e5cc095b48762974648401024ef1cca7e5cc03dff2c4c95464840481b47acc57e5cc043ae2f6d9346484095174ff3c47e5cc08f6d1970964648400bb5a679c77e5cc0eee5e37f97464840c93846b2c77e5cc08f9b2b9496464840
+  bbox:
+  - -113.981086
+  - 48.5513741
+  - -113.9807709
+  - 48.5514984
+  index_anchor_offset_m: 1.08
 ---
 
 # 95001567 — Fish Creek Bay Boathouse

@@ -12,8 +12,8 @@ gers_id: 7f7138f9-0b66-4de1-98eb-4b999138a400
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1614976
-lat: 46.2480628
+lon: -114.16149890909091
+lat: 46.248045690909095
 eave_height_m: 3.81
 total_height_m: 8.8
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001285.py
 model_file: models/montana/ravalli/models-by-gers/7f7138f9-0b66-4de1-98eb-4b999138a400.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.16149890909091
+  lat: 46.248045690909095
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000002136fd7e568a5cc0fc47f0d0c11f47400f52a687578a5cc01b39c1edbf1f47408097be7c578a5cc098d06e3ebf1f47409880046a568a5cc04b677110be1f4740ecc616dd558a5cc04b677110be1f47401cc17c68558a5cc0aa8317d8be1f4740ceb00749558a5cc0270120ddbe1f47405897aebb548a5cc0c20765d0bf1f4740c9f3cfc2548a5cc0fc61951cc11f4740c2d43b81558a5cc0b5af9701c21f47402136fd7e568a5cc0fc47f0d0c11f4740
+  bbox:
+  - -114.1615924
+  - 46.2479878
+  - -114.1614217
+  - 46.2481081
+  index_anchor_offset_m: 1.89
 ---
 
 # 88001285 — Wamsley, Other C., House

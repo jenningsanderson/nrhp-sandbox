@@ -12,8 +12,8 @@ gers_id: a5fb727e-bede-4bbc-b896-b012440f2222
 status: finished
 publishable: true
 held_reason: null
-lon: -110.564291
-lat: 45.6640764
+lon: -110.56425200000001
+lat: 45.66408268
 eave_height_m: 7.88
 total_height_m: 11.39
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001417.py
 model_file: models/montana/park/models-by-gers/a5fb727e-bede-4bbc-b896-b012440f2222.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.56425200000001
+  lat: 45.66408268
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000007cf31b261aa45bc03583537a01d54640c20f73ee1ba45bc087753e9704d546403143e38920a45bc00048b76fffd44640ea268cc11ea45bc0af55cc52fcd446407cf31b261aa45bc03583537a01d54640
+  bbox:
+  - -110.564486
+  - 45.6639503
+  - -110.564096
+  - 45.6642026
+  index_anchor_offset_m: 3.11
 ---
 
 # 79001417 — Northside School

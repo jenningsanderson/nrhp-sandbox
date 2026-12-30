@@ -12,8 +12,8 @@ gers_id: c03853a2-3122-4754-92be-0cb7ea97aa53
 status: finished
 publishable: true
 held_reason: null
-lon: -107.8767323
-lat: 48.3597424
+lon: -107.87675727999999
+lat: 48.359752959999994
 eave_height_m: 5.92
 total_height_m: 7.35
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002428.py
 model_file: models/montana/phillips/models-by-gers/c03853a2-3122-4754-92be-0cb7ea97aa53.gltf
 index: models/montana/phillips/index.yaml
+anchor:
+  lon: -107.87675727999999
+  lat: 48.359752959999994
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c750a96d1ef85ac0bddf68c70d2e48406d7b71981ef85ac0d128b8b30a2e48409f9bec551af85ac0249ddc4a0a2e4840f970242b1af85ac0a613645f0d2e4840c750a96d1ef85ac0bddf68c70d2e4840
+  bbox:
+  - -107.8768674
+  - 48.3596891
+  - -107.8765972
+  - 48.3597955
+  index_anchor_offset_m: 2.19
 ---
 
 # 80002428 — Phillips County Carnegie Library

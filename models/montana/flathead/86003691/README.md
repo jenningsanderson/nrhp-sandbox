@@ -13,8 +13,8 @@ gers_id: 8bf06a1a-ab6f-4276-aaa5-2ddd6e53c663
 status: finished
 publishable: true
 held_reason: null
-lon: -114.323487
-lat: 48.8074331
+lon: -114.32349866
+lat: 48.80744386
 eave_height_m: 5.0
 total_height_m: 4.81
 materials:
@@ -25,7 +25,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003691.py
 model_file: models/montana/flathead/models-by-gers/8bf06a1a-ab6f-4276-aaa5-2ddd6e53c663.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32349866
+  lat: 48.80744386
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/flathead-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000005000000929158f7b4945cc0d1f93aba5b674840d940bad8b4945cc062084a1b586748409e454a0eb3945cc0683b4b35586748405796e82cb3945cc06cec12d55b674840929158f7b4945cc0d1f93aba5b674840
+  bbox:
+  - -114.3235453
+  - 48.8073763
+  - -114.3234287
+  - 48.80749
+  index_anchor_offset_m: 1.46
 ---
 
 # 86003691 — McCarthy Homestead Cabin

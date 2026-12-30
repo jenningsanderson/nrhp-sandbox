@@ -12,8 +12,8 @@ gers_id: 91301958-9d1f-403b-b4bf-6b04e171213c
 status: finished
 publishable: true
 held_reason: null
-lon: -107.3434759
-lat: 48.4566434
+lon: -107.3434317818182
+lat: 48.45667160909091
 eave_height_m: 5.0
 total_height_m: 9.62
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97001452.py
 model_file: models/montana/phillips/models-by-gers/91301958-9d1f-403b-b4bf-6b04e171213c.gltf
 index: models/montana/phillips/index.yaml
+anchor:
+  lon: -107.3434317818182
+  lat: 48.45667160909091
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b00000074e72e2efad55ac058f1fc58773a4840b5d084dcfbd55ac06fff80bd783a484078369a12ffd55ac0fbe6feea713a4840374d4464fdd55ac0e4d87a86703a48400f924fd9fad55ac009a128756e3a4840e5fb98c5fad55ac01b0c1a9f6e3a484010148953f7d55ac0f91c0e01763a48405d7d8681f8d55ac07ce184f8763a484039735996f9d55ac02f08f6a9743a4840a3682fecfad55ac0b2fa7ec5753a484074e72e2efad55ac058f1fc58773a4840
+  bbox:
+  - -107.3436934
+  - 48.4564959
+  - -107.3432206
+  - 48.4568097
+  index_anchor_offset_m: 4.51
 ---
 
 # 97001452 — Saco Mercantile

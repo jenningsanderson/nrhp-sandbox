@@ -12,8 +12,8 @@ gers_id: 44d5ef19-ce69-4511-a2a7-1cce606e7575
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3200535
-lat: 48.1953745
+lon: -114.32003672
+lat: 48.19538374
 eave_height_m: 5.0
 total_height_m: 8.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000912.py
 model_file: models/montana/flathead/models-by-gers/44d5ef19-ce69-4511-a2a7-1cce606e7575.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.32003672
+  lat: 48.19538374
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000212eef607a945cc0527c21890319484055c2137a7d945cc02eeef5a402194840deedd5227d945cc0c4fbbb8800194840aa59b1097a945cc053ca106c01194840212eef607a945cc0527c218903194840
+  bbox:
+  - -114.3201585
+  - 48.1953288
+  - -114.3199486
+  - 48.1954204
+  index_anchor_offset_m: 1.61
 ---
 
 # 94000912 — Scandinavian Methodist Church

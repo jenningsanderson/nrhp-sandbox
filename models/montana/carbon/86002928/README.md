@@ -12,8 +12,8 @@ gers_id: f22787ea-dffa-40c2-851c-7b6ea057f381
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2495592
-lat: 45.1875778
+lon: -109.24955855714286
+lat: 45.187588271428574
 eave_height_m: 4.32
 total_height_m: 9.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002928.py
 model_file: models/montana/carbon/models-by-gers/f22787ea-dffa-40c2-851c-7b6ea057f381.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -109.24955855714286
+  lat: 45.187588271428574
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000fe04bc71f74f5bc0706df2a5019846400438bd8bf74f5bc0ec545458049846403f4a3668f94f5bc0ec26423404984640984d8061f94f5bc08100be80039846400990fc1cfa4f5bc09f477b7203984640dff94509fa4f5bc08e869d7301984640fe04bc71f74f5bc0706df2a501984640
+  bbox:
+  - -109.2496407
+  - 45.1875443
+  - -109.2494778
+  - 45.1876326
+  index_anchor_offset_m: 1.16
 ---
 
 # 86002928 — Calvary Episcopal Church

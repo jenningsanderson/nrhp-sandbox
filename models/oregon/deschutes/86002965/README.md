@@ -12,14 +12,15 @@ gers_id: 2e4f801e-6f56-4c8c-8427-fbb390c7b657
 status: finished
 publishable: true
 held_reason: null
-lon: -121.3127875
-lat: 44.0590263
+lon: -121.31276995
+lat: 44.05901648333333
 eave_height_m: 8.6
 total_height_m: 9.5
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002965.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002965.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002965
+  review: pipeline/manual-review/86002965-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002965.py
 model_file: models/oregon/deschutes/models-by-gers/2e4f801e-6f56-4c8c-8427-fbb390c7b657.gltf
 index: models/oregon/deschutes/index.yaml
+anchor:
+  lon: -121.31276995
+  lat: 44.05901648333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 0103000000010000000600000042203c7fff535ec0290989b48d074640b538be5106545ec0ba7c3551950746403c6c7dec09545ec0db519ca38e074640a368d43208545ec0940733b78c074640c953fb1903545ec0df9dc6078707464042203c7fff535ec0290989b48d074640
+  bbox:
+  - -121.3131057
+  - 44.0588083
+  - -121.3124693
+  - 44.0592443
+  index_anchor_offset_m: 1.77
 ---
 
 # 86002965 — O'Kane Building
@@ -250,22 +264,3 @@ Status **finished**. GERS `2e4f801e-6f56-4c8c-8427-fbb390c7b657`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**86002965 — O'Kane Building, Bend**
-
-Verdict: Publishable
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: 2st O Kane reinforced concrete 140x100ft, Oregon/Bond facades storefronts+offices, flat roof raised L section, parapet cornice; historic photo corner
-Model: eave 8.6 m, total 9.5 m, floors 2, roof flat, front azimuth 0, GERS 2e4f801e-6f56-4c8c-8427-fbb390c7b657, footprint area 1210 m2, queue height None, queue floors None, score 78.2. Bespoke features: awning_front(b,FRONT,4.2,0.94,1.7); band(b,4.6,5.0,'trim',0.15); crests(b,FRONT,EAVE,7)
-Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
-Files: pipeline/manual/86002965.py; models/oregon/by-gers/2e4f801e-6f56-4c8c-8427-fbb390c7b657/model.gltf + metadata.json; render1, render2, 86002965-REVIEW.md
-
-### Independent review (separate agent, did not sculpt)
-Verdict: publishable
-Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
-Largest discrepancy fix: flat-roof parapet cornice band + wider storefront awning per corner photo (140x100ft). Regenerated bespoke script (no procedural generator), render3 saved: render3.

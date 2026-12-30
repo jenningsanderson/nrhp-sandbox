@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000341.py
 model_file: models/montana/flathead/models-by-gers/58493e7a-24c8-44d9-a18d-0b713b9119ff.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.45703504000001
+  lat: 48.28647104
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000da0418963f5d5cc0cdb79965aa24484068bfffa03f5d5cc09656e828ac244840e5ac99c6405d5cc0de1c531cac24484056f2b1bb405d5cc0a93ddb59aa244840da0418963f5d5cc0cdb79965aa244840
+  bbox:
+  - -113.4570786
+  - 48.2864487
+  - -113.457006
+  - 48.2865039
+  index_anchor_offset_m: 0.79
 ---
 
 # 86000341 — Fielding Snowshoe Patrol Cabin

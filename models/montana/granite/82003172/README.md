@@ -12,8 +12,8 @@ gers_id: 5cba2702-7e89-428c-9fae-23d7e7248968
 status: finished
 publishable: true
 held_reason: null
-lon: -113.7167526
-lat: 46.42229
+lon: -113.71674418
+lat: 46.4223024
 eave_height_m: 7.63
 total_height_m: 6.63
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/82003172.py
 model_file: models/montana/granite/models-by-gers/5cba2702-7e89-428c-9fae-23d7e7248968.gltf
 index: models/montana/granite/index.yaml
+anchor:
+  lon: -113.71674418
+  lat: 46.4223024
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ca8cb795de6d5cc0ce7234a20f36474004125ecce06d5cc00a911d650e3647408d9ce0f6df6d5cc0243b808f0b36474053173ac0dd6d5cc07cdc6dcd0c364740ca8cb795de6d5cc0ce7234a20f364740
+  bbox:
+  - -113.7168456
+  - 46.4222278
+  - -113.7166596
+  - 46.4223521
+  index_anchor_offset_m: 1.52
 ---
 
 # 82003172 — Rock Creek Guard Station (24GN165)

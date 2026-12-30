@@ -12,8 +12,8 @@ gers_id: 630ae6af-d882-425b-a721-b68bba4a3d8a
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9928119
-lat: 46.8721202
+lon: -113.99291568000001
+lat: 46.87208927
 eave_height_m: 16.03
 total_height_m: 16.03
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000649.py
 model_file: models/montana/missoula/models-by-gers/630ae6af-d882-425b-a721-b68bba4a3d8a.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99291568000001
+  lat: 46.87208927
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000a0000001d44c6fe8d7f5cc0a243e048a06f4740c39904148f7f5cc03fb8f1dd9c6f47407e5b0b0e8a7f5cc0c3746be3996f4740a8813001897f5cc08c0d82339d6f47409d8026c2867f5cc06ac2514da46f4740e8ac05ac8b7f5cc0f20fb633a76f4740a06d35eb8c7f5cc047061445a36f474000ec376e8c7f5cc01e2b42fba26f474082b0ae658d7f5cc0d87047ee9f6f47401d44c6fe8d7f5cc0a243e048a06f4740
+  bbox:
+  - -113.9931078
+  - 46.8718838
+  - -113.9926
+  - 46.8722901
+  index_anchor_offset_m: 8.61
 ---
 
 # 90000649 — Masonic Lodge

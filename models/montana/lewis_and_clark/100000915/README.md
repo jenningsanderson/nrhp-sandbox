@@ -9,8 +9,8 @@ gers_id: 923f7d11-38ad-4454-9543-973d681a7a55
 status: finished
 publishable: true
 held_reason: null
-lon: -112.025473
-lat: 46.5879345
+lon: -112.02546099999999
+lat: 46.5879568
 eave_height_m: 5.25
 total_height_m: 9.3
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.02546099999999
+  lat: 46.5879568
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000002bf9d85da0015cc095456117454b474000fe2955a2015cc095456117454b474000fe2955a2015cc0166bb8c83d4b47402bf9d85da0015cc0166bb8c83d4b47402bf9d85da0015cc095456117454b4740
+  bbox:
+  - -112.025533
+  - 46.587823
+  - -112.025413
+  - 46.588046
+  index_anchor_offset_m: 2.63
 ---
 
 # 100000915 Dorsey Grocery and Residence — sculpting candidate (rebuild from scratch)
@@ -71,11 +84,11 @@ cross-gable topology simplified; colours inferred (text-only).
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

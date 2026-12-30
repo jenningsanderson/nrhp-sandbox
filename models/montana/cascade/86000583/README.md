@@ -12,8 +12,8 @@ gers_id: 159088eb-9158-4e70-846d-1877ac721a21
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2899843
-lat: 47.5099055
+lon: -111.28997477777779
+lat: 47.50994566666667
 eave_height_m: 5.38
 total_height_m: 11.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000583.py
 model_file: models/montana/cascade/models-by-gers/159088eb-9158-4e70-846d-1877ac721a21.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.28997477777779
+  lat: 47.50994566666667
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000404b57b08dd25bc0239eec6646c14740588d25ac8dd25bc07007ea9447c1474027a1f48590d25bc0e17a14ae47c147400f5f268a90d25bc00685419946c147408c6665fb90d25bc00685419946c147402d5e2c0c91d25bc0cceec9c342c14740f3c7b4368dd25bc05b7b9faa42c147403b8e1f2a8dd25bc0239eec6646c14740404b57b08dd25bc0239eec6646c14740
+  bbox:
+  - -111.290103
+  - 47.509847
+  - -111.289866
+  - 47.51
+  index_anchor_offset_m: 4.5
 ---
 
 # 86000583 — Randall, Harry E., House

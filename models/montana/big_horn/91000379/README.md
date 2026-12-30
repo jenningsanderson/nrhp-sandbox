@@ -12,8 +12,8 @@ gers_id: bb2b8eb7-f664-4d01-bf8b-329f3270d59c
 status: finished
 publishable: true
 held_reason: null
-lon: -107.6079523
-lat: 45.7357854
+lon: -107.6079076125
+lat: 45.73580465
 eave_height_m: 5.0
 total_height_m: 16.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000379.py
 model_file: models/montana/big_horn/models-by-gers/bb2b8eb7-f664-4d01-bf8b-329f3270d59c.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.6079076125
+  lat: 45.73580465
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000008000000c629841fe6e65ac0f39194f430de464082f79f46ebe65ac07c197be530de464070bac040ebe65ac007f5882c2dde4640356090f4e9e65ac05af3e32f2dde46405aa1a3b0e6e65ac03074362e2dde4640c629841fe6e65ac03074362e2dde4640c629841fe6e65ac077ecb13e2fde4640c629841fe6e65ac0f39194f430de4640
+  bbox:
+  - -107.6081101
+  - 45.7357536
+  - -107.6077956
+  - 45.735869
+  index_anchor_offset_m: 4.07
 ---
 
 # 91000379 — St. Joseph Catholic Church

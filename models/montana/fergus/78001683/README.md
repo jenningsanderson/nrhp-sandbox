@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/78001683.py
 model_file: models/montana/fergus/models-by-gers/530837f4-9909-475c-9491-9f3498ab1a6f.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43162144444445
+  lat: 47.06634944444445
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000dd41ec4ca15b5bc060afb0e07e884740842a357ba05b5bc043ca4faa7d884740b4aed172a05b5bc01346b3b27d884740ea3d95d39e5b5bc0d97bf1457b8847409dd497a59d5b5bc0793f6ebf7c884740ea3d95d39e5b5bc06c5d6a847e8847407fa1478c9e5b5bc08f334dd87e8847406d020ccb9f5b5bc0c440d7be80884740dd41ec4ca15b5bc060afb0e07e884740
+  bbox:
+  - -109.43172
+  - 47.066262
+  - -109.431497
+  - 47.066429
+  index_anchor_offset_m: 0.14
 ---
 
 # 78001683 — St. James Episcopal Church and Parish House

@@ -12,8 +12,8 @@ gers_id: 888c999b-83ff-49fe-adc8-9ba8689ddce7
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3137038
-lat: 48.1971936
+lon: -114.31367568333333
+lat: 48.197186450000004
 eave_height_m: 7.0
 total_height_m: 8.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000332.py
 model_file: models/montana/flathead/models-by-gers/888c999b-83ff-49fe-adc8-9ba8689ddce7.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31367568333333
+  lat: 48.197186450000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000006000000b05989d40f945cc0b12f7ebf3d194840e0675c3810945cc0d35b4de83f1948404717409d17945cc0bd0b4a873d1948404da9013917945cc09adf7a5e3b1948408a5759db14945cc0113eef213c194840b05989d40f945cc0b12f7ebf3d194840
+  bbox:
+  - -114.3139413
+  - 48.1971243
+  - -114.3134662
+  - 48.1972628
+  index_anchor_offset_m: 2.23
 ---
 
 # 91000332 — Heller Building

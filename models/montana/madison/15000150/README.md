@@ -12,8 +12,8 @@ gers_id: becc98d9-4833-446c-b2ee-eca12b0113e0
 status: finished
 publishable: true
 held_reason: null
-lon: -112.3137452
-lat: 45.570137
+lon: -112.3137758
+lat: 45.570113
 eave_height_m: 5.0
 total_height_m: 14.6
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/15000150.py
 model_file: models/montana/madison/models-by-gers/becc98d9-4833-446c-b2ee-eca12b0113e0.gltf
 index: models/montana/madison/index.yaml
+anchor:
+  lon: -112.3137758
+  lat: 45.570113
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000e811a3e716145cc0ff942a51f6c846408cbfed0912145cc0ed293927f6c8464062122ee411145cc054a86e2efec84640a72215c616145cc066136058fec84640e811a3e716145cc0ff942a51f6c84640
+  bbox:
+  - -112.313898
+  - 45.570012
+  - -112.313592
+  - 45.570262
+  index_anchor_offset_m: 3.57
 ---
 
 # 15000150 — Doncaster Round Barn

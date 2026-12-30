@@ -12,8 +12,8 @@ gers_id: f40cc9d4-2f8e-4bd1-8e2e-b9e65ca251b8
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3118089
-lat: 48.1986806
+lon: -114.31170234285715
+lat: 48.19870438571429
 eave_height_m: 4.65
 total_height_m: 5.98
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000898.py
 model_file: models/montana/flathead/models-by-gers/f40cc9d4-2f8e-4bd1-8e2e-b9e65ca251b8.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31170234285715
+  lat: 48.19870438571429
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/flathead-churn/phase1.json
+  footprint_wkb_hex: 01030000000100000007000000982a6222ef935cc030c676ad731948407bc44373f8935cc0a94a00a370194840e77dd23ff7935cc05f0d501a6a19484018c9c3e7f3935cc0f941a7316b1948409bd5f14ef4935cc081a9b0636d19484086f01e56ee935cc06ef0cf566f194840982a6222ef935cc030c676ad73194840
+  bbox:
+  - -114.3120392
+  - 48.1985505
+  - -114.3114219
+  - 48.1988427
+  index_anchor_offset_m: 8.33
 ---
 
 # 94000898 — Kalispell Monumental Company

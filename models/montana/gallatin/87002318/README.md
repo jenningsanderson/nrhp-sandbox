@@ -12,8 +12,8 @@ gers_id: fb360f14-c738-4668-870e-337d7c9dced5
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0347789
-lat: 45.6706308
+lon: -111.0347567142857
+lat: 45.6706155
 eave_height_m: 3.43
 total_height_m: 8.55
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002318.py
 model_file: models/montana/gallatin/models-by-gers/fb360f14-c738-4668-870e-337d7c9dced5.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.0347567142857
+  lat: 45.6706155
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/gallatin-churn/phase1.json
+  footprint_wkb_hex: 010300000001000000070000005495117239c25bc0023ff4eed9d5464029c8748d3bc25bc097321587d8d546407d87eccd39c25bc0e180f167d3d5464060d09dbb38c25bc09fa5d01ed4d54640665fc31d39c25bc00a568b3ed5d54640aee3ae1438c25bc0b63d8befd5d546405495117239c25bc0023ff4eed9d54640
+  bbox:
+  - -111.0348848
+  - 45.6705141
+  - -111.0346729
+  - 45.6707133
+  index_anchor_offset_m: 2.42
 ---
 
 # 87002318 — House at 818 South Eighth

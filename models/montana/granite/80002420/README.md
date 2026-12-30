@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002420.py
 model_file: models/montana/granite/models-by-gers/99cd4f11-ad61-42a2-b936-38fc0054de86.gltf
 index: models/montana/granite/index.yaml
+anchor:
+  lon: -113.29336202222223
+  lat: 46.33348198888889
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000900000077fea325c5525cc0c823b891b22a47404c87f315c9525cc0456d76ffb32a47403311db82ca525cc08aa82e85ac2a474065a4839ac6525cc0cc9df419ab2a47407d8a2d4ec6525cc0b455eeaaac2a47403c873254c5525cc054c37e4fac2a474060d67a75c4525cc05ebbb4e1b02a4740d15d1267c5525cc0d58ff238b12a474077fea325c5525cc0c823b891b22a4740
+  bbox:
+  - -113.2936103
+  - 46.3333466
+  - -113.2932409
+  - 46.3336181
+  index_anchor_offset_m: 5.46
 ---
 
 # 80002420 — Granite County Jail

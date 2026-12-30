@@ -12,8 +12,8 @@ gers_id: 1e227924-16aa-45a2-a995-fe285f5d93a3
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0931818
-lat: 46.5095687
+lon: -114.09315102000001
+lat: 46.50968624
 eave_height_m: 5.37
 total_height_m: 7.9
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000738.py
 model_file: models/montana/ravalli/models-by-gers/1e227924-16aa-45a2-a995-fe285f5d93a3.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09315102000001
+  lat: 46.50968624
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000a000000216239f8f8855cc09dcc8987414147403354c554fa855cc00289810937414740e2282fe8f3855cc0c7d22c75354147405a76d20cf3855cc0b207a40e3c41474089af1b5bf4855cc0ac5ed9603c414740c53d963ef4855cc06ab1ca3b3d414740a6f33c13f5855cc07517cd6f3d41474006723f96f4855cc0e536d03241414740512e8d5ff8855cc002c00c2142414740216239f8f8855cc09dcc898741414740
+  bbox:
+  - -114.093404
+  - 46.5094439
+  - -114.0929596
+  - 46.5098306
+  index_anchor_offset_m: 13.21
 ---
 
 # 91000738 — First State Bank, Dowling and Emhoff Buildings

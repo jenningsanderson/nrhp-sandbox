@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100000888.py
 model_file: models/montana/fergus/models-by-gers/e02f7ce3-c9cd-4476-8b64-fb3fec970b1e.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.42187988
+  lat: 47.068618099999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000003c07e0b0fe5a5bc0649e4b27c8884740715985cd005b5bc02d7f19e7ca884740b7eba529025b5bc0933655f7c88847404df96b0d005b5bc03596b036c68847403c07e0b0fe5a5bc0649e4b27c8884740
+  bbox:
+  - -109.422007
+  - 47.068549
+  - -109.4217951
+  - 47.0686921
+  index_anchor_offset_m: 1.63
 ---
 
 # 100000888 — Gamble--Robinson Company Warehouse

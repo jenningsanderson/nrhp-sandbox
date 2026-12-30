@@ -12,8 +12,8 @@ gers_id: 1a0f140e-b169-4608-ad10-863282057224
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0915459
-lat: 46.5104801
+lon: -114.09153614
+lat: 46.510472893333336
 eave_height_m: 5.48
 total_height_m: 8.35
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000730.py
 model_file: models/montana/ravalli/models-by-gers/1a0f140e-b169-4608-ad10-863282057224.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09153614
+  lat: 46.510472893333336
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000f000000184adc19dc855cc0ea758bc0584147407147ee9fdd855cc038cb1b1659414740d0c254e9dd855cc08688409a56414740ad1d20f3dc855cc051a3906456414740f4fa93f8dc855cc0577a6d365641474078279f1edb855cc03fae68ce5541474066eabf18db855cc0f81510ff554147406caa93d8da855cc0165dcdf05541474019da4af9da855cc0936a44d55441474079133246da855cc0403ed7ad54414740cc8756ddd9855cc0bb39a63858414740c6f2f807db855cc01499147a5841474001987cfdda855cc0b5ecffd2584147407e6e0d11dc855cc091ce650f59414740184adc19dc855cc0ea758bc058414740
+  bbox:
+  - -114.0916694
+  - 46.5103967
+  - -114.0914224
+  - 46.5105312
+  index_anchor_offset_m: 1.09
 ---
 
 # 91000730 — Caple, W. T., House

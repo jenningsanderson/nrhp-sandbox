@@ -12,8 +12,8 @@ gers_id: f5cabf53-a82d-4372-a2a8-9d1ebbdc057e
 status: finished
 publishable: true
 held_reason: null
-lon: -107.6078835
-lat: 45.7341365
+lon: -107.60786527272727
+lat: 45.73414290909091
 eave_height_m: 5.31
 total_height_m: 10.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000369.py
 model_file: models/montana/big_horn/models-by-gers/f5cabf53-a82d-4372-a2a8-9d1ebbdc057e.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.60786527272727
+  lat: 45.73414290909091
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b00000097917a4fe5e65ac0884a2366f6dd4640f699b33ee5e65ac00f7ee200fadd4640bf0af0dde6e65ac0b075a911fadd4640d74cbed9e6e65ac01af8510dfbdd4640897b2c7de8e65ac0eb73b515fbdd464071395e81e8e65ac06e861bf0f9dd4640ff91e9d0e9e65ac03f027ff8f9dd46408847e2e5e9e65ac05fb7088cf5dd464007d15ad1e6e65ac0ee43de72f5dd46401f1329cde6e65ac058c6866ef6dd464097917a4fe5e65ac0884a2366f6dd4640
+  bbox:
+  - -107.608026
+  - 45.734053
+  - -107.607742
+  - 45.734225
+  index_anchor_offset_m: 1.58
 ---
 
 # 91000369 — First Baptist Church

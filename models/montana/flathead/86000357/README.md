@@ -12,8 +12,8 @@ gers_id: 0539ffa5-e94b-4847-ba18-63b9a6c2c56c
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1794527
-lat: 48.8836821
+lon: -114.17946151999999
+lat: 48.88368726
 eave_height_m: 3.0
 total_height_m: 7.45
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000357.py
 model_file: models/montana/flathead/models-by-gers/0539ffa5-e94b-4847-ba18-63b9a6c2c56c.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.17946151999999
+  lat: 48.88368726
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000ba2efce07c8b5cc0985c7b551d714840c64fe3de7c8b5cc02df477a51b7148406248f36c7b8b5cc081f2d2a81b71484056270c6f7b8b5cc0eb5ad6581d714840ba2efce07c8b5cc0985c7b551d714840
+  bbox:
+  - -114.179497
+  - 48.8836562
+  - -114.1794083
+  - 48.8837081
+  index_anchor_offset_m: 0.86
 ---
 
 # 86000357 — Numa Ridge Fire Lookout

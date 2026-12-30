@@ -12,8 +12,8 @@ gers_id: 292b763e-3326-46ca-9afa-8bf7d899aed8
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0919417
-lat: 46.5119203
+lon: -114.09192638571429
+lat: 46.51191291428571
 eave_height_m: 5.21
 total_height_m: 7.59
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000753.py
 model_file: models/montana/ravalli/models-by-gers/292b763e-3326-46ca-9afa-8bf7d899aed8.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09192638571429
+  lat: 46.51191291428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000998c1997e0855cc08be1ea008841474056bf2db3e3855cc0d8c0b1c288414740a342d02ce4855cc04b5af10d854147404b00a370e2855cc04bd0baa184414740b629c35de2855cc09e865e35854147405139dcfde0855cc05131cedf84414740998c1997e0855cc08be1ea0088414740
+  bbox:
+  - -114.0920517
+  - 46.5118601
+  - -114.0918329
+  - 46.5119861
+  index_anchor_offset_m: 1.43
 ---
 
 # 91000753 — May, Charles, House

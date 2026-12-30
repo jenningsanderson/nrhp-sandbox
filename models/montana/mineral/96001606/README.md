@@ -12,8 +12,8 @@ gers_id: 067a5879-72c6-4f30-9614-d8a964930f6b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.4721766
-lat: 47.0012527
+lon: -114.47219077777777
+lat: 47.001302088888885
 eave_height_m: 4.72
 total_height_m: 7.65
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96001606.py
 model_file: models/montana/mineral/models-by-gers/067a5879-72c6-4f30-9614-d8a964930f6b.gltf
 index: models/montana/mineral/index.yaml
+anchor:
+  lon: -114.47219077777777
+  lat: 47.001302088888885
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000090000008907944d399e5cc0f04861832a804740e30ade46399e5cc0c803368c278047401fd03efb369e5cc02d3f7095278047400eaa6807379e5cc0adc32c0f2d8047405afc5c23389e5cc03046240a2d80474007fe0120389e5cc049bc3c9d2b8047404860bd9b389e5cc01f3d8f9b2b8047408a213999389e5cc0af87e5852a8047408907944d399e5cc0f04861832a804740
+  bbox:
+  - -114.4722475
+  - 47.0012069
+  - -114.4721058
+  - 47.0013751
+  index_anchor_offset_m: 5.56
 ---
 
 # 96001606 — Wilson House

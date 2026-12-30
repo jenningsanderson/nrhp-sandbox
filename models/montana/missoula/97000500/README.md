@@ -12,8 +12,8 @@ gers_id: ab9775ea-e62b-427b-a6da-7f36f1e5b736
 status: finished
 publishable: true
 held_reason: null
-lon: -113.96681
-lat: 46.8844536
+lon: -113.96682546153846
+lat: 46.88445652307692
 eave_height_m: 5.45
 total_height_m: 10.6
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000500.py
 model_file: models/montana/missoula/models-by-gers/ab9775ea-e62b-427b-a6da-7f36f1e5b736.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.96682546153846
+  lat: 46.88445652307692
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d0000000911154fe27d5cc02b926577377147400953944be37d5cc02b926577377147409e126b4ce37d5cc050ea8145347147407bb5edc5e17d5cc0bc2aab44347147407bb5edc5e17d5cc0f700dd973371474070ce88d2de7d5cc0ce812f963371474070ce88d2de7d5cc0ce0b66023471474006668522dd7d5cc0394c8f013471474071a6ae21dd7d5cc007ea9447377147408ed02a8ede7d5cc007ea9447377147408ed02a8ede7d5cc0cce550d0377147400911154fe27d5cc0f564fed1377147400911154fe27d5cc02b92657737714740
+  bbox:
+  - -113.9669982
+  - 46.8843868
+  - -113.9666218
+  - 46.884516
+  index_anchor_offset_m: 1.22
 ---
 
 # 97000500 — Lincoln School

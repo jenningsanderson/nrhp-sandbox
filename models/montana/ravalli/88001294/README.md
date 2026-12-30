@@ -12,8 +12,8 @@ gers_id: 634af22d-6d50-43f2-8fda-24d51692fb15
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1587858
-lat: 46.2387315
+lon: -114.15878181111111
+lat: 46.238733422222225
 eave_height_m: 3.48
 total_height_m: 9.0
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001294.py
 model_file: models/montana/ravalli/models-by-gers/634af22d-6d50-43f2-8fda-24d51692fb15.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15878181111111
+  lat: 46.238733422222225
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000686b8ebd288a5cc0d4febdca901e4740f01a4f5f2a8a5cc05753a3a1901e47406d814e522a8a5cc099d29fa28f1e474067aa71802a8a5cc0b1146e9e8f1e47400e620c512a8a5cc041237dff8b1e47401ba034d4288a5cc06bd03c258c1e4740cdd4daea288a5cc052b648da8d1e4740745e6397288a5cc02332ace28d1e4740686b8ebd288a5cc0d4febdca901e4740
+  bbox:
+  - -114.1588441
+  - 46.2386474
+  - -114.1587275
+  - 46.2387937
+  index_anchor_offset_m: 0.37
 ---
 
 # 88001294 — Gordon House

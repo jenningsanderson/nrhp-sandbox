@@ -12,8 +12,8 @@ gers_id: 31f895aa-dc58-45c5-9d8a-d600472146b5
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9926233
-lat: 46.8753733
+lon: -113.9924893
+lat: 46.87533195
 eave_height_m: 9.6
 total_height_m: 9.98
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001072.py
 model_file: models/montana/missoula/models-by-gers/31f895aa-dc58-45c5-9d8a-d600472146b5.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9924893
+  lat: 46.87533195
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000008000000639cbf09857f5cc0be55325b0d7047404906cab7887f5cc07a9cb34f11704740adc502ba8a7f5cc0e8f4bc1b0b704740d320bbc1867f5cc0676490bb0870474023748698817f5cc0f72ae8ac05704740775e74c3807f5cc05ba2693f087047405f4ab8eb807f5cc0c624123b09704740639cbf09857f5cc0be55325b0d704740
+  bbox:
+  - -113.9928422
+  - 46.8751732
+  - -113.9922341
+  - 46.8755283
+  index_anchor_offset_m: 11.17
 ---
 
 # 83001072 — Grand Pacific Hotel

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100010714.py
 model_file: models/montana/gallatin/models-by-gers/9af13e6a-89ea-4a2f-856b-91b617f473fe.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.05119305999999
+  lat: 45.67145626
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000023c9625147c35bc0c16158b4efd5464071df0fe445c35bc0c16158b4efd5464071df0fe445c35bc09a2bde23f6d5464023c9625147c35bc09a2bde23f6d5464023c9625147c35bc0c16158b4efd54640
+  bbox:
+  - -111.0512279
+  - 45.6713777
+  - -111.0511408
+  - 45.6715741
+  index_anchor_offset_m: 2.28
 ---
 
 # 100010714 — Westgate Village Shopping Center

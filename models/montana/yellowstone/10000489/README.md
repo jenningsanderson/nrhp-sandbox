@@ -12,8 +12,8 @@ gers_id: 8ad2cdb0-2b3f-4751-9b78-90671ede8c54
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5094849
-lat: 45.7848205
+lon: -108.50973247692308
+lat: 45.784804746153846
 eave_height_m: 4.69
 total_height_m: 7.6
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/10000489.py
 model_file: models/montana/yellowstone/models-by-gers/8ad2cdb0-2b3f-4751-9b78-90671ede8c54.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50973247692308
+  lat: 45.784804746153846
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d000000f0e3c3479f205bc0adbc89c67fe446405793a7aca6205bc0220615b078e44640e3eab6faa0205bc04591ff136de4464043c5ddc5a0205bc0277854466de44640ccc28d4aa0205bc02836d5496ce44640a363bd079e205bc08c2320706ee4464014330c699e205bc05680ef366fe446408229b97999205bc04e6958e773e446400a945ee59a205bc094f540d076e44640d756a2a2a0205bc096f37b5171e446407d4a84fca2205bc0ac51b41776e44640330a383a9d205bc09111ab9a7be44640f0e3c3479f205bc0adbc89c67fe44640
+  bbox:
+  - -108.510173
+  - 45.7845547
+  - -108.5093674
+  - 45.7851494
+  index_anchor_offset_m: 19.3
 ---
 
 # 10000489 — Dude Rancher Lodge

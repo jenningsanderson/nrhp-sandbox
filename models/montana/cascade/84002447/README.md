@@ -12,8 +12,8 @@ gers_id: 0e0cb1a1-1002-45d1-8069-2ec58293b7b2
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2999441
-lat: 47.5055889
+lon: -111.29992258
+lat: 47.50562324
 eave_height_m: 5.0
 total_height_m: 12.37
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/84002447.py
 model_file: models/montana/cascade/models-by-gers/0e0cb1a1-1002-45d1-8069-2ec58293b7b2.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.29992258
+  lat: 47.50562324
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ff28458630d35bc0110d41c4bcc047407a0d0bff33d35bc0b709f7cabcc047409e87c90a34d35bc0d5eb1681b1c0474023a3039230d35bc0c3ae377bb1c04740ff28458630d35bc0110d41c4bcc04740
+  bbox:
+  - -111.3000514
+  - 47.5054163
+  - -111.2998367
+  - 47.5057615
+  index_anchor_offset_m: 4.13
 ---
 
 # 84002447 — Margaret Block

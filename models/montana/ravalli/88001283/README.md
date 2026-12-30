@@ -12,8 +12,8 @@ gers_id: 816176c8-8c92-464d-b4cf-70f9fb24ba5b
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1620796
-lat: 46.2473938
+lon: -114.162104
+lat: 46.24740904285714
 eave_height_m: 5.38
 total_height_m: 10.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001283.py
 model_file: models/montana/ravalli/models-by-gers/816176c8-8c92-464d-b4cf-70f9fb24ba5b.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.162104
+  lat: 46.24740904285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000004660ac6f608a5cc0969e9f98ab1f4740da4af95a618a5cc0906b9e7eab1f4740f87aad3a618a5cc05c02f04fa91f47400002d6aa5d8a5cc0b58f70b5a91f47400030e8ce5d8a5cc019d9df23ac1f474063be7273608a5cc05b3e37d9ab1f47404660ac6f608a5cc0969e9f98ab1f4740
+  bbox:
+  - -114.1621921
+  - 46.2473545
+  - -114.161967
+  - 46.2474408
+  index_anchor_offset_m: 2.52
 ---
 
 # 88001283 — Goff House

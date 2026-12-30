@@ -12,8 +12,8 @@ gers_id: a1fdcee8-6bdb-43ac-a526-7d1b37209c32
 status: finished
 publishable: true
 held_reason: null
-lon: -110.7058766
-lat: 45.0317953
+lon: -110.70586356000001
+lat: 45.03179854
 eave_height_m: 2.68
 total_height_m: 4.75
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/15000486.py
 model_file: models/montana/park/models-by-gers/a1fdcee8-6bdb-43ac-a526-7d1b37209c32.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.70586356000001
+  lat: 45.03179854
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000370994032cad5bc0801134661284464066e31cd02dad5bc02cf933171384464048f883262ead5bc02199695611844640191efb592cad5bc075b169a510844640370994032cad5bc08011346612844640
+  bbox:
+  - -110.7059418
+  - 45.031758
+  - -110.7058114
+  - 45.0318326
+  index_anchor_offset_m: 1.09
 ---
 
 # 15000486 — Gardiner Jail

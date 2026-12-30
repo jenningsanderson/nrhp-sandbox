@@ -12,8 +12,8 @@ gers_id: 431ce6d7-159c-4257-9632-197c50771b6e
 status: finished
 publishable: true
 held_reason: null
-lon: -104.1916446
-lat: 46.9874488
+lon: -104.19162539999999
+lat: 46.98746992
 eave_height_m: 3.47
 total_height_m: 14.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000356.py
 model_file: models/montana/wibaux/models-by-gers/431ce6d7-159c-4257-9632-197c50771b6e.gltf
 index: models/montana/wibaux/index.yaml
+anchor:
+  lon: -104.19162539999999
+  lat: 46.98746992
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000e260f55420c5ac018c3e62d687e474048388831440c5ac05337bcc5687e474030945d7a450c5ac05db6e743617e4740f581e49d430c5ac0b701e9ac607e47400e260f55420c5ac018c3e62d687e4740
+  bbox:
+  - -104.1917406
+  - 46.9873253
+  - -104.1915486
+  - 46.9875724
+  index_anchor_offset_m: 2.75
 ---
 
 # 90000356 — St. Peter's Catholic Church

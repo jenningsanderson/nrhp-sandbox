@@ -12,8 +12,8 @@ gers_id: e38122cc-4d91-4e08-a52d-74b49cd529b9
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9936563
-lat: 46.8745892
+lon: -113.9936525
+lat: 46.87461775
 eave_height_m: 6.62
 total_height_m: 7.7
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000644.py
 model_file: models/montana/missoula/models-by-gers/e38122cc-4d91-4e08-a52d-74b49cd529b9.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9936525
+  lat: 46.87461775
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000060000009555c7e0977f5cc053510658f56f47401101e209987f5cc0dc06ff6cf56f47404051346a997f5cc00e130d52f06f47405ffa4d17987f5cc07468eca6ef6f474030aafbb6967f5cc0d61bb5c2f46f47409555c7e0977f5cc053510658f56f4740
+  bbox:
+  - -113.9937387
+  - 46.8745011
+  - -113.9935739
+  - 46.8746773
+  index_anchor_offset_m: 3.17
 ---
 
 # 90000644 — Apartment Building at 116 Spruce Street

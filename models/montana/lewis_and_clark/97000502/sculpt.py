@@ -10,7 +10,7 @@ from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 
 REF="97000502"; NAME="Crum, William C., House"; GERS="b1494ac2-b34c-49ee-917a-a0fd27c6ca17"
-ANCHOR_LON=-112.0313346; ANCHOR_LAT=46.5857474  # sculpt origin (model-anchors.json, footprint ring vertex-mean)
+ANCHOR_LON=-112.0313346; ANCHOR_LAT=46.5857474  # sculpt origin (county index.yaml anchor, footprint ring vertex-mean)
 PHI_DEG=0  # local +x axis angle in plan (deg CCW from east); local +y = +x rotated +90
 WALL=[0.85, 0.84, 0.8, 1]; ROOF=[0.24, 0.23, 0.23, 1]; ACCENT=[0.12, 0.16, 0.2, 1]; TEXTURE="clapboard"
 EAVE=4.6; TOTAL=8.3

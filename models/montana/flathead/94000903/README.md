@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000903.py
 model_file: models/montana/flathead/models-by-gers/e5a23c3c-d2f2-45c3-a7d3-8dd8e86bb295.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31474720000001
+  lat: 48.204449999999994
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000990f087426945cc07efd101b2c1a48408d7bf31b26945cc0624cfa7b291a4840dd9a745b22945cc05b5b785e2a1a4840d0ecbab722945cc04888f2052d1a4840990f087426945cc07efd101b2c1a4840
+  bbox:
+  - -114.314847
+  - 48.204391
+  - -114.314597
+  - 48.204499
+  index_anchor_offset_m: 1.96
 ---
 
 # 94000903 — McGee House

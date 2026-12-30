@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91001939.py
 model_file: models/montana/gallatin/models-by-gers/b7d3a2d3-e5ac-403f-b1a8-2027430cf30b.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.369522
+  lat: 45.9852518
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000af65fe7a6d75bc0ce1951da1bfe464058c7f143a5d75bc0ce1951da1bfe464058c7f143a5d75bc056815a0c1efe46400af65fe7a6d75bc056815a0c1efe46400af65fe7a6d75bc0ce1951da1bfe4640
+  bbox:
+  - -111.369562
+  - 45.985225
+  - -111.369462
+  - 45.985292
+  index_anchor_offset_m: 1.07
 ---
 
 # 91001939 — Green, Jesse R., Homestead

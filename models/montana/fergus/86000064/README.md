@@ -12,8 +12,8 @@ gers_id: 1e28058a-e01d-42c5-9ef9-fd024f911685
 status: finished
 publishable: true
 held_reason: null
-lon: -109.422295
-lat: 47.0682755
+lon: -109.4223046
+lat: 47.0683074
 eave_height_m: 5.26
 total_height_m: 9.85
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000064.py
 model_file: models/montana/fergus/models-by-gers/1e28058a-e01d-42c5-9ef9-fd024f911685.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4223046
+  lat: 47.0683074
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000732cefaa075b5bc06d73637ac28847403c69e1b20a5b5bc051f69672be88474062f54718065b5bc0cc2a6c06b888474099b85510035b5bc0e7a7380ebc884740732cefaa075b5bc06d73637ac2884740
+  bbox:
+  - -109.422528
+  - 47.068116
+  - -109.422062
+  - 47.068435
+  index_anchor_offset_m: 3.6
 ---
 
 # 86000064 — Lewistown Merchantile Company

@@ -12,8 +12,8 @@ gers_id: fb260a76-7009-45cb-aa25-0953c36abea9
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0934965
-lat: 46.5050863
+lon: -114.09347776
+lat: 46.50509466
 eave_height_m: 4.94
 total_height_m: 7.0
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000741.py
 model_file: models/montana/ravalli/models-by-gers/fb260a76-7009-45cb-aa25-0953c36abea9.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09347776
+  lat: 46.50509466
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000004a969350fa855cc00966f107a8404740de32f158fd855cc080de0a17a840474019ef7d60fd855cc0e781d94ea540474086522058fa855cc07009c03fa54047404a969350fa855cc00966f107a8404740
+  bbox:
+  - -114.0935899
+  - 46.505043
+  - -114.093403
+  - 46.5051297
+  index_anchor_offset_m: 1.71
 ---
 
 # 91000741 — Young, Benjamin, House

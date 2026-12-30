@@ -12,8 +12,8 @@ gers_id: 59c17a82-8ef5-42e3-ad5a-de099bf16902
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9072477
-lat: 48.8960486
+lon: -113.90723428000001
+lat: 48.896052759999996
 eave_height_m: 5.0
 total_height_m: 4.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003689.py
 model_file: models/montana/flathead/models-by-gers/59c17a82-8ef5-42e3-ad5a-de099bf16902.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.90723428000001
+  lat: 48.896052759999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c9e30e400f7a5cc051ab9e82b2724840df05007d117a5cc0feac437fb272484027cc6a70117a5cc07c0272d3b0724840a56950340f7a5cc0d533cef0b0724840c9e30e400f7a5cc051ab9e82b2724840
+  bbox:
+  - -113.9073174
+  - 48.8960213
+  - -113.907178
+  - 48.8960727
+  index_anchor_offset_m: 1.08
 ---
 
 # 86003689 — Pass Creek Snowshoe Cabin

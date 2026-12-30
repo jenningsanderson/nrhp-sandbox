@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/92000114.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Silver King Ranch Owen Byrnes Residence only (14 other resources omitted): 2-story peeled square-notched log cornerboards, steep hip capped small gable, central chimney, east shed porch log posts two doors pair windows, enclosed balcony above, west 1-story gabled wing. Photos east/north/SW viewed. Provisional match.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -112.56109408, lat 47.07184976; GERS 344f360a-190b-407f-a11d-aeb76b97be41;
 verified=False. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -194,5 +194,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4,5,6,7,8], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, extras_factory=lambda stage: {"held":True,"stage":stage,"overtureBuildingId":GERS,"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"complexPartial":True,"stage8":"east doors/paired windows on pale trim backing frames proud under porch, porch beam face; balcony trim window frame+side cheeks; gable-cap ridge trim + taller capped chimney clear of cap; decomposition junction plinths main|porch, main|wing; two-panel iteration-8; held pending judge","footprintDecomposition":{"footprint":"13.5x13.9m provisional low-confidence, main block+porch only","westWing":"beyond footprint per text length 61ft9in total","complex":"Owen Byrnes Residence only, 14 other contributing resources unmodelled, no surveyed offsets in evidence"}}, compact=False, catch_value_error=True, final_stage=8)
+             wall_color=WALL4, extras_factory=lambda stage: {"held":True,"stage":stage,"overtureBuildingId":GERS,"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"complexPartial":True,"stage8":"east doors/paired windows on pale trim backing frames proud under porch, porch beam face; balcony trim window frame+side cheeks; gable-cap ridge trim + taller capped chimney clear of cap; decomposition junction plinths main|porch, main|wing; two-panel iteration-8; held pending judge","footprintDecomposition":{"footprint":"13.5x13.9m provisional low-confidence, main block+porch only","westWing":"beyond footprint per text length 61ft9in total","complex":"Owen Byrnes Residence only, 14 other contributing resources unmodelled, no surveyed offsets in evidence"}}, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

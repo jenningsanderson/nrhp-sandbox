@@ -12,8 +12,8 @@ gers_id: 627fb33c-fe35-4e9b-9a2c-fcb369228aa3
 status: finished
 publishable: true
 held_reason: null
-lon: -114.159602
-lat: 46.2387825
+lon: -114.15962648571428
+lat: 46.23880104285714
 eave_height_m: 4.93
 total_height_m: 6.7
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001291.py
 model_file: models/montana/ravalli/models-by-gers/627fb33c-fe35-4e9b-9a2c-fcb369228aa3.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15962648571428
+  lat: 46.23880104285714
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000019dc20a4388a5cc06e7bcc51911e474072c8618b388a5cc040451f3d8f1e4740d9b3e732358a5cc0939f9e888f1e4740bb833353358a5cc086ff194a921e4740cc722376378a5cc06257491a921e4740c6562b6e378a5cc0096ea46c911e474019dc20a4388a5cc06e7bcc51911e4740
+  bbox:
+  - -114.1597071
+  - 46.2387463
+  - -114.159497
+  - 46.2388394
+  index_anchor_offset_m: 2.78
 ---
 
 # 88001291 — Conway House

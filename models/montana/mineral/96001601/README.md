@@ -12,8 +12,8 @@ gers_id: dd57ebf7-b01d-4841-9999-9bd5ca88adf7
 status: finished
 publishable: true
 held_reason: null
-lon: -114.479136
-lat: 47.003618
+lon: -114.47911859999999
+lat: 47.00362886
 eave_height_m: 4.06
 total_height_m: 6.4
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96001601.py
 model_file: models/montana/mineral/models-by-gers/dd57ebf7-b01d-4841-9999-9bd5ca88adf7.gltf
 index: models/montana/mineral/index.yaml
+anchor:
+  lon: -114.47911859999999
+  lat: 47.00362886
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000686b8ebda89e5cc057337c557880474091fb0c5eaa9e5cc02dc83b2c79804740d85f1b96ab9e5cc0f4797bc674804740792f08f6a99e5cc01ee5bbef73804740686b8ebda89e5cc057337c5578804740
+  bbox:
+  - -114.4792228
+  - 47.0035381
+  - -114.4790491
+  - 47.0036979
+  index_anchor_offset_m: 1.78
 ---
 
 # 96001601 — Brinks House

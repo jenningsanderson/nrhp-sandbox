@@ -9,8 +9,8 @@ gers_id: cebd2e6b-4ecf-428c-ad83-4131d3daec4a
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0184275
-lat: 46.5857389
+lon: -112.01842927222222
+lat: 46.585727311111114
 eave_height_m: 9.0
 total_height_m: 48.77
 materials:
@@ -23,18 +23,31 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.01842927222222
+  lat: 46.585727311111114
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000036000000de3cd52137015cc0a8da13c9fc4a4740057cc8a53b015cc09ca223b9fc4a474070a5e8923b015cc04e588748f24a4740f65091f936015cc05a907758f24a4740fc6c890137015cc034a8ecaaf64a4740af1a95e535015cc088a647aef64a47401a5bbee435015cc0c9dd8c3ff64a474057adf13e33015cc02f19c748f64a4740b6cc334033015cc02eff21fdf64a4740ab24b20f32015cc082fd7c00f74a4740294cce3f30015cc0933a5c06f74a4740e16e5a3a30015cc0e81615ccf34a47404d56fb2a2f015cc03c1570cff34a4740b896242a2f015cc0f5c4ce6ff34a4740831035762e015cc0b3035372f34a4740ee505e752e015cc0480be1e2f24a474007f5882c2d015cc030c912e7f24a47409bb45f2d2d015cc0b9084268f34a4740a806f5882c015cc07847c66af34a47403dc6cb892c015cc0c5ca68e4f34a4740c0ef3a762b015cc018c9c3e7f34a474008cdae7b2b015cc058ace122f74a4740c212b46e28015cc052a7f22cf74a47402d53dd6d28015cc0d5438f73f64a47404c5e53d625015cc0a6bff27bf64a4740e11d2ad725015cc0055262d7f64a4740f9d85da024015cc0ed0f94dbf64a47407c5b559b24015cc02a06a3edf34a4740887c3c9924015cc090a339b2f24a474055336b2920015cc0071c53c1f24a4740554a743b20015cc06775bc13fd4a4740174e2db624015cc085bc7905fd4a4740edce7fb424015cc02672c119fc4a47407009c03f25015cc0fcf21318fc4a4740bdba74dd25015cc03eb48f15fc4a474070d811e225015cc0f5fb5987fe4a474098aa0f7f28015cc02480f67efe4a4740398bcd7d28015cc00120ddbefd4a47403d844c8d2b015cc00725ccb4fd4a4740fcc2d08f2b015cc060f4cb16ff4a4740cb97bca62c015cc00cf67013ff4a4740605793a72c015cc0a7727f9aff4a47404e8a45c22d015cc054742497ff4a4740d0effb372f015cc0d7f61b92ff4a474071d0b9362f015cc07e3b8908ff4a4740f9c7314830015cc02a3d2e05ff4a47403b89ad4530015cc02b71789cfd4a4740a4bd665e33015cc09cb69091fd4a474003dda85f33015cc0845a1d4afe4a47407f51ddb735015cc0b3deb941fe4a47409793abb335015cc07914f8d4fb4a4740d24c9c8136015cc0bbd573d2fb4a4740b4bd272037015cc0fc96efcffb4a4740de3cd52137015cc0a8da13c9fc4a4740
+  bbox:
+  - -112.0192656
+  - 46.5855189
+  - -112.017588
+  - 46.5859254
+  index_anchor_offset_m: 1.29
 ---
 
 # Montana State Capitol Building — NRHP 81000660 (Lewis and Clark tranche D rebuild)
 
 Bespoke sculpt from scratch in `sculpt.py` (stages: 1 massing,
 2 openings/features, 3 refinement). `candidate.gltf` is stage 3;
-iterations 1/2/3 are renders via `pipeline/render_gltf_png.py`.
+`iteration-1/2/3.png` are renders via `pipeline/render_gltf_png.py`.
 Not published: `models-by-gers/` and the county `index.yaml` are untouched.
 
 - GERS: `cebd2e6b-4ecf-428c-ad83-4131d3daec4a`
 - Anchor (sculpt origin): lon -112.01842927222222, lat 46.585727311111114 — verified
-  footprint-ring vertex mean from `models/model-anchors.json`
+  footprint-ring vertex mean from `county index.yaml anchor`
   (footprint source: cache:overture-montana.json); footprint WKB decoded from
   the same registry in `sculpt.py`. Never the NRHP point.
 - Heights: eave 20.5 m, total 48.77 m. NRHP heights: wings 90ft=27.43m, copper dome 160ft=48.77m. Eave 20.5m wing cornice by proportion.
@@ -63,11 +76,11 @@ Stage 1 five-block massing, wing hips, drum+dome+lantern silhouette. Stage 2 por
 
 ## Round 5 improvement (sculptor, not judge — 2026-12-29)
 
-PRIORITY FIX: wing and central-block pitched/hipped roofs replaced with flat parapet roofs (subdivided flat deck panels + parapet/entablature bands); continuous colonnades restored on both wing facades (N+S, 9 columns each with entablature/podium), central portico columns strengthened with wider entablature, rusticated ground-floor courses on wings+central, larger regular bay windows; detached teal rear foyer solid DELETED and spurious half-domes DELETED (central copper dome/drum/lantern/Liberty retained). Wall baseColorFactor added. `candidate.gltf` is now stage 5; iteration 5 rendered.
+PRIORITY FIX: wing and central-block pitched/hipped roofs replaced with flat parapet roofs (subdivided flat deck panels + parapet/entablature bands); continuous colonnades restored on both wing facades (N+S, 9 columns each with entablature/podium), central portico columns strengthened with wider entablature, rusticated ground-floor courses on wings+central, larger regular bay windows; detached teal rear foyer solid DELETED and spurious half-domes DELETED (central copper dome/drum/lantern/Liberty retained). Wall baseColorFactor added. `candidate.gltf` is now stage 5; `iteration-5.png` rendered.
 
 ## Round 6 improvement (sculptor, not judge — 2026-12-29)
 
-Held fix (re-judge: colonnade/portico fragmentary, wing windows tiny teal slits without bay rhythm): all large planes panelized (<=3.2 m panels; kills diagonal-wedge mis-sort), central south facade rebuilt as 11 bays with pilasters and tall arched/rectangular windows on three floors, wing south+north tall windows between colonnade columns (8 bays x 3 floors), wing end elevations 5 bays x 3 floors, south pavilion pediments + columns mirroring the north pavilions, continuous colonnade columns thickened with capitals, rustication re-done in stone trim (covering teal accent bands), central entablature/dentil band, north portico columns/capitals strengthened with stair cheeks, drum windows between drum colonnade, dome base ring. Flat parapet roofs and copper dome retained; no detached solids. `candidate.gltf` is now stage 6 (26,972 tris; bounds x -64.4..64.4, h 0.0..48.8, z -24.4..24.0); iteration 6 rendered via `pipeline/render_gltf_png.py`.
+Held fix (re-judge: colonnade/portico fragmentary, wing windows tiny teal slits without bay rhythm): all large planes panelized (<=3.2 m panels; kills diagonal-wedge mis-sort), central south facade rebuilt as 11 bays with pilasters and tall arched/rectangular windows on three floors, wing south+north tall windows between colonnade columns (8 bays x 3 floors), wing end elevations 5 bays x 3 floors, south pavilion pediments + columns mirroring the north pavilions, continuous colonnade columns thickened with capitals, rustication re-done in stone trim (covering teal accent bands), central entablature/dentil band, north portico columns/capitals strengthened with stair cheeks, drum windows between drum colonnade, dome base ring. Flat parapet roofs and copper dome retained; no detached solids. `candidate.gltf` is now stage 6 (26,972 tris; bounds x -64.4..64.4, h 0.0..48.8, z -24.4..24.0); `iteration-6.png` rendered via `pipeline/render_gltf_png.py`.
 
 ## Round 7 regression/detail pass (sculptor, not judge — 2026-12-29)
 
@@ -84,7 +97,7 @@ south 11 bays, central north 6, wings 8+8, ends 5; aligned floors);
 spire replaced with Liberty figure (pedestal, robed cone, torso, head,
 raised arm/torch to 48.77 m); four half-domes restored at dome-platform
 corners. Complexity reduced, not added. `candidate.gltf` is stage 7;
-iteration 7 rendered.
+`iteration-7.png` rendered.
 Round-7 render review caught half-domes floating without their platform;
 square dome platform added (pediment facades, three arched windows per
 facade per nomination) with half-domes on its corners. Stage 7 final:
@@ -105,7 +118,7 @@ Liberty figure enlarged (robe/torso/head/both arms/torch).
 
 - Sculptor: d17596af-251b-4edc-a79d-4338d74b9f23
 - Judge: 188c6d7c-979f-44d1-ae55-f89a9674aee7 (different agent; blind — sculptor README/self-assessment not read)
-- Evidence: nomination text/photo where digitized (labelled text-only/not-digitized where not), county index evidence, candidate.gltf bounds (128.4x46.6m bbox, h48.8m; 7306 tris), sculptor iteration 3, judge-rendered iteration 4 (judge) (4 views).
+- Evidence: nomination text/photo where digitized (labelled text-only/not-digitized where not), county index evidence, candidate.gltf bounds (128.4x46.6m bbox, h48.8m; 7306 tris), sculptor iteration-3.png, judge-rendered iteration-4-judge.png (4 views).
 - Rubric (each /5): Footprint fit, Massing/form, Roof, Facade/openings, Identity/materials/detail.
 - Pass bar: footprint >= 3, no category < 3, mean >= 3.5.
 
@@ -120,7 +133,7 @@ EXTRA SCRUTINY. Correct overall length, central copper dome on drum at correct 4
 ## REJUDGE — round 5 (independent re-judge, 2026-12-29)
 
 - Re-judge agent: `21ecf336-9912-4ed8-8361-ca76e05d41be` (did not sculpt/fix this building)
-- Viewed: iteration 5 + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
+- Viewed: `iteration-5.png` + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
 - Scores (massing / openings / features / materials / footprintFit, /5): 3.5 / 3.0 / 3.5 / 3.5 / 3.5 (mean 3.40)
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Note: Flat parapet roofs, dome, rusticated base restored and stray solids gone, but colonnade/portico only fragmentary and wing windows tiny teal slits without bay rhythm.
@@ -129,7 +142,7 @@ EXTRA SCRUTINY. Correct overall length, central copper dome on drum at correct 4
 ## REJUDGE — round 6 (independent judge round6, 2026-12-29)
 
 - Re-judge agent: independent judge round6 (session unknown; did not sculpt this building)
-- Viewed: iteration 6 + README evidence/round-6 fix + prior JUDGE verdicts + candidate.gltf bounds/materials. No sculpt/index edits.
+- Viewed: `iteration-6.png` + README evidence/round-6 fix + prior JUDGE verdicts + candidate.gltf bounds/materials. No sculpt/index edits.
 - Scores (massing / openings / features / materials / footprintFit, /5): 4.0 / 3.0 / 3.5 / 3.5 / 3.5 (mean 3.50)
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Largest discrepancy: Wing end elevations still read as dark glazed slabs and the continuous colonnade/pavilion pediments and north Ionic portico/stair are not legible in iteration-6; flat parapet roofs, five-block massing, copper dome/drum/Liberty at 48.8 m and regular teal bay windows now carry identity, but only just.
@@ -138,7 +151,7 @@ EXTRA SCRUTINY. Correct overall length, central copper dome on drum at correct 4
 ## REJUDGE round7 regression/detail (independent blind judge, 2026-12-29)
 
 - Judge: independent blind judge round 7 (did not sculpt this building; sculptor README round-7 note and sculpt.py self-assessment not read).
-- Viewed: iteration 6 vs iteration 7, NPS nomination text (81000660) and photo p-01, prior scores above (stage4 mean 2.80 FAIL, round5 3.40 HELD, round6 3.50 PASS). Candidate stage7 as supplied: 24,442 tris, bounds x -64.4..64.4, h 0..48.8, z -24.4..24.0.
+- Viewed: `iteration-6.png` vs `iteration-7.png`, NPS nomination text (81000660) and photo p-01, prior scores above (stage4 mean 2.80 FAIL, round5 3.40 HELD, round6 3.50 PASS). Candidate stage7 as supplied: 24,442 tris, bounds x -64.4..64.4, h 0..48.8, z -24.4..24.0.
 - Scores (massing / openings / features / materials / footprintFit, /5): **4.0 / 2.5 / 3.5 / 3.5 / 3.5 (mean 3.40)**
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5. **Not met** (openings 2.5, mean 3.40).
 
@@ -155,7 +168,7 @@ EXTRA SCRUTINY. Correct overall length, central copper dome on drum at correct 4
 ## REJUDGE round8 regression/detail (independent blind judge, 2026-12-29)
 
 - Judge: independent blind judge round 8 (did not sculpt this building; sculptor README round-8 note not read).
-- Viewed: iteration 6 vs iteration 7 vs iteration 8 (incl. enlarged dome/central/near-wing crops), NPS nomination text (81000660, pdftotext) and photo p-01, prior scores above (r4 2.80, r5 3.40, r6 3.50 PASS, r7 3.40 HELD-continue, openings regressed). Stage 8 as supplied: 22,986 tris, bounds x -64.4..64.4, h 0..48.8.
+- Viewed: `iteration-6.png` vs `iteration-7.png` vs `iteration-8.png` (incl. enlarged dome/central/near-wing crops), NPS nomination text (81000660, pdftotext) and photo p-01, prior scores above (r4 2.80, r5 3.40, r6 3.50 PASS, r7 3.40 HELD-continue, openings regressed). Stage 8 as supplied: 22,986 tris, bounds x -64.4..64.4, h 0..48.8.
 - Scores (massing / openings / features / materials / footprintFit, /5): **4.0 / 3.0 / 3.5 / 3.5 / 3.5 (mean 3.50)**
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5. **Met, exactly at the bar.**
 

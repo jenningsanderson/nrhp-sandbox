@@ -12,8 +12,8 @@ gers_id: fa145e94-91ef-4a0c-809b-a01b49aaa6c4
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4254899
-lat: 47.062529
+lon: -109.4254832
+lat: 47.062545
 eave_height_m: 3.19
 total_height_m: 10.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001771.py
 model_file: models/montana/fergus/models-by-gers/fa145e94-91ef-4a0c-809b-a01b49aaa6c4.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4254832
+  lat: 47.062545
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000ac36ffaf3a5b5bc0b7b75b92038847409f3a56293d5b5bc083de1b4300884740a06ea0c03b5b5bc07e552e54fe87474095287b4b395b5bc0b22e6ea301884740ac36ffaf3a5b5bc0b7b75b9203884740
+  bbox:
+  - -109.425608
+  - 47.062449
+  - -109.425372
+  - 47.062609
+  index_anchor_offset_m: 1.84
 ---
 
 # 92001771 — Schroeder Hospital

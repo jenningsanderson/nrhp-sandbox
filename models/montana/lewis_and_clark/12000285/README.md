@@ -9,8 +9,8 @@ gers_id: a13e1528-10d5-4d05-9ab1-c73e9154f919
 status: finished
 publishable: true
 held_reason: null
-lon: -112.0171131
-lat: 46.5846589
+lon: -112.01721409285713
+lat: 46.58466535
 eave_height_m: 11.88
 total_height_m: 20.6
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.01721409285713
+  lat: 46.58466535
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000e00000087e0b88c1b015cc073fad577d94a4740d3d050ed1d015cc09d798379d94a4740bb8e82f11d015cc05e74c300d34a47407ab9991b1d015cc0cab4ecffd24a47407ab9991b1d015cc0002a0b15d24a4740338001ce1c015cc095e9e115d24a47406a1261681a015cc06565451ed24a4740fed137691a015cc0cf6bec12d54a4740145b41d312015cc04ce9f417d54a4740a91a18d412015cc06ee7b11cd74a4740021e62cd12015cc0317bd976da4a47409ff7109e1a015cc0d8778f7dda4a47409ff7109e1a015cc0de3aff76d94a474087e0b88c1b015cc073fad577d94a4740
+  bbox:
+  - -112.0174526
+  - 46.5845362
+  - -112.0167726
+  - 46.5847928
+  index_anchor_offset_m: 7.76
 ---
 
 # 12000285 Unemployment Compensation Commission Building — sculpting candidate
@@ -71,11 +84,11 @@ locations inferred; OCR of Section 7 partly garbled in cache per index.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

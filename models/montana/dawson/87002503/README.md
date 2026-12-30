@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002503.py
 model_file: models/montana/dawson/models-by-gers/68ed9a9f-f530-4e98-8a82-8e7417b7fbad.gltf
 index: models/montana/dawson/index.yaml
+anchor:
+  lon: -104.713687
+  lat: 47.106660818181815
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b0000004a7d59daa92d5ac000e48409a38d4740757808e3a72d5ac0f299ec9fa78d47404f0647c9ab2d5ac0731074b4aa8d47409c89e942ac2d5ac0c79e3d97a98d4740594c6c3eae2d5ac0085a8121ab8d4740944a7842af2d5ac09e0b23bda88d474028603b18b12d5ac03ecf9f36aa8d47406344a2d0b22d5ac052d66f26a68d47407d3cf4ddad2d5ac077483140a28d4740a81dfe9aac2d5ac0b7cf2a33a58d47404a7d59daa92d5ac000e48409a38d4740
+  bbox:
+  - -104.714039
+  - 47.106514
+  - -104.713372
+  - 47.106785
+  index_anchor_offset_m: 1.53
 ---
 
 # 87002503 — US Post Office

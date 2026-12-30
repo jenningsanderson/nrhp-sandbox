@@ -12,8 +12,8 @@ gers_id: 5ef1fcb5-83e2-4baf-b086-e92db5cebe57
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5068106
-lat: 45.7844482
+lon: -108.50685514
+lat: 45.784426100000005
 eave_height_m: 5.0
 total_height_m: 20.4
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/02000105.py
 model_file: models/montana/yellowstone/models-by-gers/5ef1fcb5-83e2-4baf-b086-e92db5cebe57.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50685514
+  lat: 45.784426100000005
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000a000000a5715e526b205bc04d744ccc69e44640aa285e656d205bc00f1ce1fe6de44640c83e6df96d205bc01b6e765a6de44640b38d89de73205bc03cb36ecd67e446402a093f2773205bc0e9e85d6166e44640366f415b73205bc09cc1df2f66e4464001e951a772205bc0207821c264e44640548b886272205bc079d78f0365e44640ef80fcb671205bc0c70446a863e44640a5715e526b205bc04d744ccc69e44640
+  bbox:
+  - -108.5070721
+  - 45.7842913
+  - -108.5065504
+  - 45.7846068
+  index_anchor_offset_m: 4.23
 ---
 
 # 02000105 — Electric Building

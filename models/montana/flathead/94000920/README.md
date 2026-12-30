@@ -12,8 +12,8 @@ gers_id: 52419611-f881-4bb7-8310-c06684d48a83
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3114887
-lat: 48.1871935
+lon: -114.3114758
+lat: 48.1872064
 eave_height_m: 4.69
 total_height_m: 6.87
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000920.py
 model_file: models/montana/flathead/models-by-gers/52419611-f881-4bb7-8310-c06684d48a83.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.3114758
+  lat: 48.1872064
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000021cced5eee935cc00af5f411f81748401f645930f1935cc05e83bef4f6174840083c3080f0935cc00c91d3d7f317484021e692aaed935cc0b8020af5f417484021cced5eee935cc00af5f411f8174840
+  bbox:
+  - -114.311596
+  - 48.187129
+  - -114.311381
+  - 48.187258
+  index_anchor_offset_m: 1.72
 ---
 
 # 94000920 — Walker House

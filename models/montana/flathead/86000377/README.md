@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000377.py
 model_file: models/montana/flathead/models-by-gers/1d609a8b-ba5e-4674-a102-990d4bc58628.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.56779286000001
+  lat: 48.54761506
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000d63730b951645cc0e4fe7e8c144648400618f1f851645cc0d35a87591e464840b8dcaa355e645cc0bb6070cd1d464840535c55f65d645cc0cc04680014464840d63730b951645cc0e4fe7e8c14464840
+  bbox:
+  - -113.5682501
+  - 48.5474854
+  - -113.567488
+  - 48.5478012
+  index_anchor_offset_m: 6.43
 ---
 
 # 86000377 — Upper Nyack Snowshoe Cabin

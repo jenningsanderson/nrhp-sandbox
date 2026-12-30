@@ -12,8 +12,8 @@ gers_id: 0e6eece9-e5dc-48d1-a3a2-aeaef56370d6
 status: finished
 publishable: true
 held_reason: null
-lon: -109.432299
-lat: 47.0589325
+lon: -109.43229699999999
+lat: 47.0589188
 eave_height_m: 4.78
 total_height_m: 10.39
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001770.py
 model_file: models/montana/fergus/models-by-gers/0e6eece9-e5dc-48d1-a3a2-aeaef56370d6.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.43229699999999
+  lat: 47.0589188
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000ea5a7b9faa5b5bc0b47405db888747404a97fe25a95b5bc02a711de38a8747400e315ef3aa5b5bc035b742588d874740aef4da6cac5b5bc0bfba2a508b874740ea5a7b9faa5b5bc0b47405db88874740
+  bbox:
+  - -109.432399
+  - 47.058864
+  - -109.432199
+  - 47.059001
+  index_anchor_offset_m: 1.52
 ---
 
 # 92001770 — Anderson House

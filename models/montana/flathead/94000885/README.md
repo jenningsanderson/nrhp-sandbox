@@ -12,8 +12,8 @@ gers_id: d9961953-87c2-4880-9061-55ea7cf0a2a0
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3118638
-lat: 48.1989201
+lon: -114.31182340000001
+lat: 48.19893912
 eave_height_m: 4.77
 total_height_m: 7.85
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000885.py
 model_file: models/montana/flathead/models-by-gers/d9961953-87c2-4880-9061-55ea7cf0a2a0.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31182340000001
+  lat: 48.19893912
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000078d7344af2935cc0f267d36c79194840866cc5a3f9935cc03a2009fb76194840aad216d7f8935cc0fb287ee772194840ae7a6583f1935cc0b8a349737519484078d7344af2935cc0f267d36c79194840
+  bbox:
+  - -114.3121118
+  - 48.1988191
+  - -114.3116158
+  - 48.1990181
+  index_anchor_offset_m: 3.66
 ---
 
 # 94000885 — Flathead Wholesale Grocery

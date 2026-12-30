@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002421.py
 model_file: models/montana/hill/models-by-gers/f5c9cca0-e802-48e1-aac2-0b34e249c60f.gltf
 index: models/montana/hill/index.yaml
+anchor:
+  lon: -109.67701857142858
+  lat: 48.54961442857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000ee79feb4516b5bc03370404b57464840b3614d65516b5bc0060dfd135c4648401b48179b566b5bc0adc1fbaa5c4648405d37a5bc566b5bc0074147ab5a464840c23060c9556b5bc096cd1c925a464840bc5983f7556b5bc068b114c957464840ee79feb4516b5bc03370404b57464840
+  bbox:
+  - -109.677169
+  - 48.549539
+  - -109.676843
+  - 48.549703
+  index_anchor_offset_m: 3.14
 ---
 
 # 80002421 — Young--Almas House

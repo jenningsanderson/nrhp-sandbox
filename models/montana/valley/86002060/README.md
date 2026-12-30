@@ -12,8 +12,8 @@ gers_id: 4aa6289f-1448-4772-918c-23bc7c769203
 status: finished
 publishable: true
 held_reason: null
-lon: -106.4466916
-lat: 48.0084552
+lon: -106.44675526
+lat: 48.00845534
 eave_height_m: 3.4
 total_height_m: 9.6
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002060.py
 model_file: models/montana/valley/models-by-gers/4aa6289f-1448-4772-918c-23bc7c769203.gltf
 index: models/montana/valley/index.yaml
+anchor:
+  lon: -106.44675526
+  lat: 48.00845534
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000aa9f92ce9b9c5ac0133b641415014840b1d52f229b9c5ac074f3e8a1110148400f739362919c5ac01940530a15014840093df60e929c5ac04d47a57d18014840aa9f92ce9b9c5ac0133b641415014840
+  bbox:
+  - -106.4470097
+  - 48.0083506
+  - -106.4463736
+  - 48.0085599
+  index_anchor_offset_m: 4.74
 ---
 
 # 86002060 — Employee's Hotel and Garage

@@ -12,8 +12,8 @@ gers_id: 08fec783-bf8c-4f79-af73-7b0901c11188
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0772261
-lat: 46.5515338
+lon: -114.07722472857142
+lat: 46.55150702857143
 eave_height_m: 5.45
 total_height_m: 9.35
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000442.py
 model_file: models/montana/ravalli/models-by-gers/08fec783-bf8c-4f79-af73-7b0901c11188.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.07722472857142
+  lat: 46.55150702857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000005b09dd25f1845cc0d014f02197464740734e475bf0845cc030ef16ed964647406da818e7ef845cc0404e98309a4647405a4b5c22f2845cc0e60297c79a464740a8fc10c0f2845cc048799c5896464740a214634ff1845cc06c6924f8954647405b09dd25f1845cc0d014f02197464740
+  bbox:
+  - -114.0773163
+  - 46.5514517
+  - -114.0771425
+  - 46.5515985
+  index_anchor_offset_m: 2.96
 ---
 
 # 91000442 — Whaley Homestead

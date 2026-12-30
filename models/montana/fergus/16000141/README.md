@@ -12,8 +12,8 @@ gers_id: cd829d05-ffde-4b35-9dc2-9215b26ba7b5
 status: finished
 publishable: true
 held_reason: null
-lon: -109.3764245
-lat: 47.559138
+lon: -109.37643659999999
+lat: 47.5591058
 eave_height_m: 3.68
 total_height_m: 4.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/16000141.py
 model_file: models/montana/fergus/models-by-gers/cd829d05-ffde-4b35-9dc2-9215b26ba7b5.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.37643659999999
+  lat: 47.5591058
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000d09b8a5418585bc0ac1bef8e8cc74740b3d0ce6916585bc0ac1bef8e8cc7474012d9075916585bc0bfd7101c97c747402fa4c34318585bc0bfd7101c97c74740d09b8a5418585bc0ac1bef8e8cc74740
+  bbox:
+  - -109.376485
+  - 47.558977
+  - -109.376364
+  - 47.559299
+  index_anchor_offset_m: 3.67
 ---
 
 # 16000141 — Stafford's Grocery

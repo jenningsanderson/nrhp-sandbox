@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002063.py
 model_file: models/montana/valley/models-by-gers/0198280f-f2a3-4efb-a95b-89309f06980f.gltf
 index: models/montana/valley/index.yaml
+anchor:
+  lon: -106.44804415555556
+  lat: 48.008167444444446
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000a19fa9d7ad9c5ac000efd3a70b01484049bc3c9dab9c5ac086d4a35f110148400c2252d3ae9c5ac031b66b9d130148406f206e98b29c5ac05aca43f0090148402bd43f2dab9c5ac0571fb4c3040148405c02f04fa99c5ac0543b1e8e09014840a999ffa1aa9c5ac0b385d6790a01484037b00bf5aa9c5ac00770c4a409014840a19fa9d7ad9c5ac000efd3a70b014840
+  bbox:
+  - -106.4484006
+  - 48.0079579
+  - -106.447834
+  - 48.0084111
+  index_anchor_offset_m: 13.36
 ---
 
 # 86002063 — Garage and Fire Station

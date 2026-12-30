@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07001243.py
 model_file: models/montana/musselshell/models-by-gers/f2993d1c-39f3-4fab-a838-d9c1ddea70dc.gltf
 index: models/montana/musselshell/index.yaml
+anchor:
+  lon: -108.54427196363636
+  lat: 46.44755853636364
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000b000000899ae8f3d1225bc0d1521e824f394740e52b8194d8225bc0257f8ba94f394740f668609ad8225bc026299fd44d39474006240626dc225bc0aede97e94d39474095f5f642dc225bc0012a66ce4439474015fb7035d7225bc0123933b0443947404496163fd7225bc091c2ab9b413947409654127ece225bc0855ca96741394740f0405365ce225bc02e6e484849394740e8d03307d2225bc04ce3175e49394740899ae8f3d1225bc0d1521e824f394740
+  bbox:
+  - -108.5446937
+  - 46.4473085
+  - -108.5438474
+  - 46.4477436
+  index_anchor_offset_m: 8.62
 ---
 
 # 07001243 — Roundup Central School

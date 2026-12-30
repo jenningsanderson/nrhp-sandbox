@@ -12,8 +12,8 @@ gers_id: 344ae000-427e-4ba9-9c09-388bfa8a6d73
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9917695
-lat: 46.8753126
+lon: -113.99172346666667
+lat: 46.875261766666675
 eave_height_m: 9.6
 total_height_m: 12.4
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85000644.py
 model_file: models/montana/missoula/models-by-gers/344ae000-427e-4ba9-9c09-388bfa8a6d73.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99172346666667
+  lat: 46.875261766666675
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000006000000b6aee29e787f5cc03ebd080907704740248e869d737f5cc03b1279dc0170474061dd1dbe717f5cc0ce21043f05704740e4c4b2f47c7f5cc02d1911d610704740a7751bd47e7f5cc09a0986730d704740b6aee29e787f5cc03ebd080907704740
+  bbox:
+  - -113.992116
+  - 46.8750568
+  - -113.9913173
+  - 46.8755138
+  index_anchor_offset_m: 6.62
 ---
 
 # 85000644 — Northern Pacific Railroad Depot

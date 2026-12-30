@@ -12,8 +12,8 @@ gers_id: b205ea17-177e-4d03-a560-d255f29319f0
 status: finished
 publishable: true
 held_reason: null
-lon: -114.4918875
-lat: 47.1187391
+lon: -114.49188767142857
+lat: 47.118708842857146
 eave_height_m: 4.94
 total_height_m: 11.05
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/95001165.py
 model_file: models/montana/missoula/models-by-gers/b205ea17-177e-4d03-a560-d255f29319f0.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -114.49188767142857
+  lat: 47.118708842857146
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000d3799e897a9f5cc065952ded2f8f4740f88667ae789f5cc045420015338f47407fa6b9707b9f5cc067823c16368f4740de60037d7d9f5cc063ff869a328f474038f7578f7b9f5cc0b84bd180308f4740b52f455e7b9f5cc0db21b4d4308f4740d3799e897a9f5cc065952ded2f8f4740
+  bbox:
+  - -114.4920342
+  - 47.1186501
+  - -114.4917408
+  - 47.1188381
+  index_anchor_offset_m: 3.34
 ---
 
 # 95001165 — Stark School

@@ -12,8 +12,8 @@ gers_id: 23e39828-5d43-4596-b16c-78ed8c62486a
 status: finished
 publishable: true
 held_reason: null
-lon: -108.4978093
-lat: 45.7855823
+lon: -108.4978594875
+lat: 45.7855906375
 eave_height_m: 5.0
 total_height_m: 5.4
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100010218.py
 model_file: models/montana/yellowstone/models-by-gers/23e39828-5d43-4596-b16c-78ed8c62486a.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.4978594875
+  lat: 45.7855906375
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000080000009202b0a6d71f5bc0cee561fc8fe4464091e56e21d91f5bc06da3a60293e44640e1fc97b5de1f5bc0ff89dbb28de4464064aa059bdf1f5bc0d6f6c0d88ce44640c9b49146e01f5bc070873c388ee4464010d48448e11f5bc0174273428de44640e186ce21df1f5bc073b389dd88e446409202b0a6d71f5bc0cee561fc8fe44640
+  bbox:
+  - -108.4981252
+  - 45.7854268
+  - -108.4975373
+  - 45.7857364
+  index_anchor_offset_m: 4.0
 ---
 
 # 100010218 — Crystal Ice & Fuel Company

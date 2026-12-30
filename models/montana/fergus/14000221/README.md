@@ -12,8 +12,8 @@ gers_id: 51b4388a-3eee-4d19-80c1-fbefb4ee7719
 status: finished
 publishable: true
 held_reason: null
-lon: -109.7169836
-lat: 47.2243909
+lon: -109.71697438000001
+lat: 47.22440588
 eave_height_m: 3.54
 total_height_m: 13.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/14000221.py
 model_file: models/montana/fergus/models-by-gers/51b4388a-3eee-4d19-80c1-fbefb4ee7719.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.71697438000001
+  lat: 47.22440588
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000aaf1d24de26d5bc005099b4bbb9c4740af0793e2e36d5bc0774eb340bb9c4740aff089d0e36d5bc01afcfd62b69c4740aadac93be26d5bc0a9b6e56db69c4740aaf1d24de26d5bc005099b4bbb9c4740
+  bbox:
+  - -109.717034
+  - 47.224316
+  - -109.7169332
+  - 47.2244658
+  index_anchor_offset_m: 1.8
 ---
 
 # 14000221 — St. Wenceslaus Catholic Church

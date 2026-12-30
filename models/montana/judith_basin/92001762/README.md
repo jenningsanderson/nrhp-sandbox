@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92001762.py
 model_file: models/montana/judith_basin/models-by-gers/71eac908-188b-40c2-b514-adacbe52f1a0.gltf
 index: models/montana/judith_basin/index.yaml
+anchor:
+  lon: -109.97624685999999
+  lat: 46.98966876
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000b5fe96007c7e5bc05a1e5a1aae7e47402c3295d97b7e5bc072dc291dac7e474092d56311797e5bc0cb69aa82ac7e47401ba26538797e5bc0b3abda7fae7e4740b5fe96007c7e5bc05a1e5a1aae7e4740
+  bbox:
+  - -109.9763185
+  - 46.9896275
+  - -109.9761394
+  - 46.9897003
+  index_anchor_offset_m: 1.46
 ---
 
 # 92001762 — Wood Lawn Farm

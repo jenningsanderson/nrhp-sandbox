@@ -12,8 +12,8 @@ gers_id: 80e75ffd-27cb-4636-8678-c7ef012051fc
 status: finished
 publishable: true
 held_reason: null
-lon: -110.900873
-lat: 46.5508835
+lon: -110.9008912
+lat: 46.550869999999996
 eave_height_m: 6.56
 total_height_m: 13.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/77000820.py
 model_file: models/montana/meagher/models-by-gers/80e75ffd-27cb-4636-8678-c7ef012051fc.gltf
 index: models/montana/meagher/index.yaml
+anchor:
+  lon: -110.9008912
+  lat: 46.550869999999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000e5b7e864a9b95bc0880e8123814647408dee2076a6b95bc0e816ba1281464740d5b48b69a6b95bc06859f78f854647402c7e5358a9b95bc00951bea085464740e5b7e864a9b95bc0880e812381464740
+  bbox:
+  - -110.900964
+  - 46.550814
+  - -110.900782
+  - 46.550953
+  index_anchor_offset_m: 2.04
 ---
 
 # 77000820 — Sherman, Byron R., House

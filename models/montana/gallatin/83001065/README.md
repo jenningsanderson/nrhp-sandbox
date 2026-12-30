@@ -12,8 +12,8 @@ gers_id: 1358fb16-8fef-43ee-a4df-262348017ef5
 status: finished
 publishable: true
 held_reason: null
-lon: -111.1010877
-lat: 44.6589283
+lon: -111.1010934875
+lat: 44.658974525
 eave_height_m: 5.0
 total_height_m: 8.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001065.py
 model_file: models/montana/gallatin/models-by-gers/1358fb16-8fef-43ee-a4df-262348017ef5.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.1010934875
+  lat: 44.658974525
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000008000000807edfbf79c65bc0ce6850d955544640bd5de5bf76c65bc0816fe4cb55544640052450b376c65bc060cec7105b544640d5cdc5df76c65bc0dccfce0e5d5446404b40a77b78c65bc0a141542b5d544640ec376e8c78c65bc0733ff1ad595446408c88bdab79c65bc03db665c059544640807edfbf79c65bc0ce6850d955544640
+  bbox:
+  - -111.101181
+  - 44.6588683
+  - -111.1009949
+  - 44.6590933
+  index_anchor_offset_m: 5.13
 ---
 
 # 83001065 — Kennedy Building

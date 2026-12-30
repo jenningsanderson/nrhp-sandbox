@@ -12,8 +12,8 @@ gers_id: 090d6dba-4f32-4d0f-8f12-27b2703ef56b
 status: finished
 publishable: true
 held_reason: null
-lon: -111.2855722
-lat: 47.5099819
+lon: -111.28555659999999
+lat: 47.50999718
 eave_height_m: 5.35
 total_height_m: 8.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/66000430.py
 model_file: models/montana/cascade/models-by-gers/090d6dba-4f32-4d0f-8f12-27b2703ef56b.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.28555659999999
+  lat: 47.50999718
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a70c778945d25bc0fe45d09849c147406a8c310b48d25bc0b77f65a549c1474023c6c61748d25bc0b907d79244c147405f460c9645d25bc001ce418644c14740a70c778945d25bc0fe45d09849c14740
+  bbox:
+  - -111.2856502
+  - 47.5099037
+  - -111.2854942
+  - 47.51006
+  index_anchor_offset_m: 2.06
 ---
 
 # 66000430 — Russell, Charles M., House and Studio

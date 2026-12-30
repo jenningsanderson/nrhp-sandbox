@@ -12,8 +12,8 @@ gers_id: 7c61744c-2ed2-4465-8547-5e20f9436a64
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5033997
-lat: 45.7828782
+lon: -108.50339448666666
+lat: 45.782889293333334
 eave_height_m: 6.5
 total_height_m: 16.0
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000678.py
 model_file: models/montana/yellowstone/models-by-gers/7c61744c-2ed2-4465-8547-5e20f9436a64.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50339448666666
+  lat: 45.782889293333334
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000f000000b768b74c3c205bc0a83d80a037e446404c5304383d205bc0d8adafbf36e44640ee539ff53a205bc0fe39162532e44640b36c9c033a205bc075c69c0c33e44640f564fed137205bc0710168942ee446402dcf83bb33205bc0e04e7d7b32e446408748974833205bc0ab83729131e4464058f844e831205bc0ce9bd4e132e44640341fc65a32205bc06ea708cb33e446402ed5bb2e32205bc08012faf433e44640de9b95a336205bc0f30a9f083de44640c068458a37205bc00b39002c3ce44640f51fe39b37205bc00b6712503ce44640ed1f555e3c205bc0a86b92c437e44640b768b74c3c205bc0a83d80a037e44640
+  bbox:
+  - -108.5037365
+  - 45.7826715
+  - -108.5030461
+  - 45.7831126
+  index_anchor_offset_m: 1.29
 ---
 
 # 86000678 — US Post Office and Courthouse--Billings

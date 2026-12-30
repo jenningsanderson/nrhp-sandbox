@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/83001067.py
 model_file: models/montana/gallatin/models-by-gers/2f1183f1-4217-4cd9-8546-6c17c95731e2.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.10060598235293
+  lat: 44.65824388235294
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000011000000ee77280a74c65bc0d3f9f02c41544640dbbe47fd75c65bc0969350fa425446408dedb5a077c65bc0749bcb683f544640ad40e37874c65bc064f492b53c544640716d4d5f74c65bc0ff2e22403c544640e1fc3cfc6bc65bc0ac30c73c3c5446409f3bc1fe6bc65bc09fb01fbd3c544640543a58ff67c65bc0e5982cee3f544640f4fdd47869c65bc0843ccca8435446404cc79c676cc65bc07f29a84d41544640fee4396c6cc65bc05a1943ef435446406e4f90d86ec65bc096a7bdd2435446409ed32cd06ec65bc0a1359ab7455446402bf86d8871c65bc012a9c4d045544640e431039571c65bc0786000e143544640363e93fd73c65bc02b95a6f743544640ee77280a74c65bc0d3f9f02c41544640
+  bbox:
+  - -111.1010515
+  - 44.6580883
+  - -111.1000975
+  - 44.6583806
+  index_anchor_offset_m: 4.12
 ---
 
 # 83001067 — Madison Hotel and Cafe

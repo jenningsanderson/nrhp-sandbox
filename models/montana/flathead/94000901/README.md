@@ -12,8 +12,8 @@ gers_id: 59d6139f-91d2-45df-a1af-95cc2456fedc
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3036562
-lat: 48.2058955
+lon: -114.30367740000001
+lat: 48.2058834
 eave_height_m: 5.66
 total_height_m: 8.12
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000901.py
 model_file: models/montana/flathead/models-by-gers/59d6139f-91d2-45df-a1af-95cc2456fedc.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.30367740000001
+  lat: 48.2058834
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000020f12bd670935cc0a3af20cd581a4840fe9c82fc6c935cc09dbe9eaf591a4840c26a2c616d935cc01e3526c45c1a4840fc00a43671935cc02426a8e15b1a484020f12bd670935cc0a3af20cd581a4840
+  bbox:
+  - -114.303785
+  - 48.205835
+  - -114.303527
+  - 48.205956
+  index_anchor_offset_m: 2.06
 ---
 
 # 94000901 — Long House

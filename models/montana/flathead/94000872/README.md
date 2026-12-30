@@ -12,8 +12,8 @@ gers_id: 4474906c-3f52-4353-a2f4-cd2426ae8290
 status: finished
 publishable: true
 held_reason: null
-lon: -114.319122
-lat: 48.195084
+lon: -114.31914300000001
+lat: 48.195092
 eave_height_m: 5.22
 total_height_m: 9.85
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000872.py
 model_file: models/montana/flathead/models-by-gers/4474906c-3f52-4353-a2f4-cd2426ae8290.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31914300000001
+  lat: 48.195092
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000034015376e945cc0e5d022dbf918484057b439ce6d945cc011001c7bf61848408e7747c66a945cc02828452bf71848403a03232f6b945cc02c7de882fa184840034015376e945cc0e5d022dbf9184840
+  bbox:
+  - -114.319227
+  - 48.195022
+  - -114.319017
+  - 48.195145
+  index_anchor_offset_m: 1.79
 ---
 
 # 94000872 — Beaman House

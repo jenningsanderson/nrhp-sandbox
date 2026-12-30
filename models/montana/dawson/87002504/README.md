@@ -12,8 +12,8 @@ gers_id: d494fa5d-a125-485b-8847-f46ad7614ecc
 status: finished
 publishable: true
 held_reason: null
-lon: -104.7146715
-lat: 47.1076901
+lon: -104.71462231999999
+lat: 47.10768402
 eave_height_m: 3.41
 total_height_m: 13.72
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002504.py
 model_file: models/montana/dawson/models-by-gers/d494fa5d-a125-485b-8847-f46ad7614ecc.gltf
 index: models/montana/dawson/index.yaml
+anchor:
+  lon: -104.71462231999999
+  lat: 47.10768402
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000013b9226b92d5ac02f8b89cdc78d4740aa69728cbf2d5ac0d2890453cd8d47400eb67d34c12d5ac0994fb1c5c98d47409a2732ceba2d5ac060915f3fc48d4740013b9226b92d5ac02f8b89cdc78d4740
+  bbox:
+  - -104.7149173
+  - 47.1075515
+  - -104.7144257
+  - 47.1078285
+  index_anchor_offset_m: 3.79
 ---
 
 # 87002504 — Sacred Heart Church

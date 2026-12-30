@@ -12,8 +12,8 @@ gers_id: a0c740d2-3723-410d-9f59-0dc1e5181cf9
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8514837
-lat: 46.4060453
+lon: -105.85153958000001
+lat: 46.40607401
 eave_height_m: 9.8
 total_height_m: 12.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001117.py
 model_file: models/montana/custer/models-by-gers/a0c740d2-3723-410d-9f59-0dc1e5181cf9.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.85153958000001
+  lat: 46.40607401
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000a00000071ccb22781765ac0b99bf1c7fe334740cf9d054683765ac096838f77fd3347402fac76a881765ac01c8ef85ff833474070e01f0082765ac07b681f2bf833474000fd63c680765ac006161b4ef4334740a37f38fe7a765ac034187ecbf73347406e0db6227b765ac045df933df8334740ae6cd5647c765ac055247035fc334740ada580b47f765ac0b0a3bb35fa33474071ccb22781765ac0b99bf1c7fe334740
+  bbox:
+  - -105.8517623
+  - 46.4058931
+  - -105.8512569
+  - 46.4062128
+  index_anchor_offset_m: 5.34
 ---
 
 # 88001117 — Olive Hotel

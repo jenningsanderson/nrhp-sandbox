@@ -12,8 +12,8 @@ gers_id: 48906af7-2806-4faf-adc3-8aadc5ed3e79
 status: finished
 publishable: true
 held_reason: null
-lon: -114.0950314
-lat: 46.5104356
+lon: -114.09503222857143
+lat: 46.51045727142857
 eave_height_m: 4.51
 total_height_m: 8.35
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000729.py
 model_file: models/montana/ravalli/models-by-gers/48906af7-2806-4faf-adc3-8aadc5ed3e79.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.09503222857143
+  lat: 46.51045727142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000e9a4ad0015865cc08c2bd3d457414740725aa61515865cc08612770657414740ef8c5b7116865cc07431bc4857414740f4ed6eaf16865cc0e063b0e25441474097da9c9413865cc0a5efda4a54414740d223fc4113865cc03ed6427f57414740e9a4ad0015865cc08c2bd3d457414740
+  bbox:
+  - -114.0951346
+  - 46.5103849
+  - -114.0949254
+  - 46.5104929
+  index_anchor_offset_m: 2.4
 ---
 
 # 91000729 — Buck, Fred, House

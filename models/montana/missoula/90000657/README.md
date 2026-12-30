@@ -12,8 +12,8 @@ gers_id: 5f6333bc-6954-41cc-b0b6-948d376a9793
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9937041
-lat: 46.8751494
+lon: -113.99373299999999
+lat: 46.87512462
 eave_height_m: 5.0
 total_height_m: 7.9
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000657.py
 model_file: models/montana/missoula/models-by-gers/5f6333bc-6954-41cc-b0b6-948d376a9793.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99373299999999
+  lat: 46.87512462
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000003a8b28379b7f5cc06b5496d700704740466d2c72997f5cc04e9d47c5ff6f47401e28017b967f5cc0310917f2087047401146fd3f987f5cc04ec065040a7047403a8b28379b7f5cc06b5496d700704740
+  bbox:
+  - -113.9938486
+  - 46.874993
+  - -113.9935596
+  - 46.8753057
+  index_anchor_offset_m: 3.51
 ---
 
 # 90000657 — Model Laundry and Apartments

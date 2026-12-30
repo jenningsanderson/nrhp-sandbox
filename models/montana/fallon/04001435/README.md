@@ -12,8 +12,8 @@ gers_id: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
 status: finished
 publishable: true
 held_reason: null
-lon: -104.2750607
-lat: 46.368746
+lon: -104.27502946
+lat: 46.36876108
 eave_height_m: 3.57
 total_height_m: 8.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/04001435.py
 model_file: models/montana/fallon/models-by-gers/49f3a4df-77fc-4ba1-9727-e65ea9d706a3.gltf
 index: models/montana/fallon/index.yaml
+anchor:
+  lon: -104.27502946
+  lat: 46.36876108
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000f4a21b0698115ac0d929b1c6342f47405051f52b9d115ac050b637ae352f4740cdb7f41e9d115ac00a5e995c312f4740acdcb01298115ac00b308738312f4740f4a21b0698115ac0d929b1c6342f4740
+  bbox:
+  - -104.275218
+  - 46.3686896
+  - -104.2749038
+  - 46.3688257
+  index_anchor_offset_m: 2.92
 ---
 
 # 04001435 — Baker Hotel

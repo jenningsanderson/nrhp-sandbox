@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/100001392.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Montana Aeronautics operations building only (garage/storage separate, omitted-flagged): 1-story Modernist deep-red brick, flat roofs deep eaves, lower L office wing front, taller rear hangar element, V screen wall + pentagon canopy west on 3 posts, bank of 8 windows, hangar doors south/north/east. Photos embedded Text PDF pp.56-71 viewed; Photos PDF placeholder.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -111.99315398333333, lat 46.602483299999996; GERS 21366810-88e0-4bf4-91d7-600c119d70d4;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -300,5 +300,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4,5,6,7,8], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, compact=False, catch_value_error=True, final_stage=8)
+             wall_color=WALL4, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

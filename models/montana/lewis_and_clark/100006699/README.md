@@ -9,8 +9,8 @@ gers_id: 3dbac2eb-a25f-4d3d-9518-2f5090855789
 status: finished
 publishable: true
 held_reason: null
-lon: -112.046299
-lat: 46.591217
+lon: -112.0462869
+lat: 46.59122522
 eave_height_m: 3.1
 total_height_m: 7.5
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.0462869
+  lat: 46.59122522
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a6947c91f5025cc0f43e4459ae4b47409f138c94f7025cc024c3e050ae4b47405836188ff7025cc0e4970ba6ab4b47405fb7088cf5025cc01f5498adab4b4740a6947c91f5025cc0f43e4459ae4b4740
+  bbox:
+  - -112.0463611
+  - 46.5911758
+  - -112.046237
+  - 46.5912582
+  index_anchor_offset_m: 1.3
 ---
 
 # 100006699 Shaw’s Best Factory — sculpting candidate (rebuild from scratch, tranche A)
@@ -37,7 +50,7 @@ Agent: daca2d77-0bf2-45e0-8194-379bd69eef83 (subagent session).
   `python3 sculpt.py --stage 1|2|3 --out <path>` (1=massing/roof,
   2=+openings/features/materials, 3=+sculptor refinement; default stage 3
   to `candidate.gltf`).
-- iteration 1 / iteration 2 / iteration 3 — renders via
+- `iteration-1.png` / `iteration-2.png` / `iteration-3.png` — renders via
   `pipeline/render_gltf_png.py` (small isometric; wall texture not shaded).
 - `candidate.gltf` — stage 3, 229 triangles, 40438 bytes.
 
@@ -60,7 +73,7 @@ and viewed (contact sheets) where digitized. NPS Text+Photos both 1,965-byte PNG
 ## Anchor / footprint
 - GERS `3dbac2eb-a25f-4d3d-9518-2f5090855789`, confidence medium, provisional False.
 - Sculpt origin (anchor): lon -112.0462869, lat 46.59122522
-  (models/model-anchors.json, footprint ring vertex-mean,
+  (county index.yaml anchor, footprint ring vertex-mean,
   verified=True, source conflation/montana-review-queue.json).
 - Footprint bbox metres E/N of anchor: x[-5.68, 3.82],
   y[-5.46, 3.65]; ring embedded in `sculpt.py`.
@@ -82,11 +95,11 @@ and viewed (contact sheets) where digitized. NPS Text+Photos both 1,965-byte PNG
 
 ## Round 5 improvement (sculptor, not judge — 2026-12-29)
 
-Principal north carriage facade made legible: proud segmented carriage door, segmental-arch ring + transom, threshold; coursed-rubble bands S/W/E, larger quoins, east arched door. Sparse-evidence label remains. `candidate.gltf` is now stage 5; iteration 5 rendered.
+Principal north carriage facade made legible: proud segmented carriage door, segmental-arch ring + transom, threshold; coursed-rubble bands S/W/E, larger quoins, east arched door. Sparse-evidence label remains. `candidate.gltf` is now stage 5; `iteration-5.png` rendered.
 
 ## Round 6 (fix loop, stage 6 — sculptor, not judge)
 
-Visible S/W tall windows proud with stone lintels/mullions, E/W fascia. iteration 6 two-panel: standard + opposite/principal-north carriage facade (door/arch/transom verifiable). Sparse-evidence label remains. `candidate.gltf` = stage 6. Independent re-judge pending — no pass claimed; index/models-by-gers untouched.
+Visible S/W tall windows proud with stone lintels/mullions, E/W fascia. `iteration-6.png` two-panel: standard + opposite/principal-north carriage facade (door/arch/transom verifiable). Sparse-evidence label remains. `candidate.gltf` = stage 6. Independent re-judge pending — no pass claimed; index/models-by-gers untouched.
 
 ## Judge reviews
 
@@ -94,21 +107,21 @@ Visible S/W tall windows proud with stone lintels/mullions, E/W fascia. iteratio
 
 - Sculptor agent: `daca2d77-0bf2-45e0-8194-379bd69eef83` (did not judge)
 - Judge agent: `e434ac8d-275a-42c6-b403-dc3c6b850020 (independent blind judge; did not sculpt)`
-- Method: independent blind critical judge. Initial scores from index evidence/materials + iteration 3 + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
+- Method: independent blind critical judge. Initial scores from index evidence/materials + `iteration-3.png` + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Evidence/bounds: Stone carriage house (1890) remodelled as food-processing factory; index evidence sparse (Historic Montana summary, north alley photo caption, second floor unaltered). Footprint 9.5x9.1 m; candidate 10.1x10.1x7.5 m, close fit, steep hip roof.
 - Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006699.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006699.pdf
 - Scores (massing / openings / features / materials / footprintFit, /5):
   - Initial (iteration-3): 3.5 / 2.5 / 2.5 / 3.0 / 4.0 (mean 3.10)
   - Final (iteration-4-judge): 3.5 / 3.0 / 3.0 / 3.5 / 4.0 (mean 3.40)
 - Largest discrepancy: Visible south/west elevations near-blank (single small windows); stone read as plain beige; carriage door/dormer on north face hidden in render.
-- Fix applied: Stage 4: wall baseColorFactor (stone) + light pattern; accent south tall upper windows, second west tall upper window, trim stone quoins, accent dormer glazing. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered iteration 4 (judge). `models-by-gers/` and county `index.yaml` not overwritten.
+- Fix applied: Stage 4: wall baseColorFactor (stone) + light pattern; accent south tall upper windows, second west tall upper window, trim stone quoins, accent dormer glazing. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered `iteration-4-judge.png`. `models-by-gers/` and county `index.yaml` not overwritten.
 - Common material note: iteration-3 wall material carried a coloured pattern texture but no `baseColorFactor`, so the preview renderer defaulted every wall to beige. Stage 4 sets `baseColorFactor` to the wall colour with a light pattern texture, so colour reads in preview and multiplies correctly in texture viewers.
 - Verdict: **held — mean 3.40 < 3.5; sparse index evidence, principal north carriage facade unverified in render**
 
 ## REJUDGE — round 5 (independent re-judge, 2026-12-29)
 
 - Re-judge agent: `21ecf336-9912-4ed8-8361-ca76e05d41be` (did not sculpt/fix this building)
-- Viewed: iteration 5 + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
+- Viewed: `iteration-5.png` + prior JUDGE evidence/verdict + README round-5 fix/evidence + candidate bounds/materials.
 - Scores (massing / openings / features / materials / footprintFit, /5): 3.5 / 3.0 / 3.0 / 3.5 / 4.0 (mean 3.40)
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Note: Stone bands/quoins and close footprint fit, but north carriage facade faces away/unverified and evidence sparse; visible elevations sparse.
@@ -116,7 +129,7 @@ Visible S/W tall windows proud with stone lintels/mullions, E/W fascia. iteratio
 
 ## Round 6 independent blind re-judge (2026-12-29)
 
-Independent re-judge of stage-6 candidate (iteration 6 two-panel +
+Independent re-judge of stage-6 candidate (`iteration-6.png` two-panel +
 `candidate.gltf` geometry/materials), scored from nomination text/index
 evidence + renders + anchor-registry footprint WKB before reading round-6
 sculptor claims; prior JUDGE scores not consulted. Rubric: Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.

@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000876.py
 model_file: models/montana/flathead/models-by-gers/7f756414-070e-49a8-8348-7e31ae20dcdc.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31140945789474
+  lat: 48.19552496842105
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000013000000bb03e1afee935cc000c1c1830b194840d1611976f3935cc02b1895d40919484055ede41df1935cc02bfbae08fe184840c1c01836ef935cc05a65a6b4fe18484045019134ee935cc0b0eb72a5f91848403b7f2436e9935cc00e4a9869fb18484070d4658cea935cc011efef2202194840e76388adea935cc08234081802194840edad92d9ea935cc0fec57df5021948403a8d599beb935cc0261f16c50619484046387705ec935cc05555c3d9081948402248ef65ec935cc0f5a276bf0a194840aa115553ed935cc0da4e006a0f1948402c5d667def935cc064f08ba60e19484050a91265ef935cc082ad122c0e194840784a62a4f2935cc005c078060d194840fb422333f2935cc0addc0bcc0a1948406217a0c8ee935cc0350296010c194840bb03e1afee935cc000c1c1830b194840
+  bbox:
+  - -114.3117347
+  - 48.1951186
+  - -114.3111091
+  - 48.1957829
+  index_anchor_offset_m: 7.79
 ---
 
 # 94000876 — City Water Department

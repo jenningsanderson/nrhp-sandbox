@@ -12,8 +12,8 @@ gers_id: 2f0663e1-2feb-45b5-a39f-732701ae6640
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1030227
-lat: 47.3146447
+lon: -114.10303963076923
+lat: 47.31465762307692
 eave_height_m: 9.25
 total_height_m: 29.5
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/73001053.py
 model_file: models/montana/lake/models-by-gers/2f0663e1-2feb-45b5-a39f-732701ae6640.gltf
 index: models/montana/lake/index.yaml
+anchor:
+  lon: -114.10303963076923
+  lat: 47.31465762307692
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000d0000005f56725f98865cc0937b702d49a847407b359b229b865cc02707fd964aa84740a469f57a9c865cc071b1fdbf45a8474017e98f7a99865cc05a75673744a847400b0dc4b299865cc0a85a666c43a84740caf2bfa698865cc0e45eaae342a8474088a70d3d98865cc0d720826044a84740015d459094865cc0b450d77f42a84740cc35165e93865cc03b6af1ce46a84740adb13a2897865cc040f3debd48a847405f8abcf696865cc0ecdade6e49a8474083740c2398865cc0bc0e8b074aa847405f56725f98865cc0937b702d49a84740
+  bbox:
+  - -114.1033008
+  - 47.3145294
+  - -114.1027446
+  - 47.3147763
+  index_anchor_offset_m: 1.92
 ---
 
 # 73001053 — St. Ignatius Mission

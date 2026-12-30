@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/76001128.py
 model_file: models/montana/silver_bow/models-by-gers/4eb84101-69b1-4c5e-97a8-6c5f7860cb28.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.54166774000001
+  lat: 46.01346424
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000b0becb56a8225cc031f614efb60147408ca03193a8225cc0d5acd804bd014740cb918433ae225cc0aba3f496bc014740b90f8af7ad225cc008ed3081b6014740b0becb56a8225cc031f614efb6014740
+  bbox:
+  - -112.5418824
+  - 46.0133821
+  - -112.5415246
+  - 46.0135809
+  index_anchor_offset_m: 3.36
 ---
 
 # 76001128 — Clark, Charles W., Mansion

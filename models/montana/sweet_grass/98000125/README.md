@@ -12,8 +12,8 @@ gers_id: e9aac07f-3c44-462f-8045-1abf1d09c29c
 status: finished
 publishable: true
 held_reason: null
-lon: -109.9536531
-lat: 45.8339135
+lon: -109.95361338571429
+lat: 45.8339545
 eave_height_m: 5.0
 total_height_m: 12.25
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98000125.py
 model_file: models/montana/sweet_grass/models-by-gers/e9aac07f-3c44-462f-8045-1abf1d09c29c.gltf
 index: models/montana/sweet_grass/index.yaml
+anchor:
+  lon: -109.95361338571429
+  lat: 45.8339545
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000675023e3077d5bc0fc47f0d0c1ea4640835726570c7d5bc058bf3edfbbea46405a547a5c0a7d5bc03651f0b9b8ea46404b15d6d7047d5bc09e31827cbfea46405c9434da057d5bc0d310fa3ec1ea464026361fd7067d5bc074982f2fc0ea4640675023e3077d5bc0fc47f0d0c1ea4640
+  bbox:
+  - -109.9538782
+  - 45.8337624
+  - -109.9534206
+  - 45.8340398
+  index_anchor_offset_m: 5.48
 ---
 
 # 98000125 — Big Timber Town Hall

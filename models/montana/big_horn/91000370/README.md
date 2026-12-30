@@ -12,8 +12,8 @@ gers_id: d4aa69b6-5e9f-4a3a-a6bf-499705f62242
 status: finished
 publishable: true
 held_reason: null
-lon: -107.6093579
-lat: 45.735476
+lon: -107.60934176
+lat: 45.73548546
 eave_height_m: 4.27
 total_height_m: 8.42
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000370.py
 model_file: models/montana/big_horn/models-by-gers/d4aa69b6-5e9f-4a3a-a6bf-499705f62242.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.60934176
+  lat: 45.73548546
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000007e6c3766fee65ac01679a3a025de46401196671401e75ac0e1c1058f25de46404d3beb0901e75ac01885138722de46408471265cfee65ac04e3cb19822de46407e6c3766fee65ac01679a3a025de4640
+  bbox:
+  - -107.6094409
+  - 45.7354287
+  - -107.6092749
+  - 45.7355233
+  index_anchor_offset_m: 1.63
 ---
 
 # 91000370 — Ebeling, William, House

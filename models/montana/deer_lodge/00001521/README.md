@@ -12,8 +12,8 @@ gers_id: 6b9629e1-572a-47b7-965a-40a07727aa05
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9587411
-lat: 46.1294315
+lon: -112.95873099999999
+lat: 46.129416000000006
 eave_height_m: 3.85
 total_height_m: 8.45
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00001521.py
 model_file: models/montana/deer_lodge/models-by-gers/6b9629e1-572a-47b7-965a-40a07727aa05.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95873099999999
+  lat: 46.129416000000006
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000dfe7e315b3d5cc0db519ca38e104740f5d555815a3d5cc08b18761893104740bf2cedd45c3d5cc073bc02d193104740d65416855d3d5cc0f279c5538f1047400dfe7e315b3d5cc0db519ca38e104740
+  bbox:
+  - -112.958833
+  - 46.129353
+  - -112.958649
+  - 46.129511
+  index_anchor_offset_m: 1.88
 ---
 
 # 00001521 — Collins, James V., House

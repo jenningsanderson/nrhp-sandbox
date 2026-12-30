@@ -12,8 +12,8 @@ gers_id: de1b2967-1c9d-4b11-8ee9-cf886e51e6ed
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1546601
-lat: 46.2421272
+lon: -114.15464638
+lat: 46.24213642
 eave_height_m: 7.25
 total_height_m: 9.05
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001279.py
 model_file: models/montana/ravalli/models-by-gers/de1b2967-1c9d-4b11-8ee9-cf886e51e6ed.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.15464638
+  lat: 46.24213642
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000c16fe8d2e4895cc0ddfb0a88ff1e4740b35c363ae7895cc0ad1b4a48ff1e47408aaf7614e7895cc0913c2185fc1e474097c228ade4895cc02b5d0bc4fc1e4740c16fe8d2e4895cc0ddfb0a88ff1e4740
+  bbox:
+  - -114.154738
+  - 46.2420813
+  - -114.1545823
+  - 46.2421732
+  index_anchor_offset_m: 1.47
 ---
 
 # 88001279 — Blood, Oliver, House

@@ -12,8 +12,8 @@ gers_id: 28533ac0-ec21-40f6-87d3-0d01d14af3db
 status: finished
 publishable: true
 held_reason: null
-lon: -107.607864
-lat: 45.7345
+lon: -107.60788520000001
+lat: 45.7344908
 eave_height_m: 4.76
 total_height_m: 7.6
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91000373.py
 model_file: models/montana/big_horn/models-by-gers/28533ac0-ec21-40f6-87d3-0d01d14af3db.gltf
 index: models/montana/big_horn/index.yaml
+anchor:
+  lon: -107.60788520000001
+  lat: 45.7344908
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000bebc00fbe8e65ac04c35b39602de46407978cf81e5e65ac04c35b39602de46407978cf81e5e65ac02db4739a05de4640bebc00fbe8e65ac02db4739a05de4640bebc00fbe8e65ac04c35b39602de4640
+  bbox:
+  - -107.60797
+  - 45.734454
+  - -107.607758
+  - 45.734546
+  index_anchor_offset_m: 1.94
 ---
 
 # 91000373 — Ping, J. J., House

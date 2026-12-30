@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000890.py
 model_file: models/montana/carbon/models-by-gers/0c4ae664-4ccf-4a6b-9c3b-c38a4ab064b0.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.97093216666667
+  lat: 45.48443983333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000006000000b7a1180f253e5bc0ec9c0bc803be4640224f37f5263e5bc088951b5602be4640a0be0a95243e5bc0d8a66730fcbd4640f6e8b23d1f3e5bc0595f6e4100be46407879df9d213e5bc0094e226706be4640b7a1180f253e5bc0ec9c0bc803be4640
+  bbox:
+  - -108.9711278
+  - 45.4842587
+  - -108.9706568
+  - 45.4845704
+  index_anchor_offset_m: 4.19
 ---
 
 # 86000890 — Rock Creek State Bank

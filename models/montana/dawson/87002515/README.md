@@ -12,8 +12,8 @@ gers_id: a34e90f8-7ef7-4405-a64f-0aecd5da9d12
 status: finished
 publishable: true
 held_reason: null
-lon: -104.7150245
-lat: 47.1060285
+lon: -104.7150038
+lat: 47.106031200000004
 eave_height_m: 4.03
 total_height_m: 9.5
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002515.py
 model_file: models/montana/dawson/models-by-gers/a34e90f8-7ef7-4405-a64f-0aecd5da9d12.gltf
 index: models/montana/dawson/index.yaml
+anchor:
+  lon: -104.7150038
+  lat: 47.106031200000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000508e0244c12d5ac05000c5c8928d4740cc61f71dc32d5ac0840d4faf948d47400d1d3ba8c42d5ac056f146e6918d4740904946cec22d5ac021e4bcff8f8d4740508e0244c12d5ac05000c5c8928d4740
+  bbox:
+  - -104.715128
+  - 47.105957
+  - -104.714921
+  - 47.1061
+  index_anchor_offset_m: 1.6
 ---
 
 # 87002515 — Blackstock Residence

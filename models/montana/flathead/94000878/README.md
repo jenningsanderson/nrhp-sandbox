@@ -12,8 +12,8 @@ gers_id: 0b4243ff-3e60-4b0e-864d-1755ce1a9e5d
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3155814
-lat: 48.2001396
+lon: -114.31553282
+lat: 48.2001372
 eave_height_m: 5.13
 total_height_m: 6.85
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000878.py
 model_file: models/montana/flathead/models-by-gers/0b4243ff-3e60-4b0e-864d-1755ce1a9e5d.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31553282
+  lat: 48.2001372
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000cad69f692e945cc08664b7859d1948405372f3322f945cc090769263a1194840cc47ad8b36945cc0557ebed29e194840fcfcf7e035945cc0630ad6389b194840cad69f692e945cc08664b7859d194840
+  bbox:
+  - -114.3158292
+  - 48.2000495
+  - -114.3153328
+  - 48.2002377
+  index_anchor_offset_m: 3.61
 ---
 
 # 94000878 — Continental Oil Company Warehouse and Garage

@@ -12,8 +12,8 @@ gers_id: e0a5521c-d3fe-4a8e-a72b-77213ce6666b
 status: finished
 publishable: true
 held_reason: null
-lon: -105.8427921
-lat: 46.4121925
+lon: -105.84277212222223
+lat: 46.41216022222222
 eave_height_m: 7.33
 total_height_m: 12.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/92000115.py
 model_file: models/montana/custer/models-by-gers/e0a5521c-d3fe-4a8e-a72b-77213ce6666b.gltf
 index: models/montana/custer/index.yaml
+anchor:
+  lon: -105.84277212222223
+  lat: 46.41216022222222
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000090000008db38e4fed755ac0b9d62835c5344740f596bc4bf3755ac00cd58338c534474054b6fe4cf3755ac05651723dc03447401fee8f9cf1755ac02dd2c43bc03447401fee8f9cf1755ac0aa0d4e44bf3447409e184806ef755ac0808ea042bf3447409e184806ef755ac0dfd8582ec0344740ecd2d050ed755ac04a19822dc03447408db38e4fed755ac0b9d62835c5344740
+  bbox:
+  - -105.8429749
+  - 46.4120868
+  - -105.8426093
+  - 46.4122687
+  index_anchor_offset_m: 3.88
 ---
 
 # 92000115 — Ursuline Convent of the Sacred Heart

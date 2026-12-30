@@ -12,8 +12,8 @@ gers_id: 832320c4-b978-4e83-942d-b71cfe270a11
 status: finished
 publishable: true
 held_reason: null
-lon: -108.1449028
-lat: 45.9500619
+lon: -108.14494278571429
+lat: 45.950045671428576
 eave_height_m: 3.57
 total_height_m: 5.0
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100001033.py
 model_file: models/montana/yellowstone/models-by-gers/832320c4-b978-4e83-942d-b71cfe270a11.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.14494278571429
+  lat: 45.950045671428576
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000070000000be3b89d47095bc0aba22e089bf9464041834d9d47095bc06a9f330e9af94640b935e9b644095bc028deb7109af946404ef5bfb744095bc009490b3c9cf94640ed56e07547095bc04b0a87399cf9464023f7747547095bc0aba22e089bf946400be3b89d47095bc0aba22e089bf94640
+  bbox:
+  - -108.1449961
+  - 45.9500139
+  - -108.144819
+  - 45.9500804
+  index_anchor_offset_m: 3.58
 ---
 
 # 100001033 — Huntley Project Office

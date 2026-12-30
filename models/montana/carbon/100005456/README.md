@@ -12,8 +12,8 @@ gers_id: f7f67866-252d-4927-86a9-334f62e96d54
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5576231
-lat: 45.2084555
+lon: -108.55763942857142
+lat: 45.20849121428571
 eave_height_m: 5.0
 total_height_m: 5.31
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100005456.py
 model_file: models/montana/carbon/models-by-gers/f7f67866-252d-4927-86a9-334f62e96d54.gltf
 index: models/montana/carbon/index.yaml
+anchor:
+  lon: -108.55763942857142
+  lat: 45.20849121428571
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000e10f9ab8b0235bc0cfb81567b19a46405e7699abb0235bc0ed050bccaf9a4640dbd9fc64b1235bc0ca8b4cc0af9a464010638852b1235bc095f48b6dad9a464065259cccae235bc07ee0cf95ad9a4640b23511ecae235bc0932a9b83b19a4640e10f9ab8b0235bc0cfb81567b19a4640
+  bbox:
+  - -108.5577023
+  - 45.2084176
+  - -108.5575439
+  - 45.2085423
+  index_anchor_offset_m: 4.15
 ---
 
 # 100005456 — Sage Creek Ranger Station

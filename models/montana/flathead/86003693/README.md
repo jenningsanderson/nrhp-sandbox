@@ -12,8 +12,8 @@ gers_id: c82beaa9-d4c8-4ba6-b75b-d22085221cd2
 status: finished
 publishable: true
 held_reason: null
-lon: -113.8337508
-lat: 48.6288093
+lon: -113.83374144999999
+lat: 48.62881633333333
 eave_height_m: 6.4
 total_height_m: 6.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86003693.py
 model_file: models/montana/flathead/models-by-gers/c82beaa9-d4c8-4ba6-b75b-d22085221cd2.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.83374144999999
+  lat: 48.62881633333333
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000006000000b39b74b65b755cc0ef9de2827d504840711c78b55c755cc0a2a476757d5048400ce13dac5c755cc0550d67237c504840546529a35b755cc0a306d3307c5048408400cfac5b755cc0ef9de2827d504840b39b74b65b755cc0ef9de2827d504840
+  bbox:
+  - -113.8337835
+  - 48.6287884
+  - -113.8337181
+  - 48.6288303
+  index_anchor_offset_m: 1.04
 ---
 
 # 86003693 — Mount Brown Fire Lookout

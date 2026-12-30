@@ -12,8 +12,8 @@ gers_id: 9cfe6250-59b7-49cd-b30f-4126c6e14954
 status: finished
 publishable: true
 held_reason: null
-lon: -111.038136
-lat: 45.678017
+lon: -111.03819355555555
+lat: 45.678027433333334
 eave_height_m: 8.46
 total_height_m: 17.75
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001820.py
 model_file: models/montana/gallatin/models-by-gers/9cfe6250-59b7-49cd-b30f-4126c6e14954.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03819355555555
+  lat: 45.678027433333334
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000009000000421a5fc573c25bc0b57691f8cbd64640be07f9ea74c25bc0dff53efacbd64640120654ee74c25bc0ac6aee8dc6d6464073aa6ba370c25bc02fede588c6d646403d0ad7a370c25bc0fa21db9ec5d646407bbe66b96cc25bc01264a99ac5d64640930035b56cc25bc0cd28f114cdd64640ad5a88c473c25bc008e57d1ccdd64640421a5fc573c25bc0b57691f8cbd64640
+  bbox:
+  - -111.0383869
+  - 45.6779054
+  - -111.037885
+  - 45.6781345
+  index_anchor_offset_m: 4.62
 ---
 
 # 87001820 — First Presbyterian Church

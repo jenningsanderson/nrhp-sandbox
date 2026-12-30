@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94001069.py
 model_file: models/montana/rosebud/models-by-gers/56b80823-d467-43b8-b581-78cde6bc14eb.gltf
 index: models/montana/rosebud/index.yaml
+anchor:
+  lon: -107.37400827142856
+  lat: 46.57752512857143
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/rosebud-chouteau-churn/phase1b.json
+  footprint_wkb_hex: 01030000000100000007000000ecbbc73eedd75ac0f9e2e6afeb4947407571c053edd75ac0aac99de3ed494740e91c4d3ff2d75ac09e35898bed49474007640a31f2d75ac05875560bec4947404fbae303f1d75ac0e02a4f20ec494740a8bd2dfdf0d75ac07604cb6ceb494740ecbbc73eedd75ac0f9e2e6afeb494740
+  bbox:
+  - -107.3741606
+  - 46.5774971
+  - -107.3738553
+  - 46.5775723
+  index_anchor_offset_m: 1.66
 ---
 
 # 94001069 — Wiley, Clark & Greening Bank

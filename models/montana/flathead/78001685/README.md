@@ -12,8 +12,8 @@ gers_id: c5e2e11e-bdc9-4830-b662-30a2f5491c16
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9765086
-lat: 48.4968049
+lon: -113.97646156
+lat: 48.49682308
 eave_height_m: 5.82
 total_height_m: 13.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/78001685.py
 model_file: models/montana/flathead/models-by-gers/c5e2e11e-bdc9-4830-b662-30a2f5491c16.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.97646156
+  lat: 48.49682308
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000500000050dd01437b7e5cc0b1c1c2499a3f4840a11408967e7e5cc07ad0a22d9d3f484052c4d8f8827e5cc0d27c8450943f4840cbec3da67f7e5cc0096ea46c913f484050dd01437b7e5cc0b1c1c2499a3f4840
+  bbox:
+  - -113.9767439
+  - 48.4966255
+  - -113.9762733
+  - 48.4969842
+  index_anchor_offset_m: 4.01
 ---
 
 # 78001685 — Belton Chalets

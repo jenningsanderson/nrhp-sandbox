@@ -9,8 +9,8 @@ gers_id: b494e79f-556e-48d7-9cb5-3283f9978dca
 status: finished
 publishable: true
 held_reason: null
-lon: -112.044766
-lat: 46.5894395
+lon: -112.04475221
+lat: 46.58943023
 eave_height_m: 2.71
 total_height_m: 9.0
 materials:
@@ -23,6 +23,19 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 package: stages.html (zip/S3, not in git)
+anchor:
+  lon: -112.04475221
+  lat: 46.58943023
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000a000000e8c2a3e8dc025cc0b8ff6dbb754b474017ceda12de025cc041e378f4754b4740a00d0a94de025cc0d225d2ec704b47401dbcc0f6dd025cc0e4349fce704b4740fa6f140fde025cc0dfed30dc6f4b4740cbc39d66dc025cc00e16a98b6f4b4740d1b1834adc025cc03d0ad7a3704b4740489dcab3dc025cc09d4022b7704b4740ad4ece50dc025cc03b12d495744b4740e8c2a3e8dc025cc0b8ff6dbb754b4740
+  bbox:
+  - -112.0448351
+  - 46.5893416
+  - -112.0446955
+  - 46.5895372
+  index_anchor_offset_m: 1.47
 ---
 
 # 06001187 Spalding--Gunn House — sculpting candidate (rebuild from scratch)
@@ -71,11 +84,11 @@ siding vs first-story brick not separable in one wall material.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
+painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)

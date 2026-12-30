@@ -12,8 +12,8 @@ gers_id: b1149cde-d292-496b-9f6b-4ea2d891fb2e
 status: finished
 publishable: true
 held_reason: null
-lon: -113.997744
-lat: 46.8552305
+lon: -113.9977652
+lat: 46.8552388
 eave_height_m: 6.09
 total_height_m: 8.8
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96000120.py
 model_file: models/montana/missoula/models-by-gers/b1149cde-d292-496b-9f6b-4ea2d891fb2e.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9977652
+  lat: 46.8552388
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000012143fc6dc7f5cc09e978a8d796d474012143fc6dc7f5cc0117349d5766d4740cccf0d4dd97f5cc0117349d5766d4740cccf0d4dd97f5cc09e978a8d796d474012143fc6dc7f5cc09e978a8d796d4740
+  bbox:
+  - -113.99785
+  - 46.855189
+  - -113.997638
+  - 46.855272
+  index_anchor_offset_m: 1.86
 ---
 
 # 96000120 — Bellows House

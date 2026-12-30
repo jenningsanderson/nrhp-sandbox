@@ -8,12 +8,12 @@ county: Fergus
 county_slug: fergus
 city: Lewistown
 address: 216 7th St., S.
-gers_id: cd920c2e-240e-4eb5-a554-ae4440ce8e0f
+gers_id: a4ea1073-686d-4906-b410-3c8d479a5623
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4292196
-lat: 47.0615326
+lon: -109.4279616
+lat: 47.060517600000004
 eave_height_m: 3.95
 total_height_m: 11.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -34,15 +35,28 @@ quality:
   judge_summary: null
 sculpt: sculpt.py
 source_script: pipeline/manual/80002413.py
-model_file: models/montana/fergus/models-by-gers/cd920c2e-240e-4eb5-a554-ae4440ce8e0f.gltf
+model_file: models/montana/fergus/models-by-gers/a4ea1073-686d-4906-b410-3c8d479a5623.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.4279616
+  lat: 47.060517600000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000f04fa912655b5bc08faa2688ba87474058ffe7305f5b5bc0a3cedc43c28747401b7fa2b2615b5bc0890ad5cdc5874740b3cf6394675b5bc075e61e12be874740f04fa912655b5bc08faa2688ba874740
+  bbox:
+  - -109.428197
+  - 47.06038
+  - -109.427685
+  - 47.060724
+  index_anchor_offset_m: 4.11
 ---
 
 # 80002413 — Fergus County Improvement Corporation Dormitory
 
 216 7th St., S., Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `cd920c2e-240e-4eb5-a554-ae4440ce8e0f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `a4ea1073-686d-4906-b410-3c8d479a5623`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002413.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

@@ -12,8 +12,8 @@ gers_id: dec4f9cc-1949-40e2-926a-000f5904da84
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9536224
-lat: 46.1286657
+lon: -112.95362976666667
+lat: 46.12866496666666
 eave_height_m: 5.74
 total_height_m: 11.4
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000677.py
 model_file: models/montana/deer_lodge/models-by-gers/dec4f9cc-1949-40e2-926a-000f5904da84.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95362976666667
+  lat: 46.12866496666666
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000875e3585043d5cc07fa6b9707b104740f6ab4a6c083d5cc0377ef2c17c10474025ff3806093d5cc080f4a85379104740d772c2df0a3d5cc0f7240bf379104740d00e13680b3d5cc005696be97610474031aa5670093d5cc0ff7d213f76104740fbc10a010a3d5cc0e919b105731047407a652838063d5cc0c0fc5fbf71104740875e3585043d5cc07fa6b9707b104740
+  bbox:
+  - -112.9538212
+  - 46.1284713
+  - -112.9534009
+  - 46.1288073
+  index_anchor_offset_m: 0.57
 ---
 
 # 86000677 — US Post Office--Anaconda Main

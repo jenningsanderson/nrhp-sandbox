@@ -12,8 +12,8 @@ gers_id: 0caf3567-4805-4f16-8cf2-984ee44a0949
 status: finished
 publishable: true
 held_reason: null
-lon: -109.4291362
-lat: 47.060634
+lon: -109.42913894
+lat: 47.06061204
 eave_height_m: 5.05
 total_height_m: 7.7
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85001408.py
 model_file: models/montana/fergus/models-by-gers/0caf3567-4805-4f16-8cf2-984ee44a0949.gltf
 index: models/montana/fergus/index.yaml
+anchor:
+  lon: -109.42913894
+  lat: 47.06061204
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000a5a54d30775b5bc0eccec941bf8747404df38e53745b5bc09cdd5a26c3874740f3fd79bf765b5bc0a637ed73c68747404bb0389c795b5bc0f6285c8fc2874740a5a54d30775b5bc0eccec941bf874740
+  bbox:
+  - -109.4292975
+  - 47.0605242
+  - -109.428975
+  - 47.0607438
+  index_anchor_offset_m: 2.44
 ---
 
 # 85001408 — Huntoon Residence

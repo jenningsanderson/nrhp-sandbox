@@ -12,8 +12,8 @@ gers_id: d3b7f0b6-30c4-45a5-9797-5b74efc852a9
 status: finished
 publishable: true
 held_reason: null
-lon: -110.8373295
-lat: 45.6711789
+lon: -110.83733036999999
+lat: 45.67119133
 eave_height_m: 2.59
 total_height_m: 7.19
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/81000349.py
 model_file: models/montana/gallatin/models-by-gers/d3b7f0b6-30c4-45a5-9797-5b74efc852a9.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -110.83733036999999
+  lat: 45.67119133
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000000a000000cbe48a4196b55bc0c345eee9ead546400cba731797b55bc0c345eee9ead546405fb532e197b55bc0ed0c535bead546407725130198b55bc08fc29a6fe9d54640e85322e497b55bc09bb80b83e8d54640adf6555e97b55bc06c4e14d7e7d546406cae3f2e96b55bc06c4e14d7e7d546407e33d6a395b55bc0ee409df2e8d546407e33d6a395b55bc00b54104dead54640cbe48a4196b55bc0c345eee9ead54640
+  bbox:
+  - -110.8374026
+  - 45.6711377
+  - -110.8372583
+  - 45.6712315
+  index_anchor_offset_m: 1.38
 ---
 
 # 81000349 — Malmborg School

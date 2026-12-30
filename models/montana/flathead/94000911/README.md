@@ -12,8 +12,8 @@ gers_id: dd7cf471-aee4-4a99-8f8c-65083a775450
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3129111
-lat: 48.1949426
+lon: -114.3130001
+lat: 48.194927983333336
 eave_height_m: 5.68
 total_height_m: 8.95
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: medium
@@ -39,6 +40,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000911.py
 model_file: models/montana/flathead/models-by-gers/dd7cf471-aee4-4a99-8f8c-65083a775450.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.3130001
+  lat: 48.194927983333336
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000006000000959a3dd00a945cc0b5e1b034f0184840525447d801945cc0f568aa27f31848404c4cbca802945cc02eb76a8df71848403c4f3c670b945cc04d66bcadf41848408f92b2a00b945cc0ee2f719af4184840959a3dd00a945cc0b5e1b034f0184840
+  bbox:
+  - -114.3132097
+  - 48.1948305
+  - -114.3126126
+  - 48.1950547
+  index_anchor_offset_m: 6.8
 ---
 
 # 94000911 — Sauser--Mercord Building

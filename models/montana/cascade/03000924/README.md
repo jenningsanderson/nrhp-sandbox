@@ -12,8 +12,8 @@ gers_id: 5560b269-83f6-4b44-aa5f-702b45500cd2
 status: finished
 publishable: true
 held_reason: null
-lon: -111.291076
-lat: 47.499504
+lon: -111.2910908
+lat: 47.499516799999995
 eave_height_m: 5.89
 total_height_m: 16.8
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03000924.py
 model_file: models/montana/cascade/models-by-gers/5560b269-83f6-4b44-aa5f-702b45500cd2.gltf
 index: models/montana/cascade/index.yaml
+anchor:
+  lon: -111.2910908
+  lat: 47.499516799999995
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000bf0e9c33a2d25bc066101fd8f1bf4740bf0e9c33a2d25bc0392861a6edbf47408544dac69fd25bc0392861a6edbf47408544dac69fd25bc066101fd8f1bf4740bf0e9c33a2d25bc066101fd8f1bf4740
+  bbox:
+  - -111.29115
+  - 47.49944
+  - -111.291002
+  - 47.499568
+  index_anchor_offset_m: 1.8
 ---
 
 # 03000924 — Union Bethel African Methodist Episcopal Church

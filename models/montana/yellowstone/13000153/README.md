@@ -12,8 +12,8 @@ gers_id: 2549b0e7-d913-45a6-b587-65d354c02125
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5067143
-lat: 45.782538
+lon: -108.50670117142856
+lat: 45.782642071428576
 eave_height_m: 6.5
 total_height_m: 21.3
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/13000153.py
 model_file: models/montana/yellowstone/models-by-gers/2549b0e7-d913-45a6-b587-65d354c02125.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50670117142856
+  lat: 45.782642071428576
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000700000027a3ca306e205bc0ab69cd4532e44640d0d1aa9674205bc0840200112ce44640b5430df06e205bc037001b1021e4464007a0ac7367205bc0a49de45828e44640812216316c205bc01620c0d831e44640271c30fe6c205bc0a4d46f7033e4464027a3ca306e205bc0ab69cd4532e44640
+  bbox:
+  - -108.507116
+  - 45.782259
+  - -108.5063142
+  - 45.7828198
+  index_anchor_offset_m: 11.55
 ---
 
 # 13000153 — Babcock Theatre Building

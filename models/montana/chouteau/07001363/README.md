@@ -12,8 +12,8 @@ gers_id: 9552c19d-e709-4b1a-a8df-be730a77cef1
 status: finished
 publishable: true
 held_reason: null
-lon: -110.2654989
-lat: 47.6024369
+lon: -110.26553403333334
+lat: 47.602436850000004
 eave_height_m: 3.19
 total_height_m: 7.2
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/07001363.py
 model_file: models/montana/chouteau/models-by-gers/9552c19d-e709-4b1a-a8df-be730a77cef1.gltf
 index: models/montana/chouteau/index.yaml
+anchor:
+  lon: -110.26553403333334
+  lat: 47.602436850000004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000600000059cfff6101915bc0683403a61dcd47402f50526001915bc087f7c19e1bcd4740ba8784effd905bc00475caa31bcd474050e09d7cfa905bc081f2d2a81bcd47407a5f4b7efa905bc0622f14b01dcd474059cfff6101915bc0683403a61dcd4740
+  bbox:
+  - -110.2657094
+  - 47.6024054
+  - -110.2652885
+  - 47.6024685
+  index_anchor_offset_m: 2.64
 ---
 
 # 07001363 — First National Bank of Geraldine

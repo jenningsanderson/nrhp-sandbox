@@ -12,8 +12,8 @@ gers_id: 12997ca3-ef53-4205-bf25-2a5b5f2b6c16
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9960528
-lat: 46.870132
+lon: -113.99610559999999
+lat: 46.870063457142855
 eave_height_m: 9.0
 total_height_m: 10.15
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96000547.py
 model_file: models/montana/missoula/models-by-gers/12997ca3-ef53-4205-bf25-2a5b5f2b6c16.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99610559999999
+  lat: 46.870063457142855
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000007000000c2c5e5d3be7f5cc0cc8af216596f474041f6d5b0ba7f5cc08d3a843b616f4740f1b677b2c07f5cc0a222f36d666f47400d37e0f3c37f5cc0db3928bc5f6f4740b58185ddc17f5cc0b2367cc15d6f4740eaf06b7fc27f5cc01eabef575c6f4740c2c5e5d3be7f5cc0cc8af216596f4740
+  bbox:
+  - -113.996335
+  - 46.8699063
+  - -113.9957697
+  - 46.8703134
+  index_anchor_offset_m: 8.58
 ---
 
 # 96000547 — Headquarters Building and Daily Company Annex

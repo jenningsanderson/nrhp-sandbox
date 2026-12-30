@@ -12,8 +12,8 @@ gers_id: 90b88dba-335d-4ffd-9f0a-5f57b906081d
 status: finished
 publishable: true
 held_reason: null
-lon: -113.993143
-lat: 46.8727655
+lon: -113.993174
+lat: 46.87279886
 eave_height_m: 9.27
 total_height_m: 9.27
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000656.py
 model_file: models/montana/missoula/models-by-gers/90b88dba-335d-4ffd-9f0a-5f57b906081d.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.993174
+  lat: 46.87279886
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000001aa8e738927f5cc02392d739bc6f4740ae19cf56947f5cc00807d6ccb56f4740761c9a0d8d7f5cc0ab3e575bb16f4740a7052ffa8a7f5cc01fcda2c1b76f47401aa8e738927f5cc02392d739bc6f4740
+  bbox:
+  - -113.9934289
+  - 46.8726
+  - -113.9928575
+  - 46.8729317
+  index_anchor_offset_m: 4.38
 ---
 
 # 90000656 — Lucy Building

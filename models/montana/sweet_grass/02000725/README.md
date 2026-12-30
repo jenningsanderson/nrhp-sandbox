@@ -12,8 +12,8 @@ gers_id: d3d10693-cbbb-4aa3-ab95-d5ac365931e3
 status: finished
 publishable: true
 held_reason: null
-lon: -109.9531315
-lat: 45.832506
+lon: -109.95308894
+lat: 45.83250916
 eave_height_m: 6.48
 total_height_m: 9.9
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/02000725.py
 model_file: models/montana/sweet_grass/models-by-gers/d3d10693-cbbb-4aa3-ab95-d5ac365931e3.gltf
 index: models/montana/sweet_grass/index.yaml
+anchor:
+  lon: -109.95308894
+  lat: 45.83250916
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000976f229ffc7c5bc0ec5a311290ea464042db2049ff7c5bc0133e004e94ea464034356497037d5bc0f21da10b8fea4640be69faec007d5bc0367bfbce8aea4640976f229ffc7c5bc0ec5a311290ea4640
+  bbox:
+  - -109.9533442
+  - 45.8323611
+  - -109.9529188
+  - 45.8326509
+  index_anchor_offset_m: 3.32
 ---
 
 # 02000725 — Carnegie Public Library

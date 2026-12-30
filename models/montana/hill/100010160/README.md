@@ -12,8 +12,8 @@ gers_id: 582c5e63-bb49-474e-9805-b953652bbb0a
 status: finished
 publishable: true
 held_reason: null
-lon: -109.6870293
-lat: 48.5420446
+lon: -109.68703738181817
+lat: 48.54206795454545
 eave_height_m: 8.05
 total_height_m: 15.4
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100010160.py
 model_file: models/montana/hill/models-by-gers/582c5e63-bb49-474e-9805-b953652bbb0a.gltf
 index: models/montana/hill/index.yaml
+anchor:
+  lon: -109.68703738181817
+  lat: 48.54206795454545
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000006c770fd0fd6b5bc062c90b9f6345484049145ad6fd6b5bc06a50340f604548402708686cf96b5bc09fd9bffc5f454840f5c4ce6ff36b5bc099a6bee25f454840257a19c5f26b5bc0db673ae05f4548408a9e4abcf26b5bc0c7a8216063454840edb0d359f76b5bc026df6c7363454840cf520d56f76b5bc0f02197ee6445484015585b0cf96b5bc0971e4df5644548406956b60ff96b5bc06ed3e98a634548406c770fd0fd6b5bc062c90b9f63454840
+  bbox:
+  - -109.687368
+  - 48.5419884
+  - -109.6866904
+  - 48.5421435
+  index_anchor_offset_m: 2.65
 ---
 
 # 100010160 — Northern Montana College Girls Residence Hall

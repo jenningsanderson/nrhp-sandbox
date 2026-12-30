@@ -12,8 +12,8 @@ gers_id: 91773c5a-4681-465d-a494-9a94f68efa43
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9915045
-lat: 46.872042
+lon: -113.99187155238096
+lat: 46.872002
 eave_height_m: 9.0
 total_height_m: 16.7
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001406.py
 model_file: models/montana/missoula/models-by-gers/91773c5a-4681-465d-a494-9a94f68efa43.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.99187155238096
+  lat: 46.872002
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000002000000150000009309aea8777f5cc020b3b3e89d6f47406f021df7777f5cc04bf0e1ed9c6f474067d47c957c7f5cc09c58969e9f6f4740798489f57c7f5cc0a9f2e2699e6f474072906b9e7e7f5cc0ba71416c9f6f474066b49fd67e7f5cc0e40a94b99e6f4740fa111a1c807f5cc073abd6789f6f47408d2441b8827f5cc0f48eae2d976f47407fa081fd7c7f5cc0b47d7ece936f47409184d8f47b7f5cc0ee5bad13976f47408c43a275797f5cc0cb15399f956f474003fe3a817a7f5cc0c1bba651926f4740dbe621ae777f5cc03f11d5a5906f47404f19a485707f5cc03904334ba76f47402ca85e6d7b7f5cc0d10c3dbdad6f474084e453b67e7f5cc03bfc3559a36f4740d8a667307c7f5cc0b37a87dba16f474098eb23a67a7f5cc03a4ceabaa66f47408fb16e17757f5cc0ac6f6072a36f4740ed3da6ff767f5cc01b248e869d6f47409309aea8777f5cc020b3b3e89d6f474005000000ae69392b7d7f5cc0714e362f986f47403bea9e2b807f5cc0e7ee29ef996f474089fdaf847f7f5cc0e6a03a0c9c6f4740de1e84807c7f5cc0d53b81559a6f4740ae69392b7d7f5cc0714e362f986f4740
+  bbox:
+  - -113.9923535
+  - 46.8716018
+  - -113.9912428
+  - 46.8724896
+  index_anchor_offset_m: 28.28
 ---
 
 # 79001406 — U.S. Post Office

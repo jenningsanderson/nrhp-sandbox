@@ -12,8 +12,8 @@ gers_id: b1a01b05-cb7c-4f76-9ed9-07c0d90a1024
 status: finished
 publishable: true
 held_reason: null
-lon: -104.5484648
-lat: 45.8904255
+lon: -104.54847296363637
+lat: 45.89039834545454
 eave_height_m: 5.0
 total_height_m: 4.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 4
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/15000815.py
 model_file: models/montana/carter/models-by-gers/b1a01b05-cb7c-4f76-9ed9-07c0d90a1024.gltf
 index: models/montana/carter/index.yaml
+anchor:
+  lon: -104.54847296363637
+  lat: 45.89039834545454
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000004bc8073d1b235ac0edc7dc6bf7f14640e15f048d19235ac01ee21fb6f4f14640ff1c8b1219235ac07198c349f5f14640ee6f1aec17235ac0f3e670adf6f1464006fa9f5717235ac05e0df560f7f14640bd9d8e111a235ac01adeacc1fbf14640401dead21a235ac0a20337f7fcf14640271d9bd31b235ac01adeacc1fbf14640b1790bda1a235ac03326b330faf14640da7f530e1c235ac010e03ebcf8f146404bc8073d1b235ac0edc7dc6bf7f14640
+  bbox:
+  - -104.5485874
+  - 45.8902805
+  - -104.5482997
+  - 45.8905324
+  index_anchor_offset_m: 3.07
 ---
 
 # 15000815 — First National Bank of Ekalaka and Rickard Hardware Store Building

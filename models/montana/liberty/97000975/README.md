@@ -12,8 +12,8 @@ gers_id: 71094751-0a3b-471a-909a-260090936421
 status: finished
 publishable: true
 held_reason: null
-lon: -110.9648935
-lat: 48.5130432
+lon: -110.96485574
+lat: 48.51305134
 eave_height_m: 5.0
 total_height_m: 7.7
 materials:
@@ -33,6 +33,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000975.py
 model_file: models/montana/liberty/models-by-gers/71094751-0a3b-471a-909a-260090936421.gltf
 index: models/montana/liberty/index.yaml
+anchor:
+  lon: -110.96485574
+  lat: 48.51305134
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000009ff29eb9bdbd5bc0544db5bbac41484042ee7d05c4bd5bc0f55e2118ac41484054fd4ae7c3bd5bc01422e010aa414840b1016c9bbdbd5bc0731074b4aa4148409ff29eb9bdbd5bc0544db5bbac414840
+  bbox:
+  - -110.9650892
+  - 48.5130025
+  - -110.9646977
+  - 48.5130839
+  index_anchor_offset_m: 2.93
 ---
 
 # 97000975 — First State Bank of Chester

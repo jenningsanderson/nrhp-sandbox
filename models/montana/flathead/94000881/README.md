@@ -12,8 +12,8 @@ gers_id: 1b8a7223-b491-44f9-94e0-13a28656dbe1
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3170736
-lat: 48.2041719
+lon: -114.31707835714285
+lat: 48.20417368571429
 eave_height_m: 5.75
 total_height_m: 8.0
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000881.py
 model_file: models/montana/flathead/models-by-gers/1b8a7223-b491-44f9-94e0-13a28656dbe1.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.31707835714285
+  lat: 48.20417368571429
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000007000000b5e622194d945cc0e4631cc81f1a4840ff62111e48945cc01943948a211a48404cfdbca948945cc04d648b49241a4840ce62731f4a945cc0712601c5231a4840fe14223b4a945cc0f3604150241a484032337dc04d945cc006007d11231a4840b5e622194d945cc0e4631cc81f1a4840
+  bbox:
+  - -114.3172456
+  - 48.2040949
+  - -114.3169017
+  - 48.2042332
+  index_anchor_offset_m: 0.4
 ---
 
 # 94000881 — Equity Supply Company Elevator and Creamery

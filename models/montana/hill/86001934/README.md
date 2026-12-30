@@ -12,8 +12,8 @@ gers_id: 0a32b89c-7fc6-4ee5-b9d3-37693ae06357
 status: finished
 publishable: true
 held_reason: null
-lon: -109.6772
-lat: 48.5491715
+lon: -109.6771784
+lat: 48.5491866
 eave_height_m: 5.0
 total_height_m: 8.45
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86001934.py
 model_file: models/montana/hill/models-by-gers/0a32b89c-7fc6-4ee5-b9d3-37693ae06357.gltf
 index: models/montana/hill/index.yaml
+anchor:
+  lon: -109.6771784
+  lat: 48.5491866
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000008718af79556b5bc08b36c7b94d4648407fd93d79586b5bc091f3fe3f4e4648406d54a703596b5bc0a52e19c74846484075931804566b5bc09f71e140484648408718af79556b5bc08b36c7b94d464840
+  bbox:
+  - -109.677308
+  - 48.54908
+  - -109.677092
+  - 48.549263
+  index_anchor_offset_m: 2.31
 ---
 
 # 86001934 — Carnegie Public Library

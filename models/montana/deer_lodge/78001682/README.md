@@ -12,8 +12,8 @@ gers_id: bade76bc-bd94-47bf-8f1f-502bc3a14338
 status: finished
 publishable: true
 held_reason: null
-lon: -112.9541002
-lat: 46.125139
+lon: -112.95409977777778
+lat: 46.12512244444444
 eave_height_m: 5.49
 total_height_m: 17.9
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 3
   confidence: high
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/78001682.py
 model_file: models/montana/deer_lodge/models-by-gers/bade76bc-bd94-47bf-8f1f-502bc3a14338.gltf
 index: models/montana/deer_lodge/index.yaml
+anchor:
+  lon: -112.95409977777778
+  lat: 46.12512244444444
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000f1845e7f123d5cc0282b86ab031047409f9273620f3d5cc04087f9f202104740c83f33880f3d5cc0e1b20a9b01104740b7088cf50d3d5cc0ee60c43e011047409a0986730d3d5cc01b498270051047404c38f4160f3d5cc00f9bc8cc051047401cb4571f0f3d5cc0bc404981051047409d2adf33123d5cc0a4e4d53906104740f1845e7f123d5cc0282b86ab03104740
+  bbox:
+  - -112.954254
+  - 46.125038
+  - -112.953946
+  - 46.12519
+  index_anchor_offset_m: 1.83
 ---
 
 # 78001682 — St. Mark's Episcopal Church

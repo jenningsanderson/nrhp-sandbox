@@ -12,8 +12,8 @@ gers_id: 2aa3952c-e078-4341-a111-5dbb3509f091
 status: finished
 publishable: true
 held_reason: null
-lon: -113.8811284
-lat: 48.4978452
+lon: -113.88111792
+lat: 48.49784674
 eave_height_m: 3.0
 total_height_m: 4.35
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -37,6 +38,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/01000037.py
 model_file: models/montana/flathead/models-by-gers/2aa3952c-e078-4341-a111-5dbb3509f091.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.88111792
+  lat: 48.49784674
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000009752978c63785cc0959ba8a5b93f4840025f76f464785cc07107454eba3f48403d77274465785cc04e1df521b93f4840d36a48dc63785cc007712f7ab83f48409752978c63785cc0959ba8a5b93f4840
+  bbox:
+  - -113.8811808
+  - 48.4978173
+  - -113.881076
+  - 48.4978731
+  index_anchor_offset_m: 0.79
 ---
 
 # 01000037 — Lincoln Creek Snowshoe Cabin

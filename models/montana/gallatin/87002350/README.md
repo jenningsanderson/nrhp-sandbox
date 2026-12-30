@@ -12,8 +12,8 @@ gers_id: db020989-defa-4fac-93ff-f4e068d22bf0
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0282232
-lat: 45.6820932
+lon: -111.02818568571429
+lat: 45.68206897142857
 eave_height_m: 6.0
 total_height_m: 7.15
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: low
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87002350.py
 model_file: models/montana/gallatin/models-by-gers/db020989-defa-4fac-93ff-f4e068d22bf0.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.02818568571429
+  lat: 45.68206897142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 010300000001000000070000003883bf5fccc15bc049d16f044ed74640c7269e58ccc15bc06c45f69c4fd74640b93bc670d0c15bc06c7308c14fd7464030b4df7fd0c15bc08b9823754cd74640af0f4647cdc15bc0c7269e584cd74640a9f34d3fcdc15bc0858dfc0b4ed746403883bf5fccc15bc049d16f044ed74640
+  bbox:
+  - -111.0283508
+  - 45.6820174
+  - -111.0280973
+  - 45.6821214
+  index_anchor_offset_m: 3.96
 ---
 
 # 87002350 — Peterson House

@@ -12,8 +12,8 @@ gers_id: 39b10b9c-9978-4fa3-a2c5-1cfaf5015a11
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7878931
-lat: 45.7640845
+lon: -112.78796418888889
+lat: 45.764093144444445
 eave_height_m: 7.55
 total_height_m: 45.7
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/80002432.py
 model_file: models/montana/silver_bow/models-by-gers/39b10b9c-9978-4fa3-a2c5-1cfaf5015a11.gltf
 index: models/montana/silver_bow/index.yaml
+anchor:
+  lon: -112.78796418888889
+  lat: 45.764093144444445
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000206a91a36f325cc03eb6c079cce146402a7c6c8173325cc0da80bee3cae14640660d839e72325cc0831953b0c6e1464053c1f23169325cc021eb048fcae1464053d55f0a6a325cc0c0eac891cee146408fab915d69325cc02b8716d9cee14640cf66d5e76a325cc0ec223b25d6e146409cca582371325cc0dba91496d3e14640206a91a36f325cc03eb6c079cce14640
+  bbox:
+  - -112.7882999
+  - 45.763876
+  - -112.7876706
+  - 45.7643477
+  index_anchor_offset_m: 5.6
 ---
 
 # 80002432 — Big Hole Pumpstation

@@ -4,7 +4,7 @@ Written 2026-12-29 for tranche A; NOT copied from pipeline/manual/12001086.py
 (old script read only as evidence docstring, plus index.yaml evidence and
 nomination text/photos fetched sequentially to .cache-nrhp-text/photos).
 Huseby House TEXT-ONLY (Photos placeholder): 1891 Second Empire 2-story brick stone basement north facade, entry NW porch+balcony, 13-light fixed west of entry, east 3-sided bay basement-2nd under small gable, modified saltbox copper-shingle front steep/shallow rear, brackets/cornices, sparse west/east windows, south sunroom. Footprint L; NW sliver neighbour left empty.
-Anchor (sculpt origin, models/model-anchors.json footprint ring vertex-mean):
+Anchor (sculpt origin, county index.yaml anchor footprint ring vertex-mean):
 lon -112.03160685714286, lat 46.58646685714286; GERS 38493b23-4cbe-466b-b57f-6ff81ed6bbc6;
 verified=True. Footprint pts below are metres
 east/north of that anchor. Stage: 1=massing/roof, 2=+openings/features/
@@ -183,5 +183,5 @@ SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, HEIG
 def main():
     cli_main(SPEC, build, HERE, choices=[1,2,3,4,5,6,7,8], description=__doc__,
              texture_from_stage=4, wall_color_from_stage=4,
-             wall_color=WALL4, extras_factory=lambda stage: {"held":True,"stage":stage,"overtureBuildingId":GERS,"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"textOnly":True,"stage8":"warm copper roof-material shingle panels over blue-grey accent courses; NW-arm decomposition boundary plinth/pier, arm left empty (merged-neighbour interpretation unverified, evidence kept); two-panel iteration-8; held pending judge","footprintDecomposition":{"mainBlock":"x[-2.38,8.86] y[-1.53,8.31]","bayPorch":"proud north y[8.31,10.3]","sunroom":"south strip y[-4.52,-1.53]","nwArm":"x[-5.29,-2.38] y[-1.53,8.31] left empty, merged-neighbour interpretation, no split candidate in latest Overture 2026-12-16.0"}}, compact=False, catch_value_error=True, final_stage=8)
+             wall_color=WALL4, extras_factory=lambda stage: {"held":True,"stage":stage,"overtureBuildingId":GERS,"sculptOriginLonLat":[ANCHOR_LON,ANCHOR_LAT],"textOnly":True,"stage8":"warm copper roof-material shingle panels over blue-grey accent courses; NW-arm decomposition boundary plinth/pier, arm left empty (merged-neighbour interpretation unverified, evidence kept); two-panel iteration-8; held pending judge","footprintDecomposition":{"mainBlock":"x[-2.38,8.86] y[-1.53,8.31]","bayPorch":"proud north y[8.31,10.3]","sunroom":"south strip y[-4.52,-1.53]","nwArm":"x[-5.29,-2.38] y[-1.53,8.31] left empty, merged-neighbour interpretation, no split candidate in latest Overture 2026-12-16.0"}}, compact=False, catch_value_error=True)
 if __name__=="__main__": main()

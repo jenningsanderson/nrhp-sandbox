@@ -12,8 +12,8 @@ gers_id: 095ab33c-fe19-432f-ab29-cf9945c28a62
 status: finished
 publishable: true
 held_reason: null
-lon: -114.325996
-lat: 48.1948515
+lon: -114.3260254
+lat: 48.1948412
 eave_height_m: 5.31
 total_height_m: 7.3
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000891.py
 model_file: models/montana/flathead/models-by-gers/095ab33c-fe19-432f-ab29-cf9945c28a62.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.3260254
+  lat: 48.1948412
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000500000070b4e386df945cc09225732cef1848407841446ada945cc0de8e705af0184840cc9bc3b5da945cc0d769a4a5f2184840c30e63d2df945cc0ba84436ff118484070b4e386df945cc09225732cef184840
+  bbox:
+  - -114.326161
+  - 48.194799
+  - -114.325831
+  - 48.194905
+  index_anchor_offset_m: 2.46
 ---
 
 # 94000891 — Hodgson House

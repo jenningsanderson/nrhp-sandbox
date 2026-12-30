@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001420.py
 model_file: models/montana/park/models-by-gers/1349eb8c-1ff2-4a8a-966f-6e05a39e82fd.gltf
 index: models/montana/park/index.yaml
+anchor:
+  lon: -110.56282740000002
+  lat: 45.646771799999996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000c217265305a45bc00bcf4bc5c6d246406fd74b5304a45bc02fa52e19c7d24640338b506c05a45bc07381cb63cdd2464086cb2a6c06a45bc050abe80fcdd24640c217265305a45bc00bcf4bc5c6d24640
+  bbox:
+  - -110.562892
+  - 45.646691
+  - -110.562764
+  - 45.646893
+  index_anchor_offset_m: 2.23
 ---
 
 # 79001420 — Urbach Cabin

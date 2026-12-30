@@ -12,8 +12,8 @@ gers_id: 7632e116-27ea-4eed-ae35-32ca3b6248d6
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5060963
-lat: 45.7848053
+lon: -108.50606694375
+lat: 45.78480604375
 eave_height_m: 12.67
 total_height_m: 13.6
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/72000739.py
 model_file: models/montana/yellowstone/models-by-gers/7632e116-27ea-4eed-ae35-32ca3b6248d6.gltf
 index: models/montana/yellowstone/index.yaml
+anchor:
+  lon: -108.50606694375
+  lat: 45.78480604375
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 0103000000010000001000000064062ae35f205bc00ab0d9db77e44640ecb886be60205bc092bbbec579e44640d2c034b165205bc094cd661f75e44640cb59e9ff66205bc0cff34cd477e44640d674988a68205bc0d52c866176e446409c7928c066205bc06c4084b872e44640efeab01d67205bc0cbec985f72e446408afac9bd65205bc08b93b1906fe44640ea78cc4065205bc08518f90670e4464073a48ee964205bc0447122556fe4464098e2056c62205bc007c3cab271e446408780e8ee5f205bc05fd4491174e44640bdaab35a60205bc0dc65bfee74e446409961a3ac5f205bc065d3009475e44640b1b7de8060205bc0f9bab14577e4464064062ae35f205bc00ab0d9db77e44640
+  bbox:
+  - -108.5063807
+  - 45.7846476
+  - -108.5058395
+  - 45.7849662
+  index_anchor_offset_m: 2.28
 ---
 
 # 72000739 — Billings Chamber of Commerce Building

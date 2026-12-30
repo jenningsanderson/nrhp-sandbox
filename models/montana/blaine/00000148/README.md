@@ -12,8 +12,8 @@ gers_id: 9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e
 status: finished
 publishable: true
 held_reason: null
-lon: -108.5329594
-lat: 48.0343469
+lon: -108.53295455384615
+lat: 48.034352261538466
 eave_height_m: 4.55
 total_height_m: 8.43
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 5
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/00000148.py
 model_file: models/montana/blaine/models-by-gers/9448d3b6-6c62-4bb1-b0cc-86caf6be1d4e.gltf
 index: models/montana/blaine/index.yaml
+anchor:
+  lon: -108.53295455384615
+  lat: 48.034352261538466
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000d0000000a4f43af1a225bc07eeab35e670448403a18fbdc1a225bc0d671fc50690448408cdcd3d51d225bc0caafd5d4680448405c131ca81d225bc0dd68b6e16604484032a8db7e1e225bc007ba51bf66044840a9adc7331e225bc0d913138a630448402c335b681d225bc01a03a1ab6304484092297a3b1d225bc092f7bbc1610448402207db3e1a225bc03379b93e62044840fed137691a225bc0dfd04a106404484011e4a08419225bc0087e0a36640448408ebdcdd119225bc07e18c682670448400a4f43af1a225bc07eeab35e67044840
+  bbox:
+  - -108.5331113
+  - 48.0342333
+  - -108.5328075
+  - 48.034464
+  index_anchor_offset_m: 0.69
 ---
 
 # 00000148 — Lodgepole Community Hall

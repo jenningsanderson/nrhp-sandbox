@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -40,6 +41,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86000367.py
 model_file: models/montana/flathead/models-by-gers/b2c6adc1-bf8f-4fd1-8407-7bfce3e9f522.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -113.42860742
+  lat: 48.73768388
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000050000000ac105346c5b5cc0da988d846c5e48402610c017705b5cc0205388916f5e48400767a66a715b5cc06ffc3f3d6c5e484015aea29a6d5b5cc006f69848695e48400ac105346c5b5cc0da988d846c5e4840
+  bbox:
+  - -113.4287974
+  - 48.737588
+  - -113.4284792
+  - 48.7377798
+  index_anchor_offset_m: 2.29
 ---
 
 # 86000367 — Saint Mary Ranger Station

@@ -12,8 +12,8 @@ gers_id: a6dc6bee-5620-4136-8f74-dbd2f8e6d530
 status: finished
 publishable: true
 held_reason: null
-lon: -112.7316916
-lat: 46.398563
+lon: -112.73171655555556
+lat: 46.39855177777778
 eave_height_m: 6.78
 total_height_m: 13.8
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79001422.py
 model_file: models/montana/powell/models-by-gers/a6dc6bee-5620-4136-8f74-dbd2f8e6d530.gltf
 index: models/montana/powell/index.yaml
+anchor:
+  lon: -112.73171655555556
+  lat: 46.39855177777778
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000344b02d4d42e5cc07616bd5301334740ace3f8a1d22e5cc005a3923a013347406bf46a80d22e5cc05070b1a2063347400a9e42aed42e5cc0c1e3dbbb06334740c3d7d7bad42e5cc09e4143ff043347407bf7c77bd52e5cc06fbda6070533474033315d88d52e5cc0ab23473a033347407b116dc7d42e5cc0dba7e33103334740344b02d4d42e5cc07616bd5301334740
+  bbox:
+  - -112.731783
+  - 46.398475
+  - -112.731598
+  - 46.398643
+  index_anchor_offset_m: 2.28
 ---
 
 # 79001422 — Coleman, William E., House

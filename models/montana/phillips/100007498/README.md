@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100007498.py
 model_file: models/montana/phillips/models-by-gers/771b3d57-9745-4aeb-9939-12f4f086179c.gltf
 index: models/montana/phillips/index.yaml
+anchor:
+  lon: -107.87193428571429
+  lat: 48.359227714285716
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 010300000001000000070000009cfa40f2cef75ac0ada580b4ff2d48404e4354e1cff75ac0ada580b4ff2d4840077de9edcff75ac089618731e92d48402e3d9aeac9f75ac0b8e52329e92d4840a587a1d5c9f75ac0e5d3635b062e48409cfa40f2cef75ac0b54fc763062e48409cfa40f2cef75ac0ada580b4ff2d4840
+  bbox:
+  - -107.872066
+  - 48.358678
+  - -107.871694
+  - 48.35957
+  index_anchor_offset_m: 23.03
 ---
 
 # 100007498 — Edwards & McLellan Block

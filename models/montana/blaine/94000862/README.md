@@ -12,8 +12,8 @@ gers_id: b19ee2a5-e721-435b-b817-5170631efb33
 status: finished
 publishable: true
 held_reason: null
-lon: -109.2325538
-lat: 48.5931807
+lon: -109.23255043636364
+lat: 48.5931709
 eave_height_m: 3.36
 total_height_m: 6.99
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -36,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000862.py
 model_file: models/montana/blaine/models-by-gers/b19ee2a5-e721-435b-b817-5170631efb33.gltf
 index: models/montana/blaine/index.yaml
+anchor:
+  lon: -109.23255043636364
+  lat: 48.5931709
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000b0000002d776682e14e5bc06f8912e3eb4b48404b4bf619e14e5bc06a9ec838eb4b4840f9dc09f6df4e5bc046c2ad71ec4b48409fbc7e77e14e5bc0bb48fce5ee4b4840c2ee8513e24e5bc0095c0d3fee4b4840f13ed873e34e5bc049fdab7df04b4840eaee95d4e44e5bc0157a5803ef4b4840fd906dcfe24e5bc09fdf9cb6eb4b4840d49e9273e24e5bc03a2e9919ec4b484063b83a00e24e5bc06accda5ceb4b48402d776682e14e5bc06f8912e3eb4b4840
+  bbox:
+  - -109.2327167
+  - 48.5931159
+  - -109.2324195
+  - 48.5932767
+  index_anchor_offset_m: 1.11
 ---
 
 # 94000862 — Dave's Texaco

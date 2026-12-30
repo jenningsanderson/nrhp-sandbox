@@ -12,8 +12,8 @@ gers_id: 1bdded14-def9-4548-b683-871088d3dca7
 status: finished
 publishable: true
 held_reason: null
-lon: -112.3479802
-lat: 48.6440492
+lon: -112.34799766
+lat: 48.64403376
 eave_height_m: 5.0
 total_height_m: 10.3
 materials:
@@ -34,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100007922.py
 model_file: models/montana/glacier/models-by-gers/1bdded14-def9-4548-b683-871088d3dca7.gltf
 index: models/montana/glacier/index.yaml
+anchor:
+  lon: -112.34799766
+  lat: 48.64403376
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000005000000d012bfbd46165cc0d40330af6d524840a8cd93c643165cc0da3631c96d5248404ee152df43165cc0d780adb77252484077267ed646165cc0660d839e72524840d012bfbd46165cc0d40330af6d524840
+  bbox:
+  - -112.3480736
+  - 48.6439723
+  - -112.3478867
+  - 48.6441259
+  index_anchor_offset_m: 2.14
 ---
 
 # 100007922 — River View Dairy Barn

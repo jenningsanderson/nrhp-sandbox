@@ -12,8 +12,8 @@ gers_id: 157a2862-3fa0-4a92-a3bc-b356a9649ded
 status: finished
 publishable: true
 held_reason: null
-lon: -114.3131343
-lat: 48.1995362
+lon: -114.3130925
+lat: 48.1995552
 eave_height_m: 5.99
 total_height_m: 9.19
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/94000889.py
 model_file: models/montana/flathead/models-by-gers/157a2862-3fa0-4a92-a3bc-b356a9649ded.gltf
 index: models/montana/flathead/index.yaml
+anchor:
+  lon: -114.3130925
+  lat: 48.1995552
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000006825adf806945cc00561b8848d19484064c279820e945cc042e1fd028b1948408e5bcccf0d945cc0a33d5e488719484092beff4506945cc0fb7cefca891948406825adf806945cc00561b8848d194840
+  bbox:
+  - -114.3133856
+  - 48.199441
+  - -114.3128829
+  - 48.1996313
+  index_anchor_offset_m: 3.75
 ---
 
 # 94000889 — Great Northern Railway Depot

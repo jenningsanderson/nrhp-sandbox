@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96001599.py
 model_file: models/montana/mineral/models-by-gers/4da67d00-e04a-4201-8af0-bfac43f9bf81.gltf
 index: models/montana/mineral/index.yaml
+anchor:
+  lon: -114.4814665
+  lat: 47.004781344444446
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 01030000000100000009000000d6935401d29e5cc0816e79f6a6804740159f4cedd69e5cc0d11a289595804740c58d5bcccf9e5cc08c7ad2d3918047408b64d9ddcd9e5cc0ff9254a698804740e9f3acffce9e5cc0cfc6003f99804740f06e6589ce9e5cc05776c1e09a8047400133dfc1cf9e5cc04b242c859b804740f6d5b03acd9e5cc0ffaf3a72a4804740d6935401d29e5cc0816e79f6a6804740
+  bbox:
+  - -114.4818681
+  - 47.0044503
+  - -114.4812762
+  - 47.0050953
+  index_anchor_offset_m: 11.9
 ---
 
 # 96001599 — Alberton School

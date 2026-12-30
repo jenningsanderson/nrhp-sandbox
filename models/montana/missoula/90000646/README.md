@@ -12,8 +12,8 @@ gers_id: 4cf85307-0b21-49ee-83a7-12d1b1944590
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9958046
-lat: 46.8698926
+lon: -113.9958770875
+lat: 46.869866737500004
 eave_height_m: 9.0
 total_height_m: 8.0
 materials:
@@ -37,6 +37,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/90000646.py
 model_file: models/montana/missoula/models-by-gers/4cf85307-0b21-49ee-83a7-12d1b1944590.gltf
 index: models/montana/missoula/index.yaml
+anchor:
+  lon: -113.9958770875
+  lat: 46.869866737500004
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 0103000000010000000800000075875e90be7f5cc0f9ed354e546f474077c7180eba7f5cc0b93e62aa4f6f4740a95ac125b67f5cc018ba6d3a5d6f474041f6d5b0ba7f5cc08d3a843b616f4740c2c5e5d3be7f5cc0cc8af216596f47405d2beb48bf7f5cc0807d1931586f47407b33c577bd7f5cc0b0abc953566f474075875e90be7f5cc0f9ed354e546f4740
+  bbox:
+  - -113.9960501
+  - 46.8696187
+  - -113.9954924
+  - 46.8701548
+  index_anchor_offset_m: 6.21
 ---
 
 # 90000646 — Hammond Arcade

@@ -12,8 +12,8 @@ gers_id: c8cde62c-ae1c-4cd3-879b-ff362de2d947
 status: finished
 publishable: true
 held_reason: null
-lon: -111.0391712
-lat: 45.6777436
+lon: -111.03918942857142
+lat: 45.677770485714284
 eave_height_m: 5.0
 total_height_m: 6.15
 materials:
@@ -24,7 +24,8 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
+  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
+    Status field (finished/held) is not a quality verdict.
   held_reason: null
   iterations: 2
   confidence: medium
@@ -38,6 +39,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/87001833.py
 model_file: models/montana/gallatin/models-by-gers/c8cde62c-ae1c-4cd3-879b-ff362de2d947.gltf
 index: models/montana/gallatin/index.yaml
+anchor:
+  lon: -111.03918942857142
+  lat: 45.677770485714284
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/tierc-t2/phase1b.json
+  footprint_wkb_hex: 01030000000100000007000000f184b93885c25bc0ec3026fdbdd646408a8d1e647ec25bc0ec0214d9bdd6464007f41d577ec25bc06da1759ec2d646403510262081c25bc04f5ab8acc2d64640b8921d1b81c25bc01e2c088ac4d64640f16db02685c25bc03ca1d79fc4d64640f184b93885c25bc0ec3026fdbdd64640
+  bbox:
+  - -111.0393812
+  - 45.6776687
+  - -111.0389612
+  - 45.6778755
+  index_anchor_offset_m: 3.29
 ---
 
 # 87001833 — Dokken--Nelson Funeral Home

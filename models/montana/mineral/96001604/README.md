@@ -12,8 +12,8 @@ gers_id: 6046420e-d4bb-45be-8b9f-af18988deec9
 status: finished
 publishable: true
 held_reason: null
-lon: -114.4746011
-lat: 47.0024141
+lon: -114.47458300000001
+lat: 47.00242282
 eave_height_m: 4.16
 total_height_m: 10.4
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/96001604.py
 model_file: models/montana/mineral/models-by-gers/6046420e-d4bb-45be-8b9f-af18988deec9.gltf
 index: models/montana/mineral/index.yaml
+anchor:
+  lon: -114.47458300000001
+  lat: 47.00242282
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-montana.json
+  footprint_wkb_hex: 010300000001000000050000002967de605e9e5cc0a110018750804740bd659824609e5cc09b4d918d51804740458b225a619e5cc0913bb6af4d804740b18c68965f9e5cc097fe25a94c8047402967de605e9e5cc0a110018750804740
+  bbox:
+  - -114.4746919
+  - 47.0023395
+  - -114.4745104
+  - 47.0024888
+  index_anchor_offset_m: 1.68
 ---
 
 # 96001604 — Methodist Church of Alberton

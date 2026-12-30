@@ -12,8 +12,8 @@ gers_id: ff7e35af-218d-4492-92be-4d8f202ddf97
 status: finished
 publishable: true
 held_reason: null
-lon: -114.1650164
-lat: 46.2523369
+lon: -114.16502418888889
+lat: 46.2523439
 eave_height_m: 4.59
 total_height_m: 6.85
 materials:
@@ -35,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/88001293.py
 model_file: models/montana/ravalli/models-by-gers/ff7e35af-218d-4492-92be-4d8f202ddf97.gltf
 index: models/montana/ravalli/index.yaml
+anchor:
+  lon: -114.16502418888889
+  lat: 46.2523439
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000009000000ff2a1b318e8a5cc085bb0e304e204740337dc04d908a5cc0a3d4b9fd4d20474057e07547908a5cc01a958a7c4d204740622cd32f918a5cc0fc1fbb664d20474045b7031a918a5cc003fdcfab4b2047406f224443908a5cc0f7f2f1bf4b204740fec5223c908a5cc0627bd22e4b20474094bcdf0d8e8a5cc06ee1d4624b204740ff2a1b318e8a5cc085bb0e304e204740
+  bbox:
+  - -114.1651115
+  - 46.2522944
+  - -114.1649203
+  - 46.2523861
+  index_anchor_offset_m: 0.98
 ---
 
 # 88001293 — Wallin, Frank, House

@@ -12,8 +12,8 @@ gers_id: 75ec4ec6-350d-45da-9b2c-fb962312605e
 status: finished
 publishable: true
 held_reason: null
-lon: -115.341907
-lat: 47.5930834
+lon: -115.34188878
+lat: 47.59308996
 eave_height_m: 5.55
 total_height_m: 8.1
 materials:
@@ -36,6 +36,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/86002761.py
 model_file: models/montana/sanders/models-by-gers/75ec4ec6-350d-45da-9b2c-fb962312605e.gltf
 index: models/montana/sanders/index.yaml
+anchor:
+  lon: -115.34188878
+  lat: 47.59308996
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: conflation/montana-review-queue.json
+  footprint_wkb_hex: 01030000000100000005000000f84f3750e0d55cc028dd4c3bebcb47400fe555e7e2d55cc06f8912e3ebcb47403ef3284be3d55cc0c4ef0115e9cb4740f2bd75b4e0d55cc07d433c6de8cb4740f84f3750e0d55cc028dd4c3bebcb4740
+  bbox:
+  - -115.3419979
+  - 47.5930306
+  - -115.341816
+  - 47.5931362
+  index_anchor_offset_m: 1.55
 ---
 
 # 86002761 — IOOF Lodge
