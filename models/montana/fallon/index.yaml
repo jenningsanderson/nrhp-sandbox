@@ -46,14 +46,15 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material slots
+      - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material
+        slots
       - Blade-sign and painted-sign lettering not modeled
       - South ground fenestration behind kitchen addition inferred
       - Interiors (Photos pp.17,19,21) not modeled
-      footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front plan well.
-        One-story kitchen addition, white sheds extend beyond straight south/west footprint edges (addition documented in
-        text/photos, absent from polygon). ML height 3.57m plainly wrong for two stories and rejected; parapet 8.35m by photo
-        proportion vs 14.6m front.
+      footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front
+        plan well. One-story kitchen addition, white sheds extend beyond straight south/west footprint
+        edges (addition documented in text/photos, absent from polygon). ML height 3.57m plainly wrong
+        for two stories and rejected; parapet 8.35m by photo proportion vs 14.6m front.
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001435.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001435.pdf
@@ -63,11 +64,13 @@ models:
         - Constructed of common bond brown brick
         - basically rectangular in form, two stories on a slightly raised stone foundation
         - built at a slightly convex angle and is wider at the front than at the back
-        - design incorporates recessed entrances and large panel glass windows with transoms on the street level
-        - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled butt brick bands the top
-          of most of the building
+        - design incorporates recessed entrances and large panel glass windows with transoms on the street
+          level
+        - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled butt
+          brick bands the top of most of the building
         - On the north elevation, there are twenty-four windows regularly spaced along both floors
-        - east elevation, there are four double hung windows one-over-one style with a fire escape door on the second floor
+        - east elevation, there are four double hung windows one-over-one style with a fire escape door
+          on the second floor
         - On the first floor, a one-story kitchen addition extends to the south
         - stepped parapet towards the front of the building
         photoPages:
@@ -79,8 +82,9 @@ models:
         - 11
         - 13
         - 15
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''brown'',
-        ''stories'': 2.0, ''photoBays'': 4, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+        ''brown'', ''stories'': 2.0, ''photoBays'': 4, ''photoRoof'': ''flat''}. Footprint/height Overture;
+        unseen elevations inferred.'
     metadata:
       gersId: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
       nrhp:
@@ -108,8 +112,9 @@ models:
         buildingId: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
         eaveHeightM: 3.57
         totalHeightM: 8.35
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''brown'',
-          ''stories'': 2.0, ''photoBays'': 4, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'',
+          ''color'': ''brown'', ''stories'': 2.0, ''photoBays'': 4, ''photoRoof'': ''flat''}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Baker
         county: Fallon
         address: 4 South Main St.
@@ -128,16 +133,18 @@ models:
             additions: small white shed/entry enclosure at far right of front facade
             bays: 4
             disagree: null
-            notes: Corner oblique view; bays counted on short front facade (4 upper windows), long side elevation has about
-              9 upper bays; 2-story dark brick
+            notes: Corner oblique view; bays counted on short front facade (4 upper windows), long side
+              elevation has about 9 upper bays; 2-story dark brick
             porch: no porch; recessed corner entrance under vertical HOTEL/CAFE sign
-            roof: flat roof behind parapet; polychromatic diamond-pattern brick band below cornice on both elevations
+            roof: flat roof behind parapet; polychromatic diamond-pattern brick band below cornice on
+              both elevations
             tower: null
             usable: true
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/04001435.py
+          review: public/data/nrhp-enrich/manual-review/04001435-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 2.0
@@ -149,8 +156,8 @@ models:
           gersId: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
           nrhpRef: '04001435'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/04001435
           materials:
             ref: '04001435'
@@ -164,8 +171,16 @@ models:
             eaveHeightM: 8.0
             totalHeightM: 8.35
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/04001435-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/04001435-render1.png
+            - public/data/nrhp-enrich/manual-review/04001435-render1-west.png
+            - public/data/nrhp-enrich/manual-review/04001435-render2.png
+            - public/data/nrhp-enrich/manual-review/04001435-render2-west.png
+            - public/data/nrhp-enrich/manual-review/04001435-photo-vs-render.png
             gaps:
-            - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material slots
+            - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material
+              slots
             - Blade-sign and painted-sign lettering not modeled
             - South ground fenestration behind kitchen addition inferred
             - Interiors (Photos pp.17,19,21) not modeled
@@ -199,32 +214,42 @@ models:
               - Constructed of common bond brown brick
               - basically rectangular in form, two stories on a slightly raised stone foundation
               - built at a slightly convex angle and is wider at the front than at the back
-              - design incorporates recessed entrances and large panel glass windows with transoms on the street level
-              - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled butt brick bands the
-                top of most of the building
+              - design incorporates recessed entrances and large panel glass windows with transoms on
+                the street level
+              - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled
+                butt brick bands the top of most of the building
               - On the north elevation, there are twenty-four windows regularly spaced along both floors
-              - east elevation, there are four double hung windows one-over-one style with a fire escape door on the second
-                floor
+              - east elevation, there are four double hung windows one-over-one style with a fire escape
+                door on the second floor
               - On the first floor, a one-story kitchen addition extends to the south
               - stepped parapet towards the front of the building
               overtureRelease: 2026-11-18.0
               gersId: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/04001435.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/04001435-render1.png
+              - public/data/nrhp-enrich/manual-review/04001435-render1-west.png
+              - public/data/nrhp-enrich/manual-review/04001435-render2.png
+              - public/data/nrhp-enrich/manual-review/04001435-render2-west.png
+              - public/data/nrhp-enrich/manual-review/04001435-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/04001435-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front plan
-              well. One-story kitchen addition, white sheds extend beyond straight south/west footprint edges (addition documented
-              in text/photos, absent from polygon). ML height 3.57m plainly wrong for two stories and rejected; parapet 8.35m
-              by photo proportion vs 14.6m front.
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex
+              wider-at-front plan well. One-story kitchen addition, white sheds extend beyond straight
+              south/west footprint edges (addition documented in text/photos, absent from polygon). ML
+              height 3.57m plainly wrong for two stories and rejected; parapet 8.35m by photo proportion
+              vs 14.6m front.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
         nrhpRef: '04001435'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/04001435
         materials:
           ref: '04001435'
@@ -238,8 +263,16 @@ models:
           eaveHeightM: 8.0
           totalHeightM: 8.35
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/04001435-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/04001435-render1.png
+          - public/data/nrhp-enrich/manual-review/04001435-render1-west.png
+          - public/data/nrhp-enrich/manual-review/04001435-render2.png
+          - public/data/nrhp-enrich/manual-review/04001435-render2-west.png
+          - public/data/nrhp-enrich/manual-review/04001435-photo-vs-render.png
           gaps:
-          - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material slots
+          - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material
+            slots
           - Blade-sign and painted-sign lettering not modeled
           - South ground fenestration behind kitchen addition inferred
           - Interiors (Photos pp.17,19,21) not modeled
@@ -273,25 +306,34 @@ models:
             - Constructed of common bond brown brick
             - basically rectangular in form, two stories on a slightly raised stone foundation
             - built at a slightly convex angle and is wider at the front than at the back
-            - design incorporates recessed entrances and large panel glass windows with transoms on the street level
-            - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled butt brick bands the
-              top of most of the building
+            - design incorporates recessed entrances and large panel glass windows with transoms on the
+              street level
+            - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled
+              butt brick bands the top of most of the building
             - On the north elevation, there are twenty-four windows regularly spaced along both floors
-            - east elevation, there are four double hung windows one-over-one style with a fire escape door on the second
-              floor
+            - east elevation, there are four double hung windows one-over-one style with a fire escape
+              door on the second floor
             - On the first floor, a one-story kitchen addition extends to the south
             - stepped parapet towards the front of the building
             overtureRelease: 2026-11-18.0
             gersId: 49f3a4df-77fc-4ba1-9727-e65ea9d706a3
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/04001435.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/04001435-render1.png
+            - public/data/nrhp-enrich/manual-review/04001435-render1-west.png
+            - public/data/nrhp-enrich/manual-review/04001435-render2.png
+            - public/data/nrhp-enrich/manual-review/04001435-render2-west.png
+            - public/data/nrhp-enrich/manual-review/04001435-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/04001435-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front plan well.
-            One-story kitchen addition, white sheds extend beyond straight south/west footprint edges (addition documented
-            in text/photos, absent from polygon). ML height 3.57m plainly wrong for two stories and rejected; parapet 8.35m
-            by photo proportion vs 14.6m front.
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front
+            plan well. One-story kitchen addition, white sheds extend beyond straight south/west footprint
+            edges (addition documented in text/photos, absent from polygon). ML height 3.57m plainly wrong
+            for two stories and rejected; parapet 8.35m by photo proportion vs 14.6m front.
       state: montana
       synthesis:
         name: Baker Hotel
@@ -317,6 +359,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/04001435.py
+        review: public/data/nrhp-enrich/manual-review/04001435-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 2.0
@@ -330,10 +373,11 @@ models:
           additions: small white shed/entry enclosure at far right of front facade
           bays: 4
           disagree: null
-          notes: Corner oblique view; bays counted on short front facade (4 upper windows), long side elevation has about
-            9 upper bays; 2-story dark brick
+          notes: Corner oblique view; bays counted on short front facade (4 upper windows), long side
+            elevation has about 9 upper bays; 2-story dark brick
           porch: no porch; recessed corner entrance under vertical HOTEL/CAFE sign
-          roof: flat roof behind parapet; polychromatic diamond-pattern brick band below cornice on both elevations
+          roof: flat roof behind parapet; polychromatic diamond-pattern brick band below cornice on both
+            elevations
           tower: null
           usable: true
       bestModel:
@@ -343,14 +387,15 @@ models:
         triangles: 1936
         iterations: 2
         gaps:
-        - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material slots
+        - Diamond band colors approximated (cream/dark diamonds) for red/gold butt brick; only 4 material
+          slots
         - Blade-sign and painted-sign lettering not modeled
         - South ground fenestration behind kitchen addition inferred
         - Interiors (Photos pp.17,19,21) not modeled
-        footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front plan well.
-          One-story kitchen addition, white sheds extend beyond straight south/west footprint edges (addition documented in
-          text/photos, absent from polygon). ML height 3.57m plainly wrong for two stories and rejected; parapet 8.35m by
-          photo proportion vs 14.6m front.
+        footprintMismatch: Footprint trapezoid (24.3m long, front 14.6m / rear 12.0m) fits convex wider-at-front
+          plan well. One-story kitchen addition, white sheds extend beyond straight south/west footprint
+          edges (addition documented in text/photos, absent from polygon). ML height 3.57m plainly wrong
+          for two stories and rejected; parapet 8.35m by photo proportion vs 14.6m front.
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001435.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001435.pdf
@@ -360,11 +405,13 @@ models:
           - Constructed of common bond brown brick
           - basically rectangular in form, two stories on a slightly raised stone foundation
           - built at a slightly convex angle and is wider at the front than at the back
-          - design incorporates recessed entrances and large panel glass windows with transoms on the street level
-          - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled butt brick bands the top
-            of most of the building
+          - design incorporates recessed entrances and large panel glass windows with transoms on the
+            street level
+          - polychromatic band of red and gold butt brick designed in an "x" pattern, and corbelled butt
+            brick bands the top of most of the building
           - On the north elevation, there are twenty-four windows regularly spaced along both floors
-          - east elevation, there are four double hung windows one-over-one style with a fire escape door on the second floor
+          - east elevation, there are four double hung windows one-over-one style with a fire escape door
+            on the second floor
           - On the first floor, a one-story kitchen addition extends to the south
           - stepped parapet towards the front of the building
           photoPages:
@@ -376,9 +423,28 @@ models:
           - 11
           - 13
           - 15
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/04001435.py
+    anchor:
+      lon: -104.27502946
+      lat: 46.36876108
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -104.275218
+      - 46.3686896
+      - -104.2749038
+      - 46.3688257
+      footprintWkbHex: 01030000000100000005000000f4a21b0698115ac0d929b1c6342f47405051f52b9d115ac050b637ae352f4740cdb7f41e9d115ac00a5e995c312f4740acdcb01298115ac00b308738312f4740f4a21b0698115ac0d929b1c6342f4740
+      indexAnchorOffsetM: 2.92
+      boundsCentreOffsetM: 2.21
+      widthRatio: 1.094
+      depthRatio: 1.248
+      nrhpRefs:
+      - '04001435'
+      name: Baker Hotel
   ba819061-68a4-42b4-8746-8dbf6938593d:
     gersId: ba819061-68a4-42b4-8746-8dbf6938593d
     nrhpRefs:
@@ -416,8 +482,8 @@ models:
       manual: true
       iterations: 2
       gaps: See REVIEW.md gaps section - MAJOR footprint mismatch, rematch required
-      footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail; model centered at origin,
-        rematch required before placement.
+      footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail; model
+        centered at origin, rematch required before placement.
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000946.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000946.pdf
@@ -429,15 +495,18 @@ models:
         - smooth, concrete belt course encircles the building at the first floor window sill level
         - second floor windows extend to the roof line
         - wood shingled, hipped roof has wide overhangs
-        - single, brick chimney is located in the center of the south wall and a galvanized ventilator rises near the center
-          of the roof
+        - single, brick chimney is located in the center of the south wall and a galvanized ventilator
+          rises near the center of the roof
         - Small, gable-front porches protect entrance doors on all four sides
         - porch on the east side...is open...supported by two round doric columns
         - Within the gable, "halftimbering" creates three panels filled with exposed aggregate
-        - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard siding
+        - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard
+          siding
         - west porch is identical in design to the east porch...lower portion is sided with clapboards
-        - exterior stairway to the basement, on the building's south side, was enclosed...walls are sided with clapboards
-        - Windows...double-hung with one-over-one sash. All the second floor windows have their original steel bars
+        - exterior stairway to the basement, on the building's south side, was enclosed...walls are sided
+          with clapboards
+        - Windows...double-hung with one-over-one sash. All the second floor windows have their original
+          steel bars
         photoPages:
         - 1
         - 3
@@ -445,8 +514,9 @@ models:
         - 7
         - 9
         - 11
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''pitched'',
-        ''stories'': 2.0, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'',
+        ''roofForm'': ''pitched'', ''stories'': 2.0, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: ba819061-68a4-42b4-8746-8dbf6938593d
       nrhp:
@@ -474,8 +544,9 @@ models:
         buildingId: ba819061-68a4-42b4-8746-8dbf6938593d
         eaveHeightM: 4.77
         totalHeightM: 9.36
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''pitched'',
-          ''stories'': 2.0, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'',
+          ''roofForm'': ''pitched'', ''stories'': 2.0, ''feature:porch'': True, ''photoBays'': 3}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Baker
         county: Fallon
         address: 723 S. Main
@@ -526,14 +597,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/98000946.py
+          review: public/data/nrhp-enrich/manual-review/98000946-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: ba819061-68a4-42b4-8746-8dbf6938593d
           nrhpRef: '98000946'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000946
           materials:
             ref: '98000946'
@@ -548,6 +620,12 @@ models:
             ridgeHeightM: 8.55
             totalHeightM: 9.36
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/98000946-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/98000946-render1.png
+            - public/data/nrhp-enrich/manual-review/98000946-render2.png
+            - public/data/nrhp-enrich/manual-review/98000946-render2-northwest.png
+            - public/data/nrhp-enrich/manual-review/98000946-photo-vs-render.png
             gaps: See REVIEW.md gaps section - MAJOR footprint mismatch, rematch required
             materials:
               nrhpRef: '98000946'
@@ -573,31 +651,41 @@ models:
               - smooth, concrete belt course encircles the building at the first floor window sill level
               - second floor windows extend to the roof line
               - wood shingled, hipped roof has wide overhangs
-              - single, brick chimney is located in the center of the south wall and a galvanized ventilator rises near the
-                center of the roof
+              - single, brick chimney is located in the center of the south wall and a galvanized ventilator
+                rises near the center of the roof
               - Small, gable-front porches protect entrance doors on all four sides
               - porch on the east side...is open...supported by two round doric columns
               - Within the gable, "halftimbering" creates three panels filled with exposed aggregate
-              - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard siding
+              - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with
+                clapboard siding
               - west porch is identical in design to the east porch...lower portion is sided with clapboards
-              - exterior stairway to the basement, on the building's south side, was enclosed...walls are sided with clapboards
-              - Windows...double-hung with one-over-one sash. All the second floor windows have their original steel bars
+              - exterior stairway to the basement, on the building's south side, was enclosed...walls
+                are sided with clapboards
+              - Windows...double-hung with one-over-one sash. All the second floor windows have their
+                original steel bars
               overtureRelease: 2026-11-18.0
               gersId: ba819061-68a4-42b4-8746-8dbf6938593d
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/98000946.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/98000946-render1.png
+              - public/data/nrhp-enrich/manual-review/98000946-render2.png
+              - public/data/nrhp-enrich/manual-review/98000946-render2-northwest.png
+              - public/data/nrhp-enrich/manual-review/98000946-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/98000946-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail; model centered at
-              origin, rematch required before placement.
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail;
+              model centered at origin, rematch required before placement.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: ba819061-68a4-42b4-8746-8dbf6938593d
         nrhpRef: '98000946'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98000946
         materials:
           ref: '98000946'
@@ -612,6 +700,12 @@ models:
           ridgeHeightM: 8.55
           totalHeightM: 9.36
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/98000946-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/98000946-render1.png
+          - public/data/nrhp-enrich/manual-review/98000946-render2.png
+          - public/data/nrhp-enrich/manual-review/98000946-render2-northwest.png
+          - public/data/nrhp-enrich/manual-review/98000946-photo-vs-render.png
           gaps: See REVIEW.md gaps section - MAJOR footprint mismatch, rematch required
           materials:
             nrhpRef: '98000946'
@@ -637,24 +731,34 @@ models:
             - smooth, concrete belt course encircles the building at the first floor window sill level
             - second floor windows extend to the roof line
             - wood shingled, hipped roof has wide overhangs
-            - single, brick chimney is located in the center of the south wall and a galvanized ventilator rises near the
-              center of the roof
+            - single, brick chimney is located in the center of the south wall and a galvanized ventilator
+              rises near the center of the roof
             - Small, gable-front porches protect entrance doors on all four sides
             - porch on the east side...is open...supported by two round doric columns
             - Within the gable, "halftimbering" creates three panels filled with exposed aggregate
-            - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard siding
+            - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard
+              siding
             - west porch is identical in design to the east porch...lower portion is sided with clapboards
-            - exterior stairway to the basement, on the building's south side, was enclosed...walls are sided with clapboards
-            - Windows...double-hung with one-over-one sash. All the second floor windows have their original steel bars
+            - exterior stairway to the basement, on the building's south side, was enclosed...walls are
+              sided with clapboards
+            - Windows...double-hung with one-over-one sash. All the second floor windows have their original
+              steel bars
             overtureRelease: 2026-11-18.0
             gersId: ba819061-68a4-42b4-8746-8dbf6938593d
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/98000946.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/98000946-render1.png
+            - public/data/nrhp-enrich/manual-review/98000946-render2.png
+            - public/data/nrhp-enrich/manual-review/98000946-render2-northwest.png
+            - public/data/nrhp-enrich/manual-review/98000946-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/98000946-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail; model centered at
-            origin, rematch required before placement.
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail;
+            model centered at origin, rematch required before placement.
       state: montana
       synthesis:
         name: Fallon County Jail
@@ -686,6 +790,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/98000946.py
+        review: public/data/nrhp-enrich/manual-review/98000946-REVIEW.md
       conflicts: []
       photoSynthesis:
         name: Fallon County Jail
@@ -729,8 +834,8 @@ models:
         triangles: 1186
         iterations: 2
         gaps: See REVIEW.md gaps section - MAJOR footprint mismatch, rematch required
-        footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail; model centered at origin,
-          rematch required before placement.
+        footprintMismatch: Manifest GERS polygon is 1976 courthouse complex (~83x87m), not 26ft jail;
+          model centered at origin, rematch required before placement.
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000946.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000946.pdf
@@ -742,15 +847,18 @@ models:
           - smooth, concrete belt course encircles the building at the first floor window sill level
           - second floor windows extend to the roof line
           - wood shingled, hipped roof has wide overhangs
-          - single, brick chimney is located in the center of the south wall and a galvanized ventilator rises near the center
-            of the roof
+          - single, brick chimney is located in the center of the south wall and a galvanized ventilator
+            rises near the center of the roof
           - Small, gable-front porches protect entrance doors on all four sides
           - porch on the east side...is open...supported by two round doric columns
           - Within the gable, "halftimbering" creates three panels filled with exposed aggregate
-          - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard siding
+          - north-facing porch...plain, gable front and exposed rafter tails, and is enclosed with clapboard
+            siding
           - west porch is identical in design to the east porch...lower portion is sided with clapboards
-          - exterior stairway to the basement, on the building's south side, was enclosed...walls are sided with clapboards
-          - Windows...double-hung with one-over-one sash. All the second floor windows have their original steel bars
+          - exterior stairway to the basement, on the building's south side, was enclosed...walls are
+            sided with clapboards
+          - Windows...double-hung with one-over-one sash. All the second floor windows have their original
+            steel bars
           photoPages:
           - 1
           - 3
@@ -758,6 +866,25 @@ models:
           - 7
           - 9
           - 11
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/98000946.py
+    anchor:
+      lon: -104.27635734347825
+      lat: 46.360473534782614
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -104.2767657
+      - 46.3600006
+      - -104.2756862
+      - 46.3607843
+      footprintWkbHex: 010300000001000000170000001de96745af115ac0dcb75a272e2e474050fb52e4b5115ac083b4102e2e2e47401a2dacc0b5115ac0a58faff3252e47406d116278b6115ac0c3d66ce5252e4740e4897b87b6115ac0266d4f351f2e4740f13ad164b5115ac0266d4f351f2e474038ea3246b5115ac02bc5e97f142e4740d4cb39c2b3115ac067817687142e4740d4cb39c2b3115ac0a8cc28f1142e4740b0b03b38b3115ac0a8cc28f1142e47407be29414b3115ac0cc69053c1f2e47401d700278b0115ac0eab0c22d1f2e47409aed0a7db0115ac04c1cd4d9242e47405fc1ec54af115ac06a6391cb242e4740dc3ef559af115ac099b3e32b262e474062abbafda8115ac0d5415e0f262e474062abbafda8115ac081fb4b9c262e4740583dbbd7a4115ac09f42098e262e4740cfb5d4e6a4115ac013190c642c2e474062abbafda8115ac06c1c565d2c2e47401bce46f8a8115ac084447f0d2d2e47409a66704aaf115ac0a28b3cff2c2e47401de96745af115ac0dcb75a272e2e4740
+      indexAnchorOffsetM: 18.39
+      boundsCentreOffsetM: 13.53
+      widthRatio: 0.145
+      depthRatio: 0.142
+      nrhpRefs:
+      - '98000946'
+      name: Fallon County Jail

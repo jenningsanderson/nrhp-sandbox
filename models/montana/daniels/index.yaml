@@ -50,17 +50,17 @@ models:
       - North-half stucco vs south clapboard not differentiated by material (single wall material)
       - Interior/floor-plan detail not modelled
       - Heights by photo proportion; Overture ML 5.88m rejected
-      footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
-        in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
-        of polygon left empty.'
+      footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings
+        (1-story neighbours in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge
+        direction and inset west; remainder of polygon left empty.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000535.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000535.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
         evidence:
         - two and a half story, wooden frame building
-        - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed and two
-          stories
+        - long, two and a half-story gable roofed mass composes the south half, while the north half is
+          flat roofed and two stories
         - building presents a clapboard false front to the street
         - full width, open, two-story porch with square wooden columns
         - original pair of windows, once centered in the false front, and now offset in the south portion
@@ -73,8 +73,9 @@ models:
         - 1
         - 3
         - 5
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''flat'',
-        ''stories'': 2.5, ''feature:porch'': True, ''photoBays'': 5}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'',
+        ''roofForm'': ''flat'', ''stories'': 2.5, ''feature:porch'': True, ''photoBays'': 5}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
       nrhp:
@@ -102,8 +103,9 @@ models:
         buildingId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
         eaveHeightM: 5.88
         totalHeightM: 9.4
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'', ''roofForm'': ''flat'',
-          ''stories'': 2.5, ''feature:porch'': True, ''photoBays'': 5}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''stucco'',
+          ''roofForm'': ''flat'', ''stories'': 2.5, ''feature:porch'': True, ''photoBays'': 5}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Scobey
         county: Daniels
         address: 213 Main St.
@@ -119,12 +121,13 @@ models:
           evidence: Photos PDF p.1
           name: Daniels County Courthouse
           photo:
-            additions: clapboard false front rising above porch roof with paired attic windows; side elevation shows gabled
-              main mass
+            additions: clapboard false front rising above porch roof with paired attic windows; side elevation
+              shows gabled main mass
             bays: 5
             disagree: null
-            notes: Corner view dated 4 5 '94 in image; DANIELS COUNTY COURT HOUSE lettering on porch frieze, Western false-front
-              form confirms text; flat-roofed north half not distinguishable in this view
+            notes: Corner view dated 4 5 '94 in image; DANIELS COUNTY COURT HOUSE lettering on porch frieze,
+              Western false-front form confirms text; flat-roofed north half not distinguishable in this
+              view
             porch: full-width two-story porch on square posts, hipped/shed porch roof
             roof: gable roof on main mass behind false front, visible on side elevation
             tower: null
@@ -133,14 +136,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/95000535.py
+          review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
           nrhpRef: '95000535'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
           materials:
             ref: '95000535'
@@ -154,6 +158,12 @@ models:
             eaveHeightM: 6.4
             totalHeightM: 9.4
             iterations: 3
+            review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/95000535-render1.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
             gaps:
             - Porch sign-panel lettering omitted (blank panels)
             - North-half stucco vs south clapboard not differentiated by material (single wall material)
@@ -176,13 +186,15 @@ models:
               - 6
               evidenceQuotes:
               - two and a half story, wooden frame building
-              - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed
-                and two stories
+              - long, two and a half-story gable roofed mass composes the south half, while the north
+                half is flat roofed and two stories
               - building presents a clapboard false front to the street
               - full width, open, two-story porch with square wooden columns
-              - original pair of windows, once centered in the false front, and now offset in the south portion
+              - original pair of windows, once centered in the false front, and now offset in the south
+                portion
               - primary entrance set off-center to the north
-              - large, square window openings divided vertically into two panes, with transoms across the top
+              - large, square window openings divided vertically into two panes, with transoms across
+                the top
               - north addition is finished with stucco. The roofline steps down toward the rear
               - rear door with wooden fire stairs opens on the second story
               - gabled vault appendage was tacked on at the rear, southwest corner
@@ -190,19 +202,26 @@ models:
               gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/95000535.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/95000535-render1.png
+              - public/data/nrhp-enrich/manual-review/95000535-render2.png
+              - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+              - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
-              in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
-              of polygon left empty.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings
+              (1-story neighbours in photos). Evidence form ~16m front x 20m deep aligned to footprint
+              east-edge direction and inset west; remainder of polygon left empty.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
         nrhpRef: '95000535'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
         materials:
           ref: '95000535'
@@ -216,6 +235,12 @@ models:
           eaveHeightM: 6.4
           totalHeightM: 9.4
           iterations: 3
+          review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/95000535-render1.png
+          - public/data/nrhp-enrich/manual-review/95000535-render2.png
+          - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+          - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
           gaps:
           - Porch sign-panel lettering omitted (blank panels)
           - North-half stucco vs south clapboard not differentiated by material (single wall material)
@@ -238,13 +263,15 @@ models:
             - 6
             evidenceQuotes:
             - two and a half story, wooden frame building
-            - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed and
-              two stories
+            - long, two and a half-story gable roofed mass composes the south half, while the north half
+              is flat roofed and two stories
             - building presents a clapboard false front to the street
             - full width, open, two-story porch with square wooden columns
-            - original pair of windows, once centered in the false front, and now offset in the south portion
+            - original pair of windows, once centered in the false front, and now offset in the south
+              portion
             - primary entrance set off-center to the north
-            - large, square window openings divided vertically into two panes, with transoms across the top
+            - large, square window openings divided vertically into two panes, with transoms across the
+              top
             - north addition is finished with stucco. The roofline steps down toward the rear
             - rear door with wooden fire stairs opens on the second story
             - gabled vault appendage was tacked on at the rear, southwest corner
@@ -252,12 +279,19 @@ models:
             gersId: 06fbd80c-76b6-4e78-a6da-a09af08095a3
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/95000535.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/95000535-render1.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2.png
+            - public/data/nrhp-enrich/manual-review/95000535-render2-rear.png
+            - public/data/nrhp-enrich/manual-review/95000535-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
-            in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
-            of polygon left empty.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings
+            (1-story neighbours in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge
+            direction and inset west; remainder of polygon left empty.'
       state: montana
       synthesis:
         name: Daniels County Courthouse
@@ -269,13 +303,15 @@ models:
           evidence: wooden frame building... Clapboard sided... north addition is finished with stucco
         roofForm:
           value: gable south half, flat north half
-          evidence: long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed
+          evidence: long, two and a half-story gable roofed mass composes the south half, while the north
+            half is flat roofed
         style:
           value: Western False Front frame
           evidence: surviving example of the Western False Front frame architecture
         features:
         - value: clapboard false front / false parapet
-          evidence: building presents a clapboard false front to the street... false wooden parapet finished the facade
+          evidence: building presents a clapboard false front to the street... false wooden parapet finished
+            the facade
         - value: full-width two-story porch, square columns
           evidence: full width, open, two-story porch with square wooden columns
         - value: wooden fire stairs at rear
@@ -285,17 +321,19 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/95000535.py
+        review: public/data/nrhp-enrich/manual-review/95000535-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
         name: Daniels County Courthouse
         photo:
-          additions: clapboard false front rising above porch roof with paired attic windows; side elevation shows gabled
-            main mass
+          additions: clapboard false front rising above porch roof with paired attic windows; side elevation
+            shows gabled main mass
           bays: 5
           disagree: null
-          notes: Corner view dated 4 5 '94 in image; DANIELS COUNTY COURT HOUSE lettering on porch frieze, Western false-front
-            form confirms text; flat-roofed north half not distinguishable in this view
+          notes: Corner view dated 4 5 '94 in image; DANIELS COUNTY COURT HOUSE lettering on porch frieze,
+            Western false-front form confirms text; flat-roofed north half not distinguishable in this
+            view
           porch: full-width two-story porch on square posts, hipped/shed porch roof
           roof: gable roof on main mass behind false front, visible on side elevation
           tower: null
@@ -311,22 +349,23 @@ models:
         - North-half stucco vs south clapboard not differentiated by material (single wall material)
         - Interior/floor-plan detail not modelled
         - Heights by photo proportion; Overture ML 5.88m rejected
-        footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings (1-story neighbours
-          in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge direction and inset west; remainder
-          of polygon left empty.'
+        footprintMismatch: 'MAJOR: Overture polygon ~33x26m irregular, merged with adjoining E/N buildings
+          (1-story neighbours in photos). Evidence form ~16m front x 20m deep aligned to footprint east-edge
+          direction and inset west; remainder of polygon left empty.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000535.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000535.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000535
           evidence:
           - two and a half story, wooden frame building
-          - long, two and a half-story gable roofed mass composes the south half, while the north half is flat roofed and
-            two stories
+          - long, two and a half-story gable roofed mass composes the south half, while the north half
+            is flat roofed and two stories
           - building presents a clapboard false front to the street
           - full width, open, two-story porch with square wooden columns
           - original pair of windows, once centered in the false front, and now offset in the south portion
           - primary entrance set off-center to the north
-          - large, square window openings divided vertically into two panes, with transoms across the top
+          - large, square window openings divided vertically into two panes, with transoms across the
+            top
           - north addition is finished with stucco. The roofline steps down toward the rear
           - rear door with wooden fire stairs opens on the second story
           - gabled vault appendage was tacked on at the rear, southwest corner
@@ -334,9 +373,28 @@ models:
           - 1
           - 3
           - 5
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/95000535.py
+    anchor:
+      lon: -105.42065584545453
+      lat: 48.7908212
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/montana-review-queue.json
+      bbox:
+      - -105.4208384
+      - 48.7907285
+      - -105.4203848
+      - 48.7909624
+      footprintWkbHex: 0103000000010000000b000000c32ee5d7ea5a5ac007ea9447376548403aec191deb5a5ac0a7ad11c13865484012efa595e75a5ac0125ecce03965484083482b63e85a5ac0ce2e84413e654840f1a611e9ed5a5ac02e0fe37f3c6548402d1e83baed5a5ac02fcd63833b654840a9392f04ef5a5ac08341881a3b6548407afd497cee5a5ac0fbf3233438654840daacfa5ced5a5ac05a86938f38654840e65ab400ed5a5ac0f0c16b9736654840c32ee5d7ea5a5ac007ea944737654840
+      indexAnchorOffsetM: 4.36
+      boundsCentreOffsetM: 4.87
+      widthRatio: 0.823
+      depthRatio: 0.871
+      nrhpRefs:
+      - '95000535'
+      name: Daniels County Courthouse
   9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5:
     gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
     nrhpRefs:
@@ -374,14 +432,15 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
-        within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
-      - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown, B/W photos);
-        dark shingled gables from photos.
-      - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
-        pattern, labeled.'
-      - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed shed
-        porch.
+      - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks
+        placed from text+photos within it, flagged. Text cardinal directions vs NE-SW rotation: front
+        modeled at NE end.'
+      - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original
+        color unknown, B/W photos); dark shingled gables from photos.
+      - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to
+        original fenestration pattern, labeled.'
+      - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure
+        shown as glazed shed porch.
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
@@ -392,20 +451,24 @@ models:
         - square main block with a cross gabled roof, and a projecting rear wing
         - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
         - stands on a coursed stone foundation
-        - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
-          and the main gable
-        - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto a balcony
-        - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+        - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of
+          projecting porches and the main gable
+        - main entrance is placed centrally on the first floor, directly above it a second floor doorway
+          opens onto a balcony
+        - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of
+          the main gable
         - shingled upper gable rounded in to frame a recessed, small, multi-light window
-        - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front by
-          a turned spindle railing
+        - porches are supported by gently battered square columns, with bases and caps; the balcony is
+          enclosed at front by a turned spindle railing
         - first floor doorway was framed by sidelights
-        - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced on
-          the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
-        - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+        - On the south and north elevations... In the main block fixed, transomed windows were originally
+          widely spaced on the first floor, with a pair of double-hung, 1-over-1 windows under the second
+          floor gable
+        - projecting rear wing is a single story and a half, with a shed porch fully extending along the
+          south side
         - small pedimented gabled dormer projects above the porch and houses a pair of windows
-        - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in the upper
-          gable end remains
+        - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window
+          opening in the upper gable end remains
         photoPages:
         - 1
         - 2
@@ -417,8 +480,9 @@ models:
         - 8
         - 9
         - 10
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''roofForm'': ''pitched'',
-        ''stories'': 2.5, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''roofForm'':
+        ''pitched'', ''stories'': 2.5, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
       nrhp:
@@ -446,8 +510,9 @@ models:
         buildingId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
         eaveHeightM: 4.31
         totalHeightM: 10.6
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''roofForm'': ''pitched'',
-          ''stories'': 2.5, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'',
+          ''roofForm'': ''pitched'', ''stories'': 2.5, ''feature:porch'': True}. Footprint/height Overture;
+          unseen elevations inferred.'
         city: Scobey
         county: Daniels
         address: Approximately 2 mi. W of MT 13 and 2 mi. SW of Scobey
@@ -465,10 +530,10 @@ models:
           photo:
             additions: projecting rear/side wing at right with lower gable
             bays: null
-            disagree: photo appears to show rear/side elevations, not principal front described in text; battered columns/balcony
-              not verifiable
-            notes: Heavily obscured by two large shrubs; dark-shingled upper gable walls over light lap siding; usable for
-              massing/roof only
+            disagree: photo appears to show rear/side elevations, not principal front described in text;
+              battered columns/balcony not verifiable
+            notes: Heavily obscured by two large shrubs; dark-shingled upper gable walls over light lap
+              siding; usable for massing/roof only
             porch: porch visible only at far left edge, partially obscured; front balcony not visible
             roof: steep cross-gabled roof confirmed, dark shingles, brick chimney at ridge
             tower: null
@@ -477,6 +542,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/97000503.py
+          review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 2.5
@@ -488,8 +554,8 @@ models:
           gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
           nrhpRef: '97000503'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
           materials:
             ref: '97000503'
@@ -502,18 +568,20 @@ models:
             triangles: 1012
             eaveHeightM: 6.1
             totalHeightM: 10.6
-            heightNote: Manual model from nomination Section 7 + photos pp.1,3,5,7; ML footprint rotated NE-SW ~23.5x10m (front
-              NE end), ML height 4.31m rejected for 2.5 stories, eave 6.1m/ridge 9.7m/chimney 10.6m inferred from photo proportions.
+            heightNote: Manual model from nomination Section 7 + photos pp.1,3,5,7; ML footprint rotated
+              NE-SW ~23.5x10m (front NE end), ML height 4.31m rejected for 2.5 stories, eave 6.1m/ridge
+              9.7m/chimney 10.6m inferred from photo proportions.
             iterations: 2
             gaps:
-            - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
-              within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
-            - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown,
-              B/W photos); dark shingled gables from photos.
-            - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
-              pattern, labeled.'
-            - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed
-              shed porch.
+            - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing
+              breaks placed from text+photos within it, flagged. Text cardinal directions vs NE-SW rotation:
+              front modeled at NE end.'
+            - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original
+              color unknown, B/W photos); dark shingled gables from photos.
+            - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer
+              to original fenestration pattern, labeled.'
+            - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure
+              shown as glazed shed porch.
             materials:
               nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
               textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
@@ -541,32 +609,41 @@ models:
               - square main block with a cross gabled roof, and a projecting rear wing
               - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
               - stands on a coursed stone foundation
-              - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
-                and the main gable
-              - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto
-                a balcony
-              - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+              - On the east elevation, the symmetrical design of the facade is dominated by the rooflines
+                of projecting porches and the main gable
+              - main entrance is placed centrally on the first floor, directly above it a second floor
+                doorway opens onto a balcony
+              - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that
+                of the main gable
               - shingled upper gable rounded in to frame a recessed, small, multi-light window
-              - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front
-                by a turned spindle railing
+              - porches are supported by gently battered square columns, with bases and caps; the balcony
+                is enclosed at front by a turned spindle railing
               - first floor doorway was framed by sidelights
-              - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced
-                on the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
-              - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+              - On the south and north elevations... In the main block fixed, transomed windows were originally
+                widely spaced on the first floor, with a pair of double-hung, 1-over-1 windows under the
+                second floor gable
+              - projecting rear wing is a single story and a half, with a shed porch fully extending along
+                the south side
               - small pedimented gabled dormer projects above the porch and houses a pair of windows
-              - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in
-                the upper gable end remains
+              - On the west elevation, a rear entrance opens from the first floor, northwest corner. The
+                window opening in the upper gable end remains
               gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+              review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/97000503-render1.png
+              - public/data/nrhp-enrich/manual-review/97000503-render2.png
+              - public/data/nrhp-enrich/manual-review/97000503-render2-south.png
               script: pipeline/manual/97000503.py
-            provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS
-              roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push.
+            provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo
+              loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator
+              merges manifest/by-GERS; no push.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
         nrhpRef: '97000503'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
         materials:
           ref: '97000503'
@@ -579,18 +656,20 @@ models:
           triangles: 1012
           eaveHeightM: 6.1
           totalHeightM: 10.6
-          heightNote: Manual model from nomination Section 7 + photos pp.1,3,5,7; ML footprint rotated NE-SW ~23.5x10m (front
-            NE end), ML height 4.31m rejected for 2.5 stories, eave 6.1m/ridge 9.7m/chimney 10.6m inferred from photo proportions.
+          heightNote: Manual model from nomination Section 7 + photos pp.1,3,5,7; ML footprint rotated
+            NE-SW ~23.5x10m (front NE end), ML height 4.31m rejected for 2.5 stories, eave 6.1m/ridge
+            9.7m/chimney 10.6m inferred from photo proportions.
           iterations: 2
           gaps:
-          - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
-            within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
-          - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown, B/W
-            photos); dark shingled gables from photos.
-          - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
-            pattern, labeled.'
-          - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed
-            shed porch.
+          - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks
+            placed from text+photos within it, flagged. Text cardinal directions vs NE-SW rotation: front
+            modeled at NE end.'
+          - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original
+            color unknown, B/W photos); dark shingled gables from photos.
+          - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer
+            to original fenestration pattern, labeled.'
+          - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure
+            shown as glazed shed porch.
           materials:
             nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/97000503
             textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
@@ -618,25 +697,34 @@ models:
             - square main block with a cross gabled roof, and a projecting rear wing
             - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
             - stands on a coursed stone foundation
-            - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
-              and the main gable
-            - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto a
-              balcony
-            - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+            - On the east elevation, the symmetrical design of the facade is dominated by the rooflines
+              of projecting porches and the main gable
+            - main entrance is placed centrally on the first floor, directly above it a second floor doorway
+              opens onto a balcony
+            - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that
+              of the main gable
             - shingled upper gable rounded in to frame a recessed, small, multi-light window
-            - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front
-              by a turned spindle railing
+            - porches are supported by gently battered square columns, with bases and caps; the balcony
+              is enclosed at front by a turned spindle railing
             - first floor doorway was framed by sidelights
-            - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced
-              on the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
-            - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+            - On the south and north elevations... In the main block fixed, transomed windows were originally
+              widely spaced on the first floor, with a pair of double-hung, 1-over-1 windows under the
+              second floor gable
+            - projecting rear wing is a single story and a half, with a shed porch fully extending along
+              the south side
             - small pedimented gabled dormer projects above the porch and houses a pair of windows
-            - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in the
-              upper gable end remains
+            - On the west elevation, a rear entrance opens from the first floor, northwest corner. The
+              window opening in the upper gable end remains
             gersId: 9e5f2a06-0c8b-49ba-9e7f-0635b1a2bcd5
+            review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/97000503-render1.png
+            - public/data/nrhp-enrich/manual-review/97000503-render2.png
+            - public/data/nrhp-enrich/manual-review/97000503-render2-south.png
             script: pipeline/manual/97000503.py
-          provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS
-            roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push.
+          provenanceNote: Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo
+            loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator
+            merges manifest/by-GERS; no push.
       state: montana
       synthesis:
         name: Daniels, Mansfield A., House
@@ -645,7 +733,8 @@ models:
           evidence: Daniels Residence is a 2½ story Craftsman style home of frame construction
         primaryMaterial:
           value: frame, narrow lap siding; shingled front gable
-          evidence: frame construction... clad with narrow gauge lap siding; wooden shingling trimmed the front gable
+          evidence: frame construction... clad with narrow gauge lap siding; wooden shingling trimmed
+            the front gable
         roofForm:
           value: cross-gabled
           evidence: square main block with a cross gabled roof, and a projecting rear wing
@@ -666,6 +755,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/97000503.py
+        review: public/data/nrhp-enrich/manual-review/97000503-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 2.5
@@ -678,10 +768,10 @@ models:
         photo:
           additions: projecting rear/side wing at right with lower gable
           bays: null
-          disagree: photo appears to show rear/side elevations, not principal front described in text; battered columns/balcony
-            not verifiable
-          notes: Heavily obscured by two large shrubs; dark-shingled upper gable walls over light lap siding; usable for massing/roof
-            only
+          disagree: photo appears to show rear/side elevations, not principal front described in text;
+            battered columns/balcony not verifiable
+          notes: Heavily obscured by two large shrubs; dark-shingled upper gable walls over light lap
+            siding; usable for massing/roof only
           porch: porch visible only at far left edge, partially obscured; front balcony not visible
           roof: steep cross-gabled roof confirmed, dark shingles, brick chimney at ridge
           tower: null
@@ -693,14 +783,15 @@ models:
         triangles: 1012
         iterations: 2
         gaps:
-        - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks placed from text+photos
-          within it, flagged. Text cardinal directions vs NE-SW rotation: front modeled at NE end.'
-        - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original color unknown, B/W
-          photos); dark shingled gables from photos.
-        - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to original fenestration
-          pattern, labeled.'
-        - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure shown as glazed
-          shed porch.
+        - 'Footprint is Microsoft ML only (no OSM), a plain rotated rectangle; porch/balcony/wing breaks
+          placed from text+photos within it, flagged. Text cardinal directions vs NE-SW rotation: front
+          modeled at NE end.'
+        - ML height 4.31 m rejected; heights inferred. Siding now steel/light per text+photos (original
+          color unknown, B/W photos); dark shingled gables from photos.
+        - 'Replacement casements in photos vs original fixed/transomed units in text: modeled closer to
+          original fenestration pattern, labeled.'
+        - Turned spindles, leaded diamond transoms, battered column taper simplified; rear porch enclosure
+          shown as glazed shed porch.
         footprintMismatch: null
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000503.pdf
@@ -711,20 +802,24 @@ models:
           - square main block with a cross gabled roof, and a projecting rear wing
           - clad with narrow gauge lap siding; wooden shingling trimmed the front gable
           - stands on a coursed stone foundation
-          - On the east elevation, the symmetrical design of the facade is dominated by the rooflines of projecting porches
-            and the main gable
-          - main entrance is placed centrally on the first floor, directly above it a second floor doorway opens onto a balcony
-          - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of the main gable
+          - On the east elevation, the symmetrical design of the facade is dominated by the rooflines
+            of projecting porches and the main gable
+          - main entrance is placed centrally on the first floor, directly above it a second floor doorway
+            opens onto a balcony
+          - angles of the first floor porch's hipped roof, and the pedimented balcony roof echo that of
+            the main gable
           - shingled upper gable rounded in to frame a recessed, small, multi-light window
-          - porches are supported by gently battered square columns, with bases and caps; the balcony is enclosed at front
-            by a turned spindle railing
+          - porches are supported by gently battered square columns, with bases and caps; the balcony
+            is enclosed at front by a turned spindle railing
           - first floor doorway was framed by sidelights
-          - On the south and north elevations... In the main block fixed, transomed windows were originally widely spaced
-            on the first floor, with a pair of double-hung, 1-over-1 windows under the second floor gable
-          - projecting rear wing is a single story and a half, with a shed porch fully extending along the south side
+          - On the south and north elevations... In the main block fixed, transomed windows were originally
+            widely spaced on the first floor, with a pair of double-hung, 1-over-1 windows under the second
+            floor gable
+          - projecting rear wing is a single story and a half, with a shed porch fully extending along
+            the south side
           - small pedimented gabled dormer projects above the porch and houses a pair of windows
-          - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window opening in the
-            upper gable end remains
+          - On the west elevation, a rear entrance opens from the first floor, northwest corner. The window
+            opening in the upper gable end remains
           photoPages:
           - 1
           - 2
@@ -736,9 +831,28 @@ models:
           - 8
           - 9
           - 10
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/97000503.py
+    anchor:
+      lon: -105.46501917777778
+      lat: 48.77314176666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -105.465141
+      - 48.77299
+      - -105.4648568
+      - 48.7732128
+      footprintWkbHex: 01030000000100000009000000e35b0eaac35d5ac0ab7c2a02f7624840673dc626c35d5ac06a317898f6624840d7c1c1dec45d5ac01f8c33e1f26248405bd7c3f2c25d5ac049111956f1624840b054bc36c05d5ac01c1e673ff7624840a977a7f1c15d5ac09f6c14a3f86248405503835ac25d5ac0a55d96c0f762484055e9dd0ec35d5ac03ad5b551f8624840e35b0eaac35d5ac0ab7c2a02f7624840
+      indexAnchorOffsetM: 5.36
+      boundsCentreOffsetM: 4.6
+      widthRatio: 1.004
+      depthRatio: 1.03
+      nrhpRefs:
+      - '97000503'
+      name: Daniels, Mansfield A., House
   d9896f9f-1d0f-466f-9b9b-d04f15424dba:
     gersId: d9896f9f-1d0f-466f-9b9b-d04f15424dba
     nrhpRefs:
@@ -746,9 +860,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m) gambrel barn;
-      identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit 2/5, sculpted model held
-      from manifest pending footprint redraw/rematch in latest Overture.
+    heldReason: ML footprint d9896f9f 9.3x30.8m/285m2 is longitudinal split/partial vs 54x84ft (16.5x25.6m)
+      gambrel barn; identity plausible (140 Tande Lane, LaPierre Barn place 45m E of NRHP point) but footprint-fit
+      2/5, sculpted model held from manifest pending footprint redraw/rematch in latest Overture.
     heldRefs:
     - 05000279
     staleHeldReason: null
@@ -786,10 +900,11 @@ models:
         areaM2: 285.0
         assumptive: true
         evidence:
-        - 'Candidate d9896f9f ML rectangle 9.3x30.8m/285m2 (97m SW, contains 140 Tande Lane) sculpted for judge: length fits
-          84ft N-S axis but width 9.3m vs 54ft/16.5m, longitudinal ML split/partial; footprint-fit 2/5 <2.5 demoted held'
-        - 6ad7f5c6 (65m, 120m2 diagonal) and 2e2035c2 (101m, 156m2) rejected split/ancillary fragments; place 'LaPierre Barn'
-          45m E of NRHP point has no footprint
+        - 'Candidate d9896f9f ML rectangle 9.3x30.8m/285m2 (97m SW, contains 140 Tande Lane) sculpted
+          for judge: length fits 84ft N-S axis but width 9.3m vs 54ft/16.5m, longitudinal ML split/partial;
+          footprint-fit 2/5 <2.5 demoted held'
+        - 6ad7f5c6 (65m, 120m2 diagonal) and 2e2035c2 (101m, 156m2) rejected split/ancillary fragments;
+          place 'LaPierre Barn' 45m E of NRHP point has no footprint
         candidates:
         - gers: 6ad7f5c6-a6a7-4aaa-84e6-2f5b71a050fb
           distM: 64.6
@@ -941,8 +1056,8 @@ models:
         materials: balloon-frame milled lumber, concrete foundation
         roof: gambrel wood shingles, E shed/N hip 1916 addition, cross-gabled louvered cupola
         style: banked gambrel barn 1910/1916
-        features: 54x84ft ridge 30ft, E/W loft dormer doors+ramps, S three bays center gabled extension, N sliding door/passage/transoms,
-          small 4-light windows
+        features: 54x84ft ridge 30ft, E/W loft dormer doors+ramps, S three bays center gabled extension,
+          N sliding door/passage/transoms, small 4-light windows
         quotes:
         - building measures fifty-four feet wide and is eighty-four feet long
         - rafters soar to the ridge thirty feet above the ground
@@ -965,8 +1080,9 @@ models:
         eaveHeightM: 3.9
         totalHeightM: 11.7
         script: pipeline/manual/05000279.py
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
-          review)
+        review: pipeline/manual-review/05000279-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
+          NOT independent review)
         scores:
           massingRoof: 3.5
           openingsBays: 3
@@ -977,13 +1093,17 @@ models:
         - 'HELD footprint-fit 2/5: thin split polygon cannot contain 54ft width + E/N additions'
         - Ramps/addition volumes omitted on narrow polygon
       provenance:
-        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
-          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
-          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
-          generator, no photo textures'
+        method: 'Tier C tranche5 east/north 2026-12-28: per-target NRHP point +1km envelopes, latest Overture
+          via STAC range-read (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke
+          from nomination text read + photos viewed, rooted in latest Overture footprint, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
         phase1: conflation/tierc-t5/phase1.json
         phase1b: conflation/tierc-t5/phase1b.json
         overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/05000279-render1.png
+        - pipeline/manual-review/05000279-render2.png
+        - pipeline/manual-review/05000279-render3.png
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCT5:
   date: '2026-12-28'
