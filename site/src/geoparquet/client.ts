@@ -5,12 +5,19 @@
 import { asyncBufferFromUrl, parquetMetadataAsync, parquetReadObjects } from 'hyparquet';
 import { decompress } from 'fzstd';
 
-// States on the map. Each has its own file, uploaded by publish-state-parquet;
-// upload a new state's file before adding it here.
-const STATES = ['montana', 'oregon', 'washington'];
-export const DEFAULT_PARQUET_URLS: string[] =
-  import.meta.env?.VITE_PARQUET_URL?.split(',') ??
-  STATES.map(state => `https://nrhp.yetigeolabs.com/${state}/latest.parquet`);
+const DATA = 'https://nrhp.yetigeolabs.com';
+// Used only if states.json can't be read.
+const FALLBACK_STATES = ['montana', 'oregon', 'washington', 'wyoming'];
+
+/** One file per published state. publish-state-parquet keeps states.json up to date. */
+export async function publishedFiles(): Promise<string[]> {
+  const override = import.meta.env?.VITE_PARQUET_URL;
+  if (override) return override.split(',');
+  const states: string[] = await fetch(`${DATA}/states.json`)
+    .then(async r => r.ok ? (await r.json()).states : FALLBACK_STATES)
+    .catch(() => FALLBACK_STATES);
+  return states.map(state => `${DATA}/${state}/latest.parquet`);
+}
 
 // build-state-parquet writes zstd. hyparquet itself handles uncompressed and snappy.
 const compressors = { ZSTD: (input: Uint8Array) => decompress(input) };
@@ -209,14 +216,18 @@ export class GeoParquetClient {
  *  be read is reported in `failed` and retried on the next query, so one
  *  missing state doesn't take down the others. */
 export class GeoParquetSet {
-  readonly clients: GeoParquetClient[];
+  clients: GeoParquetClient[] = [];   // empty until the list of files is read
   failed: string[] = [];
+  private ready: Promise<void>;
 
-  constructor(urls = DEFAULT_PARQUET_URLS) { this.clients = urls.map(url => new GeoParquetClient(url)); }
+  constructor(urls: string[] | Promise<string[]> = publishedFiles()) {
+    this.ready = Promise.resolve(urls).then(list => { this.clients = list.map(url => new GeoParquetClient(url)); });
+  }
 
   get footerReads() { return this.clients.reduce((n, c) => n + c.footerReads, 0); }
 
   private async each<T>(run: (client: GeoParquetClient) => Promise<T>): Promise<T[]> {
+    await this.ready;
     const results = await Promise.allSettled(this.clients.map(run));
     const ok: T[] = [], failed: string[] = []; let reason: unknown;
     results.forEach((r, i) => {

@@ -26,7 +26,8 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
   let startRef = new URLSearchParams(location.search).get('ref');
   const keepView = location.hash.length > 1;   // the URL already says where to look
   const map = new maplibregl.Map({ container, style,
-    center: [-110.0, 47.05], zoom: 6.2, maxPitch: 85, hash: true,
+    bounds: [[-125, 31], [-96, 49]],  // the western US, where the first states are
+    maxPitch: 85, hash: true,
     attributionControl: { customAttribution: '© Overture Maps Foundation' } });   // the models' footprints
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-right');
   map.addControl(new maplibregl.GeolocateControl(

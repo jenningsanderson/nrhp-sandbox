@@ -17,7 +17,8 @@ file) falls back to reading those columns from the parquet file itself.
 Range requests only for intersecting row groups, column-pruned
 (catalog vs model_blob), in-flight dedup, row-group cache.
 ModelLayer uses the same client for model blobs (cap 40 resident).
-Default parquet, one file per state (`STATES` in `src/geoparquet/client.ts`):
+Default parquet, one file per state listed in
+`https://nrhp.yetigeolabs.com/states.json`, which each publish updates:
 `https://nrhp.yetigeolabs.com/<state>/latest.parquet`
 (every model ships, quality columns noted; override with VITE_PARQUET_URL,
 comma-separated for several files).

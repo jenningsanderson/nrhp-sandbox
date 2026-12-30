@@ -13,7 +13,7 @@
 // (init), row-group bbox stats cached, range requests only for row groups
 // intersecting the requested bbox, column-pruned, deduped + cached.
 import type maplibregl from 'maplibre-gl';
-import { GeoParquetSet, DEFAULT_PARQUET_URLS, type Bbox } from './client.ts';
+import { GeoParquetSet, type Bbox } from './client.ts';
 
 export function tileBbox(z: number, x: number, y: number): Bbox {
   const n = 2 ** z;
@@ -24,7 +24,7 @@ export function tileBbox(z: number, x: number, y: number): Bbox {
 
 export class GeoParquetProtocol {
   readonly client: GeoParquetSet;
-  constructor(urls = DEFAULT_PARQUET_URLS) { this.client = new GeoParquetSet(urls); }
+  constructor(urls?: string[]) { this.client = new GeoParquetSet(urls); }
 
   /** Kick off the one-time footer reads; call at app init. */
   init() { return this.client.init(); }

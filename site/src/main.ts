@@ -15,15 +15,14 @@ const hud = document.getElementById('hud')!;
 const status = new StatusBar(hud);
 const detail = new DetailPanel(app);
 const protocol = new GeoParquetProtocol();
-const states = protocol.client.clients.length;
 const models: NrhpModel[] = [];
 let message = '', loaded = 0, done = false;
 const setStatus = (text = message) => {
   message = text;
-  const failed = protocol.client.failed.length;
+  const { clients: { length: states }, failed: { length: failed } } = protocol.client;
   const shown = message === ZOOMED_OUT && done && models.length
     ? `${models.length} manual models · zoom in to load them in place` : message;
-  status.set([shown, !done && `loading buildings (${loaded} of ${states} states)…`,
+  status.set([shown, !done && `loading buildings${states ? ` (${loaded} of ${states} states)` : ''}…`,
     done && failed && `${failed} state file${failed > 1 ? 's' : ''} failed to load`].filter(Boolean).join(' · '));
 };
 setStatus();

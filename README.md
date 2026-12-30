@@ -4,8 +4,7 @@ The goal of this project is to generate decent 3D models of buildings and
 structures on the [National Register of Historic Places](https://www.nps.gov/subjects/nationalregister/)
 (NRHP).
 
-**[See the models on the map](https://nrhp.yetigeolabs.com/)**:
-Montana, Oregon and Washington so far.
+**[See the models on the map](https://nrhp.yetigeolabs.com/)**.
 
 ## How it works
 
