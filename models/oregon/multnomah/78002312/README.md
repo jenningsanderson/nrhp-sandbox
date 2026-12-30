@@ -12,8 +12,8 @@ gers_id: b734988c-2a24-4513-bc8e-a20421e2eab4
 status: finished
 publishable: true
 held_reason: null
-lon: -122.70684384615384
-lat: 45.48742218461538
+lon: -122.70686106581546
+lat: 45.487438728935764
 eave_height_m: 6.0
 total_height_m: 8.8
 materials:
@@ -35,9 +35,9 @@ source_script: pipeline/manual/78002312.py
 model_file: models/oregon/multnomah/models-by-gers/b734988c-2a24-4513-bc8e-a20421e2eab4.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.70684384615384
-  lat: 45.48742218461538
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.70686106581546
+  lat: 45.487438728935764
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 0103000000010000000d0000003fe7c9903ead5ec0c2bdd7b562be4640e71a66683cad5ec099ba2bbb60be46404cfa7b293cad5ec033373a4261be4640417d70e33bad5ec00457790261be4640c4a6dfcf3aad5ec0e5efde5163be4640a6738fb63bad5ec06886432564be4640eeddd5613bad5ec0fc2b75da64be464034fdc8633cad5ec0f03504c765be4640e1b9522a3cad5ec06638544266be46405de96b4c3ead5ec07dfe203768be4640c2d952ac3fad5ec0d236fe4465be4640b7a79a0f3ead5ec09db3aaca63be46403fe7c9903ead5ec0c2bdd7b562be4640
@@ -46,7 +46,7 @@ anchor:
   - 45.487327
   - -122.7067146
   - 45.4875554
-  index_anchor_offset_m: 2.27
+  index_anchor_offset_m: 0.0
 ---
 
 # 78002312 — Dosch, Henry E., House

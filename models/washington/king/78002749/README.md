@@ -12,8 +12,8 @@ gers_id: bfc0ed92-1b86-4d9a-86c3-4d056af82a04
 status: finished
 publishable: true
 held_reason: null
-lon: -122.33198808571429
-lat: 47.603777228571424
+lon: -122.3319873
+lat: 47.6037895
 eave_height_m: 31.4
 total_height_m: 34.6
 materials:
@@ -37,9 +37,9 @@ source_script: pipeline/manual/78002749.py
 model_file: models/washington/king/models-by-gers/bfc0ed92-1b86-4d9a-86c3-4d056af82a04.gltf
 index: models/washington/king/index.yaml
 anchor:
-  lon: -122.33198808571429
-  lat: 47.603777228571424
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.3319873
+  lat: 47.6037895
+  method: footprint-ring-vertex-mean, closing vertex excluded (sculpt origin)
   verified: true
   footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
   footprint_wkb_hex: 0103000000010000000e00000098158a743f955ec0f525c05543cd47406e7fd3603f955ec0d8de026443cd4740efcfa0fc38955ec099f628b748cd4740d69ea39f3a955ec0e56d5b4a4ccd4740996379573d955ec035f8b13852cd4740bc783f6e3f955ec07e96427b50cd47403807191241955ec00d85741d4fcd47408453d5ba43955ec008a062e64ccd47407e9301fb43955ec0d3bab2b04ccd474009cecfc33f955ec049522d7d43cd47405cb521b53f955ec0015eb06543cd4740331f6ba13f955ec0f525c05543cd47404b4a308b3f955ec078a8b75043cd474098158a743f955ec0f525c05543cd4740
@@ -48,7 +48,7 @@ anchor:
   - 47.6036168
   - -122.3316032
   - 47.6040717
-  index_anchor_offset_m: 1.36
+  index_anchor_offset_m: 0.0
 ---
 
 # 78002749 — Arctic Building

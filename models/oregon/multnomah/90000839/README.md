@@ -12,8 +12,8 @@ gers_id: 2a876780-ead0-4dd1-a0f3-55f22163b447
 status: finished
 publishable: true
 held_reason: null
-lon: -122.70754932272729
-lat: 45.53077893636364
+lon: -122.70757211826795
+lat: 45.53076755394166
 eave_height_m: 5.6
 total_height_m: 9.0
 materials:
@@ -35,9 +35,9 @@ source_script: pipeline/manual/90000839.py
 model_file: models/oregon/multnomah/models-by-gers/2a876780-ead0-4dd1-a0f3-55f22163b447.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.70754932272729
-  lat: 45.53077893636364
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.70757211826795
+  lat: 45.53076755394166
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 01030000000100000016000000b1f3db7c48ad5ec0136ee81cf2c346401c4b0e8e48ad5ec007921c55f2c34640dbe5b6d848ad5ec0a2e018b8f2c34640348a405049ad5ec0313fdc7af2c34640e0a2ee5e49ad5ec084e11236f2c346405d4e098849ad5ec0c0cbb161f2c3464051e56a1a4aad5ec05bf2d313f1c34640d4ac7d4b4aad5ec096dc723ff1c34640bc500a044bad5ec0203c7f7fefc34640e101afe048ad5ec0690822e6edc34640229518ba48ad5ec039e0a936eec3464023c6c61748ad5ec0a4c4aeededc34640b2248ada47ad5ec0d32ea699eec346403b9567b947ad5ec09844076eeec346408e7cb9aa47ad5ec044a2d0b2eec34640b8e45d9a47ad5ec0b6e7e8a7eec34640713898f246ad5ec0debc827ef0c34640ac0b2e0c47ad5ec0ccdbc7c0f0c346407066aa1647ad5ec0fc17ad48f1c346402f01536147ad5ec0252191b6f1c346407035fcb847ad5ec09033a891f1c34640b1f3db7c48ad5ec0136ee81cf2c34640
@@ -46,7 +46,7 @@ anchor:
   - 45.5306976
   - -122.7074553
   - 45.5308447
-  index_anchor_offset_m: 2.18
+  index_anchor_offset_m: 0.0
 ---
 
 # 90000839 — Ducey, Elizabeth, House

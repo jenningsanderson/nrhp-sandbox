@@ -16,7 +16,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
-REF='100004297'; EAVE=10.4; AZ=235
+REF='100004297'; EAVE=10.4
 b=B(REF,wall=(0.88,0.84,0.74),roof=(0.42,0.22,0.16),trim=(0.30,0.18,0.14),accent=(0.16,0.22,0.28))
 b.colors['brick']=(0.45,0.28,0.22)
 b.walls(EAVE)
@@ -53,5 +53,4 @@ b.tri("trim",[-14.6,10.4,-1.4],[-14.6,10.4,-7.8],[-14.6,12.2,-4.6])
 # JUDGE render2 fixes (iter3):
 # roof junction caps: central ridge raised to wing ridges
 roof_prism(b,-2.0,5.2,19.0,24.0,12.2,13.45,yaw=math.pi/2,hip=True)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

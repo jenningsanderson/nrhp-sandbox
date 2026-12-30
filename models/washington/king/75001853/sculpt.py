@@ -16,7 +16,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
-REF='75001853'; EAVE=17.5; AZ=305
+REF='75001853'; EAVE=17.5
 b=B(REF,wall=(0.52,0.30,0.22),roof=(0.30,0.27,0.25),trim=(0.62,0.42,0.32),accent=(0.16,0.20,0.24))
 b.walls(EAVE); b.flat_roof(EAVE)
 # parapet band + corbel strips on facade e2
@@ -54,5 +54,4 @@ b.tri("trim",b.P([ex-1.4,ey-0.6],5.6),b.P([ex+0.6,ey+1.2],5.6),b.P([ex,ey],6.7))
 a,bb=b.edges()[2]; nn,L=b.outward(a,bb)
 for h0 in (9.45,13.65):
     b.quad("trim",b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0+0.5),b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0+0.5))
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

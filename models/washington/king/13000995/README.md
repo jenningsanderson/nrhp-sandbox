@@ -12,8 +12,8 @@ gers_id: ceaead75-987f-4164-be4c-5870d7214b25
 status: finished
 publishable: true
 held_reason: null
-lon: -122.28190979375
-lat: 47.72560659375
+lon: -122.2819062
+lat: 47.7256115
 eave_height_m: 3.15
 total_height_m: 5.0
 materials:
@@ -37,9 +37,9 @@ source_script: pipeline/manual/13000995.py
 model_file: models/washington/king/models-by-gers/ceaead75-987f-4164-be4c-5870d7214b25.gltf
 index: models/washington/king/index.yaml
 anchor:
-  lon: -122.28190979375
-  lat: 47.72560659375
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.2819062
+  lat: 47.7256115
+  method: footprint-ring-vertex-mean, closing vertex excluded (sculpt origin)
   verified: true
   footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
   footprint_wkb_hex: 01030000000100000010000000a7eb89ae0b925ec047979240dedc474067da594f08925ec06b11514cdedc4740f078495208925ec0701008cfdfdc4740f6f065a208925ec0db5031cedfdc47408b822a7f08925ec06f0ad05be1dc4740d1cf2fa509925ec02772778ce1dc4740fb4edda609925ec09ed0eb4fe2dc4740609e84880a925ec0b69cf0b7e2dc4740891d328a0a925ec05cdb25bbe3dc47403b91bb630c925ec0b5de6fb4e3dc4740be13b35e0c925ec039252026e1dc4740822678f90c925ec010a67224e1dc4740e778bb140d925ec06a673d21e0dc474065c8b1f50c925ec05211024ddfdc47409bcaa2b00b925ec03acf3351dfdc4740a7eb89ae0b925ec047979240dedc4740
@@ -48,7 +48,7 @@ anchor:
   - 47.7255326
   - -122.2817572
   - 47.7256998
-  index_anchor_offset_m: 0.61
+  index_anchor_offset_m: 0.0
 ---
 
 # 13000995 — Barksdale House

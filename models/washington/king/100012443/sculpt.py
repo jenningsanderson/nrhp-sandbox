@@ -18,7 +18,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
-REF='100012443'; EAVE=6.9; AZ=205
+REF='100012443'; EAVE=6.9
 b=B(REF,wall=(0.42,0.20,0.18),roof=(0.24,0.25,0.27),trim=(0.20,0.28,0.22),accent=(0.55,0.62,0.55))
 b.colors['stucco']=(0.62,0.68,0.58); b.colors['glass']=(0.20,0.28,0.30)
 b.walls(3.4,mat="wall")
@@ -57,5 +57,4 @@ b.box("brick",-6.3,7.6,0,3.15,0.8,2.0); b.box("brick",1.1,7.6,0,3.15,0.8,2.0)
 # shed dormer
 b.box("stucco",-2.6,4.9,8.6,10.15,6.4,2.4); b.box("roof",-2.6,4.9,10.15,10.45,6.9,2.9)
 for dx in (-2.4,-1.2,0,1.2,2.4): b.box("accent",-2.6+dx,6.15,8.85,9.9,0.75,0.2)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

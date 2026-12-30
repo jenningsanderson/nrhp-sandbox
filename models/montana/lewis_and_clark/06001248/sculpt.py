@@ -38,8 +38,8 @@ def footprint_pts():
 
 
 SPEC = ModelSpec(REF, NAME, GERS, WALL, ROOF, ACCENT, TEXTURE, EAVE, TOTAL, NOTE, photo_credit='NRHP nomination (see README.md)')
-def write_candidate(B, slug):
-    return write_model(SPEC, B.g, HERE, slug, extras={
+def write_candidate(B, slug, stage=3):
+    return write_model(SPEC, B.g, HERE, slug, stage=stage, extras={
         "nrhpRef": REF, "gersId": GERS, "anchorLonLat": list(ANCHOR),
         "anchorMethod": "verified sculpt origin (footprint-ring vertex mean), county index.yaml anchor",
         "heightNote": NOTE,

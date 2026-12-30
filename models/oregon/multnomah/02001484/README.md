@@ -12,8 +12,8 @@ gers_id: 6c458e43-a305-4ab0-bbe7-30b36b754d2a
 status: finished
 publishable: true
 held_reason: null
-lon: -122.71130170500001
-lat: 45.53426933
+lon: -122.71129174438354
+lat: 45.53428421536463
 eave_height_m: 6.4
 total_height_m: 9.6
 materials:
@@ -35,9 +35,9 @@ source_script: pipeline/manual/02001484.py
 model_file: models/oregon/multnomah/models-by-gers/6c458e43-a305-4ab0-bbe7-30b36b754d2a.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.71130170500001
-  lat: 45.53426933
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.71129174438354
+  lat: 45.53428421536463
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 01030000000100000014000000a42c8da985ad5ec020a633e664c44640aa4885b185ad5ec02bd8eb8266c446402c21698187ad5ec0c069b05f66c4464073e7d37487ad5ec002d53f8864c4464050841e7b87ad5ec07a81a32e63c446406781d14087ad5ec0a400513063c44640a9424d3e87ad5ec05c829dac62c44640792e426788ad5ec00351418f62c44640190f006688ad5ec0fef565c460c446407f677bf486ad5ec0b12a0cdb60c44640142752f586ad5ec07582ecab61c44640df162cd585ad5ec0043dd4b661c4464021d8a7d285ad5ec022fa5a3c61c44640f2b5679684ad5ec075f8b53f61c44640e694809884ad5ec0f804e4a661c446402e3075a183ad5ec00a42c3ac61c44640cf1033a083ad5ec069d4320862c446400a43893b83ad5ec0ec562a0362c446400455a35783ad5ec03211251065c44640a42c8da985ad5ec020a633e664c44640
@@ -46,7 +46,7 @@ anchor:
   - 45.5342031
   - -122.7111348
   - 45.5343784
-  index_anchor_offset_m: 1.82
+  index_anchor_offset_m: 0.0
 ---
 
 # 02001484 — Clarke--Mossman House
