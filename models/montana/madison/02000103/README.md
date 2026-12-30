@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000103.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000103.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000103
-  review: pipeline/manual-review/02000103-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,40 @@ Footprint 69m2 rect matches documented 18x40ft main block; addition/jail not in 
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02000103 Byam, Dr. Don L., House — manual review**
+
+- GERS: `2bbbaea5-3096-4338-b4b3-7f9932e199f8`  City: Nevada City  Address: Main St.
+- Script: `pipeline/manual/02000103.py`  Model: `models/montana/by-gers/2bbbaea5-3096-4338-b4b3-7f9932e199f8/model.gltf` (68703 bytes, 434 tris, eave 5.55m total 8.75m)
+- Sources viewed: nomination Text PDF Section 7/description (pdftotext, cache `conflation/batch2/cache/02000103-Text.pdf`) + Photos PDF pages rendered and viewed (cache `conflation/batch2/cache/02000103-Photos.pdf`; Photos PDF pp.1,3,5 house SW/SE/NE; pp.7,9,11 jail (not modeled, outside footprint)). No text-only/substitute: both PDFs fetched 200, cache-first sequential.
+- Renders: render1, render2 in ``; iterations=2.
+- Held: False (publishable)
+
+### Evidence
+- Text: 2st frame 18x40ft, 1870s gable front, board-and-batten sides, wood shingle gable perpendicular to street, 6/6 windows (front 1 up, 2+door offset right down), brick chimneys front+rear gable peaks, 14x20 shed addition left rear, rear Ives jail cabin
+- Photos SW/SE/NE viewed: dark weathered vertical boards, steep gable, peak chimneys, boardwalk
+
+### Iteration (render vs photo)
+Render1 side-only; render2 az160 SW front+side: gable front door offset, 6/6 panels, peak chimneys, boardwalk vs SW photo. Shed addition/jail outside footprint omitted.
+Render2 viewed and compared with nomination photo(s); largest discrepancies fixed above. Remaining differences are simplification, not massing.
+
+### Footprint / mismatch
+Footprint 69m2 rect matches documented 18x40ft main block; addition/jail not in footprint
+
+### Gaps / inference (labeled)
+- 14x20ft shed addition and George Ives jail are outside the matched footprint and omitted (labeled, not invented inside it)
+- 6-over-6 lights simplified to panels; muslin/wallpaper interior not modeled
+- Height: 2 stories + steep gable from text/photos; Overture height 3.02m is main-block underestimate, not used
+
+### Independent review tranche 4 (2026-12-27, reviewer did not sculpt)
+
+- Verdict: **fixed** — publishable; cache text read (`conflation/batch2/cache/02000103-Text.pdf`), photos + render2 viewed, script/metadata challenged.
+- Footprint fit: 69m2 rect matches documented 18x40ft main block; publishable for main block only
+- Largest discrepancies fixed: Removed invented upper side windows; sides near-blank per SE/NE photos; Rear door removed (belongs to omitted shed addition); chimneys slimmed, ridge lowered.
+- Render3: render3 (az290, z-buffer via _independent_review_helpers.render_z; viewed and iterated — painter render hid columns/panels, prism segment bug fixed in _t4_helpers).
+- Remaining gaps: 14x20ft shed addition + Ives jail outside footprint remain omitted - largest known omission, labeled.
+- Output: model.gltf 50264 bytes, 306 tris, eave 5.55m total 8.55m; metadata iterations=3, independentReview+gaps recorded.

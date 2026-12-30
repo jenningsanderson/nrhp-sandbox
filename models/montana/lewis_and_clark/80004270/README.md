@@ -41,8 +41,8 @@ anchor:
 # 80004270 — Cathedral of Saint Helena (rebuild from scratch, tranche B)
 
 Bespoke sculpting script: `sculpt.py` (stages 1 massing / 2 openings+features /
-3 refinement). Outputs in this directory: `iteration-1.png`, `iteration-2.png`,
-`iteration-3.png` (rendered with `pipeline/render_gltf_png.py`) and
+3 refinement). Outputs in this directory: iteration 1, iteration 2,
+iteration 3 (rendered with `pipeline/render_gltf_png.py`) and
 `candidate.gltf` (stage 3). This rebuild does **not** overwrite
 `models-by-gers/` or `index.yaml`; promotion is a separate coordinator step.
 Old `pipeline/manual/80004270.py` was read as evidence (docstring) only;
@@ -73,7 +73,7 @@ Clerestory eave 20.45 (Overture/index), nave ridge 27.5 photo ratio, spire total
 ## Anchor
 
 GERS `81c86880-c260-408f-b350-f28b7233e6cc`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0336073, 46.5901208 (`county index.yaml anchor`),
+lon/lat -112.0336073, 46.5901208 (`models/model-anchors.json`),
 never the NRHP locator point. Local frame u at -29.4° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,
@@ -81,9 +81,9 @@ re-rooted at the vertex-mean either way.
 
 ## Improvement each round
 
-1. **Iteration 1** (`iteration-1.png`): Massing: cruciform nave+aisles, twin west towers, transept block, polygonal apse + side chapels, steep red-tile roofs, octagonal spires.
-2. **Iteration 2** (`iteration-2.png`): Openings/features: west rose + three portals, paired lancet belfries, two tiers gothic nave windows, transept great windows + roses, apse lancets.
-3. **Iteration 3** (`iteration-3.png`): Refinement: corner pinnacles + crosses, aisle buttresses, statuary niches, rose spokes, transept/apse buttress blocks.
+1. **Iteration 1** (iteration 1): Massing: cruciform nave+aisles, twin west towers, transept block, polygonal apse + side chapels, steep red-tile roofs, octagonal spires.
+2. **Iteration 2** (iteration 2): Openings/features: west rose + three portals, paired lancet belfries, two tiers gothic nave windows, transept great windows + roses, apse lancets.
+3. **Iteration 3** (iteration 3): Refinement: corner pinnacles + crosses, aisle buttresses, statuary niches, rose spokes, transept/apse buttress blocks.
 
 Render viewpoint is the fixed isometric view of `render_gltf_png.py`; facades
 facing away are modeled from the same evidence but not visible in the PNGs.
@@ -104,7 +104,7 @@ the candidate glTF carries the palette above.
 
 - Sculptor agent: `fb788487-9e07-40fb-a4d8-c885c544a600`
 - Judge agent: `7b2042bf-7522-4b98-82ac-f4cd3fbb4d7c` (independent, did not sculpt; stage-4 fix by judge)
-- Method: blind scores from nomination text + photos (cached NPS PDFs) + candidate render/4-view + footprint projection, recorded BEFORE reading sculptor README claims; then claims checked, largest fix applied as stage 4 in `sculpt.py`, rendered `iteration-4-judge.png`, candidate.gltf updated to stage 4 in this sculpting dir only. `models-by-gers/` and `index.yaml` NOT overwritten.
+- Method: blind scores from nomination text + photos (cached NPS PDFs) + candidate render/4-view + footprint projection, recorded BEFORE reading sculptor README claims; then claims checked, largest fix applied as stage 4 in `sculpt.py`, rendered iteration 4 (judge), candidate.gltf updated to stage 4 in this sculpting dir only. `models-by-gers/` and `index.yaml` NOT overwritten.
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5 (categories: massing/openings/features/materials/footprintFit, /5)
 - Blind scores: 4.5/3/4/4.5/4.5 = 4.10
 - Largest fix (stage 4): Two-tier aisle/clerestory gothic windows enlarged/proud (5 bays), tower flank lancets, west gablet (stage 4).

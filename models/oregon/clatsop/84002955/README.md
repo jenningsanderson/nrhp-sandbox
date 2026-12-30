@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002955.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002955.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002955
-  review: pipeline/manual-review/84002955-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -127,3 +126,31 @@ Status **finished**. GERS `fe4b98ec-135f-403b-85ff-ae3c85088fd5`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84002955 Ferguson, Albert W., House - manual model review**
+
+Status: publishable
+GERS: fe4b98ec-135f-403b-85ff-ae3c85088fd5
+Script: pipeline/manual/84002955.py
+Packet: models/oregon/by-gers/fe4b98ec-135f-403b-85ff-ae3c85088fd5/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 2.5-story channel siding, stone foundation, north 2-story polygonal bay + gable, Eastlake porch, 4 gables flat centre roof, south hipped kitchen wing, brick chimneys.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Flat 12ft square centre roof approximated by gable/hip massing.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

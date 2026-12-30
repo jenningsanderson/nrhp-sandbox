@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003236.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003236.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003236
-  review: pipeline/manual-review/85003236-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -71,3 +70,20 @@ Rotated notched footprint 26.2x30.6m followed; auditorium+stage+meeting room dim
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85003236 Eureka Community Hall — manual review**
+
+Photo viewpoint compared: Looking east/north/south 1983. Nomination Text+Photos PDFs read/viewed 2026-12-24 (cache conflation/batch2/cache/85003236-Text.pdf, 85003236-Photos.pdf).
+
+Iterations: Render1: clipped-gable axis unclear, flat cap. Render2: explicit principal axis, chimney visible, log posts/banding, boarded windows.
+
+Note: shared render() is a painter's-algorithm preview; diagonal wall triangles can cover openings in the PNG that are correctly placed in the glTF (depth-buffered viewers render them fine).
+
+Remaining gaps: Side wing merged in footprint; vertical-log sections suggested not literal; entrance compass not fully reconciled.
+
+### Independent review (render3) — FIXED, pass with gaps
+Re-read Section 7 (T-shaped log hall, gently pitched clipped-gable cedar roof, vertical-log centre sections, shingled clipped ends, 3 entrances, boarded windows; stage/auditorium/meeting room), viewed east/north/south photos vs render2. Largest: roof axis ~40deg off footprint long axis and read as flat pyramid, entrance on wrong (long) edge, glass windows instead of boarded, chimney misplaced. Fixed: ridge rebuilt along NNW-SSE main axis offset to main-block centre, clipped-gable end walls, lower meeting-room wing roof, west slope to wing junction, entrances on both gable ends + side, boarded windows, chimney to wing; openings quad fix. Render3 viewed (az55): long log hall, clipped end, boarded windows, verticals. Remaining: wing/main junction simplified, vertical logs suggested, heightM 7.12 rejected as ridge.

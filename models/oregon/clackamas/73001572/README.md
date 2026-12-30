@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001572.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001572.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001572
-  review: pipeline/manual-review/73001572-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,32 @@ Status **finished**. GERS `570f18cf-3af7-4165-acfe-0541c222c0a3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**73001572 Timberline Lodge — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos read/viewed. 360ft, stone base, timber wings W+SE, hexagonal Head House, conical roof, six-sided stone chimney, dormers, terrace.
+
+Iteration (render1 -> render2, vs photo): Render1 head house lost vs wings; raised hexagon/cone/chimney, wing ridges, dormers.
+
+Gaps/held: Wing roofs planar prisms over footprint envelopes; chimney below literal 92ft from lowest base.
+
+Script: `pipeline/manual/73001572.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Head House cone/chimney lost/flattened vs wings in render2 (AZ200).
+
+Fix: Enlarged cone (r12.6, apex 23.6) and chimney to 25.6m toward text 92ft, raised wing ridges, AZ200->8 front elevation. Reran `python3 pipeline/manual/73001572.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **publishable**.

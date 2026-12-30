@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001318.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001318.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001318
-  review: pipeline/manual-review/92001318-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `ef12cdef-6ffb-4541-a152-d506d81f684d`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001318 Coquille City Hall — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos brick east1/west2 NE entry cornice quoins.
+
+Iteration (render1 -> render2, vs photos/text): Render1 matched massing; retained render2.
+
+Gaps: Lettering omitted.
+
+Script: `pipeline/manual/92001318.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

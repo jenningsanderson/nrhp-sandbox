@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000061.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000061.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000061
-  review: pipeline/manual-review/92000061-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `535cef6c-b732-46cf-9438-710df56c7e3b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92000061 — Stover, B. A. and Ruth, House, Bend**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st Tudor/English Cottage stucco+weatherboard, steep front+perpendicular gables, half-timber gable, grouped dormers, massive brick chimney, lava foundation; photo front entry
+Model: eave 5.8 m, total 9.4 m, floors 2, roof gableF, front azimuth 25, GERS 535cef6c-b732-46cf-9438-710df56c7e3b, footprint area 127 m2, queue height None, queue floors None, score 78.7. Bespoke features: porch_front(b,FRONT,0.45,1.7,2.9,3); dormers_front(b,FRONT,3,EAVE,TOTAL); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/92000061.py; models/oregon/by-gers/535cef6c-b732-46cf-9438-710df56c7e3b/model.gltf + metadata.json; render1, render2, 92000061-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: steep front gable pediment + lava-stone base band per photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

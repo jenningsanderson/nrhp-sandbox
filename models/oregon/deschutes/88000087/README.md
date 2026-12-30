@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000087.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000087.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000087
-  review: pipeline/manual-review/88000087-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `e621d9b4-d1a2-40cb-813a-076024d725f9`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88000087 — New Taggart Hotel, Bend**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st trapezoidal pink tuff hotel 63ft N frontage,segmental-arch sash,denticulated stone cornice,ground shop bays,flat asphalt roof,photo N facade
+Model: eave 7.6 m, total 8.2 m; GERS e621d9b4-d1a2-40cb-813a-076024d725f9; Overture footprint area 423 m2, queue height None, floors None, match score 74.4. Bespoke script pipeline/manual/88000087.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/88000087.py; models/oregon/by-gers/e621d9b4-d1a2-40cb-813a-076024d725f9/model.gltf; models/oregon/by-gers/e621d9b4-d1a2-40cb-813a-076024d725f9/metadata.json; render1; render2; 88000087-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: denticulated stone cornice (12 crests) and ground shopfront glass band added per N facade photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

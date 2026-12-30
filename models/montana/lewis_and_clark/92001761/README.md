@@ -41,8 +41,8 @@ anchor:
 # 92001761 — Porter Flats Apartments (rebuild from scratch, tranche B)
 
 Bespoke sculpting script: `sculpt.py` (stages 1 massing / 2 openings+features /
-3 refinement). Outputs in this directory: `iteration-1.png`, `iteration-2.png`,
-`iteration-3.png` (rendered with `pipeline/render_gltf_png.py`) and
+3 refinement). Outputs in this directory: iteration 1, iteration 2,
+iteration 3 (rendered with `pipeline/render_gltf_png.py`) and
 `candidate.gltf` (stage 3). This rebuild does **not** overwrite
 `models-by-gers/` or `index.yaml`; promotion is a separate coordinator step.
 Old `pipeline/manual/92001761.py` was read as evidence (docstring) only;
@@ -73,7 +73,7 @@ Eave 10.3/ridge 12.3 from 3 stories+daylight basement (index); Overture ML 5.32m
 ## Anchor
 
 GERS `4a76ff1a-51a6-43da-aa6a-9f4aabcab71f`. Sculpt origin = Overture footprint ring vertex-mean,
-lon/lat -112.0344806, 46.5875554 (`county index.yaml anchor`),
+lon/lat -112.0344806, 46.5875554 (`models/model-anchors.json`),
 never the NRHP locator point. Local frame u at -27.7° from east,
 v = u + 90°; plan x=east, y=north, glTF [x, height, -y]. Footprint via
 `manual_lib.footprint` when its cache is present, else anchor-registry WKB,
@@ -81,9 +81,9 @@ re-rooted at the vertex-mean either way.
 
 ## Improvement each round
 
-1. **Iteration 1** (`iteration-1.png`): Massing: main block + side/rear wing from footprint notch, daylight-basement band, two octagonal bay prisms proud of front, hipped roof + projecting bay gables.
-2. **Iteration 2** (`iteration-2.png`): Openings/features: paired arched bay windows on 3 floors, recessed central entry + steps, stacked balcony slabs/columns, 3-per-floor side windows, rear addition windows and back porch.
-3. **Iteration 3** (`iteration-3.png`): Refinement: balcony rails, eave brackets, drip-molding arch keystones, basement arched windows, vent pipes, porch columns.
+1. **Iteration 1** (iteration 1): Massing: main block + side/rear wing from footprint notch, daylight-basement band, two octagonal bay prisms proud of front, hipped roof + projecting bay gables.
+2. **Iteration 2** (iteration 2): Openings/features: paired arched bay windows on 3 floors, recessed central entry + steps, stacked balcony slabs/columns, 3-per-floor side windows, rear addition windows and back porch.
+3. **Iteration 3** (iteration 3): Refinement: balcony rails, eave brackets, drip-molding arch keystones, basement arched windows, vent pipes, porch columns.
 
 Render viewpoint is the fixed isometric view of `render_gltf_png.py`; facades
 facing away are modeled from the same evidence but not visible in the PNGs.
@@ -105,7 +105,7 @@ the candidate glTF carries the palette above.
 
 - Sculptor agent: `fb788487-9e07-40fb-a4d8-c885c544a600`
 - Judge agent: `7b2042bf-7522-4b98-82ac-f4cd3fbb4d7c` (independent, did not sculpt; stage-4 fix by judge)
-- Method: blind scores from nomination text + photos (cached NPS PDFs) + candidate render/4-view + footprint projection, recorded BEFORE reading sculptor README claims; then claims checked, largest fix applied as stage 4 in `sculpt.py`, rendered `iteration-4-judge.png`, candidate.gltf updated to stage 4 in this sculpting dir only. `models-by-gers/` and `index.yaml` NOT overwritten.
+- Method: blind scores from nomination text + photos (cached NPS PDFs) + candidate render/4-view + footprint projection, recorded BEFORE reading sculptor README claims; then claims checked, largest fix applied as stage 4 in `sculpt.py`, rendered iteration 4 (judge), candidate.gltf updated to stage 4 in this sculpting dir only. `models-by-gers/` and `index.yaml` NOT overwritten.
 - Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5 (categories: massing/openings/features/materials/footprintFit, /5)
 - Blind scores: 4/3.5/4/4/4 = 3.90
 - Largest fix (stage 4): Wing/rear 3-per-floor arched fenestration + entry sidelights added (stage 4).

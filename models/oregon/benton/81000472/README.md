@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000472.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000472.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000472
-  review: pipeline/manual-review/81000472-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `4ee6c8d3-9646-430e-a6e3-b7ec7664d41a`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000472 — Farra, Dr. George R., House, Corvallis**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Farra House 1903 Queen Anne 3.5st 50x60ft,multiplicity gables bays balconies porches,variegated siding weatherboard/shingle flared,steep longitudinal gable dormers shed/gable/gambrel,3 brick chimneys,N facade polygonal bays wraparound veranda round cols stone pedestals,photo N+E elevations
+Model: eave 7.2 m, total 11.2 m, 3 modelled floor(s), gable roof; GERS 4ee6c8d3-9646-430e-a6e3-b7ec7664d41a; Overture footprint area 301 m2, queue height 6.550034523010254, floors 2, match score 86.0. Bespoke features in script: porch_front(b,FRONT,0.95,2.2,3.3,6); bay_front(b,FRONT,2,EAVE,0.28,2.8); bay_front(b,FRONT,2,EAVE,0.72,2.8); dormers_front(b,FRONT,3,EAVE,TOTAL); chimneys(b,3,TOTAL)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/81000472.py; models/oregon/by-gers/4ee6c8d3-9646-430e-a6e3-b7ec7664d41a/model.gltf; models/oregon/by-gers/4ee6c8d3-9646-430e-a6e3-b7ec7664d41a/metadata.json; render1; render2; 81000472-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: porch/bays kept, dormers enlarged rhythm, chimneys taller per N elevation. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000980.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000980.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000980
-  review: pipeline/manual-review/12000980-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -72,3 +71,27 @@ Footprint 9.7 x 6.2m (60 m2, ML) vs nomination 24.5 x 18 ft (7.47 x 5.49m, 41 m2
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**12000980 Ressler, Guy, Homestead House - manual review**
+
+Sources actually read/viewed: Text S7; Photos PDF not digitized (PNG placeholder) - substitute Text-PDF photos pp.25,27,29,31.
+Nomination Text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000980.pdf
+Nomination Photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000980.pdf
+Script: pipeline/manual/12000980.py (bespoke; _batch2_builder footprint-rooted)
+Renders: render1, render2 ()
+
+### Render vs photo iteration
+Render1: fan roof read as pyramid/hip, shutter boxes misplaced slabs, stovepipes oversized. Render2/3: true front-gable prism, shutters removed (gap noted), stoop shrunk, stovepipes resized/repositioned perpendicular to ridge. Log courses, door offset right, window left match photo p.29. Footprint 30% longer than nomination dims - flagged.
+
+Remaining gaps/mismatch: see bestModel.gaps and bestModel.footprintMismatch in
+models/montana/by-gers/<gers>/metadata.json. Colours estimated where photos are
+B/W and text is silent. No photo textures, no generic generator.
+
+### Independent review (render3) — FIXED/PASS
+
+Render2 porch slab floated across door/window and stovepipes were dots. Removed slab (stoop is sheltered by purlin overhang, text), extended front roof overhang +1.25m with exposed purlin ends, added board shutters (Photos pp.29,31), taller staggered stovepipes, panel openings. Render3 (az20) vs Text-PDF pp.29,31: front gable, window-left/door-right with shutters, metal roof, 2 pipes match. Footprint ~30% long still flagged.
+Renders: render3 added; metadata iterations/renders/bytes updated by rerun.

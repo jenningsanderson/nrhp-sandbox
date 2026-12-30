@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002043.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002043.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002043
-  review: pipeline/manual-review/79002043-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `9581caa0-c79d-44c5-9fa6-47e683982335`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002043 Harvey Cross House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos Italianate L double veranda bay segmental.
+
+Iteration (render1 -> render2, vs photos/text): Render1 retained render2 vs east photo.
+
+Gaps: Balusters as rails.
+
+Script: `pipeline/manual/79002043.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

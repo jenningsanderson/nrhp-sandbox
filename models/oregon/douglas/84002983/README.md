@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002983.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002983.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002983
-  review: pipeline/manual-review/84002983-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `e03e2390-6227-409b-9073-31663cce84e6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84002983 — Canyonville Methodist Church, Canyonville**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1st Classic Revival frame church 25x50ft,gable roof clapboard,E front,bell tower/steeple in photo,added wings in footprint,photo front
+Model: eave 4.4 m, total 7.8 m; GERS e03e2390-6227-409b-9073-31663cce84e6; Overture footprint area 254 m2, queue height 5.921149253845215, floors None, match score 60.1. Bespoke script pipeline/manual/84002983.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/84002983.py; models/oregon/by-gers/e03e2390-6227-409b-9073-31663cce84e6/model.gltf; models/oregon/by-gers/e03e2390-6227-409b-9073-31663cce84e6/metadata.json; render1; render2; 84002983-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: square louvered belfry tower with low hip cap enlarged behind front gable and porch gable strengthened per front photo/Sec7; TOTAL 7.8->9.4. Regenerated bespoke script (no procedural generator), render3 saved: render3.

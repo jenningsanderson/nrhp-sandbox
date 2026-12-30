@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002404.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002404.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002404
-  review: pipeline/manual-review/80002404-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
-    Status field (finished/held) is not a quality verdict.
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 3
   confidence: null
@@ -69,4 +67,30 @@ Status **finished**. GERS `0e8a2d76-b328-45ff-8aa0-5c389cf099c1`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/80002404-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80002404 Chouteau County Courthouse — REVIEW (Tier C tranche5 east/north 2026-12-28)**
+
+Match: matched GERS 0e8a2d76-b328-45ff-8aa0-5c389cf099c1 assumptive=True tier C distanceM 441.1
+Evidence: Nearest Front St candidates 117-157m (River Market 2d0b854f, Chamber a1dcaef5 claimed Engine House, Capital Theatre, Governor's Keep) rejected named other buildings; NRHP point offset ~440m E of 1308 Franklin St; Reassigned named 0e8a2d76 'Chouteau County Courthouse' (441m, 695.5m2, rotated grid polygon main+rear addition merged); places Chouteau County Clerk of Court + MSU Extension at 1308 Franklin St at building. Assumptive: polygon merges main+addition, tower/bay positions inferred
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002404.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002404.pdf (cache conflation/tierc-t5/cache/80002404-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: tower/dormer/garage/gable/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3, 'openingsBays': 3.5, 'features': 3.5, 'materials': 3.5, 'footprintFit': 3} mean 3.3. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Polygon merges 62x88ft main + rear addition; roof slab longer than main block
+- Tower dome pyramidal approximation, 1884 pediment not lettered
+- Colours from B/W photos + brick text
+
+Result: finished models/montana/chouteau/models-by-gers/0e8a2d76-b328-45ff-8aa0-5c389cf099c1.gltf bytes=163551 sha256=1b88924bf817b7f6935610a2af7e60583f4da03eebbc6d6a13ea660911606701

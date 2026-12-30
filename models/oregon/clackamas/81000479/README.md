@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000479.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000479.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000479
-  review: pipeline/manual-review/81000479-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,42 @@ Status **finished**. GERS `93ab535e-3cda-4e1d-92ac-e8644a178e85`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000479 — Jackson, C. S. "Sam", Log House (Oregon City)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1915 Alder Lea Adirondack Rustic 2st log house 35ft high full stone/cement basement, split-log walls inside/out, shake gable roof log ceiling, 444sqft log-column porch Dutch-door front, 25ft stone fireplace, exterior balcony decks, multi-pane windows; photo log walls deep porch decks
+
+Model: bespoke `pipeline/manual/81000479.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 357 m2, GERS `93ab535e-3cda-4e1d-92ac-e8644a178e85`).
+Eave 7.0 m, total 10.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+massive stone fireplace chimney; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/81000479.py`; packet `models/oregon/by-gers/93ab535e-3cda-4e1d-92ac-e8644a178e85/model.gltf` +
+`metadata.json` (149934 bytes, sha256 5d4f93a1725a…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/81000479-Text.pdf), nomination photos viewed (conflation/oregon/cache/81000479-Photos.pdf), render2 compared, render3 saved.
+Largest discrepancy fix: log wall darkened, porch deepened/widened to 444sqft log porch, log course and stone chimney enlarged. Regenerated bespoke script (no procedural generator), render3 saved: render3.

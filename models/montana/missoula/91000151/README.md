@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000151.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000151.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000151
-  review: pipeline/manual-review/91000151-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -72,3 +71,27 @@ Footprint 16.8 x 8.0m (134 m2, OSM w844413490, exact address match 6105) include
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000151 DeSmet Schoolhouse - manual review**
+
+Sources actually read/viewed: Text S7; Photos pp.1 SE,3 SW addition,5 NE entrance,7 NW.
+Nomination Text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000151.pdf
+Nomination Photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000151.pdf
+Script: pipeline/manual/91000151.py (bespoke; _batch2_builder footprint-rooted)
+Renders: render1, render2 ()
+
+### Render vs photo iteration
+Render1: entrance/porch placed on SE side (edge-order error), addition slab pale. Render2: entrance+hood on NE gable (e1), three arched windows SE and NW, prism steep gable, brick chimney, narrower clapboard SW addition with shed roof inside footprint outline. Matches Photos pp.1,5,7.
+
+Remaining gaps/mismatch: see bestModel.gaps and bestModel.footprintMismatch in
+models/montana/by-gers/<gers>/metadata.json. Colours estimated where photos are
+B/W and text is silent. No photo textures, no generic generator.
+
+### Independent review (render3) — FIXED/PASS
+
+Render2 entrance was a flat porch slab, addition narrower than photo, brick chimney vs photo stovepipe. Built 1940 bracketed gable hood on 2 posts + concrete deck (Photos pp.1,5; text), addition widened to near-full width with SW door+window (Photo p.3), metal stovepipe at ridge, tall narrow panel windows, brick lightened. Render3 (az35) vs Photos pp.1,5,7: SE three windows, NE hood, rear addition match.
+Renders: render3 added; metadata iterations/renders/bytes updated by rerun.

@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001280.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001280.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001280
-  review: pipeline/manual-review/87001280-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: Independent review recorded in judge_summary but no verdict or rubric scores; sculpting
-    package verdict UNJUDGED (no JUDGE.md). Status field is separate.
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-tierB-threshold
@@ -69,3 +67,25 @@ Status **finished**. GERS `7e84ab0e-ec31-4d5d-ba66-22dafa413891`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001280 Stevens, Dominic, House — manual review (Tier B tranche 3/5)**
+
+Sources: nomination Text + Photos PDFs cache-first in `conflation/batch2/cache/` (sequential fetch, 2s pauses), text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/87001280.py`, footprint-rooted via `_batch2_builder.py` helpers copied/adapted from `90001204.py`. No generic generator, no photo textures.
+Packet: `models/montana/by-gers/7e84ab0e-ec31-4d5d-ba66-22dafa413891/` (metadata.json + model.gltf). No manifest edit.
+
+View compared: N porch + cedar gable vs 1986 photos.
+
+### Iteration 1 -> 2
+Render1 porch/cedar panel on wrong local axis (panel on roof slope); corrected to north gable (local +x), 4 porch columns aligned.
+Renders: render1, render2 (viewed vs photos; painter-sort fan artifacts on flat roofs are render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+Jerkinhead as hipped gable; block coursing bands.
+
+### Iteration 3 — Independent review (tranche 3, reviewer did not sculpt)
+Re-read cache Text PDF, viewed cache Photos PDF pages and render2, checked REVIEW/script/metadata. Largest discrepancy fixed: Vertical cedar N gable was protruding box tower; replaced with flush clipped trapezoid cedar panel under jerkinhead and added porch balustrade per 1986 photos.
+Rerun with arg 3; render3 (render3) viewed against photos. Metadata updated: iterations=3, independentReview recorded, renders include render3. Held: no.

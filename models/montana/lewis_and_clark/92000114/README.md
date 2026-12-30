@@ -9,8 +9,8 @@ gers_id: 344f360a-190b-407f-a11d-aeb76b97be41
 status: held
 publishable: false
 held_reason: Rebuild judge held 2026-12-29; see sculpting/92000114/JUDGE.md
-lon: -112.5610864
-lat: 47.0718372
+lon: -112.56109408
+lat: 47.07184976
 eave_height_m: 3.8
 total_height_m: 9.5
 materials:
@@ -50,7 +50,7 @@ Agent: daca2d77-0bf2-45e0-8194-379bd69eef83 (subagent session).
   `python3 sculpt.py --stage 1|2|3 --out <path>` (1=massing/roof,
   2=+openings/features/materials, 3=+sculptor refinement; default stage 3
   to `candidate.gltf`).
-- `iteration-1.png` / `iteration-2.png` / `iteration-3.png` — renders via
+- iteration 1 / iteration 2 / iteration 3 — renders via
   `pipeline/render_gltf_png.py` (small isometric; wall texture not shaded).
 - `candidate.gltf` — stage 3, 692 triangles, 107482 bytes.
 
@@ -77,7 +77,7 @@ and viewed (contact sheets) where digitized. Text and Photos PDFs digitized; pho
 ## Anchor / footprint
 - GERS `344f360a-190b-407f-a11d-aeb76b97be41`, confidence low, provisional True.
 - Sculpt origin (anchor): lon -112.56109408, lat 47.07184976
-  (county index.yaml anchor, footprint ring vertex-mean,
+  (models/model-anchors.json, footprint ring vertex-mean,
   verified=False, source conflation/montana-review-queue.json).
 - Footprint bbox metres E/N of anchor: x[-6.18, 7.35],
   y[-8.36, 5.58]; ring embedded in `sculpt.py`.
@@ -114,7 +114,7 @@ eave/door/windows. Provisional footprint and the other 14 contributing
 resources remain: text gives dims for some outbuildings but no surveyed
 offsets in evidence, so none were fabricated at guessed positions — rematch/
 complex-scope is still the coordinator's call, not an impossibility claim.
-`candidate.gltf` is now stage 6; `iteration-6.png` rendered (no iteration-5;
+`candidate.gltf` is now stage 6; iteration 6 rendered (no iteration-5;
 round 5 was document-only). Models-by-gers/index.yaml untouched.
 
 ## Round 7 (fix loop, stage 7 — sculptor, not judge)
@@ -126,7 +126,7 @@ ridge cap and barge trim (no longer hip-like); gable-cap end triangles/
 ridge and taller capped central chimney. Provisional footprint, west wing
 beyond it, and residence-only complex scope unchanged — still held items
 for rematch/complex decision. `candidate.gltf` = stage 7 (2,557 tris);
-`iteration-7.png` two-panel standard+opposite. No self-judge; JUDGE.md,
+iteration 7 two-panel standard+opposite. No self-judge; JUDGE.md,
 index.yaml and models-by-gers untouched.
 
 ## Round 8 fix round (2026-12-29, sculptor not judge) — candidate for re-judge
@@ -140,7 +140,7 @@ chimney clear of the cap. Footprint decomposition explicit in extras
 and junction plinths: provisional footprint covers main block+porch
 only, west wing beyond it per text length, residence only of 15
 contributing resources (no surveyed offsets — none fabricated).
-`candidate.gltf`=stage8, `iteration-8.png` two-panel
+`candidate.gltf`=stage8, iteration 8 two-panel
 standard+opposite. Held pending independent judge; JUDGE.md,
 index.yaml, models-by-gers untouched.
 
@@ -150,20 +150,20 @@ index.yaml, models-by-gers untouched.
 
 - Sculptor agent: `daca2d77-0bf2-45e0-8194-379bd69eef83` (did not judge)
 - Judge agent: `e434ac8d-275a-42c6-b403-dc3c6b850020 (independent blind judge; did not sculpt)`
-- Method: independent blind critical judge. Initial scores from index evidence/materials + `iteration-3.png` + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
+- Method: independent blind critical judge. Initial scores from index evidence/materials + iteration 3 + candidate bounds/footprint, recorded BEFORE reading sculptor README/improvement claims (README not read). Pass bar: footprintFit >= 3, no category < 3, mean >= 3.5.
 - Evidence/bounds: Complex of 15 contributing resources; model is residence only: 61'9" x 31'8" 2-story peeled square-notched log, steep hip capped by small gable, central chimney, east shed porch on log posts with two doors + paired windows, enclosed balcony above, west 1-story gabled wing. Footprint 13.5x13.9 m; candidate 20.2x14.6x9.6 m (west wing beyond footprint); low-confidence provisional match.
 - Materials: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000114.pdf ; https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000114.pdf
 - Scores (massing / openings / features / materials / footprintFit, /5):
   - Initial (iteration-3): 3.0 / 3.0 / 2.5 / 2.0 / 2.0 (mean 2.50)
   - Final (iteration-4-judge): 3.0 / 3.0 / 3.5 / 3.5 / 2.0 (mean 3.00)
 - Largest discrepancy: Log walls rendered beige clapboard; cornerboards and central chimney invisible; footprint covers main block/porch only while text length includes west wing, and 14 other resources are omitted.
-- Fix applied: Stage 4: wall baseColorFactor (log brown) + light pattern; accent log-course bands east/sides, accent cornerboards, enlarged central chimney. Footprint/provisional/complex issues not fixable in stage 4. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered `iteration-4-judge.png`. `models-by-gers/` and county `index.yaml` not overwritten.
+- Fix applied: Stage 4: wall baseColorFactor (log brown) + light pattern; accent log-course bands east/sides, accent cornerboards, enlarged central chimney. Footprint/provisional/complex issues not fixable in stage 4. Implemented as `judge_stage4(s)` in `sculpt.py` (stage 4; stages 1-3 unchanged), rebuilt `candidate.gltf` with `--stage 4`, rendered iteration 4 (judge). `models-by-gers/` and county `index.yaml` not overwritten.
 - Common material note: iteration-3 wall material carried a coloured pattern texture but no `baseColorFactor`, so the preview renderer defaulted every wall to beige. Stage 4 sets `baseColorFactor` to the wall colour with a light pattern texture, so colour reads in preview and multiplies correctly in texture viewers.
 - Verdict: **held — footprintFit 2.0 < 3, mean 3.00 < 3.5; provisional low-confidence match, west wing beyond footprint, complex incomplete (residence only)**
 
 ## Round 6 independent blind re-judge (2026-12-29)
 
-- Judge: independent subagent, blind to prior JUDGE.md entries for this ID (not read); scored from iteration-6.png, an opposite-azimuth judge render of candidate.gltf, README evidence/gaps, and candidate bounds/materials. No sculpt.py, candidate, or index.yaml edit by judge.
+- Judge: independent subagent, blind to prior JUDGE.md entries for this ID (not read); scored from iteration 6, an opposite-azimuth judge render of candidate.gltf, README evidence/gaps, and candidate bounds/materials. No sculpt.py, candidate, or index.yaml edit by judge.
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 3.5, footprintFit 2.0, mean 3.1
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: HELD
@@ -172,7 +172,7 @@ index.yaml, models-by-gers untouched.
 
 ## Round 7 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from `iteration-7.png`, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
+- Judge: independent subagent `8468f556-ea87-4829-90b1-c6f34afc6f78` (did not sculpt/fix this building); scored from iteration 7, opposite-azimuth judge render of `candidate.gltf` where single-panel, README evidence/gaps/round-7 fix, and prior JUDGE verdict. No sculpt.py/candidate/index.yaml edit by judge.
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 4.0, footprintFit 2.0, mean 3.20
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5
 - Verdict: **HELD**
@@ -181,7 +181,7 @@ index.yaml, models-by-gers untouched.
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `ed3a4348a152184f4c558620639d461b0c982ec9c8fcad179437796ab4522f7d`
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.5, materials 4.0, footprintFit 2.0, mean 3.20
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5

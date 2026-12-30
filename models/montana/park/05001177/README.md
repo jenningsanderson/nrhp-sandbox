@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001177.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001177.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001177
-  review: pipeline/manual-review/05001177-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -73,3 +72,17 @@ Footprint 10.3x5.9m rotated rectangle plausible for residence within 5-building 
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/05001177.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**05001177 manual model review**
+
+Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/05001177.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+Half-log Rustic residence intersecting gables screened porch diamond windows. Render1 chimneys oversize/porch edge-on; reduced chimneys, porch azimuth render2. Footprint assumed residence in 11-feature complex; outbuildings/windmill not modeled, labeled.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): publishable. Porch screens now light screen material with dark muntins/rail (was solid dark glass band), porch-side door/windows removed from behind screens, rear windows 2 per text, chimneys/purlins reduced, gable ends wall-colored. Remaining: complex outbuildings/windmill not modeled, T-plan compressed, porch beyond footprint. Iterations: 3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000596.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000596.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000596
-  review: pipeline/manual-review/82000596-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -64,3 +63,40 @@ Footprint 197m2 incl wraparound veranda; main inset, veranda to envelope
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82000596 May, George, House — manual review**
+
+- GERS: `f974ff15-0a8f-4bff-89c0-7a0449b20a20`  City: Stevensville  Address: 100 Park Ave.
+- Script: `pipeline/manual/82000596.py`  Model: `models/montana/by-gers/f974ff15-0a8f-4bff-89c0-7a0449b20a20/model.gltf` (166503 bytes, 1113 tris, eave 6.75m total 10.55m)
+- Sources viewed: nomination Text PDF Section 7/description (pdftotext, cache `conflation/batch2/cache/82000596-Text.pdf`) + Photos PDF pages rendered and viewed (cache `conflation/batch2/cache/82000596-Photos.pdf`; Photos PDF pp.1,3,5 exterior SW/W/S; interiors pp.7-11 not used for massing). No text-only/substitute: both PDFs fetched 200, cache-first sequential.
+- Renders: render1, render2 in ``; iterations=2.
+- Held: False (publishable)
+
+### Evidence
+- Text: 2st neo-classical frame cream, concrete block half-basement, gable roof, fanlights 3 gable ends, 3 bay windows, colonnaded veranda 12 pillars wraps 3 sides balustrade, 2nd north porch 5 pillars, kitchen 7 arched windows S/E, double-stack chimney
+- Photos SW/W/S viewed: cream cross-gabled, fanlight+diamond attic, wraparound veranda pillars/rail, bays
+
+### Iteration (render vs photo)
+Render1 SE hid west veranda, chimney oversized (reduced); render2 az205 W/S: wraparound veranda pillars/rail, cross gable fanlight, bays vs W/SW photos.
+Render2 viewed and compared with nomination photo(s); largest discrepancies fixed above. Remaining differences are simplification, not massing.
+
+### Footprint / mismatch
+Footprint 197m2 incl wraparound veranda; main inset, veranda to envelope
+
+### Gaps / inference (labeled)
+- Ornate pillar/balustrade detail simplified; diamond attic windows as fanlight panels
+- Barn/garage contributing outbuildings outside footprint omitted
+- Height: 2st + attic cross gables from text/photos; Overture height 6.17m approx eave
+
+### Independent review tranche 4 (2026-12-27, reviewer did not sculpt)
+
+- Verdict: **fixed** — publishable; cache text read (`conflation/batch2/cache/82000596-Text.pdf`), photos + render2 viewed, script/metadata challenged.
+- Footprint fit: 197m2 incl wraparound veranda fits main+veranda; publishable
+- Largest discrepancies fixed: Curved SW veranda corner + round pillars added (photo wraparound); Diamond attic windows + arched bay sash; double-stack chimney as two flues; Veranda balusters via porch helper; 2nd-porch roof thinned.
+- Render3: render3 (az205, z-buffer via _independent_review_helpers.render_z; viewed and iterated — painter render hid columns/panels, prism segment bug fixed in _t4_helpers).
+- Remaining gaps: Ornate pillar/balustrade detail simplified.
+- Output: model.gltf 231883 bytes, 1567 tris, eave 6.75m total 10.3m; metadata iterations=3, independentReview+gaps recorded.

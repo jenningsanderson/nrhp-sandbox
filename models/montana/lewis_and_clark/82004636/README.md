@@ -61,7 +61,7 @@ Red brick lower two stories (brick texture), dark shingle steep roof + turret co
 granite/cream trim, dark accent glass/porch wood. No photo textures.
 
 ## Anchor / footprint
-GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = county index.yaml anchor anchor
+GERS 900044ba-8465-4e32-a152-5e3bde05721c. Sculpt origin = model-anchors.json anchor
 (-112.0324168, 46.5887783), verified. Local frame x=east/front at -31.3 deg in plan;
 footprint local x[-10.85,5.08] y[-5.45,8.35] incl. porch/turret. Main block inset to
 12.2x9.2 m (text 40x30 ft); porch/turret account for excess, labeled. North footprint
@@ -86,11 +86,11 @@ east+south window count approximate vs text 27; dormer cheeks simplified.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
+painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)
@@ -101,7 +101,7 @@ SE turret+cone, wrap/stacked porches, dormers, fan pediment read; roof reads hip
 Claims align (30x40ft main inset, porch/turret excess, 1935-lost chimneys/cresting not restored). North footprint tail unexplained - flagged, not built.
 
 ## Stage-4 largest fix
-No geometry fix; iteration-4-judge.png is z-buffer verification render. Largest residual: steep-gable read.
+No geometry fix; iteration 4 (judge) is z-buffer verification render. Largest residual: steep-gable read.
 
 ## Final verdict
 Final scores F/M/O/D: 4 / 3.5 / 4 / 3.5 = 3.75

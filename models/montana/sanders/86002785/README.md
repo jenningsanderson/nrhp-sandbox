@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002785.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002785.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002785
-  review: pipeline/manual-review/86002785-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -69,3 +68,28 @@ ML footprint jagged/offset (161m2) but size/orientation plausible; walls follow 
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002785 Northern Pacific Warehouse — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially (2s pauses) into `conflation/batch2/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86002785.py`, footprint-rooted via `_batch2_builder.py`. No generic generator, no photo textures. Palette inferred from B&W photos + text materials (labeled in metadata).
+
+View compared: west gable chevron doors + south dock vs photo looking east.
+
+### Iteration 1 -> 2
+Render1 builder gable fan twisted; replaced with planar gable prism along NE long axis, dock/doors retained.
+Renders: render1, render2 (painter-sort artifacts on some roof/opening planes are render-only; glTF is double-sided).
+
+### Evidence
+- Text: rectangular plank-sided warehouse, metal gable roof, west chevron double doors+loft 2/2 window, east loft window, blank north, south doors to wooden loading dock
+- Photo looking east: steep metal gable, dark plank walls, chevron doors under loft window
+
+### Remaining gaps / flags
+- Chevron door pattern simplified to paneled doors; palette from B&W (dark weathered plank, light metal roof)
+- Footprint: ML footprint jagged/offset (161m2) but size/orientation plausible; walls follow polygon
+
+### Independent review (render3, 2026-12-27) — publishable
+Reviewer did not sculpt. Re-read cached nomination text, viewed nomination photos vs render2, fixed largest discrepancies, reran script arg 3 and viewed render3 (render3). Roof prism yaw 58deg was misaligned to the SW-NE footprint axis (~46deg) and overhung the walls; realigned and resized. Camera to SW so west gable chevron doors + south dock face viewer (was north blank side); chevron V battens and dock posts added. ML footprint jagged but size/orientation plausible; publishable.

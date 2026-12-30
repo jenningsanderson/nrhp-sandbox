@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002433.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002433.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002433
-  review: pipeline/manual-review/80002433-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,25 @@ Footprint 25.1x8.8m rect vs 24x84ft (7.3x25.6m): length matches, width incl. bay
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80002433 Kevin Depot — manual review (Tier B tranche 3/5)**
+
+Sources: nomination Text + Photos PDFs cache-first in `conflation/batch2/cache/` (sequential fetch, 2s pauses), text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/80002433.py`, footprint-rooted via `_batch2_builder.py` helpers copied/adapted from `90001204.py`. No generic generator, no photo textures.
+Packet: `models/montana/by-gers/898a92bb-7b63-4b01-ac50-0307c48ee00c/` (metadata.json + model.gltf). No manifest edit.
+
+View compared: E bay side + gable end vs depot photos.
+
+### Iteration 1 -> 2
+Render1 bay on far side; flipped azimuth so bay/doors face camera.
+Renders: render1, render2 (viewed vs photos; painter-sort fan artifacts on flat roofs are render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+Bay inset (polygon lacks projection); KEVIN lettering omitted.
+
+### Iteration 3 — Independent review (tranche 3, reviewer did not sculpt)
+Re-read cache Text PDF, viewed cache Photos PDF pages and render2, checked REVIEW/script/metadata. Largest discrepancy fixed: Square E bay was inset box intersecting roof; made it project E near N third with own low roof and bay windows per photos/text, render azimuth flipped to E-bay photo view.
+Rerun with arg 3; render3 (render3) viewed against photos. Metadata updated: iterations=3, independentReview recorded, renders include render3. Held: no.

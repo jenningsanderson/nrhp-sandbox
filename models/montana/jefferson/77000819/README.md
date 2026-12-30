@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000819.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000819.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000819
-  review: pipeline/manual-review/77000819-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -71,3 +70,20 @@ SEVERE for ranch as a whole, good for shed: L-strip footprint 70m+21m legs match
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**77000819 W. C. Child Ranch - L-shaped shed (matched building only) — manual review**
+
+Photo viewpoint compared: Photo4 barn + north end of shed; text dimensions. Nomination Text+Photos PDFs read/viewed 2026-12-24 (cache conflation/batch2/cache/77000819-Text.pdf, 77000819-Photos.pdf).
+
+Iterations: Render1: roof fan-to-centroid read as flat cap. Render2: two lean-to slabs high at west/north stone walls sloping east/south.
+
+Note: shared render() is a painter's-algorithm preview; diagonal wall triangles can cover openings in the PNG that are correctly placed in the glTF (depth-buffered viewers render them fine).
+
+Remaining gaps: COMPLEX: house/barn/etc NOT modelled; footprint is shed (230ft+70ft legs match text); inner openings undocumented, sparse.
+
+### Independent review (render3) — FIXED, FLAGGED SHED-ONLY (not a pass for the ranch)
+Re-read Section 7: complex = octagonal house (20ft/side), cook house, granary, barn (100ft sq), ice house, and L-shaped shed (8ft stone wall 230ft north + 70ft east, lean-to roof east/south). Matched footprint legs match the SHED only. Viewed 5 photos (shed only at edge of photo4) vs render2. Largest: model had solid inner walls + invented doors/windows — a lean-to shed is open on the inner side. Fixed: stone walls only on outer/end edges, posts carry low inner roof edge, invented openings removed. Render3 viewed: open L lean-to on posts. FLAG: do not present as the octagonal house or ranch complex; house/barn/cook house/granary/ice house NOT modelled.

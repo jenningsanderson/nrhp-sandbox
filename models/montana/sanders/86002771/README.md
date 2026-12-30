@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002771.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002771.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002771
-  review: pipeline/manual-review/86002771-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -71,3 +70,27 @@ Footprint 17.3x14.9m/162m2 rectangle likely includes porches; walls follow polyg
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002771 Ainsworth House — manual review**
+
+Sources read/viewed: Text + Photo p1 looking NW. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
+
+Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
+
+- Iter1 intersecting fan roofs merged, upper windows floated on slope -> iter2 main+cross gable prisms, upper windows as dormers, full-width east porch, south bay, 3 chimneys.
+
+Remaining gaps/inference: Brackets/flaired base simplified; carriage house/garage excluded.
+
+Script: pipeline/manual/86002771.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
+
+### Independent review (2026-12-24, not sculptor) — fixed
+
+Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
+
+Fixed largest discrepancies: Roof prisms were axis-aligned against -17deg rotated footprint (roof crossed walls) - main+cross gables rotated to footprint; porch depth reduced (porch-inclusive footprint) with intermediate paired columns; south bay pulled onto wall with glass; north chimney yaw sign corrected; north casement added. Bowtie openings fixed.
+
+Remaining gaps: Brackets/flaired base simplified; carriage house/garage excluded; dormers slab-capped; footprint likely porch-inclusive so core may still be oversized.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001418.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001418.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001418
-  review: pipeline/manual-review/79001418-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -71,3 +70,27 @@ Footprint 72 m2 irregular hexagon (ML), 8.5m from NRHP point; notch plausibly th
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79001418 Rolfson House - manual review**
+
+Sources actually read/viewed: Text p.59; Photos p.1 front elevation looking northeast.
+Nomination Text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001418.pdf
+Nomination Photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001418.pdf
+Script: pipeline/manual/79001418.py (bespoke; _batch2_builder footprint-rooted)
+Renders: render1, render2 ()
+
+### Render vs photo iteration
+Render1: north dormer-gables floated detached. Render2/3: dormers inset into north slope. Tall stone mass, steep shingled roof, south cross-gable + attic window, window-door-window front, rear shed porch match photo/text four-gable description. Total height anchored to Overture 6.28m.
+
+Remaining gaps/mismatch: see bestModel.gaps and bestModel.footprintMismatch in
+models/montana/by-gers/<gers>/metadata.json. Colours estimated where photos are
+B/W and text is silent. No photo textures, no generic generator.
+
+### Independent review (render3) — FIXED/PASS
+
+Render2 fan roof + centred cross-gable + invented tall brick chimney; totalHeight 6.83 contradicted heightSource ridge 6.28. Rebuilt main E-W prism roof (west gable), cross-gable moved toward east end of south front with small attic window (Photo p.1, pale shingle), chimney removed (none in text/photo), total=ridge 6.28m, panel openings. Render3 (az-20) vs Photo p.1: window-door-window front, cross-gable right, steep roof match. North gables/porch remain text-inferred.
+Renders: render3 added; metadata iterations/renders/bytes updated by rerun.

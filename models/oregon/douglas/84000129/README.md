@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000129.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000129.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000129
-  review: pipeline/manual-review/84000129-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,42 @@ Status **finished**. GERS `42681143-01bf-40e1-b999-56e55421f3d0`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84000129 — Miller's Mountain House (Roseburg)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/84000129-Text.pdf`, `84000129-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination: c1860 story-and-half double-plan 36.5x26.5ft faces east, box construction vertical boards + horizontal shiplap, double-pitched roof ridge length structure 30deg lower/60deg upper pitches cedar then asphalt shingles; photos east elevation long porch posts under sweeping roof chimney
+
+Model: bespoke `pipeline/manual/84000129.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 162 m2, GERS `42681143-01bf-40e1-b999-56e55421f3d0`).
+Eave 3.4 m, total 6.2 m, roof `gambrel`, floors/opening rows 1,
+front azimuth ~90deg. Features written in script: porch, chimney1.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Double-pitch approximated gambrel. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/84000129.py`; packet `models/oregon/by-gers/42681143-01bf-40e1-b999-56e55421f3d0/model.gltf` +
+`metadata.json` (56935 bytes, sha256 8d195ff6753a…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/84000129-Text.pdf`), nomination photos viewed (`84000129-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: double-pitched roof (30deg lower / 60deg upper, Sec7/photo) was a single gable and porch has seven columns (was five); upper steep roof tier added, porch columns corrected. Regenerated bespoke script (no procedural generator), render3 saved: render3.

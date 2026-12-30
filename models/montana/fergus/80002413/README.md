@@ -8,7 +8,7 @@ county: Fergus
 county_slug: fergus
 city: Lewistown
 address: 216 7th St., S.
-gers_id: a4ea1073-686d-4906-b410-3c8d479a5623
+gers_id: cd920c2e-240e-4eb5-a554-ae4440ce8e0f
 status: finished
 publishable: true
 held_reason: null
@@ -24,8 +24,7 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
-    Status field (finished/held) is not a quality verdict.
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 2
   confidence: medium
@@ -35,7 +34,7 @@ quality:
   judge_summary: null
 sculpt: sculpt.py
 source_script: pipeline/manual/80002413.py
-model_file: models/montana/fergus/models-by-gers/a4ea1073-686d-4906-b410-3c8d479a5623.gltf
+model_file: models/montana/fergus/models-by-gers/cd920c2e-240e-4eb5-a554-ae4440ce8e0f.gltf
 index: models/montana/fergus/index.yaml
 anchor:
   lon: -109.4279616
@@ -56,7 +55,7 @@ anchor:
 
 216 7th St., S., Lewistown, Fergus County, Montana.
 
-Status **finished**. GERS `a4ea1073-686d-4906-b410-3c8d479a5623`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
+Status **finished**. GERS `cd920c2e-240e-4eb5-a554-ae4440ce8e0f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason; this README is generated from it by `pipeline/migrate_layout.py`.
 
 `sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80002413.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
 

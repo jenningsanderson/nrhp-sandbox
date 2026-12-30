@@ -13,8 +13,8 @@ gers_id: d9cbee4d-bf70-48ab-825d-a89ac5b52f12
 status: finished
 publishable: true
 held_reason: null
-lon: -113.9927846
-lat: 46.8703328
+lon: -113.99298281428571
+lat: 46.870291214285714
 eave_height_m: 13.48
 total_height_m: 14.78
 materials:

@@ -12,8 +12,8 @@ gers_id: d4503b43-6797-4130-b0bd-298e586946a7
 status: finished
 publishable: true
 held_reason: null
-lon: -111.1765975
-lat: 45.7756981
+lon: -111.176541
+lat: 45.775705040000005
 eave_height_m: 6.08
 total_height_m: 10.4
 materials:
@@ -24,8 +24,7 @@ quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
-    Status field (finished/held) is not a quality verdict.
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 2
   confidence: low

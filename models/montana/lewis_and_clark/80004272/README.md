@@ -56,7 +56,7 @@ Gaps: FOOTPRINT MISMATCH plain 14.38x15.25m rectangle, tower/bay/porch proud, cr
 - Pass rule: footprintFit>=3, no category<3, mean>=3.5. Else held.
 - Initial scores (stage 3): massingRoof 3.5, openingsBays 3, features 4, materials 3.5, footprintFit 3, mean 3.4
 - Largest discrepancy: East/north porch and tower attic read as flat slabs in iteration-3; semicircular first-floor heads and rubble basement line weak. Plain rectangular footprint has no tower/bay/porch articulation (all proud).
-- Judge fix: Stage 4: porch fascia strips N+E, semicircular head discs on north first-floor windows, tower attic band, basement accent line. Rendered iteration-4-judge.png.
+- Judge fix: Stage 4: porch fascia strips N+E, semicircular head discs on north first-floor windows, tower attic band, basement accent line. Rendered iteration 4 (judge).
 - Final scores (stage 4 where applied): massingRoof 3.5, openingsBays 3.5, features 4, materials 3.5, footprintFit 3, mean 3.5
 - Verdict: PASS
 - Reason: FootprintFit=3.0 (identity/main block rooted, articulation proud — labelled mismatch, not wrong building), no category <3, mean 3.5. Features=4 for tower/onion, loggia, porch, spindle gable, fish-scale, chimneys, dining bay. Borderline pass; do not promote without noting footprint mismatch.

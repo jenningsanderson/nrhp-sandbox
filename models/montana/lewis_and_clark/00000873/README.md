@@ -9,8 +9,8 @@ gers_id: 9ea0efbd-3ad6-4412-86c1-479ae23f4e7f
 status: held
 publishable: false
 held_reason: Rebuild judge held 2026-12-29; see sculpting/00000873/JUDGE.md
-lon: -112.028131
-lat: 46.589259
+lon: -112.028143
+lat: 46.5892668
 eave_height_m: 4.9
 total_height_m: 8.7
 materials:
@@ -61,7 +61,7 @@ brick balustrades approximated with roof material (writer limit).
 ## Anchor / footprint — MISMATCH, unverified
 Index GERS 9ea0efbd-3ad6-4412-86c1-479ae23f4e7f is a 9.18x8.62 m garage rectangle at
 516 N. Raleigh, 22 m south of the house; anchor (-112.028143, 46.5892668) is marked
-verified=False in county index.yaml anchor. House footprint GERS 1adbf887-387f-498d-a7df-
+verified=False in model-anchors.json. House footprint GERS 1adbf887-387f-498d-a7df-
 2631feae4226 (OSM w833401334) is not in the anchor registry / local cache, so this
 candidate is rooted on the index anchor with inferred square-plan dimensions
 (main 10x10 m). Coordinator must rematch and re-anchor before publishing. Heights:
@@ -119,7 +119,7 @@ trim separate the one-storey bay from the two-storey projection behind;
 paired sash + sill bands strengthen N/E/W fenestration; garage gable
 lowered (4.7->4.35) and kitchen roof edge trimmed so the south leg
 subordinates to the main hip; solid balustrade slabs thickened on both
-porches. `iteration-8.png` is a two-panel standard+opposite render.
+porches. iteration 8 is a two-panel standard+opposite render.
 Held pending independent judge; JUDGE.md, index.yaml and models-by-gers
 untouched. Rematch evidence (house GERS 1adbf887) unchanged.
 
@@ -130,11 +130,11 @@ untouched. Rematch evidence (house GERS 1adbf887) unchanged.
 Independent blind critical judge; sculptor 91207d39-e19f-4f52-9340-e82ad4bf1228.
 Rubric (scored from nomination text/photos + renders + footprint/anchor registry
 BEFORE reading sculptor README claims; z-buffer re-render used because the
-painter-sorted iteration-3.png occludes windows/storefronts that exist in geometry):
+painter-sorted iteration 3 occludes windows/storefronts that exist in geometry):
 Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5.
 Pass bar: footprint >=3, no category <3, mean >=3.5.
 No overwrite: models-by-gers/ and county index.yaml untouched; sculpt.py and
-candidate.gltf untouched. Judge additions only: JUDGE.md, iteration-4-judge.png,
+candidate.gltf untouched. Judge additions only: JUDGE.md, iteration 4 (judge),
 and where noted judge_stage4.py + candidate-judge.gltf.
 
 ## Blind scores (stage 3)
@@ -145,7 +145,7 @@ Form itself good: low hip, N bay, E projection, kitchen leg, hip porches, arched
 SCRUTINY: index GERS 9ea0efbd footprint bbox 9.2x8.7m, anchor verified=False, widthRatio 1.459 depthRatio 3.128, model bounds 14.31x19.8m. Sculptor claim it is a 516 N. Raleigh garage rectangle 22m south, house GERS 1adbf887 not in registry/cache, dims inferred (main 10x10m) - consistent with anchor registry + bounds; not independently re-fetched here. Candidate rooted on wrong anchor.
 
 ## Stage-4 largest fix
-No geometry fix can cure wrong anchor; iteration-4-judge.png labelled HOLD. Coordinator must rematch to house footprint, re-anchor, re-verify bounds before any publish. Do NOT publish candidate or candidate-judge (none made).
+No geometry fix can cure wrong anchor; iteration 4 (judge) labelled HOLD. Coordinator must rematch to house footprint, re-anchor, re-verify bounds before any publish. Do NOT publish candidate or candidate-judge (none made).
 
 ## Final verdict
 Final scores F/M/O/D: 1.5 / 3.5 / 4 / 3.5 = 3.125, footprint <3
@@ -153,7 +153,7 @@ Final scores F/M/O/D: 1.5 / 3.5 / 4 / 3.5 = 3.125, footprint <3
 
 
 ## Round 6 independent re-judge (2026-12-29, stage 6 candidate)
-Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration-6.png + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
+Independent judge (not sculptor). Rubric Footprint/anchor, Massing/roof, Openings/facade, Detail/material, each /5. Pass bar: footprint >=3, no category <3, mean >=3.5. Rematch re-verified independently against latest Overture via STAC/range-read (release 2026-12-16.0, no Overpass); candidate.gltf + iteration 6 + sculpt.py stage 6 inspected. No sculpt/index/models-by-gers edits by judge.
 Candidate sha256 db774b2ceb36f65ceca4b8342ebffd8833f9761013630484c8a8e08126e41374.
 Rematch VERIFIED: 1adbf887-387f-498d-a7df-2631feae4226 (OSM w833401334, class house, 211 m2, bbox 12.1x25.7 m, centroid -112.028192,46.589465) contains the 729 11th Avenue address point; former index 9ea0efbd is class garage containing 516 North Raleigh Street. Model bounds exceed polygon by only 0.2-0.3 m per side.
 Scores F/M/O/D: 3.5 / 3.0 / 2.5 / 2.5 = 2.875
@@ -164,7 +164,7 @@ Largest fix: apply wall baseColorFactor (gray-green), clip dentils to real corni
 ## Round 7 independent re-judge (2026-12-29, stage 7 candidate)
 
 Independent critical re-judge agent `b8db2ab1-858d-451c-8f2d-70c019604c1b` (did not sculpt/fix this building).
-Viewed `iteration-7.png` + candidate.gltf materials/extras/bounds + prior
+Viewed iteration 7 + candidate.gltf materials/extras/bounds + prior
 JUDGE/README evidence. Rubric Footprint/anchor, Massing/roof,
 Openings/facade, Detail/material, each /5. Pass bar: footprint >= 3, no
 category < 3, mean >= 3.5. Append only; no sculpt/index/models-by-gers edits.
@@ -180,7 +180,7 @@ Largest remaining fix: Two-panel render verifying north bay + principal facade; 
 
 ## Round 8 independent re-judge (2026-12-29)
 
-- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from `iteration-8.png` (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
+- Judge: independent subagent `73e9697a-95cd-4ee3-b4fa-89853c7bb023` (did not sculpt/fix this building); scored from iteration 8 (two-panel standard + opposite/principal), README evidence/gaps/round-8 fix, and prior JUDGE verdicts. Append only; no sculpt.py/candidate/index.yaml/models-by-gers edit by judge.
 - Candidate sha256: `8a3d1e9b10f659bfac2f9bc368351e60de609341151e649c0f33666d650bc5ea`
 - Scores: massingRoof 3.5, openingsBays 3.0, features 3.0, materials 3.5, footprintFit 3.5, mean 3.30
 - Pass bar: footprintFit>=3, no category<3, mean>=3.5

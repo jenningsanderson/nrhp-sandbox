@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001338.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001338.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001338
-  review: pipeline/manual-review/98001338-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: Independent review recorded in judge_summary but no verdict or rubric scores; sculpting
-    package verdict UNJUDGED (no JUDGE.md). Status field is separate.
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-threshold
@@ -64,3 +62,25 @@ Status **finished**. GERS `bc78a238-abf5-44d0-9988-7381b303d4cd`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98001338 Anna Scherlie Homestead Shack — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/98001338.py`, footprint-rooted via `_batch2_builder.py`. No generic generator.
+
+View compared: Gable end + lean-to vs house looking west/north.
+
+### Iteration 1 -> 2
+Render1 roof read hip-like and vestibule hidden; steepened gable (ridge 4.55m), re-aimed az50 so SE vestibule + south slope + north lean-to read. Metal roof, clapboard, imitation-brick gables, stone foundation.
+
+Renders: render1, render2 (painter-sort artifacts on some openings are render-only; glTF is double-sided).
+
+### Remaining gaps / flags
+Complex: outhouse/storage/well not modeled. Colors inferred from B&W.
+
+### Independent review 2026-12-24 — FIXED
+Independent review read Text cache, viewed photos (outhouse/well/house W+N/storage) + render2. Fixed render3: planar gable roof (was hip-like fan), panel openings, east gable window, corner boards, lean-to east door + 4-light window north of it. Remaining: complex outhouse/storage/well not modeled, colors inferred from B&W.
+Render: render3 viewed and iterated (azimuth/painter-sort checks; glTF double-sided).

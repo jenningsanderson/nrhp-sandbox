@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000458.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000458.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000458
-  review: pipeline/manual-review/99000458-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: Independent review recorded in judge_summary but no verdict or rubric scores; sculpting
-    package verdict UNJUDGED (no JUDGE.md). Status field is separate.
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-tierB-threshold
@@ -73,3 +71,25 @@ Footprint 525m2 L-shape consistent w/ 95x65ft (574m2 gross); shed strip = E lean
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000458 Porter Ranch Barn — manual review (Tier B tranche 3/5)**
+
+Sources: nomination Text + Photos PDFs cache-first in `conflation/batch2/cache/` (sequential fetch, 2s pauses), text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/99000458.py`, footprint-rooted via `_batch2_builder.py` helpers copied/adapted from `90001204.py`. No generic generator, no photo textures.
+Packet: `models/montana/by-gers/aea4c56e-8041-4e2d-add9-a6ad57fc9344/` (metadata.json + model.gltf). No manifest edit.
+
+View compared: S gambrel face, hay opening, E shed, cupolas vs S/setting photos.
+
+### Iteration 1 -> 2
+Render1 cupolas undersized, shed strip on N end (local-frame error); enlarged cupolas, moved shed to E strip (local -y).
+Renders: render1, render2 (viewed vs photos; painter-sort fan artifacts on flat roofs are render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+Cupola louvers simplified; window counts approx. from text.
+
+### Iteration 3 — Independent review (tranche 3, reviewer did not sculpt)
+Re-read cache Text PDF, viewed cache Photos PDF pages and render2, checked REVIEW/script/metadata. Largest discrepancy fixed: E shed was flat low slab and peak/cupolas too low vs S photo and ~40 ft hay door; sloped corrugated shed roof from gambrel break to E eave, raised gambrel/cupolas, added S peak hay door.
+Rerun with arg 3; render3 (render3) viewed against photos. Metadata updated: iterations=3, independentReview recorded, renders include render3. Held: no.

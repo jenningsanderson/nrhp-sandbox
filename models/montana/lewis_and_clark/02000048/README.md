@@ -56,8 +56,40 @@ Gaps: footprint front stepped/asymmetric vs symmetric 7-bay facade, entry west-o
 - Pass rule: footprintFit>=3, no category<3, mean>=3.5. Else held.
 - Initial scores (stage 3): massingRoof 3.5, openingsBays 3, features 3.5, materials 3.5, footprintFit 3, mean 3.3
 - Largest discrepancy: 7-bay Art Moderne front and east flank rhythm unreadable in iteration-3 (one door, fragmentary bands); stepped/asymmetric footprint front vs symmetric facade; vault extent inferred.
-- Judge fix: Stage 4: front bay-division pilaster strips, extra east-flank window bays (within documented counts), east blue/parapet bands continued. Rendered iteration-4-judge.png.
+- Judge fix: Stage 4: front bay-division pilaster strips, extra east-flank window bays (within documented counts), east blue/parapet bands continued. Rendered iteration 4 (judge).
 - Final scores (stage 4 where applied): massingRoof 3.5, openingsBays 3.5, features 4, materials 3.5, footprintFit 3, mean 3.5
 - Verdict: PASS
 - Reason: FootprintFit=3.0 (assumptive match, front asymmetry labelled), no category <3, mean 3.5. Borderline pass.
 - Promotion: candidate.gltf only; index.yaml and models-by-gers/ untouched by judge. Coordinator promotes only PASS candidates.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**02000048 — Montana State Arsenal, Armory and Drill Hall (Helena)**
+
+Verdict: publishable (pending separate reviewer/judge)
+Match: matched-assumptive, score 25.3, tier B, assumptive=True, GERS `16e71681-e607-4dd2-8514-3d012f5ef647`, 14.6 m.
+
+Source: NPS nomination Text + Photos PDFs, cache-first sequential (see groupA.json materials). Section 7/description read and photos viewed before sculpting.
+
+Evidence: Art Moderne 1940-42, 7-bay, flat roof/parapet, raised arched drill-hall roof, white + blue/black/gray bands, 4 pilasters beyond roofline, 3 double doors, bay window counts per Section 7 (front 3/1/2, east 8/9, west 5/5, north 6/6).
+
+Match evidence:
+- 1100 North Main, NW corner Main/Lyndale; footprint rotated ~29 deg, front SE stepped bays
+- Area ~2355 m2 vs nomination 148x153 ft = 2103 m2; bbox 67x58 m is diagonal of rotated ~45x47 m block
+- Overture height 5.98 m understates two tall stories; eave 8.6 m from photo/story proportions
+
+Model: bespoke `pipeline/manual/02000048.py` (shared primitives `_lewis_clark_a_builder.py`, adapted from Oregon builder pattern; geometry decisions in the per-ref script; no generator, no Overpass).
+File: `models/montana/lewis_and_clark/models-by-gers/16e71681-e607-4dd2-8514-3d012f5ef647.gltf` (238685 bytes, 1619 tris, sha256 33485431f5db…).
+
+Iterations (3): render1: entry at west end, drill-hall vault invisible render2: entry centred attempt landed inside front wall; vault raised/lightened (render2 file superseded) render3: entry pilasters/doors on SE front wall (edges 11-12), visible; footprint front stepped/asymmetric vs symmetric 7-bay facade = labelled gap
+Renders: render1, render3.
+
+Gaps:
+- Footprint front asymmetry vs symmetric facade; entry sits on protruding bay west-of-centre in plan
+- 12x12-light glazing simplified to dark panels; signage lettering omitted; rear third level/slope simplified
+- Candidates are cached 2026-11-18 queue geometry; GERS identity/geometry NOT re-verified against latest Overture 2026-12-16.0 (STAC) in this run.
+
+### Judge (separate, 2026-12-28)
+Scores 3.5/3/3.5/4/3.5 -> 3.5/3.5/4/4/3.5. Largest discrepancy: front windows on entry-bay edge behind pilasters/doors; signage omitted. Judge fix: removed entry-bay panels (kept 3 east flank bays), signage band (lettering not fabricated) + flagpole. Render: render4 (render3 pre-existed). Final: **publishable**; footprint front asymmetry remains a labelled gap.

@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002407.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002407.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002407
-  review: pipeline/manual-review/80002407-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
-    Status field (finished/held) is not a quality verdict.
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 3
   confidence: null
@@ -69,4 +67,30 @@ Status **finished**. GERS `a1dcaef5-8ae3-480e-bd4e-98c1930a1e45`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/80002407-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80002407 Fort Benton Engine House — REVIEW (Rosebud/Chouteau churn 2026-12-28)**
+
+Match: matched GERS a1dcaef5-8ae3-480e-bd4e-98c1930a1e45 assumptive=True tier B distanceM 437.4 areaM2 152.5
+Evidence: Nearest 903ad8af/2dc146af ML squares (14.8/32m) rejected: NRHP point at Fort Benton Bridge E of levee, not Front & 15th building; Reassigned a1dcaef5 (152.5m2, named Fort Benton Chamber Of Commerce in latest Overture, 1421 Front St): Old Engine House houses Chamber Visitor Center (chamber brochure/search 2026-12-28), 22x60ft+rear addition ~133m2 vs 152.5 irregular footprint; fc04a6b4 Wake Cup 1500 Front / b0ccd476 Benton Pharmacy (already Masonic 80002408 GERS) rejected: named other Front St buildings
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002407.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002407.pdf (cache conflation/rosebud-chouteau-churn/cache/80002407-*.pdf, Section 7 read, photos viewed)
+
+### Iterations
+- render1 initial bespoke sculpt rooted in latest-Overture footprint, compared vs nomination photos
+- render2 judge fixes: Ingomar steeper hips/taller tower; Engine smaller bell tower/door+dormer reposition; Grand Union denser windows; Lonetree SE gable windows; BLE/Pumping unchanged (passed)
+- render3 same-agent critical judge re-render, no further change
+
+### Critical judge (same-agent second pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3, 'features': 3.5, 'materials': 4, 'footprintFit': 2.5} mean 3.3. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Footprint irregular/widening NE, larger than 22x60ft+addition; footprint-fit judge 2.5/5 borderline pass, not held
+- Bell tower per nomination text absent in 1979 photos; modeled, flagged
+- Rear addition merged in footprint, not separately articulated
+
+Result: finished models/montana/chouteau/models-by-gers/a1dcaef5-8ae3-480e-bd4e-98c1930a1e45.gltf bytes=51084 sha256=3ceb330eaf06bcf929696cad9c71e5f125db765edce37e8104cec6de8c30f7f9

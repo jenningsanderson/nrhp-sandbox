@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002280.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002280.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002280
-  review: pipeline/manual-review/78002280-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,43 @@ Status **finished**. GERS `86ba9139-ca22-49d7-a53c-6d6d142dff27`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**78002280 — Straight, Hiram A., House (Park Place)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/; embedded Text-PDF photos where Photos PDF not digitized).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Straight House vernacular Classic Revival 2-story gabled main+attic west front, 1.5-story gabled wing each side, clapboard box construction sandstone foundation, regular 6/6 sash entry+transom, porch balcony above entry; photo west elevation
+
+Model: bespoke `pipeline/manual/78002280.py` rooted on the Overture footprint from
+`conflation/oregon/final28-queue.json` (area 102 m2, GERS `86ba9139-ca22-49d7-a53c-6d6d142dff27`).
+Eave 6.0 m, total 9.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+balcony/gable underscaled; enlarged balcony band and gablet. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/78002280.py`; packet `models/oregon/by-gers/86ba9139-ca22-49d7-a53c-6d6d142dff27/model.gltf` +
+`metadata.json` (83579 bytes, sha256 dfe970cc9da6…).
+
+### Independent review (separate reviewer, render3)
+
+- Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/78002280-Text.pdf), nomination photos viewed (78002280-Photos.pdf), render2 compared, render3 saved.
+- Largest discrepancy fixed: porch narrowed to central entry/balcony, central gabled main volume widened against 1.5-story side wings.
+- Status after review: publishable.
+- Remaining gaps: unseen/secondary elevations inferred plain where nomination text/photos do not document them; colours inferred where photos are B&W; footprint-rooted massing retained except where demoted/held above.

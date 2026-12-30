@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002782.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002782.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002782
-  review: pipeline/manual-review/86002782-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -69,3 +68,28 @@ Footprint 11x5.5m rectangle fits log clubhouse; porch extends beyond footprint s
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002782 Rinard House — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially (2s pauses) into `conflation/batch2/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86002782.py`, footprint-rooted via `_batch2_builder.py`. No generic generator, no photo textures. Palette inferred from B&W photos + text materials (labeled in metadata).
+
+View compared: south log facade/porch vs photo looking north.
+
+### Iteration 1 -> 2
+Render1 showed rear elevation; flipped azimuth so south paired windows, end doors, pole porch face camera.
+Renders: render1, render2 (painter-sort artifacts on some roof/opening planes are render-only; glTF is double-sided).
+
+### Evidence
+- Text: 1-story log-and-mortar on stone foundation, south full-width pole porch, 3 paired 1/1 windows + flanking doors, shingled gable ends, north frame addition, brick chimney, wood-shingle gable
+- Photo looking north: long low log facade, shallow gable roof, paired windows, end doors, porch shadow line
+
+### Remaining gaps / flags
+- Log chinking/pole railing simplified; palette from B&W
+- Footprint: Footprint 11x5.5m rectangle fits log clubhouse; porch extends beyond footprint south as documented
+
+### Independent review (render3, 2026-12-27) — publishable
+Reviewer did not sculpt. Re-read cached nomination text, viewed nomination photos vs render2, fixed largest discrepancies, reran script arg 3 and viewed render3 (render3). South facade corrected from 3 single windows to 3 paired windows (6) flanked by doors per text/photo; porch poles thickened with pole railing and two step sets; north addition now 2 boarded doors + 1 window. Footprint fits log clubhouse; publishable.

@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001063.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001063.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001063
-  review: pipeline/manual-review/83001063-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
-    Status field (finished/held) is not a quality verdict.
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 3
   confidence: null
@@ -69,4 +67,30 @@ Status **finished**. GERS `456c7b5a-4c07-460f-8112-227f54caeade`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/83001063-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83001063 Bozeman National Fish Hatchery — REVIEW (Tier C tranche 2 Gallatin 2026-12-28)**
+
+Match: matched GERS 456c7b5a-4c07-460f-8112-227f54caeade assumptive=True tier C distanceM 786.4
+Evidence: No building within 555m of queue point; hatchery cluster 600-950m N. Nearest 858b52a6 (324.5m2, contains 9850 Fish Hatchery Rd) and c13811f9 (390.3m2, 9900 Fish Hatchery Rd) rejected oversize hatchery buildings; Reassigned 456c7b5a (786m, 150.7m2 17.2x9.4 E-W, h7.1, contains 4054 Bridger Canyon Rd vs nomination 4050): E-W extent = rear 12x20 addition + 24x30 main + E veranda merged, height 2-story. Assumptive; 1f18e689 (70.6m2) and fa01a93c (66.7m2, h4.6) house-size rejected: no address, S of complex, height too low/no height for 2-story house; 18a151ae (205m2, 4056 Bridger Canyon, MOSS place) rejected oversize long bar
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001063.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001063.pdf (cache conflation/tierc-t2/cache/83001063-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: dormer/porch/vestibule/cupola/viewpoint)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: {'massingRoof': 3, 'openingsBays': 3.5, 'features': 3.5, 'materials': 3.5, 'footprintFit': 3} mean 3.3. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Assumptive reassignment 786m N of queue point; verify superintendent house identity in field/OSM
+- Bath cottage contributing building not modeled (no defensible separate footprint)
+- Veranda U-wrap simplified to E porch; colours from B/W photos
+
+Result: finished models/montana/gallatin/models-by-gers/456c7b5a-4c07-460f-8112-227f54caeade.gltf bytes=59653 sha256=03ccd98a59875c0eb4ce6b088ad277f6579c32d9f237b6856becf6f3e6927f87

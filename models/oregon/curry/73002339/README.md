@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002339.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002339.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73002339
-  review: pipeline/manual-review/73002339-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `3f1f60d6-b2cb-45de-a7d5-1812270661a3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**73002339 — Cape Blanco Lighthouse, Sixes**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 59ft conical white brick tower,attached 1st gabled workroom 15.5x23ft,S gabled entrance portico,segmental 4/4 windows,gallery+lantern,photo station+tower
+Model: eave 3.6 m, total 18.6 m; GERS 3f1f60d6-b2cb-45de-a7d5-1812270661a3; Overture footprint area 69 m2, queue height 18.0, floors None, match score 71.6. Bespoke script pipeline/manual/73002339.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/73002339.py; models/oregon/by-gers/3f1f60d6-b2cb-45de-a7d5-1812270661a3/model.gltf; models/oregon/by-gers/3f1f60d6-b2cb-45de-a7d5-1812270661a3/metadata.json; render1; render2; 73002339-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: gallery ring + lantern enlarged and tower beltcourse added per station photo/Sec7 (59ft tower). Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000079.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000079.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000079
-  review: pipeline/manual-review/12000079-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,42 @@ Status **finished**. GERS `75d04cb3-2a69-4bf8-918d-267753814935`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**12000079 — Oregon State Soldier's Home Hospital (Roseburg)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Photos embedded in Text PDF (Photos PDF is stub).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1917 Soldiers Home Hospital Colonial Revival brick elongated, central projecting 2st gable portico six colossal Ionic columns bullseye tympanum, 1st identical wings round-arch windows keystones entablature hip roof, perpendicular end wings Palladian+bullseye gables; historic photo long brick hospital
+
+Model: bespoke `pipeline/manual/12000079.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 697 m2, GERS `75d04cb3-2a69-4bf8-918d-267753814935`).
+Eave 5.6 m, total 8.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+brick chimney over west wing; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/12000079.py`; packet `models/oregon/by-gers/75d04cb3-2a69-4bf8-918d-267753814935/model.gltf` +
+`metadata.json` (193035 bytes, sha256 4286442fa1fd…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/12000079-Text.pdf), embedded exterior photos in Text PDF viewed (Photos PDF is stub), render2 compared, render3 saved.
+Largest discrepancy fix: central two-storey portico raised/widened pediment, end-wing gables added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

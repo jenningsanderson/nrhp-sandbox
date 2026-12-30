@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002971.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002971.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002971
-  review: pipeline/manual-review/84002971-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,42 @@ Status **finished**. GERS `0a670d11-87b2-4049-a821-fc7731831a1f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: REAR-WING STEPPING: uniform 27m extrusion split into 9-storey tower (west strip) + 3-storey wing (SE block, 11.4m) per Sec7 central tower/3-storey rear wing; front corrected to east facade (faces east, 7 bays), monitor centred on tower, azimuth to east front
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84002971 — Marshfield Hotel (Coos Bay)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 9-story reinforced-concrete Marshfield Hotel ~100x100ft, central tower +3-story rear wing, 7-bay arched facade/north, Ionic pilasters medallions cornice parapet urns; photo tower
+
+Model: bespoke `pipeline/manual/84002971.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 932 m2, GERS `0a670d11-87b2-4049-a821-fc7731831a1f`).
+Eave 27.0 m, total/ridge 28.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+monitor(b,b.cx,b.cy,w=10.0,d=8.0,h0=27.4,h=28.8). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/84002971.py`; packet `models/oregon/by-gers/0a670d11-87b2-4049-a821-fc7731831a1f/model.gltf` +
+`metadata.json` (1437379 bytes, sha256 4b6944ce71bf…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: REAR-WING STEPPING: uniform 27m extrusion split into 9-storey tower (west strip) + 3-storey wing (SE block, 11.4m) per Sec7 central tower/3-storey rear wing; front corrected to east facade (faces east, 7 bays), monitor centred on tower, azimuth to east front.
+
+Render3: render3. Verdict: publishable.

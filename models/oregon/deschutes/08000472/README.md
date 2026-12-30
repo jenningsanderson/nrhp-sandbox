@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000472.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000472.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000472
-  review: pipeline/manual-review/08000472-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `2590b6a2-012d-43e4-b849-96939b78baba`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Wienecke, Emil and Ottilie, House (08000472) — Bend**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 1.5st stucco rect 28x36ft longitudinal gable large flush side gable dormers cornice returns, SE front hip porch stucco columns parapet planters, 6/1 sash symmetrical, brick chimney, photo SE front
+- Model: 2 modelled floors, eave 4.6 m, total 8.9 m, gable roof, principal-facade azimuth 135°
+- Root: Overture footprint/GERS `2590b6a2-012d-43e4-b849-96939b78baba`, footprint area 147 m², queue height 3.6788108348846436 m / floors None, match score 79.3 (medium), NRHP point distance 2.0 m
+- Bespoke features: porch_front(b,FRONT,0.36,2.0,2.9,2); dormers_front(b,FRONT,2,EAVE,TOTAL); chimneys(b,1,TOTAL)
+- Render1 → render2: Render1 roof read pyramidal; ridge axis forced NE-SW longitudinal.
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/08000472.py`, render1, render2, `models/oregon/by-gers/2590b6a2-012d-43e4-b849-96939b78baba/model.gltf`, `models/oregon/by-gers/2590b6a2-012d-43e4-b849-96939b78baba/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: SE hip porch enlarged, flush side-gable dormers emphasized per Sec7/SE photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

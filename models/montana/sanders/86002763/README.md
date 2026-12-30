@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002763.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002763.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002763
-  review: pipeline/manual-review/86002763-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,29 @@ Polygon 197m2 complex merges main+addition; split at notch inferred, outer walls
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002763 Weber's Store — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially (2s pauses) into `conflation/batch2/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86002763.py`, footprint-rooted via `_batch2_builder.py`. No generic generator, no photo textures. Palette inferred from B&W photos + text materials (labeled in metadata).
+
+View compared: north storefront + east windows + cold shed vs photos.
+
+### Iteration 1 -> 2
+Render1 flat-roof fan twisted over polygon; replaced with rotated roof slab, flipped azimuth, addition/dock/shed retained.
+Renders: render1, render2 (painter-sort artifacts on some roof/opening planes are render-only; glTF is double-sided).
+
+### Evidence
+- Text: 2-story tan-painted brick, flat roof, north display windows+recessed entry, 3 sash above, east 4+2, south 1-story gabled siding addition+dock, fretwork band, east stack; brick cold-air well hip metal roof
+- Photos: north/east corner 2-story block, 3 upper windows, storefront; cold storage shed hip roof behind
+
+### Remaining gaps / flags
+- Footprint polygon merges store+addition+shed; upper walls follow polygon so addition zone reads taller than documented - flagged
+- Fleur-de-lys fretwork as plain band; palette tan from text
+- Footprint: Polygon 197m2 complex merges main+addition+cold-air shed; composed features within/adjacent, upper-story extent over addition is mismatch
+
+### Independent review (render3, 2026-12-27) — publishable
+Reviewer did not sculpt. Re-read cached nomination text, viewed nomination photos vs render2, fixed largest discrepancies, reran script arg 3 and viewed render3 (render3). Full-height merged polygon under an oversized rotated roof box rebuilt as 2-story NE main block (fitted flat roof, north 3 sash + display windows, east 4+2) + lower gabled SW siding addition wing with dock + separate hip-roof cold-air shed SE. Split at polygon notch is inferred/labelled; camera NE to storefront. Publishable with split/shed-siting caveats.

@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001096.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001096.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001096
-  review: pipeline/manual-review/88001096-REVIEW.md
 quality:
   verdict: unjudged-legacy
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md).
-    Status field (finished/held) is not a quality verdict.
+  quality_note: 'No judge verdict or rubric scores recorded; sculpting package verdict UNJUDGED (no JUDGE.md). Status field (finished/held) is not a quality verdict.'
   held_reason: null
   iterations: 3
   confidence: null
@@ -69,4 +67,30 @@ Status **finished**. GERS `f471e45e-b9a2-4d1a-9ce4-b7c4369b159f`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/88001096-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001096 Walsh's, Johnnie, Guest Lodge — REVIEW (Tier C tranche1 Flathead+Glacier 2026-12-28)**
+
+Match: matched GERS f471e45e-b9a2-4d1a-9ce4-b7c4369b159f assumptive=True tier C distanceM 38.73
+Evidence: Nearest f471e45e (38.7m, 149.4m2, 17.5x9.9m) accepted assumptive: 10285 Inside North Fork Road at edge, width matches 30ft lodge, length merges lodge+1980 E screen room/deck; 116c7f83 (43m, 5.4m2) rejected: privy/outbuilding scale; d238444c/5ab222d2 (211/224m, contains 10415 Inside North Fork Rd) rejected: separate inholding N
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001096.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001096.pdf (cache conflation/tierc-t1/cache/88001096-*.pdf, text read, photos viewed)
+
+### Iterations
+- render1 initial sculpt from text/photos, rooted in chosen footprint
+- render2 JUDGE same-agent: largest discrepancy fixed (see script JUDGE r1 comments: doors/porch/dormer/sunroom/azimuth)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.5, 'features': 3.5, 'materials': 3.5, 'footprintFit': 3} mean 3.4. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Footprint length merges lodge+deck/screen room; dormer junctions simplified
+- Log privy contributing not modeled
+- Colours from B/W photos
+
+Result: finished models/montana/flathead/models-by-gers/f471e45e-b9a2-4d1a-9ce4-b7c4369b159f.gltf bytes=100198 sha256=a07451a771771e440d9bdc1ce44d85905edc932260282ef649a58232195868c8

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001586.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001586.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001586
-  review: pipeline/manual-review/90001586-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `728076b7-1a4d-422c-ba77-b20942e75151`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001586 — Black, A. H. and Company, Building, Myrtle Point**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st Italianate brick 34x60ft 28ft tall box,flattened-W rolled roof,S display windows central recessed entry,upper stucco pilasters cornice 3 arched 1/1 hood molds,photo S/NW
+Model: eave 8.5 m, total 9.2 m; GERS 728076b7-1a4d-422c-ba77-b20942e75151; Overture footprint area 210 m2, queue height None, floors None, match score 79.6. Bespoke features in script: awning_front(b,FRONT,3.8,0.88,1.3);crests(b,FRONT,EAVE,4);band(b,4.4,4.65,'trim',0.1)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/90001586.py; models/oregon/by-gers/728076b7-1a4d-422c-ba77-b20942e75151/model.gltf; models/oregon/by-gers/728076b7-1a4d-422c-ba77-b20942e75151/metadata.json; render1; render2; 90001586-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: stuccoed upper storey band over brick ground floor added (render all-brick); non-historic awning removed, shopfront spacing widened. Script pipeline/manual/90001586.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

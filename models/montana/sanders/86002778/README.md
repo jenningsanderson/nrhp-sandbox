@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002778.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002778.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002778
-  review: pipeline/manual-review/86002778-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -69,3 +68,29 @@ Footprint 15.4x10.6m rotated rectangle incl. porch; composed within envelope
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002778 House at 112 Park Street — manual review**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially (2s pauses) into `conflation/batch2/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/86002778.py`, footprint-rooted via `_batch2_builder.py`. No generic generator, no photo textures. Palette inferred from B&W photos + text materials (labeled in metadata).
+
+View compared: west porch/hip/dormer vs photo looking east.
+
+### Iteration 1 -> 2
+Render1 misplaced stone stack as pole on facade and rear view; removed stack, re-aimed render, dormers retained.
+Renders: render1, render2 (painter-sort artifacts on some roof/opening planes are render-only; glTF is double-sided).
+
+### Evidence
+- Text: 1-story single-siding bungalow, hipped asbestos-shingle roof, N+W casement dormers, west porch under roof w/ pier+lattice, 3-window bay w/ colored glass, north 4-window box to roofline, two stacks
+- Photo looking east: deep front porch, hip roof, front dormer, dark siding, raised foundation
+
+### Remaining gaps / flags
+- Palette inferred from B&W (dark siding in photo)
+- Battered porch columns/lattice simplified to posts
+- Footprint: Footprint 15.4x10.6m rotated rectangle incl. porch; composed within envelope
+
+### Independent review (render3, 2026-12-27) — publishable
+Reviewer did not sculpt. Re-read cached nomination text, viewed nomination photos vs render2, fixed largest discrepancies, reran script arg 3 and viewed render3 (render3). Render2 hid the west porch (camera SE). Re-aimed WSW (photo looking east); west/north dormers were placed on the wrong roof slopes and facing wrong ways - relocated/re-faced; battered porch piers/columns, lattice skirt and steps added; north cinder-block stack added per text. Footprint 15.4x10.6m rotated rectangle incl. porch is plausible against photo/text; publishable.

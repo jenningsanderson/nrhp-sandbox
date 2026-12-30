@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000087.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000087.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000087
-  review: pipeline/manual-review/90000087-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -64,4 +63,29 @@ Status **finished**. GERS `0ffb28fa-debe-4d13-b94c-4a5a8202473a`. The county `in
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see `pipeline/manual-review/90000087-REVIEW.md`._
+_No judge/review summary recorded in index.yaml; see the review notes below._
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90000087 Forsyth Water Pumping Station — REVIEW (Rosebud/Chouteau churn 2026-12-28)**
+
+Match: matched GERS 0ffb28fa-debe-4d13-b94c-4a5a8202473a assumptive=True tier B distanceM 13.3 areaM2 108.1
+Evidence: Nearest 0ffb28fa (13.3m, 108.1m2 OSM rectangle) accepted: N end of N 3rd Ave at Yellowstone River/dike, S facade vehicular entry orientation matches text; 7c158b77 (18.2m, 57.4m2 W) rejected: bridge-side smaller structure, not main rectangular brick station; f3468a87 (34.6m, contains 547 North 3RD Avenue) rejected: addressed house E
+
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000087.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000087.pdf (cache conflation/rosebud-chouteau-churn/cache/90000087-*.pdf, Section 7 read, photos viewed)
+
+### Iterations
+- render1 initial bespoke sculpt rooted in latest-Overture footprint, compared vs nomination photos
+- render2 judge fixes: Ingomar steeper hips/taller tower; Engine smaller bell tower/door+dormer reposition; Grand Union denser windows; Lonetree SE gable windows; BLE/Pumping unchanged (passed)
+- render3 same-agent critical judge re-render, no further change
+
+### Critical judge (same-agent second pass, depth limit — NOT independent review)
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.5, 'features': 3.5, 'materials': 4, 'footprintFit': 4} mean 3.7. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Windows largely blocked in 1989 photo; modeled as 2/2 per text remnants
+- Roof slight slope approximated
+
+Result: finished models/montana/rosebud/models-by-gers/0ffb28fa-debe-4d13-b94c-4a5a8202473a.gltf bytes=37639 sha256=2142ef495cf50e3f3b5f3f06d03de091f01a4cc81a16e1d7015592b41cebca27

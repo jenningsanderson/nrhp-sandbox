@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001779.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001779.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001779
-  review: pipeline/manual-review/92001779-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: Independent review recorded in judge_summary but no verdict or rubric scores; sculpting
-    package verdict UNJUDGED (no JUDGE.md). Status field is separate.
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 4
   confidence: batch2-threshold
@@ -75,3 +73,19 @@ Stepped west footprint edge retained as-is; plan otherwise matches rectangular h
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001779 Fromberg Opera House — manual review**
+
+Sources: nomination Text (read, S7/description) + Photos pp.1,3 (SE, N/W) (viewed). Script `pipeline/manual/92001779.py`; renders render1, render2.
+
+Render1: south shingle gable + round opening too small, east door protruded, roof too pale. Render2/3 (az0): dark shingle gable with round emblem window, stucco walls, narrow tall windows, east slab doors + stoop. Remaining: shingle pattern/emblem detail, cut rafter tails omitted.
+
+Note: shared render() is a painter's-sort preview; occasional triangle interleaving (window trim, sign panels) is a preview artifact, glTF geometry is depth-tested in viewers. Gaps/footprintMismatch/heights recorded in model metadata.json.
+
+### Independent review 2026-12-24 — verdict: fixed
+
+Render3 (az0, SE) vs Photos pp.1,3. Model already close; largest were east wall 5 windows (photo: slab doors + 3 windows), flush eaves vs wide overhangs, white emblem disc vs dark. Fixed all three + taller south windows. Remaining: shingle pattern/emblem, rafter tails. Eave 4.63m (Overture) / total 8.9m glTF-verified; stepped west footprint retained and flagged.

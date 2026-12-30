@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011430.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011430.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011430
-  review: pipeline/manual-review/100011430-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `1a94c2ff-79c8-42a2-b9a6-e6cb68dd8d61`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100011430 — McLean, Dr. Edward and Anne, House, West Linn**
+
+Verdict: publishable
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://apps.oregon.gov/oregon-newsroom/OR/OPRD/Posts/Post/National-Park-Service-Lists-Dr-Edward-and-Anne-McLean-House-in-West-Linn-Clackamas-County-in-the-National-Register-of-Historic-Places
+Evidence: SUBSTITUTE Oregon SHPO Colonial Revival symmetrical side gable rolled thatch multilight portico sunroom garage wings colour inferred
+Model: eave 7.2m total 9.8m roof gable, rooted in Overture footprint/GERS 1a94c2ff-79c8-42a2-b9a6-e6cb68dd8d61, features portico,chim2,sunroom.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100011430.py; models/oregon/by-gers/1a94c2ff-79c8-42a2-b9a6-e6cb68dd8d61/model.gltf + metadata.json; renders render1, render2, render3

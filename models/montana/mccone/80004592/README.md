@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004592.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004592.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004592
-  review: pipeline/manual-review/80004592-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -74,3 +73,17 @@ Footprint 29.4x11.1m rotated rectangle; width under text 15.2m, single polygon m
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/80004592.py rooted in Overture footprint/GERS, no generic generator, no photo textures. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80004592 manual model review**
+
+Verdict: publishable. Nomination Text+Photos fetched cache-first to conflation/batch2/cache/, pdftotext read, photo pages rendered pdftoppm and viewed. Bespoke script pipeline/manual/80004592.py rooted in Overture footprint/GERS, no generic generator, no photo textures.
+
+2-story dark clapboard main + light block addition, parapet/cornice, awnings. Render1 window edges swapped (long/short); fixed counts W5/E6/S3 render2. Footprint 29.4x11.1 vs text 50ft width; composed main+addition, mismatch labeled.
+
+Iterations: 2 (render1 viewed vs nomination photos, largest discrepancies fixed, render2 viewed). Painter-sort artifacts in PNG are renderer, not glTF geometry.
+
+Independent review tranche 2 (reviewer did not sculpt; cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed and iterated): publishable. Light parapet/cornice bands (photo), sloped shed awnings replacing flat slabs, larger south/west display windows, smaller upper sash, light ground-floor band. Remaining: footprint width vs text, HOTEL sign not modeled, addition length unreconciled. Iterations: 3.

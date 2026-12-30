@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002412.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002412.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002412
-  review: pipeline/manual-review/80002412-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: Independent review recorded in judge_summary but no verdict or rubric scores; sculpting
-    package verdict UNJUDGED (no JUDGE.md). Status field is separate.
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-threshold
@@ -76,3 +74,27 @@ Footprint 19.8 x 9.8m (195 m2, ML+OSM), 22.2m from NRHP point but road-name matc
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80002412 Culver Studio - manual review**
+
+Sources actually read/viewed: Text S7; Photos pp.1 (front looking south),3 (sign side looking north).
+Nomination Text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002412.pdf
+Nomination Photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002412.pdf
+Script: pipeline/manual/80002412.py (bespoke; _batch2_builder footprint-rooted)
+Renders: render1, render2 ()
+
+### Render vs photo iteration
+Render1: sign panel covered upper windows, stair slab pale/floating. Render2 (az120 front+camera room): sign shrunk/raised to upper wall, stair darkened. Flat roof + corbel band, arched openings both floors, glass camera room match photos. Some openings partially painter-occluded in render; geometry offsets verified in script. Overture height 4.22m rejected for 2-story form.
+
+Remaining gaps/mismatch: see bestModel.gaps and bestModel.footprintMismatch in
+models/montana/by-gers/<gers>/metadata.json. Colours estimated where photos are
+B/W and text is silent. No photo textures, no generic generator.
+
+### Independent review (render3) — FIXED/PASS
+
+Render2 front had 3+3 windows (text/photos: 2 windows + door per floor, balcony door above), sign field small/detached, camera room a 5.2x3x2.9m dark block, stair a detached vertical stringer. Fixed front bays, enlarged sign field on upper rear half of SE side with bays toward front corner (Photo p.3), camera room shrunk to low glazed lean-to on NW side, stair rebuilt as inclined slab to enclosed upper entry on posts (Photo p.1), daylight glass. Render3 (az20, sign side). Rear living quarters still excluded/labeled.
+Renders: render3 added; metadata iterations/renders/bytes updated by rerun.

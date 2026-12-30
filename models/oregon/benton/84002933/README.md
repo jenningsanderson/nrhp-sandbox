@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002933.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002933.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002933
-  review: pipeline/manual-review/84002933-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,30 @@ Status **finished**. GERS `ae4a36f8-b2bf-4fbb-a1f9-57d7948bb922`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84002933 Julian Hotel — manual review**
+
+- Verdict: **publishable**; GERS `ae4a36f8-b2bf-4fbb-a1f9-57d7948bb922`; script `pipeline/manual/84002933.py`
+- Model: `models/oregon/by-gers/ae4a36f8-b2bf-4fbb-a1f9-57d7948bb922/model.gltf` (423428 bytes, 2897 tris, eave 13.55m total 15.3m, held=False)
+- Sources: Text S7 read; Photos PDF pp.1,3,5,7,9,11 rendered and VIEWED (1903 tower era, 1912/1983 N+W, W, N, E).
+- Renders: render1, render2 (iterations=2)
+
+### Evidence
+4-story red brick 76.5x100ft Georgian remodel (tower removed, not modeled), W/N principal, white banding/quoins, 8 upper windows/story W+N, E9 arched, S7 upper2, W cornice only, chimneys/fire escapes
+
+### Iteration (render vs photo)
+Render1 az150 N+W photo view checked: rhythm/quoins/storefronts match; no massing change needed. Render2 viewed (same az).
+
+### Gaps / held
+Canopy shortened, S painted sign omitted, voussoirs simplified to trim; height from 4 stories
+
+### Independent review (iteration 3, 2026-12-27) — reviewer did NOT sculpt
+- Verdict: **publishable**; held=False (preserved, no demote/promote)
+- Sources re-read/viewed: cache Text S7 read; Photos pp.3/5/7/9/11 viewed (p.1 1903 tower era excluded from fix basis). Render2, script, REVIEW, metadata checked.
+- Largest discrepancy fixed: N ground floor was 6 full storefronts, W canopy shortened, white band below 2nd-floor windows missing; N ground now 4 large windows + door (Text S7/Photo p.9), W canopy full-length later form (Text/Photo p.7), 3-course white band below 2nd windows added, W cornice projection increased.
+- Rerun `python3 pipeline/manual/84002933.py 3` -> render3 VIEWED; fix reads correctly in render3 (far-side openings showing through roof in oblique painter render are a preview artifact, not geometry).
+- Model now 423145 bytes, 2895 tris, eave 13.55m total 15.3m. Metadata iterations=3, renders 1-3, independentReview recorded. No manifest/progress/NPS touched.

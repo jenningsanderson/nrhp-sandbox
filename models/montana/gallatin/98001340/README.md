@@ -20,13 +20,11 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001340.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001340.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001340
-  review: pipeline/manual-review/98001340-REVIEW.md
 quality:
   verdict: unjudged-legacy (independent review recorded, no verdict)
   package_verdict: UNJUDGED
   judge_md: absent
-  quality_note: Independent review recorded in judge_summary but no verdict or rubric scores; sculpting
-    package verdict UNJUDGED (no JUDGE.md). Status field is separate.
+  quality_note: 'Independent review recorded in judge_summary but no verdict or rubric scores; sculpting package verdict UNJUDGED (no JUDGE.md). Status field is separate.'
   held_reason: null
   iterations: 3
   confidence: batch2-threshold
@@ -75,3 +73,27 @@ Footprint 8.6x8.6m/38m2 diamond vs text 4.3x5.5m + 2.0x3.0m wing (~30m2); polygo
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98001340 Airway Radio Station — manual review**
+
+Sources read/viewed: Text S7 + Photos pp1,3. Nomination text canonical; accepted Overture footprint roots plan/size (see metadata footprintMismatch).
+
+Renders: render1 (iteration 1), render2 (iteration 2, final). Compared render vs nomination photo(s); largest discrepancies fixed:
+
+- Iter1 wing oversized, floating wing glass -> iter2 smaller shed wing, narrower front windows, lunettes both gables, door hood, panel boards, 2 stovepipes.
+
+Remaining gaps/inference: '3 Forks' roof lettering not modeled; wing may double-count footprint area.
+
+Script: pipeline/manual/98001340.py (bespoke; shared _batch2_builder primitives + _finish_st packet writer). No generic generator, no photo textures.
+
+### Independent review (2026-12-24, not sculptor) — fixed
+
+Read nomination text cache + viewed photo pages (pdftoppm; 100002299 substitute Text pp25-26) vs render2, script, metadata. Render3: render3 (viewed vs photo).
+
+Fixed largest discrepancies: Two 6/1 windows were on NW side, text says southwest - moved to SW e0 below lunette; wing had flat slab roof + no windows - sloped shed roof + two six-light windows per text; door hood bracket added. Bowtie openings fixed.
+
+Remaining gaps: '3 Forks' roof lettering not modeled; wing may double-count footprint area; text 'single 6/1 on southeast side' ambiguous vs front windows - not separately modeled; lunettes simplified.

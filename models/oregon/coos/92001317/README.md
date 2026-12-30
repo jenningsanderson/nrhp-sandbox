@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001317.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001317.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001317
-  review: pipeline/manual-review/92001317-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,48 @@ Status **finished**. GERS `96845816-857b-4e82-894a-04cd1a38d109`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001317 — Cary, Leo J., House (Coquille)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2.5st American Foursquare Craftsman, horizontal lap siding, hipped roof 4 hipped dormers deep eaves exposed rafters, full-width porch battered posts cast-stone bases, faces south; photo front/side
+
+Model: bespoke `pipeline/manual/92001317.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 169 m2, GERS `96845816-857b-4e82-894a-04cd1a38d109`).
+Eave 7.0 m, total 10.4 m.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+render1: south porch faced away, hip too shallow vs photo; camera SE 3/4, ridge raised, dormers raised. Renders:
+render1, render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/92001317.py`; packet `models/oregon/by-gers/96845816-857b-4e82-894a-04cd1a38d109/model.gltf` +
+`metadata.json` (92589 bytes, sha256 db817ab56218…).
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text and viewed nomination photos/substitute
+and render2 before fixing. Largest discrepancy / fix: four hipped dormers were two buried boxes and full porch had no battered posts; enlarged dormers, battered-post porch with solid rail and dining bay added.
+
+Regenerated from bespoke `pipeline/manual/92001317.py`; render3:
+render3 (z-buffer preview). No
+procedural/generator output. Unseen elevations remain undocumented
+inference as noted above.
