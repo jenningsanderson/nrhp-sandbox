@@ -23,9 +23,11 @@ class BuildStateParquet(unittest.TestCase):
     def building(self, ref, output, refs=None, mkdir=True):
         """A sculpt script that writes its model to `output`, relative to the state."""
         d = self.county / ref; d.mkdir(parents=True)
+        model = json.dumps({"model": ref, "accessors": [{"max": [3, 12.345, 3]}, {"max": [1, 9, 1]}],
+                            "meshes": [{"primitives": [{"attributes": {"POSITION": i}} for i in (0, 1)]}]})
         body = "pass" if output is None else (
             f"p = Path(__file__).parents[2] / {output!r}; {'p.parent.mkdir(parents=True, exist_ok=True); ' if mkdir else ''}"
-            f"p.write_text('{{\"model\": \"{ref}\"}}')")
+            f"p.write_text({model!r})")
         (d / "sculpt.py").write_text(f"from pathlib import Path\n{body}\n")
         return f"g{ref}", {"gersId": f"g{ref}", "nrhpRefs": refs or [ref], "status": "finished",
                            "web": [{"ref": ref, "name": ref, "lon": -123.0, "lat": 44.0, "materials": MATERIALS}]}
@@ -48,6 +50,12 @@ class BuildStateParquet(unittest.TestCase):
         self.assertEqual(skipped, [])
         for ref in "1234":
             self.assertIn(f'"model": "{ref}"'.encode(), rows[ref]["model_blob"])
+
+    def test_height_is_measured_unless_the_index_has_one(self):
+        measured, recorded = (self.building(r, f"lane/{r}/candidate.gltf") for r in "12")
+        recorded[1]["web"][0]["total"] = 11.5
+        rows, _ = self.build(measured, recorded)
+        self.assertEqual([rows[r]["height_m"] for r in "12"], [12.35, 11.5])
 
     def test_ignores_a_model_left_by_an_earlier_run(self):
         b = self.building("1", "by-gers/g1/model.gltf"); gone = self.building("2", None)

@@ -33,6 +33,12 @@ def gltf_to_glb(data: bytes) -> bytes:
     import struct
     return b"glTF" + struct.pack("<II", 2, 12+8+len(js)) + struct.pack("<I", len(js)) + b"JSON" + js
 
+def model_height(glb: bytes) -> float:
+    """Metres from the ground (y=0) to the top of the model, chimneys and spires included."""
+    size = int.from_bytes(glb[12:16], "little"); doc = json.loads(glb[20:20 + size])
+    return round(max(doc["accessors"][p["attributes"]["POSITION"]]["max"][1]
+                     for m in doc["meshes"] for p in m["primitives"]), 2)
+
 class Progress:
     """Status on stderr; stdout stays the final JSON summary."""
     def __init__(self, total):
@@ -123,7 +129,7 @@ def main():
             anch = e.get("anchor") or {}
             if anch.get("verified") and anch.get("lon"): lon, lat = anch["lon"], anch["lat"]
             if lon is None: skipped.append(ref+":no-anchor"); progress.finished(label, "no location in the index" + (" (held)" if e.get("status") == "held" else "")); continue
-            h = float(web.get("total") or web.get("eave") or 10)
+            h = float(web.get("total") or model_height(blob))
             d = 0.0001
             ring = [(lon-d,lat-d,h),(lon+d,lat-d,h),(lon+d,lat+d,h),(lon-d,lat+d,h),(lon-d,lat-d,h)]
             rows.append(dict(nrhp_ref=ref, nrhp_refs=[ref] + [str(x) for x in e.get("nrhpRefs") or [] if str(x) != ref], gers_id=e.get("gersId"), name=web.get("name"),

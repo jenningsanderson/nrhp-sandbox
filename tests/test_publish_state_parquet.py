@@ -36,14 +36,15 @@ class PublishStateParquet(unittest.TestCase):
             pub.check(self.path, "montana", 10)
         self.assertEqual(pub.check(self.path, "montana", 10, allow_partial=True), 8)
 
-    def test_held_buildings_are_not_expected(self):
+    def test_held_buildings_are_expected_only_with_a_location(self):
         county = self.path.parent / "lane"
-        for ref in "123":
+        for ref in "1235":
             (county / ref).mkdir(parents=True); (county / ref / "sculpt.py").touch()
         (county / "index.yaml").write_text(
             "models:\n  a: {status: finished, nrhpRefs: ['1', '2']}\n"
-            "  b: {status: held, nrhpRefs: ['3']}\n  c: {status: finished, nrhpRefs: ['4']}\n")
-        self.assertEqual(pub.expected_rows(self.path.parent), 2)
+            "  b: {status: held, nrhpRefs: ['3']}\n  c: {status: finished, nrhpRefs: ['1', '4']}\n"
+            "  d: {status: held, nrhpRefs: ['5'], web: [{ref: '5', lon: -123.1, lat: 44.0}]}\n")
+        self.assertEqual(pub.expected_rows(self.path.parent), 3)
 
     def test_uploads_only_under_the_state_and_versioned_first(self):
         calls = []
