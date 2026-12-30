@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'39ef2e39-f054-4810-ab1a-738b1e4e2c84','version':4,
+  'outline':[[-115.3507048,47.5978302],[-115.3507414,47.5976917],[-115.3505985,47.5976745],[-115.3505618,47.597813],[-115.3507048,47.5978302]]},
+]
+footprints.use(FOOTPRINTS, name='Hoyt House')
 from _finish_st import *
 b=B("86002780",wall=(0.80,0.76,0.68),roof=(0.45,0.39,0.32),trim=(0.92,0.90,0.84),accent=(0.38,0.32,0.26))
 EAVE,RIDGE=3.85,6.9

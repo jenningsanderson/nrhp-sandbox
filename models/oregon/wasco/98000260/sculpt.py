@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2516f6fa-d23d-4fb2-b7ec-b22555254dbc','version':2,
+  'outline':[[-121.1885206,45.6036798],[-121.1886638,45.6037008],[-121.1886933,45.6035994],[-121.1885527,45.6035785],[-121.1885206,45.6036798]]},
+]
+footprints.use(FOOTPRINTS, name='First Wasco County Courthouse')
 REF="98000260"; AZ=150
 # Evidence: First Wasco County Courthouse 1858-59, vernacular Federal,
 # 2-story rectangular end-gabled late timber frame, ground plan 25x33ft,

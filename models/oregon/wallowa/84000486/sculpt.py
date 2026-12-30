@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1ed4b4cc-cbdb-4279-86c1-5dfcb368d250 (queue area 348 m2, height 3.4815518856048584, floors None, score 34.3). Front edge 3 (18.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1ed4b4cc-cbdb-4279-86c1-5dfcb368d250','version':4,
+  'outline':[[-117.269889,45.420819],[-117.269895,45.420941],[-117.269868,45.420942],[-117.269874,45.421059],[-117.270112,45.421053],[-117.270107,45.420934],[-117.26999,45.420937],[-117.269985,45.420817],[-117.269889,45.420819]]},
+]
+footprints.use(FOOTPRINTS, name='Warnock, William P., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

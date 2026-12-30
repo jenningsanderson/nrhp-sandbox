@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # JUDGE r1 (same-agent): see REVIEW; fixes applied below.
 # Match 7a662e87 named Patrol Cabin, only building in 1km, 97.6m (locator offset).
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7a662e87-96e4-4a20-8b6d-ca04959c9b37','version':1,
+  'outline':[[-113.6507856,48.4160668],[-113.6507895,48.4161418],[-113.6509187,48.4161388],[-113.6509148,48.4160638],[-113.6507856,48.4160668]]},
+]
+footprints.use(FOOTPRINTS, name='Coal Creek Patrol Cabin')
 from _big_horn_helpers import band,panels
 REF='99000777'; GERS='7a662e87-96e4-4a20-8b6d-ca04959c9b37'
 b=B(REF,wall=(0.38,0.29,0.19),roof=(0.42,0.35,0.27),trim=(0.32,0.24,0.16),accent=(0.48,0.38,0.26))

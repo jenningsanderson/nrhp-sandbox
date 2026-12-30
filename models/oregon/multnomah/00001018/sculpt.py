@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2473a59f-c9a2-4009-9285-ec56f80b9218','version':1,
+  'outline':[[-122.6825357,45.5230518],[-122.6822558,45.5230568],[-122.6822754,45.5235961],[-122.6826268,45.5235898],[-122.6826208,45.5234253],[-122.6826202,45.5234101],[-122.6827238,45.5234082],[-122.6827216,45.5233483],[-122.6827464,45.5233479],[-122.6827453,45.5233178],[-122.6828349,45.5233162],[-122.6828315,45.5232213],[-122.6826506,45.5232246],[-122.6826446,45.523061],[-122.6825361,45.523063],[-122.6825357,45.5230518]]},
+]
+footprints.use(FOOTPRINTS, name='Weinhard Brewery Complex')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

@@ -6,6 +6,12 @@ HERE=Path(__file__).resolve().parent
 REPO=next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import rect_helpers, ModelSpec, write_model, run_rect_stages
+import footprints
+FOOTPRINTS=[
+ {'gersId':'900044ba-8465-4e32-a152-5e3bde05721c','version':2,
+  'outline':[[-112.032485,46.5888897],[-112.0325702,46.5887927],[-112.0324546,46.5887473],[-112.0324511,46.5887365],[-112.0324354,46.5887285],[-112.0324225,46.5887261],[-112.0324068,46.5887285],[-112.0323951,46.5887365],[-112.0323753,46.5887606],[-112.0323589,46.5887558],[-112.0323332,46.5887874],[-112.0323443,46.5887923],[-112.032318,46.5888252],[-112.032485,46.5888897]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 

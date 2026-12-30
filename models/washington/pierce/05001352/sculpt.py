@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8dab9e45-0a22-4ce9-81e1-98c1dcb77f09','version':2,
+  'outline':[[-122.4446185,47.2566146],[-122.4448828,47.2565859],[-122.4448941,47.2566339],[-122.4451391,47.2566073],[-122.4450957,47.2564227],[-122.444822,47.2564524],[-122.4448045,47.2563781],[-122.4450575,47.2563507],[-122.4450108,47.2561521],[-122.4445489,47.2562022],[-122.444522,47.2562051],[-122.4446185,47.2566146]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '05001352'; GERS = '8dab9e45-0a22-4ce9-81e1-98c1dcb77f09'; NAME = 'Lynn, C.O., Co. Funeral Home'

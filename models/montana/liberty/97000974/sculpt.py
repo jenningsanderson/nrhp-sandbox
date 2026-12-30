@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # concrete basement, east double doors. Footprint 451c5ce3 16.6x8.9, east=edge3.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'451c5ce3-c95a-4d07-b360-aef9163d4d26','version':2,
+  'outline':[[-110.9629821,48.5109822],[-110.9632067,48.5109697],[-110.9631966,48.5108899],[-110.962972,48.5109024],[-110.9629821,48.5109822]]},
+]
+footprints.use(FOOTPRINTS, name='First Episcopal Methodist Church of Chester')
 from _big_horn_helpers import band,panels,win
 REF='97000974'; GERS='451c5ce3-c95a-4d07-b360-aef9163d4d26'
 b=B(REF,wall=(0.42,0.37,0.32),roof=(0.42,0.36,0.30),trim=(0.92,0.90,0.85),accent=(0.22,0.19,0.17))

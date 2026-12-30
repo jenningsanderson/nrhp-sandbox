@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # point offset W. Assumptive pair, no competing candidate.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t3_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5071a1b4-d695-4709-8598-61ac5a2d4baa','version':4,
+  'outline':[[-111.7443948,46.323905],[-111.7443972,46.323952],[-111.7445847,46.3239474],[-111.7445823,46.3239004],[-111.7443948,46.323905]]},
+]
+footprints.use(FOOTPRINTS, name='Eagle Guard Station')
 from _big_horn_helpers import band,panels,gable_dormer
 REF='01001014'; GERS='5071a1b4-d695-4709-8598-61ac5a2d4baa'
 b=B(REF,wall=(0.42,0.32,0.22),roof=(0.45,0.38,0.30),trim=(0.55,0.44,0.32),accent=(0.50,0.40,0.29))

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2bc86fdb-a610-4a72-af2c-fd072a9a790b','version':2,
+  'outline':[[-117.076776,46.9119807],[-117.0766202,46.9119824],[-117.0766217,46.9120453],[-117.0767775,46.9120436],[-117.076776,46.9119807]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='05000249'; NAME='Holy Trinity Episcopal Church'; GERS='2bc86fdb-a610-4a72-af2c-fd072a9a790b'
 ANCHOR=(-117.0766988,46.9120130)  # footprint vertex-mean, never NRHP locator

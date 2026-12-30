@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS ec992995-a98a-4799-aef2-a951f931f7e1 (queue area 155 m2, height 4.386232852935791, floors None, score 34.2). Front edge 1 (6.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ec992995-a98a-4799-aef2-a951f931f7e1','version':2,
+  'outline':[[-123.2260746,44.8487305],[-123.2260157,44.8487313],[-123.2260174,44.8487921],[-123.2260673,44.8487914],[-123.226068,44.8488161],[-123.2261119,44.8488155],[-123.226113,44.8488535],[-123.226172,44.8488527],[-123.2261703,44.8487946],[-123.2262025,44.8487942],[-123.2262009,44.8487363],[-123.2261472,44.8487371],[-123.2261463,44.8487028],[-123.2260739,44.8487039],[-123.2260746,44.8487305]]},
+]
+footprints.use(FOOTPRINTS, name='Craven, Joseph and Priscilla, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

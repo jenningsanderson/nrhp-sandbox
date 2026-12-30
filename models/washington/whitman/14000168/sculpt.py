@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'017d1698-f2ff-4f04-9488-dd3cf74b65eb','version':1,
+  'outline':[[-117.1812527,46.7324485],[-117.1812958,46.7324037],[-117.1812637,46.7323891],[-117.1812206,46.7324339],[-117.1812527,46.7324485]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='14000168'; NAME='Star Route and Palouse Street Brick Road'; GERS='017d1698-f2ff-4f04-9488-dd3cf74b65eb'
 ANCHOR=(-117.1812582,46.7324188)  # footprint vertex-mean, never NRHP locator

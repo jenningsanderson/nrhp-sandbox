@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'416c11bb-e171-48a7-a18e-0bca338dff09','version':2,
+  'outline':[[-122.4619426,47.2676807],[-122.4620005,47.2676987],[-122.4620584,47.2676126],[-122.4621217,47.2676323],[-122.4621476,47.2675938],[-122.4620811,47.2675731],[-122.4620723,47.2675863],[-122.462061,47.2675828],[-122.4620509,47.2675978],[-122.4618888,47.2675474],[-122.4618206,47.2676489],[-122.4619392,47.2676858],[-122.4619426,47.2676807]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '07001459'; GERS = '416c11bb-e171-48a7-a18e-0bca338dff09'; NAME = 'Beutel, Conrad F. & Annie K., House'

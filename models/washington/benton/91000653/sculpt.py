@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'31b1c5c4-a5db-40bb-add3-09cf5861a5ef','version':3,
+  'outline':[[-119.7702384,46.2042088],[-119.7704048,46.2043164],[-119.7705499,46.2042088],[-119.7703834,46.2041013],[-119.7702384,46.2042088]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000653'; GERS = '31b1c5c4-a5db-40bb-add3-09cf5861a5ef'; NAME = 'US Post Office--Prosser Main'

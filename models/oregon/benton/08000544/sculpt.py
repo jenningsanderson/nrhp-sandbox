@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c925e3c6-876b-4ead-9e5e-fa7cd06da3eb','version':2,
+  'outline':[[-123.2328144,44.6560645],[-123.2329358,44.6560417],[-123.2328547,44.6558232],[-123.2327333,44.655846],[-123.2328144,44.6560645]]},
+]
+footprints.use(FOOTPRINTS, name='Camp Arboretum Sign Shop')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import *
 from _oregon_finish import finish

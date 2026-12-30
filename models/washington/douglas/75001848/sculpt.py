@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ce8119bc-9e12-4134-81ce-5a1c993eaff5','version':1,
+  'outline':[[-119.6769972,48.0076165],[-119.6770277,48.0076035],[-119.6770421,48.0075765],[-119.6770395,48.0075381],[-119.6770173,48.0075189],[-119.6769873,48.0075084],[-119.6769377,48.007504],[-119.6768908,48.007518],[-119.6768725,48.0075459],[-119.6768678,48.0075735],[-119.6768787,48.0075959],[-119.676911,48.0076171],[-119.6769615,48.0076243],[-119.6769972,48.0076165]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '75001848'; GERS = 'ce8119bc-9e12-4134-81ce-5a1c993eaff5'; NAME = 'Gallaher House'

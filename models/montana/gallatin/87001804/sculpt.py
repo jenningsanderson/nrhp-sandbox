@@ -27,6 +27,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9fe72d79-3cfd-4f2c-98b3-06abdb541c43','version':1,
+  'outline':[[-111.0397149,45.6804149],[-111.0395459,45.6804161],[-111.0395519,45.6807922],[-111.0397199,45.6807911],[-111.0397149,45.6804149]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "87001804", "9fe72d79-3cfd-4f2c-98b3-06abdb541c43"
 EAVE, TOTAL = 6.5, 9.4
 # main block: x -3.5..3.5, y 11.0..19.5 (north front); rear cross wing wider

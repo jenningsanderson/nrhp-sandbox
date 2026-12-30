@@ -1,38 +1,28 @@
-#!/usr/bin/env python3
-"""Footprint-rooted builder for Flathead churn 2026-12-28 (latest Overture phase1.json chosen footprint) manual models.
-Each building script is bespoke: it sets form/material/roof/openings from
-nomination text+photos it read/viewed, and calls this to extrude the ACTUAL
-Overture footprint polygon (phase1 latest-Overture geometry), never a generic rectangle.
-Plan: x=east, y=north metres, centroid origin; glTF [x,height,-y]."""
-import base64, io, json, math, struct, sys
+"""Shared builder for models that extrude their Overture footprint.
+Each building script is bespoke: it sets form, material, roof and openings from
+the nomination text and photos, and calls this to extrude the footprint it
+declared with footprints.use(), never a generic rectangle.
+Plan: x=east, y=north metres, origin at the mean of the outline's points; glTF [x,height,-y]."""
+import base64, json, math, struct, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PHASE1 = json.loads((ROOT/"conflation/flathead-churn/phase1.json").read_text())
-CHOSEN = {"84002465":"7b9a53f6-0049-4412-bb6b-9751b74d19f8",
- "88001093":"5e5cbbce-373a-4a8e-9880-85e03e1e822c",
- "85003235":"b5a98058-f105-4f04-972f-6d07de800cc7",
- "94000877":"16912760-fe3b-4e74-847e-8563b27576fc"}
-BY_REF = {}
-for _ref,_gers in CHOSEN.items():
-    _rec = PHASE1["records"][_ref]
-    _c = next(c for c in _rec["candidates"] if c["gers"]==_gers)
-    BY_REF[_ref] = {**_rec["queue"], "gers": _gers, "geometry": _c["geometry"], "candidate": _c,
-                    "match": {"gers": _gers, "distanceM": _c["distanceM"], "areaM2": _c["areaM2"],
-                              "heightM": _c["height"], "geometry": _c["geometry"]}}
+if str(ROOT/"pipeline") not in sys.path: sys.path.insert(0,str(ROOT/"pipeline"))
+import footprints
+from footprints import record
 
-def record(ref): return BY_REF[ref]
-
-def footprint_pts(ref):
-    g = BY_REF[ref]["geometry"]
-    ring = g["coordinates"][0] if g["type"]=="Polygon" else max(g["coordinates"], key=lambda p: len(p[0]))[0]
-    lon0 = sum(p[0] for p in ring)/len(ring); lat0 = sum(p[1] for p in ring)/len(ring)
-    pts = [[(lon-lon0)*111320*math.cos(math.radians(lat0)), (lat-lat0)*110540] for lon,lat in ring[:-1]]
-    # simplify collinear-ish points
+def dedupe(pts, gap=0.35):
+    """Drop points closer than gap metres to the one before."""
     out=[]
     for p in pts:
-        if not out or math.hypot(p[0]-out[-1][0], p[1]-out[-1][1])>0.35: out.append(p)
+        if not out or math.hypot(p[0]-out[-1][0], p[1]-out[-1][1])>gap: out.append(p)
     return out
+
+def footprint_pts(gap=0.35):
+    # the origin counts the repeated closing point, like the index anchor
+    ring=footprints.get()["outline"]
+    lon0 = sum(p[0] for p in ring)/len(ring); lat0 = sum(p[1] for p in ring)/len(ring)
+    return dedupe([[(lon-lon0)*111320*math.cos(math.radians(lat0)), (lat-lat0)*110540] for lon,lat in ring[:-1]], gap)
 
 def dims(pts):
     xs=[p[0] for p in pts]; ys=[p[1] for p in pts]
@@ -40,10 +30,13 @@ def dims(pts):
 
 class B:
     def __init__(self, ref, wall=(0.78,0.72,0.62), roof=(0.32,0.28,0.25), trim=(0.9,0.87,0.8), accent=(0.18,0.22,0.26)):
-        self.ref=ref; self.pts=footprint_pts(ref)
+        self.ref=ref; self.pts=self.footprint_pts()
         self.cx=sum(p[0] for p in self.pts)/len(self.pts); self.cy=sum(p[1] for p in self.pts)/len(self.pts)
         self.tris={}  # mat -> list of (a,b,c)
         self.colors={"wall":wall,"roof":roof,"trim":trim,"accent":accent,"glass":(0.16,0.24,0.3),"door":(0.3,0.2,0.13),"stone":(0.55,0.53,0.5),"brick":wall}
+    @property
+    def gers(self): return record(self.ref)["gers"]
+    def footprint_pts(self): return footprint_pts()
     def tri(self,mat,a,b,c): self.tris.setdefault(mat,[]).append((a,b,c))
     def quad(self,mat,a,b,c,d): self.tri(mat,a,b,c); self.tri(mat,a,c,d)
     def P(self,p,h): return [p[0],h,-p[1]]
@@ -214,16 +207,15 @@ class B:
                          {"bufferView":uvv,"componentType":5126,"count":len(xs),"type":"VEC2"},
                          {"bufferView":iv,"componentType":5125,"count":len(idx),"type":"SCALAR"}])
             prims.append({"attributes":{"POSITION":len(accs)-4,"NORMAL":len(accs)-3,"TEXCOORD_0":len(accs)-2},"indices":len(accs)-1,"material":len(mats)-1})
-        rec=BY_REF[self.ref]
-        gltf={"asset":{"version":"2.0","generator":"manual bespoke Flathead churn 2026-12-28, latest Overture 2026-12-16.0 footprint-rooted"},"scene":0,
+        rec=record(self.ref)
+        gltf={"asset":{"version":"2.0","generator":"nrhp-sandbox sculpt.py, Overture footprint-rooted"},"scene":0,
               "scenes":[{"nodes":[0],"name":rec["name"]}],
-              "nodes":[{"mesh":0,"name":rec["name"],"extras":getattr(self,"extras",None) or getattr(self,"held_extras",None) or {"nrhpRef":self.ref,"overtureBuildingId":rec.get("gers")}}],
+              "nodes":[{"mesh":0,"name":rec["name"],"extras":getattr(self,"extras",None) or getattr(self,"held_extras",None) or {"nrhpRef":self.ref,"overtureBuildingId":rec["gers"]}}],
               "meshes":[{"name":self.ref,"primitives":prims}],"materials":mats,"accessors":accs,"bufferViews":views,
               "buffers":[{"byteLength":len(buf),"uri":"data:application/octet-stream;base64,"+base64.b64encode(bytes(buf)).decode()}]}
         path=Path(path); path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(json.dumps(gltf,separators=(",",":")))
         return {"bytes":path.stat().st_size,"triangles":total}
-
 
 
 def finish(b, out_path):

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1422dcea-9d8c-4d7a-aba8-dad011d854d6 (queue area 225 m2, height 4.839876174926758, floors None, score 41.4). Front edge 19 (SE, 6.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1422dcea-9d8c-4d7a-aba8-dad011d854d6','version':3,
+  'outline':[[-124.5387017,42.8422855],[-124.5387156,42.8423049],[-124.5386577,42.8423272],[-124.5386889,42.8423708],[-124.5387139,42.8423612],[-124.5387329,42.8423878],[-124.5387061,42.8423981],[-124.5387492,42.8424584],[-124.5387674,42.8424514],[-124.538776,42.8424634],[-124.5388348,42.8424408],[-124.538822,42.8424229],[-124.538867,42.8424056],[-124.5388592,42.8423947],[-124.5388844,42.842385],[-124.5388695,42.8423642],[-124.5388816,42.8423595],[-124.5388476,42.842312],[-124.5388159,42.8423241],[-124.5387697,42.8422594],[-124.5387017,42.8422855]]},
+]
+footprints.use(FOOTPRINTS, name='Hughes, Patrick, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

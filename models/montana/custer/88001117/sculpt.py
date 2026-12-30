@@ -42,6 +42,12 @@ import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_common import Builder, footprint, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a0c740d2-3723-410d-9f59-0dc1e5181cf9','version':2,
+  'outline':[[-105.851633,46.4062128],[-105.8517623,46.4061727],[-105.8516637,46.4060173],[-105.8516846,46.406011],[-105.8516098,46.4058931],[-105.8512569,46.4059996],[-105.8512656,46.4060132],[-105.8513424,46.4061343],[-105.8515445,46.4060733],[-105.851633,46.4062128]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import write_model, ROOT
 
 REF, GERS = "88001117", "a0c740d2-3723-410d-9f59-0dc1e5181cf9"

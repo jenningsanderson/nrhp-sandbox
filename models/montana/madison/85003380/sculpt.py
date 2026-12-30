@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 85003380 St Mary Assumption Laurin MANUAL. Text+photos SW/NE: sandstone Gothic cruciform, granite foundation, 3st shouldered bell tower right of entrance octagonal roof, stained-glass Gothic arches nave/apse/tower, fish-scale metal gable roof 4 dormers/side lancet, oak doors, rear chimney. Match bd77306d NAMED church at corrected Laurin coords; queue point 1km E, ML splits d797/d51f rejected.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bd77306d-739c-464c-bf4b-028486eeabd5','version':4,
+  'outline':[[-112.1206993,45.3541168],[-112.1208801,45.3540768],[-112.1208378,45.3539872],[-112.1206552,45.3540312],[-112.1206487,45.3540222],[-112.1205908,45.3540357],[-112.120606,45.3540668],[-112.1206023,45.3540739],[-112.1206023,45.3540858],[-112.1206092,45.3541017],[-112.1206221,45.354113],[-112.1206354,45.3541191],[-112.1206469,45.3541443],[-112.1207081,45.3541307],[-112.1206993,45.3541168]]},
+]
+footprints.use(FOOTPRINTS, name='Saint Mary of the Assumption')
 from _big_horn_helpers import band,panels,gable_dormer
 REF='85003380';GERS='bd77306d-739c-464c-bf4b-028486eeabd5'
 b=B(REF,wall=(0.72,0.62,0.48),roof=(0.30,0.32,0.34),trim=(0.86,0.80,0.68),accent=(0.55,0.48,0.38))

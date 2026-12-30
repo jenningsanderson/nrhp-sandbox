@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 05aa916c-c1bb-4823-a80d-d80b5e9b35ab (queue area 114 m2, height 8.5, floors 2, score 45.0). Front edge 0 (W, 6.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'05aa916c-c1bb-4823-a80d-d80b5e9b35ab','version':1,
+  'outline':[[-122.643343,45.5239021],[-122.643343,45.5238454],[-122.6432687,45.5238454],[-122.6431941,45.5238454],[-122.6431903,45.5238455],[-122.6431903,45.5239317],[-122.6432184,45.5239317],[-122.6432297,45.523939],[-122.643257,45.5239388],[-122.6432742,45.5239317],[-122.64333,45.5239317],[-122.6433299,45.5239021],[-122.643343,45.5239021]]},
+]
+footprints.use(FOOTPRINTS, name='Bowers, George W. and Hetty A., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='11000702'; AZ=270; EAVE=7.0; TOTAL=8.2; FRONT=0

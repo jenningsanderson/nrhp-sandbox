@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b7a8b3c3-885d-49b6-9292-1392ed7a0165','version':2,
+  'outline':[[-121.5283272,45.7048114],[-121.5287366,45.7048087],[-121.5287279,45.7042548],[-121.5284308,45.7042573],[-121.5284328,45.7043769],[-121.5283755,45.7043774],[-121.5283776,45.7045005],[-121.5281899,45.704502],[-121.5281859,45.7042516],[-121.5279082,45.7042538],[-121.5279113,45.7044452],[-121.5276052,45.7044476],[-121.5276018,45.7042338],[-121.5272258,45.7042367],[-121.5272327,45.7046678],[-121.5282242,45.7046601],[-121.5282229,45.7045752],[-121.5282553,45.704575],[-121.5282575,45.7047317],[-121.528326,45.7047313],[-121.5283272,45.7048114]]},
+]
+footprints.use(FOOTPRINTS, name='Hood River High School')
 from _oregon_helpers import finish,T
 REF="99000534"; AZ=0
 # Text: Jacobethan 1927, U-plan, 3 stories N/2 S slope, tan brick common bond,

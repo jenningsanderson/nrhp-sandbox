@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS fc4e6801-8ed0-47d2-9849-fc96dfdb8144 (queue area 96 m2, height 3.1541991233825684, floors None, score 34.0). Front edge 3 (14.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fc4e6801-8ed0-47d2-9849-fc96dfdb8144','version':2,
+  'outline':[[-123.082468,45.218476],[-123.082415,45.218428],[-123.082273,45.218506],[-123.082326,45.218554],[-123.082468,45.218476]]},
+]
+footprints.use(FOOTPRINTS, name='Mabee--Mayberry House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

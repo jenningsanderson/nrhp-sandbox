@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b9a50f00-ad46-475e-9f42-c19e96bc0dc5','version':1,
+  'outline':[[-122.7091979,45.5280681],[-122.7091807,45.5282349],[-122.7092323,45.5282378],[-122.7092265,45.5283035],[-122.709327,45.5283084],[-122.7093338,45.5282319],[-122.7094929,45.5282396],[-122.7095,45.528171],[-122.7093673,45.5281637],[-122.7093796,45.528048],[-122.7092721,45.5280422],[-122.709269,45.5280716],[-122.7091979,45.5280681]]},
+]
+footprints.use(FOOTPRINTS, name='Burkes-Belluschi House')
 REF='100011447'; EAVE=3.5; TOTAL=5.2; AZ=60
 b=B(REF,wall=(0.62,0.48,0.34),roof=(0.34,0.32,0.30),trim=(0.82,0.74,0.62),accent=(0.42,0.38,0.34))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

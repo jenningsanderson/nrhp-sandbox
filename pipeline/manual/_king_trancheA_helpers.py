@@ -17,31 +17,9 @@ import build_nrhp_models as bm
 import footprints
 
 ROOT = Path(__file__).resolve().parents[2]
-WA_CACHE = ROOT / ".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json"
-_cache = None
 
 def footprint_wa(gers):
-    global _cache
-    if _cache is None:
-        footprints.ensure("washington", gers)
-        _cache = {x["id"]: x for x in json.loads(WA_CACHE.read_text())}
-    b = _cache[gers]
-    raw = bytes.fromhex(b["geometry_wkb_hex"])
-    e = "<" if raw[0] == 1 else ">"
-    assert struct.unpack_from(e + "I", raw, 1)[0] % 1000 == 3, "polygon WKB expected"
-    off = 5
-    nr = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-    rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e + "dd", raw, off + i * 16) for i in range(n)])
-        off += n * 16
-    ring = rings[0][:-1]  # drop closing vertex
-    lon0 = sum(p[0] for p in ring) / len(ring)   # vertex-mean origin
-    lat0 = sum(p[1] for p in ring) / len(ring)
-    pts = [[(lon - lon0) * 111320 * math.cos(math.radians(lat0)),
-            (lat - lat0) * 110540] for lon, lat in ring]
-    return pts, b, (lon0, lat0)
+    return footprints.metres(gers), footprints.get(gers), footprints.origin(gers)
 
 class Frame:
     """Bespoke-script local coordinates over a manual_lib Builder."""

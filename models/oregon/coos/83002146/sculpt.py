@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a050078c-be02-4ee1-b45f-b1afd8a536a5','version':1,
+  'outline':[[-124.2142577,43.3675729],[-124.2146478,43.3675742],[-124.2146495,43.367312],[-124.2142593,43.3673107],[-124.2142577,43.3675729]]},
+]
+footprints.use(FOOTPRINTS, name='Marshfield Elks Temple')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

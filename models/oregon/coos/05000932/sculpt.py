@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record
+from footprint_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'178b1272-38df-475a-9e48-296bb0d4a56b','version':2,
+  'outline':[[-124.224955,43.406721],[-124.224198,43.406722],[-124.2242,43.407264],[-124.224329,43.407264],[-124.224329,43.407322],[-124.224193,43.407322],[-124.224193,43.407377],[-124.224579,43.407376],[-124.224578,43.407133],[-124.224954,43.407132],[-124.224953,43.406966],[-124.224645,43.406967],[-124.224645,43.407012],[-124.22461,43.407012],[-124.22461,43.407047],[-124.22443,43.407047],[-124.22443,43.40701],[-124.224476,43.40701],[-124.224476,43.406954],[-124.224382,43.406954],[-124.224382,43.406919],[-124.224336,43.406919],[-124.224336,43.406882],[-124.224955,43.406881],[-124.224955,43.406721]]},
+]
+footprints.use(FOOTPRINTS, name='Hotel North Bend')
 from _oregon_helpers import panels, T
 from _oregon_finish import finish
 REF="05000932"; AZ=35  # render1 az215 showed inner ell; az35 = photo SE facade

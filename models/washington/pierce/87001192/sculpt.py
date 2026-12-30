@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dba4c0eb-0fec-4ee7-8870-51fd0ae6f2f6','version':1,
+  'outline':[[-121.5964766,47.0410301],[-121.5965497,47.0410407],[-121.5965653,47.0409909],[-121.5964922,47.0409803],[-121.5964766,47.0410301]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '87001192'; GERS = 'dba4c0eb-0fec-4ee7-8870-51fd0ae6f2f6'; NAME = 'Suntop Lookout'

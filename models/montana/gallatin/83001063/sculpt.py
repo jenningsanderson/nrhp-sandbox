@@ -17,7 +17,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Nearest cluster 858b/c138 Fish Hatchery Rd hatchery buildings rejected oversize;
 # 1f18/fa01 house-size but h None/4.6, no address, S of complex. Assumptive.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'456c7b5a-4c07-460f-8112-227f54caeade','version':1,
+  'outline':[[-110.9787073,45.7057495],[-110.9789244,45.7057525],[-110.9789287,45.705674],[-110.9787102,45.7056681],[-110.9787073,45.7057495]]},
+]
+footprints.use(FOOTPRINTS, name='Bozeman National Fish Hatchery')
 from _big_horn_helpers import band,panels,gable_dormer,win
 REF='83001063'; GERS='456c7b5a-4c07-460f-8112-227f54caeade'
 b=B(REF,wall=(0.82,0.78,0.68),roof=(0.38,0.33,0.28),trim=(0.92,0.90,0.84),accent=(0.70,0.62,0.50))

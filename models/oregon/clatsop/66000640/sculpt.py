@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS f8a2882e-40ca-4c0e-92e3-12fc6ffb18a7 (queue area 114 m2, height None, floors None, score 53.0). Front edge 3 (315deg, 13.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f8a2882e-40ca-4c0e-92e3-12fc6ffb18a7','version':1,
+  'outline':[[-123.8790981,46.1341463],[-123.8790222,46.1340938],[-123.8788962,46.1341811],[-123.8789721,46.1342337],[-123.8790981,46.1341463]]},
+]
+footprints.use(FOOTPRINTS, name='Fort Clatsop National Memorial')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

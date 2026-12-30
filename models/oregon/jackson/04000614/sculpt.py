@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b5e6b4f7-5fea-4962-8403-c787c0232706','version':3,
+  'outline':[[-122.8752544,42.3216683],[-122.875306,42.3217228],[-122.8753888,42.3216797],[-122.8754281,42.3216596],[-122.8754109,42.321641],[-122.8753887,42.3216169],[-122.8753773,42.3216045],[-122.8753887,42.3215986],[-122.8754522,42.3215655],[-122.8753886,42.3214983],[-122.8753651,42.3214735],[-122.8753322,42.3214906],[-122.8752917,42.3215118],[-122.8752782,42.3214976],[-122.8752404,42.3214577],[-122.875116,42.3215225],[-122.8751422,42.3215502],[-122.8751567,42.3215655],[-122.8751676,42.321577],[-122.8750945,42.3216151],[-122.875181,42.3217065],[-122.8752544,42.3216683]]},
+]
+footprints.use(FOOTPRINTS, name='Medford Plaza Apartments')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='04000614'; AZ=35

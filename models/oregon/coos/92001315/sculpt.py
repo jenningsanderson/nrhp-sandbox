@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Queen Anne weatherboard+imbricated shingle, west entry L porch, hexagonal NW tower, steep intersecting gables, ornate gable truss; photo west+gabledetail.
 # Footprint-rooted on Overture GERS ecafbbac-7f32-40e2-bb7a-ccfdb57d0c71 (queue area 200 m2, height 5.55237340927124, floors 3, score 78.8).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ecafbbac-7f32-40e2-bb7a-ccfdb57d0c71','version':4,
+  'outline':[[-124.1854848,43.1736112],[-124.1855841,43.1736112],[-124.1855914,43.1736117],[-124.1855928,43.1735911],[-124.1856015,43.1735902],[-124.1856082,43.1736019],[-124.1856357,43.1736009],[-124.1856478,43.1735853],[-124.1856397,43.1735731],[-124.185639,43.1735672],[-124.1856605,43.1735677],[-124.1856618,43.1735393],[-124.1856518,43.1735383],[-124.1856551,43.1734743],[-124.1854848,43.1734748],[-124.1854848,43.1736112]]},
+]
+footprints.use(FOOTPRINTS, name='Harlocker, Judge Lintner, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

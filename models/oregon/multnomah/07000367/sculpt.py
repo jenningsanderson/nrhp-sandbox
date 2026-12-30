@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 7st Swetland steel-frame brick Commercial, west 100ft facade 8 bays paired/single, string courses, sheet-metal cornice, ground storefronts; photo west/south.
 # Footprint-rooted on Overture GERS 9a180551-e598-4dde-b49d-41aa9ce68268 (queue area 457 m2, height None, floors 7, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9a180551-e598-4dde-b49d-41aa9ce68268','version':1,
+  'outline':[[-122.6767263,45.5197168],[-122.6765883,45.5199724],[-122.6767685,45.5200202],[-122.6769066,45.5197646],[-122.6767263,45.5197168]]},
+]
+footprints.use(FOOTPRINTS, name='Swetland Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

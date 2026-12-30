@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 93ab535e-3cda-4e1d-92ac-e8644a178e85 (queue area 357 m2, height 9.3, floors None, score 45.0). Front edge 5 (S, 13.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'93ab535e-3cda-4e1d-92ac-e8644a178e85','version':1,
+  'outline':[[-122.4939865,45.3886856],[-122.4939883,45.3887111],[-122.4941556,45.3887055],[-122.4941541,45.3886828],[-122.4941744,45.3886821],[-122.4941615,45.3884918],[-122.4939841,45.3884977],[-122.4939895,45.3885769],[-122.4939582,45.3885779],[-122.4939655,45.3886863],[-122.4939865,45.3886856]]},
+]
+footprints.use(FOOTPRINTS, name='Jackson, C. S. "Sam", Log House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='81000479'; AZ=0; EAVE=7.0; TOTAL=10.8; FRONT=5

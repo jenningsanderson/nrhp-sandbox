@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f35e719d-9abe-40dc-a02f-a207eff4e567','version':1,
+  'outline':[[-122.4452727,47.2626136],[-122.4455717,47.2630395],[-122.4458738,47.2629418],[-122.4458082,47.2628484],[-122.4459482,47.2628032],[-122.4458727,47.2626957],[-122.4458907,47.2626899],[-122.44582,47.2625892],[-122.445803,47.2625947],[-122.4457218,47.262479],[-122.4457678,47.2624366],[-122.4456891,47.2624325],[-122.4455299,47.262484],[-122.4455577,47.2625236],[-122.4455052,47.2625405],[-122.4454839,47.2625102],[-122.445332,47.2625594],[-122.4453521,47.2625879],[-122.4452727,47.2626136]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '93000357'; GERS = 'f35e719d-9abe-40dc-a02f-a207eff4e567'; NAME = 'Masonic Temple Building--Temple Theater'

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'653e5085-d2d4-45e9-8013-7f6f9fa48bf0','version':1,
+  'outline':[[-122.3423164,47.6151822],[-122.3424294,47.6150953],[-122.3422825,47.6150084],[-122.3419872,47.6152353],[-122.3421741,47.6153459],[-122.3421806,47.6153409],[-122.3422597,47.6152802],[-122.3421874,47.6152374],[-122.3422842,47.6151631],[-122.3423164,47.6151822]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '06000669', '653e5085-d2d4-45e9-8013-7f6f9fa48bf0', 'Windham Apartments'

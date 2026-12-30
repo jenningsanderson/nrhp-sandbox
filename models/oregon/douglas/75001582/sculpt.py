@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS a2992bba-9016-490c-b2a4-e378a850c8c1 (queue area 1503 m2, height 5.139932632446289, floors None, score 68.3). Front edge 2 (E, 50.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a2992bba-9016-490c-b2a4-e378a850c8c1','version':2,
+  'outline':[[-123.3467135,43.2083471],[-123.3470077,43.2079495],[-123.3466805,43.2078221],[-123.3463895,43.2082226],[-123.3465192,43.2082716],[-123.3467135,43.2083471]]},
+]
+footprints.use(FOOTPRINTS, name='Willis, Judge William R., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='75001582'; AZ=125; EAVE=7.2; TOTAL=10.0; FRONT=2

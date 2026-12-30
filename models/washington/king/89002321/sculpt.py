@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6c5aea34-dae7-43f7-86b2-19ebbabf1f41','version':1,
+  'outline':[[-122.2085894,47.6782632],[-122.2085899,47.6782809],[-122.2086583,47.6782801],[-122.2086581,47.6782733],[-122.2087841,47.6782717],[-122.208781,47.678159],[-122.2086381,47.6781608],[-122.2086389,47.6781887],[-122.2085534,47.6781898],[-122.2085555,47.6782637],[-122.2085894,47.6782632]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '89002321', '6c5aea34-dae7-43f7-86b2-19ebbabf1f41', "Kirkland Woman's Club"

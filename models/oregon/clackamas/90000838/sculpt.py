@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Foursquare Craftsman shingle cladding, hipped roof front dormer overhanging eaves outriggers, full-width west front porch clustered square posts wrapping north, rear 2st glass sun porch, regular fenestration; photos west facade, porch detail, north, east sun porch
 # Footprint-rooted on Overture GERS e19be169-008c-422a-b8d5-2f1963de6272 (queue area 177 m2, height 6.0, floors None, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e19be169-008c-422a-b8d5-2f1963de6272','version':1,
+  'outline':[[-122.6346437,45.4422902],[-122.6346444,45.4421873],[-122.6344468,45.4421867],[-122.6344461,45.4422895],[-122.6346437,45.4422902]]},
+]
+footprints.use(FOOTPRINTS, name='Wilson, Andrew P., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

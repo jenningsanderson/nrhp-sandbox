@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS f28a593d-1d26-411d-b3af-8355f1d73ebb (queue area 670 m2, height 5.8281941413879395, floors None, score 34.3). Front edge 3 (26.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f28a593d-1d26-411d-b3af-8355f1d73ebb','version':2,
+  'outline':[[-123.2335207,44.8484465],[-123.2335216,44.848219],[-123.2331863,44.8482184],[-123.2331854,44.8484459],[-123.2335207,44.8484465]]},
+]
+footprints.use(FOOTPRINTS, name='Polk County Bank')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

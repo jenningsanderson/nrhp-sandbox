@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ec87aacd-2b4e-4b49-943f-67058c0d69e4','version':2,
+  'outline':[[-122.2219407,48.0012676],[-122.2218268,48.001266],[-122.2218261,48.0012886],[-122.2217689,48.0012878],[-122.2217675,48.0013311],[-122.2217294,48.0013306],[-122.2217283,48.0013648],[-122.2217543,48.0013651],[-122.2217518,48.0014408],[-122.2217725,48.0014411],[-122.2217722,48.0014509],[-122.2218206,48.0014516],[-122.2218205,48.0014548],[-122.2219347,48.0014564],[-122.221935,48.0014476],[-122.2220412,48.0014491],[-122.2220426,48.0014077],[-122.2220671,48.0014081],[-122.2220679,48.0013844],[-122.2220434,48.0013841],[-122.2220461,48.0013014],[-122.222001,48.0013008],[-122.2220017,48.0012805],[-122.2219403,48.0012796],[-122.2219407,48.0012676]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='100009679'; NAME='Weyerhaeuser Timber Company Office Building'; GERS='ec87aacd-2b4e-4b49-943f-67058c0d69e4'
 ANCHOR=(-122.2218917,48.0013684)  # footprint vertex-mean, never NRHP locator

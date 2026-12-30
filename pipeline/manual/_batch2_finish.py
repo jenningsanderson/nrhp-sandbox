@@ -1,60 +1,17 @@
 """Shared finish step for batch-2 bespoke scripts (metadata only;
 all geometry decisions live in each <ref>.py)."""
-import json, sys
+import math, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from _batch2_builder import record, ROOT
+from footprint_builder import record, ROOT
 
 def finish(b, *, eave, total, height_source, gaps, mismatch, quotes, photo_pages,
            iterations=2, review_notes=""):
-    rec = record(b.ref); gers = rec["match"]["gers"]
-    outdir = ROOT / "models/montana/by-gers" / gers
-    stats = b.write(outdir / "model.gltf")
-    materials = {
-        "text": rec["nominationTextUrl"], "photos": rec["nominationPhotosUrl"],
-        "asset": rec["nrhpUrl"], "evidence": quotes, "photoPages": photo_pages,
-        "textCache": f"conflation/batch2/cache/{b.ref}-text.pdf",
-        "photosCache": f"~/workspace/helena-procedural-buildings/.cache-nrhp-photos/{b.ref}.pdf",
-    }
-    meta = {
-        "gersId": gers,
-        "nrhp": {"ref": b.ref, "name": rec["name"], "address": rec["address"],
-                 "city": rec["city"], "county": rec["county"], "state": "MONTANA",
-                 "contributingBuildings": rec.get("contributingBuildings")},
-        "match": {"gers": gers, "distanceM": rec["match"].get("distanceM"),
-                  "evidence": rec["match"].get("evidence"),
-                  "sources": rec["match"].get("sources"),
-                  "osmRecordIds": rec["match"].get("osmRecordIds"),
-                  "overtureHeightM": rec["match"].get("heightM"),
-                  "overtureAreaM2": rec["match"].get("areaM2"),
-                  "tier": rec.get("tier"), "score": rec.get("score"),
-                  "rule": "Jennings 2026-12-24 threshold reduction (accepted-next-batch.json)"},
-        "bestModel": {
-            "kind": "manual", "path": "model.gltf",
-            "script": f"pipeline/manual/{b.ref}.py",
-            "iterations": iterations, "gaps": gaps,
-            "footprintMismatch": mismatch, "materials": materials,
-            "bytes": stats["bytes"], "triangles": stats["triangles"],
-            "eaveHeightM": eave, "totalHeightM": total,
-            "heightSource": height_source,
-            "method": "Manually sculpted bespoke script from nomination text read + "
-                      "photos viewed; Overture footprint-rooted via _batch2_builder; "
-                      "render-vs-photo iterated. " + review_notes,
-        },
-        "model": {"slug": b.ref, "name": rec["name"], "nrhpRef": b.ref,
-                  "buildingId": gers, "eaveHeightM": eave, "totalHeightM": total,
-                  "heightSource": height_source, "city": rec["city"],
-                  "county": rec["county"], "address": rec["address"],
-                  "lon": rec["lon"], "lat": rec["lat"],
-                  "bytes": stats["bytes"], "triangles": stats["triangles"]},
-        "provenance": {"gersId": gers, "nrhpRef": b.ref, "materials": materials,
-                       "heightSource": height_source},
-    }
-    (outdir / "metadata.json").write_text(json.dumps(meta, indent=1))
-    print(b.ref, rec["name"], stats, "->", outdir)
+    gers = record(b.ref)["gers"]
+    stats = b.write(ROOT / "models/montana/by-gers" / gers / "model.gltf")
+    print(b.ref, gers, stats)
     return stats
 
-import math
 def panels(b, edge_idx, count, h0, h1, w=0.9, mat="glass", arch=False, door_at=None):
     """Trim-backed opening panels as thin boxes on a footprint edge (renders
     cleanly vs fan-triangulated openings; counts/heights set per building)."""

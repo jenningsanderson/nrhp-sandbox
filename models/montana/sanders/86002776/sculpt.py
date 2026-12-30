@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'421d183d-343d-497d-8cbe-1f19540e9af2','version':4,
+  'outline':[[-115.3538935,47.5978155],[-115.3539502,47.5978268],[-115.35394,47.5978501],[-115.354019,47.5978658],[-115.3540404,47.5978169],[-115.3540232,47.5978134],[-115.3540661,47.5977153],[-115.3539477,47.5976917],[-115.3538935,47.5978155]]},
+]
+footprints.use(FOOTPRINTS, name='Grandchamp House')
 from _t4_helpers import F, finish
 # Grandchamp House, Thompson Falls. Inventory text (OCR-garbled, read):
 # wood frame clapboard siding, concrete foundation, hipped roof asbestos

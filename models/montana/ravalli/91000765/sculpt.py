@@ -32,6 +32,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual'))); sys.path.insert(0, str((_REPO / 'pipeline')))
 from manual_common import Builder, footprint, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3b26f958-cb3c-4698-8636-234932f44e95','version':2,
+  'outline':[[-114.0924506,46.5096974],[-114.092605,46.5097141],[-114.0926486,46.5095255],[-114.0924934,46.5095088],[-114.0924506,46.5096974]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import plain_texture
 import build_nrhp_models as bm
 REF, GERS = "91000765", "3b26f958-cb3c-4698-8636-234932f44e95"

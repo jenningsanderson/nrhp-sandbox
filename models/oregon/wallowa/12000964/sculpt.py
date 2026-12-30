@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 1689m2 bbox73x24m vs 50x80ft block (372m2); merges downtown block, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cf129209-f052-47b3-ad74-e2eba9048336','version':2,
+  'outline':[[-117.2790441,45.4262078],[-117.2799765,45.426212],[-117.2799785,45.4260024],[-117.2790456,45.4259982],[-117.2790446,45.4261113],[-117.279121,45.4261117],[-117.2791207,45.4261392],[-117.2790448,45.4261389],[-117.2790441,45.4262078]]},
+]
+footprints.use(FOOTPRINTS, name='Wallowa County Chieftain Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

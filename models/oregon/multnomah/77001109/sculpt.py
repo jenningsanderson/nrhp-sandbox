@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 3st Barber Block 50x100ft masonry/stucco, truncated metal hip roof, west Grand Ave facade 3 bays stucco pilasters cornices paneled frieze, projecting bays, central round-arch entry, cast-iron storefronts, upper sash+transoms, roofline console/chimney ornaments; photos west front + west/south
 # Footprint-rooted on Overture GERS 96dc4d8f-69b4-4686-824c-809ff5798e1e (queue area 483 m2, height 18.6, floors None, score 77.7); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'96dc4d8f-69b4-4686-824c-809ff5798e1e','version':1,
+  'outline':[[-122.660592,45.5188785],[-122.660592,45.5187362],[-122.6602007,45.5187362],[-122.6602007,45.5188785],[-122.6602237,45.5188785],[-122.660592,45.5188785]]},
+]
+footprints.use(FOOTPRINTS, name='Barber Block')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

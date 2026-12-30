@@ -17,7 +17,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # "Lee Creek Snowshoe Cabin" 80m E. NRHP point 56m SE (locator offset).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d','version':2,
+  'outline':[[-113.6238797,48.9864102],[-113.623943,48.9863803],[-113.6238778,48.9863231],[-113.6238172,48.9863512],[-113.6238797,48.9864102]]},
+]
+footprints.use(FOOTPRINTS, name='Lee Creek Snowshoe Cabin')
 from _big_horn_helpers import band, panels
 REF='01000203'; GERS='1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d'
 b=B(REF, wall=(0.38,0.28,0.19), roof=(0.55,0.56,0.55), trim=(0.30,0.22,0.15), accent=(0.45,0.34,0.23))

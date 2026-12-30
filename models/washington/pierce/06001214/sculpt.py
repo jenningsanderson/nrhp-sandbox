@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1d4169a1-00a1-493d-8c08-c413b4be3ede','version':2,
+  'outline':[[-122.4385728,47.2605392],[-122.4390889,47.2603758],[-122.4383995,47.2593728],[-122.4378834,47.2595362],[-122.4385728,47.2605392]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '06001214'; GERS = '1d4169a1-00a1-493d-8c08-c413b4be3ede'; NAME = 'Balfour Dock Building'

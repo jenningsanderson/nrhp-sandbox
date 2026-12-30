@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'15513ec2-851b-402e-9492-1db3c6bf9385','version':1,
+  'outline':[[-122.7058764,45.2867992],[-122.7059053,45.2867993],[-122.705906,45.2866584],[-122.7057876,45.2866581],[-122.7057876,45.2866701],[-122.7057459,45.28667],[-122.705745,45.2868319],[-122.7058762,45.2868323],[-122.7058764,45.2867992]]},
+]
+footprints.use(FOOTPRINTS, name='Kraft-Brandes-Culberston Farmstead')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

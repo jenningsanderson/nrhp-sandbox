@@ -2,7 +2,7 @@
 Bespoke form decisions live in each <ref>.py; this only writes packets/renders."""
 import json, math, os
 from pathlib import Path
-from _batch2_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
 
 def rect_pts(x0,y0,x1,y1): return [[x0,y0],[x1,y0],[x1,y1],[x0,y1]]
 def sub_walls(b,x0,y0,x1,y1,h,h0=0.0,mat="wall"): b.walls(h,h0,mat,rect_pts(x0,y0,x1,y1))
@@ -101,36 +101,6 @@ def edge_box(b,edge_idx,t,off,h0,h1,w,mat="glass",depth=0.10):
     b.box(mat,a[0]+(c[0]-a[0])*t+n[0]*off,a[1]+(c[1]-a[1])*t+n[1]*off,h0,h1,w,depth,yaw=yaw)
 
 def finish(b,evidence,gaps,mismatch,eave,total,photo_pages,az=35,notes=""):
-    rec=record(b.ref); gers=rec["match"]["gers"]
-    out=ROOT/f"models/montana/by-gers/{gers}"; out.mkdir(parents=True,exist_ok=True)
-    info=b.write(out/"model.gltf")
-    it=int(os.environ.get("ITER","2"))
-    meta={
-     "gersId":gers,"state":"montana",
-     "nrhp":{"ref":b.ref,"name":rec["name"],"address":rec["address"],"city":rec["city"],"county":rec["county"],
-             "contributingBuildings":rec["contributingBuildings"]},
-     "model":{"slug":b.ref,"name":rec["name"],"nrhpRef":b.ref,"buildingId":gers,
-              "eaveHeightM":eave,"totalHeightM":total,"city":rec["city"],"county":rec["county"],"address":rec["address"],
-              "lon":rec["lon"],"lat":rec["lat"],"bytes":info["bytes"],"triangles":info["triangles"],
-              "heightNote":f"Overture height {rec['match']['heightM']} m; eave/total set from nomination stories/form + photo proportions (see REVIEW). {notes}"},
-     "applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"pipeline/manual/{b.ref}.py"},
-     "bestModel":{"kind":"manual","path":"model.gltf","bytes":info["bytes"],"triangles":info["triangles"],
-                  "iterations":max(2,it),"gaps":gaps,"footprintMismatch":mismatch,
-                  "materials":{"text":rec["nominationTextUrl"],"photos":rec["nominationPhotosUrl"],"asset":rec["nrhpUrl"],
-                               "evidence":evidence,"photoPages":photo_pages},
-                  "method":"Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review loop (>=2 iterations); footprint-rooted in accepted Overture polygon; no generic generator.",
-                  "script":f"pipeline/manual/{b.ref}.py"},
-     "provenance":{"gersId":gers,"nrhpRef":b.ref,"tier":rec["tier"],"matchDistanceM":rec["match"]["distanceM"],
-                   "matchEvidence":rec["match"]["evidence"],"footprintAreaM2":rec["match"]["areaM2"],
-                   "overtureHeightM":rec["match"]["heightM"],"sources":rec["match"]["sources"],
-                   "osmRecordIds":rec["match"]["osmRecordIds"],
-                   "materials":{"npsTextPdfUrl":rec["nominationTextUrl"],"npsPhotosPdfUrl":rec["nominationPhotosUrl"],
-                                "nrhpAssetUrl":rec["nrhpUrl"],"evidenceQuotes":evidence,"photoPagesViewed":photo_pages,
-                                "textCache":f"conflation/batch2/cache/{b.ref}-text.pdf",
-                                "photosCache":f"~/workspace/helena-procedural-buildings/.cache-nrhp-photos/{b.ref}.pdf",
-                                "scriptPath":f"pipeline/manual/{b.ref}.py",
-                                "noPhotoTextures":True,"noGenericGenerator":True}},
-     "gaps":gaps,"footprintMismatch":mismatch}
-    (out/"metadata.json").write_text(json.dumps(meta,indent=1))
-    print(b.ref,rec["name"],info,"->",out)
+    info=b.write(ROOT/"models/montana/by-gers"/record(b.ref)["gers"]/"model.gltf")
+    print(b.ref,info)
     return info

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Farmstead house: 2st vernacular Queen Anne cross-gabled rectangle 36x43ft shiplap, south front, 2st polygonal SW tower domical spire filigreed finial, Eastlake spindle gable/veranda, tall 1/1 sash, kitchen ell +16x32 woodshed NE (barn/shed/garage separate, not in packet), cedar shingle roof; photos south view tower, south bay, east kitchen porch
 # Footprint-rooted on Overture GERS df8e4a35-8717-482b-ba15-910a553b56a8 (queue area 252 m2, height 9.2, floors None, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'df8e4a35-8717-482b-ba15-910a553b56a8','version':1,
+  'outline':[[-122.4229195,45.3449456],[-122.4229189,45.3450046],[-122.423054,45.3450053],[-122.4230543,45.3449748],[-122.4231623,45.3449754],[-122.4231627,45.344943],[-122.4232167,45.3449433],[-122.4232177,45.3448423],[-122.4230664,45.3448415],[-122.4230661,45.3448758],[-122.4230337,45.3448756],[-122.423033,45.3449461],[-122.4229195,45.3449456]]},
+]
+footprints.use(FOOTPRINTS, name='Johnston, Andrew J. and Anna B., Farmstead')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

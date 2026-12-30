@@ -21,6 +21,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a218b844-156f-405c-858b-d0ba19180af1','version':2,
+  'outline':[[-109.8325074,46.4365485],[-109.832672,46.4366928],[-109.8330279,46.4364998],[-109.8328633,46.4363556],[-109.8325074,46.4365485]]},
+]
+footprints.use(FOOTPRINTS, name='Graves Hotel')
 from _independent_review_helpers import *
 ROOT=_REPO
 REF="80002434"; EAVE=10.6; TOTAL=15.6; AZ=330

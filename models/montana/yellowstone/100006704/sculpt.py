@@ -24,6 +24,12 @@ import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, ROOT, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'83cbb1bc-52d9-4131-8dbc-c2f67340c4d7','version':2,
+  'outline':[[-108.561149,45.767642],[-108.56115,45.767987],[-108.561302,45.767986],[-108.561301,45.767642],[-108.561149,45.767642]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "100006704", "83cbb1bc-52d9-4131-8dbc-c2f67340c4d7"
 EAVE, TOTAL = 4.68, 6.3
 NOTE = ("Manual model; NPS nomination Text/Photos not digitized ('Unknown Asset' "

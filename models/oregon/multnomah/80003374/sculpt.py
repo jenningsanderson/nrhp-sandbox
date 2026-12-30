@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'04d3e1fa-f601-4234-8faf-03ea37960281','version':2,
+  'outline':[[-122.6952763,45.5245005],[-122.6955581,45.5244976],[-122.6955562,45.5243998],[-122.6955559,45.524393],[-122.6954469,45.5243941],[-122.6954254,45.5243772],[-122.6954244,45.5243283],[-122.6954921,45.5243276],[-122.6954901,45.5242296],[-122.6952729,45.5242318],[-122.6952733,45.5242523],[-122.6952752,45.5243404],[-122.6952967,45.5243402],[-122.6952978,45.5243902],[-122.6952739,45.5243904],[-122.6952758,45.5244797],[-122.6952763,45.5245005]]},
+]
+footprints.use(FOOTPRINTS, name='Seven Hundred Five Davis Street Apartments')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

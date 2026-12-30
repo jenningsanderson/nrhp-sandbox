@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fa8697f8-b6d2-401f-b2b4-bbd16d58129c','version':4,
+  'outline':[[-111.563321,45.8848839],[-111.5632592,45.8848535],[-111.5632106,45.8849013],[-111.5632724,45.8849317],[-111.563321,45.8848839]]},
+]
+footprints.use(FOOTPRINTS, name='Airway Radio Station')
 from _finish_st import *
 b=B("98001340",wall=(0.90,0.88,0.83),roof=(0.48,0.45,0.42),trim=(0.95,0.94,0.90),accent=(0.30,0.27,0.24))
 EAVE,RIDGE=2.95,4.75

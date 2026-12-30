@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 12st Buyers/Loyalty Building tripartite 2st cast-stone base 8st shaft 2st capital, belt courses cartouches, slender columns; photo east/south.
 # Footprint-rooted on Overture GERS f5d109ed-7714-4de7-98a3-69b8c559b723 (queue area 477 m2, height 45.0, floors 12, score 78.4).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f5d109ed-7714-4de7-98a3-69b8c559b723','version':1,
+  'outline':[[-122.6753006,45.519038],[-122.6752288,45.5191689],[-122.6755944,45.5192673],[-122.6756662,45.5191364],[-122.6753006,45.519038]]},
+]
+footprints.use(FOOTPRINTS, name='Buyers Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'51cb8686-11bc-43ec-a974-83f552ce24f2','version':2,
+  'outline':[[-123.1602994,44.5998086],[-123.1601493,44.5998117],[-123.1601509,44.5998498],[-123.1600946,44.599851],[-123.1600997,44.5999769],[-123.160156,44.5999758],[-123.1601576,44.6000139],[-123.1603077,44.6000108],[-123.1603059,44.5999689],[-123.1603461,44.599968],[-123.1603411,44.599844],[-123.1603009,44.5998448],[-123.1602994,44.5998086]]},
+]
+footprints.use(FOOTPRINTS, name='Riverside Community Hall')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

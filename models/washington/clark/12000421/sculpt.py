@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a1f919af-beb5-4663-8965-d9823238e958','version':1,
+  'outline':[[-122.6710693,45.6294248],[-122.6712996,45.6294261],[-122.6713019,45.6292282],[-122.6714826,45.6292293],[-122.6715236,45.6291912],[-122.6714836,45.6291476],[-122.6710938,45.6291453],[-122.6710723,45.6291452],[-122.6710693,45.6294248]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='12000421'; NAME='Kiggins Theater'; GERS='a1f919af-beb5-4663-8965-d9823238e958'
 ANCHOR=(-122.6712908,45.6292422)  # footprint vertex-mean, never NRHP locator

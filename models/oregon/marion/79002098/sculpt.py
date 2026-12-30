@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a6dd5b42-bcb4-4bb0-b255-320fe7b511c5','version':4,
+  'outline':[[-122.978406,45.2118176],[-122.9784558,45.2118352],[-122.9784682,45.2118178],[-122.9785174,45.2118352],[-122.9785608,45.2118187],[-122.9785909,45.2117728],[-122.978575,45.2117437],[-122.9785343,45.2117293],[-122.9785475,45.2117107],[-122.978442,45.2116734],[-122.9784628,45.2116422],[-122.9783603,45.2116055],[-122.9783374,45.2116346],[-122.9781845,45.2115805],[-122.9781507,45.211628],[-122.9781227,45.2116181],[-122.9781095,45.2116366],[-122.9780985,45.2116521],[-122.9781263,45.2116619],[-122.9780949,45.2117059],[-122.9782535,45.211762],[-122.9782251,45.2118019],[-122.9783291,45.2118387],[-122.9783358,45.2118294],[-122.9783852,45.2118469],[-122.978406,45.2118176]]},
+]
+footprints.use(FOOTPRINTS, name='St. Paul Roman Catholic Church')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

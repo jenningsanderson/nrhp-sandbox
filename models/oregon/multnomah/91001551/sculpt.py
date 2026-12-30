@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS d2004ee6-3c29-4d4a-b546-72a5a1567b62 (queue area 212 m2, height 10.1, floors 2, score 34.0). Front edge 2 (16.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d2004ee6-3c29-4d4a-b546-72a5a1567b62','version':1,
+  'outline':[[-122.6322859,45.5379852],[-122.63221,45.537985],[-122.6320891,45.5379846],[-122.6320881,45.5381296],[-122.6322091,45.53813],[-122.6322094,45.5380767],[-122.6322853,45.5380769],[-122.6322859,45.5379852]]},
+]
+footprints.use(FOOTPRINTS, name='Haseltine, William A., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

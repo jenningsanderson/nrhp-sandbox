@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: High Victorian Italianate weatherboard, north Main 2st polygonal bay pilaster surrounds, bracketed cornice, square hip porch fluted posts; photo north.
 # Footprint-rooted on Overture GERS 7bf430a7-ab8e-48f4-b38f-8609f58f186f (queue area 216 m2, height 9.1, floors 3, score 78.2).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7bf430a7-ab8e-48f4-b38f-8609f58f186f','version':1,
+  'outline':[[-122.6946697,45.5199528],[-122.6946547,45.5199796],[-122.6947221,45.5199981],[-122.6947373,45.519971],[-122.6947441,45.5199729],[-122.6947791,45.5199104],[-122.6947718,45.5199084],[-122.6947897,45.5198763],[-122.6947664,45.5198699],[-122.694799,45.5198116],[-122.6946927,45.5197824],[-122.6946563,45.5198475],[-122.6946403,45.5198431],[-122.6946166,45.5198853],[-122.6946347,45.5198903],[-122.6946099,45.5199346],[-122.6946194,45.5199373],[-122.6946277,45.5199499],[-122.694651,45.5199568],[-122.6946697,45.5199528]]},
+]
+footprints.use(FOOTPRINTS, name='Chown, Francis R., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

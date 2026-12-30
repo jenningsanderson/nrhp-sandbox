@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5a08c62d-2d7c-4c3d-bf59-c4fdc6686022','version':1,
+  'outline':[[-120.8472597,44.3028179],[-120.8475768,44.302817],[-120.847575,44.3025042],[-120.8472579,44.3025051],[-120.8472597,44.3028179]]},
+]
+footprints.use(FOOTPRINTS, name='Old First National Bank of Prineville, and Foster and Hyde Store')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='85003035'; AZ=-150

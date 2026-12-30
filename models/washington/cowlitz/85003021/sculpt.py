@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'aeb5102b-c169-48fa-9431-7f1a061c47fc','version':2,
+  'outline':[[-122.9347725,46.1357572],[-122.9348303,46.1356242],[-122.9345123,46.135564],[-122.9344585,46.135699],[-122.9345543,46.1357123],[-122.9346751,46.1357351],[-122.9347725,46.1357572]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='85003021'; NAME='Pounder Building'; GERS='aeb5102b-c169-48fa-9431-7f1a061c47fc'
 ANCHOR=(-122.9346338,46.1356820)  # footprint vertex-mean, never NRHP locator

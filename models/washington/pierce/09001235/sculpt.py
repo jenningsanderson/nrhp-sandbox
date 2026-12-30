@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'193f80bd-9bf0-427a-ad87-d475718dd9b8','version':1,
+  'outline':[[-122.4883229,47.2715668],[-122.4883224,47.2716894],[-122.4887393,47.2716901],[-122.4887398,47.2715675],[-122.4883229,47.2715668]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '09001235'; GERS = '193f80bd-9bf0-427a-ad87-d475718dd9b8'; NAME = 'Blue Mouse Theatre'

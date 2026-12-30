@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 2efb2ff9-afde-48ea-99c6-6796e1ad7905 (queue area 197 m2, height 5.578117847442627, floors None, score 74.8).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2efb2ff9-afde-48ea-99c6-6796e1ad7905','version':4,
+  'outline':[[-121.1839508,45.597072],[-121.1838343,45.5970337],[-121.1837307,45.5971883],[-121.1838406,45.5972244],[-121.1838849,45.5971582],[-121.1839104,45.5971666],[-121.1839465,45.5971127],[-121.1839276,45.5971065],[-121.1839508,45.597072]]},
+]
+footprints.use(FOOTPRINTS, name='Van Dellen, John and Murta, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='91000063'; AZ=0; EAVE=4.6; TOTAL=6.4; FRONT=2

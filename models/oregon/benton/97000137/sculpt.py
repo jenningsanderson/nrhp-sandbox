@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e41093c5-873c-44f1-b3c5-32946330eeba','version':2,
+  'outline':[[-123.2674225,44.5613142],[-123.2674105,44.5613113],[-123.2673551,44.5614266],[-123.2677258,44.5615169],[-123.267785,44.5613936],[-123.2674264,44.5613062],[-123.2674225,44.5613142]]},
+]
+footprints.use(FOOTPRINTS, name='Willamette Valley and Coast Railroad Depot-- Corvallis')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="97000137"; AZ=35

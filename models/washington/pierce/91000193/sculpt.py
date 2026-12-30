@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3d4c2d9a-e58a-46ad-a393-181d1d7f4858','version':1,
+  'outline':[[-121.6757196,46.9340793],[-121.6757929,46.9340527],[-121.675756,46.9340064],[-121.6756809,46.9340327],[-121.6757196,46.9340793]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000193'; GERS = '3d4c2d9a-e58a-46ad-a393-181d1d7f4858'; NAME = 'Mt. Fremont Fire Lookout'

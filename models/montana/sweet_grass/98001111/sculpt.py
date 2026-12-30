@@ -19,6 +19,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'68eba67a-988a-4dd2-8618-1f8bd32758f0','version':4,
+  'outline':[[-109.7829765,45.7875492],[-109.7830408,45.7875484],[-109.7830423,45.7876053],[-109.7831415,45.7876041],[-109.7831382,45.7874743],[-109.7829746,45.7874763],[-109.7829765,45.7875492]]},
+]
+footprints.use(FOOTPRINTS, name='Harrison, Waborn (Wabe) and Sarah E., Ranch House')
 from _independent_review_helpers import *
 ROOT=_REPO
 REF="98001111"; EAVE=4.8; TOTAL=7.2; AZ=315

@@ -45,28 +45,19 @@ import io, json, math, struct, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cd920c2e-240e-4eb5-a554-ae4440ce8e0f','version':2,
+  'outline':[[-109.4294799,47.0615424],[-109.429217,47.061355],[-109.4289593,47.0615229],[-109.4292222,47.0617102],[-109.4294799,47.0615424]]},
+]
+footprints.use(FOOTPRINTS)
 from PIL import Image, ImageDraw
 
 ROOT = _REPO
 
 def footprint(gers):
-    """Overture footprint from cache, WKB decoded directly (no shapely).
-    Returns plan points (x=east, y=north, metres, centroid origin)."""
-    cache = json.loads((ROOT / ".cache-nrhp-match/overture-montana.json").read_text())
-    b = [x for x in cache["buildings"] if x["id"] == gers][0]
-    data = bytes.fromhex(b["geometry_wkb_hex"])
-    endian = "<" if data[0] == 1 else ">"
-    pos = 5
-    nrings = struct.unpack_from(endian + "I", data, pos)[0]; pos += 4
-    rings = []
-    for _ in range(nrings):
-        n = struct.unpack_from(endian + "I", data, pos)[0]; pos += 4
-        ring = []
-        for _ in range(n):
-            lon, lat = struct.unpack_from(endian + "dd", data, pos); pos += 16
-            ring.append((lon, lat))
-        rings.append(ring)
-    ext = rings[0][:-1]
+    """Plan points (x=east, y=north, metres) from the mean of the outline's points."""
+    ext = footprints.ring(gers)
     lon0 = sum(p[0] for p in ext) / len(ext)
     lat0 = sum(p[1] for p in ext) / len(ext)
     return [[(lon - lon0) * 111320 * math.cos(math.radians(lat0)),

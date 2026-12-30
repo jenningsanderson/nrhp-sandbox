@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 8567c195-0ec1-4ef0-a51f-2877b03472c2 (queue area 354 m2, height None, floors None, score 34.6). Front edge 1 (13.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8567c195-0ec1-4ef0-a51f-2877b03472c2','version':1,
+  'outline':[[-123.942631,45.728585],[-123.942653,45.728704],[-123.942831,45.728717],[-123.942844,45.72863],[-123.9428186,45.7286275],[-123.9428106,45.7285563],[-123.942768,45.728462],[-123.942705,45.728474],[-123.942701,45.728501],[-123.942606,45.728518],[-123.942631,45.728585]]},
+]
+footprints.use(FOOTPRINTS, name='Isom, Mary Frances, Cottage')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

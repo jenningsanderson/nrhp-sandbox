@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fdc18c7a-4ac1-4a0d-9ebe-cbabe6a05dba','version':2,
+  'outline':[[-122.6796445,45.5032046],[-122.6796476,45.5030615],[-122.6794722,45.5030596],[-122.6794691,45.5032027],[-122.6796445,45.5032046]]},
+]
+footprints.use(FOOTPRINTS, name='Corkish Apartments')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="81000514";AZ=252

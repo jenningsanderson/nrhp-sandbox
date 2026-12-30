@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'26fe897e-9537-4f5c-8b8a-0533dab97400','version':1,
+  'outline':[[-122.3415311,47.6117649],[-122.340876,47.6113776],[-122.3407712,47.6114585],[-122.3405853,47.6116015],[-122.3407036,47.6116714],[-122.3409033,47.6115177],[-122.3409513,47.6115461],[-122.340752,47.6116995],[-122.3408813,47.6117759],[-122.3408834,47.6117743],[-122.341243,47.6119867],[-122.3415311,47.6117649]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '74001958', '26fe897e-9537-4f5c-8b8a-0533dab97400', 'Moore Theatre and Hotel'

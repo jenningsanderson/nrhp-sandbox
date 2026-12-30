@@ -6,7 +6,7 @@ Local frame: u = house long/front axis (deg, EN), v = u+90deg.
 Offsets (du,dv) metres from footprint centroid; sizes (su,sv) along u/v."""
 import json, math
 from pathlib import Path
-from _batch2_builder import ROOT
+from footprint_builder import ROOT
 from _batch2_finish import finish as _finish
 
 class F:
@@ -148,25 +148,4 @@ class F:
 
 def finish(b, held=None, held_reason=None, independent_review=None, **kw):
     kw.setdefault("iterations", 2)
-    stats = _finish(b, **kw)
-    from _batch2_builder import record
-    gers = record(b.ref)["match"]["gers"]
-    p = ROOT / "models/montana/by-gers" / gers / "metadata.json"
-    meta = json.loads(p.read_text())
-    mat = meta["bestModel"]["materials"]
-    mat["textCache"] = f"conflation/batch2/cache/{b.ref}-Text.pdf"
-    mat["photosCache"] = f"conflation/batch2/cache/{b.ref}-Photos.pdf"
-    meta["provenance"]["materials"] = mat
-    meta["evidence"] = kw.get("quotes", [])
-    meta["gaps"] = list(kw.get("gaps", [])) + [g for g in (independent_review or {}).get("gaps", []) if g not in kw.get("gaps", [])]
-    meta["footprintMismatch"] = kw.get("mismatch")
-    meta["iterations"] = kw["iterations"]
-    if independent_review:
-        meta["independentReview"] = independent_review
-        meta["bestModel"]["independentReview"] = independent_review
-    if held:
-        meta["held"] = True; meta["heldReason"] = held_reason
-    elif held is False:
-        meta.pop("held", None); meta.pop("heldReason", None)
-    p.write_text(json.dumps(meta, indent=1))
-    return stats
+    return _finish(b, **kw)

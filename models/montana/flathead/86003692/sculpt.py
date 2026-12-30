@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # mislabel (nomination UTM 12/711080/5402370 is zone-11 easting); corrected point
 # -114.130,48.741: d2339c96 named Patrol Cabin 6.3m, boathouse 18.2m confirms pair.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d2339c96-6ef7-466b-9940-232065a899a0','version':1,
+  'outline':[[-114.1294923,48.7405884],[-114.1294967,48.7406588],[-114.1296123,48.740656],[-114.1296083,48.7405853],[-114.1294923,48.7405884]]},
+]
+footprints.use(FOOTPRINTS, name='Lower Logging Lake Snowshoe Cabin and Boathouse')
 from _big_horn_helpers import band,panels
 REF='86003692'; GERS='d2339c96-6ef7-466b-9940-232065a899a0'
 b=B(REF,wall=(0.37,0.28,0.19),roof=(0.44,0.37,0.29),trim=(0.32,0.24,0.16),accent=(0.48,0.38,0.26))

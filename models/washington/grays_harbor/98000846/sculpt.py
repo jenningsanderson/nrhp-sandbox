@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6abd524f-3e63-4588-a247-d96a647ab742','version':2,
+  'outline':[[-123.8483921,47.466928],[-123.8486457,47.4669589],[-123.8486718,47.4668563],[-123.8484411,47.4668244],[-123.8484701,47.4667194],[-123.8483307,47.4667047],[-123.8482983,47.466844],[-123.8480561,47.4669469],[-123.8478305,47.466919],[-123.8477962,47.4670378],[-123.8479958,47.4670603],[-123.8479712,47.467168],[-123.8480283,47.4671764],[-123.8481817,47.4671989],[-123.8482258,47.4670429],[-123.8481596,47.4670333],[-123.8482731,47.4669819],[-123.8483921,47.466928]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='98000846'; NAME='Lake Quinault Lodge'; GERS='6abd524f-3e63-4588-a247-d96a647ab742'
 ANCHOR=(-123.8482217,47.4669648)  # footprint vertex-mean, never NRHP locator

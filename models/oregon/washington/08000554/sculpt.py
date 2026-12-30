@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 363m2 24x15m rectangle vs 28x26ft log house (68m2); merges adjacent mass, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1b5b08a8-9425-40d4-ba23-216e6d846de3','version':1,
+  'outline':[[-122.8112282,45.4132683],[-122.8115034,45.4133634],[-122.811589,45.4132414],[-122.8113138,45.4131462],[-122.8112282,45.4132683]]},
+]
+footprints.use(FOOTPRINTS, name='Doriot--Rider Log House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

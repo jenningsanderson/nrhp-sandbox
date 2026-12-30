@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1cdcdc08-4907-45fe-8ea7-ea7f5fb1b149','version':2,
+  'outline':[[-123.2633595,44.5599985],[-123.2633197,44.5599881],[-123.2632768,44.5600713],[-123.2632948,44.560076],[-123.2632924,44.5600807],[-123.2634516,44.5601225],[-123.2634546,44.5601166],[-123.2634809,44.5601235],[-123.2635168,44.5600541],[-123.2634977,44.5600491],[-123.2635015,44.5600417],[-123.2634902,44.5600387],[-123.2634942,44.5600309],[-123.2634368,44.5600158],[-123.2634337,44.5600218],[-123.2633578,44.5600019],[-123.2633595,44.5599985]]},
+]
+footprints.use(FOOTPRINTS, name='Burnap-Rickard House')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="84002931";AZ=218

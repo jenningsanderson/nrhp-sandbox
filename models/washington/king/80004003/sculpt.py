@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'38147837-63cd-4a21-945b-40bcbca0a913','version':3,
+  'outline':[[-122.3310097,47.6070302],[-122.33104,47.6070633],[-122.3309782,47.607089],[-122.3313843,47.6075322],[-122.3314461,47.6075065],[-122.3314783,47.6075417],[-122.3317334,47.6074354],[-122.3317012,47.6074002],[-122.3317531,47.6073786],[-122.331594,47.607205],[-122.3315515,47.6071586],[-122.3315123,47.6071159],[-122.331347,47.6069354],[-122.3312951,47.606957],[-122.3312648,47.606924],[-122.3310097,47.6070302]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '80004003', '38147837-63cd-4a21-945b-40bcbca0a913', 'U.S. Courthouse'

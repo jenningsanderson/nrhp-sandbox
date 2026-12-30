@@ -25,6 +25,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a4fe4fc0-2678-47f9-9ab1-54b688682d27','version':1,
+  'outline':[[-104.7177503,47.1069478],[-104.7179327,47.1069386],[-104.7179139,47.1067616],[-104.717922,47.1067086],[-104.7177503,47.1067068],[-104.7177342,47.106778],[-104.7177503,47.1069478]]},
+]
+footprints.use(FOOTPRINTS, name='Northern Pacific Railroad Settling Tanks')
 from _batch2_finish import finish, panels, gable_prism, hip_roof_bbox
 
 b = B("87002507", wall=(0.79, 0.74, 0.65), roof=(0.34, 0.32, 0.30),

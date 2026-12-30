@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 610e85f1-10ee-4251-970d-d82313955d0c (queue area 317 m2, height 8.9, floors None, score 45.0). Front edge 3 (E, 12.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'610e85f1-10ee-4251-970d-d82313955d0c','version':1,
+  'outline':[[-122.6668107,45.5452606],[-122.6670515,45.5452617],[-122.6670528,45.545128],[-122.6667812,45.5451268],[-122.6667815,45.5452405],[-122.6667727,45.5452452],[-122.6667732,45.5452579],[-122.6667876,45.5452676],[-122.6668025,45.5452671],[-122.6668107,45.5452606]]},
+]
+footprints.use(FOOTPRINTS, name='Rinehart Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

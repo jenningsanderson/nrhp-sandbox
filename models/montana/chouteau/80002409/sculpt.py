@@ -31,6 +31,12 @@ import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2f4699e8-653c-470a-89c2-fcb4faed3e22','version':1,
+  'outline':[[-110.6669971,47.818234],[-110.6669769,47.8182244],[-110.66697,47.818231],[-110.6669902,47.8182406],[-110.6669971,47.818234]]},
+]
+footprints.use(FOOTPRINTS, name="St. Paul's Episcopal Church")
 REF="80002409"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.55,0.33,0.24), roof=(0.38,0.34,0.30), trim=(0.62,0.42,0.32), accent=(0.35,0.22,0.16))
 b.colors["brick"]=(0.55,0.33,0.24)

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f89e92ae-10d8-4119-8756-dfa378054f48','version':2,
+  'outline':[[-122.5825613,47.3322546],[-122.5827985,47.3320433],[-122.582675,47.3319797],[-122.5824379,47.3321909],[-122.5825613,47.3322546]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '11000627'; GERS = 'f89e92ae-10d8-4119-8756-dfa378054f48'; NAME = 'Skansie, Andrew & Bertha, Net Shed and House'

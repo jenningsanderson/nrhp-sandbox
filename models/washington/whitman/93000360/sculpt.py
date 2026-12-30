@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'75d04167-7154-42bd-8632-d124682fefff','version':2,
+  'outline':[[-117.2419766,47.1280949],[-117.2424058,47.1280949],[-117.242438,47.1280712],[-117.2424407,47.1277701],[-117.2423119,47.1277701],[-117.2423092,47.1279179],[-117.2421384,47.1279148],[-117.2421349,47.1279781],[-117.2420342,47.1279803],[-117.2420249,47.1279033],[-117.2417847,47.1279018],[-117.2417862,47.1280329],[-117.2419525,47.1280329],[-117.2419498,47.1280748],[-117.2419766,47.1280949]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='93000360'; NAME='Oakesdale City Hall'; GERS='75d04167-7154-42bd-8632-d124682fefff'
 ANCHOR=(-117.2421206,47.1279670)  # footprint vertex-mean, never NRHP locator

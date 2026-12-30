@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1c8bc309-f5da-4453-a7bb-0c24dffc4bc6','version':4,
+  'outline':[[-117.9732324,46.317982],[-117.973145,46.3178899],[-117.9730217,46.3179458],[-117.9730987,46.3180268],[-117.9731651,46.3179967],[-117.9731755,46.3180077],[-117.9732324,46.317982]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '86001532'; GERS = '1c8bc309-f5da-4453-a7bb-0c24dffc4bc6'; NAME = 'Thronson, J. A., House'
 ANCHOR = (-117.9731397, 46.3179748)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -56.57  # local u axis, degrees from east

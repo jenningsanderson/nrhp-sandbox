@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 91000381 Tupper House 502 N Cody MANUAL. Text+photo: 1st wood bungalow weatherboard, concrete foundation, gable asphalt, front hipped porch near full width enclosed 1/1, square columns, polygonal bay S, ornate rafter tails, brick chimney SW, rear addition gable extension row windows. Match 11816589 at 502 Cody address point (queue/nomination UTM ~10km W erroneous).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'11816589-ff5f-4d38-9538-005ec86dde66','version':4,
+  'outline':[[-107.6109968,45.7335174],[-107.611021,45.7335176],[-107.6110216,45.7334865],[-107.6107843,45.7334839],[-107.6107827,45.7335569],[-107.6109959,45.7335592],[-107.6109968,45.7335174]]},
+]
+footprints.use(FOOTPRINTS, name='Tupper, J. S., House')
 from _big_horn_helpers import band,panels
 REF='91000381';GERS='11816589-ff5f-4d38-9538-005ec86dde66'
 b=B(REF,wall=(0.88,0.84,0.74),roof=(0.32,0.30,0.29),trim=(0.95,0.93,0.88),accent=(0.45,0.42,0.36))

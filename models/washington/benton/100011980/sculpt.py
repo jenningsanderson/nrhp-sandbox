@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bc5f0847-9bc4-48d8-86f7-30d5ca70bcf8','version':2,
+  'outline':[[-119.1206979,46.210042],[-119.120899,46.2100734],[-119.120902,46.2097457],[-119.1207038,46.2097444],[-119.1206979,46.210042]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100011980'; GERS = 'bc5f0847-9bc4-48d8-86f7-30d5ca70bcf8'; NAME = 'Kennewick Fruit & Produce Company Building'

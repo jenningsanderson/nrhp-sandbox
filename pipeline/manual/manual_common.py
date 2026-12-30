@@ -45,10 +45,8 @@ def _parse_wkb(hexs):
 
 def footprint(gers):
     """Overture footprint ring as local plan metres about polygon centroid."""
-    footprints.ensure("montana", gers)
-    cache = json.loads((ROOT / ".cache-nrhp-match/overture-montana.json").read_text())
-    b = [x for x in cache["buildings"] if x["id"] == gers][0]
-    ring = _parse_wkb(b["geometry_wkb_hex"])[0][:-1]
+    b = footprints.get(gers)
+    ring = footprints.ring(gers)
     # polygon centroid (shoelace on coords translated to first vertex;
     # raw lon/lat shoelace suffers catastrophic cancellation)
     ox, oy = ring[0]

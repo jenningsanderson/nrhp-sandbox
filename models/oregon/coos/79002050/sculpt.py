@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 74028d85-0f00-44e7-966b-75d68339ef8d (queue area 27 m2, height 2.746478796005249, floors None, score 34.3). Front edge 2 (186deg, 3.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'74028d85-0f00-44e7-966b-75d68339ef8d','version':4,
+  'outline':[[-124.1397692,43.0643984],[-124.1398169,43.064402],[-124.1398258,43.06434],[-124.1397781,43.0643363],[-124.1397692,43.0643984]]},
+]
+footprints.use(FOOTPRINTS, name='Reorganized Church of Latter Day Saints')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

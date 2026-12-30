@@ -25,6 +25,12 @@ import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7db25337-4554-4155-98b7-fa4f0b231126','version':4,
+  'outline':[[-112.727052,46.400656],[-112.726832,46.400656],[-112.726832,46.400706],[-112.727052,46.400706],[-112.727052,46.400656]]},
+]
+footprints.use(FOOTPRINTS, name='Bielenberg, Nick J., House')
 ROOT = _REPO
 REF = "79003719"; rec = record(REF)
 b = B(REF, wall=(0.55,0.33,0.24), roof=(0.38,0.34,0.30), trim=(0.78,0.74,0.66), accent=(0.30,0.24,0.18))

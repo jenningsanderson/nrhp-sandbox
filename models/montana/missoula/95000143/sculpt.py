@@ -34,6 +34,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d12f3ec3-19b6-4335-93e8-2a6c0f4ed4a3','version':1,
+  'outline':[[-113.9978048,46.8711663],[-113.9976246,46.8712848],[-113.9977952,46.8714057],[-113.9979696,46.8712888],[-113.9979917,46.8712742],[-113.9981145,46.8711955],[-113.9980528,46.8711516],[-113.9979719,46.8712048],[-113.9978823,46.8711415],[-113.9978636,46.8711277],[-113.9978048,46.8711663]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "95000143", "d12f3ec3-19b6-4335-93e8-2a6c0f4ed4a3"
 EU = (-0.719, 0.695); EV = (-0.695, -0.719)
 ORIGIN = (11.15, 9.55)  # SE end of Gleim front (u=0,v=0), on NE footprint edge line

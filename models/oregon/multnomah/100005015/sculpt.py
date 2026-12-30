@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b793cade-c51e-40d3-9e1e-ec8e1a0f6561','version':1,
+  'outline':[[-122.6825052,45.5182015],[-122.6828697,45.5182989],[-122.682884,45.5183027],[-122.6830219,45.5180494],[-122.6828398,45.5180007],[-122.682762,45.5181436],[-122.6827129,45.5181305],[-122.6827909,45.5179871],[-122.6826433,45.5179477],[-122.6826387,45.5179561],[-122.6825052,45.5182015]]},
+]
+footprints.use(FOOTPRINTS, name='Wheeldon Annex')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='100005015'; AZ=9

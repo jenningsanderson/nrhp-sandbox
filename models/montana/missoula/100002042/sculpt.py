@@ -27,6 +27,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6c9716f0-b2d5-4e4a-a0b6-65cbf7cc3b69','version':1,
+  'outline':[[-113.8131456,47.0035364],[-113.8132129,47.0035356],[-113.8132118,47.0034894],[-113.8131445,47.0034902],[-113.8131456,47.0035364]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "100002042", "6c9716f0-b2d5-4e4a-a0b6-65cbf7cc3b69"
 TOWER, EAVE, TOTAL = 16.15, 18.8, 20.4
 HH = 2.13          # house half-width (14ft)

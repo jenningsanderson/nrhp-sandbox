@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st red-brick Craftsman/Colonial Revival (Doyle), modified rectangle 27x56ft E-W (footprint incl south piazza/sleeping porch), slate gabled roof + slate gable ends, shed dormers slate walls, symmetrical north facade central Tuscan-column entry porch flat copper roof, segmental-arch ground openings, concrete belt course, east/west brick chimneys; photos looking SW, entry, south piazza
 # Footprint-rooted on Overture GERS 6cecd7c1-859b-46c4-b1a8-430396430946 (queue area 221 m2, height 8.9, floors 3, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6cecd7c1-859b-46c4-b1a8-430396430946','version':1,
+  'outline':[[-122.7052111,45.5293263],[-122.7052116,45.529339],[-122.7052784,45.5293397],[-122.7052779,45.5293269],[-122.7053448,45.5293266],[-122.7053455,45.529308],[-122.7053859,45.5293082],[-122.7053856,45.5292309],[-122.7052324,45.5292309],[-122.7052329,45.5292064],[-122.7051507,45.529206],[-122.7051502,45.5292295],[-122.7051418,45.5292297],[-122.7051414,45.5293266],[-122.7052111,45.5293263]]},
+]
+footprints.use(FOOTPRINTS, name='Harmon-Neils House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -22,6 +22,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b04da4e4-4898-45c8-bf12-676c8cabee4d','version':4,
+  'outline':[[-114.2456386,46.0656364],[-114.2457113,46.0656477],[-114.2457249,46.0656052],[-114.2456523,46.065594],[-114.2456386,46.0656364]]},
+]
+footprints.use(FOOTPRINTS, name='El Capitan Lodge')
 from _independent_review_helpers import *
 ROOT=_REPO
 REF="90001792"; EAVE=3.9; TOTAL=5.6; AZ=315

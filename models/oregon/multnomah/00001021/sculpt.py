@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS a34016e5-0f68-4a62-8356-523605897353 (queue area 1623 m2, height 31.9, floors 7, score 34.0). Front edge 2 (38.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a34016e5-0f68-4a62-8356-523605897353','version':1,
+  'outline':[[-122.6858497,45.5275311],[-122.6862477,45.5275244],[-122.6862383,45.5272512],[-122.6857466,45.5272594],[-122.6855969,45.5272619],[-122.6854533,45.5272643],[-122.6854627,45.5275403],[-122.6856457,45.5275372],[-122.6856409,45.5273973],[-122.6858451,45.5273939],[-122.6858497,45.5275311]]},
+]
+footprints.use(FOOTPRINTS, name='Meier & Frank Warehouse')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

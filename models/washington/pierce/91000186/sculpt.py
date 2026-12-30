@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dbc768be-8d9b-4fe9-9f8c-2bb5c4d68588','version':1,
+  'outline':[[-121.8994904,46.882838],[-121.8994184,46.8828346],[-121.8994125,46.8828947],[-121.8994845,46.882898],[-121.8994904,46.882838]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000186'; GERS = 'dbc768be-8d9b-4fe9-9f8c-2bb5c4d68588'; NAME = 'Sunset Park Patrol Cabin'

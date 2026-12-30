@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ab6ab669-f03a-4ba5-adfa-ede7b2c904ee','version':1,
+  'outline':[[-122.6982958,45.511205],[-122.6983509,45.5112204],[-122.6983511,45.5112272],[-122.6984454,45.51125],[-122.6984886,45.5111617],[-122.6985417,45.5111771],[-122.6985611,45.5111248],[-122.6983549,45.5110727],[-122.6983422,45.5110975],[-122.6983009,45.5110846],[-122.6982704,45.5111508],[-122.6982861,45.5111546],[-122.6982628,45.5112057],[-122.6982924,45.511216],[-122.6982958,45.511205]]},
+]
+footprints.use(FOOTPRINTS, name='Pfunder, Louis, House')
 REF='05000574'; EAVE=6.8; TOTAL=9.8; AZ=90
 b=B(REF,wall=(0.74,0.66,0.56),roof=(0.42,0.39,0.36),trim=(0.92,0.89,0.83),accent=(0.25,0.30,0.28))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

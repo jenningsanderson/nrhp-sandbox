@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint 87224841 irregular ML polygon contains 4200 Boy Scout Rd.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'87224841-f1df-4258-b8c3-e6e78b87ca04','version':4,
+  'outline':[[-113.5180054,47.1882842],[-113.5181066,47.1883516],[-113.518179,47.1883015],[-113.5182206,47.1883292],[-113.5182695,47.1882953],[-113.5183277,47.1883341],[-113.518372,47.1883034],[-113.5182694,47.1882351],[-113.5182916,47.1882197],[-113.5181923,47.1881536],[-113.5181728,47.1881671],[-113.5181285,47.1881375],[-113.5180333,47.1882035],[-113.5180784,47.1882336],[-113.5180054,47.1882842]]},
+]
+footprints.use(FOOTPRINTS, name='Camp Paxson Boy Scout Camp (24MO77)')
 from _big_horn_helpers import band,panels,win
 from _oregon_tranche1_helpers import gable_prism
 REF='86000584'; GERS='87224841-f1df-4258-b8c3-e6e78b87ca04'

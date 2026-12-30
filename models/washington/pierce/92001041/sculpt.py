@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3dec943a-1bb0-4cd5-8e75-00c59fce8e48','version':2,
+  'outline':[[-122.4409229,47.2551572],[-122.4412094,47.2551339],[-122.4411075,47.254671],[-122.4406307,47.2547162],[-122.4406094,47.2547182],[-122.4408874,47.2550917],[-122.440882,47.2551079],[-122.4408823,47.2551302],[-122.4408881,47.2551423],[-122.4408934,47.2551479],[-122.4408995,47.2551519],[-122.4409051,47.2551543],[-122.4409113,47.255156],[-122.4409229,47.2551572]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '92001041'; GERS = '3dec943a-1bb0-4cd5-8e75-00c59fce8e48'; NAME = 'Rialto Theater'

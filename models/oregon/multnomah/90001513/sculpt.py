@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'97158be4-caac-42d9-8dd0-675a8f71bf62','version':2,
+  'outline':[[-122.6435438,45.5392578],[-122.6436247,45.5392576],[-122.6436268,45.5395358],[-122.6436256,45.5397642],[-122.6440865,45.5397653],[-122.6440851,45.539205],[-122.64401,45.5392052],[-122.6440099,45.5391729],[-122.644051,45.5391728],[-122.6440506,45.5390933],[-122.6440026,45.5390935],[-122.6440025,45.5390621],[-122.6433546,45.5390639],[-122.6433553,45.5391902],[-122.6433894,45.5391901],[-122.6433898,45.539259],[-122.6434646,45.5392588],[-122.6434647,45.5392773],[-122.6435439,45.5392771],[-122.6435438,45.5392578]]},
+]
+footprints.use(FOOTPRINTS, name='Irvington Tennis Club')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='90001513'; AZ=35

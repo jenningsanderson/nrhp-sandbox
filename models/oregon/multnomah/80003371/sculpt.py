@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'42439a0a-9a52-40a1-aef8-3cc27b220cb1','version':1,
+  'outline':[[-122.6612598,45.5188795],[-122.6612616,45.5187451],[-122.6609032,45.5187428],[-122.6608997,45.5190163],[-122.661258,45.5190186],[-122.6612598,45.5188795]]},
+]
+footprints.use(FOOTPRINTS, name='New Logus Block')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import *

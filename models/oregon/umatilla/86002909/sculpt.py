@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Colonial Revival T-plan drop-lap siding basalt foundation, hip roof flat widows-walk crown, south 3-rank central hall facade classical entablature pilasters, 1st Roman Doric portico bowed centre half facade, side porch east, single corbelled chimney; photos south front, portico, east side porch, rear
 # Footprint-rooted on Overture GERS 3b0e9226-4d96-49e3-9a46-1041588e491c (queue area 144 m2, height 6.138465404510498, floors None, score 77.4); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3b0e9226-4d96-49e3-9a46-1041588e491c','version':4,
+  'outline':[[-118.7800739,45.675417],[-118.7800776,45.6752868],[-118.7799499,45.6752851],[-118.7799462,45.6754152],[-118.7800739,45.675417]]},
+]
+footprints.use(FOOTPRINTS, name='Ellis--Hampton House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5aa7daba-fc0a-4b3b-989b-cefa4b75b9a9','version':1,
+  'outline':[[-117.0453743,47.090197],[-117.0453643,47.0902889],[-117.0454063,47.090291],[-117.0454053,47.0902964],[-117.0457143,47.090312],[-117.0457273,47.0901981],[-117.0454163,47.0901824],[-117.0454143,47.0901991],[-117.0453743,47.090197]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='87000057'; NAME='Masonic Hall'; GERS='5aa7daba-fc0a-4b3b-989b-cefa4b75b9a9'
 ANCHOR=(-117.0454778,47.0902456)  # footprint vertex-mean, never NRHP locator

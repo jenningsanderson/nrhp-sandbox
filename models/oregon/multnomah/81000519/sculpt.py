@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Colonial Revival 35x68ft north front, bellcast hip, central 2st bow window, full veranda bowed Ionic portico, Palladian dormer; photo north.
 # Footprint-rooted on Overture GERS cfa970b0-8249-40cb-96b1-5b19cfcf6755 (queue area 243 m2, height 4.919699668884277, floors 2, score 78.7).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cfa970b0-8249-40cb-96b1-5b19cfcf6755','version':2,
+  'outline':[[-122.6977103,45.5280387],[-122.6977123,45.5280825],[-122.6976668,45.5280835],[-122.6976729,45.5282189],[-122.6977315,45.5282176],[-122.6977375,45.5282221],[-122.6977454,45.5282256],[-122.6977528,45.5282275],[-122.6977607,45.5282277],[-122.6977696,45.5282264],[-122.6977763,45.5282237],[-122.6977808,45.5282201],[-122.6977845,45.5282166],[-122.6978425,45.5282154],[-122.6978365,45.5280829],[-122.6978186,45.5280833],[-122.6978165,45.5280364],[-122.6977103,45.5280387]]},
+]
+footprints.use(FOOTPRINTS, name='Smith, Mary J. G., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

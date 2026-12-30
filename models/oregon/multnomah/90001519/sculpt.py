@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b8ba2099-fdbc-4606-ac7a-1d1906d61575','version':1,
+  'outline':[[-122.7101922,45.5311337],[-122.7102055,45.5311394],[-122.7102466,45.5310904],[-122.7102327,45.5310838],[-122.7102589,45.5310535],[-122.7100082,45.5309523],[-122.7099976,45.5309658],[-122.7099763,45.5309561],[-122.709965,45.5309664],[-122.7099358,45.5309551],[-122.7098907,45.5310041],[-122.7098368,45.530979],[-122.7098013,45.5310237],[-122.7098667,45.5310587],[-122.7098631,45.5310675],[-122.7099062,45.5310841],[-122.7099099,45.5310776],[-122.7099271,45.5310847],[-122.7099576,45.5310451],[-122.7100062,45.5310684],[-122.7100261,45.5310447],[-122.7101071,45.5310775],[-122.7100883,45.5310981],[-122.7101891,45.5311388],[-122.7101922,45.5311337]]},
+]
+footprints.use(FOOTPRINTS, name='Taylor, Fred E., House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

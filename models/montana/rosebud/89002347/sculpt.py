@@ -21,7 +21,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # rectangle, garage on NE wing, oversize labelled.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t5_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3ba79cb5-60d3-4407-80ba-536b6f6bae3f','version':2,
+  'outline':[[-106.7189533,46.2794176],[-106.7186356,46.2794169],[-106.718635,46.2795406],[-106.7185564,46.2795404],[-106.7185559,46.2796488],[-106.7187142,46.2796491],[-106.7187146,46.2795736],[-106.7189526,46.2795742],[-106.7189533,46.2794176]]},
+]
+footprints.use(FOOTPRINTS, name='Cold Springs Ranch House')
 from _big_horn_helpers import band, panels, win, gable_dormer
 REF='89002347'; GERS='3ba79cb5-60d3-4407-80ba-536b6f6bae3f'
 b=B(REF, wall=(0.45,0.34,0.24), roof=(0.32,0.29,0.26), trim=(0.88,0.86,0.80), accent=(0.60,0.50,0.38))

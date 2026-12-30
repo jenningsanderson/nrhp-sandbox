@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st wood raked-shingle core+wing steep double-pitch roof 36x36ft, notched arched portico stucco half-timber, south picture windows, stepped brick chimney; historic photo.
 # Footprint-rooted on Overture GERS 6ad16cdb-f762-471f-8ad3-db85d0842297 (queue area 146 m2, height 6.806836128234863, floors None, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6ad16cdb-f762-471f-8ad3-db85d0842297','version':2,
+  'outline':[[-123.3285333,42.431091],[-123.3285453,42.4310632],[-123.3286329,42.4310839],[-123.3286737,42.4309895],[-123.3285349,42.4309568],[-123.3284821,42.431079],[-123.3285333,42.431091]]},
+]
+footprints.use(FOOTPRINTS, name='Clark-McConnell House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

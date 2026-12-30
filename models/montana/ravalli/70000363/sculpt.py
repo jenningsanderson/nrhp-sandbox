@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Summit Career Center buildings rejected. Assumptive.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t3_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8d815eeb-565f-4633-8eb0-bcac10ce50dd','version':2,
+  'outline':[[-114.0969931,46.5199741],[-114.0970779,46.5199878],[-114.0971595,46.51975],[-114.0970747,46.5197362],[-114.0969931,46.5199741]]},
+]
+footprints.use(FOOTPRINTS, name='Fort Owen')
 from _big_horn_helpers import band,panels
 REF='70000363'; GERS='8d815eeb-565f-4633-8eb0-bcac10ce50dd'
 b=B(REF,wall=(0.76,0.66,0.52),roof=(0.48,0.40,0.32),trim=(0.45,0.34,0.24),accent=(0.68,0.57,0.44))

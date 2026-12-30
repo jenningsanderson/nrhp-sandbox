@@ -5,6 +5,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import polygon_walls, polygon_cap, rect_pts, onion_dome, ModelSpec, cli_main
+import footprints
+FOOTPRINTS=[
+ {'gersId':'16e71681-e607-4dd2-8514-3d012f5ef647','version':2,
+  'outline':[[-112.0322558,46.5988737],[-112.0327472,46.5986832],[-112.0326313,46.5985421],[-112.0326552,46.5985329],[-112.0325965,46.5984614],[-112.0325006,46.5984986],[-112.0323859,46.598359],[-112.0323171,46.5983857],[-112.0322997,46.5983645],[-112.0322628,46.5983789],[-112.0322426,46.5983543],[-112.032095,46.5984115],[-112.0319462,46.5984692],[-112.0319662,46.5984936],[-112.0319377,46.5985047],[-112.0319453,46.5985304],[-112.0318691,46.5985599],[-112.0321339,46.5988823],[-112.0322317,46.5988444],[-112.0322558,46.5988737]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from manual_lib import Builder, P
 import build_nrhp_models as bm

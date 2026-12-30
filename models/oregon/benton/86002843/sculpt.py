@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 95e82ad7-32a7-4960-ac78-c7e5de2716a7 (queue area 152 m2, height 6.580873012542725, floors None, score 45.0). Front edge 0 (E, 10.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'95e82ad7-32a7-4960-ac78-c7e5de2716a7','version':2,
+  'outline':[[-123.2827499,44.5702523],[-123.2827503,44.5703446],[-123.2829337,44.5703442],[-123.2829337,44.5703218],[-123.2829458,44.5703217],[-123.2829457,44.5703004],[-123.2829333,44.5703004],[-123.2829331,44.5702519],[-123.2827499,44.5702523]]},
+]
+footprints.use(FOOTPRINTS, name='Schuster, Charles L., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

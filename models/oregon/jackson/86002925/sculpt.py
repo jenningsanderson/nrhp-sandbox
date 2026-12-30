@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 3961d386-1b16-44cd-9e0b-8b5bf81e8051 (queue area 227 m2, height None, floors None, score 45.0). Front edge 1 (N, 8.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3961d386-1b16-44cd-9e0b-8b5bf81e8051','version':1,
+  'outline':[[-122.8709637,42.2791637],[-122.8709608,42.2791821],[-122.8710614,42.2791909],[-122.8710644,42.2791718],[-122.8711671,42.2791807],[-122.8711815,42.2790898],[-122.870988,42.2790729],[-122.8709823,42.2791088],[-122.8708943,42.2791011],[-122.8708855,42.2791569],[-122.8709637,42.2791637]]},
+]
+footprints.use(FOOTPRINTS, name='Glenview Orchard Ensemble')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='86002925'; AZ=180; EAVE=5.6; TOTAL=9.0; FRONT=1

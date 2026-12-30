@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Tudor Revival L-plan brick ground/stucco half-timber upper, steep intersecting gables, projecting bays, leaded windows; SUBSTITUTE Commons photo (nomination Photos not digitized) viewed.
 # Footprint-rooted on Overture GERS f08132ea-41a5-42d2-99a1-20d9064a252a (queue area 225 m2, height 5.492988586425781, floors None, score 78.6).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f08132ea-41a5-42d2-99a1-20d9064a252a','version':2,
+  'outline':[[-123.1163359,44.0655672],[-123.1163896,44.0655681],[-123.1163907,44.0655347],[-123.1164126,44.0655351],[-123.1164137,44.0655016],[-123.1164481,44.0655022],[-123.1164501,44.0654426],[-123.1163752,44.0654413],[-123.1163746,44.0654569],[-123.1162433,44.0654546],[-123.1162427,44.0654721],[-123.1162335,44.0654719],[-123.1162329,44.0654885],[-123.1162246,44.0654884],[-123.1162208,44.0656011],[-123.1162843,44.0656022],[-123.1162852,44.0655756],[-123.1163356,44.0655765],[-123.1163359,44.0655672]]},
+]
+footprints.use(FOOTPRINTS, name='Potter, Wallace and Glenn, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

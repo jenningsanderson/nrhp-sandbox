@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'058a487b-486f-4300-bbc1-8f0c8a6606f4','version':2,
+  'outline':[[-122.5173252,47.3051396],[-122.5173751,47.3050599],[-122.5171826,47.3050045],[-122.5171077,47.3051242],[-122.5171382,47.305133],[-122.5171255,47.3051532],[-122.51722,47.3051804],[-122.5172172,47.305188],[-122.517218,47.3051958],[-122.5172222,47.305203],[-122.5172296,47.305209],[-122.5172394,47.3052131],[-122.5172505,47.305215],[-122.517262,47.3052144],[-122.5172727,47.3052115],[-122.5172814,47.3052065],[-122.5172875,47.3051999],[-122.5173252,47.3051396]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100001518'; GERS = '058a487b-486f-4300-bbc1-8f0c8a6606f4'; NAME = 'Point Defiance Lodge'

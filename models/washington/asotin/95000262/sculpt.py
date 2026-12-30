@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b4582b0f-b104-4195-88a1-740a3fd6d041','version':1,
+  'outline':[[-117.254047,46.0412694],[-117.2538478,46.0413933],[-117.2539505,46.0414729],[-117.2541498,46.041349],[-117.254047,46.0412694]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '95000262'; GERS = 'b4582b0f-b104-4195-88a1-740a3fd6d041'; NAME = 'Grande Ronde River Bridge'

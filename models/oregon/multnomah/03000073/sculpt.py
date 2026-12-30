@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 953438d0-deda-4086-a698-4d8d3178ff97 (queue area 174 m2, height 9.7, floors 2, score 45.0). Front edge 4 (W, 9.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'953438d0-deda-4086-a698-4d8d3178ff97','version':1,
+  'outline':[[-122.6561816,45.537056],[-122.6561818,45.537096],[-122.6562721,45.5370958],[-122.6562721,45.5370837],[-122.6564013,45.5370834],[-122.6564009,45.5369987],[-122.6563377,45.5369989],[-122.6563377,45.5369829],[-122.6562627,45.5369831],[-122.6562627,45.5369942],[-122.6562004,45.5369944],[-122.6562007,45.5370559],[-122.6561816,45.537056]]},
+]
+footprints.use(FOOTPRINTS, name='Martin, George W. and Hannah,--John B. and Minnie Hosford House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='03000073'; AZ=270; EAVE=6.6; TOTAL=10.0; FRONT=4

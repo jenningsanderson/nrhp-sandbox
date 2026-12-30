@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint 199m2 merges house+porch+additions.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4304bf9d-35b0-4236-a3da-75b8f5a80bdd','version':4,
+  'outline':[[-109.3333064,45.5683945],[-109.3333936,45.5684941],[-109.3335613,45.5684221],[-109.333474,45.5683225],[-109.3333064,45.5683945]]},
+]
+footprints.use(FOOTPRINTS, name='Halfway House')
 from _big_horn_helpers import band, panels
 REF='02000047'; GERS='4304bf9d-35b0-4236-a3da-75b8f5a80bdd'
 b=B(REF, wall=(0.88,0.86,0.80), roof=(0.30,0.28,0.27), trim=(0.95,0.94,0.90), accent=(0.35,0.40,0.38))

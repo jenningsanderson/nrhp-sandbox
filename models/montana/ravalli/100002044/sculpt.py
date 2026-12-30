@@ -26,6 +26,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5db72624-a8db-4146-807c-b345fe3437e8','version':2,
+  'outline':[[-114.2889474,45.8378301],[-114.2890397,45.8378262],[-114.2890345,45.8377646],[-114.2889422,45.8377684],[-114.2889474,45.8378301]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "100002044", "5db72624-a8db-4146-807c-b345fe3437e8"
 DECK, EAVE, APEX, TOTAL = 3.05, 5.6, 6.7, 7.5
 H = 2.135          # cab half-width (14ft)

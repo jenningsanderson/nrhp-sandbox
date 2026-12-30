@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Center, 1421 Front St); NRHP pt 437m E at bridge, ML squares rejected.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _rosebud_chouteau_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a1dcaef5-8ae3-480e-bd4e-98c1930a1e45','version':7,
+  'outline':[[-110.6673324,47.8172867],[-110.6673381,47.8172813],[-110.6673519,47.8172691],[-110.6673992,47.8172266],[-110.6674073,47.8172193],[-110.6674099,47.8172169],[-110.6674089,47.8172164],[-110.6674007,47.8172123],[-110.6673653,47.8171946],[-110.6673208,47.8171722],[-110.6673101,47.8171819],[-110.6672918,47.8171983],[-110.6672628,47.8172244],[-110.6672355,47.817249],[-110.6672237,47.8172596],[-110.6671989,47.817282],[-110.667174,47.8173044],[-110.6672432,47.8173391],[-110.6672631,47.817349],[-110.6672725,47.8173406],[-110.6672869,47.8173276],[-110.6673128,47.8173042],[-110.6673324,47.8172867]]},
+]
+footprints.use(FOOTPRINTS, name='Fort Benton Engine House')
 from _big_horn_helpers import band,panels,win
 REF='80002407'; GERS='a1dcaef5-8ae3-480e-bd4e-98c1930a1e45'
 b=B(REF,wall=(0.62,0.38,0.28),roof=(0.42,0.44,0.45),trim=(0.88,0.84,0.76),accent=(0.78,0.74,0.66))

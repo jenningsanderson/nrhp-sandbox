@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS c6aeb493-3126-431a-9d75-1d2255d67b44 (queue area 245 m2, height 6.1, floors 2, score 45.0). Front edge 0 (N, 7.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c6aeb493-3126-431a-9d75-1d2255d67b44','version':1,
+  'outline':[[-122.7211312,45.5393434],[-122.7212254,45.5393641],[-122.7212317,45.5393483],[-122.7212514,45.5393528],[-122.7212989,45.5392482],[-122.7212413,45.5392356],[-122.721254,45.5392059],[-122.721188,45.5391916],[-122.7211778,45.5392162],[-122.7210696,45.5391929],[-122.7210466,45.5392442],[-122.7210859,45.5392532],[-122.7210617,45.5393095],[-122.7211389,45.5393266],[-122.7211312,45.5393434]]},
+]
+footprints.use(FOOTPRINTS, name='McDougall, Natt and Christena, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='99000358'; AZ=180; EAVE=6.2; TOTAL=9.8; FRONT=0

@@ -18,6 +18,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'213c5a3d-12b4-48d2-9702-a116277d4002','version':2,
+  'outline':[[-122.3216111,47.5779665],[-122.3216128,47.5781886],[-122.3221475,47.5781867],[-122.3221458,47.5779659],[-122.3220215,47.5779664],[-122.3220211,47.5779208],[-122.3219563,47.577921],[-122.3219566,47.5779653],[-122.3216111,47.5779665]]},
+]
+footprints.use(FOOTPRINTS, name='Bay View Brewery')
 REF='12001221'; EAVE=6.2
 b=B(REF,wall=(0.55,0.33,0.25),roof=(0.32,0.30,0.28),trim=(0.68,0.55,0.45),accent=(0.18,0.24,0.28))
 b.walls(EAVE); b.flat_roof(EAVE)

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS d41beb04-1dbb-4af0-848e-adcce68cd2fd (queue area 504 m2, height 4.1892008781433105, floors None, score 48.6). Front edge 4 (73deg, 5.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d41beb04-1dbb-4af0-848e-adcce68cd2fd','version':4,
+  'outline':[[-119.202667,45.741232],[-119.202383,45.741205],[-119.202363,45.741306],[-119.202551,45.741324],[-119.202538,45.741392],[-119.202471,45.741385],[-119.202459,45.741446],[-119.202525,45.741452],[-119.20252,45.741477],[-119.20261,45.741485],[-119.202622,45.741424],[-119.202754,45.741436],[-119.202769,45.741355],[-119.202645,45.741344],[-119.202667,45.741232]]},
+]
+footprints.use(FOOTPRINTS, name='Cunha, Joseph, Farmstead')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

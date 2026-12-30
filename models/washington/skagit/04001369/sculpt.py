@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e72b0154-f23a-4a54-844a-883ac25d73ff','version':2,
+  'outline':[[-122.6133347,48.5155485],[-122.6131287,48.5155461],[-122.6131268,48.5156173],[-122.6130517,48.5156164],[-122.6130508,48.5156478],[-122.6129853,48.515647],[-122.6129841,48.5156948],[-122.6129593,48.5156945],[-122.6129639,48.5155232],[-122.6130386,48.5155241],[-122.6130398,48.5154797],[-122.61272,48.515476],[-122.6127127,48.5157507],[-122.6133292,48.5157579],[-122.6133347,48.5155485]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '04001369'; GERS = 'e72b0154-f23a-4a54-844a-883ac25d73ff'; NAME = 'Wilson Hotel'
 ANCHOR = (-122.6130304, 48.5156089)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -1.01  # local u axis, degrees from east

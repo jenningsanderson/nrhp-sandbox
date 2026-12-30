@@ -32,6 +32,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e735b194-fdfd-4f0f-ad86-3217576d4bd3','version':2,
+  'outline':[[-111.0286553,45.6773219],[-111.0290906,45.6773178],[-111.029086,45.6770842],[-111.0291865,45.6770833],[-111.0291853,45.6770184],[-111.0292518,45.6770177],[-111.0292508,45.6769655],[-111.029056,45.6769674],[-111.0290566,45.6769978],[-111.0286491,45.6770017],[-111.0286553,45.6773219]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "87001830", "e735b194-fdfd-4f0f-ad86-3217576d4bd3"
 def T(u, v): return [19.3 - u, -15.9 + v]
 EAVE, RIDGE, L, W = 10.2, 12.6, 34.0, 17.4

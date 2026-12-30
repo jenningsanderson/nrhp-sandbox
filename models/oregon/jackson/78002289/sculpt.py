@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b7588293-5a54-4368-9dcb-e809161f7730','version':3,
+  'outline':[[-122.7130234,42.1959322],[-122.7130518,42.1959013],[-122.7132371,42.1957015],[-122.7131545,42.1956597],[-122.713119,42.1957006],[-122.7130423,42.1956595],[-122.7130355,42.1956665],[-122.7129039,42.1955975],[-122.7128361,42.1956685],[-122.7127539,42.1956252],[-122.7125416,42.1958476],[-122.7125434,42.1958486],[-122.7129071,42.1960406],[-122.7129915,42.1959525],[-122.7129992,42.1959565],[-122.7130052,42.19595],[-122.7130128,42.1959417],[-122.7130005,42.1959352],[-122.7130097,42.1959252],[-122.7130234,42.1959322]]},
+]
+footprints.use(FOOTPRINTS, name='Lithia Springs Hotel')
 from _oregon_tranche1_helpers import panels, band
 from _oregon_helpers import T
 from _oregon_finish import finish

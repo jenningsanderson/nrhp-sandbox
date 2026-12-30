@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'12a6f574-a54c-4c56-9c11-1aab8e1c95c4','version':2,
+  'outline':[[-120.0049108,47.6224871],[-120.0049733,47.6223983],[-120.0047121,47.6223148],[-120.0046496,47.6224036],[-120.0049108,47.6224871]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '82004209'; GERS = '12a6f574-a54c-4c56-9c11-1aab8e1c95c4'; NAME = "Lutheran St. Paul's Kirche"

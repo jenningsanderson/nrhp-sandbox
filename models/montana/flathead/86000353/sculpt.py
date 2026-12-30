@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # JUDGE r1 (same-agent): see REVIEW; fixes applied below.
 # Match be274243 named Loneman Lookout 63.3m, place Loneman Mountain Lookout at footprint.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'be274243-0e50-4c72-9d50-46ed3cc1d548','version':1,
+  'outline':[[-113.7695621,48.489044],[-113.76956,48.4890875],[-113.7696356,48.4890891],[-113.7696377,48.4890456],[-113.7695621,48.489044]]},
+]
+footprints.use(FOOTPRINTS, name='Loneman Fire Lookout')
 from _big_horn_helpers import band,panels
 REF='86000353'; GERS='be274243-0e50-4c72-9d50-46ed3cc1d548'
 b=B(REF,wall=(0.35,0.28,0.20),roof=(0.30,0.25,0.20),trim=(0.78,0.74,0.66),accent=(0.45,0.36,0.26))

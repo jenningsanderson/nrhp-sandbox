@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st American Foursquare/Prairie yellow brick hollow tile, east front, hip roof boxed overhang eaves, off-centre hip porch brick columns; photo east/side.
 # Footprint-rooted on Overture GERS aa88fbf7-d740-4d79-bd84-ee123ea6a34c (queue area 143 m2, height None, floors None, score 78.6).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'aa88fbf7-d740-4d79-bd84-ee123ea6a34c','version':2,
+  'outline':[[-122.973254,45.296441],[-122.973254,45.296347],[-122.973079,45.296347],[-122.973079,45.296441],[-122.973254,45.296441]]},
+]
+footprints.use(FOOTPRINTS, name='Paulson--Gregory House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

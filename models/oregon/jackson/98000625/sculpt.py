@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st vernacular Italianate brick L-plan ~30x40ft, symmetrical side-gabled north front double-pitched shingle roof boxed cornice centred cross gable, 3 bays tall narrow windows blind round arches, 3-bay hip front porch, ell lean-to porches, frame east attachment; photos north front, ell, brick window detail
 # Footprint-rooted on Overture GERS 33661161-32d2-4601-af3e-5724494b10ca (queue area 135 m2, height 6.324465751647949, floors None, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'33661161-32d2-4601-af3e-5724494b10ca','version':2,
+  'outline':[[-122.91761,42.3763941],[-122.9175106,42.3762827],[-122.9174336,42.3763204],[-122.9175027,42.3763979],[-122.9174532,42.3764222],[-122.9174835,42.3764561],[-122.91761,42.3763941]]},
+]
+footprints.use(FOOTPRINTS, name='Welch, Mathias, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

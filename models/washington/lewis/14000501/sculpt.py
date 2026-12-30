@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5f8bec6e-00aa-415b-a3e8-d0fef32ca37d','version':2,
+  'outline':[[-122.969031,46.661866],[-122.969659,46.6618196],[-122.9696213,46.6615793],[-122.9689933,46.6616257],[-122.969031,46.661866]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='14000501'; NAME='Lewis County Courthouse'; GERS='5f8bec6e-00aa-415b-a3e8-d0fef32ca37d'
 ANCHOR=(-122.9693262,46.6617227)  # footprint vertex-mean, never NRHP locator

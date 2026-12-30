@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Queen Anne asymmetrical weatherboard brick foundation, intersecting cross gables patterned shingles, NE 3st rectangular tower bellcast pyramidal roof finial oval window, SE wraparound porch turned columns fan brackets, 2nd porch over east entry hip+pediment spindlework, fishscale/imbricated shingle bands, 3 chimneys; photos NE tower, east elevation
 # Footprint-rooted on Overture GERS 5c005562-ddde-4b1b-a385-19a8fea11ec8 (queue area 161 m2, height 11.6, floors 3, score 77.4); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5c005562-ddde-4b1b-a385-19a8fea11ec8','version':1,
+  'outline':[[-122.6313896,45.5161231],[-122.6312829,45.5161228],[-122.6312827,45.5161511],[-122.6311618,45.5161508],[-122.6311614,45.5162191],[-122.631389,45.5162198],[-122.6313896,45.5161231]]},
+]
+footprints.use(FOOTPRINTS, name='Fisher, Thaddeus, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

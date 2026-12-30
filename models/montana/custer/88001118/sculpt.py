@@ -41,6 +41,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, P, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'654d4c20-353d-4846-b774-3192c7cb02d5','version':2,
+  'outline':[[-105.8463292,46.4073413],[-105.846252,46.4072256],[-105.8461069,46.4072717],[-105.846184,46.4073873],[-105.8463292,46.4073413]]},
+]
+footprints.use(FOOTPRINTS)
 
 REF, GERS = "88001118", "654d4c20-353d-4846-b774-3192c7cb02d5"
 A = math.radians(114.9)  # u axis points NW along SW front (Main St); v=SW outward

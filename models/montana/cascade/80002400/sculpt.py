@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Assumptive: no jail name/address point on f7588331 (37 Castner adjacent).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f7588331-79f6-44a5-9206-ce11a93c94d4','version':2,
+  'outline':[[-110.928592,47.386037],[-110.928695,47.385999],[-110.928632,47.385921],[-110.928529,47.385959],[-110.928592,47.386037]]},
+]
+footprints.use(FOOTPRINTS, name='Belt Jail')
 from _big_horn_helpers import band, panels
 REF='80002400'; GERS='f7588331-79f6-44a5-9206-ce11a93c94d4'
 b=B(REF, wall=(0.72,0.63,0.49), roof=(0.40,0.37,0.33), trim=(0.62,0.54,0.42), accent=(0.66,0.57,0.44))

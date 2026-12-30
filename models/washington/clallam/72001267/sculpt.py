@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7b5d9832-99a5-43e1-8e38-0f2319f84cfa','version':1,
+  'outline':[[-124.735571,48.391566],[-124.735683,48.3915665],[-124.7356836,48.3915064],[-124.7355716,48.3915059],[-124.735571,48.391566]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '72001267'; GERS = '7b5d9832-99a5-43e1-8e38-0f2319f84cfa'; NAME = 'Tatoosh Island'
 ANCHOR = (-124.7356273, 48.3915362)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -0.42  # local u axis, degrees from east

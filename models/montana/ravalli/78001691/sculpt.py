@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3170c2e2-7b01-4687-bfe8-399b27f889bf','version':2,
+  'outline':[[-114.0896103,46.5121497],[-114.0897619,46.5121698],[-114.0897712,46.5121367],[-114.0898287,46.5121443],[-114.0898522,46.5120603],[-114.0897909,46.5120521],[-114.0897992,46.5120222],[-114.0897172,46.5120113],[-114.0897184,46.512007],[-114.0896501,46.511998],[-114.0896469,46.5120092],[-114.0895655,46.5119984],[-114.0895304,46.5121235],[-114.0896145,46.5121347],[-114.0896103,46.5121497]]},
+]
+footprints.use(FOOTPRINTS, name='Bass Mansion')
 from _t4_helpers import F, finish
 # Bass Mansion, Stevensville. Text: 2st frame, giant order 6 quasi-Ionic
 # columns (2 engaged) supporting triangular pediment w/ semicircular

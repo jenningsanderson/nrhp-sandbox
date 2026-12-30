@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5e233f19-c6c3-41f6-8e06-ba902f706155','version':2,
+  'outline':[[-117.9804252,46.3229275],[-117.9804999,46.3228935],[-117.9804305,46.322821],[-117.9803559,46.322855],[-117.9804252,46.3229275]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '86001530'; GERS = '5e233f19-c6c3-41f6-8e06-ba902f706155'; NAME = 'Nilsson, Andrew, House'
 ANCHOR = (-117.9804279, 46.3228742)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -56.34  # local u axis, degrees from east

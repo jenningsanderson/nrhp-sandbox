@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fb7cfbdf-d82d-4335-b9e8-d908f6771d58','version':2,
+  'outline':[[-123.8388981,46.1915816],[-123.8391097,46.1915849],[-123.8391191,46.1912985],[-123.8389075,46.1912952],[-123.8388981,46.1915816]]},
+]
+footprints.use(FOOTPRINTS, name='Astoria Wharf and Warehouse Company')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

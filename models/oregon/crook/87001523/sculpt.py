@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS ad241baa-685b-43b6-ab2a-e7a9d8be1d3b (queue area 366 m2, height None, floors None, score 59.6). Front edge 0 (0deg, 17.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ad241baa-685b-43b6-ab2a-e7a9d8be1d3b','version':1,
+  'outline':[[-120.8478828,44.3008397],[-120.8481005,44.3008408],[-120.8481024,44.3006514],[-120.8478847,44.3006503],[-120.8478828,44.3008397]]},
+]
+footprints.use(FOOTPRINTS, name='Baldwin, Thomas M., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

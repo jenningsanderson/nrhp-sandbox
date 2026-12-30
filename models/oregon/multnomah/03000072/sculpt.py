@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'703c0c09-b6f9-43c2-9b54-30864d6b8f9a','version':1,
+  'outline':[[-122.6855645,45.5193285],[-122.6857664,45.5193817],[-122.6857891,45.5193744],[-122.6858119,45.519367],[-122.685836,45.5193223],[-122.6858798,45.5192411],[-122.6858906,45.5192211],[-122.6856325,45.519153],[-122.6855772,45.519256],[-122.6855415,45.5193224],[-122.6855645,45.5193285]]},
+]
+footprints.use(FOOTPRINTS, name='Peck Bros. and Bartle Tire Service Company Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

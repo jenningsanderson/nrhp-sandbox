@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st vernacular Queen Anne, north front intersecting gables/hips pediment fishscale gables, wrap porch Tuscan posts, picture/leaded window; photo north.
 # Footprint-rooted on Overture GERS bc8e69c8-d766-441f-b0ff-c6d38dfe957a (queue area 161 m2, height 5.773978233337402, floors None, score 78.4).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bc8e69c8-d766-441f-b0ff-c6d38dfe957a','version':2,
+  'outline':[[-121.524363,45.709895],[-121.524497,45.709892],[-121.52449,45.709753],[-121.524356,45.709757],[-121.524363,45.709895]]},
+]
+footprints.use(FOOTPRINTS, name='Colby, Ernest S. and Clara C., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

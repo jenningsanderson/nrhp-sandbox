@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'99bc5eac-f68f-4d0f-80bf-436a02588c8d','version':1,
+  'outline':[[-124.0794041,44.6767018],[-124.0793877,44.6767089],[-124.0793764,44.6767199],[-124.0793719,44.6767332],[-124.0793749,44.6767467],[-124.079385,44.6767582],[-124.0794004,44.6767663],[-124.0794191,44.6767695],[-124.079438,44.6767673],[-124.0794544,44.6767602],[-124.0794657,44.6767492],[-124.0794701,44.6767359],[-124.0794671,44.6767225],[-124.0794572,44.6767108],[-124.0794416,44.6767028],[-124.0794229,44.6766997],[-124.0794041,44.6767018]]},
+]
+footprints.use(FOOTPRINTS, name='Yaquina Head Lighthouse')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='73002340'; AZ=90

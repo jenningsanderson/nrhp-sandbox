@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Stick/Arts&Crafts rectangular 67x35ft two facades King/Main, steep cross gables apex trusses bracketed eaves, stickwork multi-texture shingle/board cladding, semi-hex oriel + 1/2st full bays, tall narrow 6/1 + casements, sleeping porch diagonal braces; photos King facade, bay/oriel, entry
 # Footprint-rooted on Overture GERS 7edc966d-5791-4da0-95e0-576cf48e68a9 (queue area 202 m2, height 8.622136116027832, floors 2, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7edc966d-5791-4da0-95e0-576cf48e68a9','version':2,
+  'outline':[[-122.6950532,45.5199964],[-122.6950545,45.5200975],[-122.6951111,45.5200971],[-122.6951109,45.5200852],[-122.6952916,45.5200841],[-122.6952905,45.5199945],[-122.6951741,45.5199953],[-122.695174,45.5199898],[-122.6951674,45.5199898],[-122.6951673,45.5199857],[-122.6951514,45.5199754],[-122.6951223,45.5199759],[-122.6951067,45.5199869],[-122.695085,45.519987],[-122.6950851,45.5199916],[-122.6950678,45.5199917],[-122.6950678,45.5199963],[-122.6950532,45.5199964]]},
+]
+footprints.use(FOOTPRINTS, name='Gaston--Strong House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

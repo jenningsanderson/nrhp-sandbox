@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Georgian Revival 44x31ft at Westover level, appears 3st front / 5st over Summit (footprint incl terraces caveat), white cedar siding/trim, gable roof hip dormer fore-aft, eyebrow windows, symmetrical axial entry, large portico 2 Ionic columns + balcony/widows walk, Ionic pilasters, red brick side chimney; photo rear/left + text front description
 # Footprint-rooted on Overture GERS 1ac65031-c5fa-485b-83f3-d5b2744134d6 (queue area 213 m2, height 9.8, floors 3, score 77.8); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1ac65031-c5fa-485b-83f3-d5b2744134d6','version':1,
+  'outline':[[-122.7087262,45.5321213],[-122.7087637,45.5321489],[-122.7087805,45.5321364],[-122.7087862,45.5321363],[-122.7087902,45.532139],[-122.7088309,45.5321004],[-122.7088811,45.5320576],[-122.708834,45.5320329],[-122.7088582,45.5320122],[-122.7087975,45.5319824],[-122.7087788,45.5319935],[-122.7087375,45.5319687],[-122.708628,45.5320638],[-122.7086338,45.5320664],[-122.708645,45.5320568],[-122.7086607,45.5320673],[-122.7086497,45.5320783],[-122.7086732,45.5320926],[-122.7086911,45.5321085],[-122.7087165,45.5321201],[-122.7087262,45.5321213]]},
+]
+footprints.use(FOOTPRINTS, name='Ashley, Mark A. M., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

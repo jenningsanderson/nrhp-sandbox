@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 36efc27d-9179-43cb-8b33-14896c3fab53 (queue area 436 m2, height 7.6, floors 2, score 34.9). Front edge 1 (W, 15.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'36efc27d-9179-43cb-8b33-14896c3fab53','version':1,
+  'outline':[[-122.6832309,45.5182627],[-122.6835587,45.5183496],[-122.6836311,45.5182156],[-122.683597,45.5182066],[-122.6833032,45.5181287],[-122.6832309,45.5182627]]},
+]
+footprints.use(FOOTPRINTS, name='Auto Rest Garage')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

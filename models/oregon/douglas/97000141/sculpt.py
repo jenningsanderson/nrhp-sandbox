@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st+attic Queen Anne hip 3 intersecting gables, bell-cap turret stair tower wrap veranda polygonal bow, shiplap+dark shingle attic/turret; photo west.
 # Footprint-rooted on Overture GERS 176bbee4-338a-4fdd-8523-331c9fea42df (queue area 252 m2, height 6.663751125335693, floors None, score 78.2).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'176bbee4-338a-4fdd-8523-331c9fea42df','version':2,
+  'outline':[[-123.3433999,43.2064901],[-123.3434744,43.2064026],[-123.343244,43.2062983],[-123.3431695,43.2063858],[-123.3433999,43.2064901]]},
+]
+footprints.use(FOOTPRINTS, name='Hamilton, Judge James Watson, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

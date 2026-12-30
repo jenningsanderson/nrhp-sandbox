@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1621c7fb-3ac6-42d2-8620-61869a360fbf (queue area 1479 m2, height None, floors None, score 38.5). Front edge 3 (91deg, 45.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1621c7fb-3ac6-42d2-8620-61869a360fbf','version':1,
+  'outline':[[-121.1743417,44.2724851],[-121.1747417,44.2724866],[-121.1747417,44.2720761],[-121.1743317,44.2720718],[-121.1743417,44.2724851]]},
+]
+footprints.use(FOOTPRINTS, name='New Redmond Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

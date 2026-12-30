@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'35a94451-1507-465f-a68d-98c172753ab3','version':2,
+  'outline':[[-122.4539794,47.2499238],[-122.4539461,47.2497949],[-122.453832,47.2498085],[-122.4538349,47.2498197],[-122.4538139,47.2498222],[-122.4538169,47.2498339],[-122.453812,47.2498345],[-122.4538308,47.2499071],[-122.4538538,47.2499044],[-122.4538614,47.2499336],[-122.4538985,47.2499291],[-122.4538996,47.2499333],[-122.4539794,47.2499238]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100010930'; GERS = '35a94451-1507-465f-a68d-98c172753ab3'; NAME = 'Asberry, Nettie J. and Henry J., House'

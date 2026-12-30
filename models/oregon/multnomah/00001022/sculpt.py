@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 7d5af25d-a027-498f-8fde-77fdf95b75ba (queue area 241 m2, height 6.734947681427002, floors 2, score 45.0). Front edge 1 (W, 10.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7d5af25d-a027-498f-8fde-77fdf95b75ba','version':1,
+  'outline':[[-122.7063682,45.5233979],[-122.706494,45.5233989],[-122.7064954,45.5233076],[-122.7065108,45.5233077],[-122.7065113,45.5232715],[-122.7064976,45.5232714],[-122.7064984,45.5232165],[-122.7064078,45.5232159],[-122.706408,45.5231999],[-122.7063495,45.5231994],[-122.7063485,45.5232667],[-122.7063324,45.5232666],[-122.7063316,45.523324],[-122.7063693,45.5233243],[-122.7063682,45.5233979]]},
+]
+footprints.use(FOOTPRINTS, name='Tichner, Abraham, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

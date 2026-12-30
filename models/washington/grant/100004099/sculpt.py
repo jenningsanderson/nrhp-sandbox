@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b1e52263-e0e7-4aad-9cb0-0116d3b70ac7','version':2,
+  'outline':[[-119.5527181,47.3212156],[-119.5523556,47.3210945],[-119.5522703,47.3212118],[-119.5524599,47.3212751],[-119.5523847,47.3213785],[-119.5521992,47.3213165],[-119.5521145,47.3214328],[-119.552473,47.3215526],[-119.5527181,47.3212156]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100004099'; GERS = 'b1e52263-e0e7-4aad-9cb0-0116d3b70ac7'; NAME = 'Columbia Basin Project Irrigation Division Headquarters Office'

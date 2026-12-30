@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f9ce0e32-372b-4d60-a36c-dd9b5d80090c','version':2,
+  'outline':[[-122.6840708,45.5211976],[-122.6844922,45.5213088],[-122.6846077,45.5210941],[-122.68455,45.5210789],[-122.6841863,45.5209828],[-122.6841939,45.5209687],[-122.6842012,45.5209552],[-122.6841486,45.5209413],[-122.6841361,45.520938],[-122.6841286,45.520952],[-122.6840272,45.5211405],[-122.6840121,45.5211366],[-122.6839831,45.5211906],[-122.6840632,45.5212118],[-122.6840708,45.5211976]]},
+]
+footprints.use(FOOTPRINTS, name='First Presbyterian Church of Portland')
 REF="74002294"; AZ=120
 # Evidence: First Presbyterian Portland 1886-90, Richardsonian High Victorian
 # Gothic, 85x140ft, rusticated bichrome black basalt (weathered grey) +

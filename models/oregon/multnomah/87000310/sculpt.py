@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st English Cottage rough stucco steep bellcast gables weatherboard gable ends, east central gable recessed entry cross beams, T-plan living wing west bay; photo entrance/front.
 # Footprint-rooted on Overture GERS fecfeef3-1e1b-41db-9e7b-b6aeb734b557 (queue area 187 m2, height 5.6, floors 2, score 78.0).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fecfeef3-1e1b-41db-9e7b-b6aeb734b557','version':1,
+  'outline':[[-122.7041738,45.5062348],[-122.7041833,45.506264],[-122.7041722,45.5062662],[-122.7041926,45.5063246],[-122.7043157,45.5063046],[-122.7042985,45.5062559],[-122.7043636,45.5062459],[-122.7043447,45.5061914],[-122.7043198,45.5061948],[-122.7043103,45.5061657],[-122.7041526,45.5061922],[-122.7041669,45.506236],[-122.7041738,45.5062348]]},
+]
+footprints.use(FOOTPRINTS, name='Pipes, Martin Luther, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'db7538bf-920d-44f3-b9d9-f53d24af8cc1','version':2,
+  'outline':[[-122.3140123,47.1820627],[-122.3140127,47.1821484],[-122.3142192,47.1821479],[-122.3142188,47.1820623],[-122.3140123,47.1820627]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '12001139'; GERS = 'db7538bf-920d-44f3-b9d9-f53d24af8cc1'; NAME = 'Puyallup Fish Hatchery'

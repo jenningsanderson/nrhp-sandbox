@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ee279eb2-de34-4a68-94b3-e4dd53909eb1','version':1,
+  'outline':[[-123.6345774,42.6606009],[-123.6347219,42.6605678],[-123.6346855,42.6604816],[-123.6345894,42.6605036],[-123.6345747,42.6604689],[-123.6345262,42.6604799],[-123.6345774,42.6606009]]},
+]
+footprints.use(FOOTPRINTS, name='Whisky Creek Cabin')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

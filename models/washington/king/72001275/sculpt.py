@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9bc9b59a-7c46-4359-bbae-04caacb59e32','version':3,
+  'outline':[[-122.3221807,47.6038219],[-122.3219952,47.6039038],[-122.3221472,47.6040612],[-122.3223724,47.6039617],[-122.3223105,47.6038976],[-122.3223239,47.6038916],[-122.3222354,47.6038001],[-122.3222265,47.6038041],[-122.3222128,47.6037899],[-122.3221686,47.6038094],[-122.3221807,47.6038219]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '72001275', '9bc9b59a-7c46-4359-bbae-04caacb59e32', 'Park Department, Division of Playgrounds'

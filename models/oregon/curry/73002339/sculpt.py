@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3f1f60d6-b2cb-45de-a7d5-1812270661a3','version':1,
+  'outline':[[-124.563638,42.8370544],[-124.5636488,42.837059],[-124.5636608,42.8370611],[-124.563673,42.8370605],[-124.5636845,42.8370574],[-124.563695,42.8370514],[-124.5637025,42.8370432],[-124.5637061,42.8370334],[-124.5637051,42.8370231],[-124.5636986,42.8370135],[-124.5636929,42.837009],[-124.5636918,42.8369529],[-124.5636725,42.8369537],[-124.5636713,42.8369381],[-124.5636426,42.8369393],[-124.5636437,42.8369541],[-124.5636252,42.8369549],[-124.5636297,42.8370128],[-124.5636249,42.8370198],[-124.5636224,42.8370291],[-124.563624,42.8370388],[-124.5636294,42.8370475],[-124.563638,42.8370544]]},
+]
+footprints.use(FOOTPRINTS, name='Cape Blanco Lighthouse')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='73002339'; AZ=180

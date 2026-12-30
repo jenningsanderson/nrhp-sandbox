@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'28c213aa-f19c-48c4-bcfd-a9f2e7c92b2d','version':2,
+  'outline':[[-122.5172361,47.307447],[-122.5173357,47.3074286],[-122.5174966,47.3074909],[-122.5174245,47.3075875],[-122.5174221,47.3075907],[-122.5177705,47.3077145],[-122.5182227,47.3071098],[-122.5178939,47.3069821],[-122.5176238,47.3073019],[-122.5175849,47.307348],[-122.517513,47.3073201],[-122.5172078,47.3073764],[-122.5172361,47.307447]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '13001060'; GERS = '28c213aa-f19c-48c4-bcfd-a9f2e7c92b2d'; NAME = 'Point Defiance Streetcar Station'

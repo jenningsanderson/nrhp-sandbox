@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'64f693ca-b899-437e-b395-ec5c381a1a71','version':1,
+  'outline':[[-122.7246133,45.5718294],[-122.7247622,45.5717265],[-122.7246783,45.5716715],[-122.7245817,45.5716081],[-122.7245254,45.571644],[-122.7245102,45.5716398],[-122.7244967,45.5716403],[-122.72448,45.5716431],[-122.7244646,45.571649],[-122.7244528,45.5716615],[-122.7244501,45.5716719],[-122.7244521,45.5716847],[-122.7244579,45.5716927],[-122.7243941,45.5717382],[-122.7243063,45.5718009],[-122.7242955,45.5717988],[-122.7242766,45.5717981],[-122.724256,45.5718026],[-122.7242413,45.5718117],[-122.7242348,45.5718189],[-122.7242304,45.5718304],[-122.7242334,45.5718434],[-122.7242405,45.5718519],[-122.7242307,45.5718604],[-122.7243344,45.571929],[-122.7244081,45.5719777],[-122.7245484,45.5718788],[-122.7245653,45.571884],[-122.7245816,45.5718849],[-122.7245954,45.5718832],[-122.7246087,45.5718771],[-122.7246174,45.5718688],[-122.7246237,45.5718584],[-122.7246238,45.5718478],[-122.7246217,45.5718389],[-122.7246133,45.5718294]]},
+]
+footprints.use(FOOTPRINTS, name='West Hall')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

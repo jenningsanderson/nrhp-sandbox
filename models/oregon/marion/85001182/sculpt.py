@@ -9,7 +9,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'16d7590b-e83d-4524-ac05-46a9e88adfc1','version':2,
+  'outline':[[-122.780498,45.0045603],[-122.7803908,45.0044215],[-122.7802855,45.0044622],[-122.7803926,45.004601],[-122.780498,45.0045603]]},
+]
+footprints.use(FOOTPRINTS, name='Calvary Lutheran Church & Parsonage')
 def finish(b,eave,total,evidence,gaps,mismatch=None,held=False):
  rec=record(REF); gers=rec["gers"]
  out=ROOT/"models/oregon/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)

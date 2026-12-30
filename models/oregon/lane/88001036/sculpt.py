@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st English Cottage stucco/clinker brick, south front, steep jerkin-head cross gables, half-timber, casement banks, hip dormer, entrance porch; photo south.
 # Footprint-rooted on Overture GERS 9de2e7df-6970-4521-acc1-0c7bb3c96ede (queue area 118 m2, height 7.372561454772949, floors None, score 78.5).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9de2e7df-6970-4521-acc1-0c7bb3c96ede','version':2,
+  'outline':[[-123.0626256,44.046549],[-123.0627071,44.0465825],[-123.0627464,44.0465333],[-123.0627331,44.0465278],[-123.0627766,44.0464734],[-123.0626604,44.0464255],[-123.0626232,44.0464723],[-123.0626711,44.046492],[-123.0626256,44.046549]]},
+]
+footprints.use(FOOTPRINTS, name='Hall, Howard A., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

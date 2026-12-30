@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # back shed porch, tall side windows. Footprint 137096e0 14.4x7.8 rotated.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'137096e0-c8a8-4493-913c-e715e3b14842','version':2,
+  'outline':[[-110.542153,45.670723],[-110.541989,45.670784],[-110.542037,45.670846],[-110.542201,45.670785],[-110.542153,45.670723]]},
+]
+footprints.use(FOOTPRINTS, name='Krohne Island House')
 from _big_horn_helpers import band,panels,win,screen_porch
 from _oregon_tranche1_helpers import hip_prism,gable_prism
 REF='79001415'; GERS='137096e0-c8a8-4493-913c-e715e3b14842'

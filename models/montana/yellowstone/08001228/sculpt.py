@@ -29,6 +29,12 @@ import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, ROOT, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'12e8e46d-3d80-471b-8925-932de5eb6e28','version':2,
+  'outline':[[-108.5037343,45.7816942],[-108.5047045,45.7812267],[-108.5045321,45.7810526],[-108.5035619,45.7815202],[-108.5037343,45.7816942]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "08001228", "12e8e46d-3d80-471b-8925-932de5eb6e28"
 EAVE, TOTAL = 14.2, 16.8  # total incl elevator penthouse
 NOTE = ("Manual TEXT-ONLY model (Photos PDF NPS not-digitized placeholder) "

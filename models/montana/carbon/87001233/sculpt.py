@@ -27,6 +27,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'417e47f0-b142-48be-a3fb-ea43bbb9c791','version':4,
+  'outline':[[-108.9087063,45.2930913],[-108.9086017,45.2930924],[-108.9086056,45.2932753],[-108.9087128,45.2932742],[-108.9087122,45.2932433],[-108.9087524,45.2932429],[-108.9087516,45.2932033],[-108.9087301,45.2932035],[-108.908729,45.2931507],[-108.9087075,45.2931509],[-108.9087063,45.2930913]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "87001233", "417e47f0-b142-48be-a3fb-ea43bbb9c791"
 EAVE, RIDGE = 3.25, 7.9   # stone top / gambrel ridge (photo ratio)
 MX0, MX1, MY0, MY1 = -3.7, 4.8, -3.9, 9.8   # main block

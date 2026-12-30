@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'eae934e0-eb2b-4198-a738-677b7cc30217','version':1,
+  'outline':[[-122.4719758,47.4436709],[-122.4719761,47.4436206],[-122.4721025,47.4436209],[-122.472104,47.4433408],[-122.471799,47.4433401],[-122.4717973,47.4436705],[-122.4719758,47.4436709]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '94001165', 'eae934e0-eb2b-4198-a738-677b7cc30217', 'Mukai Cold Process Fruit Barrelling Plant'

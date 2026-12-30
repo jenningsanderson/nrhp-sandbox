@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d0e0c808-65d5-462b-8b8d-49c48f91379f','version':2,
+  'outline':[[-120.4565095,47.5202847],[-120.4565574,47.520301],[-120.4565109,47.5203657],[-120.4565082,47.5203757],[-120.4565085,47.5203818],[-120.4565109,47.520389],[-120.4565182,47.5203999],[-120.4565296,47.5204096],[-120.4565373,47.5204133],[-120.4565511,47.5204155],[-120.4567771,47.5204282],[-120.45682,47.5203788],[-120.4567737,47.5203627],[-120.4568262,47.5202926],[-120.4566941,47.5202474],[-120.4567663,47.5200619],[-120.4566321,47.520038],[-120.4565647,47.520211],[-120.4565095,47.5202847]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '73002277'; GERS = 'd0e0c808-65d5-462b-8b8d-49c48f91379f'; NAME = 'Burbank Homestead Waterwheel'
 ANCHOR = (-120.4566164, 47.5203198)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 75.16  # local u axis, degrees from east

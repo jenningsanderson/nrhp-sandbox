@@ -22,6 +22,12 @@ import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f875e5c3-948b-44b1-b458-60fba503b134','version':4,
+  'outline':[[-114.2995325,45.6188584],[-114.2995841,45.6189277],[-114.2996727,45.6188954],[-114.299621,45.6188261],[-114.2995325,45.6188584]]},
+]
+footprints.use(FOOTPRINTS, name='Alta Ranger Station')
 ROOT = _REPO
 REF = "74001099"; rec = record(REF)
 b = B(REF, wall=(0.50,0.40,0.30), roof=(0.55,0.52,0.47), trim=(0.60,0.52,0.42), accent=(0.25,0.2,0.15))

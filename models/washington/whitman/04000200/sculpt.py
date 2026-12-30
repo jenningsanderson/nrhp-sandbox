@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'db357e6f-9218-47d0-a2e0-b172da66fd8e','version':1,
+  'outline':[[-117.1820049,46.7303561],[-117.1820479,46.7303095],[-117.1816497,46.7301377],[-117.1816124,46.7301838],[-117.1819286,46.7303234],[-117.1820049,46.7303561]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='04000200'; NAME='Cordova Theater'; GERS='db357e6f-9218-47d0-a2e0-b172da66fd8e'
 ANCHOR=(-117.1818487,46.7302621)  # footprint vertex-mean, never NRHP locator

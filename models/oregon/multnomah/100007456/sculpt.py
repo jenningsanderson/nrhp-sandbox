@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys,math; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'342eefd0-a196-4d84-be88-8a7e8c8be291','version':1,
+  'outline':[[-122.6780446,45.5253981],[-122.6780405,45.5252587],[-122.6776859,45.5252638],[-122.67769,45.5254032],[-122.6780446,45.5253981]]},
+]
+footprints.use(FOOTPRINTS, name='Golden West Hotel')
 from _oregon_helpers import finish,panels,band,T
 REF="100007456"; AZ=45
 # NPS Text/Photos URLs return placeholder PNG; nomination read from City of Portland

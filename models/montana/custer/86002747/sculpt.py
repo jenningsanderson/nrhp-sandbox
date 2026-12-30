@@ -20,6 +20,12 @@ import io, json, math, struct, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'24106a59-efa8-4091-8935-49df67520916','version':4,
+  'outline':[[-105.8468887,46.4100505],[-105.8469272,46.4100391],[-105.8468428,46.4099031],[-105.8467,46.4099453],[-105.8468058,46.4101157],[-105.84691,46.4100849],[-105.8468887,46.4100505]]},
+]
+footprints.use(FOOTPRINTS)
 from PIL import Image, ImageDraw
 ROOT = _REPO
 
@@ -39,14 +45,7 @@ def plain_texture(kind):
     return tex
 
 def footprint(gers):
-    cache = json.loads((ROOT/".cache-nrhp-match/overture-montana.json").read_text())
-    b = [x for x in cache["buildings"] if x["id"] == gers][0]
-    raw = bytes.fromhex(b["geometry_wkb_hex"]); off = 1
-    typ = struct.unpack_from("<I", raw, off)[0]; off += 4
-    assert typ == 3, typ
-    nr = struct.unpack_from("<I", raw, off)[0]; off += 4
-    n = struct.unpack_from("<I", raw, off)[0]; off += 4
-    ll = [struct.unpack_from("<dd", raw, off+16*i) for i in range(n)]
+    b = footprints.get(gers); ll = [tuple(p) for p in b["outline"]]
     # shoelace centroid in lon/lat
     ox, oy = ll[0]
     A = cx = cy = 0.0

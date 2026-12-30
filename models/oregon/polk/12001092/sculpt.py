@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'78872f56-f5b2-4dce-9e07-384f3f9ac0df','version':4,
+  'outline':[[-123.610853,45.0599761],[-123.6106277,45.0599785],[-123.6106295,45.060061],[-123.6108547,45.0600586],[-123.610853,45.0599761]]},
+]
+footprints.use(FOOTPRINTS, name='Grand Ronde Rail Depot')
 from _oregon_helpers import finish,T
 REF="12001092"; AZ=18  # iter3 indep: S+E viewpoint as photo 5, was E-gable-dominant
 # Text: Craftsman depot 52x20ft, 2-story primary E-W + 1.5-story W attachment,

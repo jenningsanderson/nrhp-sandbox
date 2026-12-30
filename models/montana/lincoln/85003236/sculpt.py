@@ -26,6 +26,12 @@ import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a1fef2a0-1e05-4b2c-8176-256531cfb43f','version':2,
+  'outline':[[-115.050728,48.879672],[-115.050811,48.879924],[-115.051004,48.879897],[-115.050984,48.879836],[-115.051086,48.879822],[-115.051044,48.879692],[-115.050929,48.879708],[-115.050909,48.879647],[-115.050728,48.879672]]},
+]
+footprints.use(FOOTPRINTS, name='Eureka Community Hall')
 REF="85003236"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.34,0.24,0.16), roof=(0.30,0.25,0.20), trim=(0.45,0.33,0.22), accent=(0.25,0.18,0.12))
 EAVE,RIDGE=4.3,8.3  # independent review: render2 roof read as flat pyramid; photo clipped-gable ridge is high/long (heightM 7.12 rejected as ridge)

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Colonial Revival near-square 41x43ft weatherboard, gambrel roof bellcast eaves modillion cornice, north symmetrical entry facade broken pediment over portico, Tuscan columns square architrave porch+balustrade, corner pilasters, dormers; photos north front, south/west, west gambrel
 # Footprint-rooted on Overture GERS 53990bc7-69c8-4590-968b-274d13d37d6b (queue area 211 m2, height 9.0, floors 3, score 77.4); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'53990bc7-69c8-4590-968b-274d13d37d6b','version':1,
+  'outline':[[-122.7042973,45.5295484],[-122.7042976,45.5295562],[-122.7043365,45.5295545],[-122.7043349,45.5295477],[-122.7044058,45.5295443],[-122.7043946,45.5294006],[-122.7043251,45.5294039],[-122.7043271,45.5294186],[-122.7042506,45.529421],[-122.7042514,45.5294426],[-122.7042125,45.5294443],[-122.7042208,45.5295518],[-122.7042973,45.5295484]]},
+]
+footprints.use(FOOTPRINTS, name='Johnson, C. D., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

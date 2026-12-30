@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6962615c-a23a-4e9a-bd52-d3f7519155a0','version':2,
+  'outline':[[-121.8651466,44.4220625],[-121.8651832,44.4221365],[-121.8652842,44.4221111],[-121.8653104,44.4221642],[-121.8652118,44.4221891],[-121.8652388,44.4222437],[-121.8653881,44.4222061],[-121.8653598,44.4221487],[-121.8653442,44.4221526],[-121.8653268,44.4221174],[-121.8654495,44.4220865],[-121.8653977,44.4219817],[-121.865268,44.4220144],[-121.8652574,44.421993],[-121.8651781,44.422013],[-121.8651964,44.42205],[-121.8651466,44.4220625]]},
+]
+footprints.use(FOOTPRINTS, name='Santiam Pass Ski Lodge')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='100003033'; AZ=161

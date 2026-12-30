@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 356m2 bbox31x26m vs main+rear wing ~106m2; merges farm-complex buildings, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6fd00b1a-9ffa-436f-9ff9-ed6cd6bf4780','version':4,
+  'outline':[[-123.3551186,43.0619237],[-123.3552787,43.0619747],[-123.3553773,43.0618093],[-123.3551653,43.0617419],[-123.3551365,43.0617903],[-123.3551771,43.0618032],[-123.3551751,43.0618065],[-123.3552563,43.0618323],[-123.3552249,43.061885],[-123.3551256,43.0618535],[-123.3551099,43.0618798],[-123.3550468,43.0618597],[-123.3550016,43.0619355],[-123.3550941,43.0619649],[-123.3551186,43.0619237]]},
+]
+footprints.use(FOOTPRINTS, name='Smith, Bernard Pitzer, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

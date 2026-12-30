@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 32aa6f02-4add-4670-8e30-88e2ac0d7b81 (queue area 179 m2, height 4.509734630584717, floors None, score 34.7). Front edge 1 (17.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'32aa6f02-4add-4670-8e30-88e2ac0d7b81','version':2,
+  'outline':[[-123.481534,45.080493],[-123.481656,45.080458],[-123.481573,45.080314],[-123.481451,45.080349],[-123.481534,45.080493]]},
+]
+footprints.use(FOOTPRINTS, name='Kershaw, Dr. Andrew, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

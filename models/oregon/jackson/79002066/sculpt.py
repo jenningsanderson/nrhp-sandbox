@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f0480356-c995-4fdb-bb33-6c5a4b64156a','version':3,
+  'outline':[[-122.7127054,42.1949603],[-122.7126929,42.1949733],[-122.712683,42.1949901],[-122.7126804,42.19501],[-122.7126831,42.1950305],[-122.7126968,42.1950522],[-122.7127127,42.195067],[-122.7128164,42.1951197],[-122.7128226,42.1951118],[-122.7128659,42.1951348],[-122.7128615,42.1951395],[-122.7129027,42.1951614],[-122.7129288,42.1951334],[-122.7129215,42.1951295],[-122.7129794,42.1950678],[-122.7129897,42.1950721],[-122.713015,42.1950413],[-122.7129745,42.1950199],[-122.7129692,42.1950245],[-122.7128315,42.194946],[-122.712806,42.1949366],[-122.7127765,42.1949346],[-122.7127475,42.1949401],[-122.7127221,42.1949499],[-122.7127054,42.1949603]]},
+]
+footprints.use(FOOTPRINTS, name='First Baptist Church')
 REF="79002066"; AZ=300  # indep: street facade w/ stained panels+door as photo (was apse/rear)
 # Evidence: First Baptist Ashland, spare Mission Style, stucco over wood,
 # 55x85ft rectangular, rounded apse/rotunda SE end (31x21ft upper, 7 windows;

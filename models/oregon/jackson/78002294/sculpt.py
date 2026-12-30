@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st L-plan south-facing dressed siding, shingled gable roof rear slope breaks lower, 31ft formal facade 9/6 sash pedimented architraves flanking central entry transom/sidelights, gable entry portico boxed cornice decorative post framework, ell 6/6 sash shed porches, flared-top chimney; photos south facade, west/south ell, north, east
 # Footprint-rooted on Overture GERS 44e24bc8-3fcc-40a0-aad4-6eeb19864562 (queue area 147 m2, height 4.942058086395264, floors None, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'44e24bc8-3fcc-40a0-aad4-6eeb19864562','version':3,
+  'outline':[[-123.092211,42.4331514],[-123.092271,42.433136],[-123.0922698,42.4331334],[-123.0922553,42.4331024],[-123.0922161,42.4330188],[-123.0921733,42.4330297],[-123.0921639,42.4330096],[-123.0921271,42.433019],[-123.0921368,42.43304],[-123.0920944,42.4330508],[-123.0921437,42.433157],[-123.0922062,42.433141],[-123.092211,42.4331514]]},
+]
+footprints.use(FOOTPRINTS, name='White John B., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

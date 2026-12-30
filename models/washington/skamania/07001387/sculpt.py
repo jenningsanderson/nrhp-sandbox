@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b203f667-2b6d-47e8-8124-480f35bcd3ee','version':3,
+  'outline':[[-121.53167,45.7448205],[-121.5316691,45.7447674],[-121.5316182,45.7447678],[-121.531619,45.7448209],[-121.53167,45.7448205]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '07001387'; GERS = 'b203f667-2b6d-47e8-8124-480f35bcd3ee'; NAME = 'Underwood, Edward and Isabelle, Farm--Five Oaks Farm'

@@ -18,6 +18,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0cfd7319-c384-4c92-8e6a-6c16eac927f9','version':2,
+  'outline':[[-122.3127811,47.6282763],[-122.3127806,47.6283073],[-122.3130225,47.6283092],[-122.3130231,47.6282732],[-122.313064,47.6282736],[-122.3130654,47.6281897],[-122.3128464,47.628188],[-122.3128461,47.6282048],[-122.3127874,47.6282044],[-122.312787,47.6282293],[-122.3127717,47.6282291],[-122.3127709,47.6282762],[-122.3127811,47.6282763]]},
+]
+footprints.use(FOOTPRINTS, name='Bloch, William and Minna, House')
 REF='100012443'; EAVE=6.9
 b=B(REF,wall=(0.42,0.20,0.18),roof=(0.24,0.25,0.27),trim=(0.20,0.28,0.22),accent=(0.55,0.62,0.55))
 b.colors['stucco']=(0.62,0.68,0.58); b.colors['glass']=(0.20,0.28,0.30)

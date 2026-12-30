@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'74b91205-5c87-4794-a183-c7545b8f63e9','version':2,
+  'outline':[[-120.7528022,45.0037359],[-120.7530627,45.0037342],[-120.7530614,45.0036357],[-120.7526562,45.0036383],[-120.7526599,45.0039205],[-120.7528046,45.0039196],[-120.7528022,45.0037359]]},
+]
+footprints.use(FOOTPRINTS, name='Shaniko Historic District')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='82003754'; AZ=179

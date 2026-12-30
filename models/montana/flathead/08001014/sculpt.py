@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # panel, eaves ~13ft. Match bf02f8f7 named Jammer Joe's (current restaurant in this building)
 # 254m from offset NRHP point; nearest Loop cabins/bunkhouse + 878c Employee Dining Room rejected.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bf02f8f7-f1c0-4c40-940c-4353dbe89c53','version':2,
+  'outline':[[-113.8765405,48.6178256],[-113.8764924,48.6174986],[-113.8762855,48.617512],[-113.8763336,48.6178389],[-113.8765405,48.6178256]]},
+]
+footprints.use(FOOTPRINTS, name='Lake McDonald Lodge Coffee Shop')
 from _big_horn_helpers import band,panels
 REF='08001014'; GERS='bf02f8f7-f1c0-4c40-940c-4353dbe89c53'
 b=B(REF,wall=(0.62,0.55,0.44),roof=(0.22,0.22,0.23),trim=(0.85,0.82,0.75),accent=(0.45,0.36,0.26))

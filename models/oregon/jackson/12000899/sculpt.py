@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2a25cb5d-40a7-48c1-ba53-c48fee2b2230','version':3,
+  'outline':[[-122.8829768,42.3171584],[-122.8835183,42.3171592],[-122.8835182,42.3173233],[-122.8837571,42.3173245],[-122.8837576,42.3172353],[-122.8838514,42.3172355],[-122.8838523,42.317053],[-122.8838156,42.3170524],[-122.8838165,42.3169756],[-122.8836677,42.3169763],[-122.8836646,42.3169762],[-122.8835397,42.3169752],[-122.8835411,42.3168766],[-122.8836666,42.3168772],[-122.8836671,42.3168392],[-122.8835931,42.3168391],[-122.8835933,42.3167002],[-122.8835176,42.3166997],[-122.883517,42.3166997],[-122.883203,42.3166996],[-122.8832009,42.316729],[-122.8829808,42.3167282],[-122.8829768,42.3171584]]},
+]
+footprints.use(FOOTPRINTS, name='Washington Elementary School')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: HELD footprint 126m2 fragment vs 7000sqft (650m2) six-storeroom building; polygon is only part of building, needs rematch/split
 # SUBSTITUTE/TEXT-ONLY labelled: NPS nomination not digitized (placeholder PNG returned); substitute City of Bend https://bendoregon.gov/departments/community-development/planning-division/historic-preservation/historic-preservation-stories/ and Cascade Business News 2022-03-16; text-only, no nomination photo reviewed
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9b599051-57a2-4098-86c1-5ba7d7502545','version':1,
+  'outline':[[-121.31312,44.0584168],[-121.3132834,44.0585078],[-121.3133421,44.0584528],[-121.3131795,44.0583631],[-121.31312,44.0584168]]},
+]
+footprints.use(FOOTPRINTS, name='Sphier, D.H., Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

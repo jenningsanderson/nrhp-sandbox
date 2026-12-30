@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'610d79fd-23cd-40b5-a925-7e9350ad5c22','version':1,
+  'outline':[[-123.5466195,47.9496151],[-123.5467662,47.9496416],[-123.5467874,47.9495889],[-123.546744,47.949581],[-123.5466408,47.9495623],[-123.5466195,47.9496151]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '07000731'; GERS = '610d79fd-23cd-40b5-a925-7e9350ad5c22'; NAME = 'Humes Ranch Cabin (Boundary Increase)'
 ANCHOR = (-123.5467116, 47.9495978)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -14.99  # local u axis, degrees from east

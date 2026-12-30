@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fde913b9-ad2d-4add-9f73-509bb456a5f5','version':1,
+  'outline':[[-122.5969476,45.4903972],[-122.5969471,45.4904634],[-122.5969777,45.4904635],[-122.5969771,45.490552],[-122.5970946,45.4905524],[-122.5970944,45.4905828],[-122.597235,45.4905833],[-122.5972356,45.4904979],[-122.5972287,45.4904978],[-122.5972294,45.4903982],[-122.5969476,45.4903972]]},
+]
+footprints.use(FOOTPRINTS, name='Arleta Branch Library')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF = "16000088"; AZ = 262  # indep: west portico front-oblique (was 235, portico flattened)

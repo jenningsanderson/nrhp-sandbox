@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'099d8cef-0da9-49bf-819f-1e67cd1207dc','version':1,
+  'outline':[[-123.8590717,46.9781873],[-123.8591055,46.9783141],[-123.8594602,46.9783196],[-123.8596405,46.978204],[-123.8596818,46.9772057],[-123.8594472,46.9770703],[-123.8579492,46.9770475],[-123.8579444,46.9771694],[-123.8593445,46.9771958],[-123.8594145,46.9772435],[-123.8593879,46.9781395],[-123.8593131,46.9781889],[-123.8590717,46.9781873]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='06000731'; NAME='Hoquiam Olympic Stadium'; GERS='099d8cef-0da9-49bf-819f-1e67cd1207dc'
 ANCHOR=(-123.8591467,46.9776905)  # footprint vertex-mean, never NRHP locator

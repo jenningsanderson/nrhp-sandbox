@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'74652256-ddd1-409f-8415-6e0f7115627e','version':3,
+  'outline':[[-121.3625605,47.7091704],[-121.3621063,47.7092233],[-121.3621715,47.7094763],[-121.362194,47.7094737],[-121.3622043,47.7095135],[-121.3622341,47.70951],[-121.3622674,47.7096395],[-121.362516,47.7096105],[-121.3624758,47.7094545],[-121.3625233,47.709449],[-121.3625071,47.7093861],[-121.3626129,47.7093737],[-121.3625605,47.7091704]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '97001078', '74652256-ddd1-409f-8415-6e0f7115627e', "Maloney's General Store"

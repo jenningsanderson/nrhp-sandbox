@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'3c6111c2-2520-414b-a81c-c532cb7d770d','version':2,
+  'outline':[[-121.7336724,46.7872366],[-121.7339988,46.7869275],[-121.7340555,46.7869556],[-121.7343751,46.7866529],[-121.734131,46.7865321],[-121.7339247,46.7867276],[-121.7336005,46.7865671],[-121.73357,46.786596],[-121.7335346,46.7866296],[-121.7334792,46.786682],[-121.7337876,46.7868347],[-121.7334693,46.7871361],[-121.7336724,46.7872366]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '87001336'; GERS = '3c6111c2-2520-414b-a81c-c532cb7d770d'; NAME = 'Paradise Inn'

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1c726033-26cb-44aa-9226-38b7222d39f3 (queue area 538 m2, height 7.8724751472473145, floors None, score 45.0). Front edge 0 (93deg, 31.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1c726033-26cb-44aa-9226-38b7222d39f3','version':2,
+  'outline':[[-121.586382,45.660613],[-121.586364,45.660896],[-121.586583,45.660903],[-121.586601,45.66062],[-121.586382,45.660613]]},
+]
+footprints.use(FOOTPRINTS, name='Oak Grove Schoolhouse')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

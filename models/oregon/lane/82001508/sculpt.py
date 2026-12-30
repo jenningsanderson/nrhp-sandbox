@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'68339864-76b3-4fef-aa02-3a753d946ce9','version':2,
+  'outline':[[-123.0895656,44.0496365],[-123.0895667,44.0493772],[-123.0889621,44.0493763],[-123.088961,44.049636],[-123.0889607,44.049806],[-123.0895653,44.0498065],[-123.0895656,44.0496365]]},
+]
+footprints.use(FOOTPRINTS, name='Eugene Hotel')
 REF="82001508"; AZ=140
 # Evidence read/viewed: 1924-25 Eugene Hotel, 7-story reinforced concrete,
 # U-shaped plan, light court facing north/Broadway, stucco Early Modern +

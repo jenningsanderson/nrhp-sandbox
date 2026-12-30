@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b64f2b91-93ee-48e6-bd93-f21dc45899b6','version':1,
+  'outline':[[-120.5279434,47.7570134],[-120.5280044,47.7570382],[-120.5280374,47.7570021],[-120.5279754,47.7569772],[-120.5279434,47.7570134]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '90001914'; GERS = 'b64f2b91-93ee-48e6-bd93-f21dc45899b6'; NAME = 'Sugarloaf Peak Lookout'
 ANCHOR = (-120.5279901, 47.7570077)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -30.65  # local u axis, degrees from east

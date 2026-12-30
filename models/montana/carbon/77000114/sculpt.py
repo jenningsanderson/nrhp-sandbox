@@ -25,6 +25,12 @@ import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bad26195-d872-4182-b69d-5f73a71fbfeb','version':4,
+  'outline':[[-108.2642111,45.0840413],[-108.2642866,45.0840505],[-108.2643052,45.0839752],[-108.2641894,45.083961],[-108.2641772,45.0840106],[-108.2642175,45.0840155],[-108.2642111,45.0840413]]},
+]
+footprints.use(FOOTPRINTS, name='Ewing-Snell Ranch')
 REF="77000114"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.42,0.32,0.22), roof=(0.30,0.27,0.24), trim=(0.90,0.88,0.82), accent=(0.35,0.22,0.15))
 EAVE,RIDGE=3.27,4.85  # independent review: photo hip pitch is low

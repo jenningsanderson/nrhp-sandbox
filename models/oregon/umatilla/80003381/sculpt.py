@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'68740935-092f-4cad-bbde-fd6bc23ddf58','version':2,
+  'outline':[[-118.786433,45.6700244],[-118.7864147,45.6699949],[-118.7864717,45.6699776],[-118.7864901,45.6700071],[-118.7868313,45.6699035],[-118.7867579,45.6697855],[-118.7860292,45.6700031],[-118.7861082,45.670123],[-118.786433,45.6700244]]},
+]
+footprints.use(FOOTPRINTS, name='Bowman Hotel')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="80003381"; AZ=20  # render1 showed north; flip to south principal facade

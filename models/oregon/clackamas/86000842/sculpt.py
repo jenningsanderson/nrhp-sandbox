@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'71ed7745-6838-4465-a108-1b6fa30658d1','version':1,
+  'outline':[[-121.9416479,45.3429598],[-121.9418791,45.3430205],[-121.9419425,45.3429011],[-121.941807,45.3428656],[-121.941821,45.3428393],[-121.9417252,45.3428142],[-121.9416479,45.3429598]]},
+]
+footprints.use(FOOTPRINTS, name='Zigzag Ranger Station')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="86000842"; AZ=35

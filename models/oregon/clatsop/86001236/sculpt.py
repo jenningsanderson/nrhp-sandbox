@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 0c8702e3-cd15-48c6-8a53-9831307c0271 (queue area 213 m2, height 5.899750709533691, floors None, score 34.7). Front edge 1 (E, 19.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0c8702e3-cd15-48c6-8a53-9831307c0271','version':2,
+  'outline':[[-123.826854,46.1828324],[-123.826715,46.1828354],[-123.826724,46.1830134],[-123.826864,46.1830104],[-123.826854,46.1828324]]},
+]
+footprints.use(FOOTPRINTS, name='Bartlett, Robert Rensselaer, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

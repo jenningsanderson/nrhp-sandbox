@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e6697b79-c7de-4d3a-9844-2d89a018e286','version':2,
+  'outline':[[-122.2760806,47.2755167],[-122.2760794,47.2756049],[-122.2762677,47.2756061],[-122.2762689,47.2755167],[-122.2760806,47.2755167]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '04000158', 'e6697b79-c7de-4d3a-9844-2d89a018e286', 'Jovita Land Company Model Home--Corbett House'

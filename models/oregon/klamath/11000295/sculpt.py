@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'eff4b350-d6d1-4c37-a9ae-bbd99a3e3372','version':2,
+  'outline':[[-121.77487,42.228523],[-121.774519,42.228639],[-121.774591,42.228759],[-121.77462,42.228757],[-121.774623,42.228783],[-121.77456,42.228824],[-121.774618,42.22892],[-121.774716,42.228888],[-121.774754,42.228951],[-121.774721,42.228961],[-121.774724,42.22898],[-121.77474,42.228979],[-121.774763,42.228972],[-121.774807,42.229042],[-121.774973,42.228988],[-121.775024,42.229074],[-121.775093,42.229069],[-121.77516,42.229047],[-121.775156,42.229017],[-121.775174,42.229011],[-121.775128,42.228934],[-121.775177,42.228918],[-121.775166,42.228828],[-121.775102,42.228721],[-121.775158,42.228702],[-121.775092,42.228594],[-121.775007,42.228599],[-121.774972,42.228541],[-121.774884,42.228547],[-121.77487,42.228523]]},
+]
+footprints.use(FOOTPRINTS, name='Klamath County Armory & Auditorium')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

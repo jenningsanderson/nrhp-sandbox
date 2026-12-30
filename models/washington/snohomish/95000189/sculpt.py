@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'804a6ffc-1473-4e23-9013-a10396ab163d','version':1,
+  'outline':[[-122.1862002,47.7803669],[-122.186199,47.7804063],[-122.1862224,47.7804066],[-122.1862221,47.7804149],[-122.1862498,47.7804153],[-122.1863314,47.7804186],[-122.1863701,47.7804191],[-122.1863735,47.780301],[-122.1863256,47.7803004],[-122.1863262,47.7802816],[-122.1862654,47.7802808],[-122.1862648,47.7802998],[-122.1862264,47.7802993],[-122.1862244,47.7803672],[-122.1862002,47.7803669]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='95000189'; NAME='Bates--Tanner Farm'; GERS='804a6ffc-1473-4e23-9013-a10396ab163d'
 ANCHOR=(-122.1862715,47.7803556)  # footprint vertex-mean, never NRHP locator

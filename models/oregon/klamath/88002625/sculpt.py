@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 6050f7a4-d947-46c2-9231-200d023c9643 (queue area 676 m2, height 11.810019493103027, floors None, score 40.0). Front edge 6 (179deg, 6.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6050f7a4-d947-46c2-9231-200d023c9643','version':2,
+  'outline':[[-122.1469809,42.9111083],[-122.1470045,42.9110969],[-122.1469942,42.9110854],[-122.1469956,42.9110847],[-122.1469538,42.9110384],[-122.1469392,42.9110222],[-122.146915,42.9110339],[-122.1468236,42.9109325],[-122.1467621,42.9109621],[-122.1467065,42.9109041],[-122.1466872,42.9108454],[-122.146631,42.9108516],[-122.1466577,42.9109175],[-122.1467142,42.9109821],[-122.1466879,42.9109982],[-122.1467274,42.911042],[-122.1465494,42.9111282],[-122.1466573,42.9112477],[-122.1468503,42.9111543],[-122.1468611,42.9111664],[-122.1469809,42.9111083]]},
+]
+footprints.use(FOOTPRINTS, name='Comfort Station No. 72')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

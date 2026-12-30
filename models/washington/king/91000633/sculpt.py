@@ -21,6 +21,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys; from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'aec822d6-2b05-4ccc-8702-c4f3159be039','version':1,
+  'outline':[[-122.3362596,47.6095222],[-122.3366462,47.6093611],[-122.3363989,47.6090921],[-122.3360131,47.6092535],[-122.3362596,47.6095222]]},
+]
+footprints.use(FOOTPRINTS)
 REF="91000633"; GERS="aec822d6-2b05-4ccc-8702-c4f3159be039"
 f=Frame(GERS,58)
 # L massing: south wing + east wing, NW court empty

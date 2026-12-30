@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 148bed6d-e577-4e8a-b96a-d4730efa9948 (queue area 1108 m2, height 4.978896141052246, floors None, score 34.9). Front edge 1 (62deg, 33.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'148bed6d-e577-4e8a-b96a-d4730efa9948','version':2,
+  'outline':[[-123.3301358,42.4391835],[-123.3300533,42.4393446],[-123.3304289,42.4394494],[-123.3303907,42.4395239],[-123.3305699,42.4395738],[-123.3306902,42.439339],[-123.3304766,42.4392794],[-123.3304882,42.4392569],[-123.3303239,42.4392111],[-123.3303127,42.4392329],[-123.3301358,42.4391835]]},
+]
+footprints.use(FOOTPRINTS, name='Grant Pass City Hall and Fire Station')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

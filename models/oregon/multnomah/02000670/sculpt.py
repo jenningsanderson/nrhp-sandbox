@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c04e73a3-78a5-4633-94ed-3c22454143ee','version':1,
+  'outline':[[-122.6551102,45.458881],[-122.6551096,45.4589378],[-122.6551847,45.4589373],[-122.6551838,45.4589501],[-122.6554884,45.4589502],[-122.6554881,45.458868],[-122.655356,45.4588685],[-122.6553555,45.4588577],[-122.655279,45.4588572],[-122.6552795,45.458869],[-122.6551807,45.4588689],[-122.6551811,45.4588806],[-122.6551102,45.458881]]},
+]
+footprints.use(FOOTPRINTS, name='Portland Railway, Light and Power Sellwood Division Carbarn Office and Clubhouse')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import *

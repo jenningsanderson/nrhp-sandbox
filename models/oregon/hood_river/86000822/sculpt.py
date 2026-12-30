@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS ef62ae30-22f4-4fa0-8a04-cbd17810f752 (queue area 1136 m2, height 4.175237655639648, floors None, score 46.7). Front edge 0 (216deg, 24.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ef62ae30-22f4-4fa0-8a04-cbd17810f752','version':4,
+  'outline':[[-121.590848,45.5191782],[-121.5905398,45.5191781],[-121.5905398,45.5192006],[-121.5902854,45.5192006],[-121.5902854,45.519296],[-121.5903268,45.519296],[-121.5903268,45.5194348],[-121.5905531,45.5194348],[-121.5905531,45.5194844],[-121.5907383,45.5194844],[-121.5907384,45.5193326],[-121.5908479,45.5193326],[-121.590848,45.5191782]]},
+]
+footprints.use(FOOTPRINTS, name='Parkdale Ranger Station')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9479e4b3-fe07-42c6-ae42-8ad58fca426d','version':1,
+  'outline':[[-121.5305194,46.8136978],[-121.5305344,46.8136476],[-121.5304553,46.8136365],[-121.5304402,46.8136866],[-121.5305194,46.8136978]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '91000194'; GERS = '9479e4b3-fe07-42c6-ae42-8ad58fca426d'; NAME = 'Shriner Peak Fire Lookout'

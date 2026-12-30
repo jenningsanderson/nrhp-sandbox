@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st frame Craftsman clubhouse 74.5x61.5ft incl 29.8x14ft east porch, wood-shingle walls, hipped shingle roof N-S ridge + 3 intersecting front gables, east gable dormer 3 windows, grouped casements, 4 Doric porch columns; photos east front + north side
 # Footprint-rooted on Overture GERS b537fb82-edd6-4492-a5b8-3d3d3f5cd18a (queue area 462 m2, height 5.108864784240723, floors 2, score 78.0); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b537fb82-edd6-4492-a5b8-3d3d3f5cd18a','version':3,
+  'outline':[[-122.7165869,42.19599],[-122.7168759,42.1960355],[-122.7168969,42.1959579],[-122.7168522,42.1959517],[-122.7168871,42.1958483],[-122.7166246,42.1958028],[-122.7166078,42.1958628],[-122.7166357,42.1958679],[-122.7166162,42.1959362],[-122.7166008,42.1959342],[-122.7165869,42.19599]]},
+]
+footprints.use(FOOTPRINTS, name="Women's Civic Improvement Clubhouse")
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

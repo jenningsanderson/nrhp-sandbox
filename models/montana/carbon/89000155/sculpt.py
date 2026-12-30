@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # nearest f1e78fff cabin-scale rejected as outbuilding.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _carbon_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fb772406-3f83-4c9f-b860-cfb83b9840f8','version':4,
+  'outline':[[-108.2403056,45.138001],[-108.2403156,45.1380222],[-108.2404049,45.1380012],[-108.2403727,45.1379331],[-108.2401772,45.137979],[-108.2401523,45.1379263],[-108.2400895,45.137941],[-108.2401366,45.1380407],[-108.2403056,45.138001]]},
+]
+footprints.use(FOOTPRINTS, name='Lockhart, Caroline, Ranch')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, panels, win
 REF='89000155'; GERS='fb772406-3f83-4c9f-b860-cfb83b9840f8'

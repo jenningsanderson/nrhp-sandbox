@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d50601bd-6f0b-45a9-a6b8-c92915499ac7','version':3,
+  'outline':[[-122.3267738,47.6815916],[-122.3268782,47.6815147],[-122.3267571,47.6814408],[-122.3266238,47.6813592],[-122.3264931,47.6814567],[-122.3264992,47.6814606],[-122.3264524,47.6814953],[-122.3265024,47.6815259],[-122.3264732,47.6815478],[-122.3266213,47.6816384],[-122.3266525,47.6816146],[-122.3267025,47.6816451],[-122.3267738,47.6815916]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '82004253', 'd50601bd-6f0b-45a9-a6b8-c92915499ac7', 'Seattle Public Library'

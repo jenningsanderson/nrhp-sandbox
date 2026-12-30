@@ -24,6 +24,12 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0c980dfa-5db6-4420-9259-3ba96cf5b9f4','version':1,
+  'outline':[[-114.097387,46.929537],[-114.097534,46.929424],[-114.097455,46.929376],[-114.097308,46.929489],[-114.097387,46.929537]]},
+]
+footprints.use(FOOTPRINTS, name='DeSmet Schoolhouse')
 from _batch2_finish import finish, panels
 
 def openings(b, edge_idx, count, h0, h1, w=0.9, arch=False, door_at=None):

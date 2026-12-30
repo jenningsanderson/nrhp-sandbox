@@ -159,6 +159,12 @@ HERE=Path(__file__).resolve().parent
 REPO=next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import FaceSculptor, face_transform, face_e, face_w, face_n, face_s, ModelSpec, cli_main
+import footprints
+FOOTPRINTS=[
+ {'gersId':'38493b23-4cbe-466b-b57f-6ff81ed6bbc6','version':2,
+  'outline':[[-112.031638,46.586426],[-112.031491,46.586426],[-112.031491,46.586542],[-112.031676,46.586542],[-112.031676,46.586453],[-112.031638,46.586453],[-112.031638,46.586426]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, plain_texture
 import build_nrhp_models as bm
 

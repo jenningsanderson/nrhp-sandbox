@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Match b20d158f named Wurtz Cabin 56.8m (ML+OSM, square merged footprint incl porches);
 # db19f558 58m2 NE rejected (garage/outbuilding scale, unnamed).
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t1_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b20d158f-c8fc-41eb-b346-81ab8009bea2','version':2,
+  'outline':[[-114.3885888,48.8990001],[-114.3886716,48.8989176],[-114.3885143,48.8988493],[-114.3884294,48.8989339],[-114.3884588,48.8989466],[-114.3884457,48.8989598],[-114.3885526,48.8990062],[-114.3885679,48.898991],[-114.3885888,48.8990001]]},
+]
+footprints.use(FOOTPRINTS, name='Wurtz Homestead')
 from _big_horn_helpers import band,panels
 REF='96000661'; GERS='b20d158f-c8fc-41eb-b346-81ab8009bea2'
 b=B(REF,wall=(0.40,0.31,0.21),roof=(0.45,0.42,0.38),trim=(0.70,0.62,0.50),accent=(0.52,0.44,0.33))

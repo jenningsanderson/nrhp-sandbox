@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS cf5fc36d-e893-49f9-b84d-fdc839f7ce82 (queue area 339 m2, height None, floors None, score 73.6).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cf5fc36d-e893-49f9-b84d-fdc839f7ce82','version':1,
+  'outline':[[-121.7096537,45.3446621],[-121.7096489,45.3445842],[-121.7095923,45.3445859],[-121.7095875,45.3445093],[-121.7094544,45.3445134],[-121.7094589,45.3445857],[-121.709317,45.3445901],[-121.7093221,45.3446714],[-121.7094568,45.3446672],[-121.7094583,45.3446917],[-121.7095584,45.3446886],[-121.7095569,45.344665],[-121.7096537,45.3446621]]},
+]
+footprints.use(FOOTPRINTS, name='Silcox Hut')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='85000144'; AZ=180; EAVE=3.6; TOTAL=7.8; FRONT=5

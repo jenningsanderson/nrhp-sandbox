@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'439ce086-bc52-41c9-b57c-90f083f1febc','version':1,
+  'outline':[[-122.9328054,46.1406881],[-122.9328837,46.1404828],[-122.9325779,46.1404268],[-122.9325586,46.1404773],[-122.9324703,46.1404296],[-122.932474,46.1404198],[-122.9324156,46.1404091],[-122.932396,46.1404604],[-122.9324139,46.1404637],[-122.932309,46.1405571],[-122.9322835,46.1405434],[-122.9322452,46.1405775],[-122.932225,46.1405832],[-122.9322954,46.1406657],[-122.9323264,46.1406529],[-122.932416,46.1407579],[-122.9323849,46.1407706],[-122.9324659,46.1408654],[-122.9327334,46.1407557],[-122.9328054,46.1406881]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='85003014'; NAME='Columbia Theater'; GERS='439ce086-bc52-41c9-b57c-90f083f1febc'
 ANCHOR=(-122.9324568,46.1405783)  # footprint vertex-mean, never NRHP locator

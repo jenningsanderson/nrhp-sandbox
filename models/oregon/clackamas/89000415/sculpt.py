@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS ce53131d-5e47-4bdc-b3ad-661903f9edc2 (queue area 331 m2, height 5.8, floors None, score 34.6). Front edge 0 (19.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ce53131d-5e47-4bdc-b3ad-661903f9edc2','version':1,
+  'outline':[[-122.6114838,45.3310628],[-122.6113073,45.3311813],[-122.6114593,45.3312946],[-122.6116358,45.3311761],[-122.6114838,45.3310628]]},
+]
+footprints.use(FOOTPRINTS, name='White--Kellogg House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

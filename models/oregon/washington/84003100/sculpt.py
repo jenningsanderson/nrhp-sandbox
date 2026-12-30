@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 90746435-abcf-4de4-9d4a-5069de3c735f (queue area 215 m2, height 4.032808780670166, floors 2, score 73.8).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'90746435-abcf-4de4-9d4a-5069de3c735f','version':2,
+  'outline':[[-123.0743205,45.5481814],[-123.074321,45.5482233],[-123.0744278,45.5482226],[-123.0744273,45.5481747],[-123.0745297,45.5481741],[-123.0745294,45.5481566],[-123.0746026,45.5481562],[-123.074602,45.5481051],[-123.074416,45.5481062],[-123.074416,45.5481],[-123.0743169,45.5481005],[-123.0743174,45.5481407],[-123.0742997,45.5481408],[-123.0743002,45.5481815],[-123.0743205,45.5481814]]},
+]
+footprints.use(FOOTPRINTS, name='Beeks, Silas Jacob N., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='84003100'; AZ=90; EAVE=4.6; TOTAL=8.4; FRONT=0

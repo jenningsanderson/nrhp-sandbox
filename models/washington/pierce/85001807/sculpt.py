@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e24d4946-d619-491b-bdcd-65f73ec78417','version':2,
+  'outline':[[-122.4465928,47.2581931],[-122.4467913,47.2581723],[-122.4467725,47.2580955],[-122.4465741,47.2581162],[-122.4465928,47.2581931]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '85001807'; GERS = 'e24d4946-d619-491b-bdcd-65f73ec78417'; NAME = 'Yuncker, John F., House'

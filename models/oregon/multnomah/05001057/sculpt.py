@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 48fee16b-6db7-4466-a5be-5edf2d9693d5 (queue area 247 m2, height 6.1, floors 2, score 74.2).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'48fee16b-6db7-4466-a5be-5edf2d9693d5','version':1,
+  'outline':[[-122.7029571,45.5288367],[-122.7029576,45.5288479],[-122.7030351,45.5288464],[-122.7030153,45.5288067],[-122.7030234,45.5287793],[-122.7029845,45.5287768],[-122.7029896,45.5286724],[-122.7028959,45.5286694],[-122.7028967,45.5286902],[-122.7028284,45.5286948],[-122.702814,45.5287351],[-122.7028247,45.5287766],[-122.7028284,45.5288119],[-122.7028352,45.5288117],[-122.702834,45.5288406],[-122.7029571,45.5288367]]},
+]
+footprints.use(FOOTPRINTS, name='Cardwell-Holman House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='05001057'; AZ=90; EAVE=7.0; TOTAL=10.8; FRONT=10

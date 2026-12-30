@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7548e06f-e15f-47cb-9757-c21ab7ffe023','version':2,
+  'outline':[[-122.4402004,47.2544036],[-122.4398651,47.2545211],[-122.4399293,47.2547957],[-122.4398995,47.2547989],[-122.4399991,47.2552419],[-122.4404967,47.2551877],[-122.4404288,47.2548746],[-122.4403254,47.2548834],[-122.4402853,47.2547048],[-122.4403265,47.2547004],[-122.4402947,47.2545693],[-122.4402742,47.254477],[-122.4402533,47.2544792],[-122.4402089,47.2544009],[-122.4402004,47.2544036]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '76001902'; GERS = '7548e06f-e15f-47cb-9757-c21ab7ffe023'; NAME = 'Pantages Theatre'

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f6e93704-2a0b-4331-8241-5301edce235f','version':1,
+  'outline':[[-123.3284128,42.4389459],[-123.328264,42.4391946],[-123.3283516,42.4392232],[-123.3285004,42.4389744],[-123.3284128,42.4389459]]},
+]
+footprints.use(FOOTPRINTS, name='Kienlen-Harbeck Building')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

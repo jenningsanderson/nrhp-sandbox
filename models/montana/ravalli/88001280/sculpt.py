@@ -21,6 +21,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6243868e-96c1-418d-80c5-069c794b058d','version':2,
+  'outline':[[-114.1587843,46.2547968],[-114.1589037,46.2547894],[-114.1588874,46.254664],[-114.1587681,46.2546715],[-114.1587843,46.2547968]]},
+]
+footprints.use(FOOTPRINTS, name='Allison--Reinkeh House')
 from _independent_review_helpers import *
 ROOT=_REPO
 REF="88001280"; EAVE=6.0; TOTAL=9.4; AZ=315

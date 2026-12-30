@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 65597458-d09e-40e8-b656-126bdbf619bf (queue area 502 m2, height None, floors None, score 45.0). Front edge 1 (N, 15.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'65597458-d09e-40e8-b656-126bdbf619bf','version':1,
+  'outline':[[-121.5140485,45.7085613],[-121.514045,45.7087936],[-121.5142416,45.708795],[-121.5142466,45.7085004],[-121.5140487,45.7084991],[-121.5140485,45.7085613]]},
+]
+footprints.use(FOOTPRINTS, name='IOOF--Paris Fair Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='90001598'; AZ=180; EAVE=11.2; TOTAL=12.4; FRONT=1

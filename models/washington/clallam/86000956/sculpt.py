@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2aafb56f-62ba-416c-a7fa-b84b6563ea05','version':2,
+  'outline':[[-123.432095,48.1185471],[-123.4317363,48.1184021],[-123.4315353,48.1186238],[-123.4318953,48.118767],[-123.432095,48.1185471]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '86000956'; GERS = '2aafb56f-62ba-416c-a7fa-b84b6563ea05'; NAME = 'Naval Lodge Elks Building'
 ANCHOR = (-123.4318155, 48.118585)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -31.03  # local u axis, degrees from east

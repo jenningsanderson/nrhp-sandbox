@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1070f3dd-950e-4171-aed2-61a3d3310951','version':1,
+  'outline':[[-123.0401696,44.9414304],[-123.0405014,44.9415138],[-123.0405368,44.9414432],[-123.0405749,44.9413673],[-123.0406045,44.9413083],[-123.0404981,44.9412816],[-123.0402726,44.941225],[-123.0401696,44.9414304]]},
+]
+footprints.use(FOOTPRINTS, name='Bush and Brey Block and Annex')
 from _t10_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import arch_front,gablet

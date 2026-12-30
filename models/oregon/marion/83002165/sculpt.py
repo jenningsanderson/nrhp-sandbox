@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st High Victorian Italianate brick/stucco double unit main 44x80ft +60ft 1st rear warehouse addition, east Commercial St facade cast-iron/galvanized columns bracketed cornice pent roof, upper stucco 2 sections 3 bays rusticated pilasters tall 1/1 sash string courses, plate-glass shopfronts recessed entry; photos east front, historic block, aerial, west warehouse
 # Footprint-rooted on Overture GERS d4e809bb-85c1-40f2-91f8-59ce07273ca8 (queue area 539 m2, height None, floors None, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d4e809bb-85c1-40f2-91f8-59ce07273ca8','version':1,
+  'outline':[[-123.0398866,44.9419948],[-123.0398295,44.9421088],[-123.0403092,44.9422291],[-123.0403672,44.942116],[-123.0398866,44.9419948]]},
+]
+footprints.use(FOOTPRINTS, name='South First National Bank Block')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

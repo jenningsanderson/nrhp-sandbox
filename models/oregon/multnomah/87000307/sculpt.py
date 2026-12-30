@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9116f9cb-4a33-44e5-9982-e3d8697b7d88','version':2,
+  'outline':[[-122.695161,45.5208681],[-122.6952216,45.5208865],[-122.6952648,45.5208162],[-122.6952761,45.5208199],[-122.6953089,45.5207674],[-122.6952793,45.5207581],[-122.6952964,45.5207314],[-122.6951751,45.5206936],[-122.6951621,45.5207154],[-122.6951212,45.5207024],[-122.6951093,45.5207203],[-122.6950994,45.5207166],[-122.6950929,45.5207265],[-122.6950745,45.5207209],[-122.6950562,45.5207507],[-122.6950745,45.5207562],[-122.6950246,45.5208345],[-122.6951134,45.5208622],[-122.6951121,45.5208641],[-122.6951558,45.520878],[-122.695161,45.5208681]]},
+]
+footprints.use(FOOTPRINTS, name='Durham--Jacobs House')
 from _oregon_helpers import T, panels, band
 from _oregon_finish import finish
 

@@ -28,6 +28,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5cdd6936-6fb5-484a-be35-76ffee441fd8','version':2,
+  'outline':[[-111.0311429,45.6790766],[-111.0307676,45.6790755],[-111.0307674,45.6791065],[-111.0307444,45.6791064],[-111.0307438,45.6792082],[-111.0307669,45.6792083],[-111.0307668,45.6792306],[-111.0314427,45.6792327],[-111.0314429,45.6791948],[-111.0314662,45.6791948],[-111.0314667,45.6791163],[-111.0314405,45.6791162],[-111.0314407,45.679079],[-111.0313305,45.6790787],[-111.0313304,45.6790941],[-111.0313016,45.679094],[-111.0313016,45.6791076],[-111.0311428,45.6791071],[-111.0311429,45.6790766]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "87001843", "5cdd6936-6fb5-484a-be35-76ffee441fd8"
 PARAPET, TOP = 4.3, 5.3
 # plan polygon (x east, y north): oval bulge front (north), tapered rear

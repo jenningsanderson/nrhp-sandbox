@@ -10,6 +10,12 @@ import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'386bd08d-c8b0-4249-b4f9-3d3d0e56b6b5','version':2,
+  'outline':[[-113.293967,46.328798],[-113.293965,46.32861],[-113.293831,46.32861],[-113.293832,46.328658],[-113.293781,46.328658],[-113.293782,46.328799],[-113.293967,46.328798]]},
+]
+footprints.use(FOOTPRINTS, name='Doe, M. E., House')
 
 
 def finish(b,eave,total,evidence,gaps,mismatch=None):

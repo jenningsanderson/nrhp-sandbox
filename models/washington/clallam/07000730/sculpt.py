@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'47135019-60ad-463e-a190-8c6e737ce568','version':1,
+  'outline':[[-123.7885738,48.0579454],[-123.7886579,48.0578635],[-123.7885411,48.0578099],[-123.788457,48.0578918],[-123.7885738,48.0579454]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '07000730'; GERS = '47135019-60ad-463e-a190-8c6e737ce568'; NAME = 'Storm King Ranger Station'
 ANCHOR = (-123.7885574, 48.0578777)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 55.37  # local u axis, degrees from east

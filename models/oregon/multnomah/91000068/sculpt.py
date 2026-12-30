@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Colonial wood shingle eaveless gable, west front projecting garage+maid wings, horizontal multi-pane windows, wide brick chimneys, belt course; photo west/rear.
 # Footprint-rooted on Overture GERS d8966e4c-0b61-4875-9a05-0626923061e0 (queue area 246 m2, height 5.8, floors 2, score 78.0).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d8966e4c-0b61-4875-9a05-0626923061e0','version':1,
+  'outline':[[-122.708785,45.5294402],[-122.708793,45.5294495],[-122.7088894,45.5294113],[-122.7088571,45.5293701],[-122.7088098,45.5293872],[-122.7087997,45.5293752],[-122.7088412,45.5293582],[-122.7088352,45.5293516],[-122.7089127,45.5293204],[-122.7088683,45.5292646],[-122.7087889,45.5292945],[-122.7087827,45.5292838],[-122.7087448,45.5292953],[-122.7087285,45.5292714],[-122.7086513,45.5293106],[-122.7086914,45.5293544],[-122.7086632,45.5293697],[-122.7086954,45.5294069],[-122.7087199,45.529397],[-122.7087241,45.529405],[-122.7087623,45.5294488],[-122.708785,45.5294402]]},
+]
+footprints.use(FOOTPRINTS, name='Sprouse, John A., Jr., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

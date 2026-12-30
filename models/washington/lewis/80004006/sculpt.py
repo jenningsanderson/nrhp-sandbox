@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7b3ff8da-96fd-4ef9-a862-6fb4614f1e8c','version':2,
+  'outline':[[-122.9538779,46.716925],[-122.9541564,46.7163013],[-122.9537556,46.7162172],[-122.9537286,46.7162778],[-122.9538009,46.716293],[-122.9537106,46.7164951],[-122.953631,46.7166734],[-122.9535905,46.7167641],[-122.9534873,46.7167425],[-122.9534515,46.7168226],[-122.9535799,46.7168496],[-122.9535747,46.7168613],[-122.9538779,46.716925]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='80004006'; NAME='Olympic Club Saloon'; GERS='7b3ff8da-96fd-4ef9-a862-6fb4614f1e8c'
 ANCHOR=(-122.9536954,46.7166019)  # footprint vertex-mean, never NRHP locator

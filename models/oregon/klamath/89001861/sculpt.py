@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1487ee28-85d8-45d5-ab5c-1492d38a9771 (queue area 398 m2, height 6.797565460205078, floors None, score 37.3). Front edge 0 (E, 17.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1487ee28-85d8-45d5-ab5c-1492d38a9771','version':2,
+  'outline':[[-121.782049,42.222872],[-121.78192,42.222992],[-121.782142,42.223122],[-121.782271,42.223002],[-121.782049,42.222872]]},
+]
+footprints.use(FOOTPRINTS, name='Klamath Falls City Hall')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

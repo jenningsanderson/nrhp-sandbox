@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'677e2f85-3779-4c1d-a0c3-e2b406fb0b20','version':1,
+  'outline':[[-122.357792,42.3590719],[-122.3578696,42.3590688],[-122.3578642,42.3589938],[-122.3577866,42.3589969],[-122.357792,42.3590719]]},
+]
+footprints.use(FOOTPRINTS, name='Big Elk Guard Station')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='00000462'; AZ=180

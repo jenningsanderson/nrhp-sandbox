@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6013485a-7b7f-4c85-82cd-19af9d34cd24','version':2,
+  'outline':[[-122.4489785,47.2552068],[-122.4490096,47.2553508],[-122.4493922,47.2553125],[-122.449361,47.2551679],[-122.4493029,47.2551737],[-122.4492938,47.2551317],[-122.4492835,47.2551328],[-122.4492795,47.2551141],[-122.4492606,47.255116],[-122.449259,47.2551084],[-122.4490345,47.2551309],[-122.4490357,47.2551365],[-122.4490122,47.2551388],[-122.4490197,47.2551735],[-122.4490491,47.2551706],[-122.4490552,47.2551991],[-122.4489785,47.2552068]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '95000224'; GERS = '6013485a-7b7f-4c85-82cd-19af9d34cd24'; NAME = 'House at 708--710 South 8th Street'

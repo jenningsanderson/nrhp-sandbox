@@ -25,6 +25,12 @@ HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
 from sculpt_lib import UVSculptor, footprint_from_wkb, uv_transform, ModelSpec, write_model, run_uv_stages
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7d5dab0b-326a-4594-986f-fa0395f36867','version':2,
+  'outline':[[-112.0327937,46.5877549],[-112.0328175,46.5877625],[-112.0328714,46.5876885],[-112.0328044,46.5876638],[-112.0328085,46.5876543],[-112.0327846,46.5876386],[-112.0327795,46.5876302],[-112.0327587,46.5876243],[-112.0327429,46.587626],[-112.032717,46.587618],[-112.0327089,46.5876267],[-112.032653,46.5876054],[-112.0326138,46.5876487],[-112.0326296,46.5876561],[-112.0326169,46.5876714],[-112.032624,46.5876746],[-112.0326042,46.587699],[-112.0326494,46.5877148],[-112.0326469,46.5877203],[-112.0327084,46.5877427],[-112.0327185,46.5877336],[-112.0327892,46.5877612],[-112.0327937,46.5877549]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 import render_gltf_png

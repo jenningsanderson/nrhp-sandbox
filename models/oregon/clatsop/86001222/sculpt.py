@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ee5e33e8-65b7-46d4-a510-6c025559b732','version':2,
+  'outline':[[-123.8273432,46.1868536],[-123.8274533,46.1868506],[-123.8274489,46.1867742],[-123.8274929,46.186773],[-123.8274884,46.1866937],[-123.8274367,46.1866951],[-123.8274376,46.1867107],[-123.8273087,46.1867142],[-123.8273146,46.1868169],[-123.8273411,46.1868162],[-123.8273432,46.1868536]]},
+]
+footprints.use(FOOTPRINTS, name='Flavel, Captain George Conrad, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

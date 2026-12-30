@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6c41f1b7-35a3-46f5-a2d6-d0b85c079457','version':1,
+  'outline':[[-122.846769,42.287287],[-122.8467349,42.2872874],[-122.8467355,42.2873201],[-122.846864,42.2873189],[-122.8468643,42.28734],[-122.8469155,42.2873395],[-122.8469151,42.2873184],[-122.8469484,42.2873181],[-122.8469479,42.2872854],[-122.8468327,42.2872865],[-122.8468324,42.2872657],[-122.8468883,42.2872651],[-122.8468882,42.2872596],[-122.8469246,42.2872593],[-122.846924,42.2872264],[-122.8468841,42.2872268],[-122.8468842,42.2872317],[-122.8467566,42.2872329],[-122.8467572,42.2872678],[-122.8467686,42.2872677],[-122.846769,42.287287]]},
+]
+footprints.use(FOOTPRINTS, name='Eden Valley Orchard')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

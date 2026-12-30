@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Reinforced-concrete cereal mill whole block, southern 2/3 two stories, northern side rises 7 floors, flat roof full parapet, grouped 4/4+6/6 sash, recessed bays/pilasters floors3-7, tower 118ft, SE entry; photos east/west + south/east elevations showing stepped massing
 # Footprint-rooted on Overture GERS fcfcc145-47e6-4bc3-9327-f53d7f4c84df (queue area 3660 m2, height 6.9, floors None, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fcfcc145-47e6-4bc3-9327-f53d7f4c84df','version':1,
+  'outline':[[-122.6639052,45.5192962],[-122.6646818,45.519298],[-122.664683,45.5190415],[-122.6646844,45.5187549],[-122.6639078,45.5187531],[-122.6639052,45.5192962]]},
+]
+footprints.use(FOOTPRINTS, name='Olympic Cereal Mill')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

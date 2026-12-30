@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0201efa5-d48f-4488-9b5f-489ce544e9c5','version':4,
+  'outline':[[-112.195117,45.454548],[-112.195079,45.454484],[-112.194957,45.454519],[-112.194995,45.454584],[-112.195117,45.454548]]},
+]
+footprints.use(FOOTPRINTS, name="O'Brien, William, House")
 from _t4_helpers import F, finish
 # William O'Brien House, Sheridan. Text: Italianate brick, hip roof, 2st
 # square front section + 1st hip rear wing w/ enclosed porch, south 3-bay

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 3st English Arts&Crafts L-plan wood shingle, south main facade 3 intersecting gables, stone foundation/pillars, cantilevered gable casements; EMBEDDED nomination photos in Text PDF viewed (Photos PDF not digitized).
 # Footprint-rooted on Overture GERS 1f0ff02f-68a0-4917-a03e-ec5ca70c16d9 (queue area 167 m2, height 8.8, floors 3, score 78.5).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1f0ff02f-68a0-4917-a03e-ec5ca70c16d9','version':1,
+  'outline':[[-122.7344812,45.4988794],[-122.734475,45.4988982],[-122.7344917,45.4988998],[-122.7344758,45.4989539],[-122.734557,45.4989661],[-122.7345816,45.4988843],[-122.7345957,45.498887],[-122.7346079,45.4988437],[-122.7343712,45.4988081],[-122.7343552,45.4988603],[-122.7344812,45.4988794]]},
+]
+footprints.use(FOOTPRINTS, name='Jacobberger, Joseph, Country House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

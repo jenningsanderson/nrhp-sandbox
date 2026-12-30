@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5bf5daae-e1d5-40a2-89e6-508aff84b06b','version':2,
+  'outline':[[-120.3139359,47.4233447],[-120.3138955,47.4232335],[-120.3136718,47.4232707],[-120.3137122,47.423382],[-120.3137842,47.42337],[-120.3137898,47.4233854],[-120.3138732,47.4233715],[-120.3138676,47.4233561],[-120.3139359,47.4233447]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '82004199'; GERS = '5bf5daae-e1d5-40a2-89e6-508aff84b06b'; NAME = 'Wenatchee Carnegie Library'
 ANCHOR = (-120.3138163, 47.4233392)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 13.71  # local u axis, degrees from east

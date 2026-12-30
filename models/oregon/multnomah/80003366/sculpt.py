@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'23f83b65-71a6-4d9f-9c02-13f65bcbe5e7','version':1,
+  'outline':[[-122.6777279,45.5263902],[-122.677731,45.5265306],[-122.678082,45.5265268],[-122.678079,45.5263864],[-122.6777279,45.5263902]]},
+]
+footprints.use(FOOTPRINTS, name='Harlow Block')
 from _oregon_helpers import T, panels, band
 from _oregon_finish import finish
 

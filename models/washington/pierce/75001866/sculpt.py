@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cc4b39f0-cfc4-439f-a453-4b194aaea230','version':3,
+  'outline':[[-122.4731507,47.2558229],[-122.4731507,47.2560205],[-122.4733987,47.2560205],[-122.4733987,47.2558962],[-122.4734912,47.2558963],[-122.4734912,47.2558229],[-122.4731507,47.2558229]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '75001866'; GERS = 'cc4b39f0-cfc4-439f-a453-4b194aaea230'; NAME = 'Engine House No. 9'

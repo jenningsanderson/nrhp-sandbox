@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'52ffad0e-4edc-47a0-9106-ce15ae8063ed','version':1,
+  'outline':[[-122.4420186,47.2558633],[-122.4419511,47.2555706],[-122.4414069,47.2557572],[-122.4416002,47.2560037],[-122.4420186,47.2558633]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '78002769'; GERS = '52ffad0e-4edc-47a0-9106-ce15ae8063ed'; NAME = 'Rhodes Medical Arts Building'

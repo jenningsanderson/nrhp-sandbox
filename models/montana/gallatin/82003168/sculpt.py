@@ -17,7 +17,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Assumptive: no name/address on aa38e71b; NRHP point 77m SE.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'aa38e71b-6e3d-48a6-99b8-30d86a03e3bd','version':4,
+  'outline':[[-111.1668293,45.5466356],[-111.1669419,45.546638],[-111.1669464,45.5465367],[-111.1668338,45.5465343],[-111.1668293,45.5466356]]},
+]
+footprints.use(FOOTPRINTS, name='Little Bear School')
 from _big_horn_helpers import band, panels
 REF='82003168'; GERS='aa38e71b-6e3d-48a6-99b8-30d86a03e3bd'
 b=B(REF, wall=(0.40,0.30,0.20), roof=(0.36,0.32,0.29), trim=(0.32,0.24,0.16), accent=(0.48,0.37,0.26))

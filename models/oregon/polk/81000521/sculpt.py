@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2.5st Queen Anne farmhouse T-plan 29x58ft +1.5st rear wing, gold body white trim shiplap, cross-axial gables pedimented ends, polygonal north wing, Eastlake veranda east+north turned posts spindle cornice/jigsaw railing, 1/1 elongated sash, central brick stove chimney flared top, asbestos shingle roof; photos east front, north wing, veranda
 # Footprint-rooted on Overture GERS 6a039e47-1c6b-473a-a1e0-d61a45e56251 (queue area 233 m2, height 4.449817180633545, floors None, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6a039e47-1c6b-473a-a1e0-d61a45e56251','version':4,
+  'outline':[[-123.1525076,44.779828],[-123.1526858,44.7798264],[-123.1526841,44.7797341],[-123.1525956,44.7797349],[-123.1525961,44.7797616],[-123.152352,44.7797638],[-123.1523534,44.7798362],[-123.1524139,44.7798356],[-123.1524142,44.7798498],[-123.152508,44.779849],[-123.1525076,44.779828]]},
+]
+footprints.use(FOOTPRINTS, name='Wells, George A., Jr., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

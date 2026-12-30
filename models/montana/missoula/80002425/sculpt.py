@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # and named 784f99fb Ninemile Ranger Station rejected for barn entry. Assumptive.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t3_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c4943112-6d19-4b68-818e-1fd9e6558505','version':4,
+  'outline':[[-114.3994055,47.0659975],[-114.3997286,47.0662731],[-114.3998498,47.0662072],[-114.3995267,47.0659316],[-114.3994055,47.0659975]]},
+]
+footprints.use(FOOTPRINTS, name='U.S. Forest Service Remount Depot')
 from _big_horn_helpers import band,panels
 REF='80002425'; GERS='c4943112-6d19-4b68-818e-1fd9e6558505'
 b=B(REF,wall=(0.92,0.90,0.85),roof=(0.22,0.32,0.25),trim=(0.95,0.94,0.90),accent=(0.35,0.42,0.36))

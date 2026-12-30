@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS f264e4bc-4085-45bb-b450-d076db49e3dd (queue area 209 m2, height 5.0938920974731445, floors None, score 45.0). Front edge 1 (N, 17.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f264e4bc-4085-45bb-b450-d076db49e3dd','version':2,
+  'outline':[[-121.545177,45.709813],[-121.545173,45.70991],[-121.5454,45.709915],[-121.545404,45.709806],[-121.545218,45.709803],[-121.545217,45.709814],[-121.545177,45.709813]]},
+]
+footprints.use(FOOTPRINTS, name='Cliff Lodge')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='00000445'; AZ=180; EAVE=5.2; TOTAL=8.8; FRONT=1

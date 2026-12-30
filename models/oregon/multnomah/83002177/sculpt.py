@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a2d2277a-1f46-4436-93d0-563f580cfffc','version':2,
+  'outline':[[-122.6834847,45.522434],[-122.6834566,45.5224265],[-122.6833245,45.5223914],[-122.6832514,45.5225263],[-122.683693,45.5226437],[-122.6837256,45.5225836],[-122.6837654,45.52251],[-122.6835603,45.5224555],[-122.6835422,45.5224889],[-122.6834659,45.5224686],[-122.6834847,45.522434]]},
+]
+footprints.use(FOOTPRINTS, name="Whitney and Gray Building and Jake's Famous Crawfish Restaurant")
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='83002177'; AZ=99

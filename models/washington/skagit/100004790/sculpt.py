@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'66418501-2750-4dc5-b0b4-d1855d8dae14','version':2,
+  'outline':[[-122.6113867,48.5165428],[-122.6113913,48.5162784],[-122.6111313,48.5162764],[-122.6111264,48.5165592],[-122.6114001,48.5165613],[-122.6114004,48.5165429],[-122.6113867,48.5165428]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '100004790'; GERS = '66418501-2750-4dc5-b0b4-d1855d8dae14'; NAME = 'Fraternal Order of Eagles Hall-Anacortes'
 ANCHOR = (-122.611306, 48.5164602)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 89.32  # local u axis, degrees from east

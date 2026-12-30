@@ -198,8 +198,8 @@ anchors (complex/merged/reassigned) stay flagged.
   3D envelope geometry + bbox covering, GLB blob, Hilbert-sorted,
   32-row groups, ZSTD-19, quality/provenance columns. Ships every model;
   skipped no-model/impossible entries are listed.
-- `uv run refill-footprints <montana|washington>` — refills the Overture
-  footprint cache the scripts read; the build does this itself.
+- `uv run check-footprints [state]` — lists buildings whose Overture
+  footprint changed (or went away) since they were sculpted.
 - `uv run validate-county-indexes` — YAML, sculpt scripts, counts.
 - `uv run publish-state-parquet <state> [--execute]` — uploads that file
   to `<state>/` in S3 `yetigeolabs-nrhp-usw2` (versioned + latest), run

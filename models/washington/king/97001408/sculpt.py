@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'23c61451-28a2-4fb6-b5a3-8d6dd8253755','version':1,
+  'outline':[[-122.2134498,47.7549993],[-122.2134446,47.7551236],[-122.2135603,47.7551259],[-122.213561,47.755108],[-122.2136403,47.7551095],[-122.2136399,47.755119],[-122.2137038,47.7551203],[-122.2137048,47.7550968],[-122.2137322,47.7550973],[-122.2137348,47.7550364],[-122.2137058,47.7550358],[-122.2137067,47.755013],[-122.2135941,47.7550109],[-122.2136008,47.7550207],[-122.2135396,47.7550195],[-122.2135404,47.755001],[-122.2134498,47.7549993]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '97001408', '23c61451-28a2-4fb6-b5a3-8d6dd8253755', 'Thorton, William Harper, House'

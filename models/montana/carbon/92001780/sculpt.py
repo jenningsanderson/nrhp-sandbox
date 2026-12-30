@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Match: 8c87cf36 18.3x9.6m E-W, contains 12 Montana Ave N (listed 10).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _carbon_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8c87cf36-1754-475a-b867-fa03db2f33bc','version':4,
+  'outline':[[-108.9095111,45.3924088],[-108.9092833,45.3924141],[-108.9092869,45.3924912],[-108.9095147,45.3924859],[-108.9095111,45.3924088]]},
+]
+footprints.use(FOOTPRINTS, name='Benson, Dr. Theodore J., House')
 from _big_horn_helpers import band, panels, win
 REF='92001780'; GERS='8c87cf36-1754-475a-b867-fa03db2f33bc'
 b=B(REF, wall=(0.90,0.88,0.82), roof=(0.32,0.28,0.24), trim=(0.96,0.95,0.92), accent=(0.38,0.30,0.24))

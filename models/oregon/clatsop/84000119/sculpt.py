@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS cd5384f5-074e-4ca0-b0f8-581b030e4dc2 (queue area 226 m2, height 5.127640247344971, floors None, score 45.0). Front edge 6 (N, 8.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cd5384f5-074e-4ca0-b0f8-581b030e4dc2','version':4,
+  'outline':[[-123.8248955,46.1857852],[-123.8248344,46.1857896],[-123.8248447,46.185859],[-123.8247567,46.1858653],[-123.8247769,46.1860009],[-123.8248169,46.1859981],[-123.8248196,46.1860164],[-123.8249259,46.1860089],[-123.8249199,46.1859684],[-123.824931,46.1859676],[-123.8249243,46.1859221],[-123.824906,46.1859234],[-123.824896,46.1858558],[-123.8249058,46.1858551],[-123.8248955,46.1857852]]},
+]
+footprints.use(FOOTPRINTS, name='Griffin, John N., House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='84000119'; AZ=180; EAVE=5.4; TOTAL=9.0; FRONT=6

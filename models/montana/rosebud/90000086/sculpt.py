@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # NRHP pt 88m W on 6th Ave rejected (house row). Assumptive flagged.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _rosebud_chouteau_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'909c8459-6bd5-4fc0-946d-219fcaf029b4','version':1,
+  'outline':[[-106.6797628,46.2620472],[-106.6798013,46.2620907],[-106.6798973,46.2620501],[-106.6798589,46.2620066],[-106.6797628,46.2620472]]},
+]
+footprints.use(FOOTPRINTS, name='Brotherhood of Locomotive Engineers Hall')
 from _big_horn_helpers import band,panels
 REF='90000086'; GERS='909c8459-6bd5-4fc0-946d-219fcaf029b4'
 b=B(REF,wall=(0.92,0.90,0.85),roof=(0.45,0.47,0.48),trim=(0.96,0.95,0.92),accent=(0.5,0.3,0.22))

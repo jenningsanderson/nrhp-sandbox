@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 62d9ce3d-cbe8-4330-b646-86f5f5d607c5 (queue area 55 m2, height 2.8321385383605957, floors None, score 34.5). Front edge 1 (8.9 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'62d9ce3d-cbe8-4330-b646-86f5f5d607c5','version':2,
+  'outline':[[-123.1893638,45.3390192],[-123.189443,45.339019],[-123.1894425,45.3389387],[-123.1893634,45.338939],[-123.1893638,45.3390192]]},
+]
+footprints.use(FOOTPRINTS, name='Bunn, John Marion, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

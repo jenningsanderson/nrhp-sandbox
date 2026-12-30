@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e449648e-a32b-4864-a654-83f1a1c21d81','version':2,
+  'outline':[[-117.8254338,44.78156],[-117.8256679,44.7815598],[-117.8256679,44.7815092],[-117.8257001,44.7815092],[-117.8257,44.781429],[-117.8256999,44.7813261],[-117.8256661,44.7813261],[-117.825666,44.7812797],[-117.8254274,44.7812799],[-117.8254273,44.7812417],[-117.8249321,44.7812421],[-117.8249326,44.7815378],[-117.8254338,44.7815374],[-117.8254338,44.78156]]},
+]
+footprints.use(FOOTPRINTS, name='Baker Municipal Natatorium')
 from _oregon_helpers import panels, band, T
 import _oregon_tranche1_helpers as H
 from _oregon_finish import finish

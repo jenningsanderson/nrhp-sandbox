@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'147dc593-8fbb-4415-985f-4803c59c7271','version':2,
+  'outline':[[-116.9945566,43.8755331],[-116.9945562,43.8756491],[-116.9945392,43.8756491],[-116.9945388,43.8757903],[-116.9946255,43.8757905],[-116.9946255,43.8757881],[-116.994819,43.8757884],[-116.99482,43.8754881],[-116.9945924,43.8754878],[-116.9945923,43.8755331],[-116.9945566,43.8755331]]},
+]
+footprints.use(FOOTPRINTS, name="Thompson, Al and Son's, Feed and Seed Company")
 from _oregon_helpers import T,panels,band
 from _oregon_finish import finish
 

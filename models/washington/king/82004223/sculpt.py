@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f2af8ba3-1317-4f61-86b6-d98be40f77e8','version':2,
+  'outline':[[-122.2112355,47.6829677],[-122.2112754,47.6829924],[-122.2114001,47.6829003],[-122.211348,47.6828681],[-122.2113591,47.6828599],[-122.2113078,47.6828282],[-122.2112541,47.682868],[-122.2112429,47.6828611],[-122.2111948,47.6828967],[-122.2112027,47.6829016],[-122.2111517,47.6829392],[-122.2112184,47.6829804],[-122.2112355,47.6829677]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '82004223', 'f2af8ba3-1317-4f61-86b6-d98be40f77e8', 'Loomis House'

@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a5da8860-8d4c-4362-96e3-13ae1acb5470','version':1,
+  'outline':[[-123.8908624,46.9840568],[-123.89086,46.9839653],[-123.8908652,46.98396],[-123.8908678,46.9839539],[-123.8908673,46.9839475],[-123.890864,46.9839415],[-123.890858,46.9839365],[-123.8908501,46.9839331],[-123.890841,46.9839316],[-123.8908316,46.983932],[-123.890823,46.9839345],[-123.8908159,46.9839387],[-123.890745,46.9839381],[-123.8906015,46.9839369],[-123.8906003,46.9840778],[-123.8906692,46.984078],[-123.890803,46.9840786],[-123.8908026,46.9841164],[-123.8909732,46.9841171],[-123.8909738,46.9840573],[-123.8908624,46.9840568]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='73001868'; NAME="Hoquiam's Castle"; GERS='a5da8860-8d4c-4362-96e3-13ae1acb5470'
 ANCHOR=(-123.8908187,46.9839916)  # footprint vertex-mean, never NRHP locator

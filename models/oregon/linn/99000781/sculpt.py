@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS d078374c-c4f7-44ab-9ef9-5eaab9d8a96e (queue area 341 m2, height 5.209774494171143, floors None, score 59.1). Front edge 1 (19deg, 11.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d078374c-c4f7-44ab-9ef9-5eaab9d8a96e','version':2,
+  'outline':[[-123.1939185,44.5119893],[-123.1938917,44.5120325],[-123.1940242,44.5120742],[-123.1940856,44.5119749],[-123.1941336,44.51199],[-123.1941836,44.5119092],[-123.1940795,44.5118765],[-123.1940725,44.5118877],[-123.1940052,44.5118665],[-123.193973,44.5119185],[-123.193884,44.5118905],[-123.1938385,44.5119641],[-123.1939185,44.5119893]]},
+]
+footprints.use(FOOTPRINTS, name='Macpherson, Hector and Margaret, Barn')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

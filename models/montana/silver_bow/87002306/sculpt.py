@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint a7234907 rectangle 39.4x31.8 merges school+extension; south=edge0.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a7234907-c2eb-48f1-b079-4cae883250be','version':2,
+  'outline':[[-112.536511,45.989653],[-112.536002,45.989653],[-112.536002,45.989941],[-112.536511,45.989941],[-112.536511,45.989653]]},
+]
+footprints.use(FOOTPRINTS, name='Madison Grade School')
 from _big_horn_helpers import band,panels,win
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 REF='87002306'; GERS='a7234907-c2eb-48f1-b079-4cae883250be'

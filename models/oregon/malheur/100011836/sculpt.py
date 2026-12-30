@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 4e95758b-1eb9-4689-a7a9-e0c95c65f97f (queue area 397 m2, height 3.148512363433838, floors None, score 34.8). Front edge 1 (NE, 25.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4e95758b-1eb9-4689-a7a9-e0c95c65f97f','version':2,
+  'outline':[[-117.0559399,43.7946045],[-117.0557575,43.7947342],[-117.0559788,43.7948963],[-117.0560422,43.7948512],[-117.0559853,43.7948096],[-117.0560156,43.7947881],[-117.0559876,43.7947676],[-117.0560637,43.7947135],[-117.0560257,43.7946857],[-117.0560384,43.7946766],[-117.0559399,43.7946045]]},
+]
+footprints.use(FOOTPRINTS, name='Owyhee Grocery')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

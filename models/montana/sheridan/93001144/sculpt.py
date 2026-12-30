@@ -10,6 +10,12 @@ import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5b038b93-1659-48cf-a021-5812f93dc8d7','version':4,
+  'outline':[[-104.7773539,48.8855717],[-104.7773968,48.8855711],[-104.7773974,48.8855905],[-104.7776199,48.8855872],[-104.7776177,48.885522],[-104.7775614,48.8855228],[-104.77756,48.8854798],[-104.7773509,48.8854829],[-104.7773539,48.8855717]]},
+]
+footprints.use(FOOTPRINTS, name='Outlook Depot')
 
 
 def finish(b,eave,total,evidence,gaps,mismatch=None):

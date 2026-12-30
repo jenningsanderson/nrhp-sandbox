@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e877aaf6-83aa-4aa8-aa95-a4365dbfe733','version':4,
+  'outline':[[-117.9759232,47.3023507],[-117.9759253,47.3023706],[-117.9758709,47.3023733],[-117.9758963,47.3026085],[-117.9760297,47.3026019],[-117.9760252,47.3025603],[-117.9760599,47.3025585],[-117.9760369,47.302345],[-117.9759232,47.3023507]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '90000675'; GERS = 'e877aaf6-83aa-4aa8-aa95-a4365dbfe733'; NAME = 'Mary Queen of Heaven Roman Catholic Church'

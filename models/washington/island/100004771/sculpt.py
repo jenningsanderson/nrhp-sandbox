@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'692161fd-3c10-46a5-b5d4-bf59b69b99dc','version':3,
+  'outline':[[-122.6455772,48.3941434],[-122.6458826,48.3941681],[-122.6459082,48.3940281],[-122.6456028,48.3940035],[-122.6455772,48.3941434]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '100004771'; GERS = '692161fd-3c10-46a5-b5d4-bf59b69b99dc'; NAME = 'Deception Pass State Park-Cornet Bay Incinerator'

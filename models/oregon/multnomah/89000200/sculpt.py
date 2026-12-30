@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 9573005e-1515-400d-ade1-6cd774181d58 (queue area 48 m2, height None, floors 2, score 41.0). Front edge 1 (W, 11.5 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9573005e-1515-400d-ade1-6cd774181d58','version':1,
+  'outline':[[-122.683781,45.5228502],[-122.6837802,45.5228296],[-122.6836411,45.5227939],[-122.6836435,45.5228529],[-122.683781,45.5228502]]},
+]
+footprints.use(FOOTPRINTS, name='Flatiron Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

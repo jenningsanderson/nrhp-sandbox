@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st Queen Anne/Eastlake double-bay front, east paired gabled bay windows, truncated hip 5 dormers, porch spindlework, 32x40ft; photo east.
 # Footprint-rooted on Overture GERS c1afa764-37b2-4b2b-a5c0-98cec0005557 (queue area 166 m2, height 6.307669639587402, floors None, score 78.2).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c1afa764-37b2-4b2b-a5c0-98cec0005557','version':3,
+  'outline':[[-122.7232097,42.2036928],[-122.7232112,42.2037961],[-122.7233865,42.2037947],[-122.723385,42.2036914],[-122.7232097,42.2036928]]},
+]
+footprints.use(FOOTPRINTS, name='Pedigrift, S. and Sarah J., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

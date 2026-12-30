@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8e40b71d-e12d-45d8-a69c-54de2c61b2ba','version':2,
+  'outline':[[-122.4379331,47.2533494],[-122.4384164,47.2532969],[-122.4382454,47.2524711],[-122.4377621,47.2525237],[-122.4379331,47.2533494]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '06000671'; GERS = '8e40b71d-e12d-45d8-a69c-54de2c61b2ba'; NAME = 'National Bank of Tacoma'

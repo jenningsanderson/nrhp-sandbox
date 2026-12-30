@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8d1711bb-c277-4439-bd81-a8db5ecaa3f0','version':2,
+  'outline':[[-123.4363055,48.1134991],[-123.436679,48.1136546],[-123.4368665,48.1134538],[-123.4364964,48.1132998],[-123.4364708,48.1133271],[-123.43642,48.113306],[-123.4362944,48.1134404],[-123.4363419,48.1134602],[-123.4363055,48.1134991]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '89000400'; GERS = '8d1711bb-c277-4439-bd81-a8db5ecaa3f0'; NAME = 'Masonic Temple'
 ANCHOR = (-123.4364843, 48.1134301)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -31.77  # local u axis, degrees from east

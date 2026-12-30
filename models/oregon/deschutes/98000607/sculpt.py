@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'72ad8ba0-2184-4ad7-a30b-a88b8b25664b','version':2,
+  'outline':[[-121.318548,44.057831],[-121.318429,44.057746],[-121.318289,44.057846],[-121.318409,44.057932],[-121.318548,44.057831]]},
+]
+footprints.use(FOOTPRINTS, name='Putnam, George Palmer and Dorothy Binney House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

@@ -1,56 +1,35 @@
-import contextlib, io, json, tempfile, unittest
-from pathlib import Path
-from unittest import mock
-
-import yaml
+import unittest
 
 from pipeline import footprints
+from pipeline.check_footprints import compare, recorded
 
 
 class Footprints(unittest.TestCase):
     def setUp(self):
-        tmp = tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup)
-        self.root = Path(tmp.name); self.fetched = []
-        for state in ("montana", "washington"):
-            for ref in "12":
-                d = self.root / "models" / state / "c" / ref; d.mkdir(parents=True); (d / "sculpt.py").touch()
-            (self.root / "models" / state / "c/index.yaml").write_text(yaml.safe_dump({"models": {
-                f"g{r}": {"nrhpRefs": [r], "web": [{"lon": -112.0, "lat": 46.0}]} |
-                         ({"anchor": {"footprintWkbHex": "aa"}} if (state, r) == ("montana", "1") else {})
-                for r in "123"} | {None: {"nrhpRefs": ["1"]}}}))
+        self.addCleanup(footprints.use, [])
+        footprints.use([{"gersId": "a", "version": 2, "outline": [[10, 0], [10.001, 0], [10.001, 0.001], [10, 0]]},
+                        {"gersId": "b", "version": 1, "outline": [[1, 1], [2, 1], [2, 2], [1, 1]]}], name="Barn")
 
-        def fetch(gers, points, release):
-            self.fetched.append((sorted(gers), release))
-            return [{"id": g, "geometry_wkb_hex": "bb"} for g in sorted(gers) if g != "gone"]
-        for p in (mock.patch.object(footprints, "ROOT", self.root), mock.patch.object(footprints, "_fetch", fetch),
-                  contextlib.redirect_stderr(io.StringIO())):
-            p.__enter__(); self.addCleanup(p.__exit__, None, None, None)
+    def test_main_footprint_and_lookup(self):
+        self.assertEqual(footprints.get()["gersId"], "a")
+        self.assertEqual(footprints.ring("b"), [(1, 1), (2, 1), (2, 2)])
+        self.assertEqual(footprints.record("123")["name"], "Barn")
 
-    def cache(self, state):
-        return json.loads((self.root / footprints.CACHES[state][0]).read_text())
+    def test_metres_are_centred(self):
+        pts = footprints.metres()
+        self.assertAlmostEqual(sum(p[0] for p in pts), 0); self.assertAlmostEqual(sum(p[1] for p in pts), 0)
+        self.assertAlmostEqual(pts[1][0] - pts[0][0], 111.32, places=3)
 
-    def test_fills_from_index_then_overture(self):
-        footprints.ensure("montana")
-        self.assertEqual({b["id"]: b["geometry_wkb_hex"] for b in self.cache("montana")["buildings"]},
-                         {"g1": "aa", "g2": "bb"})   # g3 has no sculpt script
-        self.assertEqual(self.fetched, [(["g2"], "2026-11-18.0")])
-        footprints.ensure("montana"); footprints.ensure("montana", "g2")
-        self.assertEqual(len(self.fetched), 1)
+    def test_must_be_declared(self):
+        footprints.use([])
+        with self.assertRaisesRegex(RuntimeError, "footprints.use"): footprints.get()
 
-    def test_washington_cache_is_a_list(self):
-        footprints.ensure("washington")
-        self.assertEqual([b["id"] for b in self.cache("washington")], ["g1", "g2"])
+    def test_lists_changed_and_missing_buildings(self):
+        changed, gone = compare({"a": {"version": 1}, "b": {"version": 2}, "c": {"version": 1}}, {"a": 1, "b": 3})
+        self.assertEqual((changed, list(gone)), ({"b": {"version": 2, "now": 3}}, ["c"]))
 
-    def test_adds_one_building_and_keeps_the_rest(self):
-        path = self.root / footprints.CACHES["montana"][0]; path.parent.mkdir(parents=True)
-        path.write_text(json.dumps({"note": "mine", "buildings": [{"id": "x", "name": "kept"}]}))
-        footprints.ensure("montana", "g2"); footprints.ensure("montana", "gone")
-        self.assertEqual(self.cache("montana"), {"note": "mine", "buildings": [
-            {"id": "x", "name": "kept"}, {"id": "g2", "geometry_wkb_hex": "bb"}]})
-
-    def test_uses_newest_release_once_the_pinned_one_is_gone(self):
-        self.assertEqual(footprints._pick_release("b", ["a", "b", "c"]), "b")
-        self.assertEqual(footprints._pick_release("b", ["c", "d"]), "d")
+    def test_reads_versions_from_scripts(self):
+        self.assertGreater(len(recorded(["montana"])), 800)
 
 
 if __name__ == "__main__":

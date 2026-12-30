@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 1fc921bb-8cb2-4eea-a7c5-095f3782a57e (queue area 1135 m2, height 5.6, floors None, score 45.0). Front edge 3 (E, 33.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1fc921bb-8cb2-4eea-a7c5-095f3782a57e','version':1,
+  'outline':[[-122.6911666,45.5340974],[-122.6911574,45.5338557],[-122.6911511,45.5337219],[-122.690809,45.5337298],[-122.6908231,45.5340301],[-122.6908004,45.5340443],[-122.6908026,45.5340927],[-122.6908415,45.5341185],[-122.6909022,45.5341189],[-122.6909296,45.5341018],[-122.6911666,45.5340974]]},
+]
+footprints.use(FOOTPRINTS, name='Lane--Miles Standish Company Printing Plant')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='07000262'; AZ=90; EAVE=5.8; TOTAL=8.8; FRONT=3

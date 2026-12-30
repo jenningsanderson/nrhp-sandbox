@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'226a9db6-ea95-49a7-8513-2fc1b709da88','version':2,
+  'outline':[[-123.8353922,46.1885997],[-123.8356076,46.1886031],[-123.835611,46.1884972],[-123.8353956,46.1884939],[-123.8353922,46.1885997]]},
+]
+footprints.use(FOOTPRINTS, name='Clatsop County Jail (Old)')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

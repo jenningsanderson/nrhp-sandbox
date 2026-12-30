@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st O Kane reinforced concrete 140x100ft, Oregon/Bond facades storefronts+offices, flat roof raised L section, parapet cornice; historic photo corner.
 # Footprint-rooted on Overture GERS 2e4f801e-6f56-4c8c-8427-fbb390c7b657 (queue area 1210 m2, height None, floors None, score 78.2).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2e4f801e-6f56-4c8c-8427-fbb390c7b657','version':1,
+  'outline':[[-121.3124693,44.059012],[-121.3128857,44.0592443],[-121.3131057,44.0590405],[-121.3130004,44.0589818],[-121.3126893,44.0588083],[-121.3124693,44.059012]]},
+]
+footprints.use(FOOTPRINTS, name="O'Kane Building")
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

@@ -17,7 +17,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Assumptive; footprint narrower than photo house width -- judge footprint-fit.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7c626859-6c67-4205-8202-447f54059ce2','version':4,
+  'outline':[[-107.3667875,45.3172762],[-107.3667292,45.3170941],[-107.3666769,45.3171024],[-107.3667352,45.3172845],[-107.3667875,45.3172762]]},
+]
+footprints.use(FOOTPRINTS, name='Baldwin House')
 from _big_horn_helpers import band, panels, screen_porch
 REF='87001270'; GERS='7c626859-6c67-4205-8202-447f54059ce2'
 b=B(REF, wall=(0.86,0.84,0.78), roof=(0.42,0.40,0.38), trim=(0.94,0.93,0.89), accent=(0.60,0.57,0.52))

@@ -18,6 +18,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4a72cd33-ee7d-4947-b861-5b59c9de6bae','version':2,
+  'outline':[[-122.2275137,47.3109128],[-122.2275126,47.3110224],[-122.2276835,47.3110207],[-122.2276843,47.3109491],[-122.2276931,47.3109337],[-122.2276941,47.3109183],[-122.227671,47.3108926],[-122.227641,47.3108824],[-122.2276182,47.3108824],[-122.2275973,47.3108882],[-122.2275802,47.310898],[-122.2275688,47.3109123],[-122.2275137,47.3109128]]},
+]
+footprints.use(FOOTPRINTS, name='Blomeen, Oscar, House')
 REF='91000781'; EAVE=5.7
 b=B(REF,wall=(0.86,0.82,0.72),roof=(0.30,0.26,0.23),trim=(0.92,0.90,0.84),accent=(0.18,0.24,0.28))
 b.colors['shingle']=(0.72,0.66,0.56)

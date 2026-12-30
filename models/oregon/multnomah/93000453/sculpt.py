@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f55f9379-f322-43ca-a238-1fe433685af0','version':1,
+  'outline':[[-122.711797,45.5207058],[-122.7119092,45.5207594],[-122.7119145,45.5207544],[-122.7119216,45.5207582],[-122.7119337,45.5207462],[-122.7119266,45.5207434],[-122.7119762,45.5206925],[-122.711989,45.5206991],[-122.7120211,45.5206652],[-122.712014,45.5206624],[-122.7120742,45.5205996],[-122.7119437,45.5205365],[-122.7119343,45.5205475],[-122.7119187,45.5205399],[-122.7118812,45.5205788],[-122.7118954,45.5205854],[-122.7118418,45.5206393],[-122.711856,45.5206459],[-122.711797,45.5207058]]},
+]
+footprints.use(FOOTPRINTS, name='Digman--Zidell House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_review_helpers import gablet,arch_front

@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'54a67c78-7bd5-4ee6-a7f2-706035d42d13','version':2,
+  'outline':[[-124.4144176,43.1188427],[-124.4144023,43.1189713],[-124.4145716,43.118982],[-124.4145943,43.1187903],[-124.4144251,43.1187796],[-124.4144176,43.1188427]]},
+]
+footprints.use(FOOTPRINTS, name='First National Bank of Bandon')
 from _oregon_helpers import T, panels, band
 from _oregon_finish import finish
 

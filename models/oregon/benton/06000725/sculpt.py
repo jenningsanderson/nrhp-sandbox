@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st+daylight basement square wood Poultry Building, elevated entry porch, aligned tall windows transoms, entablature belt, low hip; Incubator House separate not in footprint; historic photos.
 # Footprint-rooted on Overture GERS ee743d54-9307-442a-a089-d68c6e41a02c (queue area 136 m2, height None, floors None, score 78.5).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ee743d54-9307-442a-a089-d68c6e41a02c','version':1,
+  'outline':[[-123.2681849,44.5616762],[-123.2683365,44.5617154],[-123.2683824,44.5616255],[-123.2682308,44.5615862],[-123.2681849,44.5616762]]},
+]
+footprints.use(FOOTPRINTS, name='Poultry Building and Incubator House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

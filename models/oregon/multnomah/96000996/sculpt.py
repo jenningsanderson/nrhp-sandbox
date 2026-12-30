@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS e10910f6-9def-4928-8d0f-e1de3a4a0bf4 (queue area 8814 m2, height 13.0, floors 4, score 74.9).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e10910f6-9def-4928-8d0f-e1de3a4a0bf4','version':2,
+  'outline':[[-122.7062312,45.5380645],[-122.7062428,45.5383021],[-122.7067158,45.5382908],[-122.7066846,45.53765],[-122.7062211,45.5376611],[-122.7053586,45.5376817],[-122.7053778,45.5380767],[-122.705382,45.5381638],[-122.7053855,45.5382359],[-122.7054177,45.5388947],[-122.7054828,45.5388932],[-122.7054862,45.5388931],[-122.7054899,45.5389671],[-122.7057382,45.5389611],[-122.7057368,45.5389312],[-122.7059408,45.5389263],[-122.7059382,45.5388732],[-122.7059324,45.5387538],[-122.7057695,45.5387576],[-122.7057444,45.5382439],[-122.7059213,45.5382397],[-122.7059132,45.5380722],[-122.7062312,45.5380645]]},
+]
+footprints.use(FOOTPRINTS, name='American Can Company Complex')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='96000996'; AZ=90; EAVE=12.0; TOTAL=12.6; FRONT=8

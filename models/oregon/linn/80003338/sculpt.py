@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b5c974fe-0771-4805-9f49-03fc369f95bb','version':2,
+  'outline':[[-123.1075645,44.6381624],[-123.1076047,44.6381578],[-123.107574,44.63802],[-123.107529,44.6380251],[-123.1075279,44.6380202],[-123.1072854,44.6380476],[-123.1073054,44.6381374],[-123.1072851,44.6381397],[-123.1072968,44.6381922],[-123.1073278,44.6381887],[-123.107329,44.6381941],[-123.1075656,44.6381674],[-123.1075645,44.6381624]]},
+]
+footprints.use(FOOTPRINTS, name='Albany Custom Mill')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import *
 from _oregon_finish import finish

@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'efffaea0-eca7-4b38-b26e-e516328dba90','version':2,
+  'outline':[[-119.0929528,46.2327358],[-119.0930328,46.2328995],[-119.0932058,46.232859],[-119.0931258,46.2326954],[-119.0929528,46.2327358]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '82004212'; GERS = 'efffaea0-eca7-4b38-b26e-e516328dba90'; NAME = 'Pasco Carnegie Library'

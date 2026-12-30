@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 771cc63b-6c24-4716-84fc-a43e52c74f8d (queue area 183 m2, height 5.045055866241455, floors None, score 77.4). Front edge 1 (W, 9.1 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'771cc63b-6c24-4716-84fc-a43e52c74f8d','version':2,
+  'outline':[[-123.1045479,44.0515284],[-123.1047982,44.0515286],[-123.1047982,44.0514464],[-123.104548,44.0514463],[-123.1045479,44.0515284]]},
+]
+footprints.use(FOOTPRINTS, name='Baldwin Market')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='96000619'; AZ=270; EAVE=6.4; TOTAL=8.6; FRONT=1

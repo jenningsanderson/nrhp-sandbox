@@ -12,6 +12,12 @@ _REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_li
 for _p in (_REPO/"pipeline/manual",_REPO/"pipeline"):
     sys.path.insert(0,str(_p)) if str(_p) not in sys.path else None
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6a7259a0-6b6e-4854-a0c8-be60de690e2f','version':2,
+  'outline':[[-117.4578431,47.6683314],[-117.4576407,47.6683193],[-117.4576321,47.6683847],[-117.4576588,47.6683863],[-117.4576578,47.6683944],[-117.4575629,47.6683887],[-117.4575516,47.6684751],[-117.4575548,47.6684753],[-117.4575516,47.6684988],[-117.457597,47.6685015],[-117.4575887,47.6685639],[-117.4576118,47.6685653],[-117.4576105,47.6685747],[-117.4578094,47.6685866],[-117.4578431,47.6683314]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml, build_nrhp_models as bm
 REF="07000834"; GERS="6a7259a0-6b6e-4854-a0c8-be60de690e2f"; AZ=5.12
 EAVE=6.0; PEAK=10.2

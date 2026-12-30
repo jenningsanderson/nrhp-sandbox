@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'db01d072-f24c-475c-b95d-973dbef26cf8','version':2,
+  'outline':[[-123.794031,48.0593555],[-123.793916,48.0593554],[-123.7939157,48.0594962],[-123.7938457,48.0594962],[-123.7938455,48.0595503],[-123.7939231,48.0595504],[-123.7939229,48.0596218],[-123.7942958,48.0596222],[-123.794296,48.0595406],[-123.7941625,48.0595405],[-123.7941626,48.059521],[-123.7941426,48.059521],[-123.7941426,48.0595037],[-123.7940723,48.0595036],[-123.7940722,48.0595204],[-123.7940214,48.0595203],[-123.7940215,48.0594715],[-123.7939727,48.0594714],[-123.7939728,48.0594445],[-123.7940308,48.0594446],[-123.794031,48.0593555]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '79001033'; GERS = 'db01d072-f24c-475c-b95d-973dbef26cf8'; NAME = 'Rosemary Inn'
 ANCHOR = (-123.7940383, 48.0595026)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -0.1  # local u axis, degrees from east

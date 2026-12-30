@@ -32,6 +32,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1e542544-2b88-45fc-8602-750c2aaa592e','version':2,
+  'outline':[[-110.2020963,47.5166466],[-110.2023417,47.5166483],[-110.2023442,47.5164857],[-110.2020988,47.516484],[-110.2020978,47.5165444],[-110.2020714,47.5165442],[-110.2020708,47.5165878],[-110.2020972,47.5165879],[-110.2020963,47.5166466]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "13000496", "1e542544-2b88-45fc-8602-750c2aaa592e"
 PARAPET, ENTRY_TOP = 7.2, 8.0
 # main block / entry bay / shed extents from footprint + stated dims

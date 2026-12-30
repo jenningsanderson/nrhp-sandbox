@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7f050316-3c3a-450f-801c-f079ca0af7ed','version':1,
+  'outline':[[-122.6441646,45.5133206],[-122.6441635,45.5134845],[-122.6443253,45.513485],[-122.6443264,45.5133211],[-122.6441646,45.5133206]]},
+]
+footprints.use(FOOTPRINTS, name='Krouse, Nettie, Fourplex')
 REF='89000084'; EAVE=6.6; TOTAL=9.2; AZ=145
 b=B(REF,wall=(0.85,0.82,0.74),roof=(0.25,0.23,0.22),trim=(0.92,0.90,0.84),accent=(0.28,0.30,0.30))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

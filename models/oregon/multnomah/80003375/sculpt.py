@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: Italianate slant-bay front, paired entry doors covered porch wrap east, square posts brackets flat porch roof, bracketed cornice; photo front/side.
 # Footprint-rooted on Overture GERS 86ca1ea4-8c70-4299-a1d5-663954147bbc (queue area 164 m2, height 6.1, floors 2, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'86ca1ea4-8c70-4299-a1d5-663954147bbc','version':1,
+  'outline':[[-122.6973849,45.5280944],[-122.6972672,45.5280958],[-122.6972687,45.5281593],[-122.697255,45.528168],[-122.6972567,45.5281878],[-122.6972724,45.5281955],[-122.6972729,45.5282076],[-122.6973004,45.5282071],[-122.6973016,45.5282387],[-122.6973326,45.5282381],[-122.6973329,45.5282453],[-122.6974062,45.5282439],[-122.6974039,45.5281807],[-122.6974118,45.5281734],[-122.6974111,45.5281546],[-122.6973998,45.5281483],[-122.697399,45.5281132],[-122.6973854,45.5281133],[-122.6973849,45.5280944]]},
+]
+footprints.use(FOOTPRINTS, name='Sprague-Marshall-Bowie House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

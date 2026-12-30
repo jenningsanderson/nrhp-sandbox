@@ -17,28 +17,16 @@ HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q / "pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
 from sculpt_lib import UVSculptor, uv_transform, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'16289633-02e4-4cff-8c33-33a98da0cfdb','version':2,
+  'outline':[[-122.5093613,48.76266],[-122.5092328,48.7626744],[-122.5092466,48.7627281],[-122.5093604,48.7627153],[-122.5094295,48.7627349],[-122.5094223,48.7627459],[-122.5096136,48.7628001],[-122.5096311,48.7627732],[-122.5096491,48.7627783],[-122.5096722,48.7627428],[-122.5096492,48.7627363],[-122.5096602,48.7627194],[-122.5096581,48.7627081],[-122.5096307,48.7626984],[-122.509619,48.7626985],[-122.5096067,48.7627064],[-122.5095214,48.7626839],[-122.5095212,48.7626785],[-122.5095156,48.7626715],[-122.5094937,48.7626634],[-122.509482,48.7626642],[-122.5094758,48.7626679],[-122.5094718,48.7626744],[-122.5094327,48.7626638],[-122.5094246,48.762677],[-122.5093613,48.76266]]},
+]
+footprints.use(FOOTPRINTS)
 
 def footprint_pts():
-    """Overture 2026-12-16.0 footprint from WA cache (refilled if missing),
-    re-rooted at ring vertex-mean sculpt origin."""
-    cache = ROOT / ".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json"
-    data = json.loads(cache.read_text()) if cache.exists() else []
-    rows = data["buildings"] if isinstance(data, dict) else data
-    hit = [x for x in rows if x["id"] == GERS]
-    if not hit:
-        sys.path.insert(0, str(ROOT))
-        from pipeline.footprints import ensure
-        ensure("washington", GERS)
-        data = json.loads(cache.read_text()); rows = data["buildings"] if isinstance(data, dict) else data
-        hit = [x for x in rows if x["id"] == GERS]
-    raw = bytes.fromhex(hit[0]["geometry_wkb_hex"]); e = "<" if raw[0] == 1 else ">"
-    off = 5; nr = struct.unpack_from(e + "I", raw, off)[0]; off += 4; rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e + "dd", raw, off + i * 16) for i in range(n)]); off += n * 16
-    ring = rings[0][:-1]
-    lon0 = sum(p[0] for p in ring) / len(ring); lat0 = sum(p[1] for p in ring) / len(ring)
-    return [[(lo - lon0) * 111320 * math.cos(math.radians(lat0)), (la - lat0) * 110540] for lo, la in ring]
+    """Outline in metres from the mean of its points."""
+    return footprints.metres()
 
 PTS = footprint_pts()
 T, _th = uv_transform(ANGLE)

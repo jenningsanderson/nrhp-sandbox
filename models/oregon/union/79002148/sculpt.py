@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'045acfb0-5b15-4988-9705-92445c47f870','version':2,
+  'outline':[[-117.958927,45.2435513],[-117.9589603,45.2431338],[-117.9581693,45.2431025],[-117.958136,45.24352],[-117.958927,45.2435513]]},
+]
+footprints.use(FOOTPRINTS, name='Hot Lake Resort')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='79002148'; AZ=0

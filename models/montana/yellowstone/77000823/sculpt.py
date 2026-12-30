@@ -32,6 +32,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b','version':2,
+  'outline':[[-108.518203,45.780495],[-108.51841,45.780494],[-108.518408,45.780344],[-108.518328,45.780344],[-108.518328,45.780313],[-108.518202,45.780314],[-108.518203,45.780495]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "77000823", "9b0bd79f-fd73-4db1-8bf6-18c3e8e2665b"
 X0, X1, Y0, Y1, EAVE, RIDGE = -8.35, 7.65, -7.2, 9.45, 7.6, 11.3
 TX, TY, TR = 5.9, -5.9, 2.35   # octagonal tower centre/radius, SE corner

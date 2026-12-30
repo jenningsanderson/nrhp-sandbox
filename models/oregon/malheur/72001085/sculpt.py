@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 498m2 bbox21x30m vs 26x40ft stone house (97m2); merges adjacent mass, needs rematch; text-only
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c31cf395-c5e6-41b1-8f2a-30acd426d705','version':2,
+  'outline':[[-117.2397243,43.9805172],[-117.2397205,43.9807874],[-117.239891,43.9807886],[-117.2398933,43.9806264],[-117.2399815,43.980627],[-117.239983,43.9805191],[-117.2397243,43.9805172]]},
+]
+footprints.use(FOOTPRINTS, name='Old Stone House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

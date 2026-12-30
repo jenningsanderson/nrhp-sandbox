@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'5b06d261-b94f-47e4-be25-a915f7bb4d97','version':1,
+  'outline':[[-121.315122,44.0594063],[-121.3149237,44.0592923],[-121.3148842,44.0593278],[-121.3149143,44.0593451],[-121.3148797,44.0593762],[-121.3150438,44.0594706],[-121.3150586,44.0594573],[-121.315093,44.0594771],[-121.3151319,44.0594422],[-121.3151016,44.0594247],[-121.315122,44.0594063]]},
+]
+footprints.use(FOOTPRINTS, name='Goodwillie--Allen House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

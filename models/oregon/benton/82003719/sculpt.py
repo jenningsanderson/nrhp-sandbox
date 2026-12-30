@@ -9,7 +9,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'81239a3a-5c19-4f01-b035-69cec0aca8fb','version':1,
+  'outline':[[-123.2624471,44.5643566],[-123.2622921,44.5643174],[-123.262166,44.5645708],[-123.262532,44.5646633],[-123.2625918,44.5645432],[-123.2626086,44.5645094],[-123.2626581,44.5644099],[-123.2624471,44.5643566]]},
+]
+footprints.use(FOOTPRINTS, name='Benton Hotel')
 def finish(b,eave,total,evidence,gaps,mismatch=None,held=False):
  rec=record(REF); gers=rec["gers"]
  out=ROOT/"models/oregon/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)
@@ -102,8 +108,8 @@ for (u,v,sx,sy) in [(0,7.2,29.0,14.4),(7.2,-7.2,14.4,14.4)]:
  x,y=XY(cx,cy,yaw,u,v); setpts(b,rect(x,y,sx,sy,yaw)); b.walls(23.0,7.0,mat="wall")
  b.box("trim",x,y,23.0,23.9,sx+2.2,sy+2.2,yaw=yaw); b.box("roof",x,y,23.85,24.0,sx,sy,yaw=yaw)
 # restore footprint pts for street panels
-from _oregon_builder import footprint_pts
-setpts(b,footprint_pts(REF))
+from footprint_builder import footprint_pts
+setpts(b,footprint_pts())
 panels(b,2,8,0.35,3.1,w=2.2,door_at=4); panels(b,1,8,0.35,3.1,w=2.2,door_at=4)
 panels(b,0,4,0.35,3.1,w=2.0); panels(b,6,4,0.35,3.1,w=2.0)
 # second story (was missing: lower2 = ground+2nd)
@@ -117,7 +123,7 @@ x,y=XY(cx,cy,yaw,7.2,-7.2); setpts(b,rect(x,y,14.4,14.4,yaw))
 for fl in range(5): panels(b,0,4,7.7+fl*3.05,9.6+fl*3.05,w=1.2,arch=(fl==4))
 x,y=XY(cx,cy,yaw,0,7.2); setpts(b,rect(x,y,29.0,14.4,yaw))
 for fl in range(5): panels(b,3,4,7.7+fl*3.05,9.6+fl*3.05,w=1.2,arch=(fl==4))
-setpts(b,footprint_pts(REF)); b.porch(2,width_frac=0.28,h=3.6,depth=2.0)
+setpts(b,footprint_pts()); b.porch(2,width_frac=0.28,h=3.6,depth=2.0)
 ex,ey=XY(cx,cy,yaw,9.5,9.5); b.box("wall",ex,ey,23.9,26.2,4.5,4.5,yaw=yaw)
 sx_,sy_=XY(cx,cy,yaw,-12,-12); b.box("brick",sx_,sy_,7.0,10.5,1.0,1.0,yaw=yaw)
 fire_escape(b,1,6,h_start=3.8,step=3.05)

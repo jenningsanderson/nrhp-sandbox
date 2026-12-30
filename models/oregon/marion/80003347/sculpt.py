@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 7082dc4b-b99a-423f-a016-7ba896d0026b (queue area 195 m2, height 4.437148094177246, floors None, score 34.5). Front edge 0 (20.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7082dc4b-b99a-423f-a016-7ba896d0026b','version':2,
+  'outline':[[-122.7967515,45.0676766],[-122.7966663,45.0678487],[-122.796837,45.0678909],[-122.7968667,45.0678309],[-122.796782,45.0678099],[-122.7968376,45.0676978],[-122.7967515,45.0676766]]},
+]
+footprints.use(FOOTPRINTS, name="Windischar's General Blacksmith Shop")
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

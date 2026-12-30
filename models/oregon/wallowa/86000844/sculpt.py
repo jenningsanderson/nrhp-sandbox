@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ec8fb6f9-5ccf-424f-a5b3-4a7822162822','version':1,
+  'outline':[[-117.0321735,45.1627141],[-117.0322911,45.1627733],[-117.0323747,45.1626908],[-117.0322571,45.1626316],[-117.0321735,45.1627141]]},
+]
+footprints.use(FOOTPRINTS, name='Lick Creek Guard Station')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="86000844"; AZ=220

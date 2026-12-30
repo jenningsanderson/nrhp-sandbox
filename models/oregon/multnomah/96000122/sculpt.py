@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c5985a9e-9a7c-40cc-9b78-886fcae1543c','version':1,
+  'outline':[[-122.6918591,45.5242229],[-122.692202,45.5242169],[-122.6921924,45.523941],[-122.6918249,45.5239483],[-122.691805,45.5239488],[-122.6918101,45.5240534],[-122.6918126,45.5241137],[-122.6918171,45.5242234],[-122.6918591,45.5242229]]},
+]
+footprints.use(FOOTPRINTS, name='Rose City Electric Automobile Garage')
 from _oregon_helpers import T,panels,band
 from _oregon_finish import finish
 b=B('96000122',wall=(0.52,0.32,0.24),roof=(0.3,0.27,0.25),trim=(0.82,0.78,0.7),accent=(0.45,0.27,0.2))

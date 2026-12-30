@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bf777743-233b-4ac1-8e38-f5b2369442cd','version':3,
+  'outline':[[-122.3318587,47.6207308],[-122.3321496,47.62073],[-122.3321496,47.6207386],[-122.3323138,47.6207381],[-122.3323128,47.6205725],[-122.3322336,47.6205727],[-122.3322334,47.6205434],[-122.3321506,47.6205436],[-122.3321507,47.6205717],[-122.3320733,47.6205719],[-122.3320734,47.6205873],[-122.3318558,47.6205879],[-122.331856,47.6206212],[-122.331827,47.6206213],[-122.3318275,47.6206953],[-122.3318585,47.6206952],[-122.3318587,47.6207308]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '82004239', 'bf777743-233b-4ac1-8e38-f5b2369442cd', 'Immanuel Lutheran Church'

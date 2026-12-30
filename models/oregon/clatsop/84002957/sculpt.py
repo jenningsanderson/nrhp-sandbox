@@ -7,7 +7,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 import sys; from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d08a56c9-5408-4055-96f9-a472e139ab1f','version':4,
+  'outline':[[-123.8260986,46.1868845],[-123.8261131,46.1869915],[-123.8262713,46.1869812],[-123.826267,46.1869496],[-123.8266344,46.1869257],[-123.8266107,46.18675],[-123.8264356,46.1867613],[-123.8264325,46.1867384],[-123.8262402,46.1867508],[-123.8262429,46.186771],[-123.8261054,46.18678],[-123.8261137,46.1868411],[-123.8262512,46.1868322],[-123.8262604,46.1869005],[-123.8261911,46.186905],[-123.8261875,46.1868787],[-123.8260986,46.1868845]]},
+]
+footprints.use(FOOTPRINTS, name='Grace Episcopal Church and Rectory')
 from _oregon_helpers import finish,panels,band,T
 REF="84002957"; AZ=180
 # Text: Gothic Revival wood church 1885-86 steep gables, pointed-arch stained

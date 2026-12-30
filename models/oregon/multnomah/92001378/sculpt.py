@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 2f202189-555e-47ba-9015-e5e96b243c65 (queue area 353 m2, height 6.2, floors 2, score 34.3). Front edge 9 (9.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2f202189-555e-47ba-9015-e5e96b243c65','version':1,
+  'outline':[[-122.6583033,45.4330936],[-122.6582891,45.4331298],[-122.6583821,45.4331478],[-122.6583974,45.4331086],[-122.6584146,45.4331118],[-122.6584221,45.4330927],[-122.6584374,45.4330957],[-122.6584246,45.4331286],[-122.6585122,45.4331456],[-122.6585395,45.433076],[-122.6584261,45.433054],[-122.6584484,45.4329965],[-122.6584638,45.4329995],[-122.6584787,45.4329611],[-122.6584563,45.4329568],[-122.6584755,45.4329076],[-122.6583718,45.4328873],[-122.6583548,45.4329307],[-122.6583096,45.432922],[-122.6582918,45.432967],[-122.6583229,45.4329731],[-122.6582973,45.4330383],[-122.6582851,45.4330358],[-122.6582652,45.4330864],[-122.6583033,45.4330936]]},
+]
+footprints.use(FOOTPRINTS, name='Crumpacker, Maurice, House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Studio (contributing #2, separate footprint) NOT modeled.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _flathead_churn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7b9a53f6-0049-4412-bb6b-9751b74d19f8','version':1,
+  'outline':[[-113.9970459,48.5330228],[-113.99704,48.532923],[-113.9967604,48.5329303],[-113.9967663,48.53303],[-113.9970459,48.5330228]]},
+]
+footprints.use(FOOTPRINTS, name='Bull Head Lodge and Studio')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, panels, win
 REF = '84002465'; GERS = '7b9a53f6-0049-4412-bb6b-9751b74d19f8'

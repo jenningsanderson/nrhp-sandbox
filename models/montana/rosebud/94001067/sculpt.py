@@ -21,7 +21,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # NOT Main St row -- bank rematch flagged in index/review, not edited here.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t5_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b12993ba-f23a-4816-a2cb-69ea10e88da4','version':1,
+  'outline':[[-107.3752928,46.577347],[-107.3752896,46.5776131],[-107.3755969,46.5776148],[-107.3755985,46.577481],[-107.3754025,46.5774799],[-107.3754041,46.5773476],[-107.3752928,46.577347]]},
+]
+footprints.use(FOOTPRINTS, name='Bookman, J. A., General Store')
 from _big_horn_helpers import band, panels, win
 REF='94001067'; GERS='b12993ba-f23a-4816-a2cb-69ea10e88da4'
 b=B(REF, wall=(0.48,0.26,0.20), roof=(0.35,0.32,0.30), trim=(0.72,0.42,0.32), accent=(0.62,0.36,0.28))

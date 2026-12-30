@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint faeb387e 28.2x14.8m; north front = edge3, west=edge0, east=edge2.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'faeb387e-f940-4e50-98f4-bad408a09482','version':2,
+  'outline':[[-112.953587,46.1303401],[-112.9536809,46.1300938],[-112.9534954,46.1300598],[-112.9534015,46.1303061],[-112.953587,46.1303401]]},
+]
+footprints.use(FOOTPRINTS, name='Branscombe Automobile Machine Shop')
 from _big_horn_helpers import band,panels,win
 REF='00001522'; GERS='faeb387e-f940-4e50-98f4-bad408a09482'
 b=B(REF,wall=(0.52,0.32,0.24),roof=(0.30,0.28,0.26),trim=(0.62,0.42,0.32),accent=(0.40,0.24,0.18))

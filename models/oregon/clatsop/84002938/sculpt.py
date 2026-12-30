@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7b8aae45-5c06-46e5-88d7-37ecaa5abb4c','version':1,
+  'outline':[[-123.8297049,46.1888908],[-123.8300056,46.1888941],[-123.8300346,46.1889147],[-123.8301072,46.188866],[-123.8300966,46.1888589],[-123.8301024,46.1886009],[-123.8301114,46.1885979],[-123.8301185,46.1885932],[-123.8301232,46.1885871],[-123.8301249,46.1885803],[-123.8301235,46.1885735],[-123.8301191,46.1885673],[-123.8301122,46.1885624],[-123.8301034,46.1885592],[-123.8301059,46.1884496],[-123.8301206,46.1884497],[-123.8301219,46.1883921],[-123.8300428,46.1883912],[-123.8300426,46.1884009],[-123.8297172,46.1883973],[-123.8297142,46.1886568],[-123.8297049,46.1888908]]},
+]
+footprints.use(FOOTPRINTS, name='Astor Building')
 from _oregon_helpers import T, panels, band
 import _oregon_tranche1_helpers as H
 from _oregon_finish import finish

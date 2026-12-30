@@ -19,21 +19,17 @@ import json, math, struct, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual'))); sys.path.insert(0, str((_REPO / 'pipeline')))
 from manual_lib import Builder, plain_texture, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e19b22ed-b800-494b-9776-9d241bac3bb0','version':1,
+  'outline':[[-122.2283963,47.3093564],[-122.2283937,47.309215],[-122.2277734,47.3092212],[-122.2276779,47.3093981],[-122.2278569,47.3094438],[-122.2279043,47.3093548],[-122.2280696,47.3093532],[-122.2280696,47.3093981],[-122.2281194,47.3093976],[-122.2283538,47.3093953],[-122.2283538,47.3093569],[-122.2283963,47.3093564]]},
+]
+footprints.use(FOOTPRINTS)
 import build_nrhp_models as bm
 ROOT = _REPO
 REF, GERS = "82004221", "e19b22ed-b800-494b-9776-9d241bac3bb0"
 def wa_footprint(gers):
-    data = json.loads((ROOT/".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json").read_text())
-    b = [x for x in data if x["id"] == gers][0]; raw = bytes.fromhex(b["geometry_wkb_hex"])
-    e = "<" if raw[0] == 1 else ">"; assert struct.unpack_from(e+"I", raw, 1)[0] == 3
-    off = 5; nr = struct.unpack_from(e+"I", raw, off)[0]; off += 4; rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e+"I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e+"dd", raw, off+i*16) for i in range(n)]); off += n*16
-    ring = rings[0][:-1]
-    lon0 = sum(p[0] for p in ring)/len(ring); lat0 = sum(p[1] for p in ring)/len(ring)
-    print("ANCHOR", round(lon0, 7), round(lat0, 7))
-    return [[(lo-lon0)*111320*math.cos(math.radians(lat0)), (la-lat0)*110540] for lo, la in ring], b
+    return footprints.metres(gers), footprints.get(gers)
 def finish(B, wall, roof, accent, eave, total, note, tex):
     bm.facade_texture = plain_texture(tex); bm.OUT = ROOT/"models/washington/king/models-by-gers"
     bm.OUT.mkdir(parents=True, exist_ok=True)

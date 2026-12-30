@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ade9a455-b4d1-43c0-823b-f822ff8e9b6f','version':2,
+  'outline':[[-122.2397071,48.5041639],[-122.2395531,48.5041643],[-122.2395535,48.5042491],[-122.2394712,48.5042493],[-122.239472,48.5044111],[-122.2397298,48.5044119],[-122.239729,48.5042493],[-122.2397075,48.5042494],[-122.2397071,48.5041639]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '91000655'; GERS = 'ade9a455-b4d1-43c0-823b-f822ff8e9b6f'; NAME = 'US Post Office--Sedro Woolley Main'
 ANCHOR = (-122.2396154, 48.5042685)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -0.27  # local u axis, degrees from east

@@ -28,6 +28,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a9310083-b1dd-40ac-89ad-c0fd6cdfbf92','version':1,
+  'outline':[[-111.2974943,47.5051496],[-111.2979052,47.5051515],[-111.2979094,47.5047395],[-111.2974985,47.5047375],[-111.2974943,47.5051496]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "85002165", "a9310083-b1dd-40ac-89ad-c0fd6cdfbf92"
 CORNICE, PARAPET, TOP = 13.6, 14.4, 15.1
 FLOORS = [(5.0, 7.3), (8.1, 10.4), (11.2, 13.3)]  # upper window bands

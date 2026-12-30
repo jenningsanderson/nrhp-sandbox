@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS ea428a72-04dc-49a3-b02d-59c9885d14bf (queue area 792 m2, height 9.9, floors 2, score 34.7). Front edge 7 (26.4 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ea428a72-04dc-49a3-b02d-59c9885d14bf','version':1,
+  'outline':[[-122.6618661,45.5680433],[-122.661866,45.5680511],[-122.6619212,45.5680512],[-122.6619212,45.5680441],[-122.6620218,45.5680444],[-122.6620224,45.5679458],[-122.6620277,45.5679458],[-122.6620277,45.567942],[-122.661689,45.567941],[-122.6616892,45.5679095],[-122.6620248,45.5679105],[-122.6620254,45.5678059],[-122.6619069,45.5678055],[-122.6619069,45.5678003],[-122.6616851,45.5677997],[-122.6616849,45.5678291],[-122.6616005,45.5678288],[-122.6616004,45.5678521],[-122.6615825,45.5678521],[-122.6615816,45.5680095],[-122.6616542,45.5680098],[-122.661654,45.5680432],[-122.6617248,45.5680434],[-122.6617248,45.5680507],[-122.6617764,45.5680508],[-122.6617764,45.5680431],[-122.6618661,45.5680433]]},
+]
+footprints.use(FOOTPRINTS, name='Clovelly Garden Apartments')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

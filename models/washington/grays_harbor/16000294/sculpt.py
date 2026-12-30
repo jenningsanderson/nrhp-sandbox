@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d2baa7f0-04b2-4199-910c-250708e059b9','version':3,
+  'outline':[[-123.8187784,46.9731426],[-123.8192719,46.9728937],[-123.8191566,46.972795],[-123.8190091,46.97287],[-123.8187945,46.9726778],[-123.8184539,46.9728499],[-123.8187784,46.9731426]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='16000294'; NAME='Hotel Morck'; GERS='d2baa7f0-04b2-4199-910c-250708e059b9'
 ANCHOR=(-123.8189107,46.9728715)  # footprint vertex-mean, never NRHP locator

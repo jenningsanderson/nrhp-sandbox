@@ -18,7 +18,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # (Gem Saloon 808 Main, already claimed), e0e9ba09 E rejected (merged Genki block).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_batchc_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'81979e2a-8a9d-488d-b62b-bec588fa9668','version':4,
+  'outline':[[-115.3461811,47.5938662],[-115.3460711,47.5938461],[-115.345983,47.5940664],[-115.346093,47.5940864],[-115.3461811,47.5938662]]},
+]
+footprints.use(FOOTPRINTS, name='Tourist Hotel')
 from _big_horn_helpers import band, panels
 REF='86002765'; GERS='81979e2a-8a9d-488d-b62b-bec588fa9668'
 b=B(REF, wall=(0.62,0.42,0.32), roof=(0.35,0.33,0.31), trim=(0.80,0.72,0.60), accent=(0.72,0.60,0.46))

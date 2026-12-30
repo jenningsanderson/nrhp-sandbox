@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cac46292-8188-494f-9b89-0ce8ffaf20b5','version':1,
+  'outline':[[-122.3117102,47.5978873],[-122.3122052,47.5978915],[-122.3122065,47.5978232],[-122.3120793,47.5978221],[-122.3120796,47.5978099],[-122.3121462,47.5978105],[-122.3121484,47.5976948],[-122.3121641,47.597695],[-122.3121651,47.5976434],[-122.311944,47.5976415],[-122.3119408,47.5978098],[-122.3119191,47.5978096],[-122.3119221,47.5976474],[-122.3117147,47.5976456],[-122.3117102,47.5978873]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '82004245', 'cac46292-8188-494f-9b89-0ce8ffaf20b5', 'Nihon Go Gakko'

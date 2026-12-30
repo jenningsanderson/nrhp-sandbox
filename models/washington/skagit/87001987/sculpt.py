@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cebb2602-1fc3-4a72-9229-ddb936894291','version':1,
+  'outline':[[-122.3381872,48.4176574],[-122.3386161,48.4177579],[-122.3386777,48.4176467],[-122.3386585,48.4176239],[-122.3378169,48.4176173],[-122.3377664,48.4176923],[-122.338049,48.4177572],[-122.3380934,48.4176802],[-122.3381872,48.4176574]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '87001987'; GERS = 'cebb2602-1fc3-4a72-9229-ddb936894291'; NAME = 'Lincoln Theater and Commercial Block'
 ANCHOR = (-122.3382332, 48.4176791)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = -0.67  # local u axis, degrees from east

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 7320e3cd-70c1-4299-b26e-f6e4aac85744 (queue area 1997 m2, height 5.165261268615723, floors None, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 # HELD: HELD footprint 1997m2/69x56m vs house+veranda+addition ~570m2; polygon merges farmyard/adjacent masses, needs rematch/split
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7320e3cd-70c1-4299-b26e-f6e4aac85744','version':2,
+  'outline':[[-123.4321689,43.2642961],[-123.4323567,43.2642375],[-123.4322888,43.2640559],[-123.4323781,43.2640266],[-123.4323084,43.263882],[-123.4320509,43.2639524],[-123.4320831,43.2639992],[-123.4319919,43.2640227],[-123.4319651,43.2639836],[-123.4315271,43.264091],[-123.4315896,43.2642336],[-123.4316539,43.2642141],[-123.4316915,43.2642766],[-123.431788,43.2642531],[-123.4318739,43.2643899],[-123.4320616,43.2643391],[-123.4319812,43.2641985],[-123.4320992,43.2641672],[-123.4321689,43.2642961]]},
+]
+footprints.use(FOOTPRINTS, name='Curry, Nathaniel, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

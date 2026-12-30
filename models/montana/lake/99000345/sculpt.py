@@ -39,6 +39,12 @@ import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, write_model, ROOT, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'68b4f542-be35-4651-bea3-11043b1cb300','version':4,
+  'outline':[[-114.1974789,47.38515],[-114.197481,47.3851962],[-114.1976471,47.3851927],[-114.1976449,47.3851437],[-114.1976207,47.3851442],[-114.1976162,47.3850462],[-114.1975787,47.385047],[-114.1975775,47.3850226],[-114.197532,47.3850235],[-114.197533,47.3850462],[-114.1974982,47.3850469],[-114.197503,47.3851495],[-114.1974789,47.38515]]},
+]
+footprints.use(FOOTPRINTS)
 
 REF, GERS = "99000345", "68b4f542-be35-4651-bea3-11043b1cb300"
 NX0, NX1, NY0, NY1 = -4.52, 4.71, -8.34, 3.08      # nave

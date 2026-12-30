@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'490af31d-76c5-41d5-b8c7-691e1b8f4747','version':2,
+  'outline':[[-122.583095,45.9383329],[-122.5830569,45.9384086],[-122.5832851,45.9384643],[-122.5833066,45.9384216],[-122.5833608,45.9384348],[-122.5833775,45.9384018],[-122.583095,45.9383329]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='75001844'; NAME='Cedar Creek Grist Mill'; GERS='490af31d-76c5-41d5-b8c7-691e1b8f4747'
 ANCHOR=(-122.5832470,45.9384107)  # footprint vertex-mean, never NRHP locator

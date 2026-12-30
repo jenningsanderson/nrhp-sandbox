@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st clapboard frame squarish sandstone foundation, low hip roof central belvedere, formally placed corbelled brick chimneys either side, south tripartite facade central entry sidelights paired windows 4/4 elongated, boxed eaves frieze, full-length front porch coupled columns pedestals low hip roof; photos historic c1880s south, 1976 south, lithograph
 # Footprint-rooted on Overture GERS 4d3fd84d-87c9-4fc2-9800-ad5332462f47 (queue area 189 m2, height 5.7931389808654785, floors None, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4d3fd84d-87c9-4fc2-9800-ad5332462f47','version':3,
+  'outline':[[-122.6895253,42.1957286],[-122.6893831,42.1957273],[-122.6893813,42.1958365],[-122.6893544,42.1958363],[-122.6893536,42.195884],[-122.689427,42.1958847],[-122.6894275,42.1958538],[-122.6895231,42.1958547],[-122.6895253,42.1957286]]},
+]
+footprints.use(FOOTPRINTS, name='Walker, John P., House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

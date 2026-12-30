@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 64ef8786-36fe-483a-b928-aeffee991728 (queue area 165 m2, height 7.9, floors 1, score 34.1). Front edge 2 (179deg, 14.7 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'64ef8786-36fe-483a-b928-aeffee991728','version':1,
+  'outline':[[-122.6376127,45.5592507],[-122.6376138,45.559155],[-122.637614,45.5591353],[-122.637425,45.5591342],[-122.6374244,45.559184],[-122.6374318,45.5591841],[-122.6374313,45.5592355],[-122.6374924,45.5592359],[-122.6374925,45.5592303],[-122.6375638,45.5592307],[-122.6375636,45.5592504],[-122.6375795,45.5592505],[-122.6376127,45.5592507]]},
+]
+footprints.use(FOOTPRINTS, name='Northwestern Electric Company--Alberta Substation')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

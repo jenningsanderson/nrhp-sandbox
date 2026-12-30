@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'cd3e8caa-22ce-4b6e-8bd1-14c909d06fd1','version':2,
+  'outline':[[-114.0907756,46.5120034],[-114.0908425,46.5120116],[-114.0908716,46.5118994],[-114.0907653,46.5118863],[-114.0907642,46.5118908],[-114.0907453,46.5118885],[-114.0907352,46.5119273],[-114.0907537,46.5119296],[-114.0907523,46.5119351],[-114.0907921,46.5119399],[-114.0907756,46.5120034]]},
+]
+footprints.use(FOOTPRINTS, name='Fisher, Joseph, House')
 from _t4_helpers import F, finish
 # Joseph Fisher House, Stevensville. Text: wood frame 1st pyramidal cottage,
 # square massing pyramidal roof basically symmetrical, narrow clapboard

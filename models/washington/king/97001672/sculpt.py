@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0ab10fe1-455f-4a22-860b-7890168b2326','version':3,
+  'outline':[[-122.3254145,47.610988],[-122.3256411,47.6108949],[-122.3255687,47.610814],[-122.3255412,47.6108244],[-122.3255352,47.610818],[-122.325503,47.6108298],[-122.3254902,47.6108176],[-122.3253575,47.6108727],[-122.3253481,47.6108777],[-122.3253394,47.6108849],[-122.3253367,47.6108931],[-122.3253387,47.6109026],[-122.325344,47.6109116],[-122.3254145,47.610988]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '97001672', '0ab10fe1-455f-4a22-860b-7890168b2326', 'Dearborn, Henry H., House'

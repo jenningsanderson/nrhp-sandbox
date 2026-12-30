@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 897m2 bbox22x43m vs 20x45ft hall (84m2); merges campus buildings, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'d266e9de-3e87-4f60-81da-fe1f073e5e55','version':3,
+  'outline':[[-123.1093292,45.5211272],[-123.109581,45.52113],[-123.109581,45.5209972],[-123.1096047,45.5209972],[-123.1096047,45.5208561],[-123.109585,45.5208561],[-123.109581,45.5207399],[-123.1093213,45.5207371],[-123.1093292,45.5211272]]},
+]
+footprints.use(FOOTPRINTS, name='Tualatin Academy')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

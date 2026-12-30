@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7b306733-7f6e-4b58-8b99-280f59f00914','version':3,
+  'outline':[[-122.6707158,45.5625454],[-122.6709493,45.5625492],[-122.6709513,45.5624888],[-122.6709975,45.5624895],[-122.6710006,45.5623954],[-122.6709549,45.5623947],[-122.6709567,45.5623415],[-122.6708997,45.5623406],[-122.6709014,45.5622899],[-122.6707706,45.5622878],[-122.6707689,45.562338],[-122.6707159,45.5623371],[-122.6707134,45.5624148],[-122.6706244,45.5624134],[-122.6706224,45.5624746],[-122.6707028,45.5624758],[-122.6707021,45.5624972],[-122.6707174,45.5624974],[-122.6707158,45.5625454]]},
+]
+footprints.use(FOOTPRINTS, name='Wilson--Chambers Mortuary')
 from _t10_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import arch_front,gablet

@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1c8dde06-b9c7-402f-820c-758a634b50cd','version':2,
+  'outline':[[-114.0937544,46.5124251],[-114.0938433,46.5124348],[-114.0938776,46.5122846],[-114.0937887,46.512275],[-114.0937544,46.5124251]]},
+]
+footprints.use(FOOTPRINTS, name='McLaughlin, John, House')
 from _t4_helpers import F, finish
 # John McLaughlin House, Stevensville. Text: 1st wood frame pyramidal
 # cottage variant T-plan, pyramidal hip main + intersecting hip rear wing,

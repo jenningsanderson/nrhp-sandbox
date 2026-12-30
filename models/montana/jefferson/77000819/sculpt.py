@@ -27,6 +27,12 @@ import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ac67d3c9-d6ca-46a4-b1e6-2682474693b3','version':4,
+  'outline':[[-111.9128665,46.5677817],[-111.9127918,46.5677713],[-111.9126077,46.5684005],[-111.9123112,46.5683595],[-111.9122972,46.5684073],[-111.9126684,46.5684587],[-111.9128665,46.5677817]]},
+]
+footprints.use(FOOTPRINTS, name='Child, W. C., Ranch')
 REF="77000819"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.52,0.47,0.40), roof=(0.36,0.34,0.32), trim=(0.55,0.30,0.22), accent=(0.30,0.24,0.18))
 b.colors["brick"]=(0.52,0.30,0.22)

@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'39bf1f07-9542-465b-82ee-ea5857efbd01','version':3,
+  'outline':[[-122.609033,48.5165351],[-122.6090241,48.5169681],[-122.6091978,48.5169697],[-122.6092068,48.5165367],[-122.609033,48.5165351]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '87001935'; GERS = '39bf1f07-9542-465b-82ee-ea5857efbd01'; NAME = 'Great Northern Depot'
 ANCHOR = (-122.6091154, 48.5167524)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 89.2  # local u axis, degrees from east

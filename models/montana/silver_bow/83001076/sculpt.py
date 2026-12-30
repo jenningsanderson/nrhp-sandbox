@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
         _sys.path.insert(0, str(_p))
 # 83001076 Silver Bow Brewery Malt House MANUAL. Text+photos S/E+N/E: 2st coursed rubble stone 20x60ft N-S, cut quoins, hip rolled asphalt, 5 windows S, 6 E brick relieving arches stone sills, 2 E doors, S basement double door stone voussoirs, brick chimneys N inset + SE, washroom 15x15 NW not modeled. Match a9ad5457 8x19.7m size/orientation fit 61m; 3132 E-W rejected.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t4_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a9ad5457-a903-4354-b2a1-859ba053f3ad','version':4,
+  'outline':[[-112.64466,46.005829],[-112.64475,46.005832],[-112.644759,46.005658],[-112.644669,46.005656],[-112.64466,46.005829]]},
+]
+footprints.use(FOOTPRINTS, name='Silver Bow Brewery Malt House')
 from _big_horn_helpers import band,panels
 REF='83001076';GERS='a9ad5457-a903-4354-b2a1-859ba053f3ad'
 b=B(REF,wall=(0.62,0.56,0.47),roof=(0.34,0.32,0.30),trim=(0.80,0.75,0.66),accent=(0.55,0.38,0.30))

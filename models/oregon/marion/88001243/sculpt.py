@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1.5st Cape Cod Colonial weatherboard, central block N-S gables + front wing east gable (cross-gable read), facade bay 3 centre +2 side 8-light windows, 6/6 sash louvered shutters, recessed formal wing entrance Tuscan architrave, asphalt shingle roof, interior chimney at gable junction, rear studio additions; photos historic completed north front + earlier cottage
 # Footprint-rooted on Overture GERS 16fcb5b9-3ffb-4944-848a-cb32a88f3808 (queue area 91 m2, height 5.028465270996094, floors None, score 77.9); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'16fcb5b9-3ffb-4944-848a-cb32a88f3808','version':2,
+  'outline':[[-123.0447456,44.9281039],[-123.0449042,44.9281084],[-123.044908,44.9280427],[-123.0447494,44.9280382],[-123.0447456,44.9281039]]},
+]
+footprints.use(FOOTPRINTS, name='Marion County Housing Committee Demonstration House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

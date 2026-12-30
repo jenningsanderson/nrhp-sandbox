@@ -14,6 +14,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9800cb9d-97d4-4519-b4b3-ef4616d9404a','version':2,
+  'outline':[[-114.0906075,46.5059039],[-114.0906044,46.506033],[-114.0907987,46.5060353],[-114.0908004,46.5059659],[-114.0907531,46.5059654],[-114.0907535,46.5059484],[-114.0906896,46.5059476],[-114.0906906,46.5059035],[-114.0906759,46.5059034],[-114.0906765,46.5058772],[-114.0906234,46.5058766],[-114.0906227,46.5059041],[-114.0906075,46.5059039]]},
+]
+footprints.use(FOOTPRINTS, name='Fulton, Charles, House')
 from _finish_st import *
 b=B("91000742",wall=(0.88,0.85,0.78),roof=(0.42,0.40,0.38),trim=(0.95,0.93,0.88),accent=(0.35,0.30,0.25))
 b.colors["brick"]=(0.62,0.48,0.40)  # indep: photo chimneys pale, not saturated red

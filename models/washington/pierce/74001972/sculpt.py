@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'365c0005-8279-4b8c-b378-7072829e803d','version':2,
+  'outline':[[-122.5949078,47.171133],[-122.5947734,47.1710121],[-122.5946923,47.1710538],[-122.5948172,47.171166],[-122.5947913,47.1711794],[-122.5948118,47.1711978],[-122.5948382,47.1711842],[-122.5948273,47.1711744],[-122.5949078,47.171133]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '74001972'; GERS = '365c0005-8279-4b8c-b378-7072829e803d'; NAME = 'Steilacoom Catholic Church'

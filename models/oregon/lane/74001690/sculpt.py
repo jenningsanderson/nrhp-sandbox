@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e305d321-03fc-43c7-b178-3e48bbc14c0c','version':2,
+  'outline':[[-123.0650004,43.7952745],[-123.0649996,43.7951244],[-123.0649278,43.7951247],[-123.064927,43.7950705],[-123.0644796,43.7950684],[-123.0644882,43.7953878],[-123.06472,43.7953872],[-123.0647197,43.7953378],[-123.0646544,43.795338],[-123.0646541,43.7952755],[-123.0650004,43.7952745]]},
+]
+footprints.use(FOOTPRINTS, name='First Presbyterian Church')
 REF="74001690"; AZ=135
 # Evidence: First Presbyterian Cottage Grove, Pietro Belluschi 1948-51,
 # low massing, longitudinal nave block w/ flat roof gently rising in two

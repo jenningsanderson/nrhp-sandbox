@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS a28cd932-aa40-474b-80da-2b95208637fc (queue area 505 m2, height 5.010599136352539, floors None, score 40.0). Front edge 7 (7deg, 10.8 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a28cd932-aa40-474b-80da-2b95208637fc','version':4,
+  'outline':[[-123.0770843,45.2216331],[-123.0769242,45.2213933],[-123.0767924,45.221437],[-123.0768786,45.2215661],[-123.0768861,45.2215636],[-123.0769156,45.2216078],[-123.0767302,45.2216692],[-123.0767974,45.2217698],[-123.0769226,45.2217283],[-123.0768998,45.2216942],[-123.0770843,45.2216331]]},
+]
+footprints.use(FOOTPRINTS, name='Dayton Methodist Episcopal Church')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

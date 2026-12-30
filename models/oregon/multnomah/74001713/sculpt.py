@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7875038b-ce7c-4f4f-91f6-44552baa69cb','version':1,
+  'outline':[[-122.6911471,45.5346886],[-122.6911498,45.5346567],[-122.6910479,45.5346584],[-122.6910479,45.5346829],[-122.6908601,45.5346885],[-122.6908601,45.5348164],[-122.6910506,45.5348164],[-122.6910506,45.534837],[-122.6911579,45.5348351],[-122.6911579,45.5348145],[-122.6912544,45.5348126],[-122.6912544,45.5347844],[-122.6912866,45.5347844],[-122.6912759,45.5347487],[-122.691292,45.5347149],[-122.6912544,45.5347129],[-122.6912517,45.5346886],[-122.6911471,45.5346886]]},
+]
+footprints.use(FOOTPRINTS, name="St. Patrick's Roman Catholic Church and Rectory")
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="74001713"; AZ=215

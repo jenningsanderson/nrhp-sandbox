@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # South edges=1,3; east=edge4; north=edge5; west=edge0.
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1d73ca6e-0436-431b-aee1-d4a6937914ff','version':4,
+  'outline':[[-112.099909,45.870559],[-112.099924,45.870434],[-112.099629,45.870417],[-112.099638,45.870343],[-112.09947,45.870333],[-112.099446,45.870531],[-112.099909,45.870559]]},
+]
+footprints.use(FOOTPRINTS, name='Modern Hotel')
 from _big_horn_helpers import band,panels,win
 REF='11000951'; GERS='1d73ca6e-0436-431b-aee1-d4a6937914ff'
 b=B(REF,wall=(0.54,0.34,0.25),roof=(0.34,0.32,0.30),trim=(0.66,0.46,0.34),accent=(0.42,0.26,0.19))

@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st High Victorian Italianate brick 32.5x100ft long axis E-W east shopfronts Main St, segmental-arch 2nd windows architrave/belt, strip pilasters double bays, corbeled cornice parapet recessed panels 7 flues, cast-iron storefront columns corner entry, built-up flat roof, light brown paint off-white trim; photos east front, south side, detail
 # Footprint-rooted on Overture GERS 540f2a55-dac5-443a-bb02-e6072b532b0a (queue area 277 m2, height None, floors None, score 77.6); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'540f2a55-dac5-443a-bb02-e6072b532b0a','version':1,
+  'outline':[[-118.7864394,45.6706572],[-118.7864886,45.670736],[-118.7868288,45.6706324],[-118.7867799,45.6705537],[-118.7864394,45.6706572]]},
+]
+footprints.use(FOOTPRINTS, name='Hendricks Building (K.O.T.M.)')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

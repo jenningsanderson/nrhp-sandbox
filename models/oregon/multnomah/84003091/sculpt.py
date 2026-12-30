@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fbfd75a7-e805-4795-a0f3-de8c2ab3048b','version':2,
+  'outline':[[-122.6783597,45.5128197],[-122.6783641,45.5128116],[-122.6784462,45.5128335],[-122.6785156,45.512706],[-122.6787168,45.5123368],[-122.678635,45.5123149],[-122.678639,45.5123075],[-122.6784009,45.5122441],[-122.6783969,45.5122515],[-122.6780854,45.5121691],[-122.6780916,45.5121576],[-122.6779227,45.5121132],[-122.6779166,45.5121246],[-122.6778857,45.5121165],[-122.677824,45.5122293],[-122.6777372,45.5122073],[-122.6776603,45.5123443],[-122.6775927,45.5124872],[-122.6776794,45.5125092],[-122.6776164,45.5126133],[-122.6776475,45.5126214],[-122.6776437,45.5126287],[-122.6778111,45.5126728],[-122.677815,45.5126656],[-122.6781296,45.5127491],[-122.6781253,45.5127571],[-122.6783597,45.5128197]]},
+]
+footprints.use(FOOTPRINTS, name='Taylor, Peter, House and Haehlen, Gotlieb, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge
 from _oregon_finish import finish

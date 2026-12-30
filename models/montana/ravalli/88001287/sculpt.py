@@ -23,6 +23,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'7ea887c8-ee42-49cf-8ed2-fd8814a2930c','version':2,
+  'outline':[[-114.171933,46.2551409],[-114.1720204,46.2551398],[-114.1720185,46.255071],[-114.171936,46.255072],[-114.1719317,46.2549082],[-114.1717516,46.2549104],[-114.1717572,46.2551264],[-114.1719325,46.2551242],[-114.171933,46.2551409]]},
+]
+footprints.use(FOOTPRINTS, name='VFW Club')
 from _independent_review_helpers import *
 ROOT=_REPO
 REF="88001287"; EAVE=4.1; TOTAL=8.6; AZ=315

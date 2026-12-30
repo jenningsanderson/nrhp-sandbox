@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'1de3cd1f-eef0-4309-9b70-fa8f9b9f2ff3','version':1,
+  'outline':[[-122.7027169,45.5075903],[-122.7027727,45.507594],[-122.7027781,45.5075594],[-122.7028048,45.5075589],[-122.7028052,45.5075698],[-122.7028609,45.5075703],[-122.7028608,45.5075656],[-122.702912,45.5075647],[-122.7029135,45.5075474],[-122.7029491,45.5075467],[-122.7029509,45.5074778],[-122.7028574,45.5074795],[-122.7028571,45.5074717],[-122.7026611,45.5074739],[-122.7026593,45.5074849],[-122.702626,45.5074871],[-122.7026263,45.5075529],[-122.7026508,45.5075524],[-122.7026523,45.5075916],[-122.7027169,45.5075903]]},
+]
+footprints.use(FOOTPRINTS, name='Malarkey, Daniel J., House')
 REF='93000450'; EAVE=6.4; TOTAL=9.2; AZ=35
 b=B(REF,wall=(0.82,0.78,0.68),roof=(0.38,0.34,0.30),trim=(0.93,0.90,0.84),accent=(0.25,0.28,0.30))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

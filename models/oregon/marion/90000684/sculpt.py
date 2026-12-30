@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dc93a57b-9db8-4e51-896b-b6b454f49d0d','version':2,
+  'outline':[[-123.0505383,44.9258333],[-123.0506447,44.9258366],[-123.0506467,44.9258019],[-123.050674,44.9258031],[-123.050675,44.9257965],[-123.0507483,44.9257982],[-123.0507513,44.9257477],[-123.0507933,44.9257229],[-123.0507972,44.9256638],[-123.0508853,44.9256618],[-123.0508856,44.9255652],[-123.0507819,44.9255653],[-123.0507793,44.9256343],[-123.0507132,44.9256345],[-123.0507166,44.9256907],[-123.050697,44.9257016],[-123.050689,44.9256991],[-123.0506826,44.925698],[-123.0506747,44.9256984],[-123.0506683,44.9257002],[-123.0506639,44.9257019],[-123.0506594,44.9257052],[-123.0506557,44.9257091],[-123.0506546,44.9257145],[-123.050457,44.9257088],[-123.050456,44.925733],[-123.050429,44.925732],[-123.0504271,44.9257865],[-123.0504488,44.9257859],[-123.0504478,44.925791],[-123.0505375,44.925794],[-123.0505383,44.9258333]]},
+]
+footprints.use(FOOTPRINTS, name='Livesley, T. A., House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

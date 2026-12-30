@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS f8f52dc6-6377-4114-b41e-ccebcd683021 (queue area 195 m2, height 5.295156478881836, floors None, score 74.2).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f8f52dc6-6377-4114-b41e-ccebcd683021','version':2,
+  'outline':[[-122.6120583,45.3601287],[-122.612072,45.3601291],[-122.6121527,45.360139],[-122.612167,45.3600894],[-122.6122246,45.3600967],[-122.6122474,45.360021],[-122.6122054,45.360017],[-122.6122107,45.36],[-122.6121893,45.359998],[-122.6121906,45.3599865],[-122.6121613,45.3599588],[-122.6121244,45.3599546],[-122.6120814,45.3599687],[-122.6120766,45.3599995],[-122.6120861,45.3600047],[-122.6120583,45.3601287]]},
+]
+footprints.use(FOOTPRINTS, name='Lewthwaite--Moffatt House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='93001501'; AZ=90; EAVE=7.0; TOTAL=10.6; FRONT=14

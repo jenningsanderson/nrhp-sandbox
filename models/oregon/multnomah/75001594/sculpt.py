@@ -9,6 +9,12 @@ import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _or4_helpers import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'77a416cc-1720-4d15-851d-d57cd5bf8329','version':1,
+  'outline':[[-122.6821318,45.5165695],[-122.6821459,45.5165732],[-122.6821781,45.5165135],[-122.6821709,45.5165116],[-122.6822321,45.5163981],[-122.6822399,45.5164002],[-122.6822788,45.5163281],[-122.6821838,45.516303],[-122.6821806,45.516309],[-122.6820086,45.5162634],[-122.6820109,45.516259],[-122.6819215,45.5162353],[-122.6818834,45.5163057],[-122.6818222,45.5164192],[-122.68179,45.5164789],[-122.6818795,45.5165026],[-122.6820515,45.5165482],[-122.6821318,45.5165695]]},
+]
+footprints.use(FOOTPRINTS, name='First Congregational Church')
 REF="75001594"; AZ=180  # indep: front elevation, window+doors between towers as photo
 # Evidence: First Congregational Portland, Venetian/Italian Gothic (Ruskin),
 # basaltic rock broken ashlar + Tenino sandstone trim, 94x98ft, auditorium

@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ada99daa-e9ae-4092-8c49-d75f7b07f346','version':1,
+  'outline':[[-120.4714009,47.8642551],[-120.4714825,47.8642523],[-120.4714782,47.8641976],[-120.4713966,47.8642004],[-120.4714009,47.8642551]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '90001913'; GERS = 'ada99daa-e9ae-4092-8c49-d75f7b07f346'; NAME = 'Tyee Mountain Lookout'
 ANCHOR = (-120.4714395, 47.8642263)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 2.91  # local u axis, degrees from east

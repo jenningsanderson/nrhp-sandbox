@@ -24,6 +24,12 @@ from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 sys.path.insert(0, str((_REPO / 'pipeline')))
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'223e1a86-718f-4444-b60e-adbf084c0cd5','version':2,
+  'outline':[[-114.310251,48.206281],[-114.310286,48.206426],[-114.310403,48.206413],[-114.310398,48.206391],[-114.310454,48.206385],[-114.310424,48.206262],[-114.310251,48.206281]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import footprint, plain_texture, P
 from manual_common import Builder
 

@@ -23,6 +23,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'87e8aba7-ce5c-486a-9571-2fa5442d9c95','version':4,
+  'outline':[[-108.9097445,45.3930792],[-108.9096801,45.393078],[-108.9096807,45.393064],[-108.9095789,45.393062],[-108.9095761,45.3931297],[-108.9097423,45.393133],[-108.9097445,45.3930792]]},
+]
+footprints.use(FOOTPRINTS, name='McCall, Tracy, House')
 from _batch2_finish import finish, panels, gable_prism, hip_roof_bbox
 
 b = B("92001782", wall=(0.52, 0.31, 0.23), roof=(0.46, 0.40, 0.34),

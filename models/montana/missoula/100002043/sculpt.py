@@ -23,6 +23,12 @@ import math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'799f906d-34c9-4b81-88a6-b41810d67adc','version':1,
+  'outline':[[-114.4157826,46.7357326],[-114.4157832,46.7357779],[-114.4158504,46.7357774],[-114.4158497,46.7357322],[-114.4157826,46.7357326]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "100002043", "799f906d-34c9-4b81-88a6-b41810d67adc"
 H=2.135; EAVE=2.95; TOP=4.60
 def beam(B,a,b,r=0.025,mat="accent"):

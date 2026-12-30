@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'633e45d7-147d-419c-89ab-7e220c1aec33','version':3,
+  'outline':[[-122.9095546,46.145241],[-122.9099851,46.145324],[-122.9100463,46.1451716],[-122.9096158,46.1450886],[-122.9095546,46.145241]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='91000646'; NAME='US Post Office--Kelso Main'; GERS='633e45d7-147d-419c-89ab-7e220c1aec33'
 ANCHOR=(-122.9098005,46.1452063)  # footprint vertex-mean, never NRHP locator

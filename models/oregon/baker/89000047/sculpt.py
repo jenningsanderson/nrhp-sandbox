@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c9ca606f-51ef-49f2-89dd-efe4771d1193','version':2,
+  'outline':[[-117.834682,44.780339],[-117.8346817,44.7803623],[-117.8344734,44.780361],[-117.8344719,44.7804832],[-117.8348628,44.7804857],[-117.834863,44.7804695],[-117.8348974,44.7804697],[-117.8348973,44.7804835],[-117.8349184,44.7805056],[-117.8350621,44.7805057],[-117.8350624,44.7803477],[-117.8349218,44.7803476],[-117.8348981,44.7803669],[-117.834898,44.7803784],[-117.8348656,44.7803782],[-117.8348672,44.780237],[-117.8349515,44.7802374],[-117.8349528,44.7801184],[-117.834837,44.7801178],[-117.8348373,44.7800909],[-117.8348377,44.780056],[-117.8347001,44.7800553],[-117.8346998,44.78009],[-117.8346995,44.780117],[-117.83457,44.7801163],[-117.8345687,44.7802381],[-117.8346828,44.7802387],[-117.8346825,44.7802674],[-117.8346614,44.7802804],[-117.8346604,44.7803239],[-117.834682,44.780339]]},
+]
+footprints.use(FOOTPRINTS, name='St. Elizabeth Hospital (Old)')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
 from _oregon_review_helpers import gablet,arch_front

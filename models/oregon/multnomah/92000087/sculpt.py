@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st+attic Queen Anne cottage 59x22ft weatherboard, steep shingled gable, prominent cutaway bays west(front)+south fishscale gables, front porch, tall windows ornate trim, 2 fluted end chimneys at apex, raised bank/daylight basement; photos front/south bays, rear addition
 # Footprint-rooted on Overture GERS 11046b0f-7563-4aae-9f0f-1f4a4276f5f3 (queue area 145 m2, height 8.1, floors 2, score 77.7); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'11046b0f-7563-4aae-9f0f-1f4a4276f5f3','version':1,
+  'outline':[[-122.6533265,45.5382259],[-122.6533262,45.5381197],[-122.6532303,45.5381198],[-122.6532303,45.5381449],[-122.6531965,45.5381449],[-122.6531966,45.5381584],[-122.6531402,45.5381585],[-122.6531404,45.5382262],[-122.6533265,45.5382259]]},
+]
+footprints.use(FOOTPRINTS, name='Roome--Stearns House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'48e8c067-e88b-4fb7-ad56-f7d945b54ac3','version':1,
+  'outline':[[-122.6596636,45.4395619],[-122.6596409,45.4396215],[-122.6599667,45.4396829],[-122.6599908,45.4396193],[-122.6598303,45.4395892],[-122.6598338,45.4395798],[-122.6597957,45.4395725],[-122.659862,45.4393987],[-122.6598545,45.4393972],[-122.6598591,45.4393848],[-122.6597814,45.43937],[-122.6597765,45.4393833],[-122.6597682,45.4393818],[-122.6597317,45.4394777],[-122.6597215,45.4394757],[-122.6597002,45.4395313],[-122.6597175,45.4395345],[-122.659704,45.4395696],[-122.6596636,45.4395619]]},
+]
+footprints.use(FOOTPRINTS, name='McGraw, Donald and Ruth, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

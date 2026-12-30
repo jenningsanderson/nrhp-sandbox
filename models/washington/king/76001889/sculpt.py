@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9f3029a8-ded7-41e6-8be9-cfa8da0cf5c4','version':1,
+  'outline':[[-122.3314827,47.6053592],[-122.3316349,47.6055263],[-122.3319396,47.6054],[-122.331693,47.6051295],[-122.3315892,47.6050156],[-122.3313715,47.6051058],[-122.3313176,47.6051281],[-122.3313934,47.6052112],[-122.3313763,47.6052183],[-122.3314185,47.6052651],[-122.331495,47.605354],[-122.3314827,47.6053592]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '76001889', '9f3029a8-ded7-41e6-8be9-cfa8da0cf5c4', 'Rainier Club'

@@ -17,28 +17,16 @@ HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q / "pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
 from sculpt_lib import UVSculptor, uv_transform, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0f45f8d1-a932-49ce-be2f-783edd6ef879','version':3,
+  'outline':[[-122.7679432,48.1118685],[-122.7679197,48.1118641],[-122.7678978,48.1118722],[-122.7678933,48.1118904],[-122.7677339,48.1119565],[-122.7677091,48.1119527],[-122.7676886,48.1119612],[-122.7676845,48.1119752],[-122.7676962,48.111989],[-122.7677184,48.1119925],[-122.7677242,48.1119901],[-122.7677284,48.1119945],[-122.7676168,48.1120415],[-122.7676114,48.1120359],[-122.7675188,48.1120751],[-122.7674614,48.112101],[-122.7674662,48.1121046],[-122.7674504,48.1121109],[-122.7674458,48.112119],[-122.7674508,48.11213],[-122.7674567,48.1121354],[-122.7674658,48.1121383],[-122.7674752,48.1121388],[-122.767485,48.1121371],[-122.767494,48.1121335],[-122.7675091,48.1121487],[-122.7674947,48.1121556],[-122.7675665,48.1122297],[-122.7675804,48.1122433],[-122.7675771,48.1122491],[-122.7675755,48.1122558],[-122.7675761,48.1122617],[-122.7675816,48.11227],[-122.7675918,48.1122737],[-122.7676016,48.1122745],[-122.7676107,48.1122738],[-122.7676172,48.1122718],[-122.7676226,48.1122683],[-122.767627,48.1122628],[-122.7676296,48.1122574],[-122.7676288,48.112252],[-122.7677705,48.1121924],[-122.7677727,48.1121902],[-122.7677732,48.1121872],[-122.7677719,48.1121842],[-122.7677687,48.1121813],[-122.7677633,48.1121796],[-122.7677584,48.1121794],[-122.7677463,48.1121665],[-122.7678085,48.1121401],[-122.7678328,48.1121656],[-122.7678417,48.1121683],[-122.7678534,48.1121698],[-122.7678626,48.1121681],[-122.7678946,48.1121543],[-122.7678983,48.1121493],[-122.7679005,48.1121445],[-122.7678998,48.1121402],[-122.7680651,48.11207],[-122.7680884,48.1120744],[-122.7681071,48.1120665],[-122.7681155,48.112051],[-122.7681029,48.1120368],[-122.7680771,48.1120352],[-122.7679488,48.1118989],[-122.7679551,48.1118813],[-122.7679432,48.1118685]]},
+]
+footprints.use(FOOTPRINTS)
 
 def footprint_pts():
-    """Overture 2026-12-16.0 footprint from WA cache (refilled if missing),
-    re-rooted at ring vertex-mean sculpt origin."""
-    cache = ROOT / ".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json"
-    data = json.loads(cache.read_text()) if cache.exists() else []
-    rows = data["buildings"] if isinstance(data, dict) else data
-    hit = [x for x in rows if x["id"] == GERS]
-    if not hit:
-        sys.path.insert(0, str(ROOT))
-        from pipeline.footprints import ensure
-        ensure("washington", GERS)
-        data = json.loads(cache.read_text()); rows = data["buildings"] if isinstance(data, dict) else data
-        hit = [x for x in rows if x["id"] == GERS]
-    raw = bytes.fromhex(hit[0]["geometry_wkb_hex"]); e = "<" if raw[0] == 1 else ">"
-    off = 5; nr = struct.unpack_from(e + "I", raw, off)[0]; off += 4; rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e + "dd", raw, off + i * 16) for i in range(n)]); off += n * 16
-    ring = rings[0][:-1]
-    lon0 = sum(p[0] for p in ring) / len(ring); lat0 = sum(p[1] for p in ring) / len(ring)
-    return [[(lo - lon0) * 111320 * math.cos(math.radians(lat0)), (la - lat0) * 110540] for lo, la in ring]
+    """Outline in metres from the mean of its points."""
+    return footprints.metres()
 
 PTS = footprint_pts()
 T, _th = uv_transform(ANGLE)

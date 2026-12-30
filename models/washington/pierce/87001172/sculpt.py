@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9331becb-3a79-4955-9391-9959d72316ca','version':3,
+  'outline':[[-122.2360751,47.1411097],[-122.2360907,47.1410059],[-122.235865,47.1409902],[-122.2358536,47.141066],[-122.2357793,47.1410609],[-122.2357704,47.1411205],[-122.2357823,47.1411213],[-122.2357675,47.1412202],[-122.2358213,47.1412239],[-122.2358204,47.1412298],[-122.2360546,47.141246],[-122.2360686,47.1411529],[-122.236098,47.1411549],[-122.2361044,47.1411118],[-122.2360751,47.1411097]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '87001172'; GERS = '9331becb-3a79-4955-9391-9959d72316ca'; NAME = 'McMillin School'

@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 9850d188-fc36-459e-92c5-cbaa5af031da (queue area 236 m2, height 9.9, floors 3, score 76.5). Front edge 6 (S, 5.3 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9850d188-fc36-459e-92c5-cbaa5af031da','version':1,
+  'outline':[[-122.6963269,45.5224718],[-122.6964021,45.5224711],[-122.6964013,45.5224255],[-122.6964895,45.5224247],[-122.6964864,45.5222473],[-122.6964187,45.5222478],[-122.6964192,45.5222793],[-122.6963509,45.5222798],[-122.6963517,45.5223235],[-122.6963341,45.5223236],[-122.696335,45.5223735],[-122.6963533,45.5223734],[-122.6963535,45.5223877],[-122.6963378,45.5223879],[-122.696338,45.5223963],[-122.6963326,45.5223977],[-122.6963293,45.5223996],[-122.6963269,45.5224019],[-122.6963257,45.5224054],[-122.6963269,45.5224718]]},
+]
+footprints.use(FOOTPRINTS, name='Stratton-Cornelius House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='78002322'; AZ=35; EAVE=9.6; TOTAL=13.2; FRONT=6

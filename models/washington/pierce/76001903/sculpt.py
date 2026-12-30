@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'de42e136-cdb3-4c0d-9c83-f86e489e9897','version':2,
+  'outline':[[-122.467308,47.2743754],[-122.4673115,47.2746517],[-122.4675095,47.2746505],[-122.467506,47.2743747],[-122.4674277,47.2743751],[-122.4674274,47.2743532],[-122.4673849,47.2743535],[-122.467385,47.2743642],[-122.467361,47.2743643],[-122.4673612,47.2743751],[-122.467308,47.2743754]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '76001903'; GERS = 'de42e136-cdb3-4c0d-9c83-f86e489e9897'; NAME = 'Slavonian Hall'

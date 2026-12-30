@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0e415fc8-7d45-4811-9d5c-2f2ae80e1c24','version':3,
+  'outline':[[-118.3821662,47.1262899],[-118.3820111,47.126204],[-118.3819166,47.126283],[-118.3820718,47.1263689],[-118.3821662,47.1262899]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '82004192'; GERS = '0e415fc8-7d45-4811-9d5c-2f2ae80e1c24'; NAME = 'Ritzville Carnegie Library'

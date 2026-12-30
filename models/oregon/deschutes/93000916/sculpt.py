@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'58f4b80d-a6ec-4ab9-a82a-93269d0c5e87','version':3,
+  'outline':[[-121.3164722,44.0565788],[-121.3167712,44.0563094],[-121.3166194,44.0562224],[-121.3164945,44.0563349],[-121.3160677,44.0560902],[-121.3161959,44.0559747],[-121.3160283,44.0558786],[-121.3157256,44.0561513],[-121.315793,44.05619],[-121.3158067,44.0561777],[-121.3159987,44.0562878],[-121.315976,44.0563082],[-121.3160322,44.0563405],[-121.3159962,44.0563729],[-121.3160631,44.0564114],[-121.3161174,44.0564425],[-121.3161533,44.0564103],[-121.3161885,44.0564304],[-121.3162111,44.0564101],[-121.3164007,44.0565188],[-121.3163878,44.0565304],[-121.3164722,44.0565788]]},
+]
+footprints.use(FOOTPRINTS, name='Bend High School')
 from _t10_helpers import *
 from _oregon_finish import finish
 REF='93000916'; AZ=90

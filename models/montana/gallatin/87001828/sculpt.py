@@ -22,9 +22,15 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Assumptive flagged. ML height 4.93 rejected for 2.5 storeys: eave 6.0/ridge 9.2.
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _gallatin_churn_builder import B, finish, ROOT, FOOTPRINTS
+from _gallatin_churn_builder import B, finish, ROOT, PLANS
+import footprints
+FOOTPRINTS=[
+ {'gersId':'366a865f-f021-4336-8e02-650994fa75f9','version':2,
+  'outline':[[-111.0469012,45.6711081],[-111.047077,45.6711101],[-111.0470794,45.6710043],[-111.0469037,45.6710023],[-111.0469012,45.6711081]]},
+]
+footprints.use(FOOTPRINTS)
 from _oregon_tranche1_helpers import panels, band, gable_prism, dormer, prism
-REF='87001828'; GERS=FOOTPRINTS[REF][1]
+REF='87001828'; GERS=PLANS[REF][1]
 b=B(REF, wall=(0.52,0.30,0.22), roof=(0.24,0.20,0.17), trim=(0.88,0.84,0.74), accent=(0.15,0.19,0.23))
 b.colors['brick']=(0.52,0.30,0.22); b.colors['siding']=(0.82,0.78,0.68)
 EAVE,RIDGE=6.0,9.2

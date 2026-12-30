@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dd5574ce-312f-4453-b49a-d7e314d552b5','version':1,
+  'outline':[[-122.3371379,47.604881],[-122.3370913,47.6048308],[-122.3369376,47.604895],[-122.336936,47.6049081],[-122.3369735,47.6049099],[-122.3369877,47.6049265],[-122.3369841,47.604942],[-122.336915,47.6049704],[-122.336891,47.6049652],[-122.3368815,47.6049513],[-122.3368891,47.6049364],[-122.3368754,47.604921],[-122.336709,47.6049906],[-122.3368356,47.6051282],[-122.3372183,47.6049694],[-122.3371735,47.6049202],[-122.3371379,47.604881]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '82004235', 'dd5574ce-312f-4453-b49a-d7e314d552b5', 'Globe Building, Beebe Building and Hotel Cecil'

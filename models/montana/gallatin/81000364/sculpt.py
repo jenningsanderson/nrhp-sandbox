@@ -15,7 +15,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Judge footprint-fit 2/5 HELD pending footprint merge/redraw. Cement-plant
 # candidates S (380d/d122 >1100m2) rejected oversize/industrial.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9efa0320-f513-4814-a681-ca7fe9061d3c','version':4,
+  'outline':[[-111.4747969,45.9492943],[-111.4746711,45.9493462],[-111.4747094,45.9493911],[-111.4748352,45.9493392],[-111.4747969,45.9492943]]},
+]
+footprints.use(FOOTPRINTS, name='Trident School')
 from _big_horn_helpers import band,panels
 REF='81000364'; GERS='9efa0320-f513-4814-a681-ca7fe9061d3c'
 b=B(REF,wall=(0.86,0.82,0.72),roof=(0.40,0.37,0.34),trim=(0.62,0.50,0.38),accent=(0.70,0.62,0.50))

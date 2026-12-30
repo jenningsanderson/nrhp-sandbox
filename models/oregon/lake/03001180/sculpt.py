@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS c233f190-974c-47bc-9445-50b1d552e944 (queue area 61 m2, height None, floors None, score 34.5). Front edge 1 (9.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c233f190-974c-47bc-9445-50b1d552e944','version':1,
+  'outline':[[-120.3612307,42.1952355],[-120.3612318,42.1953137],[-120.361341,42.1953129],[-120.3613405,42.1952774],[-120.3612956,42.1952777],[-120.361295,42.195235],[-120.3612307,42.1952355]]},
+]
+footprints.use(FOOTPRINTS, name='Lake County Round Sale Barn')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

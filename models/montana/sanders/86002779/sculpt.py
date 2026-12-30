@@ -9,6 +9,12 @@ import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'10629857-fd0f-43f9-b9a1-30c610919a35','version':4,
+  'outline':[[-115.3520112,47.5976951],[-115.3517889,47.5976617],[-115.3517354,47.5978237],[-115.3517978,47.5978331],[-115.3518114,47.5977917],[-115.3518932,47.597804],[-115.3518918,47.5978083],[-115.35197,47.5978201],[-115.3520112,47.5976951]]},
+]
+footprints.use(FOOTPRINTS, name='Griffen House')
 def finish(b,eave,total,evidence,gaps,mismatch=None,held=None):
  rec=record(REF); gers=rec["match"]["gers"]
  out=ROOT/"models/montana/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)

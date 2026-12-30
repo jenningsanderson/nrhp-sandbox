@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c67a5a53-2750-4017-8ecd-1494510a64d8','version':2,
+  'outline':[[-123.0282941,44.9324342],[-123.0283146,44.9324338],[-123.0283105,44.9323449],[-123.0283056,44.932238],[-123.0282794,44.9322386],[-123.0282762,44.9321692],[-123.0281655,44.9321718],[-123.0281688,44.9322438],[-123.0281374,44.9322445],[-123.0281396,44.9322931],[-123.0281106,44.9322938],[-123.028113,44.9323463],[-123.0281155,44.9324009],[-123.0281451,44.9324003],[-123.0281469,44.932439],[-123.0281869,44.9324381],[-123.0281902,44.9325082],[-123.0282974,44.9325057],[-123.0282941,44.9324342]]},
+]
+footprints.use(FOOTPRINTS, name='Salem Southern Pacific Railroad Station')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="10000015"; AZ=-60

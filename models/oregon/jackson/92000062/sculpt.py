@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 1st Craftsman bungalow wood frame, gable-on-hip roof transverse NE sunroom/garage gable, full-width front porch under main roof massive cut sandstone porch/piers, stippled stucco below watertable, scrolled eave brackets, full basement; photos front porch, front elevation truss gable, side, rear sunroom
 # Footprint-rooted on Overture GERS bea80fc7-3ca2-4287-82f0-da103fe973f7 (queue area 211 m2, height 5.3207197189331055, floors None, score 77.4); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'bea80fc7-3ca2-4287-82f0-da103fe973f7','version':3,
+  'outline':[[-122.7169634,42.1963713],[-122.7169228,42.1964837],[-122.7169988,42.1964988],[-122.7170062,42.1964784],[-122.7171463,42.1965062],[-122.7171796,42.1964142],[-122.7169634,42.1963713]]},
+]
+footprints.use(FOOTPRINTS, name='Peil, Emil and Alice Applegate, House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

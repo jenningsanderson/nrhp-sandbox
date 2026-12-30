@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st brick/stucco Commercial 50x85ft 31ft south Court St facade, storefront leaded transoms awning, arched 2nd windows, parapet; historic photos.
 # Footprint-rooted on Overture GERS 22b756f9-32eb-47cf-90a4-254a03b80063 (queue area 464 m2, height None, floors 3, score 78.4).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'22b756f9-32eb-47cf-90a4-254a03b80063','version':1,
+  'outline':[[-123.0388883,44.9416816],[-123.0390173,44.9414244],[-123.0388342,44.9413785],[-123.0388293,44.9413895],[-123.0387053,44.9416356],[-123.0388883,44.9416816]]},
+]
+footprints.use(FOOTPRINTS, name='Paulus, Christopher, Building')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

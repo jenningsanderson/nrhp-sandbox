@@ -23,6 +23,12 @@ import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fe66489a-c413-4e9c-9057-c35f1ff566f8','version':2,
+  'outline':[[-108.503829,45.7807045],[-108.5039919,45.7808682],[-108.504241,45.7807476],[-108.5040782,45.780584],[-108.503829,45.7807045]]},
+]
+footprints.use(FOOTPRINTS, name='Armour Cold Storage')
 ROOT = _REPO
 REF = "04000670"; rec = record(REF)
 b = B(REF, wall=(0.48,0.24,0.18), roof=(0.30,0.29,0.28), trim=(0.82,0.78,0.70), accent=(0.2,0.2,0.2))

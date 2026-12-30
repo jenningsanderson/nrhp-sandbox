@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # rejected contains 611 N Cody, duplicate with Boyum resolved by address).
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _big_horn_builder import B, finish, ROOT
+from footprint_builder import B, finish, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f4c610a6-cb3e-4819-8491-2ec6257b1754','version':4,
+  'outline':[[-107.6098662,45.7345995],[-107.6100217,45.7345967],[-107.6100173,45.7344763],[-107.6098618,45.734479],[-107.6098662,45.7345995]]},
+]
+footprints.use(FOOTPRINTS, name='Sullivan Rooming House')
 from _oregon_tranche1_helpers import gable_prism
 from _big_horn_helpers import band, panels, gable_dormer, screen_porch, win
 REF='91000372'; GERS='f4c610a6-cb3e-4819-8491-2ec6257b1754'

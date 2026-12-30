@@ -18,6 +18,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
+import footprints
+FOOTPRINTS=[
+ {'gersId':'67a90057-09ef-4ddd-bad5-a78a7fca5f5a','version':3,
+  'outline':[[-122.3471899,47.6139214],[-122.3468921,47.6141529],[-122.3471766,47.6143192],[-122.3471846,47.614313],[-122.3474699,47.6140913],[-122.3474745,47.6140877],[-122.3471899,47.6139214]]},
+]
+footprints.use(FOOTPRINTS, name='Bell Apartments')
 REF='74001957'; EAVE=18.0
 b=B(REF,wall=(0.62,0.34,0.22),roof=(0.30,0.27,0.25),trim=(0.70,0.42,0.28),accent=(0.15,0.19,0.23))
 b.colors['stone']=(0.48,0.42,0.38)

@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2c14e7ea-e664-4262-8f99-53ffcf9c7848','version':2,
+  'outline':[[-114.0819562,46.5124435],[-114.0824018,46.5124629],[-114.0824243,46.5122183],[-114.0819505,46.5121977],[-114.0819372,46.5123424],[-114.0819654,46.5123437],[-114.0819562,46.5124435]]},
+]
+footprints.use(FOOTPRINTS, name='Bitter Root Cooperative Creamery')
 from _t4_helpers import F, finish
 # Bitter Root Cooperative Creamery, Stevensville. Text: 1911 original N
 # single-story gable 32x108ft rock-faced cast concrete block painted gray,

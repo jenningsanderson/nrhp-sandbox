@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
+from footprint_builder import B,record
+import footprints
+FOOTPRINTS=[
+ {'gersId':'56c4661d-2406-4f69-8706-4d45758950f7','version':4,
+  'outline':[[-118.3908747,45.9332604],[-118.3908738,45.9332287],[-118.3905467,45.9332328],[-118.390552,45.933435],[-118.3913737,45.9334247],[-118.3913721,45.933365],[-118.3916096,45.933362],[-118.3916167,45.9336372],[-118.3918044,45.9336348],[-118.391804,45.9336199],[-118.3919113,45.9336186],[-118.3919051,45.9333799],[-118.3918017,45.9333812],[-118.3918013,45.9333662],[-118.3919878,45.9333639],[-118.391995,45.9336418],[-118.3922578,45.9336384],[-118.3922526,45.933437],[-118.392597,45.9334327],[-118.3925905,45.9331847],[-118.3920289,45.9331918],[-118.3920325,45.9333298],[-118.3919413,45.9333309],[-118.3919375,45.9331817],[-118.3913583,45.933189],[-118.39136,45.9332543],[-118.3908747,45.9332604]]},
+]
+footprints.use(FOOTPRINTS, name='Central School')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import gable_prism,hip_prism
 from _oregon_finish import finish

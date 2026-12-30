@@ -13,6 +13,12 @@ _REPO = next(q for q in Path(__file__).resolve().parents if (q / 'pipeline/sculp
 for _p in (_REPO / 'pipeline', _REPO / 'pipeline/manual'):
     if str(_p) not in sys.path: sys.path.insert(0, str(_p))
 from sculpt_lib import FaceSculptor, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'54e0546b-f2fc-4012-ad7e-65b221316434','version':2,
+  'outline':[[-117.979979,46.321011],[-117.9802268,46.320898],[-117.9801575,46.3208255],[-117.9799097,46.3209385],[-117.979979,46.321011]]},
+]
+footprints.use(FOOTPRINTS)
 REF = '74001949'; GERS = '54e0546b-f2fc-4012-ad7e-65b221316434'; NAME = 'Dayton Depot'
 ANCHOR = (-117.9800683, 46.3209182)  # footprint vertex-mean lon/lat, sculpt origin
 PHI = 33.25  # local u axis, degrees from east

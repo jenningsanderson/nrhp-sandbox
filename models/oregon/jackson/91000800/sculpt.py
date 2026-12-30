@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'593cd5f8-71df-4d99-b40b-b4530d3a15df','version':3,
+  'outline':[[-122.8780805,42.32454],[-122.8781168,42.3245787],[-122.8780858,42.3245947],[-122.8781135,42.3246242],[-122.8782817,42.3245374],[-122.8781694,42.3244176],[-122.8781219,42.3244422],[-122.8780684,42.3243851],[-122.8781143,42.3243615],[-122.8780032,42.3242429],[-122.8778341,42.3243302],[-122.8778606,42.3243585],[-122.8778931,42.3243417],[-122.8779289,42.3243798],[-122.8778972,42.3243962],[-122.8779221,42.3244228],[-122.8779558,42.3244054],[-122.8780571,42.3245135],[-122.8780244,42.3245303],[-122.8780488,42.3245564],[-122.8780805,42.32454]]},
+]
+footprints.use(FOOTPRINTS, name='Schuler Apartment Building')
 from _oregon_helpers import T,panels,band
 from _oregon_finish import finish
 b=B('91000800',wall=(0.87,0.82,0.72),roof=(0.45,0.4,0.36),trim=(0.93,0.9,0.83),accent=(0.55,0.36,0.26))

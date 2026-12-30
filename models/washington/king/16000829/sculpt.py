@@ -21,6 +21,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys; from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'81e5b3fa-d03e-4368-bfd0-982a954fb479','version':2,
+  'outline':[[-122.3028406,47.6434299],[-122.3029298,47.6433731],[-122.3028266,47.6432992],[-122.3027374,47.643356],[-122.3028406,47.6434299]]},
+]
+footprints.use(FOOTPRINTS)
 REF="16000829"; GERS="81e5b3fa-d03e-4368-bfd0-982a954fb479"
 f=Frame(GERS,137)
 EAVE=3.2; PEAK=7.9

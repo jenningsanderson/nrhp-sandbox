@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'91e57ffe-dbe6-4eb4-99f2-10a53cf88fba','version':1,
+  'outline':[[-123.5629448,44.1888963],[-123.5630008,44.1888966],[-123.5630254,44.1889215],[-123.563059,44.1889405],[-123.5630986,44.188952],[-123.5631412,44.188955],[-123.5631833,44.1889493],[-123.5632214,44.1889353],[-123.5632524,44.1889142],[-123.5632739,44.1888877],[-123.5632842,44.1888579],[-123.5632822,44.1888272],[-123.5632684,44.1887982],[-123.5632436,44.1887731],[-123.5632101,44.1887541],[-123.5631704,44.1887426],[-123.5631278,44.1887396],[-123.5630858,44.1887453],[-123.5630477,44.1887593],[-123.5630166,44.1887804],[-123.5629951,44.1888069],[-123.5629944,44.188809],[-123.5629454,44.1888088],[-123.5629453,44.1888266],[-123.5628451,44.1888262],[-123.5628446,44.1888825],[-123.5629449,44.1888829],[-123.5629448,44.1888963]]},
+]
+footprints.use(FOOTPRINTS, name='Triangle Lake Round Barn')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

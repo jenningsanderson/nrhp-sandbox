@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st L-plan reinforced concrete stucco Mediterranean, red clay tile hip, west porte-cochere, tower at wing juncture, garage court; photo west.
 # Footprint-rooted on Overture GERS a71f7ac6-685f-4c5d-83cb-bc37044d52a6 (queue area 556 m2, height 8.1, floors 2, score 78.1).
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'a71f7ac6-685f-4c5d-83cb-bc37044d52a6','version':1,
+  'outline':[[-122.7051963,45.525738],[-122.7052257,45.5258147],[-122.7053183,45.5257963],[-122.7052857,45.5257088],[-122.7052276,45.5257197],[-122.7052106,45.525675],[-122.705187,45.5256784],[-122.7051607,45.5256094],[-122.7052146,45.5255996],[-122.7052006,45.5255626],[-122.7051439,45.5255735],[-122.7051145,45.5254977],[-122.7048325,45.5255521],[-122.7048666,45.5256395],[-122.7049841,45.5256177],[-122.704998,45.5256537],[-122.7049911,45.5256558],[-122.7050174,45.5257228],[-122.705063,45.5257141],[-122.7050815,45.5257598],[-122.7051963,45.525738]]},
+]
+footprints.use(FOOTPRINTS, name='Eastman-Shaver House')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band
 from _oregon_finish import finish

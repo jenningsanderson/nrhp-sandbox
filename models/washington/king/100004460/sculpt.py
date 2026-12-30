@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c8f4ba93-983f-422d-9d26-45bacd445990','version':2,
+  'outline':[[-122.2876466,47.5292941],[-122.2873632,47.5292946],[-122.2873636,47.5293948],[-122.287446,47.5293947],[-122.287446,47.5293878],[-122.2875379,47.5293877],[-122.2875378,47.5293567],[-122.2876468,47.5293566],[-122.2876466,47.5292941]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '100004460', 'c8f4ba93-983f-422d-9d26-45bacd445990', 'Eng, Jim and Betty, House'

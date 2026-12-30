@@ -17,6 +17,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2575627f-97ee-4334-a8af-ddfecfcaf1d9','version':4,
+  'outline':[[-114.243819,46.511745],[-114.243731,46.511745],[-114.243731,46.511795],[-114.243819,46.511795],[-114.243819,46.511745]]},
+]
+footprints.use(FOOTPRINTS, name='St. Mary Peak Lookout')
 from _finish_st import *
 b=B("100002299",wall=(0.92,0.92,0.90),roof=(0.55,0.44,0.32),trim=(0.95,0.95,0.94),accent=(0.25,0.25,0.25))
 b.colors["stone"]=(0.48,0.44,0.40); b.colors["glass"]=(0.35,0.48,0.55)

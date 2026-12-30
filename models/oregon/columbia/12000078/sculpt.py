@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS fde94bee-0cfc-43c6-a8bd-03c92f18164a (queue area 630 m2, height 5.800261974334717, floors None, score 45.0). Front edge 3 (W, 20.2 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fde94bee-0cfc-43c6-a8bd-03c92f18164a','version':3,
+  'outline':[[-123.204204,46.1036167],[-123.2038526,46.10348],[-123.2037241,46.1036388],[-123.2040755,46.1037755],[-123.204204,46.1036167]]},
+]
+footprints.use(FOOTPRINTS, name='Clatskanie IOOF Hall')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='12000078'; AZ=270; EAVE=8.4; TOTAL=9.4; FRONT=3

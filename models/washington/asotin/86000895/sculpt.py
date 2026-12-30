@@ -12,6 +12,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math
 from pathlib import Path
 import build_nrhp_models as bm
+import footprints
+FOOTPRINTS=[
+ {'gersId':'4177df6f-4d8e-4681-b88a-fa8f4215f168','version':4,
+  'outline':[[-117.250812,46.252067],[-117.250991,46.252067],[-117.250991,46.251958],[-117.250812,46.251958],[-117.250812,46.252067]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 from _king_trancheA_helpers import Frame
 REF = '86000895'; GERS = '4177df6f-4d8e-4681-b88a-fa8f4215f168'; NAME = 'Cloverland Garage'

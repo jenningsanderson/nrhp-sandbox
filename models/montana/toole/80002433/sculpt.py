@@ -9,6 +9,12 @@ import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'898a92bb-7b63-4b01-ac50-0307c48ee00c','version':1,
+  'outline':[[-111.967552,48.745562],[-111.967696,48.745356],[-111.967587,48.745323],[-111.967443,48.745528],[-111.967552,48.745562]]},
+]
+footprints.use(FOOTPRINTS, name='Kevin Depot')
 # Helpers copied/adapted from pipeline/manual/90001204.py pattern (finish/panels/
 # rect/prism/band/logstripes) + local-frame helpers so sub-blocks root in the
 # actual rotated Overture footprint. Bespoke body below from nomination text+photos.

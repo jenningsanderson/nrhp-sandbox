@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'b77bb692-1a07-4be2-a6d5-8e5db9efd684','version':2,
+  'outline':[[-122.3150815,47.5790282],[-122.3149065,47.5790279],[-122.3149062,47.5791076],[-122.3150799,47.5791079],[-122.3150798,47.5791273],[-122.3151995,47.5791275],[-122.3151995,47.5791193],[-122.3152091,47.5791193],[-122.3152092,47.5790932],[-122.315201,47.5790932],[-122.3152012,47.5790467],[-122.3152097,47.5790467],[-122.3152098,47.5790196],[-122.3152005,47.5790196],[-122.3152005,47.5790127],[-122.3150816,47.5790124],[-122.3150815,47.5790282]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '79002543', 'b77bb692-1a07-4be2-a6d5-8e5db9efd684', 'U.S. Marine Hospital'

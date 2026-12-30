@@ -16,7 +16,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # bldg, oversize merged. Nearest a1b7 64.8m2 at queue pt rejected: no name/address,
 # S of corner site. Assumptive.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ea10ed56-b90a-4167-886f-460bf7b1b21c','version':4,
+  'outline':[[-110.9319011,45.7117315],[-110.9318778,45.711612],[-110.9317567,45.7116235],[-110.93178,45.711743],[-110.9319011,45.7117315]]},
+]
+footprints.use(FOOTPRINTS, name='Lower Bridger School')
 from _big_horn_helpers import band,panels
 REF='81000347'; GERS='ea10ed56-b90a-4167-886f-460bf7b1b21c'
 b=B(REF,wall=(0.90,0.88,0.82),roof=(0.42,0.40,0.38),trim=(0.95,0.94,0.90),accent=(0.78,0.74,0.66))

@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0e58bf37-20b5-48a1-9085-204eaa6642af','version':2,
+  'outline':[[-118.7875945,45.6725026],[-118.7876352,45.6725681],[-118.7879877,45.6724612],[-118.7879469,45.6723956],[-118.7875945,45.6725026]]},
+]
+footprints.use(FOOTPRINTS, name='Milarkey Building')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
 from _oregon_finish import finish

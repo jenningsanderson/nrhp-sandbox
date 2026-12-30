@@ -39,6 +39,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from manual_lib import Builder, footprint, write_model, P
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c68d1f25-40e2-423a-8786-65323309c82f','version':2,
+  'outline':[[-114.0964152,46.5101497],[-114.096475,46.5101538],[-114.0964931,46.5100276],[-114.0963484,46.5100178],[-114.0963432,46.5100543],[-114.0962794,46.51005],[-114.0962652,46.5101487],[-114.0964139,46.5101588],[-114.0964152,46.5101497]]},
+]
+footprints.use(FOOTPRINTS)
 REF, GERS = "91000750", "c68d1f25-40e2-423a-8786-65323309c82f"
 EAVE, PYR_TOP, CHIM = 3.5, 7.3, 8.3
 # main block (east leg) and porch

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c2e1d7d8-82a8-4234-8200-6ce2912129a2','version':1,
+  'outline':[[-121.9923616,47.2053587],[-121.9923789,47.2053672],[-121.9923553,47.2053894],[-121.9924452,47.2054336],[-121.9924688,47.2054115],[-121.9924863,47.2054202],[-121.9926391,47.205277],[-121.9925143,47.2052156],[-121.9925009,47.2052282],[-121.9924711,47.2052135],[-121.992402,47.2052782],[-121.9924318,47.2052929],[-121.9923616,47.2053587]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '84003492', 'c2e1d7d8-82a8-4234-8200-6ce2912129a2', 'Olson, Louis and Ellen, House'

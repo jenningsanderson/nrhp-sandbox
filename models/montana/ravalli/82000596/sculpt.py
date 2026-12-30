@@ -9,6 +9,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f974ff15-0a8f-4bff-89c0-7a0449b20a20','version':2,
+  'outline':[[-114.0845822,46.5088711],[-114.0845756,46.5089037],[-114.0847624,46.5089216],[-114.084784,46.5088148],[-114.0845591,46.5087932],[-114.0845441,46.5088675],[-114.0845822,46.5088711]]},
+]
+footprints.use(FOOTPRINTS, name='May, George, House')
 from _t4_helpers import F, finish
 # George May House, Stevensville. Text: 2st neo-classical frame, concrete
 # block foundation half basement, soft cream, dark chocolate storm windows,

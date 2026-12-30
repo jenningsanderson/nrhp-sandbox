@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
+from footprint_builder import B, record, ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'9c6116c0-28ec-42c5-915a-106ef8d33805','version':3,
+  'outline':[[-123.2616059,42.2739617],[-123.2615563,42.2738496],[-123.2613029,42.27392],[-123.2611145,42.2740695],[-123.2612017,42.2741389],[-123.2612304,42.2741205],[-123.2612801,42.2741572],[-123.2613565,42.2741056],[-123.2613069,42.2740639],[-123.2614289,42.2740074],[-123.2616059,42.2739617]]},
+]
+footprints.use(FOOTPRINTS, name='Lippincott, William J. and Sarah Wagner, House')
 from _oregon_tranche1_helpers import *
 from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
 from _oregon_finish import finish

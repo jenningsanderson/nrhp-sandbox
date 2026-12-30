@@ -10,7 +10,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Evidence read/viewed: 2st Colonial Revival side-gabled rectilinear main 51x26ft beveled clapboard wood-shingle medium roof, east formal facade 5 upper 8/8 +4 lower 12/12 shutters, bellcast portico 2 turned columns, south gable-wall chimney, north pergola/sunroom, garage/pergola east (garden separate); photos east elevation, north pergola, entrance, south chimney
 # Footprint-rooted on Overture GERS 8570b32f-b7ac-4d16-a688-93e863184499 (queue area 161 m2, height 7.3, floors 2, score 77.5); shape/orientation/size from queue geometry, form/materials/features from nomination.
 import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'8570b32f-b7ac-4d16-a688-93e863184499','version':1,
+  'outline':[[-122.7070035,45.5209802],[-122.7070146,45.5209919],[-122.7070201,45.5210233],[-122.7070989,45.5210218],[-122.7071019,45.5209903],[-122.7071382,45.5209911],[-122.7071314,45.5208713],[-122.7070566,45.5208668],[-122.7070015,45.5208738],[-122.7070035,45.5209802]]},
+]
+footprints.use(FOOTPRINTS, name='Lynch, Matthew J. and Florence, House and Garden')
 from _t10_helpers import *
 from _oregon_tranche1_helpers import band,panels,gable_prism,hip_prism,dormer,prism,cone,shed
 from _oregon_finish import finish

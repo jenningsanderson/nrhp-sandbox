@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'c394f3f2-5c9b-4c38-8901-acc71dd201de','version':2,
+  'outline':[[-123.2622655,44.5637201],[-123.2622713,44.5637084],[-123.2620151,44.5636437],[-123.2619372,44.5638001],[-123.2618824,44.5639102],[-123.2621386,44.563975],[-123.2622655,44.5637201]]},
+]
+footprints.use(FOOTPRINTS, name='Whiteside Theatre')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="09000060"; AZ=340  # render1 showed rear/west; flip to cream front+marquee

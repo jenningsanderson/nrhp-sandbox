@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 539009f0-7dc0-4dde-b69f-a7cbff824273 (queue area 410 m2, height 6.8050456047058105, floors None, score 73.9).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'539009f0-7dc0-4dde-b69f-a7cbff824273','version':4,
+  'outline':[[-122.6988488,42.1883268],[-122.6989475,42.188327],[-122.6989481,42.1881484],[-122.6987659,42.188148],[-122.6987659,42.1881711],[-122.6986956,42.1881709],[-122.6986953,42.1882457],[-122.6986831,42.1882585],[-122.6986809,42.1882865],[-122.6987005,42.1883001],[-122.6987004,42.1883281],[-122.6987616,42.1883282],[-122.6987616,42.1883355],[-122.6988488,42.1883356],[-122.6988488,42.1883268]]},
+]
+footprints.use(FOOTPRINTS, name='Chappell-Swedenburg House')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='82001503'; AZ=0; EAVE=7.2; TOTAL=10.8; FRONT=0

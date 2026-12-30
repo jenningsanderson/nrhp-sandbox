@@ -16,6 +16,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _oregon_multnomah_builder import B, finish, ROOT, record, volume, rect_pts, roof_prism, flat_slab, openings_rect, porch_rect, dormer_rect
+import footprints
+FOOTPRINTS=[
+ {'gersId':'e870f667-9fbe-4f41-822a-970ec7e1b3b9','version':2,
+  'outline':[[-122.6627913,45.5419976],[-122.6627901,45.5422042],[-122.6628309,45.5422043],[-122.6628305,45.5422698],[-122.6629451,45.5422701],[-122.6629455,45.5422004],[-122.6630803,45.5422008],[-122.663081,45.5420901],[-122.6631554,45.5420903],[-122.6631557,45.5420364],[-122.6630617,45.5420361],[-122.6630619,45.5419984],[-122.6627913,45.5419976]]},
+]
+footprints.use(FOOTPRINTS, name='Pearson Mortuary')
 REF='07001261'; EAVE=4.6; TOTAL=7.4; AZ=35
 b=B(REF,wall=(0.58,0.34,0.28),roof=(0.34,0.32,0.30),trim=(0.92,0.90,0.85),accent=(0.25,0.28,0.30))
 b.colors['brick']=(0.55,0.32,0.26); b.colors['stone']=(0.60,0.57,0.52)

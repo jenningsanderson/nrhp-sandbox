@@ -12,7 +12,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # HELD: Footprint 210m2 strip 6.8x31m vs 97x132ft building (1189m2); fragment only, needs rematch
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ebe40521-b412-42f9-93e2-059517b6976c','version':1,
+  'outline':[[-122.6710564,45.5338868],[-122.6709885,45.5339247],[-122.671237,45.5341432],[-122.6713049,45.5341054],[-122.6710564,45.5338868]]},
+]
+footprints.use(FOOTPRINTS, name='Portland Van and Storage Building')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

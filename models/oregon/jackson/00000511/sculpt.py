@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 2188c5e4-21c5-4dac-8c7b-5e324bd59179 (queue area 35 m2, height None, floors None, score 41.0). Front edge 2 (S, 6.0 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'2188c5e4-21c5-4dac-8c7b-5e324bd59179','version':1,
+  'outline':[[-122.4346763,42.9376019],[-122.4347454,42.9376003],[-122.4347481,42.9375467],[-122.434674,42.9375484],[-122.4346763,42.9376019]]},
+]
+footprints.use(FOOTPRINTS, name='Mt. Stella Lookout')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

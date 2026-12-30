@@ -13,7 +13,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # merged/expanded bar >> historic main+1965 addition; judge footprint-fit 2/5 HELD.
 # 2ef05c75 236m2 NW rejected: Gooch Hill addresses, no school convergence.
 import sys; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _tierc_t2_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'f4a42f41-0ba5-466f-9c07-4597d85349bf','version':2,
+  'outline':[[-111.127129,45.632699],[-111.127261,45.632644],[-111.127103,45.632459],[-111.127169,45.632431],[-111.127113,45.632364],[-111.127033,45.632397],[-111.126979,45.632334],[-111.126879,45.632375],[-111.126926,45.632431],[-111.126907,45.632438],[-111.127129,45.632699]]},
+]
+footprints.use(FOOTPRINTS, name='Cottonwood School')
 from _big_horn_helpers import band,panels
 REF='81000356'; GERS='f4a42f41-0ba5-466f-9c07-4597d85349bf'
 b=B(REF,wall=(0.88,0.84,0.74),roof=(0.36,0.34,0.32),trim=(0.94,0.92,0.86),accent=(0.55,0.42,0.30))

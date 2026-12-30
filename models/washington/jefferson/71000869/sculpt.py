@@ -17,28 +17,16 @@ HERE = Path(__file__).resolve().parent
 ROOT = next(q for q in HERE.parents if (q / "pipeline/sculpt_lib.py").exists())
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "pipeline" / "manual"))
 from sculpt_lib import UVSculptor, uv_transform, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'42181d67-63b8-4b86-92d6-06e0b27828db','version':1,
+  'outline':[[-122.7680045,48.1109524],[-122.7680395,48.1109381],[-122.7680289,48.1109266],[-122.7680334,48.1109248],[-122.7680106,48.1109],[-122.7680057,48.110902],[-122.7679642,48.1108568],[-122.7678809,48.1108909],[-122.7678617,48.1108684],[-122.7678638,48.1108631],[-122.767857,48.1108556],[-122.7678416,48.1108532],[-122.767829,48.110859],[-122.767826,48.1108662],[-122.7677844,48.1108845],[-122.7677792,48.110881],[-122.76777,48.1108771],[-122.7677565,48.1108755],[-122.7677424,48.1108746],[-122.7677266,48.1108777],[-122.7677167,48.1108809],[-122.7677066,48.1108896],[-122.7676999,48.1108966],[-122.7676967,48.1109024],[-122.7676964,48.1109119],[-122.7676987,48.1109196],[-122.7677042,48.110926],[-122.7677105,48.110932],[-122.7677198,48.1109368],[-122.7677259,48.110938],[-122.7677429,48.1109557],[-122.7677471,48.110954],[-122.7677854,48.1109958],[-122.7678303,48.1109774],[-122.7678397,48.1109876],[-122.7678684,48.1109759],[-122.7678707,48.1109784],[-122.7679454,48.1109478],[-122.7679546,48.1109578],[-122.7679944,48.1109414],[-122.7680045,48.1109524]]},
+]
+footprints.use(FOOTPRINTS)
 
 def footprint_pts():
-    """Overture 2026-12-16.0 footprint from WA cache (refilled if missing),
-    re-rooted at ring vertex-mean sculpt origin."""
-    cache = ROOT / ".cache-nrhp-match/wa-2026-12-16.0/overture-washington-buildings.json"
-    data = json.loads(cache.read_text()) if cache.exists() else []
-    rows = data["buildings"] if isinstance(data, dict) else data
-    hit = [x for x in rows if x["id"] == GERS]
-    if not hit:
-        sys.path.insert(0, str(ROOT))
-        from pipeline.footprints import ensure
-        ensure("washington", GERS)
-        data = json.loads(cache.read_text()); rows = data["buildings"] if isinstance(data, dict) else data
-        hit = [x for x in rows if x["id"] == GERS]
-    raw = bytes.fromhex(hit[0]["geometry_wkb_hex"]); e = "<" if raw[0] == 1 else ">"
-    off = 5; nr = struct.unpack_from(e + "I", raw, off)[0]; off += 4; rings = []
-    for _ in range(nr):
-        n = struct.unpack_from(e + "I", raw, off)[0]; off += 4
-        rings.append([struct.unpack_from(e + "dd", raw, off + i * 16) for i in range(n)]); off += n * 16
-    ring = rings[0][:-1]
-    lon0 = sum(p[0] for p in ring) / len(ring); lat0 = sum(p[1] for p in ring) / len(ring)
-    return [[(lo - lon0) * 111320 * math.cos(math.radians(lat0)), (la - lat0) * 110540] for lo, la in ring]
+    """Outline in metres from the mean of its points."""
+    return footprints.metres()
 
 PTS = footprint_pts()
 T, _th = uv_transform(ANGLE)

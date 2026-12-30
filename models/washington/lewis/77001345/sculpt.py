@@ -11,6 +11,12 @@ from pathlib import Path
 REPO=next(q for q in Path(__file__).resolve().parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(REPO/"pipeline/manual")); sys.path.insert(0,str(REPO/"pipeline"))
 from sculpt_lib import UVSculptor, uv_transform, polygon_walls, polygon_cap, ModelSpec, write_model
+import footprints
+FOOTPRINTS=[
+ {'gersId':'44192601-1426-43d3-ac0b-7ac445adfb1b','version':1,
+  'outline':[[-122.9833585,46.7198402],[-122.9835685,46.7198505],[-122.9835757,46.7197817],[-122.9834748,46.7197768],[-122.9834796,46.719731],[-122.9833704,46.7197256],[-122.9833585,46.7198402]]},
+]
+footprints.use(FOOTPRINTS)
 from manual_lib import Builder, P
 REF='77001345'; NAME='Borst, Joseph, House'; GERS='44192601-1426-43d3-ac0b-7ac445adfb1b'
 ANCHOR=(-122.9834712,46.7197843)  # footprint vertex-mean, never NRHP locator

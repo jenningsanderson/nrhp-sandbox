@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS ec4f79ac-64b7-4f9d-a68a-0e802ca9179d (queue area 206 m2, height 5.5098772048950195, floors 3, score 65.0). Front edge 7 (S, 5.8 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'ec4f79ac-64b7-4f9d-a68a-0e802ca9179d','version':2,
+  'outline':[[-123.0920188,44.0564892],[-123.092177,44.0564901],[-123.0921772,44.0564667],[-123.0922492,44.0564671],[-123.0922498,44.0564103],[-123.0922038,44.0564101],[-123.0922044,44.0563552],[-123.092146,44.0563549],[-123.0920741,44.0563545],[-123.0920734,44.0564231],[-123.0920195,44.0564228],[-123.0920188,44.0564892]]},
+]
+footprints.use(FOOTPRINTS, name='Shelton--McMurphey House and Grounds')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF='84003028'; AZ=0; EAVE=7.6; TOTAL=12.4; FRONT=7

@@ -11,6 +11,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path: _sys.path.insert(0, str(_p))
 import json
 from _king_trancheA_helpers import Frame
+import footprints
+FOOTPRINTS=[
+ {'gersId':'dcd3fa83-210d-4ca6-9f79-3acdb83c48d4','version':2,
+  'outline':[[-121.9098217,47.6475306],[-121.9097788,47.6475301],[-121.9097755,47.6476819],[-121.9098882,47.647683],[-121.9098888,47.6476541],[-121.9099505,47.6476547],[-121.909952,47.6475861],[-121.9098863,47.6475854],[-121.9098881,47.6475023],[-121.9098224,47.6475017],[-121.9098217,47.6475306]]},
+]
+footprints.use(FOOTPRINTS)
 import manual_lib as ml
 import build_nrhp_models as bm
 REF, GERS, NAME = '99000918', 'dcd3fa83-210d-4ca6-9f79-3acdb83c48d4', 'Entwistles, David and Martha, House'

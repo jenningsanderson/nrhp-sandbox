@@ -8,7 +8,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B
+from footprint_builder import B
+import footprints
+FOOTPRINTS=[
+ {'gersId':'0fe7bc89-da93-4eeb-8c00-8fd7390a74cf','version':3,
+  'outline':[[-122.8766094,42.3288754],[-122.8767148,42.3289868],[-122.8772292,42.3287188],[-122.8770675,42.3285494],[-122.8770266,42.3285709],[-122.8769446,42.3284849],[-122.8767907,42.3285658],[-122.8767121,42.3284834],[-122.8763964,42.3286493],[-122.8763992,42.3286522],[-122.8763683,42.3286685],[-122.8765669,42.3288766],[-122.8766094,42.3288754]]},
+]
+footprints.use(FOOTPRINTS, name='Cooley--Neff Warehouse')
 from _oregon_helpers import T
 from _oregon_finish import finish
 REF="07000923";AZ=235

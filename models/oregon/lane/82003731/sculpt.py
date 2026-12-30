@@ -11,7 +11,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # Footprint-rooted on Overture GERS 6539530b-dba1-4622-b1e1-403349471c62 (queue area 1223 m2, height None, floors 3, score 37.6). Front edge 1 (W, 24.6 m).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
+from footprint_builder import B,record,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'6539530b-dba1-4622-b1e1-403349471c62','version':1,
+  'outline':[[-123.0920123,44.0491229],[-123.0926299,44.0491241],[-123.0926307,44.0489015],[-123.0920131,44.0489004],[-123.0920123,44.0491229]]},
+]
+footprints.use(FOOTPRINTS, name='Ax Billy Department Store')
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap

@@ -14,7 +14,13 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 # (ML narrow vs 7.3m nominal - labelled gap).
 import sys,math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _missoula_singles_builder import B,finish,ROOT
+from footprint_builder import B,finish,ROOT
+import footprints
+FOOTPRINTS=[
+ {'gersId':'fb6fbb0b-276e-4a06-b509-dfbbcbe8df1d','version':4,
+  'outline':[[-114.0799419,46.6807374],[-114.0799165,46.6806984],[-114.0796685,46.6807746],[-114.0796939,46.6808135],[-114.0799419,46.6807374]]},
+]
+footprints.use(FOOTPRINTS, name='Carlton Community Church')
 from _big_horn_helpers import band,panels,win
 from _oregon_tranche1_helpers import gable_prism
 REF='11000701'; GERS='fb6fbb0b-276e-4a06-b509-dfbbcbe8df1d'
