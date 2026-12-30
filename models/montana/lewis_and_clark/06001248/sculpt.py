@@ -24,7 +24,7 @@ NOTE = "TEXT-ONLY (Photos PDF not digitized). Eave 6.6m/ridge 9.6m inferred from
 ANCHOR = (-112.03294478947369, 46.58741396842105)  # verified sculpt origin, county index.yaml anchor
 
 def footprint_pts():
-    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # county index.yaml anchor record; ring embedded
     # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
     # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
     # explicit bespoke geometry below is unchanged by this substitution.

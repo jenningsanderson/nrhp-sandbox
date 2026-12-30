@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000355.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000355.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000355
-  review: pipeline/manual-review/99000355-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `aa88fbf7-d740-4d79-bd84-ee123ea6a34c`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000355 — Paulson--Gregory House, Newberg**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st American Foursquare/Prairie yellow brick hollow tile, east front, hip roof boxed overhang eaves, off-centre hip porch brick columns; photo east/side
+Model: eave 7.0 m, total 9.4 m, floors 2, roof hip, front azimuth 90, GERS aa88fbf7-d740-4d79-bd84-ee123ea6a34c, footprint area 143 m2, queue height None, queue floors None, score 78.6. Bespoke features: porch_front(b,FRONT,0.5,2.0,3.2,3); dormers_front(b,FRONT,1,EAVE,TOTAL); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/99000355.py; models/oregon/by-gers/aa88fbf7-d740-4d79-bd84-ee123ea6a34c/model.gltf + metadata.json; render1, render2, 99000355-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: off-centre hip porch enlarged + boxed-eave trim band per east photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

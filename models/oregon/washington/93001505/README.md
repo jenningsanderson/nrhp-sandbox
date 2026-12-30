@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001505.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001505.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001505
-  review: pipeline/manual-review/93001505-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `31304873-67a3-41ae-a942-04c8f9d9c27d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93001505 — First Church of Christ Scientist, Forest Grove**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1st Georgian Revival red-brick church,hipped roof,Palladian/arched windows,projecting entrance bay,photo front c.1917-20
+Model: eave 5.2 m, total 8.6 m; GERS 31304873-67a3-41ae-a942-04c8f9d9c27d; Overture footprint area 270 m2, queue height 9.0, floors None, match score 55.0. Bespoke script pipeline/manual/93001505.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/93001505.py; models/oregon/by-gers/31304873-67a3-41ae-a942-04c8f9d9c27d/model.gltf; models/oregon/by-gers/31304873-67a3-41ae-a942-04c8f9d9c27d/metadata.json; render1; render2; 93001505-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: hip roof raised (TOTAL 8.6->9.4), Palladian tall arched window band and projecting entrance bay strengthened per front photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

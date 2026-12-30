@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001042.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001042.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001042
-  review: pipeline/manual-review/88001042-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `1d317a33-cdee-4391-ae74-2722c73406ec`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001042 — La Grande Neighborhood Club, La Grande**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Craftsman bungalow clapboard shingle gables full veranda 6 columns 15-light door paired sash
+Model: eave 3.8m total 6.8m roof gable, rooted in Overture footprint/GERS 1d317a33-cdee-4391-ae74-2722c73406ec, features veranda,chim1.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/88001042.py; models/oregon/by-gers/1d317a33-cdee-4391-ae74-2722c73406ec/model.gltf + metadata.json; renders render1, render2, render3

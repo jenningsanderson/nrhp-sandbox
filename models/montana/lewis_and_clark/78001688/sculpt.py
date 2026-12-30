@@ -22,7 +22,7 @@ NOTE = "Eave 3.4m/ridge 6.75m from index; one-story brick hotel proportions from
 ANCHOR = (-112.10602388888888, 46.597463777777776)  # verified sculpt origin, county index.yaml anchor
 
 def footprint_pts():
-    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # county index.yaml anchor record; ring embedded
     # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
     # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
     # explicit bespoke geometry below is unchanged by this substitution.

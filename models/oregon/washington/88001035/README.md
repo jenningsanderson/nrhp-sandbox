@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001035.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001035.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001035
-  review: pipeline/manual-review/88001035-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `5757ed6b-6b0d-4941-b5db-3b7a455e3e56`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001035 Blank House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Greek Revival gable-front-and-wing, white weatherboard, west porch/bays, low roofs.
+
+Iteration (render1 -> render2, vs photos/text): Render1 east addition roof high; lowered. Render2 west front vs photo.
+
+Gaps: East additions as one volume.
+
+Script: `pipeline/manual/88001035.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000347.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000347.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000347
-  review: pipeline/manual-review/86000347-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -233,3 +232,30 @@ Status **finished**. GERS `5e88509c-721e-4575-ac8f-9e4ec257d916`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000347 — Johnson--Ellis House, Pendleton**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st Queen Anne 35x56ft crossed gables 45deg L open NW octagonal cupola over recessed porch, west principal facade, greenish-gold two shades white trim reddish sashes, shingle gables, hip bays south/east, rear kitchen/bedroom wings, basalt foundation, slender corbelled chimney; photos west facade, upper west/north/south, east rear
+Model: eave 5.6 m, total 9.6 m, floors 2, roof gable-front, front azimuth 270, GERS 5e88509c-721e-4575-ac8f-9e4ec257d916, footprint area 192 m2, queue height 6.132861614227295, queue floors None, score 77.5. Bespoke features: tower_corner(b,FRONT,side=1,size=3.6,h=8.2,roof_h=2.8,octagon=True); porch_front(b,FRONT,0.75,2.6,3.3,4); pediment_front(b,FRONT,EAVE,TOTAL-0.2,width_frac=0.62,depth=0.8); band(b,0,0.7,'stone',0.12)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: cupola read as silo, porch small; slimmed/tallened octagonal cupola, widened porch, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/86000347.py; models/oregon/by-gers/5e88509c-721e-4575-ac8f-9e4ec257d916/model.gltf + metadata.json; render1, render2, 86000347-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/86000347-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/86000347-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: octagonal cupola over the recessed NW porch rendered as a solid round tower to the ground; reduced its diameter/height so it reads as a cupola over the porch, crossed gables retained.
+
+Regenerated from bespoke `pipeline/manual/86000347.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

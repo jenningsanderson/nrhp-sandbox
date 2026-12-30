@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003390.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003390.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003390
-  review: pipeline/manual-review/80003390-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `b25be67d-4480-46e2-bb43-eb16ef26c707`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003390 — Thompson, John L., House, The Dalles**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Thompson House 1889 1st L +1897 2.5st Queen Anne front wing 32x60ft,drop siding,cross-gable parlor pavilion,square corner tower pyramidal finial angled,1st porch pedimented gablet turned posts spindle frieze,imbricated shingles,basalt foundation,S front photo
+Model: eave 6.6 m, total 9.8 m, 2 modelled floor(s), gable roof; GERS b25be67d-4480-46e2-bb43-eb16ef26c707; Overture footprint area 178 m2, queue height 5.771096229553223, floors None, match score 85.9. Bespoke features in script: tower_corner(b,FRONT,1,3.8,8.8,3.0); porch_front(b,FRONT,0.45,1.9,3.1,4); chimneys(b,2,TOTAL-0.8)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/80003390.py; models/oregon/by-gers/b25be67d-4480-46e2-bb43-eb16ef26c707/model.gltf; models/oregon/by-gers/b25be67d-4480-46e2-bb43-eb16ef26c707/metadata.json; render1; render2; 80003390-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: tower cap steeper, porch widened toward S front photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

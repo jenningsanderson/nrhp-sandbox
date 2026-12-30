@@ -23,7 +23,7 @@ NOTE = "One-story eave 4.3m (Overture ML 4.49m); two-story 7.2m by photo ratio (
 ANCHOR = (-112.04095275555557, 46.59371322222222)  # verified sculpt origin, county index.yaml anchor
 
 def footprint_pts():
-    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # county index.yaml anchor record; ring embedded
     # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
     # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
     # explicit bespoke geometry below is unchanged by this substitution.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000329.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000329.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000329
-  review: pipeline/manual-review/87000329-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,42 @@ Status **finished**. GERS `01face28-dca6-496e-b3e4-c3179b336640`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000329 — Avery House (Dayton)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/87000329-Text.pdf`, `87000329-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination survey: square plan 1.5st front facade 3 bays first/2 second, shiplap cornerboards steep gable boxed eaves full returns, 1-over-1 sash lambs tongues decorative surrounds, front porch attached hip roof four turned posts wood railing; photo front gable full porch
+
+Model: bespoke `pipeline/manual/87000329.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 120 m2, GERS `01face28-dca6-496e-b3e4-c3179b336640`).
+Eave 5.0 m, total 8.0 m, roof `gable_perp`, floors/opening rows 2,
+front azimuth ~180deg. Features written in script: porch, chimney1.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Survey text brief. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/87000329.py`; packet `models/oregon/by-gers/01face28-dca6-496e-b3e4-c3179b336640/model.gltf` +
+`metadata.json` (81076 bytes, sha256 e416c1f79a06…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/87000329-Text.pdf`), nomination photos viewed (`87000329-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: front facade is 3 bays first story / 2 second with full hip-roof porch on four turned posts (Sec7 survey/photo); porch railing and centre door emphasis added, render azimuth corrected to front gable. Regenerated bespoke script (no procedural generator), render3 saved: render3.

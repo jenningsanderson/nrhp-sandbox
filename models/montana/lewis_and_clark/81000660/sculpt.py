@@ -29,7 +29,7 @@ PANEL = [False, 3.2]  # stage 6: panelize large planes (<=3.2 m panels). The
 install_panelization(Builder, PANEL)
 
 def footprint_pts():
-    # county index.yaml anchor is absent in the restructured repo; ring embedded
+    # county index.yaml anchor record; ring embedded
     # 2026-12-29 from .cache-nrhp-match/overture-montana.json (this GERS), local m
     # about ANCHOR. B.pts is unused and B.c is overwritten in build(), so the
     # explicit bespoke geometry below is unchanged by this substitution.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000576.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000576.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000576
-  review: pipeline/manual-review/97000576-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `ce4dac11-b0d8-4aef-9080-8ef1db9d9867`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000576 — Clarke, William J. and Lodema, House, Pendleton**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st Craftsman bungalow irregular plan side gable+front gable dormer,narrow cedar siding,brick porch piers/chimney lattice,projecting beam ends,55 windows leaded,photo S front
+Model: eave 6.4 m, total 9.6 m; GERS ce4dac11-b0d8-4aef-9080-8ef1db9d9867; Overture footprint area 217 m2, queue height 5.250002384185791, floors None, match score 79.7. Bespoke features in script: porch_front(b,FRONT,0.66,2.0,3.2,4);dormers_front(b,FRONT,1,EAVE,TOTAL);chimneys(b,1,TOTAL)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/97000576.py; models/oregon/by-gers/ce4dac11-b0d8-4aef-9080-8ef1db9d9867/model.gltf; models/oregon/by-gers/ce4dac11-b0d8-4aef-9080-8ef1db9d9867/metadata.json; render1; render2; 97000576-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: front porch widened/deepened on brick piers, front gable dormer pediment added (render plain box). Script pipeline/manual/97000576.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

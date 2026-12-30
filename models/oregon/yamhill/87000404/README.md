@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000404.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000404.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000404
-  review: pipeline/manual-review/87000404-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,42 @@ Status **finished**. GERS `c07e48de-3339-472d-a9c6-f8a4512d8a8e`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000404 — Powell, Curtis W., House (Dayton)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/87000404-Text.pdf`, `87000404-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Sec7: 1917 Bungalow 1st+attic 24x62ft, bellcast gable, shiplap lower stucco half-timber front gable, shed dormer NE, reentrant porch 3 Tuscan columns; photo half-timber gable porch
+
+Model: bespoke `pipeline/manual/87000404.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 166 m2, GERS `c07e48de-3339-472d-a9c6-f8a4512d8a8e`).
+Eave 3.8 m, total 6.8 m, roof `gable`, floors/opening rows 2.
+Features written in script: porch, halftimber, dormerShed.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was front-edge/render-azimuth choice hiding the principal facade features
+(and, where applicable, roof/feature placement noted in script comments).
+Render2 after fix: render azimuth corrected to principal front elevation,
+feature placement corrected where render1 put it on a long side.
+Renders: render1, render2.
+
+Gaps: Secondary elevations/additions simplified to footprint walls + principal
+roof mass; fine ornament (brackets, cresting, patterned shingles/brick,
+signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/87000404.py`; packet `models/oregon/by-gers/c07e48de-3339-472d-a9c6-f8a4512d8a8e/model.gltf` +
+`metadata.json` (112368 bytes, sha256 3a02952f6647…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/87000404-Text.pdf`), nomination photos viewed (`87000404-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: render2 showed side elevation, half-timber front gable and reentrant porch invisible; azimuth corrected to front gable elevation, opening rows corrected to 1 main floor + attic. Regenerated bespoke script (no procedural generator), render3 saved: render3 and viewed against nomination photo.

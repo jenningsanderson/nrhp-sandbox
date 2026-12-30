@@ -21,7 +21,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002150.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002150.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002150
-  review: pipeline/manual-review/79002150-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,26 @@ district merged block
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**79002150 Columbia Southern Hotel, Shaniko — publishable**
+
+Manual bespoke sculpt (`pipeline/manual/79002150.py`) from nomination Text read (Section 7/5) + Photos viewed (pdftoppm sheets), Overture footprint/GERS rooted via `_oregon_builder`/`_oregon_finish`. No generic generator, no photo textures, no NPS fetch (cached PDFs in `conflation/oregon/cache/`).
+
+### Evidence
+1900-02 L-shaped 2-story brick Italianate, 30x100 ft wings, round/segmental arches, truncated SE corner entry, wrap porch with deck/railing, quoins, corbelled belts/parapet, parapet stove flues.
+
+### Render-vs-photo iteration (2)
+- Render1: render1 viewed vs nomination photos.
+- Render2: render2 viewed; fixes: Render2: porch railing solid panel -> top rail, posts thickened. Footprint wings ~11 m vs text 9.1 m, rooted as-is; Overture height 7.22 low vs 13 ft ceilings, eave 8.4 used.
+
+### Gaps
+See metadata.json `bestModel.gaps`/`evidence`, held flag and height note. Independent review completed (render3, below).
+
+### Independent review (iteration 3, 2026-12-27)
+Reviewer did not sculpt this model. Cache Text read, Photos viewed, render2/script/REVIEW/metadata checked. Largest discrepancy fixed: Wrap porch read as spindly posts with floating top rail vs photos 1/3 white deck, fascia, balustrade; parapet flues too many/tall. Deepened deck fascia, added mid-rails + balusters, stouter posts, flues spaced 6m at 9.55m total. Render3 viewed: porch deck/railing and flue row match SE corner photos.
+- Render3: render3 viewed vs nomination photos.
+- Verdict: **publishable**.
