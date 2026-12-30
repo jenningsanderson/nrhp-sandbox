@@ -25,6 +25,7 @@ comma-separated for several files).
     npm run typecheck && npm run build   # -> site/dist
     npm run test:protocol                # live S3: footer once, cache
 
-Publish: the `publish-site-vite` workflow deploys to GitHub Pages when a
-change under `site/` lands on `main`, or when run by hand. Pages serves the
-page; S3 serves the parquet.
+Publish: the `publish-site-vite` workflow uploads the site to
+https://nrhp.yetigeolabs.com when a change under `site/` lands on `main`, or
+when run by hand. The page and the parquet files share one S3 bucket behind
+CloudFront, set up by the `nrhp-site` stack in the yetigeolabs repository.
