@@ -1,259 +1,76 @@
-# nrhp-sandbox — NRHP buildings, 3D models, GeoParquet map
+# nrhp-sandbox
 
-Goal: *okay* 3D models of buildings on the National Register of Historic
-Places, linked **Overture GERS ID ↔ NRHP ref ↔ 3D model**, on an accurate
-map where ordinary buildings stay quiet extrusions and NRHP buildings stand
-out as identifiable models. Buildings only for now; structures, sites,
-objects, and district-contributing buildings are later phases.
+The goal of this project is to generate decent 3D models of buildings and
+structures on the [National Register of Historic Places](https://www.nps.gov/subjects/nationalregister/)
+(NRHP).
 
-NRHP is canonical for what a building is (nomination text + photos);
-Overture roots it in place and gets the size right (footprint, height,
-GERS). Every synthesized attribute carries provenance/evidence. Uncertainty
-is labeled, never smoothed over.
+**[See the models on the map](https://jenningsanderson.com/nrhp-sandbox/)**:
+Montana, Oregon and Washington so far.
 
-Every model is sculpted individually for its building, from nomination
-text actually read and photos actually seen. There is no other kind of
-model in this repo and no procedural generator: shared code
-(`pipeline/sculpt_lib.py`) is primitives only — frames, walls, roofs,
-openings, materials, writers — and every massing/bay/roof/feature decision
-lives in the building's own `sculpt.py`.
+## How it works
 
-## Status (2026-12-29)
+An LLM makes each model by following the instructions in
+[SKILL.md](SKILL.md), one county at a time:
 
-| State | Counties | Sculpt scripts (`<NRHP_REF>/sculpt.py`) |
-|---|---|---|
-| Montana | 55 | 859 |
-| Oregon | 36 | 1,416 |
-| Washington | 39 | 24 (queue in progress) |
+1. **Identify the building.** Match its NRHP record to a building footprint in
+   [Overture Maps](https://overturemaps.org/), which gives its location and size.
+2. **Gather the evidence.** Fetch the text and photos from its NRHP nomination.
+3. **Sculpt the model.** Build it up over several rounds. A separate, critical
+   reviewer compares it with the photos and text, and the next round fixes what
+   the reviewer found.
+4. **Save the script.** The result is a single, standalone `sculpt.py` that
+   rebuilds the final model whenever it's needed.
 
-County `index.yaml` files are the authoritative census (matched, queued,
-unmatched, quality); this table is a snapshot. New states start only when
-the owner picks them.
+Each model is made for its own building. The scripts share basic parts such as
+walls, roofs and windows, but not designs.
 
-**Ship everything, note quality honestly.** A model is never withheld
-because a judge scored it below the pass bar: it ships with its quality
-scores, verdict, footprint fit, and review status recorded (README front
-matter, index, parquet columns), and iteration continues regardless.
-Only a building with no defensible footprint/identity — or no model yet —
-has nothing to ship, and the index says why.
-
-## Layout — GitHub is code only
+## What's in the repo
 
 ```
-models/<state>/<county_slug>/index.yaml            # census + NRHP ref -> GERS (models/INDEX_SCHEMA.md)
-models/<state>/<county_slug>/<NRHP_REF>/sculpt.py  # the building's individual sculpt script
-models/<state>/<county_slug>/<NRHP_REF>/README.md  # front matter + materials + judge summaries
-pipeline/                                          # sculpt_lib, matching, parquet, packages
-conflation/                                        # NRHP<->GERS/OSM matching docs and queues
-site/                                              # Vite + TypeScript map
+SKILL.md                               instructions for the LLM
+models/<state>/<county>/index.yaml     the county's NRHP records and their matches
+models/<state>/<county>/<NRHP_REF>/    one building: sculpt.py and a README.md
+                                       with its evidence, rounds and reviews
+pipeline/                              shared modeling code and the commands below
+conflation/                            notes and data from matching records to footprints
+site/                                  the map (see site/README.md)
 ```
 
-That is all that is committed. Model binaries, renders, stage packages,
-and parquet are **never in git** (see `.gitignore`): they are generated
-from the scripts and distributed as downloadable zip archives, and
-eventually pushed directly to S3 by pipeline.
+Only code and text are kept in git. Models, renders and data files are
+generated from the scripts.
 
-Per-building `README.md` has consistently formatted YAML front matter
-(NRHP ref/name/county/city/address, GERS ID, status, lon/lat, heights,
-quality scores/verdict, materials links) and a body with the evidence and
-a summary of each judge review. The county `index.yaml` remains
-authoritative for the NRHP ref → GERS match.
+## Rebuild the models
 
-There is **no web manifest** (removed 2026-12-28; no backwards
-compatibility, no fallbacks): the published GeoParquet is the only
-catalog — dots, search, extrusion exclusion, and model blobs all come
-from it. Do not regenerate `manifest-web.json`.
+You need [uv](https://docs.astral.sh/uv/). To rebuild one model, run its script.
+This one writes the Grand Union Hotel to `candidate.gltf` beside it:
 
-## Stages packages (not in git)
-
-Each building also gets an inspectable package, generated by
-`uv run build-sculpting-package <building-dir>` into a local directory (zip it to
-share; S3 push is the eventual home). Its stage models are saved in
-`<NRHP_REF>/rounds/` while the skill runs; git gets only the final
-`sculpt.py` and a `README.md` describing the stages:
-
-```
-<NRHP_REF>/stages.html     # viewer: stage stepper/slider, ghost-previous, footprint+anchor
-<NRHP_REF>/stages.json     # manifest: stage hashes, tris/bounds, scores, verdict, anchor
-<NRHP_REF>/stages/*.glb    # the actual model at each stage, fetched relatively
+```bash
+uv run python models/montana/chouteau/76001121/sculpt.py
 ```
 
-Stages: 1 footprint lock + massing, 2 identity (openings/features),
-3 materials + refinement (the candidate judged), 4 independent judge gate
-(same geometry as 3 — the gate never silently changes what it scores),
-5 fix loop + re-judge, then rounds 6–10 as needed. View locally with any
-static server, e.g.
-`python3 -m http.server 8000 --directory <packages-dir>`.
+For a single Washington model, run `uv run refill-footprints washington` first.
 
-## County pipeline (unit of work is always a county)
-
-Full process: `SKILL.md` (repo root). Summary:
-
-**Phase 1 — match → `index.yaml` (the matching report).** Census all NRHP
-records in the county; bounds = envelope of NRHP points/polygons expanded
-by 1 km; fetch Overture buildings intersecting the bounds from the
-**latest** Overture release (discover via `stac.overturemaps.org` at run
-start, record the version; actually fetch it and re-verify GERS — cached
-older geometry is not latest; never use the OSM Overpass API). Score
-candidates (point-in-footprint, distance, road/house-number, name,
-polygon overlap; merged/already-matched penalties, duplicate claims
-flagged). Match at score ≥ 34 with margin, or nearest footprint ≤ 25 m
-with matching road (assumptive, flagged). The nearest candidate is
-sometimes the wrong building: rejection + reassignment by
-size/address/name convergence is an explicit step, with evidence
-recorded. Unmatched records stay in the index, tiered A/B/C (structures
-tier S, never forced into a footprint). No review gate — proceed straight
-to sculpting.
-
-**Phase 2 — sculpt queue, in index order.** For each queued entry: fetch
-nomination Text + Photos PDFs cache-first, sequentially with pauses, stop
-on 429 (cache shared by sculptor and judge); read Section 7 and view the
-photos; write the building's own
-`models/<state>/<county_slug>/<NRHP_REF>/sculpt.py`, rooted in the
-Overture footprint (plan/orientation/scale) with form and features from
-nomination + photos; complexes model the matched building only. The
-committed `sculpt.py` is a clean, standalone script: run with no arguments
-it builds the best model so far, and nothing else (rules in `SKILL.md`).
-Older scripts still take a stage and default to their latest. Render from the photo viewpoint, compare,
-iterate.
-
-**Judge loop.** A separate, very critical judge (never the sculptor;
-same-agent second passes are labeled as such) scores massing/roof,
-openings/bays, features, materials/color, and footprint fit against the
-nomination text and photos. Below the bar (mean ≥ 3.5, no category < 3,
-footprint fit ≥ 3) means a specific fix, re-render, re-judge — **iterate
-up to 10 rounds as long as the model keeps improving**, and ship the
-model with its honest quality noted either way.
-
-**Regression + detail pass.** Later rounds must check each version
-against the previous one: complexity added without evidence is a defect (regular square
-windows becoming irregular overlapping shapes is a regression, even if a
-mean score rises). Window/opening regularity and bay rhythm are checked,
-and silhouette details are verified against the NPS description and
-images in a separate detail pass — statues vs spires/finials, signage,
-ornament, chimneys, dormers.
-
-**Anchors.** Sculpt origin is the footprint ring vertex-mean, recorded at
-sculpt time; placement must use that origin, **never** the NRHP locator
-point (that put Helena's Civic Center 57.7 m off). Unverified anchors
-(complex/merged/reassigned) stay flagged in the index.
-
-## Footprint caches
-
-Montana and Washington scripts read their Overture footprint from
-`.cache-nrhp-match/` (not in git). `build-state-parquet` and the shared
-helpers refill whatever is missing, which takes about a minute; to do it by
-hand, run `uv run refill-footprints montana`. Footprints come from
-`models/model-anchors.json` first (the ones the models were sculpted from),
-then from the Overture release each state used. Overture keeps only its
-latest releases online, so once that one is gone the newest is used instead.
-
-## Publishing: GeoParquet on S3
-
-`uv run build-state-parquet <state>` crawls a state directory, runs every
-`<NRHP_REF>/sculpt.py`, and captures the output directly into GeoParquet:
+To rebuild a whole state into one GeoParquet file, `montana.parquet`:
 
 ```bash
 uv run build-state-parquet montana
 ```
 
-Rows ship for every building with a model, quality columns included
-(`quality_score`, `footprint_fit`, `verdict`, `review_status`,
-`held_reason`); only no-model/truly-impossible entries are skipped, and
-the builder lists them. Format: GeoParquet 1.1.0, EPSG:4326, 3D envelope
-geometry (Polygon Z / MultiPolygon Z, z = total height) + bbox covering,
-GLB `model_blob`, Hilbert-sorted over the dataset extent, 32-row groups,
-ZSTD-19 — readers range-fetch only intersecting row groups.
-
-`uv run publish-state-parquet <state>` checks that file and uploads it to
-`<state>/` in the bucket below (versioned file, `latest.parquet`,
-`latest.json`). It is a dry run unless given `--execute`:
+To run the tests:
 
 ```bash
-aws sso login                                     # or AWS_PROFILE=... for another profile
-uv run publish-state-parquet montana              # check only
-uv run publish-state-parquet montana --execute    # upload
-```
-
-It refuses a file with under 90% of the state's sculpted buildings (not
-counting `held` ones) unless given `--allow-partial`.
-The map reads each state's `latest.parquet`, so an upload shows up there
-within about 5 minutes.
-
-Published copy: S3 bucket **`yetigeolabs-nrhp-usw2`** (us-west-2, one
-folder per state), versioned `v<date>-<sha8>.parquet` + `latest.parquet` +
-`latest.json`; public endpoint
-`https://nrhp.yetigeolabs.com/<state>/latest.parquet`
-(range requests + CORS verified). The older `yetigeolabs-usw2` bucket is
-a different, private project — never publish there. CloudFront
-serves the file; don't link to the bucket's S3 address, which will be made
-private.
-
-## Map site
-
-`site/` is a Vite + TypeScript app (MapView, ModelLayer, SearchBox,
-DetailPanel, StatusBar). Models come from the S3 parquet, not git: a
-MapLibre custom protocol (`site/src/geoparquet/`) reads the footer once,
-caches row-group bbox statistics, then range-requests only intersecting
-row groups/columns per viewport (zoom ≥ 13.5, cap 40 resident models).
-Catalog/dots/search/extrusion exclusion come from the same client's
-`queryCatalog()`. States on the map are listed in `STATES` in
-`site/src/geoparquet/client.ts`: upload a new state before adding it.
-`VITE_PARQUET_URL` overrides the files at build time (comma-separated).
-
-## Workflows — dispatch only
-
-GitHub Actions allowance is not to be burned on per-push rebuilds. The
-only workflows are **manual-dispatch** (`workflow_dispatch`), owner-landed
-in `.github/workflows/`:
-
-- **publish-parquet-s3** — runs the same two commands for the state the
-  owner picks at dispatch, signing in to AWS via GitHub OIDC.
-- **publish-site-vite** — build `site/dist` and deploy when dispatched.
-
-No push triggers, no scheduled rebuilds. After any publish, verify served
-state directly (page assets, `latest.json`, a range request returning 206
-with a `PAR1` footer, one model, a bogus URL 404). Landed in git ≠
-deployed ≠ rendered.
-
-## Run it
-
-Python is a [uv](https://docs.astral.sh/uv/) project: `pyproject.toml`
-+ `uv.lock` pin dependencies; `uv sync` once, then `uv run …`.
-
-```bash
-# Map (dev / build / typecheck / protocol test)
-cd site && npm install
-npm run dev
-npm run typecheck && npm run build
-npm run test:protocol
-
-# County indexes: validate (no manifest generation exists)
-uv run validate-county-indexes
-
-# State parquet from sculpt scripts
-uv run build-state-parquet montana
-
-# Check it, then upload it to S3 with --execute
-uv run publish-state-parquet montana
-
-# Tests
 uv run python -m unittest discover -s tests
-
-# Stages packages for a county (local dir; zip to share)
-uv run build-sculpting-package models/montana/lewis_and_clark/81000660
 ```
 
-No OSM edits without explicit owner say-so; validated OSM change records
-are prepared, not applied. Pace NPS fetches; stop on 429.
+## Publish a state
 
-## Invariants
+Run the [publish-parquet-s3](https://github.com/jenningsanderson/nrhp-sandbox/actions/workflows/publish-parquet-s3.yaml)
+workflow and pick a state. It rebuilds the state and uploads it to
+`https://nrhp.yetigeolabs.com/<state>/latest.parquet`, which the map reads.
 
-- NRHP canonical for what the building is; Overture roots/size.
-- Every model individual, from nomination text read + photos seen;
-  `sculpt_lib.py` is primitives, never a generator.
-- Ship everything with quality noted; iterate up to 10 rounds while
-  improving; regression/detail pass on later rounds.
-- GitHub is code only; binaries/packages/parquet via zip/S3.
-- Workflows dispatch-only; parquet publish on demand.
-- Uncertainty labeled in the index, never smoothed. Never Overpass.
+To upload a file you built yourself, sign in to AWS and run this. Leave out
+`--execute` to check the file without uploading it.
+
+```bash
+uv run publish-state-parquet montana --execute
+```

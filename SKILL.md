@@ -5,9 +5,9 @@ description: Produce NRHP building 3D models county by county — match NRHP rec
 
 # NRHP buildings — county sculpting skill
 
-Goal: *okay* 3D models of every building on the National Register of
-Historic Places, linked **Overture GERS ID ↔ NRHP ref ↔ 3D model**, on an
-accurate map where ordinary buildings stay quiet extrusions and NRHP
+Goal: decent 3D models of the buildings and structures on the National
+Register of Historic Places, linked **Overture GERS ID ↔ NRHP ref ↔ 3D
+model**, on an accurate map where ordinary buildings stay quiet extrusions and NRHP
 buildings stand out as identifiable models. Buildings first; structures,
 sites, objects, and district-contributing buildings later. NRHP nomination
 text/photos are canonical for what a building is; Overture roots it in
@@ -29,8 +29,7 @@ table per model linking individual READMEs). Each county's actual
 models/packages are archived separately as a downloadable zip
 (`uv run build-county-package models/<state>/<county>`), eventually S3. Model binaries, stage packages, renders, and parquet
 are generated and distributed by zip, eventually direct to S3 — never
-committed. Workflows are manual-dispatch only; do not burn Actions
-allowance on per-push rebuilds.
+committed. Parquet is published only on demand, never on a push.
 
 Every model is sculpted individually for its building. There is no other
 kind of model and no procedural generator. `pipeline/sculpt_lib.py` holds
@@ -193,12 +192,13 @@ anchors (complex/merged/reassigned) stay flagged.
 - `uv run validate-county-indexes` — YAML, sculpt scripts, counts.
 - `uv run publish-state-parquet <state> [--execute]` — uploads that file
   to `<state>/` in S3 `yetigeolabs-nrhp-usw2` (versioned + latest), run
-  locally or by the manual-dispatch workflow. GeoParquet is the only catalog; never
+  locally or by the `publish-parquet-s3` workflow. The map reads each state's
+  `latest.parquet`; for a new state, upload it first, then add it to `STATES`
+  in `site/src/geoparquet/client.ts`. GeoParquet is the only catalog; never
   regenerate a web manifest.
 
 ## Invariants
 
 NRHP canonical for what the building is; Overture roots/size. Uncertainty
-labeled, never smoothed. No OSM edits without explicit owner say-so —
-validated change records are prepared, not applied. Pace NPS fetches;
-stop on 429. New states only when the owner picks them.
+labeled, never smoothed. Pace NPS fetches; stop on 429. New states only
+when the owner picks them.
