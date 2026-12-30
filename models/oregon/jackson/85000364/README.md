@@ -20,6 +20,7 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000364.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000364.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000364
+  review: pipeline/manual-review/85000364-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/85000364.py
 model_file: models/oregon/jackson/models-by-gers/543f5e05-2239-41de-afcd-42fdcb2f1fc0.gltf
 index: models/oregon/jackson/index.yaml
+anchor:
+  lon: -122.7123751
+  lat: 42.19558064
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 010300000001000000050000004d3338a597ad5ec04b15d6d7041945407990436994ad5ec047b53e9b0b194540000cba7397ad5ec0225d22cd0e1945400a383a9d9aad5ec0af168ed6071945404d3338a597ad5ec04b15d6d704194540
+  bbox:
+  - -122.7125619
+  - 42.1954603
+  - -122.7121833
+  - 42.1957642
+  index_anchor_offset_m: 3.16
 ---
 
 # 85000364 — Citizen's Banking & Trust Co. Building
@@ -52,21 +66,3 @@ Status **finished**. GERS `543f5e05-2239-41de-afcd-42fdcb2f1fc0`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**85000364 Citizen's Banking & Trust Co. Building — REVIEW**
-
-Status: **publishable**
-
-Evidence: Text+photos buff brick pilasters entablature parapet storefronts.
-
-Iteration (render1 -> render2, vs photos/text): Render1 matched corner photo; retained render2.
-
-Gaps: Interior blocks not split.
-
-Script: `pipeline/manual/85000364.py` · Renders: render1, render2
-
-Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

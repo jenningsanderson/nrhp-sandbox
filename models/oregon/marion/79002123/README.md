@@ -12,14 +12,15 @@ gers_id: 5948062d-8462-42ef-a104-d4d9d71cf5a1
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9272203
-lat: 44.8849075
+lon: -122.9272094
+lat: 44.8848962
 eave_height_m: 6.2
 total_height_m: 8.8
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002123.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002123.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002123
+  review: pipeline/manual-review/79002123-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/79002123.py
 model_file: models/oregon/marion/models-by-gers/5948062d-8462-42ef-a104-d4d9d71cf5a1.gltf
 index: models/oregon/marion/index.yaml
+anchor:
+  lon: -122.9272094
+  lat: 44.8848962
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 01030000000100000005000000a4fd0fb056bb5ec09c6a2dcc427146401b48179b56bb5ec0239eec6646714640971b0c7558bb5ec09411178046714640088f368e58bb5ec00dde57e542714640a4fd0fb056bb5ec09c6a2dcc42714640
+  bbox:
+  - -122.92728
+  - 44.884851
+  - -122.927161
+  - 44.884964
+  index_anchor_offset_m: 1.52
 ---
 
 # 79002123 — Witzel, Robert, House
@@ -219,30 +233,3 @@ Status **finished**. GERS `5948062d-8462-42ef-a104-d4d9d71cf5a1`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**79002123 — Witzel, Robert, House, Salem**
-
-Verdict: Publishable
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: 2st frame farmhouse rectangular shiplap, double piazza across north front (east ground enclosed kitchen), upper porch roof under gable eaves turned balusters chamfered posts Tuscan capitals, rear lean-tos shingled upper rear, tall narrow 1/1 sash, stone foundation, end chimneys; photos north front historic+1979, west/south lean-to
-Model: eave 6.2 m, total 8.8 m, floors 2, roof gable-side, front azimuth 0, GERS 5948062d-8462-42ef-a104-d4d9d71cf5a1, footprint area 110 m2, queue height 3.5776422023773193, queue floors None, score 77.8. Bespoke features: porch_front(b,FRONT,0.97,2.5,3.1,5); balconies_front(b,FRONT,2,EAVE,count=1); band(b,0,0.55,'stone',0.12)
-Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: double piazza ground level too shallow; deepened porch, raised end chimneys. Render2 regenerated after fix and viewed.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
-Files: pipeline/manual/79002123.py; models/oregon/by-gers/5948062d-8462-42ef-a104-d4d9d71cf5a1/model.gltf + metadata.json; render1, render2, 79002123-REVIEW.md
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: Publishable after independent review.
-
-Re-read Section 7 from `conflation/oregon/cache/79002123-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/79002123-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: Section 7: double piazza across the north front; render2 had only the ground porch. Added the upper piazza tier under the gable eaves.
-
-Regenerated from bespoke `pipeline/manual/79002123.py`; render3:
-render3, viewed against the nomination
-photo/text. Overture footprint/GERS roots the model; nomination canonical
-for form. No procedural/generator output. Unseen elevations remain
-undocumented inference as noted above.

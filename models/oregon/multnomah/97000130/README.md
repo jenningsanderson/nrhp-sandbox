@@ -12,14 +12,15 @@ gers_id: 0d534405-2414-4454-a268-2bb425f95cc0
 status: finished
 publishable: true
 held_reason: null
-lon: -122.6671785
-lat: 45.5673144
+lon: -122.66719479999999
+lat: 45.56730528
 eave_height_m: 7.3
 total_height_m: 12.8
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000130.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000130.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000130
+  review: pipeline/manual-review/97000130-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/97000130.py
 model_file: models/oregon/multnomah/models-by-gers/0d534405-2414-4454-a268-2bb425f95cc0.gltf
 index: models/oregon/multnomah/index.yaml
+anchor:
+  lon: -122.66719479999999
+  lat: 45.56730528
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 010300000001000000050000003edbb463b4aa5ec01b86ea419cc84640c90f4bb9b1aa5ec033c8b83d9cc846400ad1c6b6b1aa5ec03dc626439fc846404afc9b61b4aa5ec0268458479fc846403edbb463b4aa5ec01b86ea419cc84640
+  bbox:
+  - -122.6672601
+  - 45.5672681
+  - -122.6670968
+  - 45.5673608
+  index_anchor_offset_m: 1.62
 ---
 
 # 97000130 — Crook, Charles, House
@@ -52,21 +66,3 @@ Status **finished**. GERS `0d534405-2414-4454-a268-2bb425f95cc0`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**97000130 Charles Crook House — REVIEW**
-
-Status: **publishable**
-
-Evidence: Text+photos Queen Anne cross-gable east porch.
-
-Iteration (render1 -> render2, vs photos/text): Render1 matched photo massing; retained render2.
-
-Gaps: Asymmetry simplified.
-
-Script: `pipeline/manual/97000130.py` · Renders: render1, render2
-
-Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

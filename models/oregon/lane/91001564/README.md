@@ -12,14 +12,15 @@ gers_id: c9d07887-e743-4804-a032-1187e3683a02
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0823861
-lat: 44.0480891
+lon: -123.08239573076922
+lat: 44.04815404615385
 eave_height_m: 7.4
 total_height_m: 12.2
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001564.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001564.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001564
+  review: pipeline/manual-review/91001564-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/91001564.py
 model_file: models/oregon/lane/models-by-gers/c9d07887-e743-4804-a032-1187e3683a02.gltf
 index: models/oregon/lane/index.yaml
+anchor:
+  lon: -123.08239573076922
+  lat: 44.04815404615385
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 0103000000010000000d0000001e5a1aae44c55ec05977e2282f0646400bf7257648c55ec00c7e761b2f064640701b576d48c55ec068db1fde2906464047fe052747c55ec0e55828e329064640d6a1e41f47c55ec04c3041b22506464011d19e8147c55ec022b193b0250646409453967c47c55ec04e3cb1982206464001b7387444c55ec04837c2a2220646404eb0a48144c55ec00ebe30992a064640d7f26f3c44c55ec0a37d079a2a064640f550364044c55ec06cd49eed2c06464001fc53aa44c55ec0d714c8ec2c0646401e5a1aae44c55ec05977e2282f064640
+  bbox:
+  - -123.0825477
+  - 44.0479308
+  - -123.0822898
+  - 44.0483142
+  index_anchor_offset_m: 7.22
 ---
 
 # 91001564 — Alpha Phi Sorority House
@@ -219,30 +233,3 @@ Status **finished**. GERS `c9d07887-e743-4804-a032-1187e3683a02`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**91001564 — Alpha Phi Sorority House, Eugene**
-
-Verdict: Publishable
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: 2.5st Norman farmhouse L-plan daylight basement, stucco 1st/gable ends wood bevel siding upper flared overhang, steep main gable N-S intersecting gables, east projecting entry gable + larger south gable, multipane casements, 2 interior chimneys, 1957 south addition; photos east front, north, west, south steep gables
-Model: eave 7.4 m, total 12.2 m, floors 3, roof gable-principal, front azimuth 90, GERS c9d07887-e743-4804-a032-1187e3683a02, footprint area 686 m2, queue height 7.420253276824951, queue floors None, score 77.4. Bespoke features: band(b,0,3.2,'stone',0.06); pediment_front(b,FRONT,EAVE,TOTAL-0.2,width_frac=0.5,depth=1.1); bay_front(b,FRONT,3,EAVE,side=0.3,size=3.4); dormers_front(b,FRONT,2,EAVE,TOTAL); porch_front(b,FRONT,0.36,1.9,3.2,2)
-Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: east entry gable under-read, chimneys buried; enlarged entry gable, raised chimneys. Render2 regenerated after fix and viewed.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
-Files: pipeline/manual/91001564.py; models/oregon/by-gers/c9d07887-e743-4804-a032-1187e3683a02/model.gltf + metadata.json; render1, render2, 91001564-REVIEW.md
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: Publishable after independent review.
-
-Re-read Section 7 from `conflation/oregon/cache/91001564-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/91001564-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: openings modelled three full floors over the whole L (incl. 1957 wing), giving a four-row dormitory bar; Section 7 is 2.5 storeys over a daylight basement. Set two opening floors, reduced the stucco band to the first storey and deepened the projecting east entry gable.
-
-Regenerated from bespoke `pipeline/manual/91001564.py`; render3:
-render3, viewed against the nomination
-photo/text. Overture footprint/GERS roots the model; nomination canonical
-for form. No procedural/generator output. Unseen elevations remain
-undocumented inference as noted above.

@@ -12,14 +12,15 @@ gers_id: f31bdac0-dff6-4904-8f54-5a41d98dfa0a
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0973334
-lat: 44.045317
+lon: -123.09735014285715
+lat: 44.04533071428572
 eave_height_m: 4.45
 total_height_m: 8.55
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001181.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001181.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001181
+  review: pipeline/manual-review/03001181-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -33,6 +34,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/03001181.py
 model_file: models/oregon/lane/models-by-gers/f31bdac0-dff6-4904-8f54-5a41d98dfa0a.gltf
 index: models/oregon/lane/index.yaml
+anchor:
+  lon: -123.09735014285715
+  lat: 44.04533071428572
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 01030000000100000007000000f3ae7ac03cc65ec0c26c020ccb05464066be839f38c65ec0035c902dcb0546401ff818ac38c65ec042af3f89cf054640dcba9ba73ac65ec0a2b77878cf054640f4fc69a33ac65ec08a8f4fc8ce054640abe80fcd3cc65ec0ea9788b7ce054640f3ae7ac03cc65ec0c26c020ccb054640
+  bbox:
+  - -123.097461
+  - 44.045259
+  - -123.097206
+  - 44.045396
+  index_anchor_offset_m: 2.02
 ---
 
 # 03001181 — Ball, Abraham and Phoebe, House
@@ -51,26 +65,3 @@ Status **finished**. GERS `f31bdac0-dff6-4904-8f54-5a41d98dfa0a`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**03001181 Ball, Abraham and Phoebe, House — REVIEW**
-
-Status: **publishable**
-
-Evidence: Text+Photos cache read/viewed. Craftsman 1.5-story, clapboard/shingle, side gable+dormers, wrap porch E+N grouped piers, entry gable, chimneys.
-
-Iteration (render1 -> render2, vs photo): Render1 roof shallow/long, dormers/chimney oversized -> steepened ridge, shrank dormers/chimneys/piers, east-front view. Render2 vs front photo: porch/dormer Craftsman read.
-
-Gaps/held: Main block inset from porch strips within footprint; garage separate contributing, outside footprint, not modelled. Text front-direction contradiction noted, followed porch-east.
-
-Script: `pipeline/manual/03001181.py` · Renders: render1, render2
-
-### Independent review — iteration 3
-Reviewer did not sculpt. Read cache Text, viewed Photos and render2, fixed largest discrepancies in `pipeline/manual/03001181.py`, reran argument `3`, viewed render3.
-Status: **publishable** (held preserved: False)
-Fixes: Dormers enlarged to photo scale (large east gable dormer); entry gable widened/raised; porch piers thickened with bases and closed-rail caps added; broad white verge boards on N/S gable ends.
-Remaining: Porch roof slabs flat vs shallow pitch in photos; dormer positions approximated (irregular per text); garage separate contributing outside footprint not modelled.
-Renders: render1, render2, render3

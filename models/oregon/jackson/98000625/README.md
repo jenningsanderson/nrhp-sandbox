@@ -12,14 +12,15 @@ gers_id: 33661161-32d2-4601-af3e-5724494b10ca
 status: finished
 publishable: true
 held_reason: null
-lon: -122.9175218
-lat: 42.3763572
+lon: -122.9175148
+lat: 42.37638107142857
 eave_height_m: 3.8
 total_height_m: 6.4
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000625.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000625.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000625
+  review: pipeline/manual-review/98000625-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/98000625.py
 model_file: models/oregon/jackson/models-by-gers/33661161-32d2-4601-af3e-5724494b10ca.gltf
 index: models/oregon/jackson/index.yaml
+anchor:
+  lon: -122.9175148
+  lat: 42.37638107142857
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 01030000000100000007000000e21e4b1fbaba5ec024f48eae2d304540ef2e617eb8ba5ec0794611082a30454019106b3bb7ba5ec0a86851442b304540789f3e5db8ba5ec03c646fce2d3045401367a08db7ba5ec0833e479a2e304540a8c7b60cb8ba5ec09af0a6b62f304540e21e4b1fbaba5ec024f48eae2d304540
+  bbox:
+  - -122.91761
+  - 42.3762827
+  - -122.9174336
+  - 42.3764561
+  index_anchor_offset_m: 2.7
 ---
 
 # 98000625 — Welch, Mathias, House
@@ -219,30 +233,3 @@ Status **finished**. GERS `33661161-32d2-4601-af3e-5724494b10ca`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**98000625 — Welch, Mathias, House, Central Point**
-
-Verdict: Publishable
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: 1st vernacular Italianate brick L-plan ~30x40ft, symmetrical side-gabled north front double-pitched shingle roof boxed cornice centred cross gable, 3 bays tall narrow windows blind round arches, 3-bay hip front porch, ell lean-to porches, frame east attachment; photos north front, ell, brick window detail
-Model: eave 3.8 m, total 6.4 m, floors 1, roof gable-side, front azimuth 0, GERS 33661161-32d2-4601-af3e-5724494b10ca, footprint area 135 m2, queue height 6.324465751647949, queue floors None, score 77.8. Bespoke features: pediment_front(b,FRONT,EAVE,TOTAL-0.2,width_frac=0.55,depth=0.8); porch_front(b,FRONT,0.85,2.4,3.0,4)
-Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: front porch too shallow; deepened porch, raised chimney. Render2 regenerated after fix and viewed.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
-Files: pipeline/manual/98000625.py; models/oregon/by-gers/33661161-32d2-4601-af3e-5724494b10ca/model.gltf + metadata.json; render1, render2, 98000625-REVIEW.md
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: Publishable after independent review.
-
-Re-read Section 7 from `conflation/oregon/cache/98000625-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/98000625-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: centred cross gable and boxed cornice under-read over the three-bay hip-roofed porch; deepened the cross-gable pediment and added the boxed-cornice band.
-
-Regenerated from bespoke `pipeline/manual/98000625.py`; render3:
-render3, viewed against the nomination
-photo/text. Overture footprint/GERS roots the model; nomination canonical
-for form. No procedural/generator output. Unseen elevations remain
-undocumented inference as noted above.

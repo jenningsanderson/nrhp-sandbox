@@ -20,6 +20,7 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012726.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012726.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012726
+  review: pipeline/manual-review/100012726-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100012726.py
 model_file: models/oregon/multnomah/models-by-gers/6d067847-139c-4282-8224-ce6082c4fad5.gltf
 index: models/oregon/multnomah/index.yaml
+anchor:
+  lon: -122.69486085999999
+  lat: 45.53100912
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 010300000001000000050000007c3da94077ac5ec09ef64a0ff9c34640fd0f559d7aac5ec01b745314f9c34640268f029f7aac5ec0f3e670adf6c34640701cc24277ac5ec0766968a8f6c346407c3da94077ac5ec09ef64a0ff9c34640
+  bbox:
+  - -122.6949842
+  - 45.5309649
+  - -122.6947786
+  - 45.5310388
+  index_anchor_offset_m: 1.79
 ---
 
 # 100012726 — Devers, Arthur H., House
@@ -154,31 +168,3 @@ Status **finished**. GERS `6d067847-139c-4282-8224-ce6082c4fad5`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**100012726 Devers, Arthur H., House - manual model review**
-
-Status: publishable
-GERS: 6d067847-139c-4282-8224-ce6082c4fad5
-Script: pipeline/manual/100012726.py
-Packet: models/oregon/by-gers/6d067847-139c-4282-8224-ce6082c4fad5/metadata.json + model.gltf
-Renders: render1, render2, render3
-Source: substitute-record-text-only
-
-### Evidence read/viewed
-Substitute Oregon SHPO record only (NPS not digitized, no photos): 2.5-story wood drop siding, staggered front gables (fishscale/bullseye + rectangular shingles, flared), three faceted bays, stained glass. TEXT-ONLY, not photo-reviewed.
-
-### Iterations
-1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
-2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
-3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
-
-### Gaps / held
-No nomination photos available; colours/gable proportions inferred from record text, labelled text-only.
-No held flag; footprint accepted with any mismatch noted in metadata.
-Footprint mismatch: null
-
-Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

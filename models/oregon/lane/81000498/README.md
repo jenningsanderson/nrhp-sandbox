@@ -12,14 +12,15 @@ gers_id: 42314f41-3fdc-4d1d-a767-773360f23c21
 status: finished
 publishable: true
 held_reason: null
-lon: -123.0839545
-lat: 44.0474388
+lon: -123.08395544545455
+lat: 44.047443245454545
 eave_height_m: 7.4
 total_height_m: 13.0
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000498.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000498.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000498
+  review: pipeline/manual-review/81000498-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/81000498.py
 model_file: models/oregon/lane/models-by-gers/42314f41-3fdc-4d1d-a767-773360f23c21.gltf
 index: models/oregon/lane/index.yaml
+anchor:
+  lon: -123.08395544545455
+  lat: 44.047443245454545
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 0103000000010000000b000000c4fd91335ec55ec01fa1664815064640ab84dd6660c55ec07ed7b15b150646404660ac6f60c55ec0f69dba4d130646409fd623c360c55ec0b5dc3e5013064640da92b0ca60c55ec0b686527b11064640f3052d2460c55ec039094a761106464004430c2a60c55ec0393d940d10064640cabac9b95ec55ec016c3d5011006464023be13b35ec55ec0c7f143a5110646403b76ab425ec55ec074f3e8a111064640c4fd91335ec55ec01fa1664815064640
+  bbox:
+  - -123.0840327
+  - 44.0473635
+  - -123.0838746
+  - 44.0475268
+  index_anchor_offset_m: 0.5
 ---
 
 # 81000498 — Calkins, Windsor W., House
@@ -52,21 +66,3 @@ Status **finished**. GERS `42314f41-3fdc-4d1d-a767-773360f23c21`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**81000498 Windsor W. Calkins House — REVIEW**
-
-Status: **publishable**
-
-Evidence: Text+photos Queen Anne tower, veranda N/E, cross gables, bays.
-
-Iteration (render1 -> render2, vs photos/text): Render1 cross boxes blank; lowered. Render2 tower/veranda vs photo.
-
-Gaps: Kitchen wing merged.
-
-Script: `pipeline/manual/81000498.py` · Renders: render1, render2
-
-Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

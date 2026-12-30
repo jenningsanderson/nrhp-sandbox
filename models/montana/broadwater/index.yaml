@@ -46,24 +46,27 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated to footprint, flagged
-      - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint; compass labels in
-        text not fully reconcilable
+      - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated
+        to footprint, flagged
+      - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint;
+        compass labels in text not fully reconcilable
       - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as too tall
       - Enclosed west porch inset within footprint west edge; exact plan not in nomination
-      footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is longer than the text''s
-        25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted with elongated east wing and front porch
-        roof overhanging ~1m beyond north footprint line (text: porch under roof-slope overhang).'
+      footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is longer
+        than the text''s 25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted with
+        elongated east wing and front porch roof overhanging ~1m beyond north footprint line (text: porch
+        under roof-slope overhang).'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001119.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001119.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001119
         evidence:
         - simple, onestory, gable-roofed, white-painted frame dwelling
-        - approximately 25-foot-square main block, a similar gable-roofed wing off the right side, a 30-foot-long, gable-roofed
-          ell in the rear
+        - approximately 25-foot-square main block, a similar gable-roofed wing off the right side, a 30-foot-long,
+          gable-roofed ell in the rear
         - full-length porch sheltered by the overhang of the roof slope graces the front facade
-        - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly constructed railing
+        - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly
+          constructed railing
         - gallery is fully open and supported by four square, wooden columns
         - fieldstone chimneys. One stands just outside the north gable end of the main block
         - rectangular, shed-roofed bay with mullion six-over-six sash openings
@@ -72,9 +75,9 @@ models:
         - 1
         - 3
         - 5
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''color'': ''white'',
-        ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''color'':
+        ''white'', ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:porch'': True}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
       nrhp:
@@ -112,9 +115,9 @@ models:
         buildingId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
         eaveHeightM: 4.18
         totalHeightM: 6.4
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'', ''color'': ''white'',
-          ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''frame'',
+          ''color'': ''white'', ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:porch'': True}.
+          Footprint/height Overture; unseen elevations inferred.'
         city: Avalanche Gulch
         county: Broadwater
         address: 2 1/2 mi. NE of the Helena-Diamond City Rd.
@@ -132,12 +135,13 @@ models:
           photo:
             additions: gable-roofed wings at both ends of central block (ell/wing arrangement)
             bays: null
-            disagree: text says full-length front porch on fieldstone piers; photo shows porches only at the ends with center
-              exposed - may reflect wing geometry/viewpoint, piers not clearly fieldstone in photo
-            notes: Long low white frame ranch house in tall grass, trees in foreground; irregular winged plan, no single bay
-              count.
-            porch: covered porch at left end and recessed porch under right gable wing; center facade exposed with French
-              doors
+            disagree: text says full-length front porch on fieldstone piers; photo shows porches only
+              at the ends with center exposed - may reflect wing geometry/viewpoint, piers not clearly
+              fieldstone in photo
+            notes: Long low white frame ranch house in tall grass, trees in foreground; irregular winged
+              plan, no single bay count.
+            porch: covered porch at left end and recessed porch under right gable wing; center facade
+              exposed with French doors
             roof: multiple intersecting gable roofs over one-story wings, three stone/brick chimneys
             tower: null
             usable: true
@@ -145,14 +149,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/76001119.py
+          review: public/data/nrhp-enrich/manual-review/76001119-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
           nrhpRef: '76001119'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/76001119
           materials:
             ref: '76001119'
@@ -166,12 +171,19 @@ models:
             eaveHeightM: 3.2
             totalHeightM: 6.4
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/76001119-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/76001119-render1.png
+            - public/data/nrhp-enrich/manual-review/76001119-render2.png
+            - public/data/nrhp-enrich/manual-review/76001119-render2-rear-se.png
+            - public/data/nrhp-enrich/manual-review/76001119-photo-vs-render.png
             gaps:
-            - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated to footprint,
-              flagged
-            - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint; compass labels
-              in text not fully reconcilable
-            - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as too tall
+            - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated
+              to footprint, flagged
+            - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint;
+              compass labels in text not fully reconcilable
+            - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as
+              too tall
             - Enclosed west porch inset within footprint west edge; exact plan not in nomination
             materials:
               nrhpRef: '76001119'
@@ -190,10 +202,11 @@ models:
               - 6
               evidenceQuotes:
               - simple, onestory, gable-roofed, white-painted frame dwelling
-              - approximately 25-foot-square main block, a similar gable-roofed wing off the right side, a 30-foot-long, gable-roofed
-                ell in the rear
+              - approximately 25-foot-square main block, a similar gable-roofed wing off the right side,
+                a 30-foot-long, gable-roofed ell in the rear
               - full-length porch sheltered by the overhang of the roof slope graces the front facade
-              - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly constructed railing
+              - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly
+                constructed railing
               - gallery is fully open and supported by four square, wooden columns
               - fieldstone chimneys. One stands just outside the north gable end of the main block
               - rectangular, shed-roofed bay with mullion six-over-six sash openings
@@ -202,19 +215,27 @@ models:
               gersId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/76001119.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/76001119-render1.png
+              - public/data/nrhp-enrich/manual-review/76001119-render2.png
+              - public/data/nrhp-enrich/manual-review/76001119-render2-rear-se.png
+              - public/data/nrhp-enrich/manual-review/76001119-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/76001119-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-            footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is longer than the
-              text''s 25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted with elongated east wing
-              and front porch roof overhanging ~1m beyond north footprint line (text: porch under roof-slope overhang).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
+            footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg
+              is longer than the text''s 25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted
+              with elongated east wing and front porch roof overhanging ~1m beyond north footprint line
+              (text: porch under roof-slope overhang).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
         nrhpRef: '76001119'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/76001119
         materials:
           ref: '76001119'
@@ -228,12 +249,19 @@ models:
           eaveHeightM: 3.2
           totalHeightM: 6.4
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/76001119-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/76001119-render1.png
+          - public/data/nrhp-enrich/manual-review/76001119-render2.png
+          - public/data/nrhp-enrich/manual-review/76001119-render2-rear-se.png
+          - public/data/nrhp-enrich/manual-review/76001119-photo-vs-render.png
           gaps:
-          - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated to footprint,
-            flagged
-          - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint; compass labels
-            in text not fully reconcilable
-          - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as too tall
+          - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated
+            to footprint, flagged
+          - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint;
+            compass labels in text not fully reconcilable
+          - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as too
+            tall
           - Enclosed west porch inset within footprint west edge; exact plan not in nomination
           materials:
             nrhpRef: '76001119'
@@ -252,10 +280,11 @@ models:
             - 6
             evidenceQuotes:
             - simple, onestory, gable-roofed, white-painted frame dwelling
-            - approximately 25-foot-square main block, a similar gable-roofed wing off the right side, a 30-foot-long, gable-roofed
-              ell in the rear
+            - approximately 25-foot-square main block, a similar gable-roofed wing off the right side,
+              a 30-foot-long, gable-roofed ell in the rear
             - full-length porch sheltered by the overhang of the roof slope graces the front facade
-            - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly constructed railing
+            - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly
+              constructed railing
             - gallery is fully open and supported by four square, wooden columns
             - fieldstone chimneys. One stands just outside the north gable end of the main block
             - rectangular, shed-roofed bay with mullion six-over-six sash openings
@@ -264,12 +293,20 @@ models:
             gersId: 1206b7d7-ea35-47f7-9cbd-e9e132f1e761
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/76001119.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/76001119-render1.png
+            - public/data/nrhp-enrich/manual-review/76001119-render2.png
+            - public/data/nrhp-enrich/manual-review/76001119-render2-rear-se.png
+            - public/data/nrhp-enrich/manual-review/76001119-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/76001119-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
-          footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is longer than the text''s
-            25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted with elongated east wing and front
-            porch roof overhanging ~1m beyond north footprint line (text: porch under roof-slope overhang).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
+          footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is
+            longer than the text''s 25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted
+            with elongated east wing and front porch roof overhanging ~1m beyond north footprint line
+            (text: porch under roof-slope overhang).'
       state: montana
       synthesis:
         name: Rankin Ranch
@@ -297,6 +334,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/76001119.py
+        review: public/data/nrhp-enrich/manual-review/76001119-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -304,11 +342,13 @@ models:
         photo:
           additions: gable-roofed wings at both ends of central block (ell/wing arrangement)
           bays: null
-          disagree: text says full-length front porch on fieldstone piers; photo shows porches only at the ends with center
-            exposed - may reflect wing geometry/viewpoint, piers not clearly fieldstone in photo
-          notes: Long low white frame ranch house in tall grass, trees in foreground; irregular winged plan, no single bay
-            count.
-          porch: covered porch at left end and recessed porch under right gable wing; center facade exposed with French doors
+          disagree: text says full-length front porch on fieldstone piers; photo shows porches only at
+            the ends with center exposed - may reflect wing geometry/viewpoint, piers not clearly fieldstone
+            in photo
+          notes: Long low white frame ranch house in tall grass, trees in foreground; irregular winged
+            plan, no single bay count.
+          porch: covered porch at left end and recessed porch under right gable wing; center facade exposed
+            with French doors
           roof: multiple intersecting gable roofs over one-story wings, three stone/brick chimneys
           tower: null
           usable: true
@@ -319,24 +359,28 @@ models:
         triangles: 826
         iterations: 2
         gaps:
-        - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated to footprint, flagged
-        - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint; compass labels in
-          text not fully reconcilable
-        - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as too tall
+        - Footprint bar 26m is longer than text blocks (25ft main + similar wing) suggest; wing elongated
+          to footprint, flagged
+        - Front orientation (north) inferred from 'Northwest side and front' photo caption + L footprint;
+          compass labels in text not fully reconcilable
+        - Heights by 1-story proportion (eave 3.2/ridge 5.9/chimney 6.4); ML 4.18/7.38 rejected as too
+          tall
         - Enclosed west porch inset within footprint west edge; exact plan not in nomination
-        footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is longer than the text''s
-          25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted with elongated east wing and front porch
-          roof overhanging ~1m beyond north footprint line (text: porch under roof-slope overhang).'
+        footprintMismatch: 'Moderate: OSM L footprint bar u-10.8..15.2 (26m) x 8.4m plus south leg is
+          longer than the text''s 25ft main + similar wing + 30ft ell alone imply; model is footprint-rooted
+          with elongated east wing and front porch roof overhanging ~1m beyond north footprint line (text:
+          porch under roof-slope overhang).'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001119.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001119.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001119
           evidence:
           - simple, onestory, gable-roofed, white-painted frame dwelling
-          - approximately 25-foot-square main block, a similar gable-roofed wing off the right side, a 30-foot-long, gable-roofed
-            ell in the rear
+          - approximately 25-foot-square main block, a similar gable-roofed wing off the right side, a
+            30-foot-long, gable-roofed ell in the rear
           - full-length porch sheltered by the overhang of the roof slope graces the front facade
-          - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly constructed railing
+          - supported by four piers of uncoursed fieldstone and partially enclosed by a high, similarly
+            constructed railing
           - gallery is fully open and supported by four square, wooden columns
           - fieldstone chimneys. One stands just outside the north gable end of the main block
           - rectangular, shed-roofed bay with mullion six-over-six sash openings
@@ -345,9 +389,28 @@ models:
           - 1
           - 3
           - 5
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/76001119.py
+    anchor:
+      lon: -111.5696131888889
+      lat: 46.6294192
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -111.5697671
+      - 46.6293147
+      - -111.569412
+      - 46.6295107
+      footprintWkbHex: 01030000000100000009000000cc7c073f71e45bc002d9469792504740f3fd79bf76e45bc0b47d7ece935047408e356d1077e45bc039961c1c915047405206b3ae76e45bc01b214d069150474005977d0d77e45bc03a747ade8d5047401e1032da74e45bc02fb253628d504740c482b17474e45bc05781b5c590504740f657d98871e45bc0ce13742090504740cc7c073f71e45bc002d9469792504740
+      indexAnchorOffsetM: 5.18
+      boundsCentreOffsetM: 0.73
+      widthRatio: 1.002
+      depthRatio: 1.047
+      nrhpRefs:
+      - '76001119'
+      name: Rankin Ranch
   52b35b29-0782-45c4-adf3-da7fa278d26c:
     gersId: 52b35b29-0782-45c4-adf3-da7fa278d26c
     nrhpRefs:
@@ -385,8 +448,8 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf; photos viewed
-        are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
+      - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf;
+        photos viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
       - Heights by photo proportion; Overture 5.4 m treated as eave-ish, manifest total 14.14 m rejected.
       - Copper door color approximated by accent material; window glass/frame share accent color.
       footprintMismatch: null
@@ -407,9 +470,9 @@ models:
         - small enclosed porch topped by a pedimented gable roof
         - building faces west onto South Spruce Street
         photoPages: []
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
-        ''stories'': 1.0, ''feature:tower'': True, ''feature:porch'': True, ''feature:chimney'': True}. Footprint/height Overture;
-        unseen elevations inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0, ''feature:tower'': True, ''feature:porch'': True, ''feature:chimney'':
+        True}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 52b35b29-0782-45c4-adf3-da7fa278d26c
       nrhp:
@@ -437,9 +500,9 @@ models:
         buildingId: 52b35b29-0782-45c4-adf3-da7fa278d26c
         eaveHeightM: 5.4
         totalHeightM: 10.09
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
-          ''stories'': 1.0, ''feature:tower'': True, ''feature:porch'': True, ''feature:chimney'': True}. Footprint/height
-          Overture; unseen elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''wood'',
+          ''roofForm'': ''pitched'', ''stories'': 1.0, ''feature:tower'': True, ''feature:porch'': True,
+          ''feature:chimney'': True}. Footprint/height Overture; unseen elevations inferred.'
         city: Townsend
         county: Broadwater
         address: 131 South Spruce Street
@@ -458,7 +521,8 @@ models:
             additions: null
             bays: null
             disagree: null
-            notes: 'FAILURE: no render file at .cache-nrhp-photos/renders/100004236.jpg - no photo to read'
+            notes: 'FAILURE: no render file at .cache-nrhp-photos/renders/100004236.jpg - no photo to
+              read'
             porch: null
             roof: null
             tower: null
@@ -467,6 +531,7 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/100004236.py
+          review: public/data/nrhp-enrich/manual-review/100004236-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 1.0
@@ -478,8 +543,8 @@ models:
           gersId: 52b35b29-0782-45c4-adf3-da7fa278d26c
           nrhpRef: '100004236'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100004236
           materials:
             ref: '100004236'
@@ -493,10 +558,18 @@ models:
             eaveHeightM: 6.3
             totalHeightM: 10.09
             iterations: 2
+            review: public/data/nrhp-enrich/manual-review/100004236-REVIEW.md
+            renders:
+            - public/data/nrhp-enrich/manual-review/100004236-render1.png
+            - public/data/nrhp-enrich/manual-review/100004236-render1-south.png
+            - public/data/nrhp-enrich/manual-review/100004236-render2.png
+            - public/data/nrhp-enrich/manual-review/100004236-render2-south.png
+            - public/data/nrhp-enrich/manual-review/100004236-photo-vs-render.png
             gaps:
-            - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf; photos
-              viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
-            - Heights by photo proportion; Overture 5.4 m treated as eave-ish, manifest total 14.14 m rejected.
+            - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf;
+              photos viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
+            - Heights by photo proportion; Overture 5.4 m treated as eave-ish, manifest total 14.14 m
+              rejected.
             - Copper door color approximated by accent material; window glass/frame share accent color.
             footprintMismatch: null
             materials:
@@ -524,9 +597,17 @@ models:
               gersId: 52b35b29-0782-45c4-adf3-da7fa278d26c
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/100004236.py
+              reviewRenderPaths:
+              - public/data/nrhp-enrich/manual-review/100004236-render1.png
+              - public/data/nrhp-enrich/manual-review/100004236-render1-south.png
+              - public/data/nrhp-enrich/manual-review/100004236-render2.png
+              - public/data/nrhp-enrich/manual-review/100004236-render2-south.png
+              - public/data/nrhp-enrich/manual-review/100004236-photo-vs-render.png
+              reviewPath: public/data/nrhp-enrich/manual-review/100004236-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+                stay local).'
               textPdfPhotoPagesViewed:
               - 27
               - 28
@@ -540,8 +621,8 @@ models:
         gersId: 52b35b29-0782-45c4-adf3-da7fa278d26c
         nrhpRef: '100004236'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100004236
         materials:
           ref: '100004236'
@@ -555,9 +636,16 @@ models:
           eaveHeightM: 6.3
           totalHeightM: 10.09
           iterations: 2
+          review: public/data/nrhp-enrich/manual-review/100004236-REVIEW.md
+          renders:
+          - public/data/nrhp-enrich/manual-review/100004236-render1.png
+          - public/data/nrhp-enrich/manual-review/100004236-render1-south.png
+          - public/data/nrhp-enrich/manual-review/100004236-render2.png
+          - public/data/nrhp-enrich/manual-review/100004236-render2-south.png
+          - public/data/nrhp-enrich/manual-review/100004236-photo-vs-render.png
           gaps:
-          - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf; photos
-            viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
+          - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf;
+            photos viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
           - Heights by photo proportion; Overture 5.4 m treated as eave-ish, manifest total 14.14 m rejected.
           - Copper door color approximated by accent material; window glass/frame share accent color.
           footprintMismatch: null
@@ -586,9 +674,17 @@ models:
             gersId: 52b35b29-0782-45c4-adf3-da7fa278d26c
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/100004236.py
+            reviewRenderPaths:
+            - public/data/nrhp-enrich/manual-review/100004236-render1.png
+            - public/data/nrhp-enrich/manual-review/100004236-render1-south.png
+            - public/data/nrhp-enrich/manual-review/100004236-render2.png
+            - public/data/nrhp-enrich/manual-review/100004236-render2-south.png
+            - public/data/nrhp-enrich/manual-review/100004236-photo-vs-render.png
+            reviewPath: public/data/nrhp-enrich/manual-review/100004236-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
+              stay local).'
             textPdfPhotoPagesViewed:
             - 27
             - 28
@@ -624,6 +720,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/100004236.py
+        review: public/data/nrhp-enrich/manual-review/100004236-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 1.0
@@ -649,8 +746,8 @@ models:
         triangles: 881
         iterations: 2
         gaps:
-        - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf; photos
-          viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
+        - 'Photos PDF absent: fetch returned 1965-byte PNG placeholder, cached at .cache-nrhp-photos/100004236.pdf;
+          photos viewed are embedded in Text PDF pp.28-32 (0001-0004) plus basement plan p.27.'
         - Heights by photo proportion; Overture 5.4 m treated as eave-ish, manifest total 14.14 m rejected.
         - Copper door color approximated by accent material; window glass/frame share accent color.
         footprintMismatch: null
@@ -671,9 +768,28 @@ models:
           - small enclosed porch topped by a pedimented gable roof
           - building faces west onto South Spruce Street
           photoPages: []
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/100004236.py
+    anchor:
+      lon: -111.5177546
+      lat: 46.31921097142857
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -111.5179832
+      - 46.319066
+      - -111.5175955
+      - 46.3193274
+      footprintWkbHex: 01030000000100000007000000e32fd23021e15bc0bddb61b8df28474028f801a326e15bc0895e46b1dc2847405266de0525e15bc0fda19927d728474077bb5e9a22e15bc0f0355f80d82847400c61904f23e15bc0547fceeeda284740a243e04820e15bc09568249ddc284740e32fd23021e15bc0bddb61b8df284740
+      indexAnchorOffsetM: 5.62
+      boundsCentreOffsetM: 3.78
+      widthRatio: 1.052
+      depthRatio: 1.047
+      nrhpRefs:
+      - '100004236'
+      name: Valley Masonic Lodge No. 21
   d7eee485-0bf3-4e78-bba7-dd740aa965c2:
     gersId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
     nrhpRefs:
@@ -711,14 +827,17 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis ''disagree'' is
-        temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos and text.'
-      - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted as lower shed-roof
-        annex within the eastern footprint extents, nave gable shortened accordingly - flagged.
-      - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White siding + dark shingles
-        from B/W photos (weathered unpainted in 1998 views; modeled painted white as 1950s views).
-      - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented by dark accent glass
-        (no photo textures).
+      - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis
+        ''disagree'' is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos
+        and text.'
+      - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted
+        as lower shed-roof annex within the eastern footprint extents, nave gable shortened accordingly
+        - flagged.
+      - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White siding
+        + dark shingles from B/W photos (weathered unpainted in 1998 views; modeled painted white as 1950s
+        views).
+      - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented
+        by dark accent glass (no photo textures).
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001339.pdf
@@ -729,24 +848,27 @@ models:
         - moved the church 2.5 miles due east in 1952
         - rectangular, wood frame building imposing in its simplicity
         - Before the addition of the belfry and steeple in 1902
-        - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's unsheathed frame
-        - The siding butts into comer boards and fascia boards on the sides, and rake moldings in the gable ends
+        - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's
+          unsheathed frame
+        - The siding butts into comer boards and fascia boards on the sides, and rake moldings in the
+          gable ends
         - The church is roofed with cedar shingles dating to the building's 1926 golden anniversary
         - A shed roofed sacristy projects from the rear wall of the church
-        - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule is detailed similar to
-          the original church except the wood siding which is beveled
-        - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting the belfry are four gables
-          from which rise a four-sided steeple
-        - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak are now gone. The steeple
-          terminates with a large a large cross
-        - 'Windows in the church take two forms: arched on the front (west) and rectangular on the sides (north and south).
-          They are Colonial Style nine-over-six, double-hung sash (except the second floor vestibule which is a nine-light
-          fixed sash)'
+        - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule is
+          detailed similar to the original church except the wood siding which is beveled
+        - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting the
+          belfry are four gables from which rise a four-sided steeple
+        - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak
+          are now gone. The steeple terminates with a large a large cross
+        - 'Windows in the church take two forms: arched on the front (west) and rectangular on the sides
+          (north and south). They are Colonial Style nine-over-six, double-hung sash (except the second
+          floor vestibule which is a nine-light fixed sash)'
         - The clear glazing was replaced with amber and red textured lights in 1926
-        - The vestibule now covers the original oversized four-panel double doors. Above the doors is a fan light with radiating
-          muntins. The exterior door into the vestibule is on the south side
-        - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on the south side. A four-panel
-          wood door accesses the sacristy on the south. A narrow, shed roofed porch covers the entrance'
+        - The vestibule now covers the original oversized four-panel double doors. Above the doors is
+          a fan light with radiating muntins. The exterior door into the vestibule is on the south side
+        - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on the
+          south side. A four-panel wood door accesses the sacristy on the south. A narrow, shed roofed
+          porch covers the entrance'
         photoPages:
         - 1
         - 2
@@ -766,9 +888,9 @@ models:
         - 16
         - 17
         - 18
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
-        ''feature:tower'': True, ''feature:tower-spire'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'':
+        ''pitched'', ''feature:tower'': True, ''feature:tower-spire'': True, ''photoBays'': 3}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
       nrhp:
@@ -796,9 +918,9 @@ models:
         buildingId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
         eaveHeightM: 5.0
         totalHeightM: 13.3
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'': ''pitched'',
-          ''feature:tower'': True, ''feature:tower-spire'': True, ''photoBays'': 3}. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''roofForm'':
+          ''pitched'', ''feature:tower'': True, ''feature:tower-spire'': True, ''photoBays'': 3}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Townsend
         county: Broadwater
         address: 3497 MT 284
@@ -819,23 +941,25 @@ models:
             tower: null
             roof: front-gable roof confirmed; plain cross at front peak, small chimney on rear slope
             additions: null
-            disagree: photo shows no belfry or steeple - only a cross at the gable peak - whereas text synthesis lists 'belfry
-              and steeple'; photo likely predates that feature
+            disagree: photo shows no belfry or steeple - only a cross at the gable peak - whereas text
+              synthesis lists 'belfry and steeple'; photo likely predates that feature
             usable: true
-            notes: Historic distant view with large crowd and horses in front; front facade has arched central door flanked
-              by two arched windows, two windows visible on side elevation; damaged/torn lower-left corner of photo
+            notes: Historic distant view with large crowd and horses in front; front facade has arched
+              central door flanked by two arched windows, two windows visible on side elevation; damaged/torn
+              lower-left corner of photo
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/98001339.py
+          review: public/data/nrhp-enrich/manual-review/98001339-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
           nrhpRef: '98001339'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98001339
           materials:
             ref: '98001339'
@@ -848,24 +972,29 @@ models:
             triangles: 916
             eaveHeightM: 4.7
             totalHeightM: 13.3
-            heightNote: Manual model from nomination Section 7 + Photos PDF (1891-1998 views); OSM footprint 20.9x7.6m roots
-              it (west vestibule resolved, east sacristy merged in rectangle and sculpted as lower shed annex within extents),
-              no Overture height, eave 4.7m/ridge 7.6m/steeple apex 12.6m+cross inferred from photos.
+            heightNote: Manual model from nomination Section 7 + Photos PDF (1891-1998 views); OSM footprint
+              20.9x7.6m roots it (west vestibule resolved, east sacristy merged in rectangle and sculpted
+              as lower shed annex within extents), no Overture height, eave 4.7m/ridge 7.6m/steeple apex
+              12.6m+cross inferred from photos.
             iterations: 2
             gaps:
-            - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis ''disagree''
-              is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos and text.'
-            - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted as lower shed-roof
-              annex within the eastern footprint extents, nave gable shortened accordingly - flagged.
-            - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White siding + dark shingles
-              from B/W photos (weathered unpainted in 1998 views; modeled painted white as 1950s views).
-            - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented by dark accent
-              glass (no photo textures).
+            - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis
+              ''disagree'' is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos
+              and text.'
+            - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted
+              as lower shed-roof annex within the eastern footprint extents, nave gable shortened accordingly
+              - flagged.
+            - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White
+              siding + dark shingles from B/W photos (weathered unpainted in 1998 views; modeled painted
+              white as 1950s views).
+            - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented
+              by dark accent glass (no photo textures).
             materials:
               nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98001339
               textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001339.pdf
               photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001339.pdf
-              textCache: .cache-nrhp-text/98001339.txt (Section 7 read; cache-first, no NPS fetch this session)
+              textCache: .cache-nrhp-text/98001339.txt (Section 7 read; cache-first, no NPS fetch this
+                session)
               photosCache: .cache-nrhp-photos/98001339.pdf
               photoPagesViewed:
               - 1
@@ -898,38 +1027,46 @@ models:
               - moved the church 2.5 miles due east in 1952
               - rectangular, wood frame building imposing in its simplicity
               - Before the addition of the belfry and steeple in 1902
-              - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's unsheathed
-                frame
-              - The siding butts into comer boards and fascia boards on the sides, and rake moldings in the gable ends
+              - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's
+                unsheathed frame
+              - The siding butts into comer boards and fascia boards on the sides, and rake moldings in
+                the gable ends
               - The church is roofed with cedar shingles dating to the building's 1926 golden anniversary
               - A shed roofed sacristy projects from the rear wall of the church
-              - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule is detailed similar
-                to the original church except the wood siding which is beveled
-              - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting the belfry are four
-                gables from which rise a four-sided steeple
-              - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak are now gone.
-                The steeple terminates with a large a large cross
-              - 'Windows in the church take two forms: arched on the front (west) and rectangular on the sides (north and
-                south). They are Colonial Style nine-over-six, double-hung sash (except the second floor vestibule which is
-                a nine-light fixed sash)'
+              - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule
+                is detailed similar to the original church except the wood siding which is beveled
+              - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting
+                the belfry are four gables from which rise a four-sided steeple
+              - A stylized wood bas relief cross is within each of the gables; crosses mounted at each
+                peak are now gone. The steeple terminates with a large a large cross
+              - 'Windows in the church take two forms: arched on the front (west) and rectangular on the
+                sides (north and south). They are Colonial Style nine-over-six, double-hung sash (except
+                the second floor vestibule which is a nine-light fixed sash)'
               - The clear glazing was replaced with amber and red textured lights in 1926
-              - The vestibule now covers the original oversized four-panel double doors. Above the doors is a fan light with
-                radiating muntins. The exterior door into the vestibule is on the south side
-              - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on the south side.
-                A four-panel wood door accesses the sacristy on the south. A narrow, shed roofed porch covers the entrance'
+              - The vestibule now covers the original oversized four-panel double doors. Above the doors
+                is a fan light with radiating muntins. The exterior door into the vestibule is on the
+                south side
+              - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one
+                on the south side. A four-panel wood door accesses the sacristy on the south. A narrow,
+                shed roofed porch covers the entrance'
               overtureRelease: 2026-11-18.0
               gersId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
+              review: public/data/nrhp-enrich/manual-review/98001339-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/98001339-render1.png
+              - public/data/nrhp-enrich/manual-review/98001339-render2.png
+              - public/data/nrhp-enrich/manual-review/98001339-render2-west.png
               script: pipeline/manual/98001339.py
-            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
-              loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
-              GitHub later model+metadata/text only, no images.
+            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+              review loop; Overture footprint/GERS roots it. No generic generator, no photo textures.
+              Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
         nrhpRef: '98001339'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98001339
         materials:
           ref: '98001339'
@@ -942,19 +1079,23 @@ models:
           triangles: 916
           eaveHeightM: 4.7
           totalHeightM: 13.3
-          heightNote: Manual model from nomination Section 7 + Photos PDF (1891-1998 views); OSM footprint 20.9x7.6m roots
-            it (west vestibule resolved, east sacristy merged in rectangle and sculpted as lower shed annex within extents),
-            no Overture height, eave 4.7m/ridge 7.6m/steeple apex 12.6m+cross inferred from photos.
+          heightNote: Manual model from nomination Section 7 + Photos PDF (1891-1998 views); OSM footprint
+            20.9x7.6m roots it (west vestibule resolved, east sacristy merged in rectangle and sculpted
+            as lower shed annex within extents), no Overture height, eave 4.7m/ridge 7.6m/steeple apex
+            12.6m+cross inferred from photos.
           iterations: 2
           gaps:
-          - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis ''disagree''
-            is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos and text.'
-          - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted as lower shed-roof
-            annex within the eastern footprint extents, nave gable shortened accordingly - flagged.
-          - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White siding + dark shingles
-            from B/W photos (weathered unpainted in 1998 views; modeled painted white as 1950s views).
-          - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented by dark accent
-            glass (no photo textures).
+          - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis
+            ''disagree'' is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos
+            and text.'
+          - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted
+            as lower shed-roof annex within the eastern footprint extents, nave gable shortened accordingly
+            - flagged.
+          - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White
+            siding + dark shingles from B/W photos (weathered unpainted in 1998 views; modeled painted
+            white as 1950s views).
+          - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented
+            by dark accent glass (no photo textures).
           materials:
             nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/98001339
             textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001339.pdf
@@ -992,30 +1133,39 @@ models:
             - moved the church 2.5 miles due east in 1952
             - rectangular, wood frame building imposing in its simplicity
             - Before the addition of the belfry and steeple in 1902
-            - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's unsheathed frame
-            - The siding butts into comer boards and fascia boards on the sides, and rake moldings in the gable ends
+            - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's
+              unsheathed frame
+            - The siding butts into comer boards and fascia boards on the sides, and rake moldings in
+              the gable ends
             - The church is roofed with cedar shingles dating to the building's 1926 golden anniversary
             - A shed roofed sacristy projects from the rear wall of the church
-            - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule is detailed similar
-              to the original church except the wood siding which is beveled
-            - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting the belfry are four
-              gables from which rise a four-sided steeple
-            - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak are now gone. The
-              steeple terminates with a large a large cross
-            - 'Windows in the church take two forms: arched on the front (west) and rectangular on the sides (north and south).
-              They are Colonial Style nine-over-six, double-hung sash (except the second floor vestibule which is a nine-light
-              fixed sash)'
+            - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule
+              is detailed similar to the original church except the wood siding which is beveled
+            - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting
+              the belfry are four gables from which rise a four-sided steeple
+            - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak
+              are now gone. The steeple terminates with a large a large cross
+            - 'Windows in the church take two forms: arched on the front (west) and rectangular on the
+              sides (north and south). They are Colonial Style nine-over-six, double-hung sash (except
+              the second floor vestibule which is a nine-light fixed sash)'
             - The clear glazing was replaced with amber and red textured lights in 1926
-            - The vestibule now covers the original oversized four-panel double doors. Above the doors is a fan light with
-              radiating muntins. The exterior door into the vestibule is on the south side
-            - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on the south side. A
-              four-panel wood door accesses the sacristy on the south. A narrow, shed roofed porch covers the entrance'
+            - The vestibule now covers the original oversized four-panel double doors. Above the doors
+              is a fan light with radiating muntins. The exterior door into the vestibule is on the south
+              side
+            - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on
+              the south side. A four-panel wood door accesses the sacristy on the south. A narrow, shed
+              roofed porch covers the entrance'
             overtureRelease: 2026-11-18.0
             gersId: d7eee485-0bf3-4e78-bba7-dd740aa965c2
+            review: public/data/nrhp-enrich/manual-review/98001339-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/98001339-render1.png
+            - public/data/nrhp-enrich/manual-review/98001339-render2.png
+            - public/data/nrhp-enrich/manual-review/98001339-render2-west.png
             script: pipeline/manual/98001339.py
-          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
-            loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
-            GitHub later model+metadata/text only, no images.
+          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+            review loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator
+            merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       state: montana
       synthesis:
         name: St. Joseph's Catholic Mission Church
@@ -1041,6 +1191,7 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/98001339.py
+        review: public/data/nrhp-enrich/manual-review/98001339-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -1051,11 +1202,12 @@ models:
           tower: null
           roof: front-gable roof confirmed; plain cross at front peak, small chimney on rear slope
           additions: null
-          disagree: photo shows no belfry or steeple - only a cross at the gable peak - whereas text synthesis lists 'belfry
-            and steeple'; photo likely predates that feature
+          disagree: photo shows no belfry or steeple - only a cross at the gable peak - whereas text synthesis
+            lists 'belfry and steeple'; photo likely predates that feature
           usable: true
-          notes: Historic distant view with large crowd and horses in front; front facade has arched central door flanked
-            by two arched windows, two windows visible on side elevation; damaged/torn lower-left corner of photo
+          notes: Historic distant view with large crowd and horses in front; front facade has arched central
+            door flanked by two arched windows, two windows visible on side elevation; damaged/torn lower-left
+            corner of photo
       bestModel:
         kind: manual
         path: model.gltf
@@ -1063,14 +1215,17 @@ models:
         triangles: 916
         iterations: 2
         gaps:
-        - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis ''disagree''
-          is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos and text.'
-        - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted as lower shed-roof
-          annex within the eastern footprint extents, nave gable shortened accordingly - flagged.
-        - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White siding + dark shingles
-          from B/W photos (weathered unpainted in 1998 views; modeled painted white as 1950s views).
-        - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented by dark accent glass
-          (no photo textures).
+        - '1891 photo p.1 predates 1902 vestibule/belfry/steeple (cross only at gable peak): photo-synthesis
+          ''disagree'' is temporal, not a mismatch. Modeled with 1902 tower as in 1951/1953/1998 photos
+          and text.'
+        - Footprint merges east sacristy into the main rectangle (no east projection); sacristy sculpted
+          as lower shed-roof annex within the eastern footprint extents, nave gable shortened accordingly
+          - flagged.
+        - No Overture height; eave/ridge/belfry/steeple heights inferred from photo proportions. White
+          siding + dark shingles from B/W photos (weathered unpainted in 1998 views; modeled painted white
+          as 1950s views).
+        - Side window count 3 per side from photos; exact spacing inferred. Amber/red glazing represented
+          by dark accent glass (no photo textures).
         footprintMismatch: null
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001339.pdf
@@ -1081,24 +1236,27 @@ models:
           - moved the church 2.5 miles due east in 1952
           - rectangular, wood frame building imposing in its simplicity
           - Before the addition of the belfry and steeple in 1902
-          - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's unsheathed frame
-          - The siding butts into comer boards and fascia boards on the sides, and rake moldings in the gable ends
+          - Six inch wide weather boarding (not beveled) laid with a 5-inch exposure covers the building's
+            unsheathed frame
+          - The siding butts into comer boards and fascia boards on the sides, and rake moldings in the
+            gable ends
           - The church is roofed with cedar shingles dating to the building's 1926 golden anniversary
           - A shed roofed sacristy projects from the rear wall of the church
-          - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule is detailed similar
-            to the original church except the wood siding which is beveled
-          - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting the belfry are four gables
-            from which rise a four-sided steeple
-          - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak are now gone. The
-            steeple terminates with a large a large cross
-          - 'Windows in the church take two forms: arched on the front (west) and rectangular on the sides (north and south).
-            They are Colonial Style nine-over-six, double-hung sash (except the second floor vestibule which is a nine-light
-            fixed sash)'
+          - A vestibule, belfry, and steeple were added to the facade in 1902. The two story vestibule
+            is detailed similar to the original church except the wood siding which is beveled
+          - A square belfry, with round arched openings, rises above the vestibule roof. Surmounting the
+            belfry are four gables from which rise a four-sided steeple
+          - A stylized wood bas relief cross is within each of the gables; crosses mounted at each peak
+            are now gone. The steeple terminates with a large a large cross
+          - 'Windows in the church take two forms: arched on the front (west) and rectangular on the sides
+            (north and south). They are Colonial Style nine-over-six, double-hung sash (except the second
+            floor vestibule which is a nine-light fixed sash)'
           - The clear glazing was replaced with amber and red textured lights in 1926
-          - The vestibule now covers the original oversized four-panel double doors. Above the doors is a fan light with radiating
-            muntins. The exterior door into the vestibule is on the south side
-          - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on the south side. A four-panel
-            wood door accesses the sacristy on the south. A narrow, shed roofed porch covers the entrance'
+          - The vestibule now covers the original oversized four-panel double doors. Above the doors is
+            a fan light with radiating muntins. The exterior door into the vestibule is on the south side
+          - 'The sacristy windows are six-over-six, double-hung sash: two on the east side and one on
+            the south side. A four-panel wood door accesses the sacristy on the south. A narrow, shed
+            roofed porch covers the entrance'
           photoPages:
           - 1
           - 2
@@ -1118,9 +1276,28 @@ models:
           - 16
           - 17
           - 18
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/98001339.py
+    anchor:
+      lon: -111.44938216666667
+      lat: 46.40895508888889
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -111.4494853
+      - 46.4089188
+      - -111.449213
+      - 46.4089872
+      footprintWkbHex: 01030000000100000009000000621635f3bfdc5bc04fc532a2593447401f5db6e7c3dc5bc0c63d4cb159344740319a95edc3dc5bc03ea2f8e758344740bfc7aa52c4dc5bc03ea2f8e75834474019e2fd5dc4dc5bc032569bff57344740d77f42e2c3dc5bc06e12280758344740d77f42e2c3dc5bc01b5c84735734474009fce1e7bfdc5bc02794748357344740621635f3bfdc5bc04fc532a259344740
+      indexAnchorOffsetM: 2.6
+      boundsCentreOffsetM: 3.09
+      widthRatio: 1.029
+      depthRatio: 1.092
+      nrhpRefs:
+      - '98001339'
+      name: St. Joseph's Catholic Mission Church
   ff9bb03c-edef-4dd8-a837-1af622948ef4:
     gersId: ff9bb03c-edef-4dd8-a837-1af622948ef4
     nrhpRefs:
@@ -1158,18 +1335,19 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo captions + images put
-        the temple front/entrance on the NW elevation and the building ''oriented northwest toward Broadway''. Modeled per
-        photos/captions.'
-      - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW frontage) is outside
-        the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft include addition - do not read footprint as
-        whole complex.
-      - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00): join rests on address+name,
-        NRHP locator point appears erroneous - flagged for coordinator.'
-      - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction recorded here, not color-split.
-        NE lower wall (behind addition) modeled plain with upper windows inferred; chimney from text/photo.'
-      - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions. Eagle/sign lettering
-        not modeled (no photo textures).
+      - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo
+        captions + images put the temple front/entrance on the NW elevation and the building ''oriented
+        northwest toward Broadway''. Modeled per photos/captions.'
+      - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW frontage)
+        is outside the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft include addition
+        - do not read footprint as whole complex.
+      - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00):
+        join rests on address+name, NRHP locator point appears erroneous - flagged for coordinator.'
+      - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction recorded
+        here, not color-split. NE lower wall (behind addition) modeled plain with upper windows inferred;
+        chimney from text/photo.'
+      - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions. Eagle/sign
+        lettering not modeled (no photo textures).
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001941.pdf
@@ -1177,27 +1355,27 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001941
         evidence:
         - two-story brick bank building
-        - temple front format, dominated by an imposing entrance enframed by columns, pilasters and a pediment of buff colored
-          sandstone on a base of polished Helena granite
-        - The northwest and southwest facades are finished with tanbrown brick and sandstone; the southeast and northeast
-          facades are finished with common red brick
+        - temple front format, dominated by an imposing entrance enframed by columns, pilasters and a
+          pediment of buff colored sandstone on a base of polished Helena granite
+        - The northwest and southwest facades are finished with tanbrown brick and sandstone; the southeast
+          and northeast facades are finished with common red brick
         - 75 feet of frontage on the busy street corner of Broadway and Cedar Streets
         - The average depth of the building from Broadway Street is 134 feet
         - The roof is flat, constructed of wooden rafters and sheathing covered by tar and gravel
         - The temple front is executed in sandstone and composed of monumental Ionic columns and pilasters
         - These support a full entablature, capped by a slightly gabled, stepped pediment
-        - The pediment coping, the architrave and the cornice on the temple front extend to form a continuous belt coursing
-          around the northwest and southwest elevations
-        - The sandstone temple front is set between brick piers, which form the northeast and northwest corners, and repeat
-          along the southwest facade
+        - The pediment coping, the architrave and the cornice on the temple front extend to form a continuous
+          belt coursing around the northwest and southwest elevations
+        - The sandstone temple front is set between brick piers, which form the northeast and northwest
+          corners, and repeat along the southwest facade
         - Along the southwest facade, tall window openings are placed between the piers
-        - A side entrance is located at the southwestern corner. Above this first floor doorway, a raised brick panel infilled
-          with brick header courses echoes the rhythms of the fenestration
+        - A side entrance is located at the southwestern corner. Above this first floor doorway, a raised
+          brick panel infilled with brick header courses echoes the rhythms of the fenestration
         - grouped in triplets on the central windows, and single units on the ends
-        - The southeast facade (rear) includes window openings on the first and second stories, having brick sills and segmental
-          brick arches
-        - On the northeast elevation, the attached, historic building was removed in 1978, and replaced with a single-story
-          addition
+        - The southeast facade (rear) includes window openings on the first and second stories, having
+          brick sills and segmental brick arches
+        - On the northeast elevation, the attached, historic building was removed in 1978, and replaced
+          with a single-story addition
         - A single chimney is attached to this wall near the centerpoint
         - the main entry foyer rises to a height of 22 feet
         photoPages:
@@ -1215,9 +1393,9 @@ models:
         - 12
         - 13
         - 14
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
-        ''flat'', ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+        ''red'', ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}.
+        Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: ff9bb03c-edef-4dd8-a837-1af622948ef4
       nrhp:
@@ -1245,9 +1423,9 @@ models:
         buildingId: ff9bb03c-edef-4dd8-a837-1af622948ef4
         eaveHeightM: 5.0
         totalHeightM: 8.9
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''red'', ''roofForm'':
-          ''flat'', ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'':
+          ''red'', ''roofForm'': ''flat'', ''stories'': 2.0, ''photoBays'': 3, ''photoRoof'': ''flat''}.
+          Footprint/height Overture; unseen elevations inferred.'
         city: Townsend
         county: Broadwater
         address: 400 Broadway
@@ -1263,13 +1441,13 @@ models:
           evidence: Photos PDF p.1
           name: State Bank of Townsend
           photo:
-            additions: large modern one-story flat-roof drive-up addition in foreground obscures most of building; chimney
-              on brick block
+            additions: large modern one-story flat-roof drive-up addition in foreground obscures most
+              of building; chimney on brick block
             bays: 3
-            disagree: temple front, columns and pediment in text are not visible - photo is rear/side with modern addition,
-              opposite the principal facade
-            notes: Rear/side view in glare; brick bank block with three tall side windows behind modern addition, usable for
-              massing/addition only
+            disagree: temple front, columns and pediment in text are not visible - photo is rear/side
+              with modern addition, opposite the principal facade
+            notes: Rear/side view in glare; brick bank block with three tall side windows behind modern
+              addition, usable for massing/addition only
             porch: null
             roof: flat roof on 2-story brick block behind
             tower: null
@@ -1278,14 +1456,15 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/91001941.py
+          review: public/data/nrhp-enrich/manual-review/91001941-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: ff9bb03c-edef-4dd8-a837-1af622948ef4
           nrhpRef: '91001941'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-            no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+            procedural glTF, no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91001941
           materials:
             ref: '91001941'
@@ -1298,29 +1477,32 @@ models:
             triangles: 693
             eaveHeightM: 7.6
             totalHeightM: 8.9
-            heightNote: Manual model from nomination Section 7 + Photos PDF (NW temple front/SW/SE views); OSM footprint 10.2x20.0m
-              rotated NW-SE roots historic block only (1978 addition excluded, not modeled; text 75ft frontage/134ft depth
-              include addition), placeholder 5.0m height rejected vs 22ft foyer, parapet 7.6m/pediment 8.9m inferred. Text
-              'NE main entrance' contradicts photo captions (NW temple front) - modeled per photos, flagged.
+            heightNote: Manual model from nomination Section 7 + Photos PDF (NW temple front/SW/SE views);
+              OSM footprint 10.2x20.0m rotated NW-SE roots historic block only (1978 addition excluded,
+              not modeled; text 75ft frontage/134ft depth include addition), placeholder 5.0m height rejected
+              vs 22ft foyer, parapet 7.6m/pediment 8.9m inferred. Text 'NE main entrance' contradicts
+              photo captions (NW temple front) - modeled per photos, flagged.
             iterations: 2
             gaps:
-            - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo captions + images
-              put the temple front/entrance on the NW elevation and the building ''oriented northwest toward Broadway''. Modeled
-              per photos/captions.'
-            - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW frontage) is outside
-              the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft include addition - do not read footprint
-              as whole complex.
-            - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00): join rests on
-              address+name, NRHP locator point appears erroneous - flagged for coordinator.'
-            - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction recorded here, not
-              color-split. NE lower wall (behind addition) modeled plain with upper windows inferred; chimney from text/photo.'
-            - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions. Eagle/sign lettering
-              not modeled (no photo textures).
+            - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but
+              photo captions + images put the temple front/entrance on the NW elevation and the building
+              ''oriented northwest toward Broadway''. Modeled per photos/captions.'
+            - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW
+              frontage) is outside the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft
+              include addition - do not read footprint as whole complex.
+            - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity
+              1.00): join rests on address+name, NRHP locator point appears erroneous - flagged for coordinator.'
+            - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction
+              recorded here, not color-split. NE lower wall (behind addition) modeled plain with upper
+              windows inferred; chimney from text/photo.'
+            - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions.
+              Eagle/sign lettering not modeled (no photo textures).
             materials:
               nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91001941
               textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001941.pdf
               photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001941.pdf
-              textCache: .cache-nrhp-text/91001941.txt (Section 7 read; cache-first, no NPS fetch this session)
+              textCache: .cache-nrhp-text/91001941.txt (Section 7 read; cache-first, no NPS fetch this
+                session)
               photosCache: .cache-nrhp-photos/91001941.pdf
               photoPagesViewed:
               - 1
@@ -1344,42 +1526,48 @@ models:
               - 13
               evidenceQuotes:
               - two-story brick bank building
-              - temple front format, dominated by an imposing entrance enframed by columns, pilasters and a pediment of buff
-                colored sandstone on a base of polished Helena granite
-              - The northwest and southwest facades are finished with tanbrown brick and sandstone; the southeast and northeast
-                facades are finished with common red brick
+              - temple front format, dominated by an imposing entrance enframed by columns, pilasters
+                and a pediment of buff colored sandstone on a base of polished Helena granite
+              - The northwest and southwest facades are finished with tanbrown brick and sandstone; the
+                southeast and northeast facades are finished with common red brick
               - 75 feet of frontage on the busy street corner of Broadway and Cedar Streets
               - The average depth of the building from Broadway Street is 134 feet
               - The roof is flat, constructed of wooden rafters and sheathing covered by tar and gravel
-              - The temple front is executed in sandstone and composed of monumental Ionic columns and pilasters
+              - The temple front is executed in sandstone and composed of monumental Ionic columns and
+                pilasters
               - These support a full entablature, capped by a slightly gabled, stepped pediment
-              - The pediment coping, the architrave and the cornice on the temple front extend to form a continuous belt coursing
-                around the northwest and southwest elevations
-              - The sandstone temple front is set between brick piers, which form the northeast and northwest corners, and
-                repeat along the southwest facade
+              - The pediment coping, the architrave and the cornice on the temple front extend to form
+                a continuous belt coursing around the northwest and southwest elevations
+              - The sandstone temple front is set between brick piers, which form the northeast and northwest
+                corners, and repeat along the southwest facade
               - Along the southwest facade, tall window openings are placed between the piers
-              - A side entrance is located at the southwestern corner. Above this first floor doorway, a raised brick panel
-                infilled with brick header courses echoes the rhythms of the fenestration
+              - A side entrance is located at the southwestern corner. Above this first floor doorway,
+                a raised brick panel infilled with brick header courses echoes the rhythms of the fenestration
               - grouped in triplets on the central windows, and single units on the ends
-              - The southeast facade (rear) includes window openings on the first and second stories, having brick sills and
-                segmental brick arches
-              - On the northeast elevation, the attached, historic building was removed in 1978, and replaced with a single-story
-                addition
+              - The southeast facade (rear) includes window openings on the first and second stories,
+                having brick sills and segmental brick arches
+              - On the northeast elevation, the attached, historic building was removed in 1978, and replaced
+                with a single-story addition
               - A single chimney is attached to this wall near the centerpoint
               - the main entry foyer rises to a height of 22 feet
               overtureRelease: 2026-11-18.0
               gersId: ff9bb03c-edef-4dd8-a837-1af622948ef4
+              review: public/data/nrhp-enrich/manual-review/91001941-REVIEW.md
+              reviewRenders:
+              - public/data/nrhp-enrich/manual-review/91001941-render1.png
+              - public/data/nrhp-enrich/manual-review/91001941-render2.png
+              - public/data/nrhp-enrich/manual-review/91001941-render2-sw.png
               script: pipeline/manual/91001941.py
-            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
-              loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
-              GitHub later model+metadata/text only, no images.
+            provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+              review loop; Overture footprint/GERS roots it. No generic generator, no photo textures.
+              Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: ff9bb03c-edef-4dd8-a837-1af622948ef4
         nrhpRef: '91001941'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
-          no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
+          procedural glTF, no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91001941
         materials:
           ref: '91001941'
@@ -1392,24 +1580,26 @@ models:
           triangles: 693
           eaveHeightM: 7.6
           totalHeightM: 8.9
-          heightNote: Manual model from nomination Section 7 + Photos PDF (NW temple front/SW/SE views); OSM footprint 10.2x20.0m
-            rotated NW-SE roots historic block only (1978 addition excluded, not modeled; text 75ft frontage/134ft depth include
-            addition), placeholder 5.0m height rejected vs 22ft foyer, parapet 7.6m/pediment 8.9m inferred. Text 'NE main
-            entrance' contradicts photo captions (NW temple front) - modeled per photos, flagged.
+          heightNote: Manual model from nomination Section 7 + Photos PDF (NW temple front/SW/SE views);
+            OSM footprint 10.2x20.0m rotated NW-SE roots historic block only (1978 addition excluded,
+            not modeled; text 75ft frontage/134ft depth include addition), placeholder 5.0m height rejected
+            vs 22ft foyer, parapet 7.6m/pediment 8.9m inferred. Text 'NE main entrance' contradicts photo
+            captions (NW temple front) - modeled per photos, flagged.
           iterations: 2
           gaps:
-          - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo captions + images
-            put the temple front/entrance on the NW elevation and the building ''oriented northwest toward Broadway''. Modeled
-            per photos/captions.'
-          - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW frontage) is outside
-            the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft include addition - do not read footprint
-            as whole complex.
-          - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00): join rests on address+name,
-            NRHP locator point appears erroneous - flagged for coordinator.'
-          - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction recorded here, not
-            color-split. NE lower wall (behind addition) modeled plain with upper windows inferred; chimney from text/photo.'
-          - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions. Eagle/sign lettering
-            not modeled (no photo textures).
+          - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo
+            captions + images put the temple front/entrance on the NW elevation and the building ''oriented
+            northwest toward Broadway''. Modeled per photos/captions.'
+          - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW
+            frontage) is outside the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft
+            include addition - do not read footprint as whole complex.
+          - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00):
+            join rests on address+name, NRHP locator point appears erroneous - flagged for coordinator.'
+          - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction
+            recorded here, not color-split. NE lower wall (behind addition) modeled plain with upper windows
+            inferred; chimney from text/photo.'
+          - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions.
+            Eagle/sign lettering not modeled (no photo textures).
           materials:
             nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/91001941
             textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001941.pdf
@@ -1438,35 +1628,40 @@ models:
             - 13
             evidenceQuotes:
             - two-story brick bank building
-            - temple front format, dominated by an imposing entrance enframed by columns, pilasters and a pediment of buff
-              colored sandstone on a base of polished Helena granite
-            - The northwest and southwest facades are finished with tanbrown brick and sandstone; the southeast and northeast
-              facades are finished with common red brick
+            - temple front format, dominated by an imposing entrance enframed by columns, pilasters and
+              a pediment of buff colored sandstone on a base of polished Helena granite
+            - The northwest and southwest facades are finished with tanbrown brick and sandstone; the
+              southeast and northeast facades are finished with common red brick
             - 75 feet of frontage on the busy street corner of Broadway and Cedar Streets
             - The average depth of the building from Broadway Street is 134 feet
             - The roof is flat, constructed of wooden rafters and sheathing covered by tar and gravel
             - The temple front is executed in sandstone and composed of monumental Ionic columns and pilasters
             - These support a full entablature, capped by a slightly gabled, stepped pediment
-            - The pediment coping, the architrave and the cornice on the temple front extend to form a continuous belt coursing
-              around the northwest and southwest elevations
-            - The sandstone temple front is set between brick piers, which form the northeast and northwest corners, and repeat
-              along the southwest facade
+            - The pediment coping, the architrave and the cornice on the temple front extend to form a
+              continuous belt coursing around the northwest and southwest elevations
+            - The sandstone temple front is set between brick piers, which form the northeast and northwest
+              corners, and repeat along the southwest facade
             - Along the southwest facade, tall window openings are placed between the piers
-            - A side entrance is located at the southwestern corner. Above this first floor doorway, a raised brick panel
-              infilled with brick header courses echoes the rhythms of the fenestration
+            - A side entrance is located at the southwestern corner. Above this first floor doorway, a
+              raised brick panel infilled with brick header courses echoes the rhythms of the fenestration
             - grouped in triplets on the central windows, and single units on the ends
-            - The southeast facade (rear) includes window openings on the first and second stories, having brick sills and
-              segmental brick arches
-            - On the northeast elevation, the attached, historic building was removed in 1978, and replaced with a single-story
-              addition
+            - The southeast facade (rear) includes window openings on the first and second stories, having
+              brick sills and segmental brick arches
+            - On the northeast elevation, the attached, historic building was removed in 1978, and replaced
+              with a single-story addition
             - A single chimney is attached to this wall near the centerpoint
             - the main entry foyer rises to a height of 22 feet
             overtureRelease: 2026-11-18.0
             gersId: ff9bb03c-edef-4dd8-a837-1af622948ef4
+            review: public/data/nrhp-enrich/manual-review/91001941-REVIEW.md
+            reviewRenders:
+            - public/data/nrhp-enrich/manual-review/91001941-render1.png
+            - public/data/nrhp-enrich/manual-review/91001941-render2.png
+            - public/data/nrhp-enrich/manual-review/91001941-render2-sw.png
             script: pipeline/manual/91001941.py
-          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review
-            loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
-            GitHub later model+metadata/text only, no images.
+          provenanceNote: Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+            review loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator
+            merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       state: montana
       synthesis:
         name: State Bank of Townsend
@@ -1496,18 +1691,19 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/91001941.py
+        review: public/data/nrhp-enrich/manual-review/91001941-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
         name: State Bank of Townsend
         photo:
-          additions: large modern one-story flat-roof drive-up addition in foreground obscures most of building; chimney on
-            brick block
+          additions: large modern one-story flat-roof drive-up addition in foreground obscures most of
+            building; chimney on brick block
           bays: 3
-          disagree: temple front, columns and pediment in text are not visible - photo is rear/side with modern addition,
-            opposite the principal facade
-          notes: Rear/side view in glare; brick bank block with three tall side windows behind modern addition, usable for
-            massing/addition only
+          disagree: temple front, columns and pediment in text are not visible - photo is rear/side with
+            modern addition, opposite the principal facade
+          notes: Rear/side view in glare; brick bank block with three tall side windows behind modern
+            addition, usable for massing/addition only
           porch: null
           roof: flat roof on 2-story brick block behind
           tower: null
@@ -1519,18 +1715,19 @@ models:
         triangles: 693
         iterations: 2
         gaps:
-        - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo captions + images
-          put the temple front/entrance on the NW elevation and the building ''oriented northwest toward Broadway''. Modeled
-          per photos/captions.'
-        - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW frontage) is outside
-          the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft include addition - do not read footprint
-          as whole complex.
-        - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00): join rests on address+name,
-          NRHP locator point appears erroneous - flagged for coordinator.'
-        - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction recorded here, not color-split.
-          NE lower wall (behind addition) modeled plain with upper windows inferred; chimney from text/photo.'
-        - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions. Eagle/sign lettering
-          not modeled (no photo textures).
+        - 'MISMATCH FLAGGED: text says ''main entrance is located on the northeast elevation'' but photo
+          captions + images put the temple front/entrance on the NW elevation and the building ''oriented
+          northwest toward Broadway''. Modeled per photos/captions.'
+        - Footprint is only the historic ~10.2x20.0m block; 1978 single-story addition/autobank (NE+NW
+          frontage) is outside the footprint and not modeled. Text 75ft frontage/134ft depth/3,200sqft
+          include addition - do not read footprint as whole complex.
+        - 'NRHP point is 1,099m from footprint in match data (exact address 6.5m, name similarity 1.00):
+          join rests on address+name, NRHP locator point appears erroneous - flagged for coordinator.'
+        - 'Single wall material in glTF: tan-brown brick used throughout; red-brick NE/SE distinction
+          recorded here, not color-split. NE lower wall (behind addition) modeled plain with upper windows
+          inferred; chimney from text/photo.'
+        - No Overture height; parapet 7.6m/pediment 8.9m inferred from 22ft foyer + photo proportions.
+          Eagle/sign lettering not modeled (no photo textures).
         footprintMismatch: null
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001941.pdf
@@ -1538,27 +1735,27 @@ models:
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001941
           evidence:
           - two-story brick bank building
-          - temple front format, dominated by an imposing entrance enframed by columns, pilasters and a pediment of buff colored
-            sandstone on a base of polished Helena granite
-          - The northwest and southwest facades are finished with tanbrown brick and sandstone; the southeast and northeast
-            facades are finished with common red brick
+          - temple front format, dominated by an imposing entrance enframed by columns, pilasters and
+            a pediment of buff colored sandstone on a base of polished Helena granite
+          - The northwest and southwest facades are finished with tanbrown brick and sandstone; the southeast
+            and northeast facades are finished with common red brick
           - 75 feet of frontage on the busy street corner of Broadway and Cedar Streets
           - The average depth of the building from Broadway Street is 134 feet
           - The roof is flat, constructed of wooden rafters and sheathing covered by tar and gravel
           - The temple front is executed in sandstone and composed of monumental Ionic columns and pilasters
           - These support a full entablature, capped by a slightly gabled, stepped pediment
-          - The pediment coping, the architrave and the cornice on the temple front extend to form a continuous belt coursing
-            around the northwest and southwest elevations
-          - The sandstone temple front is set between brick piers, which form the northeast and northwest corners, and repeat
-            along the southwest facade
+          - The pediment coping, the architrave and the cornice on the temple front extend to form a continuous
+            belt coursing around the northwest and southwest elevations
+          - The sandstone temple front is set between brick piers, which form the northeast and northwest
+            corners, and repeat along the southwest facade
           - Along the southwest facade, tall window openings are placed between the piers
-          - A side entrance is located at the southwestern corner. Above this first floor doorway, a raised brick panel infilled
-            with brick header courses echoes the rhythms of the fenestration
+          - A side entrance is located at the southwestern corner. Above this first floor doorway, a raised
+            brick panel infilled with brick header courses echoes the rhythms of the fenestration
           - grouped in triplets on the central windows, and single units on the ends
-          - The southeast facade (rear) includes window openings on the first and second stories, having brick sills and segmental
-            brick arches
-          - On the northeast elevation, the attached, historic building was removed in 1978, and replaced with a single-story
-            addition
+          - The southeast facade (rear) includes window openings on the first and second stories, having
+            brick sills and segmental brick arches
+          - On the northeast elevation, the attached, historic building was removed in 1978, and replaced
+            with a single-story addition
           - A single chimney is attached to this wall near the centerpoint
           - the main entry foyer rises to a height of 22 feet
           photoPages:
@@ -1576,9 +1773,28 @@ models:
           - 12
           - 13
           - 14
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
-          loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
+          render-vs-photo review loop; no generic generator.
         script: pipeline/manual/91001941.py
+    anchor:
+      lon: -111.51716712
+      lat: 46.32033282
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: cache:overture-montana.json
+      bbox:
+      - -111.5172817
+      - 46.320252
+      - -111.5170509
+      - 46.320454
+      footprintWkbHex: 01030000000100000005000000649de05119e15bc0433d7d04fe2847408377a85c17e15bc06c5ace4aff2847408eee7b2f19e15bc0aaeffca2042947406f14b4241be15bc01692825d03294740649de05119e15bc0433d7d04fe284740
+      indexAnchorOffsetM: 2.24
+      boundsCentreOffsetM: 2.2
+      widthRatio: 1.016
+      depthRatio: 1.016
+      nrhpRefs:
+      - '91001941'
+      name: State Bank of Townsend
   5071a1b4-d695-4709-8598-61ac5a2d4baa:
     gersId: 5071a1b4-d695-4709-8598-61ac5a2d4baa
     nrhpRefs:
@@ -1646,8 +1862,9 @@ models:
         areaM2: 75.5
         assumptive: true
         evidence:
-        - '5071a1b4 (204m,75.5m2,14.4x5.2m vs cabin 14x4.4m) accepted assumptive pair with a83a9833 tack shed (213m,25.6m2
-          vs 15x18ft=25.1m2): only 2 buildings in 1km envelope, size pair convergence, NRHP point offset W'
+        - '5071a1b4 (204m,75.5m2,14.4x5.2m vs cabin 14x4.4m) accepted assumptive pair with a83a9833 tack
+          shed (213m,25.6m2 vs 15x18ft=25.1m2): only 2 buildings in 1km envelope, size pair convergence,
+          NRHP point offset W'
         - No competing candidate in envelope
         candidates:
         - gers: 5071a1b4-d695-4709-8598-61ac5a2d4baa
@@ -1716,7 +1933,8 @@ models:
         materials: unpeeled log V-notch, lime/mud chinking, fieldstone/concrete foundation
         roof: gable double roof sod+cedar shingle, dormer middle room
         style: 1895 log cabin guard station 46x14.5ft
-        features: 3 rooms, S doors/windows, E window, telephone box, stovepipes; tack shed 15x18ft contributing not modeled
+        features: 3 rooms, S doors/windows, E window, telephone box, stovepipes; tack shed 15x18ft contributing
+          not modeled
         quotes:
         - one-story log building measuring 46 by 14 6 in plan dimension
         - double-roof design
@@ -1738,8 +1956,9 @@ models:
         eaveHeightM: 2.65
         totalHeightM: 5.3
         script: pipeline/manual/01001014.py
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
-          review)
+        review: pipeline/manual-review/01001014-REVIEW.md
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
+          NOT independent review)
         scores:
           massingRoof: 4
           openingsBays: 3.5
@@ -1748,12 +1967,35 @@ models:
           footprintFit: 3.5
         gaps: *id001
       provenance:
-        method: 'Tier C tranche 3 WEST 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read
-          (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos
-          viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic
-          generator, no photo textures'
+        method: 'Tier C tranche 3 WEST 2026-12-28: per-target NRHP point +1km envelopes, latest Overture
+          via STAC range-read (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke
+          from nomination text read + photos viewed, rooted in latest Overture footprint, render-vs-photo
+          iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
         phase1: conflation/tierc-t3/phase1.json
         overtureRelease: 2026-12-16.0
+        renders:
+        - pipeline/manual-review/01001014-render1.png
+        - pipeline/manual-review/01001014-render2.png
+        - pipeline/manual-review/01001014-render3.png
+    anchor:
+      lon: -111.74447075999998
+      lat: 46.32392196
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: conflation/tierc-t3/phase1.json
+      bbox:
+      - -111.7445847
+      - 46.3239004
+      - -111.7443948
+      - 46.323952
+      footprintWkbHex: 01030000000100000005000000ff53162aa4ef5bc0650113b875294740f94e2734a4ef5bc0a5bc56427729474087e69546a7ef5bc0e74fc01b772947408deb843ca7ef5bc0a6947c9175294740ff53162aa4ef5bc0650113b875294740
+      indexAnchorOffsetM: 212.81
+      boundsCentreOffsetM: 0.12
+      widthRatio: 1.039
+      depthRatio: 1.081
+      nrhpRefs:
+      - '01001014'
+      name: Eagle Guard Station
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCT3West:
   date: '2026-12-28'

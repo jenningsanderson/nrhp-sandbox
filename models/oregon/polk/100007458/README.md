@@ -12,14 +12,15 @@ gers_id: 9819fe9f-b486-4307-b131-56787a9aab6a
 status: finished
 publishable: true
 held_reason: null
-lon: -123.237829
-lat: 44.845894
+lon: -123.23783952857143
+lat: 44.8459047
 eave_height_m: 6.2
 total_height_m: 9.0
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007458.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007458.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007458
+  review: pipeline/manual-review/100007458-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -34,6 +35,19 @@ sculpt: sculpt.py
 source_script: pipeline/manual/100007458.py
 model_file: models/oregon/polk/models-by-gers/9819fe9f-b486-4307-b131-56787a9aab6a.gltf
 index: models/oregon/polk/index.yaml
+anchor:
+  lon: -123.23783952857143
+  lat: 44.8459047
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: cache:overture-oregon-buildings.json
+  footprint_wkb_hex: 010300000001000000070000004d5f741e3acf5ec05ab7e633456c46402b082f0b37cf5ec0a7b05241456c464008a5791137cf5ec082ceff06486c46401997056e38cf5ec070912001486c4640ef17586c38cf5ec01dad6a49476c4640007d11233acf5ec0e1f0dd41476c46404d5f741e3acf5ec05ab7e633456c4640
+  bbox:
+  - -123.2379234
+  - 44.8458619
+  - -123.2377346
+  - 44.8459481
+  index_anchor_offset_m: 1.45
 ---
 
 # 100007458 — Burford-Stanley House
@@ -52,21 +66,3 @@ Status **finished**. GERS `9819fe9f-b486-4307-b131-56787a9aab6a`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
-
-## Review notes
-
-_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
-
-**100007458 Burford-Stanley House — REVIEW**
-
-Status: **publishable**
-
-Evidence: SUBSTITUTE SHPO nomination 1857 side-gable, hip porch, kitchen wing.
-
-Iteration (render1 -> render2, vs photos/text): Render1 matched text massing; retained render2.
-
-Gaps: NPS photos not digitized.
-
-Script: `pipeline/manual/100007458.py` · Renders: render1, render2
-
-Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.
