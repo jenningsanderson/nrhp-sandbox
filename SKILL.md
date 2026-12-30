@@ -120,9 +120,16 @@ the best model so far:
   README, not here. No stage parameter, no `stage >= N` blocks, no
   superseded geometry or unused code. Fold each accepted fix into `build()`;
   if a round makes the model worse, take it back out.
-- **Only inputs in the repo, or ones it can refill.** Load footprints
-  through the shared helpers, which refill `.cache-nrhp-match/` (for a new
-  state, add it to `CACHES` in `pipeline/footprints.py`). No absolute or
+- **Self-contained.** This is models as code: `sculpt.py` plus the shared
+  code in `pipeline/` must be all it takes to build the model. Put the
+  Overture footprint in the script as `FOOTPRINTS`: `gersId`, `version` and
+  lon/lat `outline`. Record the same `gersId` and `version` under `overture:`
+  in the building's index entry, so a changed footprint can be spotted and
+  the model re-sculpted (Overture raises `version` when a building changes;
+  its registry gives the version and file for any GERS ID). Never read anything from `conflation/`, and never leave a
+  building's script there: a new version replaces
+  `models/<state>/<county>/<ref>/sculpt.py` in the same commit as the index
+  change. `tests/test_self_contained.py` checks both. No absolute or
   home-directory paths, no other checkouts, no running another building's
   script. Python packages must be in `pyproject.toml`.
 - **The index's building.** The script's GERS ID and footprint match
@@ -137,6 +144,8 @@ write a new `candidate.gltf` that is the model the judge last scored:
 ```bash
 rm -f candidate.gltf && uv run python sculpt.py && ls -l candidate.gltf
 ```
+
+Then, from the repository root, run `uv run python -m unittest discover -s tests`.
 
 Older scripts still take a stage. Until they are next edited, `final_stage`
 in their `cli_main(...)` call must name the latest one; when a new round

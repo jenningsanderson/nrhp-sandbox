@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 # --- migrated layout: repo-root-relative paths (models/<state>/<county>/<ref>/sculpt.py) ---
 import sys as _sys
 from pathlib import Path as _Path
@@ -6,30 +5,27 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-# 80003353 Geer, R. C., Farmhouse, Salem -- MANUAL bespoke sculpt, Oregon tranche29 (final29).
-# Evidence read/viewed: Federal farmhouse 2st front wing 36ft +1.5st back wing total 63ft, shiplap, gable roofs, 8ft embracing porch; photo long porch front
-# Footprint-rooted on Overture GERS 4979e1d9-786c-4f3d-af2d-568e8add3d26 (queue area 68 m2, height 5.09668493270874, floors None, score 34.5). Front edge 3 (10.1 m).
-import sys,math
-sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _oregon_finish import finish
-from _oregon_review_helpers import porch_cols,bay,turret,arch_front,belvedere,monitor,chimney_at,gablet,band2,cap
-REF='80003353'; AZ=60; EAVE=5.8; TOTAL=8.4; FRONT=3
-b=B(REF,wall=(0.9, 0.88, 0.82),roof=(0.36, 0.33, 0.3),trim=(0.90,0.86,0.76),accent=(0.28,0.30,0.32)); b.colors['brick']=(0.56,0.34,0.28); b.colors['stone']=(0.62,0.60,0.55)
-b.walls(EAVE,mat='wall')
-band(b,0.0,0.55,'stone',0.10)  # foundation plinth from nomination
-b.gable_roof(EAVE,TOTAL,hip=False)
-panels(b,0,2,0.85,2.40,w=0.95,arch=False)  # edge 0 L=6.7m floor0
-panels(b,0,2,3.45,5.00,w=0.95,arch=False)  # edge 0 L=6.7m floor1
-panels(b,1,3,0.85,2.40,w=0.95,arch=False)  # edge 1 L=10.1m floor0
-panels(b,1,3,3.45,5.00,w=0.95,arch=False)  # edge 1 L=10.1m floor1
-panels(b,2,2,0.85,2.40,w=0.95,arch=False)  # edge 2 L=6.7m floor0
-panels(b,2,2,3.45,5.00,w=0.95,arch=False)  # edge 2 L=6.7m floor1
-panels(b,3,3,0.85,2.40,w=0.95,arch=False,door_at=1)  # edge 3 L=10.1m floor0
-panels(b,3,3,3.45,5.00,w=0.95,arch=False)  # edge 3 L=10.1m floor1
-porch_cols(b,FRONT,width_frac=0.8,h=2.9,depth=2.4,ncols=6)  # principal feature(s) from Section 7/photo
-# render1 fix: compared vs nomination photo; added/emphasised chimney_at feature(s) from Section 7/photo
-chimney_at(b,b.cx-2,b.cy,9.0); chimney_at(b,b.cx+2,b.cy,9.0)
-# Independent reviewer fix (tranche29, separate agent): held confirmed; embracing porch narrowed, azimuth to front
-finish(b,EAVE,TOTAL,['Federal farmhouse 2st front wing 36ft +1.5st back wing total 63ft, shiplap, gable roofs, 8ft embracing porch; photo long porch front','Queue footprint 68m2 height 5.09668493270874 floors None score 34.5 front edge 3'],['Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain', 'Render iteration in REVIEW', 'Colours inferred where nomination photos are B&W', 'HELD: Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch'],materials=None,held=True,held_reason='Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch',mismatch='footprint-mismatch',az=AZ,height_note='Eave/total from nomination stories/form + photo, checked vs Overture height')
+# 80003353 R. C. Geer Farmhouse, Salem -- MANUAL bespoke re-sculpt, Oregon Jackson/Marion held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text PDF (Section 7) + Photos PDF
+# pages viewed (cache conflation/oregon-jackson-marion/cache/80003353-*.pdf).
+# Federal 2st front wing 36ft + 1.5st back wing total 63ft, shiplap, gable roofs, 8ft embracing porch W/N, rock foundation; photos east front/south
+# Match: REASSIGNED/LOBE 4d2556f2 contains exact 12390 Sunnyview 414m2 articulated farmstead mass vs farmhouse ~19m long; old 4979e1d9 68m2 fragment rejected, 8d01f4ba neighbour rejected. Lobe delineation judge fit
+# Latest Overture 2026-12-16.0 via STAC, per-target +1km envelope (phase1.json).
+from _oregon_rematch_builder import *
+REF='80003353'; EAVE=5.8; TOTAL=9.2 # JUDGE r1: azimuth to west front
+NAME='Geer, R. C., Farmhouse'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'4d2556f2-1052-4c01-9031-59cb13d7d6b7','version':4,
+  'outline':[[-122.8073962,44.9411932],[-122.807543,44.9411899],[-122.8075359,44.941033],[-122.8071941,44.9410407],[-122.8071975,44.9411153],[-122.8071209,44.9411171],[-122.8071234,44.9411738],[-122.8072137,44.9411718],[-122.8072123,44.9411399],[-122.8073936,44.9411358],[-122.8073962,44.9411932]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.86,0.82,0.74),roof=(0.38,0.35,0.32),trim=(0.94,0.92,0.86))
+# farmhouse lobe: western/central portion of farmstead polygon
+b.lobe(xmin=-20,xmax=2); volume(b,5.8,'gable',9.2); band(b,0,0.55,'stone',0.09)
+# JUDGE r1: porch was on south long edge; west front edge (normal ~180) instead
+fe=max(range(len(b.edges())),key=lambda i:(b.outward(*b.edges()[i])[0][0]<-0.8)*b.outward(*b.edges()[i])[1])
+panels(b,fe,4,0.9,2.8,w=0.95,doors={1}); panels(b,fe,4,3.9,5.5,w=0.9)
+porch_cols(b,fe,width_frac=0.9,h=3.0,depth=2.4,ncols=5)
+se=b.longest_edge(); panels(b,se,5,0.9,2.8,w=0.95)
+b.chimney(-8,0,h=9.8); b.chimney(0,0,h=9.8)
+finish(b,'marion')

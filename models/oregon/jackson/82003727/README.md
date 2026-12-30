@@ -28,10 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: Held for rematch | Verdict: held independentReviewNote: same-agent
-    critical judge second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.3/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/82003727.py
 model_file: models/oregon/jackson/models-by-gers/bed7d04e-f995-4f21-bbad-b3f181c085cd.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -55,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `bed7d04e-f995-4f21-bbad-b3f181c085cd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003727.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -68,44 +66,30 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Held for rematch | Verdict: held independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.3/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**82003727 — Wilkinson-Swem Building (Medford)**
+Match: finished GERS bed7d04e-f995-4f21-bbad-b3f181c085cd (all modelled GERS ['bed7d04e-f995-4f21-bbad-b3f181c085cd']) assumptive, old GERS 39085149-e838-4fff-9ef9-c8add91a3b1e
+Rejection/reassignment/lobe evidence:
+- SWAP bed7d04e contains 217/219 E Main, 6.0m frontage=20ft exact
+- Old 39085149 contains 221/225 reassigned to Tayler-Phipps; 8496d4ff 231 rejected
 
-Verdict: Held for rematch
-Held reason: Footprint 423m2 bbox28x30m vs nomination 20x140ft (260m2); merges neighbouring Main St buildings, needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003727.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003727.pdf (cache conflation/oregon-jackson-marion/cache/82003727-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 2st Eastlake brick 20x140ft narrow facade bay window above storefront
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
-Nomination Section 7 text read and photos viewed before sculpting.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: 2st commercial Eastlake brick Wilkinson-Swem, 20x140ft, narrow Main St facade, bay window above storefront; historic facade detail photo
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=3.5 features=3.5 materials=3.5 footprintFit=2.5 mean=3.3. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/82003727.py` rooted on the Overture footprint from
-`conflation/oregon/tranche25-queue.json` (area 423 m2, GERS `39085149-e838-4fff-9ef9-c8add91a3b1e`).
-Eave 8.0 m, total 9.0 m. Per-edge opening panels and feature geometry are
-written literally in the script from the nomination description/photo evidence
-above; no generic generator, no photo textures. Unseen elevations use the
-documented bay rhythm and are undocumented inference.
+### Gaps
+- Depth 28.1m truncated vs 42.7m text (rear to alley missing)
+- Bay simplified
 
-
-Iterations: render1 viewed against nomination photos/text; render2 after fix:
-upper bay/storefront added; merged held flag retained. Renders: render1,
-render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Colours inferred where
-nomination photos are B&W. Separate reviewer follows; render3/independent
-review not done by sculptor.
-
-Files: script `pipeline/manual/82003727.py`; packet `models/oregon/by-gers/39085149-e838-4fff-9ef9-c8add91a3b1e/model.gltf` +
-`metadata.json` (140152 bytes, sha256 5880457ddc0a…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/82003727-Text.pdf`), nomination photos viewed (`82003727-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: held confirmed; floating awning removed, oriel bay raised to upper facade above storefront. Regenerated bespoke script (no procedural generator), render3 saved: render3.
-Held confirmed: Footprint 423m2 bbox28x30m vs nomination 20x140ft (260m2); merges neighbouring Main St buildings, needs rematch
+Result: finished models/oregon/jackson/models-by-gers/bed7d04e-f995-4f21-bbad-b3f181c085cd.gltf bytes=50703 sha256=3d15c86c74cd34749cc5dea99419ce59ac8eafb835c64dad64e843c97cddd367

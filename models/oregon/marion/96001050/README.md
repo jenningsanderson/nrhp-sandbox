@@ -28,10 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT
-    independent review independentReview: recorded (separate agent)'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.9/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/96001050.py
 model_file: models/oregon/marion/models-by-gers/8c75920a-5e2d-41f9-a926-eb7962cbad29.gltf
 index: models/oregon/marion/index.yaml
 anchor:
@@ -55,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `8c75920a-5e2d-41f9-a926-eb7962cbad29`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96001050.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -67,27 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review independentReview: recorded (separate agent)
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.9/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**96001050 Victor Point School, Silverton — HELD**
+Match: finished GERS 8c75920a-5e2d-41f9-a926-eb7962cbad29 (all modelled GERS ['8c75920a-5e2d-41f9-a926-eb7962cbad29']) assumptive, old GERS f9295f77-4009-40e3-ba42-9f22d3792483
+Rejection/reassignment/lobe evidence:
+- REASSIGNED 8c75920a 89m2 8.4x10.6m contains 1156 Victor Point across road vs 7.3x9.8m
+- Old f9295f77 named Victor Point Elementary modern school rejected; fragment rejected
 
-Manual bespoke sculpt (`pipeline/manual/96001050.py`) from nomination Text read (Section 7/5) + Photos viewed (pdftoppm sheets), Overture footprint/GERS rooted via `_oregon_builder`/`_oregon_finish`. No generic generator, no photo textures, no NPS fetch (cached PDFs in `conflation/oregon/cache/`).
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001050.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001050.pdf (cache conflation/oregon-jackson-marion/cache/96001050-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 1889 one-room front-gabled 24x32ft west vestibule rock-pier shiplap pent hood tall sash north bank
 
-### Evidence
-1889 one-room schoolhouse 24x32 ft, front-gabled, west vestibule, white shiplap, north bank of 7 tall windows, blind south/rear, belfry missing at nomination.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-### Render-vs-photo iteration (2)
-- Render1: render1 viewed vs nomination photos.
-- Render2: render2 viewed; fixes: Queue footprint 2,179 m2 (55x64 m) is the modern 1947 school across the road (nomination text), ~30x the 71 m2 schoolhouse. True form sculpted at footprint centroid; held=true, footprintMismatch recorded. NOT publishable as sited; needs rematch to small schoolhouse footprint.
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=4 openingsBays=4 features=4 materials=3.5 footprintFit=4 mean=3.9. Footprint-fit >=2.5 required to publish.
 
 ### Gaps
-See metadata.json `bestModel.gaps`/`evidence`, held flag and height note. Independent review completed (render3, below).
+- Address across road assumptive (1156 vs 1175)
 
-### Independent review (iteration 3, 2026-12-27)
-Reviewer did not sculpt this model. Cache Text read, Photos viewed, render2/script/REVIEW/metadata checked. Largest discrepancy fixed: Ante room was near-square 3.0x2.4m; text S.7 says 14ft wide x 7ft deep with 24x30in windows on each ante side, white with light-blue trim. Widened ante to 4.27x2.13m, added small side windows, pale flush door, hood over door only, light-blue trim, west tall windows moved clear. Render3 viewed: proportions match photos 2-3. Held preserved: footprint is modern 1947 school, not publishable as sited.
-- Render3: render3 viewed vs nomination photos.
-- Verdict: **HELD (preserved)**.
+Result: finished models/oregon/marion/models-by-gers/8c75920a-5e2d-41f9-a926-eb7962cbad29.gltf bytes=38688 sha256=43bcaa80e1ba8fdee43c29705cecf57d8f742a73af98d749b7ac2cade55768d3

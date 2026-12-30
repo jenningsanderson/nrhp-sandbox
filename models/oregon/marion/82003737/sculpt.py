@@ -5,48 +5,24 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys,math
-from pathlib import Path
-sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _t10_helpers import *
-from _oregon_finish import finish
-REF='82003737'
-# Farrar Building, Salem — bespoke manual sculpt, tranche23
-# Evidence read/viewed: Sec7: Farrar 1st brick ~82x80ft square, 4 shop bays plate glass tile bulkheads recessed entries leaded transoms flat canopy, 5 pilasters, elaborate galvanized sheet-metal cornice arcade/frieze/cartouches, skylights; photos to verify
-EV='Sec7: Farrar 1st brick ~82x80ft square, 4 shop bays plate glass tile bulkheads recessed entries leaded transoms flat canopy, 5 pilasters, elaborate galvanized sheet-metal cornice arcade/frieze/cartouches, skylights; photos to verify'
-FP='Queue footprint 941m2 height None floors 2 score 55.0 front azimuth 200 (nomination/photo)'
-GAPS=['Unseen elevations inferred from footprint bay rhythm; undocumented inference', 'Fine ornament represented by bands/blocks, not literal detail; B&W photos do not document paint colour']
-b=B(REF,wall=(0.55, 0.3, 0.22),roof=(0.3, 0.26, 0.22),trim=(0.72, 0.7, 0.66),accent=(0.3, 0.26, 0.22))
-
-EAVE=5.2; TOTAL=6.0; AZ=200
-FRONT=front_edge(b,AZ)
-_cands=[]
-for _i,(_a,_c) in enumerate(b.edges()):
- _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
- _cands.append((_d-min(_L,24)*0.9,-_L,_i)) if _L>=3 else None  # reviewer: length-weighted front edge, skip tiny segments
-if _cands: FRONT=min(_cands)[2]
-b.walls(EAVE,mat='wall')
-flat_roof2(b,EAVE)
-openings(b,FRONT,1,EAVE,spacing=5.0,w=2.4,arch=False,storefront=True,win_h=2.6)
-band(b,4.4,5.2,'trim',0.2)
-awning_front(b,FRONT,3.6,0.95,1.6)
-crests(b,FRONT,EAVE,5)
-# Independent review fix (separate reviewer, did not sculpt): elaborate sheet-metal cornice arcade and flat canopy not legible; added canopy, five pilasters and arcade cornice band; held confirmed
-_a,_c=b.edges()[FRONT]; _n,_L=b.outward(_a,_c); _yaw=math.atan2(_c[1]-_a[1],_c[0]-_a[0])
-def _fp(t,off=0): return (_a[0]+(_c[0]-_a[0])*t+_n[0]*off,_a[1]+(_c[1]-_a[1])*t+_n[1]*off)
-def _fb(t,off,w,dep,h0,h1,mat='trim'):
- x,y=_fp(t,off); b.box(mat,x,y,h0,h1,w,dep,yaw=_yaw)
-def _cols(cnt,h,off=1.8,wf=0.85,r=0.18):
- for k in range(cnt):
-  t=(1-wf)/2+wf*(k/(cnt-1) if cnt>1 else .5); _fb(t,off,r*2,r*2,0,h,'trim')
-def _rail(h=0.9,off=1.8,wf=0.85): _fb(.5,off,_L*wf,0.08,h-0.12,h,'trim')
-def _pil(cnt,h0,h1,w=0.45):
- for k in range(cnt): _fb((k+.5)/cnt,0.16,w,0.3,h0,h1,'trim')
-def _gable_overlay():
- ax=b._axis(); yaw=math.atan2(ax[1],ax[0]); proj=[(p[0]-b.cx)*ax[0]+(p[1]-b.cy)*ax[1] for p in b.pts]; perp=[-ax[1],ax[0]]; pp=[(p[0]-b.cx)*perp[0]+(p[1]-b.cy)*perp[1] for p in b.pts]
- gable_prism(b,b.cx,b.cy,max(proj)-min(proj),max(pp)-min(pp),EAVE,TOTAL,yaw=yaw)
-awning_front(b,FRONT,3.7,0.96,1.9); _pil(5,0,5.2,0.5); band(b,4.35,5.25,'trim',0.26); crests(b,FRONT,EAVE,5)
-
-finish(b,EAVE,TOTAL,[EV,FP],GAPS,materials=None,held=True,held_reason='Footprint 941m2 L-plan 51.6x51.2m vs nomination ~82x80ft (610m2) square; merges adjacent mass, needs rematch',mismatch='footprint-oversize',az=15,height_note='Eave/total from nomination stories/dimensions/form checked vs Overture height; see evidence')
+# 82003737 Farrar Building, Salem -- MANUAL bespoke re-sculpt, Oregon Jackson/Marion held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text PDF (Section 7) + Photos PDF
+# pages viewed (cache conflation/oregon-jackson-marion/cache/82003737-*.pdf).
+# 1st brick ~82x80ft square, 4 shop bays plate glass tile bulkheads recessed entries leaded transoms flat canopy, 5 pilasters, galvanized cornice arcade/frieze/cartouches, skylights; photos State/Liberty corner
+# Match: REASSIGNED 35870537 648m2 25.4x25.7m contains 363-367 State (351-373 range) vs 25.0x24.4m; old 37a3cab8 named Gray Building contains 393 rejected, 2088d0ba 381 rejected
+# Latest Overture 2026-12-16.0 via STAC, per-target +1km envelope (phase1.json).
+from _oregon_rematch_builder import *
+REF='82003737'; EAVE=5.6; TOTAL=6.9
+NAME='Farrar Building'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'35870537-669f-44ff-a3fb-6b20007007e7','version':1,
+  'outline':[[-123.0395832,44.9403093],[-123.0392798,44.9402333],[-123.0391725,44.9404509],[-123.0394731,44.9405268],[-123.0395832,44.9403093]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.74,0.62,0.50),roof=(0.34,0.32,0.30),trim=(0.86,0.80,0.70))
+volume(b,5.6,'flat'); band(b,4.6,5.75,'trim',0.3)
+storefront(b,0,4,h=4.2,w=2.6); storefront(b,3,4,h=4.2,w=2.6)
+panels(b,1,5,1.2,4.0,w=1.4); panels(b,2,5,1.2,4.0,w=1.4)
+# JUDGE r1: monitor rendered as V; skylight slab instead
+b.box('glass',b.cx,b.cy,5.7,6.15,9,9,yaw=-0.35)
+finish(b,'marion')

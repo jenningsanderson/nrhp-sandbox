@@ -28,10 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: Held for rematch | Verdict: held independentReviewNote: same-agent
-    critical judge second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.4/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/80003318.py
 model_file: models/oregon/jackson/models-by-gers/0a9db3f9-dae5-43cb-840f-34bbc4d85732.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -55,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `0a9db3f9-dae5-43cb-840f-34bbc4d85732`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003318.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -67,44 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Held for rematch | Verdict: held independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.4/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**80003318 — Eddings-Provost House (Ashland)**
+Match: finished GERS 0a9db3f9-dae5-43cb-840f-34bbc4d85732 (all modelled GERS ['0a9db3f9-dae5-43cb-840f-34bbc4d85732']) assumptive, old GERS e28b832c-195c-4e74-b04d-c49ccc66b238
+Rejection/reassignment/lobe evidence:
+- REASSIGNED 0a9db3f9 contains exact 364 Vista 182m2 articulated vs 107m2+bay/veranda
+- Old e28b832c 45m2 at 364-1/2 fragment rejected; 385 Pearl rejected
 
-Verdict: Held for rematch
-Held reason: Footprint only 45m2 7x7m vs nomination 36x32ft house plus west bay (107m2+); partial/wrong footprint needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003318.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003318.pdf (cache conflation/oregon-jackson-marion/cache/80003318-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: Queen Anne/Eastlake 36x32ft west polygonal bay steep gables wraparound veranda stone foundation
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
-Nomination Section 7 text read and photos viewed before sculpting.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: Queen Anne/Eastlake Eddings-Provost 36x32ft + west 2.5st polygonal bay, steep gables imbricated shingles, wraparound veranda tapered columns, stone foundation; photo north front
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=3.5 features=3.5 materials=3.5 footprintFit=3 mean=3.4. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/80003318.py` rooted on the Overture footprint from
-`conflation/oregon/tranche25-queue.json` (area 45 m2, GERS `e28b832c-195c-4e74-b04d-c49ccc66b238`).
-Eave 7.0 m, total 10.6 m. Per-edge opening panels and feature geometry are
-written literally in the script from the nomination description/photo evidence
-above; no generic generator, no photo textures. Unseen elevations use the
-documented bay rhythm and are undocumented inference.
+### Gaps
+- Polygon oversize merges veranda/rear mass
 
-
-Iterations: render1 viewed against nomination photos/text; render2 after fix:
-veranda/bay/gablet added; undersize held flag retained. Renders: render1,
-render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Colours inferred where
-nomination photos are B&W. Separate reviewer follows; render3/independent
-review not done by sculptor.
-
-Files: script `pipeline/manual/80003318.py`; packet `models/oregon/by-gers/e28b832c-195c-4e74-b04d-c49ccc66b238/model.gltf` +
-`metadata.json` (90141 bytes, sha256 ea448b106d32…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/80003318-Text.pdf`), nomination photos viewed (`80003318-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: held confirmed; veranda narrowed/wrap, polygonal bay raised to 2.5-story, gable enlarged. Regenerated bespoke script (no procedural generator), render3 saved: render3.
-Held confirmed: Footprint only 45m2 7x7m vs nomination 36x32ft house plus west bay (107m2+); partial/wrong footprint needs rematch
+Result: finished models/oregon/jackson/models-by-gers/0a9db3f9-dae5-43cb-840f-34bbc4d85732.gltf bytes=106109 sha256=c5f3012ca74d79367814eeb14796ff9121818ea5ab508dd7ad4bfd0a06329d40
