@@ -3,7 +3,7 @@
 import maplibregl from 'maplibre-gl';
 import type { NrhpModel } from '../types';
 import { GeoParquetProtocol } from '../geoparquet/protocol';
-import { MIN_MODEL_ZOOM, ModelLayer } from './ModelLayer';
+import { ModelLayer } from './ModelLayer';
 import { DetailPanel } from './DetailPanel';
 
 /** `models` can still be filling up: call the returned sync() after adding to it. */
@@ -70,6 +70,5 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
   });
   map.on('mouseenter', 'nrhp-dots', () => map.getCanvas().style.cursor = 'pointer');
   map.on('mouseleave', 'nrhp-dots', () => map.getCanvas().style.cursor = '');
-  const zoomedOut = () => map.getZoom() < MIN_MODEL_ZOOM;
-  return { map, layer, show, sync, zoomedOut };
+  return { map, layer, show, sync };
 }

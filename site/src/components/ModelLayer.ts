@@ -8,6 +8,7 @@ import type { GeoParquetSet, NrhpRow } from '../geoparquet/client';
 import { modelsFromRows } from '../geoparquet/catalog.ts';
 
 export const MAX_LOADED = 40, MAX_CONCURRENT = 4, MIN_MODEL_ZOOM = 13.5;
+export const ZOOMED_OUT = 'Zoom in to load manual models';
 
 export class ModelLayer implements maplibregl.CustomLayerInterface {
   id = 'nrhp-manual-models'; type = 'custom' as const; renderingMode = '3d' as const;
@@ -110,7 +111,7 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
       for (const ref of [...this.loaded.keys()]) this.unload(ref);
       this.queue.length = 0; this.wantedRefs.clear();
       this.rows.clear(); this.models = []; this.updateModels();
-      this.onStatus('Zoom in to load manual models');
+      this.onStatus(ZOOMED_OUT);
       return;
     }
     const b = this.map.getBounds(), c = this.map.getCenter();

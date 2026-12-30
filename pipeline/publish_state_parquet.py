@@ -12,9 +12,11 @@ Uploads:
   <state>/v<YYYY-MM-DD>-<sha8>.parquet   never changes, cached for a year
   <state>/latest.parquet                 copy, cached for 5 minutes
   <state>/latest.json                    {version,url,latestUrl,sha256,bytes,rows,publishedAt}
-The map reads each state's latest.parquet. After an upload, both latest.*
-files are cleared from CloudFront, so new visitors get the new file at once.
-A browser that already loaded the old one can keep it for up to 5 minutes.
+  <state>/latest-buildings.json          every building without its model, and which file to read models from
+The map opens from latest-buildings.json, then reads models out of the versioned
+file it names. After an upload, the latest files are cleared from CloudFront, so
+new visitors get the new ones at once. A browser that already loaded the old
+ones can keep them for up to 5 minutes.
 """
 import argparse, datetime, hashlib, json, sys, urllib.request
 from pathlib import Path
@@ -28,6 +30,9 @@ REGION = "us-west-2"
 PUBLIC_BASE = "https://nrhp.yetigeolabs.com"
 DISTRIBUTION = "E3ITYIQVT4IRFR"  # CloudFront for PUBLIC_BASE: DistributionId of the nrhp-site stack
 PARQUET_TYPE = "application/vnd.apache.parquet"
+# What the map shows before a model is loaded (site/src/geoparquet/catalog.ts)
+LIST_COLUMNS = ["gers_id", "nrhp_refs", "name", "state", "county", "city", "address", "publishable",
+                "lon", "lat", "height_m", "model_format", "model_bytes", "materials_json"]
 MIN_COVERAGE = 0.9  # share of the state's publishable buildings that must be in the file
 
 
@@ -70,8 +75,18 @@ def release(path, state, rows, now):
             "publishedAt": now.isoformat()}
 
 
+def building_list(path, meta):
+    """The buildings in file order: the map relies on that to find the row group each one is in."""
+    with path.open("rb") as f:
+        f.seek(-8, 2)
+        footer = int.from_bytes(f.read(4), "little") + 8
+    columns = [c for c in LIST_COLUMNS if c in pq.read_schema(path).names]
+    return {"version": meta["version"], "url": meta["url"], "bytes": meta["bytes"], "footerBytes": footer,
+            "buildings": pq.read_table(path, columns=columns).to_pylist()}
+
+
 def upload(s3, path, state, meta):
-    """Versioned file first, so latest.* never points at something missing."""
+    """Versioned file first, so the latest files never point at something missing."""
     versioned = f"{state}/{meta['version']}.parquet"
     tags = {"sha256": meta["sha256"], "version": meta["version"]}
     s3.upload_file(str(path), BUCKET, versioned, ExtraArgs={
@@ -84,11 +99,14 @@ def upload(s3, path, state, meta):
     s3.put_object(Bucket=BUCKET, Key=f"{state}/latest.json",
                   Body=json.dumps(meta, indent=2).encode(),
                   ContentType="application/json", CacheControl="public, max-age=300")
+    s3.put_object(Bucket=BUCKET, Key=f"{state}/latest-buildings.json",
+                  Body=json.dumps(building_list(path, meta), separators=(",", ":")).encode(),
+                  ContentType="application/json", CacheControl="public, max-age=300")
 
 
 def clear_cache(cloudfront, state, meta):
-    """Clear latest.* from CloudFront and wait until that has reached every location."""
-    paths = [f"/{state}/latest.parquet", f"/{state}/latest.json"]
+    """Clear the latest files from CloudFront and wait until that has reached every location."""
+    paths = [f"/{state}/{name}" for name in ("latest.parquet", "latest.json", "latest-buildings.json")]
     made = cloudfront.create_invalidation(DistributionId=DISTRIBUTION, InvalidationBatch={
         "Paths": {"Quantity": len(paths), "Items": paths},
         "CallerReference": f"{state}-{meta['version']}-{meta['publishedAt']}"})
