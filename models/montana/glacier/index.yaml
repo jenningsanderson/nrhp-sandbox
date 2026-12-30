@@ -47,15 +47,14 @@ models:
       iterations: 2
       gaps:
       - Photos PDF is NPS not-digitized placeholder; photos viewed embedded in Text PDF pp.40-48.
-      - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form; sheriff's
-        office (separate noncontributing building) not modeled.
+      - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form; sheriff's office (separate
+        noncontributing building) not modeled.
       - Inscription/eagle/1938 rendered as geometry blocks/polygon, no text.
-      - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2 stories
-        + half-story central bay.
-      footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention
-        addition + 2011 sheriff''s office into one diagonal blob. Historic T rooted on 27.9m NW facade
-        edge with stem inward; detention simplified SW/S; far SW lobe and east sheriff lobe of polygon
-        not fully modeled / left empty.'
+      - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2 stories + half-story central
+        bay.
+      footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention addition + 2011 sheriff''s
+        office into one diagonal blob. Historic T rooted on 27.9m NW facade edge with stem inward; detention simplified SW/S;
+        far SW lobe and east sheriff lobe of polygon not fully modeled / left empty.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000446.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000446.pdf
@@ -79,8 +78,8 @@ models:
         - 46
         - 47
         - 48
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'':
-        ''gray'', ''stories'': 3.0}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''gray'', ''stories'':
+        3.0}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 027eb113-bf9b-4461-871d-c8b9026bde46
       nrhp:
@@ -108,8 +107,8 @@ models:
         buildingId: 027eb113-bf9b-4461-871d-c8b9026bde46
         eaveHeightM: 6.5
         totalHeightM: 12.6
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'':
-          ''gray'', ''stories'': 3.0}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''brick'', ''color'': ''gray'', ''stories'':
+          3.0}. Footprint/height Overture; unseen elevations inferred.'
         city: Cut Bank
         county: Glacier
         address: 512 E. Main St.
@@ -126,7 +125,6 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/13000446.py
-          review: public/data/nrhp-enrich/manual-review/13000446-REVIEW.md
         conflicts:
         - type: stories-vs-height
           stories: 3.0
@@ -138,8 +136,8 @@ models:
           gersId: 027eb113-bf9b-4461-871d-c8b9026bde46
           nrhpRef: '13000446'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/13000446
           materials:
             ref: '13000446'
@@ -155,24 +153,14 @@ models:
             iterations: 2
             gaps:
             - Photos PDF is NPS not-digitized placeholder; photos viewed embedded in Text PDF pp.40-48.
-            - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form;
-              sheriff's office (separate noncontributing building) not modeled.
+            - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form; sheriff's office
+              (separate noncontributing building) not modeled.
             - Inscription/eagle/1938 rendered as geometry blocks/polygon, no text.
-            - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement +
-              2 stories + half-story central bay.
-            review: public/data/nrhp-enrich/manual-review/13000446-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/13000446-render1-ne.png
-            - public/data/nrhp-enrich/manual-review/13000446-render1-se.png
-            - public/data/nrhp-enrich/manual-review/13000446-render1.png
-            - public/data/nrhp-enrich/manual-review/13000446-render2-ne.png
-            - public/data/nrhp-enrich/manual-review/13000446-render2-se.png
-            - public/data/nrhp-enrich/manual-review/13000446-render2.png
-            - public/data/nrhp-enrich/manual-review/13000446-photo-vs-render.png
-            footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention
-              addition + 2011 sheriff''s office into one diagonal blob. Historic T rooted on 27.9m NW
-              facade edge with stem inward; detention simplified SW/S; far SW lobe and east sheriff lobe
-              of polygon not fully modeled / left empty.'
+            - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2 stories + half-story
+              central bay.
+            footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention addition + 2011
+              sheriff''s office into one diagonal blob. Historic T rooted on 27.9m NW facade edge with stem inward; detention
+              simplified SW/S; far SW lobe and east sheriff lobe of polygon not fully modeled / left empty.'
             materials:
               nrhpRef: '13000446'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000446.pdf
@@ -203,28 +191,18 @@ models:
               overtureRelease: 2026-11-18.0
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/13000446.py
-              reviewPath: public/data/nrhp-enrich/manual-review/13000446-REVIEW.md
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/13000446-render1-ne.png
-              - public/data/nrhp-enrich/manual-review/13000446-render1-se.png
-              - public/data/nrhp-enrich/manual-review/13000446-render1.png
-              - public/data/nrhp-enrich/manual-review/13000446-render2-ne.png
-              - public/data/nrhp-enrich/manual-review/13000446-render2-se.png
-              - public/data/nrhp-enrich/manual-review/13000446-render2.png
-              - public/data/nrhp-enrich/manual-review/13000446-photo-vs-render.png
               noPhotoTextures: true
               noGenericGenerator: true
-              photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder
-                PNG); nomination photos viewed embedded in Text PDF at photoPagesViewed.
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder PNG); nomination photos
+                viewed embedded in Text PDF at photoPagesViewed.
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 027eb113-bf9b-4461-871d-c8b9026bde46
         nrhpRef: '13000446'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/13000446
         materials:
           ref: '13000446'
@@ -240,24 +218,14 @@ models:
           iterations: 2
           gaps:
           - Photos PDF is NPS not-digitized placeholder; photos viewed embedded in Text PDF pp.40-48.
-          - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form;
-            sheriff's office (separate noncontributing building) not modeled.
+          - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form; sheriff's office
+            (separate noncontributing building) not modeled.
           - Inscription/eagle/1938 rendered as geometry blocks/polygon, no text.
-          - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2
-            stories + half-story central bay.
-          review: public/data/nrhp-enrich/manual-review/13000446-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/13000446-render1-ne.png
-          - public/data/nrhp-enrich/manual-review/13000446-render1-se.png
-          - public/data/nrhp-enrich/manual-review/13000446-render1.png
-          - public/data/nrhp-enrich/manual-review/13000446-render2-ne.png
-          - public/data/nrhp-enrich/manual-review/13000446-render2-se.png
-          - public/data/nrhp-enrich/manual-review/13000446-render2.png
-          - public/data/nrhp-enrich/manual-review/13000446-photo-vs-render.png
-          footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention
-            addition + 2011 sheriff''s office into one diagonal blob. Historic T rooted on 27.9m NW facade
-            edge with stem inward; detention simplified SW/S; far SW lobe and east sheriff lobe of polygon
-            not fully modeled / left empty.'
+          - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2 stories + half-story
+            central bay.
+          footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention addition + 2011
+            sheriff''s office into one diagonal blob. Historic T rooted on 27.9m NW facade edge with stem inward; detention
+            simplified SW/S; far SW lobe and east sheriff lobe of polygon not fully modeled / left empty.'
           materials:
             nrhpRef: '13000446'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000446.pdf
@@ -288,21 +256,11 @@ models:
             overtureRelease: 2026-11-18.0
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/13000446.py
-            reviewPath: public/data/nrhp-enrich/manual-review/13000446-REVIEW.md
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/13000446-render1-ne.png
-            - public/data/nrhp-enrich/manual-review/13000446-render1-se.png
-            - public/data/nrhp-enrich/manual-review/13000446-render1.png
-            - public/data/nrhp-enrich/manual-review/13000446-render2-ne.png
-            - public/data/nrhp-enrich/manual-review/13000446-render2-se.png
-            - public/data/nrhp-enrich/manual-review/13000446-render2.png
-            - public/data/nrhp-enrich/manual-review/13000446-photo-vs-render.png
             noPhotoTextures: true
             noGenericGenerator: true
-            photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder
-              PNG); nomination photos viewed embedded in Text PDF at photoPagesViewed.
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder PNG); nomination photos
+              viewed embedded in Text PDF at photoPagesViewed.
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       state: montana
       synthesis:
         name: Glacier County Courthouse
@@ -330,7 +288,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/13000446.py
-        review: public/data/nrhp-enrich/manual-review/13000446-REVIEW.md
       conflicts:
       - type: stories-vs-height
         stories: 3.0
@@ -346,15 +303,14 @@ models:
         iterations: 2
         gaps:
         - Photos PDF is NPS not-digitized placeholder; photos viewed embedded in Text PDF pp.40-48.
-        - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form;
-          sheriff's office (separate noncontributing building) not modeled.
+        - Detention addition modeled as simplified low masses, not its full irregular bay-by-bay form; sheriff's office (separate
+          noncontributing building) not modeled.
         - Inscription/eagle/1938 rendered as geometry blocks/polygon, no text.
-        - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2 stories
-          + half-story central bay.
-        footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention
-          addition + 2011 sheriff''s office into one diagonal blob. Historic T rooted on 27.9m NW facade
-          edge with stem inward; detention simplified SW/S; far SW lobe and east sheriff lobe of polygon
-          not fully modeled / left empty.'
+        - Heights by photo proportion; Overture area-default 6.5m rejected for daylight basement + 2 stories + half-story
+          central bay.
+        footprintMismatch: 'MAJOR: OSM footprint 57.6x77.0m merges historic courthouse + 2009 detention addition + 2011 sheriff''s
+          office into one diagonal blob. Historic T rooted on 27.9m NW facade edge with stem inward; detention simplified
+          SW/S; far SW lobe and east sheriff lobe of polygon not fully modeled / left empty.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000446.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000446.pdf
@@ -378,8 +334,8 @@ models:
           - 46
           - 47
           - 48
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/13000446.py
     anchor:
       lon: -112.32644675925927
@@ -437,18 +393,16 @@ models:
       manual: true
       iterations: 4
       gaps:
-      - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo
-        captions (pp.27-29); no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed instead.'
-      - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude of
-        side-gable/hip/shed surfaces not fully recoverable without photos.
-      - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples) rather
-        than exact placement.
+      - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo captions (pp.27-29);
+        no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed instead.'
+      - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude of side-gable/hip/shed
+        surfaces not fully recoverable without photos.
+      - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples) rather than exact placement.
       - Heights inferred (eave 4.4m, ridge 7.5m); manifest area-default 5.0/8.2m not used.
       - Contributing garage, pump house and water tank not modeled (separate resources).
       - Fire escapes, access ramp and security devices omitted/simplified.
-      footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting
-        the plan; documented 94x64ft (28.6x19.5m) presumably includes canopy/terraces differently. Model
-        follows footprint T.'
+      footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting the plan; documented
+        94x64ft (28.6x19.5m) presumably includes canopy/terraces differently. Model follows footprint T.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000744.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000744.pdf
@@ -465,8 +419,8 @@ models:
         - two identical exterior stone terraces
         - retains contributing outbuildings, a garage and pump house
         photoPages: []
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''frame'', ''stories'':
-        1.5}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''frame'', ''stories'': 1.5}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
       nrhp:
@@ -494,8 +448,8 @@ models:
         buildingId: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
         eaveHeightM: 5.0
         totalHeightM: 8.55
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''frame'', ''stories'':
-          1.5}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''frame'', ''stories'': 1.5}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Babb
         county: Glacier
         address: MT 17 at Canadian Border, Glacier National Park
@@ -512,15 +466,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/06000744.py
-          review: public/data/nrhp-enrich/manual-review/06000744-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
           nrhpRef: '06000744'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06000744
           materials:
             ref: '06000744'
@@ -534,20 +487,13 @@ models:
             eaveHeightM: 4.4
             totalHeightM: 8.55
             iterations: 4
-            review: public/data/nrhp-enrich/manual-review/06000744-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/06000744-render1.png
-            - public/data/nrhp-enrich/manual-review/06000744-render2.png
-            - public/data/nrhp-enrich/manual-review/06000744-render2-front.png
-            - public/data/nrhp-enrich/manual-review/06000744-render2-west.png
             gaps:
-            - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only
-              photo captions (pp.27-29); no nomination photos viewed. Site plan p.23 and floor plan p.24
-              viewed instead.'
-            - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude
-              of side-gable/hip/shed surfaces not fully recoverable without photos.
-            - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples)
-              rather than exact placement.
+            - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo captions (pp.27-29);
+              no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed instead.'
+            - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude of side-gable/hip/shed
+              surfaces not fully recoverable without photos.
+            - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples) rather than exact
+              placement.
             - Heights inferred (eave 4.4m, ridge 7.5m); manifest area-default 5.0/8.2m not used.
             - Contributing garage, pump house and water tank not modeled (separate resources).
             - Fire escapes, access ramp and security devices omitted/simplified.
@@ -575,26 +521,18 @@ models:
               gersId: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/06000744.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/06000744-render1.png
-              - public/data/nrhp-enrich/manual-review/06000744-render2.png
-              - public/data/nrhp-enrich/manual-review/06000744-render2-front.png
-              - public/data/nrhp-enrich/manual-review/06000744-render2-west.png
-              reviewPath: public/data/nrhp-enrich/manual-review/06000744-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
-            footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting
-              the plan; documented 94x64ft (28.6x19.5m) presumably includes canopy/terraces differently.
-              Model follows footprint T.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting the plan; documented
+              94x64ft (28.6x19.5m) presumably includes canopy/terraces differently. Model follows footprint T.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
         nrhpRef: '06000744'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06000744
         materials:
           ref: '06000744'
@@ -608,20 +546,13 @@ models:
           eaveHeightM: 4.4
           totalHeightM: 8.55
           iterations: 4
-          review: public/data/nrhp-enrich/manual-review/06000744-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/06000744-render1.png
-          - public/data/nrhp-enrich/manual-review/06000744-render2.png
-          - public/data/nrhp-enrich/manual-review/06000744-render2-front.png
-          - public/data/nrhp-enrich/manual-review/06000744-render2-west.png
           gaps:
-          - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo
-            captions (pp.27-29); no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed
-            instead.'
-          - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude
-            of side-gable/hip/shed surfaces not fully recoverable without photos.
-          - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples)
-            rather than exact placement.
+          - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo captions (pp.27-29);
+            no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed instead.'
+          - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude of side-gable/hip/shed
+            surfaces not fully recoverable without photos.
+          - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples) rather than exact
+            placement.
           - Heights inferred (eave 4.4m, ridge 7.5m); manifest area-default 5.0/8.2m not used.
           - Contributing garage, pump house and water tank not modeled (separate resources).
           - Fire escapes, access ramp and security devices omitted/simplified.
@@ -649,19 +580,11 @@ models:
             gersId: 087d5211-bc3a-4a74-b7bf-54b5aa9702c3
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/06000744.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/06000744-render1.png
-            - public/data/nrhp-enrich/manual-review/06000744-render2.png
-            - public/data/nrhp-enrich/manual-review/06000744-render2-front.png
-            - public/data/nrhp-enrich/manual-review/06000744-render2-west.png
-            reviewPath: public/data/nrhp-enrich/manual-review/06000744-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
-          footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting
-            the plan; documented 94x64ft (28.6x19.5m) presumably includes canopy/terraces differently.
-            Model follows footprint T.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting the plan; documented
+            94x64ft (28.6x19.5m) presumably includes canopy/terraces differently. Model follows footprint T.'
       state: montana
       synthesis:
         name: Chief Mountain Border Station and Quarters
@@ -683,7 +606,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/06000744.py
-        review: public/data/nrhp-enrich/manual-review/06000744-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -693,19 +615,16 @@ models:
         triangles: 1999
         iterations: 4
         gaps:
-        - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo
-          captions (pp.27-29); no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed
-          instead.'
-        - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude
-          of side-gable/hip/shed surfaces not fully recoverable without photos.
-        - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples)
-          rather than exact placement.
+        - 'TEXT+PLAN ONLY: Photos PDF is NPS not-digitized placeholder and Text PDF contains only photo captions (pp.27-29);
+          no nomination photos viewed. Site plan p.23 and floor plan p.24 viewed instead.'
+        - Roof form simplified to stem gable + cross gable with shed dormers; text describes multitude of side-gable/hip/shed
+          surfaces not fully recoverable without photos.
+        - Window counts grouped/simplified from S7 counts (east 12, north 29, south 25, west triples) rather than exact placement.
         - Heights inferred (eave 4.4m, ridge 7.5m); manifest area-default 5.0/8.2m not used.
         - Contributing garage, pump house and water tank not modeled (separate resources).
         - Fire escapes, access ramp and security devices omitted/simplified.
-        footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting
-          the plan; documented 94x64ft (28.6x19.5m) presumably includes canopy/terraces differently. Model
-          follows footprint T.'
+        footprintMismatch: 'Minor: OSM footprint is a clean rotated T+canopy (local 23.8x21.8m) fitting the plan; documented
+          94x64ft (28.6x19.5m) presumably includes canopy/terraces differently. Model follows footprint T.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000744.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000744.pdf
@@ -722,8 +641,8 @@ models:
           - two identical exterior stone terraces
           - retains contributing outbuildings, a garage and pump house
           photoPages: []
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/06000744.py
     anchor:
       lon: -113.66038452727274
@@ -781,14 +700,13 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading adopted
-        (reconciles text with gable photo p.3, porch post at right). Photo p.1 shows inset porch at right
-        end of long facade, model porch at SW end (left from SE) - possible flipped scan or NW-facade
-        photo; text governed.
+      - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading adopted (reconciles text
+        with gable photo p.3, porch post at right). Photo p.1 shows inset porch at right end of long facade, model porch at
+        SW end (left from SE) - possible flipped scan or NW-facade photo; text governed.
       - NW long facade fenestration inferred (pair of windows); interior not modeled.
       - Heights by photo proportion; manifest area-default total 5.8m rejected.
-      footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label
-        orientation is ambiguous (see gaps).'
+      footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label orientation is
+        ambiguous (see gaps).'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001575.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001575.pdf
@@ -807,9 +725,9 @@ models:
         photoPages:
         - 1
         - 3
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'':
-        ''pitched'', ''stories'': 1.0, ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'':
-        3}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'': 3}. Footprint/height Overture;
+        unseen elevations inferred.'
     metadata:
       gersId: 16f3c54c-2077-40e2-9e1f-3cce7ee87a23
       nrhp:
@@ -837,9 +755,9 @@ models:
         buildingId: 16f3c54c-2077-40e2-9e1f-3cce7ee87a23
         eaveHeightM: 3.0
         totalHeightM: 5.23
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'':
-          ''pitched'', ''stories'': 1.0, ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'':
-          3}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''feature:porch'': True, ''feature:chimney'': True, ''photoBays'': 3}. Footprint/height Overture;
+          unseen elevations inferred.'
         city: St. Mary
         county: Glacier
         address: N of Going-to-the-Sun Rd. at St. Mary Lake, Glacier NP
@@ -858,10 +776,9 @@ models:
             additions: central stone chimney at ridge; car parked in front obscures lower wall
             bays: 3
             disagree: null
-            notes: Front/corner view among conifers; 1-story log cabin, horizontal log walls with chopper-cut
-              ends, white-trimmed windows confirm NPS rustic text
-            porch: inset porch at right (southwest) corner under main roof on log post, picnic table beside
-              it
+            notes: Front/corner view among conifers; 1-story log cabin, horizontal log walls with chopper-cut ends, white-trimmed
+              windows confirm NPS rustic text
+            porch: inset porch at right (southwest) corner under main roof on log post, picnic table beside it
             roof: gable roof with wide eaves and exposed log purlins/rafters, shingled
             tower: null
             usable: true
@@ -869,15 +786,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/95001575.py
-          review: public/data/nrhp-enrich/manual-review/95001575-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 16f3c54c-2077-40e2-9e1f-3cce7ee87a23
           nrhpRef: '95001575'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001575
           materials:
             ref: '95001575'
@@ -892,20 +808,13 @@ models:
             totalHeightM: 5.23
             iterations: 2
             gaps:
-            - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading
-              adopted (reconciles text with gable photo p.3, porch post at right). Photo p.1 shows inset
-              porch at right end of long facade, model porch at SW end (left from SE) - possible flipped
-              scan or NW-facade photo; text governed.
+            - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading adopted (reconciles
+              text with gable photo p.3, porch post at right). Photo p.1 shows inset porch at right end of long facade, model
+              porch at SW end (left from SE) - possible flipped scan or NW-facade photo; text governed.
             - NW long facade fenestration inferred (pair of windows); interior not modeled.
             - Heights by photo proportion; manifest area-default total 5.8m rejected.
-            review: public/data/nrhp-enrich/manual-review/95001575-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/95001575-render1.png
-            - public/data/nrhp-enrich/manual-review/95001575-render2.png
-            - public/data/nrhp-enrich/manual-review/95001575-render2-gable.png
-            - public/data/nrhp-enrich/manual-review/95001575-photo-vs-render.png
-            footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label
-              orientation is ambiguous (see gaps).'
+            footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label orientation
+              is ambiguous (see gaps).'
             materials:
               nrhpRef: '95001575'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001575.pdf
@@ -934,23 +843,16 @@ models:
               overtureRelease: 2026-11-18.0
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/95001575.py
-              reviewPath: public/data/nrhp-enrich/manual-review/95001575-REVIEW.md
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/95001575-render1.png
-              - public/data/nrhp-enrich/manual-review/95001575-render2.png
-              - public/data/nrhp-enrich/manual-review/95001575-render2-gable.png
-              - public/data/nrhp-enrich/manual-review/95001575-photo-vs-render.png
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 16f3c54c-2077-40e2-9e1f-3cce7ee87a23
         nrhpRef: '95001575'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001575
         materials:
           ref: '95001575'
@@ -965,20 +867,13 @@ models:
           totalHeightM: 5.23
           iterations: 2
           gaps:
-          - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading
-            adopted (reconciles text with gable photo p.3, porch post at right). Photo p.1 shows inset
-            porch at right end of long facade, model porch at SW end (left from SE) - possible flipped
-            scan or NW-facade photo; text governed.
+          - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading adopted (reconciles
+            text with gable photo p.3, porch post at right). Photo p.1 shows inset porch at right end of long facade, model
+            porch at SW end (left from SE) - possible flipped scan or NW-facade photo; text governed.
           - NW long facade fenestration inferred (pair of windows); interior not modeled.
           - Heights by photo proportion; manifest area-default total 5.8m rejected.
-          review: public/data/nrhp-enrich/manual-review/95001575-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/95001575-render1.png
-          - public/data/nrhp-enrich/manual-review/95001575-render2.png
-          - public/data/nrhp-enrich/manual-review/95001575-render2-gable.png
-          - public/data/nrhp-enrich/manual-review/95001575-photo-vs-render.png
-          footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label
-            orientation is ambiguous (see gaps).'
+          footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label orientation
+            is ambiguous (see gaps).'
           materials:
             nrhpRef: '95001575'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001575.pdf
@@ -1007,16 +902,9 @@ models:
             overtureRelease: 2026-11-18.0
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/95001575.py
-            reviewPath: public/data/nrhp-enrich/manual-review/95001575-REVIEW.md
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/95001575-render1.png
-            - public/data/nrhp-enrich/manual-review/95001575-render2.png
-            - public/data/nrhp-enrich/manual-review/95001575-render2-gable.png
-            - public/data/nrhp-enrich/manual-review/95001575-photo-vs-render.png
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       state: montana
       synthesis:
         name: Roes Creek Campground Camptender's Cabin
@@ -1046,7 +934,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/95001575.py
-        review: public/data/nrhp-enrich/manual-review/95001575-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -1055,10 +942,9 @@ models:
           additions: central stone chimney at ridge; car parked in front obscures lower wall
           bays: 3
           disagree: null
-          notes: Front/corner view among conifers; 1-story log cabin, horizontal log walls with chopper-cut
-            ends, white-trimmed windows confirm NPS rustic text
-          porch: inset porch at right (southwest) corner under main roof on log post, picnic table beside
-            it
+          notes: Front/corner view among conifers; 1-story log cabin, horizontal log walls with chopper-cut ends, white-trimmed
+            windows confirm NPS rustic text
+          porch: inset porch at right (southwest) corner under main roof on log post, picnic table beside it
           roof: gable roof with wide eaves and exposed log purlins/rafters, shingled
           tower: null
           usable: true
@@ -1069,14 +955,13 @@ models:
         triangles: 1196
         iterations: 2
         gaps:
-        - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading adopted
-          (reconciles text with gable photo p.3, porch post at right). Photo p.1 shows inset porch at
-          right end of long facade, model porch at SW end (left from SE) - possible flipped scan or NW-facade
-          photo; text governed.
+        - Compass labels in text are ~45deg off footprint axes; SE=long facade, SW=gable end reading adopted (reconciles text
+          with gable photo p.3, porch post at right). Photo p.1 shows inset porch at right end of long facade, model porch
+          at SW end (left from SE) - possible flipped scan or NW-facade photo; text governed.
         - NW long facade fenestration inferred (pair of windows); interior not modeled.
         - Heights by photo proportion; manifest area-default total 5.8m rejected.
-        footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label
-          orientation is ambiguous (see gaps).'
+        footprintMismatch: 'Minor: footprint 8.2x4.5m rotated rectangle fits cabin massing; only compass-label orientation
+          is ambiguous (see gaps).'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001575.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001575.pdf
@@ -1095,8 +980,8 @@ models:
           photoPages:
           - 1
           - 3
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/95001575.py
     anchor:
       lon: -113.52114672
@@ -1154,30 +1039,28 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with
-        2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval
-        timed out 2026-12-17 and was not retried - needs user approval to fetch the final nomination for
-        verification.
-      - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen west/north
-        elevations inferred
+      - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses); no nomination
+        text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and was not retried -
+        needs user approval to fetch the final nomination for verification.
+      - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen west/north elevations inferred
       - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation unverified
-      - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m
-        rejected as too low for gambrel hay loft'
+      - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m rejected as too low
+        for gambrel hay loft'
       - Hay-dormer roof slopes blend into gambrel shingles in render, as in photo; dormer depth approximate
-      footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S). Hay
-        dormer and cupola project above roof only; no footprint inset shown in polygon.'
+      footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S). Hay dormer and cupola
+        project above roof only; no footprint inset shown in polygon.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007922.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007922.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007922
         evidence:
-        - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola,
-          cross-gable hay dormer with paired hay doors, small square windows, white corner boards'
+        - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola, cross-gable hay dormer
+          with paired hay doors, small square windows, white corner boards'
         - Listed 2022-07-07, SG100007922 (NPS Weekly List 2022-07-08)
         - 1/2 mi. northwest of Cut Bank off Corrigeux Rd.
         photoPages: []
-      heightNote: 'Height source: area-default. NRHP synthesis applied: none. Footprint/height Overture;
-        unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+        inferred.'
     metadata:
       gersId: 1bdded14-def9-4548-b683-871088d3dca7
       nrhp:
@@ -1215,8 +1098,8 @@ models:
         buildingId: 1bdded14-def9-4548-b683-871088d3dca7
         eaveHeightM: 5.0
         totalHeightM: 10.3
-        heightNote: 'Height source: area-default. NRHP synthesis applied: none. Footprint/height Overture;
-          unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: none. Footprint/height Overture; unseen elevations
+          inferred.'
         city: Cut Bank
         county: Glacier
         address: 1/2 mi. northwest of Cut Bank off Corrigeux Rd.
@@ -1233,15 +1116,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/100007922.py
-          review: public/data/nrhp-enrich/manual-review/100007922-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 1bdded14-def9-4548-b683-871088d3dca7
           nrhpRef: '100007922'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007922
           materials:
             ref: '100007922'
@@ -1255,28 +1137,18 @@ models:
             eaveHeightM: 4.3
             totalHeightM: 10.3
             iterations: 3
-            review: public/data/nrhp-enrich/manual-review/100007922-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/100007922-render1.png
-            - public/data/nrhp-enrich/manual-review/100007922-render2.png
-            - public/data/nrhp-enrich/manual-review/100007922-render3.png
-            - public/data/nrhp-enrich/manual-review/100007922-render3-east.png
-            - public/data/nrhp-enrich/manual-review/100007922-photo-vs-render.png
             gaps:
-            - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially
-              with 2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download
-              approval timed out 2026-12-17 and was not retried - needs user approval to fetch the final
-              nomination for verification.
-            - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen
-              west/north elevations inferred
-            - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation
-              unverified
-            - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m
-              rejected as too low for gambrel hay loft'
-            - Hay-dormer roof slopes blend into gambrel shingles in render, as in photo; dormer depth
-              approximate
-            footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S).
-              Hay dormer and cupola project above roof only; no footprint inset shown in polygon.'
+            - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
+              no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
+              was not retried - needs user approval to fetch the final nomination for verification.
+            - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen west/north elevations
+              inferred
+            - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation unverified
+            - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m rejected as too
+              low for gambrel hay loft'
+            - Hay-dormer roof slopes blend into gambrel shingles in render, as in photo; dormer depth approximate
+            footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S). Hay dormer and
+              cupola project above roof only; no footprint inset shown in polygon.'
             materials:
               nrhpRef: '100007922'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007922.pdf
@@ -1285,37 +1157,29 @@ models:
               textCache: .cache-nrhp-text/100007922.pdf (Unknown Asset PNG placeholder)
               photosCache: .cache-nrhp-photos/100007922.pdf (Unknown Asset PNG placeholder)
               photoPagesViewed: []
-              photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted
-                from substitute evidence below, no nomination text/photos viewed.
-              evidenceSource: Montana SHPO NR-map photograph 24GL1766.PNG (mhs.mt.gov) viewed; SHPO ArcGIS
-                properties layer record SITE_ID 24GL1766
+              photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted from substitute evidence
+                below, no nomination text/photos viewed.
+              evidenceSource: Montana SHPO NR-map photograph 24GL1766.PNG (mhs.mt.gov) viewed; SHPO ArcGIS properties layer
+                record SITE_ID 24GL1766
               evidenceQuotes:
-              - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola,
-                cross-gable hay dormer with paired hay doors, small square windows, white corner boards'
+              - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola, cross-gable hay
+                dormer with paired hay doors, small square windows, white corner boards'
               - Listed 2022-07-07, SG100007922 (NPS Weekly List 2022-07-08)
               - 1/2 mi. northwest of Cut Bank off Corrigeux Rd.
               overtureRelease: 2026-11-18.0
               gersId: 1bdded14-def9-4548-b683-871088d3dca7
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/100007922.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/100007922-render1.png
-              - public/data/nrhp-enrich/manual-review/100007922-render2.png
-              - public/data/nrhp-enrich/manual-review/100007922-render3.png
-              - public/data/nrhp-enrich/manual-review/100007922-render3-east.png
-              - public/data/nrhp-enrich/manual-review/100007922-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/100007922-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 1bdded14-def9-4548-b683-871088d3dca7
         nrhpRef: '100007922'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100007922
         materials:
           ref: '100007922'
@@ -1329,27 +1193,18 @@ models:
           eaveHeightM: 4.3
           totalHeightM: 10.3
           iterations: 3
-          review: public/data/nrhp-enrich/manual-review/100007922-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/100007922-render1.png
-          - public/data/nrhp-enrich/manual-review/100007922-render2.png
-          - public/data/nrhp-enrich/manual-review/100007922-render3.png
-          - public/data/nrhp-enrich/manual-review/100007922-render3-east.png
-          - public/data/nrhp-enrich/manual-review/100007922-photo-vs-render.png
           gaps:
-          - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially
-            with 2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download
-            approval timed out 2026-12-17 and was not retried - needs user approval to fetch the final
-            nomination for verification.
-          - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen
-            west/north elevations inferred
-          - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation
-            unverified
-          - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m
-            rejected as too low for gambrel hay loft'
+          - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses);
+            no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and
+            was not retried - needs user approval to fetch the final nomination for verification.
+          - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen west/north elevations
+            inferred
+          - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation unverified
+          - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m rejected as too
+            low for gambrel hay loft'
           - Hay-dormer roof slopes blend into gambrel shingles in render, as in photo; dormer depth approximate
-          footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S).
-            Hay dormer and cupola project above roof only; no footprint inset shown in polygon.'
+          footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S). Hay dormer and cupola
+            project above roof only; no footprint inset shown in polygon.'
           materials:
             nrhpRef: '100007922'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007922.pdf
@@ -1358,30 +1213,22 @@ models:
             textCache: .cache-nrhp-text/100007922.pdf (Unknown Asset PNG placeholder)
             photosCache: .cache-nrhp-photos/100007922.pdf (Unknown Asset PNG placeholder)
             photoPagesViewed: []
-            photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted
-              from substitute evidence below, no nomination text/photos viewed.
-            evidenceSource: Montana SHPO NR-map photograph 24GL1766.PNG (mhs.mt.gov) viewed; SHPO ArcGIS
-              properties layer record SITE_ID 24GL1766
+            photoStatus: NPS Text/Photos PDFs are Unknown-Asset placeholders, not digitized; sculpted from substitute evidence
+              below, no nomination text/photos viewed.
+            evidenceSource: Montana SHPO NR-map photograph 24GL1766.PNG (mhs.mt.gov) viewed; SHPO ArcGIS properties layer
+              record SITE_ID 24GL1766
             evidenceQuotes:
-            - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola,
-              cross-gable hay dormer with paired hay doors, small square windows, white corner boards'
+            - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola, cross-gable hay
+              dormer with paired hay doors, small square windows, white corner boards'
             - Listed 2022-07-07, SG100007922 (NPS Weekly List 2022-07-08)
             - 1/2 mi. northwest of Cut Bank off Corrigeux Rd.
             overtureRelease: 2026-11-18.0
             gersId: 1bdded14-def9-4548-b683-871088d3dca7
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/100007922.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/100007922-render1.png
-            - public/data/nrhp-enrich/manual-review/100007922-render2.png
-            - public/data/nrhp-enrich/manual-review/100007922-render3.png
-            - public/data/nrhp-enrich/manual-review/100007922-render3-east.png
-            - public/data/nrhp-enrich/manual-review/100007922-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/100007922-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       state: montana
       synthesis:
         name: River View Dairy Barn
@@ -1395,7 +1242,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/100007922.py
-        review: public/data/nrhp-enrich/manual-review/100007922-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -1405,31 +1251,29 @@ models:
         triangles: 477
         iterations: 3
         gaps:
-        - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially
-          with 2s pauses); no nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download
-          approval timed out 2026-12-17 and was not retried - needs user approval to fetch the final nomination
-          for verification.
-        - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen west/north
-          elevations inferred
-        - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation
-          unverified
-        - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m
-          rejected as too low for gambrel hay loft'
+        - NPS Text/Photos PDFs return 'Unknown Asset' PNG placeholder (checked 2026-12-17 sequentially with 2s pauses); no
+          nomination text/photos read. Montana SHPO ArcGIS nomination-PDF download approval timed out 2026-12-17 and was not
+          retried - needs user approval to fetch the final nomination for verification.
+        - Evidence is a single Montana SHPO NR-map photograph (24GL1766.PNG) + ML footprint; unseen west/north elevations
+          inferred
+        - Principal long side taken as east (toward Cut Bank/Corrigeux Rd); photo compass orientation unverified
+        - 'Heights by photo proportion: eave 4.3/ridge 8.9/cupola 10.3m; manifest area-default 5.0/7.68m rejected as too low
+          for gambrel hay loft'
         - Hay-dormer roof slopes blend into gambrel shingles in render, as in photo; dormer depth approximate
-        footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S).
-          Hay dormer and cupola project above roof only; no footprint inset shown in polygon.'
+        footprintMismatch: 'Good overall fit: ML rectangle 13.7x17.0m followed as-is (long axis ~N-S). Hay dormer and cupola
+          project above roof only; no footprint inset shown in polygon.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007922.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007922.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007922
           evidence:
-          - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola,
-            cross-gable hay dormer with paired hay doors, small square windows, white corner boards'
+          - 'SHPO NR-map photo 24GL1766: red gambrel dairy barn, shingle gambrel roof, louvered cupola, cross-gable hay dormer
+            with paired hay doors, small square windows, white corner boards'
           - Listed 2022-07-07, SG100007922 (NPS Weekly List 2022-07-08)
           - 1/2 mi. northwest of Cut Bank off Corrigeux Rd.
           photoPages: []
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/100007922.py
     anchor:
       lon: -112.34799766
@@ -1518,10 +1362,9 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/95001571.py
-          review: pipeline/manual-review/95001571-REVIEW.md
       provenance:
-        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture
-          footprint/GERS roots/orients it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001571.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001571.pdf
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001571
@@ -1534,18 +1377,14 @@ models:
           - 10.2m
           - name sim 0.17
         evidence:
-        - 'Text: vertical plank/log frame, side gable wood shingle, stone ridge chimney, gable vents,
-          north door offset+ribbon3, south ribbon3, end pairs, stone stoop'
+        - 'Text: vertical plank/log frame, side gable wood shingle, stone ridge chimney, gable vents, north door offset+ribbon3,
+          south ribbon3, end pairs, stone stoop'
         - 'Photos: tree-obscured exterior, kitchen ribbon interior; text primary'
         gaps:
         - Exterior photos obscured - colors inferred rustic brown
         - Door offset side within north elevation estimated
         footprintMismatch: Footprint 11.3x4.8 used as-is; height Overture 4.91 vs model chimney 5.15
         iterations: 3
-        renders:
-        - pipeline/manual-review/95001571-render1.png
-        - pipeline/manual-review/95001571-render2.png
-        - pipeline/manual-review/95001571-render3.png
     anchor:
       lon: -113.67767819999999
       lat: 48.79680718
@@ -1572,8 +1411,8 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but
-      held from manifest/map pending rematch (see gaps/independentReview).'
+    heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but held from manifest/map
+      pending rematch (see gaps/independentReview).'
     heldRefs:
     - '99000775'
     staleHeldReason: null
@@ -1608,10 +1447,9 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/99000775.py
-          review: pipeline/manual-review/99000775-REVIEW.md
       provenance:
-        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture
-          footprint/GERS roots/orients it; no generic generator, no photo textures
+        method: MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS
+          roots/orients it; no generic generator, no photo textures
         nominationTextUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000775.pdf
         nominationPhotosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000775.pdf
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/99000775
@@ -1624,23 +1462,19 @@ models:
           - 3.7m from footprint
           - name sim 0.25
         evidence:
-        - 'Text: spruce log saddle-notch, gable roof extends over full-width front porch, flagstone, stone
-          piers, plank door, two 6-light windows, dark brown, stove chimney'
+        - 'Text: spruce log saddle-notch, gable roof extends over full-width front porch, flagstone, stone piers, plank door,
+          two 6-light windows, dark brown, stove chimney'
         - 'Photos front/side: log posts+beam porch, door left, wood box right, protruding log ends'
         gaps:
         - MAJOR footprint mismatch - see below
         - Cabin dims estimated from photos/text 'small', no dims in nomination
         - 'Window positions: one per long side inferred from two windows total'
-        footprintMismatch: 'MAJOR: footprint 364m2 22.3x17.6m vs small cabin; model 6x4.2m at centroid
-          - footprint likely wrong/other feature, needs re-match review'
+        footprintMismatch: 'MAJOR: footprint 364m2 22.3x17.6m vs small cabin; model 6x4.2m at centroid - footprint likely
+          wrong/other feature, needs re-match review'
         iterations: 3
-        renders:
-        - pipeline/manual-review/99000775-render1.png
-        - pipeline/manual-review/99000775-render2.png
-        - pipeline/manual-review/99000775-render3.png
       held: true
-      heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but
-        held from manifest/map pending rematch (see gaps/independentReview).'
+      heldReason: 'Batch 2 independent review: footprint clearly wrong vs nomination; model sculpted but held from manifest/map
+        pending rematch (see gaps/independentReview).'
   649d0264-1cee-4d51-a286-02e760036b35:
     gersId: 649d0264-1cee-4d51-a286-02e760036b35
     nrhpRefs:
@@ -1678,34 +1512,30 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m);
-        manifest total 7.85m rejected - flagged
+      - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m); manifest total 7.85m
+        rejected - flagged
       - Position centred in oversized polygon is approximate - see footprintMismatch
       - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated in nomination
-      footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse (nominated
-        boundary ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse area. Evidence
-        cabin 7.6x4.6m sculpted centred on polygon long axis (ridge NE-SW, matching photo view directions
-        NW/SW); rest of polygon left empty. Exact position within polygon unverified.'
+      footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse (nominated boundary ~30x30ft)
+        - apparently merged with/offset toward the neighbouring boathouse area. Evidence cabin 7.6x4.6m sculpted centred on
+        polygon long axis (ridge NE-SW, matching photo view directions NW/SW); rest of polygon left empty. Exact position
+        within polygon unverified.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001568.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001568.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001568
         evidence:
-        - small one-story wood-frame building has a simple rectangular footprint and is constructed on
-          a concrete-pier foundation
-        - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding cover
-          the lower reaches
-        - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south (rear)
-          gable slope
-        - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung
-          window; rear and side elevations each contain a six-over-six window'
+        - small one-story wood-frame building has a simple rectangular footprint and is constructed on a concrete-pier foundation
+        - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding cover the lower reaches
+        - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south (rear) gable slope
+        - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung window; rear and
+          side elevations each contain a six-over-six window'
         - Only remnants of the original dark brown finish remain
         photoPages:
         - 1
         - 3
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''color'':
-        ''brown'', ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 2}. Footprint/height Overture;
-        unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''brown'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 649d0264-1cee-4d51-a286-02e760036b35
       nrhp:
@@ -1733,9 +1563,8 @@ models:
         buildingId: 649d0264-1cee-4d51-a286-02e760036b35
         eaveHeightM: 5.0
         totalHeightM: 4.35
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''color'':
-          ''brown'', ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 2}. Footprint/height
-          Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''wood'', ''color'': ''brown'', ''roofForm'':
+          ''pitched'', ''stories'': 1.0, ''photoBays'': 2}. Footprint/height Overture; unseen elevations inferred.'
         city: St. Mary
         county: Glacier
         address: S end of Waterton Lake, Glacier NP
@@ -1754,8 +1583,8 @@ models:
             additions: leaning panel/board against wall below window; vegetation overgrowing walls
             bays: 2
             disagree: null
-            notes: Front view through brush; small 1-story wood-frame bunkhouse, offset plank door left
-              and multi-pane window right, board-and-batten upper wall visible
+            notes: Front view through brush; small 1-story wood-frame bunkhouse, offset plank door left and multi-pane window
+              right, board-and-batten upper wall visible
             porch: null
             roof: side-gable roof with exposed rafter ends, light covering washed out in photo
             tower: null
@@ -1764,15 +1593,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/95001568.py
-          review: public/data/nrhp-enrich/manual-review/95001568-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 649d0264-1cee-4d51-a286-02e760036b35
           nrhpRef: '95001568'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001568
           materials:
             ref: '95001568'
@@ -1786,19 +1614,11 @@ models:
             eaveHeightM: 2.65
             totalHeightM: 4.35
             iterations: 3
-            review: public/data/nrhp-enrich/manual-review/95001568-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/95001568-render1.png
-            - public/data/nrhp-enrich/manual-review/95001568-render2.png
-            - public/data/nrhp-enrich/manual-review/95001568-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/95001568-render3.png
-            - public/data/nrhp-enrich/manual-review/95001568-photo-vs-render.png
             gaps:
-            - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m);
-              manifest total 7.85m rejected - flagged
+            - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m); manifest total
+              7.85m rejected - flagged
             - Position centred in oversized polygon is approximate - see footprintMismatch
-            - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated
-              in nomination
+            - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated in nomination
             materials:
               nrhpRef: '95001568'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001568.pdf
@@ -1811,42 +1631,32 @@ models:
               - 3
               captionPagesViewed: []
               evidenceQuotes:
-              - small one-story wood-frame building has a simple rectangular footprint and is constructed
-                on a concrete-pier foundation
-              - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding
-                cover the lower reaches
-              - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south
-                (rear) gable slope
-              - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung
-                window; rear and side elevations each contain a six-over-six window'
+              - small one-story wood-frame building has a simple rectangular footprint and is constructed on a concrete-pier
+                foundation
+              - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding cover the lower
+                reaches
+              - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south (rear) gable slope
+              - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung window; rear
+                and side elevations each contain a six-over-six window'
               - Only remnants of the original dark brown finish remain
               overtureRelease: 2026-11-18.0
               gersId: 649d0264-1cee-4d51-a286-02e760036b35
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/95001568.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/95001568-render1.png
-              - public/data/nrhp-enrich/manual-review/95001568-render2.png
-              - public/data/nrhp-enrich/manual-review/95001568-render2-rear.png
-              - public/data/nrhp-enrich/manual-review/95001568-render3.png
-              - public/data/nrhp-enrich/manual-review/95001568-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/95001568-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
-            footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse
-              (nominated boundary ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse
-              area. Evidence cabin 7.6x4.6m sculpted centred on polygon long axis (ridge NE-SW, matching
-              photo view directions NW/SW); rest of polygon left empty. Exact position within polygon
-              unverified.'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+            footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse (nominated boundary
+              ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse area. Evidence cabin 7.6x4.6m sculpted
+              centred on polygon long axis (ridge NE-SW, matching photo view directions NW/SW); rest of polygon left empty.
+              Exact position within polygon unverified.'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 649d0264-1cee-4d51-a286-02e760036b35
         nrhpRef: '95001568'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001568
         materials:
           ref: '95001568'
@@ -1860,19 +1670,11 @@ models:
           eaveHeightM: 2.65
           totalHeightM: 4.35
           iterations: 3
-          review: public/data/nrhp-enrich/manual-review/95001568-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/95001568-render1.png
-          - public/data/nrhp-enrich/manual-review/95001568-render2.png
-          - public/data/nrhp-enrich/manual-review/95001568-render2-rear.png
-          - public/data/nrhp-enrich/manual-review/95001568-render3.png
-          - public/data/nrhp-enrich/manual-review/95001568-photo-vs-render.png
           gaps:
-          - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m);
-            manifest total 7.85m rejected - flagged
+          - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m); manifest total 7.85m
+            rejected - flagged
           - Position centred in oversized polygon is approximate - see footprintMismatch
-          - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated
-            in nomination
+          - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated in nomination
           materials:
             nrhpRef: '95001568'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001568.pdf
@@ -1885,34 +1687,24 @@ models:
             - 3
             captionPagesViewed: []
             evidenceQuotes:
-            - small one-story wood-frame building has a simple rectangular footprint and is constructed
-              on a concrete-pier foundation
-            - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding
-              cover the lower reaches
-            - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south
-              (rear) gable slope
-            - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung
-              window; rear and side elevations each contain a six-over-six window'
+            - small one-story wood-frame building has a simple rectangular footprint and is constructed on a concrete-pier
+              foundation
+            - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding cover the lower reaches
+            - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south (rear) gable slope
+            - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung window; rear
+              and side elevations each contain a six-over-six window'
             - Only remnants of the original dark brown finish remain
             overtureRelease: 2026-11-18.0
             gersId: 649d0264-1cee-4d51-a286-02e760036b35
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/95001568.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/95001568-render1.png
-            - public/data/nrhp-enrich/manual-review/95001568-render2.png
-            - public/data/nrhp-enrich/manual-review/95001568-render2-rear.png
-            - public/data/nrhp-enrich/manual-review/95001568-render3.png
-            - public/data/nrhp-enrich/manual-review/95001568-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/95001568-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
-          footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse
-            (nominated boundary ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse
-            area. Evidence cabin 7.6x4.6m sculpted centred on polygon long axis (ridge NE-SW, matching
-            photo view directions NW/SW); rest of polygon left empty. Exact position within polygon unverified.'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
+          footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse (nominated boundary
+            ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse area. Evidence cabin 7.6x4.6m sculpted
+            centred on polygon long axis (ridge NE-SW, matching photo view directions NW/SW); rest of polygon left empty.
+            Exact position within polygon unverified.'
       state: montana
       synthesis:
         name: Goathaunt Bunkhouse
@@ -1940,7 +1732,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/95001568.py
-        review: public/data/nrhp-enrich/manual-review/95001568-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -1949,8 +1740,8 @@ models:
           additions: leaning panel/board against wall below window; vegetation overgrowing walls
           bays: 2
           disagree: null
-          notes: Front view through brush; small 1-story wood-frame bunkhouse, offset plank door left
-            and multi-pane window right, board-and-batten upper wall visible
+          notes: Front view through brush; small 1-story wood-frame bunkhouse, offset plank door left and multi-pane window
+            right, board-and-batten upper wall visible
           porch: null
           roof: side-gable roof with exposed rafter ends, light covering washed out in photo
           tower: null
@@ -1962,34 +1753,30 @@ models:
         triangles: 530
         iterations: 3
         gaps:
-        - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m);
-          manifest total 7.85m rejected - flagged
+        - Cabin dimensions/heights by photo proportion (7.6x4.6m, eave 2.65m, ridge 4.15m, vent 4.35m); manifest total 7.85m
+          rejected - flagged
         - Position centred in oversized polygon is approximate - see footprintMismatch
-        - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated in
-          nomination
-        footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse
-          (nominated boundary ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse
-          area. Evidence cabin 7.6x4.6m sculpted centred on polygon long axis (ridge NE-SW, matching photo
-          view directions NW/SW); rest of polygon left empty. Exact position within polygon unverified.'
+        - Leaning panel/vegetation in photo are debris/setting, not modeled; interior not evaluated in nomination
+        footprintMismatch: 'MAJOR: Overture polygon 22.7x11.0m is far larger than this small bunkhouse (nominated boundary
+          ~30x30ft) - apparently merged with/offset toward the neighbouring boathouse area. Evidence cabin 7.6x4.6m sculpted
+          centred on polygon long axis (ridge NE-SW, matching photo view directions NW/SW); rest of polygon left empty. Exact
+          position within polygon unverified.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001568.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001568.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001568
           evidence:
-          - small one-story wood-frame building has a simple rectangular footprint and is constructed
-            on a concrete-pier foundation
-          - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding
-            cover the lower reaches
-          - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south (rear)
-            gable slope
-          - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung
-            window; rear and side elevations each contain a six-over-six window'
+          - small one-story wood-frame building has a simple rectangular footprint and is constructed on a concrete-pier foundation
+          - Board-and-batten siding covers the upper reaches; six courses of horizontal lapped siding cover the lower reaches
+          - Tar paper covers the side-gable roof; exposed rafter ends and a metal vent in the south (rear) gable slope
+          - 'Front elevation: offset vertical-plank door, flanked to the west by a six-over-six double-hung window; rear and
+            side elevations each contain a six-over-six window'
           - Only remnants of the original dark brown finish remain
           photoPages:
           - 1
           - 3
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/95001568.py
     anchor:
       lon: -113.89892064
@@ -2047,37 +1834,33 @@ models:
       manual: true
       iterations: 3
       gaps:
-      - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m by
-        photo proportion.'
+      - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m by photo proportion.'
       - Boat-launch rails extend west beyond footprint toward lake (text/photo), length approximated.
-      - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5) not
-        modeled.
+      - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5) not modeled.
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001577.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001577.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001577
         evidence:
-        - one-story log-frame building with a long rectangular footprint oriented perpendicular to the
-          lake shore
+        - one-story log-frame building with a long rectangular footprint oriented perpendicular to the lake shore
         - log framing system is exposed and infilled with eight-inch vertical planks
         - Composition sheeting covers the frontgable roof
         - constructed on a series of stone piers
         - rear (east) elevation contains a pedestrian door
         - gable end features an exposed log king truss
-        - north (side) elevation contains a single six-light casement window flanked to either side by
-          a pair of six-light casement windows
-        - Large plywood double doors, extending from the beach to the mid-point of the gable end, dominate
-          the front (west) elevation
+        - north (side) elevation contains a single six-light casement window flanked to either side by a pair of six-light
+          casement windows
+        - Large plywood double doors, extending from the beach to the mid-point of the gable end, dominate the front (west)
+          elevation
         - metal-rail boat launch extends from the front elevation into the lake
         - painted brown, with white window frames
         photoPages:
         - 1
         - 3
         - 5
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''color'':
-        ''white'', ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture;
-        unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''color'': ''white'', ''roofForm'':
+        ''pitched'', ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: 65117029-c6f4-4107-8a88-ea6cadff0eb6
       nrhp:
@@ -2105,9 +1888,8 @@ models:
         buildingId: 65117029-c6f4-4107-8a88-ea6cadff0eb6
         eaveHeightM: 5.0
         totalHeightM: 5.35
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''color'':
-          ''white'', ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 6}. Footprint/height
-          Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''color'': ''white'', ''roofForm'':
+          ''pitched'', ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture; unseen elevations inferred.'
         city: East Glacier
         county: Glacier
         address: E shore of Two Medicine Lake, Glacier NP
@@ -2126,9 +1908,8 @@ models:
             additions: null
             bays: 6
             disagree: null
-            notes: Long side view; exposed log framing divides side into about 6 structural bays with
-              two windows visible; gable end at left in shadow, large doors not clearly shown; tree trunk
-              center, tarped boat/object at left
+            notes: Long side view; exposed log framing divides side into about 6 structural bays with two windows visible;
+              gable end at left in shadow, large doors not clearly shown; tree trunk center, tarped boat/object at left
             porch: none
             roof: long front-gable roof, plain slope over side elevation
             tower: null
@@ -2137,15 +1918,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/95001577.py
-          review: public/data/nrhp-enrich/manual-review/95001577-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 65117029-c6f4-4107-8a88-ea6cadff0eb6
           nrhpRef: '95001577'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001577
           materials:
             ref: '95001577'
@@ -2159,20 +1939,10 @@ models:
             eaveHeightM: 3.3
             totalHeightM: 5.35
             iterations: 3
-            review: public/data/nrhp-enrich/manual-review/95001577-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/95001577-render1.png
-            - public/data/nrhp-enrich/manual-review/95001577-render1-west.png
-            - public/data/nrhp-enrich/manual-review/95001577-render2.png
-            - public/data/nrhp-enrich/manual-review/95001577-render2-west.png
-            - public/data/nrhp-enrich/manual-review/95001577-render3.png
-            - public/data/nrhp-enrich/manual-review/95001577-photo-vs-render.png
             gaps:
-            - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m
-              by photo proportion.'
+            - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m by photo proportion.'
             - Boat-launch rails extend west beyond footprint toward lake (text/photo), length approximated.
-            - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5)
-              not modeled.
+            - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5) not modeled.
             materials:
               nrhpRef: '95001577'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001577.pdf
@@ -2189,43 +1959,33 @@ models:
               - 4
               - 6
               evidenceQuotes:
-              - one-story log-frame building with a long rectangular footprint oriented perpendicular
-                to the lake shore
+              - one-story log-frame building with a long rectangular footprint oriented perpendicular to the lake shore
               - log framing system is exposed and infilled with eight-inch vertical planks
               - Composition sheeting covers the frontgable roof
               - constructed on a series of stone piers
               - rear (east) elevation contains a pedestrian door
               - gable end features an exposed log king truss
-              - north (side) elevation contains a single six-light casement window flanked to either side
-                by a pair of six-light casement windows
-              - Large plywood double doors, extending from the beach to the mid-point of the gable end,
-                dominate the front (west) elevation
+              - north (side) elevation contains a single six-light casement window flanked to either side by a pair of six-light
+                casement windows
+              - Large plywood double doors, extending from the beach to the mid-point of the gable end, dominate the front
+                (west) elevation
               - metal-rail boat launch extends from the front elevation into the lake
               - painted brown, with white window frames
               overtureRelease: 2026-11-18.0
               gersId: 65117029-c6f4-4107-8a88-ea6cadff0eb6
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/95001577.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/95001577-render1.png
-              - public/data/nrhp-enrich/manual-review/95001577-render1-west.png
-              - public/data/nrhp-enrich/manual-review/95001577-render2.png
-              - public/data/nrhp-enrich/manual-review/95001577-render2-west.png
-              - public/data/nrhp-enrich/manual-review/95001577-render3.png
-              - public/data/nrhp-enrich/manual-review/95001577-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/95001577-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
             footprintMismatch: null
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 65117029-c6f4-4107-8a88-ea6cadff0eb6
         nrhpRef: '95001577'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001577
         materials:
           ref: '95001577'
@@ -2239,20 +1999,10 @@ models:
           eaveHeightM: 3.3
           totalHeightM: 5.35
           iterations: 3
-          review: public/data/nrhp-enrich/manual-review/95001577-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/95001577-render1.png
-          - public/data/nrhp-enrich/manual-review/95001577-render1-west.png
-          - public/data/nrhp-enrich/manual-review/95001577-render2.png
-          - public/data/nrhp-enrich/manual-review/95001577-render2-west.png
-          - public/data/nrhp-enrich/manual-review/95001577-render3.png
-          - public/data/nrhp-enrich/manual-review/95001577-photo-vs-render.png
           gaps:
-          - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m
-            by photo proportion.'
+          - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m by photo proportion.'
           - Boat-launch rails extend west beyond footprint toward lake (text/photo), length approximated.
-          - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5)
-            not modeled.
+          - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5) not modeled.
           materials:
             nrhpRef: '95001577'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001577.pdf
@@ -2269,35 +2019,25 @@ models:
             - 4
             - 6
             evidenceQuotes:
-            - one-story log-frame building with a long rectangular footprint oriented perpendicular to
-              the lake shore
+            - one-story log-frame building with a long rectangular footprint oriented perpendicular to the lake shore
             - log framing system is exposed and infilled with eight-inch vertical planks
             - Composition sheeting covers the frontgable roof
             - constructed on a series of stone piers
             - rear (east) elevation contains a pedestrian door
             - gable end features an exposed log king truss
-            - north (side) elevation contains a single six-light casement window flanked to either side
-              by a pair of six-light casement windows
-            - Large plywood double doors, extending from the beach to the mid-point of the gable end,
-              dominate the front (west) elevation
+            - north (side) elevation contains a single six-light casement window flanked to either side by a pair of six-light
+              casement windows
+            - Large plywood double doors, extending from the beach to the mid-point of the gable end, dominate the front (west)
+              elevation
             - metal-rail boat launch extends from the front elevation into the lake
             - painted brown, with white window frames
             overtureRelease: 2026-11-18.0
             gersId: 65117029-c6f4-4107-8a88-ea6cadff0eb6
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/95001577.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/95001577-render1.png
-            - public/data/nrhp-enrich/manual-review/95001577-render1-west.png
-            - public/data/nrhp-enrich/manual-review/95001577-render2.png
-            - public/data/nrhp-enrich/manual-review/95001577-render2-west.png
-            - public/data/nrhp-enrich/manual-review/95001577-render3.png
-            - public/data/nrhp-enrich/manual-review/95001577-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/95001577-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
           footprintMismatch: null
       state: montana
       synthesis:
@@ -2328,7 +2068,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/95001577.py
-        review: public/data/nrhp-enrich/manual-review/95001577-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
@@ -2337,9 +2076,8 @@ models:
           additions: null
           bays: 6
           disagree: null
-          notes: Long side view; exposed log framing divides side into about 6 structural bays with two
-            windows visible; gable end at left in shadow, large doors not clearly shown; tree trunk center,
-            tarped boat/object at left
+          notes: Long side view; exposed log framing divides side into about 6 structural bays with two windows visible; gable
+            end at left in shadow, large doors not clearly shown; tree trunk center, tarped boat/object at left
           porch: none
           roof: long front-gable roof, plain slope over side elevation
           tower: null
@@ -2351,36 +2089,33 @@ models:
         triangles: 966
         iterations: 3
         gaps:
-        - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m
-          by photo proportion.'
+        - 'Height override: manifest area-default eave 5.0/total 6.82m unsourced; eave 3.3/ridge 5.35m by photo proportion.'
         - Boat-launch rails extend west beyond footprint toward lake (text/photo), length approximated.
-        - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5) not
-          modeled.
+        - King-truss diagonals approximated with stepped log segments; interior trusses/launch (p.5) not modeled.
         footprintMismatch: null
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001577.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001577.pdf
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001577
           evidence:
-          - one-story log-frame building with a long rectangular footprint oriented perpendicular to the
-            lake shore
+          - one-story log-frame building with a long rectangular footprint oriented perpendicular to the lake shore
           - log framing system is exposed and infilled with eight-inch vertical planks
           - Composition sheeting covers the frontgable roof
           - constructed on a series of stone piers
           - rear (east) elevation contains a pedestrian door
           - gable end features an exposed log king truss
-          - north (side) elevation contains a single six-light casement window flanked to either side
-            by a pair of six-light casement windows
-          - Large plywood double doors, extending from the beach to the mid-point of the gable end, dominate
-            the front (west) elevation
+          - north (side) elevation contains a single six-light casement window flanked to either side by a pair of six-light
+            casement windows
+          - Large plywood double doors, extending from the beach to the mid-point of the gable end, dominate the front (west)
+            elevation
           - metal-rail boat launch extends from the front elevation into the lake
           - painted brown, with white window frames
           photoPages:
           - 1
           - 3
           - 5
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/95001577.py
     anchor:
       lon: -113.36967899999999
@@ -2438,12 +2173,10 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by photo
-        proportion
-      - Rear shed-projection additions simplified (south full-length addition + north wood-room projection
-        as shed blocks, board siding not distinguished)
-      - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door
-        detail simplified
+      - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by photo proportion
+      - Rear shed-projection additions simplified (south full-length addition + north wood-room projection as shed blocks,
+        board siding not distinguished)
+      - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door detail simplified
       - Footprint uv fits 144ft length and set-back garage wings; rear projection extents from polygon
       footprintMismatch: null
       materials:
@@ -2470,8 +2203,8 @@ models:
         - 5
         - 7
         - 9
-      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''stories'':
-        2.0}. Footprint/height Overture; unseen elevations inferred.'
+      heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''stories'': 2.0}. Footprint/height
+        Overture; unseen elevations inferred.'
     metadata:
       gersId: 7cbdddd8-0357-47c1-a061-a26c9d75708d
       nrhp:
@@ -2499,8 +2232,8 @@ models:
         buildingId: 7cbdddd8-0357-47c1-a061-a26c9d75708d
         eaveHeightM: 5.0
         totalHeightM: 10.43
-        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''stories'':
-          2.0}. Footprint/height Overture; unseen elevations inferred.'
+        heightNote: 'Height source: area-default. NRHP synthesis applied: {''material'': ''log'', ''stories'': 2.0}. Footprint/height
+          Overture; unseen elevations inferred.'
         city: Babb
         county: Glacier
         address: US 89 near United States and Canada Border
@@ -2519,30 +2252,28 @@ models:
             bays: null
             porch: no porch visible
             tower: null
-            roof: 'intersecting gables: main 2-story-plus-attic gable block behind, lower front gabled
-              wing, low shed/gable side wing at right; large stone chimney at main ridge'
-            additions: projecting 1-story front gabled wing (paired window, small attic vent/window above);
-              low 1-story side wing at right partly obscured by pine, possibly the attached garage but
-              no garage doors visible
-            disagree: text calls it symmetrical two-story with garage; from this angle massing reads asymmetrical
-              (projecting front wing, side wing) and garage function/doors cannot be confirmed
+            roof: 'intersecting gables: main 2-story-plus-attic gable block behind, lower front gabled wing, low shed/gable
+              side wing at right; large stone chimney at main ridge'
+            additions: projecting 1-story front gabled wing (paired window, small attic vent/window above); low 1-story side
+              wing at right partly obscured by pine, possibly the attached garage but no garage doors visible
+            disagree: text calls it symmetrical two-story with garage; from this angle massing reads asymmetrical (projecting
+              front wing, side wing) and garage function/doors cannot be confirmed
             usable: true
-            notes: Front oblique view of horizontal-log building with light chinking; main block left
-              shows paired upper window, triple lower window and small attic window; bays not counted
-              as front wing obscures main facade; pine tree obscures right wing; paved drive foreground
+            notes: Front oblique view of horizontal-log building with light chinking; main block left shows paired upper window,
+              triple lower window and small attic window; bays not counted as front wing obscures main facade; pine tree obscures
+              right wing; paved drive foreground
         applied:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/06000252.py
-          review: public/data/nrhp-enrich/manual-review/06000252-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: 7cbdddd8-0357-47c1-a061-a26c9d75708d
           nrhpRef: '06000252'
           heightSource: area-default
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06000252
           materials:
             ref: '06000252'
@@ -2557,19 +2288,11 @@ models:
             totalHeightM: 10.43
             iterations: 2
             gaps:
-            - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by
-              photo proportion
-            - Rear shed-projection additions simplified (south full-length addition + north wood-room
-              projection as shed blocks, board siding not distinguished)
-            - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door
-              detail simplified
+            - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by photo proportion
+            - Rear shed-projection additions simplified (south full-length addition + north wood-room projection as shed blocks,
+              board siding not distinguished)
+            - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door detail simplified
             - Footprint uv fits 144ft length and set-back garage wings; rear projection extents from polygon
-            review: public/data/nrhp-enrich/manual-review/06000252-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/06000252-render1.png
-            - public/data/nrhp-enrich/manual-review/06000252-render2.png
-            - public/data/nrhp-enrich/manual-review/06000252-render2-east.png
-            - public/data/nrhp-enrich/manual-review/06000252-photo-vs-render.png
             footprintMismatch: null
             materials:
               nrhpRef: '06000252'
@@ -2608,23 +2331,16 @@ models:
               overtureRelease: 2026-11-18.0
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/06000252.py
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/06000252-render1.png
-              - public/data/nrhp-enrich/manual-review/06000252-render2.png
-              - public/data/nrhp-enrich/manual-review/06000252-render2-east.png
-              - public/data/nrhp-enrich/manual-review/06000252-photo-vs-render.png
-              reviewPath: public/data/nrhp-enrich/manual-review/06000252-REVIEW.md
               noPhotoTextures: true
               noGenericGenerator: true
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: 7cbdddd8-0357-47c1-a061-a26c9d75708d
         nrhpRef: '06000252'
         heightSource: area-default
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/06000252
         materials:
           ref: '06000252'
@@ -2639,19 +2355,11 @@ models:
           totalHeightM: 10.43
           iterations: 2
           gaps:
-          - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by
-            photo proportion
-          - Rear shed-projection additions simplified (south full-length addition + north wood-room projection
-            as shed blocks, board siding not distinguished)
-          - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door
-            detail simplified
+          - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by photo proportion
+          - Rear shed-projection additions simplified (south full-length addition + north wood-room projection as shed blocks,
+            board siding not distinguished)
+          - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door detail simplified
           - Footprint uv fits 144ft length and set-back garage wings; rear projection extents from polygon
-          review: public/data/nrhp-enrich/manual-review/06000252-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/06000252-render1.png
-          - public/data/nrhp-enrich/manual-review/06000252-render2.png
-          - public/data/nrhp-enrich/manual-review/06000252-render2-east.png
-          - public/data/nrhp-enrich/manual-review/06000252-photo-vs-render.png
           footprintMismatch: null
           materials:
             nrhpRef: '06000252'
@@ -2690,16 +2398,9 @@ models:
             overtureRelease: 2026-11-18.0
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/06000252.py
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/06000252-render1.png
-            - public/data/nrhp-enrich/manual-review/06000252-render2.png
-            - public/data/nrhp-enrich/manual-review/06000252-render2-east.png
-            - public/data/nrhp-enrich/manual-review/06000252-photo-vs-render.png
-            reviewPath: public/data/nrhp-enrich/manual-review/06000252-REVIEW.md
             noPhotoTextures: true
             noGenericGenerator: true
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       state: montana
       synthesis:
         name: Babb--Piegan, Montana, Inspection Station
@@ -2719,7 +2420,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/06000252.py
-        review: public/data/nrhp-enrich/manual-review/06000252-REVIEW.md
       conflicts: []
       photoSynthesis:
         name: Babb--Piegan, Montana, Inspection Station
@@ -2728,17 +2428,16 @@ models:
           bays: null
           porch: no porch visible
           tower: null
-          roof: 'intersecting gables: main 2-story-plus-attic gable block behind, lower front gabled wing,
-            low shed/gable side wing at right; large stone chimney at main ridge'
-          additions: projecting 1-story front gabled wing (paired window, small attic vent/window above);
-            low 1-story side wing at right partly obscured by pine, possibly the attached garage but no
-            garage doors visible
-          disagree: text calls it symmetrical two-story with garage; from this angle massing reads asymmetrical
-            (projecting front wing, side wing) and garage function/doors cannot be confirmed
+          roof: 'intersecting gables: main 2-story-plus-attic gable block behind, lower front gabled wing, low shed/gable
+            side wing at right; large stone chimney at main ridge'
+          additions: projecting 1-story front gabled wing (paired window, small attic vent/window above); low 1-story side
+            wing at right partly obscured by pine, possibly the attached garage but no garage doors visible
+          disagree: text calls it symmetrical two-story with garage; from this angle massing reads asymmetrical (projecting
+            front wing, side wing) and garage function/doors cannot be confirmed
           usable: true
-          notes: Front oblique view of horizontal-log building with light chinking; main block left shows
-            paired upper window, triple lower window and small attic window; bays not counted as front
-            wing obscures main facade; pine tree obscures right wing; paved drive foreground
+          notes: Front oblique view of horizontal-log building with light chinking; main block left shows paired upper window,
+            triple lower window and small attic window; bays not counted as front wing obscures main facade; pine tree obscures
+            right wing; paved drive foreground
       bestModel:
         kind: manual
         path: model.gltf
@@ -2746,12 +2445,10 @@ models:
         triangles: 1468
         iterations: 2
         gaps:
-        - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by photo
-          proportion
-        - Rear shed-projection additions simplified (south full-length addition + north wood-room projection
-          as shed blocks, board siding not distinguished)
-        - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door
-          detail simplified
+        - No Overture height; main eave 6.3/ridge 9.1, garage eave 3.3/ridge 5.4, chimneys 10.43 by photo proportion
+        - Rear shed-projection additions simplified (south full-length addition + north wood-room projection as shed blocks,
+          board siding not distinguished)
+        - Saddle-notched log corners and rafter tails only suggested (east eave tails modeled); batten-door detail simplified
         - Footprint uv fits 144ft length and set-back garage wings; rear projection extents from polygon
         footprintMismatch: null
         materials:
@@ -2778,8 +2475,8 @@ models:
           - 5
           - 7
           - 9
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/06000252.py
     anchor:
       lon: -113.38075866666667
@@ -2839,8 +2536,8 @@ models:
       - No Overture height; eave/ridge photo proportion
       - 'Front compass: text says south, footprint edge faces SW - building rotated, flagged'
       - Log truss simplified to posts+beam+king post; saddle-notch log ends not modelled
-      footprintMismatch: Rotated-square Overture footprint followed; 74m2 is large for camptender cabin
-        but consistent with square plan in text.
+      footprintMismatch: Rotated-square Overture footprint followed; 74m2 is large for camptender cabin but consistent with
+        square plan in text.
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001580.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001580.pdf
@@ -2877,22 +2574,22 @@ models:
         method: manual-bespoke-sculpted from nomination text+photos viewed
         script: pipeline/manual/95001580.py
         iterations: 4
-        independentReview: 'render3 (independent): front reduced to text door+1 window, four log columns,
-          chinking thinned, ridge steepened, stove pipe thinned; openings quad fix via shared builder'
+        independentReview: 'render3 (independent): front reduced to text door+1 window, four log columns, chinking thinned,
+          ridge steepened, stove pipe thinned; openings quad fix via shared builder'
         gaps:
         - No Overture height; eave/ridge photo proportion
         - 'Front compass: text says south, footprint edge faces SW - building rotated, flagged'
         - Log truss simplified to posts+beam+king post; saddle-notch log ends not modelled
-        footprintMismatch: Rotated-square Overture footprint followed; 74m2 is large for camptender cabin
-          but consistent with square plan in text.
+        footprintMismatch: Rotated-square Overture footprint followed; 74m2 is large for camptender cabin but consistent with
+          square plan in text.
       materials:
         textUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001580.pdf
         photosUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001580.pdf
         assetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/95001580
         evidenceQuotes:
         - single-story log dwelling with a square footprint
-        - front gable extends approximately two feet beyond the side walls to protect the entry. Log columns
-          and an exposed log-truss system support this extension
+        - front gable extends approximately two feet beyond the side walls to protect the entry. Log columns and an exposed
+          log-truss system support this extension
         - building is painted brown
       heights:
         eaveM: 2.9
@@ -2956,17 +2653,17 @@ models:
       manual: true
       iterations: 2
       gaps:
-      - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys''
-        dormitories, bakery, barns, outbuildings and cemetery are not modeled -- coordinator should not
-        present this as the whole Holy Family Mission complex.'
-      - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP
-        point 289 m away) is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church
-        is inferred from plan/height consistency with the 1-story 6-bay church vs 2.5-story dormitories,
-        not confirmed. Model rotated 12 degrees to footprint long axis.'
-      - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6
-        m inferred from footprint + photo proportions.
-      - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled; blonde
-        brick color from text (B/W photos).
+      - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys'' dormitories, bakery,
+        barns, outbuildings and cemetery are not modeled -- coordinator should not present this as the whole Holy Family Mission
+        complex.'
+      - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP point 289 m away) is
+        an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church is inferred from plan/height consistency
+        with the 1-story 6-bay church vs 2.5-story dormitories, not confirmed. Model rotated 12 degrees to footprint long
+        axis.'
+      - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6 m inferred from footprint
+        + photo proportions.
+      - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled; blonde brick color from
+        text (B/W photos).
       footprintMismatch: null
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003170.pdf
@@ -2974,18 +2671,16 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003170
         evidence:
         - Mission grounds cover an area of approximately 44 acres
-        - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals
-          and a cemetery
-        - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked for
-          chapel construction'
+        - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals and a cemetery
+        - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked for chapel construction'
         - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior butressing
         - Pyramidal roofed belfry above central entrance
         - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom for ventilation
         - Rossette window above alter
         - 'Girl''s Dormitory: Original section built in 1898, 2 1/2 stories, cut sandstone construction'
         - Measures 60 x 40' with small projection on south side
-        - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised sandstone
-          foundation. Wood shingled, mansard roof. Measures 46'' x 28'''
+        - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised sandstone foundation. Wood
+          shingled, mansard roof. Measures 46'' x 28'''
         photoPages:
         - 1
         - 2
@@ -3015,9 +2710,8 @@ models:
         - 26
         - 27
         - 28
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'':
-        ''pitched'', ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: acf5f14f-9a5f-4acc-a681-1e28b963874b
       nrhp:
@@ -3059,9 +2753,8 @@ models:
         buildingId: acf5f14f-9a5f-4acc-a681-1e28b963874b
         eaveHeightM: 4.17
         totalHeightM: 12.35
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'',
-          ''roofForm'': ''pitched'', ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture; unseen
-          elevations inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''brick'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''photoBays'': 6}. Footprint/height Overture; unseen elevations inferred.'
         city: Browning
         county: Glacier
         address: E of Browning
@@ -3077,13 +2770,12 @@ models:
           evidence: Photos PDF p.1
           name: Holy Family Mission
           photo:
-            additions: stone dormitory building partially visible in background left, not the foreground
-              subject
+            additions: stone dormitory building partially visible in background left, not the foreground subject
             bays: 6
-            disagree: Synthesis covers church plus two stone dormitories; photo foreground shows only
-              the brick church, dormitories barely visible at left rear
-            notes: Oblique front/side view in snow; 6 arched side windows with buttress-like piers; arched
-              entry in tower base
+            disagree: Synthesis covers church plus two stone dormitories; photo foreground shows only the brick church, dormitories
+              barely visible at left rear
+            notes: Oblique front/side view in snow; 6 arched side windows with buttress-like piers; arched entry in tower
+              base
             porch: null
             roof: steep gable roof over nave, snow-patched shingles
             tower: square front bell tower with pyramidal roof and paired arched belfry openings
@@ -3092,15 +2784,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/82003170.py
-          review: public/data/nrhp-enrich/manual-review/82003170-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: acf5f14f-9a5f-4acc-a681-1e28b963874b
           nrhpRef: '82003170'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003170
           materials:
             ref: '82003170'
@@ -3113,29 +2804,27 @@ models:
             triangles: 1112
             eaveHeightM: 4.6
             totalHeightM: 12.35
-            heightNote: Manual model of Mission Church only from nomination Section 7 + photos; complex
-              has 8 contributing buildings, dormitories/barns not modeled; provisional ML footprint 18.2x10.7m/187m2
-              rotated 12deg is consistent with 1-story church (ML height 4.17m), eave 4.6m/ridge 7.9m/belfry
-              11.6m inferred, footprint identity provisional.
+            heightNote: Manual model of Mission Church only from nomination Section 7 + photos; complex has 8 contributing
+              buildings, dormitories/barns not modeled; provisional ML footprint 18.2x10.7m/187m2 rotated 12deg is consistent
+              with 1-story church (ML height 4.17m), eave 4.6m/ridge 7.9m/belfry 11.6m inferred, footprint identity provisional.
             iterations: 2
             gaps:
-            - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys''
-              dormitories, bakery, barns, outbuildings and cemetery are not modeled -- coordinator should
-              not present this as the whole Holy Family Mission complex.'
-            - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up,
-              NRHP point 289 m away) is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as
-              the church is inferred from plan/height consistency with the 1-story 6-bay church vs 2.5-story
-              dormitories, not confirmed. Model rotated 12 degrees to footprint long axis.'
-            - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry
-              11.6 m inferred from footprint + photo proportions.
-            - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled;
-              blonde brick color from text (B/W photos).
+            - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys'' dormitories, bakery,
+              barns, outbuildings and cemetery are not modeled -- coordinator should not present this as the whole Holy Family
+              Mission complex.'
+            - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP point 289 m away)
+              is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church is inferred from plan/height consistency
+              with the 1-story 6-bay church vs 2.5-story dormitories, not confirmed. Model rotated 12 degrees to footprint
+              long axis.'
+            - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6 m inferred from
+              footprint + photo proportions.
+            - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled; blonde brick color
+              from text (B/W photos).
             materials:
               nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003170
               textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003170.pdf
               photosPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003170.pdf
-              textCache: .cache-nrhp-text/82003170.txt (Section 7 read; cache-first, no NPS fetch this
-                session)
+              textCache: .cache-nrhp-text/82003170.txt (Section 7 read; cache-first, no NPS fetch this session)
               photosCache: .cache-nrhp-photos/82003170.pdf
               photoPagesViewed:
               - 1
@@ -3173,40 +2862,30 @@ models:
               - 13
               evidenceQuotes:
               - Mission grounds cover an area of approximately 44 acres
-              - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals
-                and a cemetery
-              - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked
-                for chapel construction'
-              - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior
-                butressing
+              - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals and a cemetery
+              - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked for chapel construction'
+              - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior butressing
               - Pyramidal roofed belfry above central entrance
-              - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom
-                for ventilation
+              - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom for ventilation
               - Rossette window above alter
               - 'Girl''s Dormitory: Original section built in 1898, 2 1/2 stories, cut sandstone construction'
               - Measures 60 x 40' with small projection on south side
-              - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised
-                sandstone foundation. Wood shingled, mansard roof. Measures 46'' x 28'''
+              - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised sandstone foundation.
+                Wood shingled, mansard roof. Measures 46'' x 28'''
               overtureRelease: 2026-11-18.0
               gersId: acf5f14f-9a5f-4acc-a681-1e28b963874b
               footprintMismatch: provisional-complex-single-building
-              review: public/data/nrhp-enrich/manual-review/82003170-REVIEW.md
-              reviewRenders:
-              - public/data/nrhp-enrich/manual-review/82003170-render1.png
-              - public/data/nrhp-enrich/manual-review/82003170-render2.png
-              - public/data/nrhp-enrich/manual-review/82003170-render2-west.png
               script: pipeline/manual/82003170.py
-            provenanceNote: Manual bespoke model (Mission Church only) from NRHP nomination Section 7
-              + Photos PDF viewed, render-vs-photo review loop; provisional footprint flagged. No generic
-              generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text
-              only, no images.
+            provenanceNote: Manual bespoke model (Mission Church only) from NRHP nomination Section 7 + Photos PDF viewed,
+              render-vs-photo review loop; provisional footprint flagged. No generic generator, no photo textures. Coordinator
+              merges manifest/by-GERS; GitHub later model+metadata/text only, no images.
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: acf5f14f-9a5f-4acc-a681-1e28b963874b
         nrhpRef: '82003170'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003170
         materials:
           ref: '82003170'
@@ -3219,23 +2898,22 @@ models:
           triangles: 1112
           eaveHeightM: 4.6
           totalHeightM: 12.35
-          heightNote: Manual model of Mission Church only from nomination Section 7 + photos; complex
-            has 8 contributing buildings, dormitories/barns not modeled; provisional ML footprint 18.2x10.7m/187m2
-            rotated 12deg is consistent with 1-story church (ML height 4.17m), eave 4.6m/ridge 7.9m/belfry
-            11.6m inferred, footprint identity provisional.
+          heightNote: Manual model of Mission Church only from nomination Section 7 + photos; complex has 8 contributing buildings,
+            dormitories/barns not modeled; provisional ML footprint 18.2x10.7m/187m2 rotated 12deg is consistent with 1-story
+            church (ML height 4.17m), eave 4.6m/ridge 7.9m/belfry 11.6m inferred, footprint identity provisional.
           iterations: 2
           gaps:
-          - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys''
-            dormitories, bakery, barns, outbuildings and cemetery are not modeled -- coordinator should
-            not present this as the whole Holy Family Mission complex.'
-          - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP
-            point 289 m away) is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church
-            is inferred from plan/height consistency with the 1-story 6-bay church vs 2.5-story dormitories,
-            not confirmed. Model rotated 12 degrees to footprint long axis.'
-          - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6
-            m inferred from footprint + photo proportions.
-          - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled;
-            blonde brick color from text (B/W photos).
+          - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys'' dormitories, bakery,
+            barns, outbuildings and cemetery are not modeled -- coordinator should not present this as the whole Holy Family
+            Mission complex.'
+          - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP point 289 m away)
+            is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church is inferred from plan/height consistency
+            with the 1-story 6-bay church vs 2.5-story dormitories, not confirmed. Model rotated 12 degrees to footprint long
+            axis.'
+          - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6 m inferred from
+            footprint + photo proportions.
+          - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled; blonde brick color
+            from text (B/W photos).
           materials:
             nrhpAssetUrl: https://npgallery.nps.gov/AssetDetail/NRIS/82003170
             textPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003170.pdf
@@ -3278,33 +2956,23 @@ models:
             - 13
             evidenceQuotes:
             - Mission grounds cover an area of approximately 44 acres
-            - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals
-              and a cemetery
-            - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked
-              for chapel construction'
-            - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior
-              butressing
+            - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals and a cemetery
+            - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked for chapel construction'
+            - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior butressing
             - Pyramidal roofed belfry above central entrance
-            - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom for
-              ventilation
+            - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom for ventilation
             - Rossette window above alter
             - 'Girl''s Dormitory: Original section built in 1898, 2 1/2 stories, cut sandstone construction'
             - Measures 60 x 40' with small projection on south side
-            - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised
-              sandstone foundation. Wood shingled, mansard roof. Measures 46'' x 28'''
+            - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised sandstone foundation.
+              Wood shingled, mansard roof. Measures 46'' x 28'''
             overtureRelease: 2026-11-18.0
             gersId: acf5f14f-9a5f-4acc-a681-1e28b963874b
             footprintMismatch: provisional-complex-single-building
-            review: public/data/nrhp-enrich/manual-review/82003170-REVIEW.md
-            reviewRenders:
-            - public/data/nrhp-enrich/manual-review/82003170-render1.png
-            - public/data/nrhp-enrich/manual-review/82003170-render2.png
-            - public/data/nrhp-enrich/manual-review/82003170-render2-west.png
             script: pipeline/manual/82003170.py
-          provenanceNote: Manual bespoke model (Mission Church only) from NRHP nomination Section 7 +
-            Photos PDF viewed, render-vs-photo review loop; provisional footprint flagged. No generic
-            generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text
-            only, no images.
+          provenanceNote: Manual bespoke model (Mission Church only) from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo
+            review loop; provisional footprint flagged. No generic generator, no photo textures. Coordinator merges manifest/by-GERS;
+            GitHub later model+metadata/text only, no images.
       state: montana
       synthesis:
         name: Holy Family Mission
@@ -3334,19 +3002,16 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/82003170.py
-        review: public/data/nrhp-enrich/manual-review/82003170-REVIEW.md
       conflicts: []
       photoSynthesis:
         evidence: Photos PDF p.1
         name: Holy Family Mission
         photo:
-          additions: stone dormitory building partially visible in background left, not the foreground
-            subject
+          additions: stone dormitory building partially visible in background left, not the foreground subject
           bays: 6
-          disagree: Synthesis covers church plus two stone dormitories; photo foreground shows only the
-            brick church, dormitories barely visible at left rear
-          notes: Oblique front/side view in snow; 6 arched side windows with buttress-like piers; arched
-            entry in tower base
+          disagree: Synthesis covers church plus two stone dormitories; photo foreground shows only the brick church, dormitories
+            barely visible at left rear
+          notes: Oblique front/side view in snow; 6 arched side windows with buttress-like piers; arched entry in tower base
           porch: null
           roof: steep gable roof over nave, snow-patched shingles
           tower: square front bell tower with pyramidal roof and paired arched belfry openings
@@ -3358,17 +3023,17 @@ models:
         triangles: 1112
         iterations: 2
         gaps:
-        - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys''
-          dormitories, bakery, barns, outbuildings and cemetery are not modeled -- coordinator should
-          not present this as the whole Holy Family Mission complex.'
-        - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP
-          point 289 m away) is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church
-          is inferred from plan/height consistency with the 1-story 6-bay church vs 2.5-story dormitories,
-          not confirmed. Model rotated 12 degrees to footprint long axis.'
-        - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6
-          m inferred from footprint + photo proportions.
-        - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled; blonde
-          brick color from text (B/W photos).
+        - 'COMPLEX: 8 contributing buildings; this glTF is the 1937 Mission Church only. Girls''/boys'' dormitories, bakery,
+          barns, outbuildings and cemetery are not modeled -- coordinator should not present this as the whole Holy Family
+          Mission complex.'
+        - 'FOOTPRINT PROVISIONAL: matched Microsoft ML footprint (low confidence, close runner-up, NRHP point 289 m away)
+          is an 18.2x10.7 m rotated outline, ML height 4.17 m; identity as the church is inferred from plan/height consistency
+          with the 1-story 6-bay church vs 2.5-story dormitories, not confirmed. Model rotated 12 degrees to footprint long
+          axis.'
+        - No church dimensions in text; nave 15.6x9.2 m + tower, eave 4.6 m / ridge 7.9 m / belfry 11.6 m inferred from footprint
+          + photo proportions.
+        - Textured glass flat accent; wooden window pull-outs, bell, and interior altar not modeled; blonde brick color from
+          text (B/W photos).
         footprintMismatch: null
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003170.pdf
@@ -3376,20 +3041,16 @@ models:
           asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003170
           evidence:
           - Mission grounds cover an area of approximately 44 acres
-          - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals
-            and a cemetery
-          - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked
-            for chapel construction'
-          - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior
-            butressing
+          - On the grounds are two stone dormitories, one brick church, several outbuildings and corrals and a cemetery
+          - 'Mission Church: Built in 1937 with funds from the Marquette League specifically earmarked for chapel construction'
+          - One story, blonde brick building on concrete foundation with wood-shingled roof. Exterior butressing
           - Pyramidal roofed belfry above central entrance
-          - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom for
-            ventilation
+          - Arched windows with fixed, single pane, textured glass and wooden pull-outs at bottom for ventilation
           - Rossette window above alter
           - 'Girl''s Dormitory: Original section built in 1898, 2 1/2 stories, cut sandstone construction'
           - Measures 60 x 40' with small projection on south side
-          - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised sandstone
-            foundation. Wood shingled, mansard roof. Measures 46'' x 28'''
+          - 'Boys'' Dormitory: Constructed in 1895 of native cut sandstone. 2 1/2 stories on raised sandstone foundation.
+            Wood shingled, mansard roof. Measures 46'' x 28'''
           photoPages:
           - 1
           - 2
@@ -3419,8 +3080,8 @@ models:
           - 26
           - 27
           - 28
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/82003170.py
     anchor:
       lon: -112.74441911428572
@@ -3480,11 +3141,9 @@ models:
       gaps:
       - Photos PDF returns a 90px placeholder PNG, not a PDF; photos viewed embedded in Text PDF pp.30-36,41-47.
       - Log courses suggested by clapboard texture + corner log-end blocks, not individual round logs.
-      - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture total
-        6.23m.'
-      footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is shorter
-        and wider (porch/eaves merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint; length
-        shortfall vs text flagged.'
+      - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture total 6.23m.'
+      footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is shorter and wider (porch/eaves
+        merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint; length shortfall vs text flagged.'
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004092.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004092.pdf
@@ -3495,8 +3154,7 @@ models:
         - full-width hipped-roof open porch supported by four evenly-spaced peeled log posts
         - Wood shingles fill the gable end
         - south elevation features four evenly-spaced window openings
-        - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung
-          windows
+        - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung windows
         - Plywood now covers the two southernmost windows
         photoPages:
         - 30
@@ -3513,9 +3171,8 @@ models:
         - 45
         - 46
         - 47
-      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'':
-        ''pitched'', ''stories'': 1.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
-        inferred.'
+      heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+        ''stories'': 1.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
     metadata:
       gersId: b16b2007-dfed-4d4e-ab55-78a826ac5690
       nrhp:
@@ -3543,9 +3200,8 @@ models:
         buildingId: b16b2007-dfed-4d4e-ab55-78a826ac5690
         eaveHeightM: 3.52
         totalHeightM: 6.4
-        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'':
-          ''pitched'', ''stories'': 1.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations
-          inferred.'
+        heightNote: 'Height source: overture-height. NRHP synthesis applied: {''material'': ''log'', ''roofForm'': ''pitched'',
+          ''stories'': 1.0, ''feature:porch'': True}. Footprint/height Overture; unseen elevations inferred.'
         city: East Glacier Park
         county: Glacier
         address: SE Corner of US Highway 2 and Glacier Ave.
@@ -3562,15 +3218,14 @@ models:
           manual: true
           method: manual-bespoke-sculpted
           script: pipeline/manual/100004092.py
-          review: public/data/nrhp-enrich/manual-review/100004092-REVIEW.md
         conflicts: []
         provenance:
           overtureRelease: 2026-11-18.0
           gersId: b16b2007-dfed-4d4e-ab55-78a826ac5690
           nrhpRef: '100004092'
           heightSource: overture-height
-          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-            procedural glTF, no photo textures; feature placement inferred.
+          method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+            no photo textures; feature placement inferred.
           nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100004092
           materials:
             ref: '100004092'
@@ -3585,23 +3240,11 @@ models:
             totalHeightM: 6.4
             iterations: 3
             gaps:
-            - Photos PDF returns a 90px placeholder PNG, not a PDF; photos viewed embedded in Text PDF
-              pp.30-36,41-47.
-            - Log courses suggested by clapboard texture + corner log-end blocks, not individual round
-              logs.
-            - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture
-              total 6.23m.'
-            review: public/data/nrhp-enrich/manual-review/100004092-REVIEW.md
-            renders:
-            - public/data/nrhp-enrich/manual-review/100004092-render1-sw.png
-            - public/data/nrhp-enrich/manual-review/100004092-render1.png
-            - public/data/nrhp-enrich/manual-review/100004092-render2-ne.png
-            - public/data/nrhp-enrich/manual-review/100004092-render2-sw.png
-            - public/data/nrhp-enrich/manual-review/100004092-render2.png
-            - public/data/nrhp-enrich/manual-review/100004092-photo-vs-render.png
-            footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon
-              is shorter and wider (porch/eaves merged). Model is 20.8m long x 9.8m wide rooted inside
-              ML footprint; length shortfall vs text flagged.'
+            - Photos PDF returns a 90px placeholder PNG, not a PDF; photos viewed embedded in Text PDF pp.30-36,41-47.
+            - Log courses suggested by clapboard texture + corner log-end blocks, not individual round logs.
+            - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture total 6.23m.'
+            footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is shorter and wider
+              (porch/eaves merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint; length shortfall vs text flagged.'
             materials:
               nrhpRef: '100004092'
               npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004092.pdf
@@ -3630,34 +3273,24 @@ models:
               - full-width hipped-roof open porch supported by four evenly-spaced peeled log posts
               - Wood shingles fill the gable end
               - south elevation features four evenly-spaced window openings
-              - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung
-                windows
+              - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung windows
               - Plywood now covers the two southernmost windows
               gersId: b16b2007-dfed-4d4e-ab55-78a826ac5690
               overtureRelease: 2026-11-18.0
               footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
               scriptPath: pipeline/manual/100004092.py
-              reviewPath: public/data/nrhp-enrich/manual-review/100004092-REVIEW.md
-              reviewRenderPaths:
-              - public/data/nrhp-enrich/manual-review/100004092-render1-sw.png
-              - public/data/nrhp-enrich/manual-review/100004092-render1.png
-              - public/data/nrhp-enrich/manual-review/100004092-render2-ne.png
-              - public/data/nrhp-enrich/manual-review/100004092-render2-sw.png
-              - public/data/nrhp-enrich/manual-review/100004092-render2.png
-              - public/data/nrhp-enrich/manual-review/100004092-photo-vs-render.png
               noPhotoTextures: true
               noGenericGenerator: true
-              photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder
-                PNG); nomination photos viewed embedded in Text PDF at photoPagesViewed.
-              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-                stay local).'
+              photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder PNG); nomination photos
+                viewed embedded in Text PDF at photoPagesViewed.
+              publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       provenance:
         overtureRelease: 2026-11-18.0
         gersId: b16b2007-dfed-4d4e-ab55-78a826ac5690
         nrhpRef: '100004092'
         heightSource: overture-height
-        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS;
-          procedural glTF, no photo textures; feature placement inferred.
+        method: NRHP canonical (nomination-text synthesis with evidence) + Overture footprint/height/GERS; procedural glTF,
+          no photo textures; feature placement inferred.
         nrhpUrl: https://npgallery.nps.gov/AssetDetail/NRIS/100004092
         materials:
           ref: '100004092'
@@ -3674,19 +3307,9 @@ models:
           gaps:
           - Photos PDF returns a 90px placeholder PNG, not a PDF; photos viewed embedded in Text PDF pp.30-36,41-47.
           - Log courses suggested by clapboard texture + corner log-end blocks, not individual round logs.
-          - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture
-            total 6.23m.'
-          review: public/data/nrhp-enrich/manual-review/100004092-REVIEW.md
-          renders:
-          - public/data/nrhp-enrich/manual-review/100004092-render1-sw.png
-          - public/data/nrhp-enrich/manual-review/100004092-render1.png
-          - public/data/nrhp-enrich/manual-review/100004092-render2-ne.png
-          - public/data/nrhp-enrich/manual-review/100004092-render2-sw.png
-          - public/data/nrhp-enrich/manual-review/100004092-render2.png
-          - public/data/nrhp-enrich/manual-review/100004092-photo-vs-render.png
-          footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is
-            shorter and wider (porch/eaves merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint;
-            length shortfall vs text flagged.'
+          - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture total 6.23m.'
+          footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is shorter and wider (porch/eaves
+            merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint; length shortfall vs text flagged.'
           materials:
             nrhpRef: '100004092'
             npsTextPdfUrl: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004092.pdf
@@ -3715,27 +3338,17 @@ models:
             - full-width hipped-roof open porch supported by four evenly-spaced peeled log posts
             - Wood shingles fill the gable end
             - south elevation features four evenly-spaced window openings
-            - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung
-              windows
+            - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung windows
             - Plywood now covers the two southernmost windows
             gersId: b16b2007-dfed-4d4e-ab55-78a826ac5690
             overtureRelease: 2026-11-18.0
             footprintSource: public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json
             scriptPath: pipeline/manual/100004092.py
-            reviewPath: public/data/nrhp-enrich/manual-review/100004092-REVIEW.md
-            reviewRenderPaths:
-            - public/data/nrhp-enrich/manual-review/100004092-render1-sw.png
-            - public/data/nrhp-enrich/manual-review/100004092-render1.png
-            - public/data/nrhp-enrich/manual-review/100004092-render2-ne.png
-            - public/data/nrhp-enrich/manual-review/100004092-render2-sw.png
-            - public/data/nrhp-enrich/manual-review/100004092-render2.png
-            - public/data/nrhp-enrich/manual-review/100004092-photo-vs-render.png
             noPhotoTextures: true
             noGenericGenerator: true
-            photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder
-              PNG); nomination photos viewed embedded in Text PDF at photoPagesViewed.
-            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides
-              stay local).'
+            photosPdfNote: Photos PDF is NPS not-digitized placeholder (100004092 returns placeholder PNG); nomination photos
+              viewed embedded in Text PDF at photoPagesViewed.
+            publishingNote: 'GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local).'
       state: montana
       synthesis:
         name: Glacier Park Women's Club
@@ -3765,7 +3378,6 @@ models:
         manual: true
         method: manual-bespoke-sculpted
         script: pipeline/manual/100004092.py
-        review: public/data/nrhp-enrich/manual-review/100004092-REVIEW.md
       conflicts: []
       photoSynthesis: null
       bestModel:
@@ -3777,11 +3389,9 @@ models:
         gaps:
         - Photos PDF returns a 90px placeholder PNG, not a PDF; photos viewed embedded in Text PDF pp.30-36,41-47.
         - Log courses suggested by clapboard texture + corner log-end blocks, not individual round logs.
-        - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture total
-          6.23m.'
-        footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is shorter
-          and wider (porch/eaves merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint;
-          length shortfall vs text flagged.'
+        - 'Heights: eave kept at Overture 3.52m (modeled 3.5), peak 6.4m by photo pitch vs Overture total 6.23m.'
+        footprintMismatch: 'ML footprint 21.3x11.8m vs nomination 32x80ft (9.8x24.4m): ML polygon is shorter and wider (porch/eaves
+          merged). Model is 20.8m long x 9.8m wide rooted inside ML footprint; length shortfall vs text flagged.'
         materials:
           text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004092.pdf
           photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004092.pdf
@@ -3792,8 +3402,7 @@ models:
           - full-width hipped-roof open porch supported by four evenly-spaced peeled log posts
           - Wood shingles fill the gable end
           - south elevation features four evenly-spaced window openings
-          - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung
-            windows
+          - easternmost opening features a ribbon of three original wood-frame, one-over-one, double-hung windows
           - Plywood now covers the two southernmost windows
           photoPages:
           - 30
@@ -3810,8 +3419,8 @@ models:
           - 45
           - 46
           - 47
-        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen;
-          render-vs-photo review loop; no generic generator.
+        method: Manually sculpted bespoke script from NRHP nomination text+photos actually read/seen; render-vs-photo review
+          loop; no generic generator.
         script: pipeline/manual/100004092.py
     anchor:
       lon: -113.21784840000001
@@ -3866,8 +3475,7 @@ models:
       path: models/montana/glacier/models-by-gers/41d8eed1-ec29-4a03-bdb2-2312329001cd.gltf
       iterations: 3
       gaps: &id001
-      - Bunkhouse contributing building not modeled (defe2b84 vs 3cae4f45 ambiguity, concession bunkhouse
-        excluded per text)
+      - Bunkhouse contributing building not modeled (defe2b84 vs 3cae4f45 ambiguity, concession bunkhouse excluded per text)
       - Catslide/shed roof junctions simplified to main gable + lean-tos
       - Colours from B/W photos + text
       materials:
@@ -3900,14 +3508,13 @@ models:
         areaM2: 156.2
         assumptive: true
         evidence:
-        - 'Nearest 41d8eed1 (49.5m, 156.2m2, irregular 13x15m) accepted: Overture name ''Barn'', contains
-          35 Many Glacier Concession Barn Road; irregular plan matches text irregular barn+catslide+shed'
-        - '3cae4f45 Residence (98.8m, contains place Many Glacier Bunkhouse + 27 Barn Rd) and defe2b84
-          Bunkhouse (102m, 29 Barn Rd) rejected for barn entry: bunkhouse/concession buildings NW; text
-          excludes adjacent concession bunkhouse and bunkhouse identity between the two is ambiguous,
-          so bunkhouse not modeled rather than forced'
-        - 'eb9123bb Barn (106m, 192m2, 33 Barn Rd) rejected: second barn NE, farther, not the HS-486 barn
-          south of road at NRHP point'
+        - 'Nearest 41d8eed1 (49.5m, 156.2m2, irregular 13x15m) accepted: Overture name ''Barn'', contains 35 Many Glacier
+          Concession Barn Road; irregular plan matches text irregular barn+catslide+shed'
+        - '3cae4f45 Residence (98.8m, contains place Many Glacier Bunkhouse + 27 Barn Rd) and defe2b84 Bunkhouse (102m, 29
+          Barn Rd) rejected for barn entry: bunkhouse/concession buildings NW; text excludes adjacent concession bunkhouse
+          and bunkhouse identity between the two is ambiguous, so bunkhouse not modeled rather than forced'
+        - 'eb9123bb Barn (106m, 192m2, 33 Barn Rd) rejected: second barn NE, farther, not the HS-486 barn south of road at
+          NRHP point'
         candidates:
         - gers: 41d8eed1-ec29-4a03-bdb2-2312329001cd
           distanceM: 49.47
@@ -4163,8 +3770,8 @@ models:
         materials: wood frame, lower board-and-batten, upper wide lapped boards, concrete foundation
         roof: gable+catslide NE+shed extension, wood shingles, wide eaves exposed rafter/purlin
         style: NPS Rustic 1938
-        features: 'Z-brace plank doors ground+hayloft front/rear, 6-light casements, shed overhang S gable,
-          feeder lean-to; bunkhouse contributing #2 not modeled'
+        features: 'Z-brace plank doors ground+hayloft front/rear, 6-light casements, shed overhang S gable, feeder lean-to;
+          bunkhouse contributing #2 not modeled'
         quotes:
         - barn is a combination one-story/one-and-one-half story, irregularly shaped wood-frame building
         - lower walls are board and batten, while the upper walls are covered with wide lapped boards
@@ -4186,9 +3793,8 @@ models:
         eaveHeightM: 3.85
         totalHeightM: 6.35
         script: pipeline/manual/95001570.py
-        review: pipeline/manual-review/95001570-REVIEW.md
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
-          NOT independent review)
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
         scores:
           massingRoof: 3.5
           openingsBays: 3
@@ -4197,16 +3803,11 @@ models:
           footprintFit: 4
         gaps: *id001
       provenance:
-        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via
-          STAC range-read (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke
-          from nomination text read + photos viewed, rooted in latest Overture footprint, render-vs-photo
-          iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
         phase1: conflation/montana-tierc-batchc/phase1.json
         overtureRelease: 2026-12-16.0
-        renders:
-        - pipeline/manual-review/95001570-render1.png
-        - pipeline/manual-review/95001570-render2.png
-        - pipeline/manual-review/95001570-render3.png
     anchor:
       lon: -113.64367622500001
       lat: 48.8016239375
@@ -4292,9 +3893,8 @@ models:
         areaM2: 44.4
         assumptive: true
         evidence:
-        - 'Only building in 1km envelope: 1a09afe4 (56.1m, 44.4m2) Overture name ''Patrol Cabin'' = Lee
-          Creek Patrol Cabin alias in nomination; place ''Lee Creek Snowshoe Cabin'' 80m E; NRHP point
-          is locator offset SE, no competing candidate'
+        - 'Only building in 1km envelope: 1a09afe4 (56.1m, 44.4m2) Overture name ''Patrol Cabin'' = Lee Creek Patrol Cabin
+          alias in nomination; place ''Lee Creek Snowshoe Cabin'' 80m E; NRHP point is locator offset SE, no competing candidate'
         candidates:
         - gers: 1a09afe4-9f8b-4eb2-b8b5-eca51a30a29d
           distanceM: 56.08
@@ -4340,8 +3940,7 @@ models:
         materials: log reverse saddle notch, wood-strip chinking, stone piers
         roof: log-framed gable, corrugated metal, extends to full-width front porch
         style: NPS Rustic snowshoe cabin
-        features: 2 shuttered windows, vertical plank door, stoop on log base, woodstove metal flue, brown
-          finish
+        features: 2 shuttered windows, vertical plank door, stoop on log base, woodstove metal flue, brown finish
         quotes:
         - single-level structure constructed of logs with a reverse saddle notching
         - roofline extends to create a large log-framed front porch running the width of the cabin
@@ -4363,9 +3962,8 @@ models:
         eaveHeightM: 2.55
         totalHeightM: 4.35
         script: pipeline/manual/01000203.py
-        review: pipeline/manual-review/01000203-REVIEW.md
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
-          NOT independent review)
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
         scores:
           massingRoof: 4
           openingsBays: 3.5
@@ -4374,16 +3972,11 @@ models:
           footprintFit: 4
         gaps: *id002
       provenance:
-        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via
-          STAC range-read (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke
-          from nomination text read + photos viewed, rooted in latest Overture footprint, render-vs-photo
-          iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
+        method: 'Tier C batch C 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC range-read (buildings/addresses/places),
+          candidate rejection/reassignment; MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture
+          footprint, render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo textures'
         phase1: conflation/montana-tierc-batchc/phase1.json
         overtureRelease: 2026-12-16.0
-        renders:
-        - pipeline/manual-review/01000203-render1.png
-        - pipeline/manual-review/01000203-render2.png
-        - pipeline/manual-review/01000203-render3.png
     anchor:
       lon: -113.62387948
       lat: 48.986374999999995
@@ -4470,8 +4063,8 @@ models:
         areaM2: 637.8
         assumptive: true
         evidence:
-        - 'd34187a3 (211.4m, 637.8m2) named Logan Pass Visitor Center, contains Logan Pass VC place, accepted:
-          footprint = upper+canopy+lower complex, NRHP point at pass/parking'
+        - 'd34187a3 (211.4m, 637.8m2) named Logan Pass Visitor Center, contains Logan Pass VC place, accepted: footprint =
+          upper+canopy+lower complex, NRHP point at pass/parking'
         - '442f0a86 (252m, 75.6m2 unnamed) rejected: outbuilding scale'
         candidates:
         - gers: d34187a3-eec7-4654-9f1d-9404fdb90495
@@ -4609,8 +4202,8 @@ models:
         materials: battered stone-embedded concrete, glass, concrete foundation
         roof: massive wood-shingle gable upper, parallel gable lower wing, canopy over entrance stair
         style: Mission 66 Park Service Modern 1963-66
-        features: upper square exhibit bldg, Mondrian mullion glazing, large battered chimney, lower restroom
-          wing + 1985 office addition
+        features: upper square exhibit bldg, Mondrian mullion glazing, large battered chimney, lower restroom wing + 1985
+          office addition
         quotes:
         - massive gabled roof over the main Exhibit Building upper structure
         - walls are limestone and argylite stone slabs embedded in concrete
@@ -4632,9 +4225,8 @@ models:
         eaveHeightM: 4.4
         totalHeightM: 10.6
         script: pipeline/manual/08000334.py
-        review: pipeline/manual-review/08000334-REVIEW.md
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
-          NOT independent review)
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
         scores:
           massingRoof: 3
           openingsBays: 3
@@ -4643,17 +4235,12 @@ models:
           footprintFit: 3.5
         gaps: *id003
       provenance:
-        method: 'Tier C tranche1 Flathead+Glacier 2026-12-28: per-target NRHP point +1km envelopes, latest
-          Overture via STAC range-read (buildings/addresses/places), candidate rejection/reassignment;
-          MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture footprint,
-          render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo
-          textures'
+        method: 'Tier C tranche1 Flathead+Glacier 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC
+          range-read (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read
+          + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge;
+          no generic generator, no photo textures'
         phase1: conflation/tierc-t1/phase1.json
         overtureRelease: 2026-12-16.0
-        renders:
-        - pipeline/manual-review/08000334-render1.png
-        - pipeline/manual-review/08000334-render2.png
-        - pipeline/manual-review/08000334-render3.png
     anchor:
       lon: -113.71782265
       lat: 48.69530386666666
@@ -4740,10 +4327,10 @@ models:
         areaM2: 1228.4
         assumptive: true
         evidence:
-        - 46612973 (191.8m, 1228.4m2) named Saint Mary Visitor Center, contains 48/50 Going To The Sun
-          Road + St Mary VC places, accepted
-        - '6cc8f7ae Entrance Station (254.6m) rejected for VC entry: separate contributing building, not
-          modeled; campground/maintenance candidates rejected by name/address'
+        - 46612973 (191.8m, 1228.4m2) named Saint Mary Visitor Center, contains 48/50 Going To The Sun Road + St Mary VC places,
+          accepted
+        - '6cc8f7ae Entrance Station (254.6m) rejected for VC entry: separate contributing building, not modeled; campground/maintenance
+          candidates rejected by name/address'
         candidates:
         - gers: 46612973-92c0-48e3-a488-66043caebac2
           distanceM: 191.76
@@ -5086,12 +4673,11 @@ models:
         materials: stone-embedded concrete, wood frame, concrete foundation
         roof: dramatic sweeping gabled wood shingle, deep soffits
         style: Mission 66 Park Service Modern 1964-68
-        features: irregular T-plan, glazing set back behind columns; Entrance Station + 2 Checking Stations
-          contributing separate
+        features: irregular T-plan, glazing set back behind columns; Entrance Station + 2 Checking Stations contributing separate
         quotes:
         - one-story, irregular T-shaped plan Saint Mary Visitor Center
-        - glazing is in the original position set back well behind columns supporting the dramatic sweep
-          of the gabled roof slopes
+        - glazing is in the original position set back well behind columns supporting the dramatic sweep of the gabled roof
+          slopes
         label: Photos PDF not digitized (22,151B placeholder); text Section 7 read, no photos viewed
         materialsLinks:
         - https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000335.pdf
@@ -5110,9 +4696,8 @@ models:
         eaveHeightM: 5.4
         totalHeightM: 8.8
         script: pipeline/manual/08000335.py
-        review: pipeline/manual-review/08000335-REVIEW.md
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
-          NOT independent review)
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
         scores:
           massingRoof: 3
           openingsBays: 3
@@ -5121,17 +4706,12 @@ models:
           footprintFit: 3.5
         gaps: *id004
       provenance:
-        method: 'Tier C tranche1 Flathead+Glacier 2026-12-28: per-target NRHP point +1km envelopes, latest
-          Overture via STAC range-read (buildings/addresses/places), candidate rejection/reassignment;
-          MANUAL bespoke from nomination text read + photos viewed, rooted in latest Overture footprint,
-          render-vs-photo iteration x3 incl same-agent critical judge; no generic generator, no photo
-          textures'
+        method: 'Tier C tranche1 Flathead+Glacier 2026-12-28: per-target NRHP point +1km envelopes, latest Overture via STAC
+          range-read (buildings/addresses/places), candidate rejection/reassignment; MANUAL bespoke from nomination text read
+          + photos viewed, rooted in latest Overture footprint, render-vs-photo iteration x3 incl same-agent critical judge;
+          no generic generator, no photo textures'
         phase1: conflation/tierc-t1/phase1.json
         overtureRelease: 2026-12-16.0
-        renders:
-        - pipeline/manual-review/08000335-render1.png
-        - pipeline/manual-review/08000335-render2.png
-        - pipeline/manual-review/08000335-render3.png
     anchor:
       lon: -113.43904374
       lat: 48.747273456
@@ -5158,8 +4738,7 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 0 buildings in 1km envelope in latest Overture 2026-12-16.0. Held unmatched census entry,
-      no model file.
+    heldReason: 0 buildings in 1km envelope in latest Overture 2026-12-16.0. Held unmatched census entry, no model file.
     heldRefs:
     - '99000776'
     staleHeldReason: null
@@ -5239,9 +4818,8 @@ models:
         eaveHeightM: null
         totalHeightM: null
         script: null
-        review: pipeline/manual-review/99000776-REVIEW.md
-        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer;
-          NOT independent review)
+        reviewer: same-agent critical judge second/third pass (depth 2/2, cannot spawn separate reviewer; NOT independent
+          review)
         scores:
           massingRoof: 0
           openingsBays: 0
@@ -5251,11 +4829,10 @@ models:
         gaps:
         - Held unmatched; cabin footprint missing in Overture/OSM
       provenance:
-        method: 'Tier C tranche1 Flathead+Glacier 2026-12-28: per-target +1km envelope, latest Overture
-          via STAC, candidate rejection; held unmatched, no sculpt (footprint not defensible)'
+        method: 'Tier C tranche1 Flathead+Glacier 2026-12-28: per-target +1km envelope, latest Overture via STAC, candidate
+          rejection; held unmatched, no sculpt (footprint not defensible)'
         phase1: conflation/tierc-t1/phase1.json
         overtureRelease: 2026-12-16.0
-        renders: []
 overtureLatest: 2026-12-16.0
 pipelineChurnTierCBatchC:
   date: '2026-12-28'
