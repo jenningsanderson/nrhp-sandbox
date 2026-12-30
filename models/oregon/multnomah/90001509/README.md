@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001509.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001509.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001509
-  review: pipeline/manual-review/90001509-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `1d6f2e3e-3b58-472e-8246-99d0998b226f`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001509 Cumberland Apartments — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos Jacobethan oriels Tudor entry stepped parapet.
+
+Iteration (render1 -> render2, vs photos/text): Render1 roof slab inset; enlarged. Render2 east/north vs photo.
+
+Gaps: Letter C omitted.
+
+Script: `pipeline/manual/90001509.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001185.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001185.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001185
-  review: pipeline/manual-review/85001185-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `8fd27f9e-1bb5-4ff3-a6d3-0eff29105187`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85001185 — Portland Police Block, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 5st Police Block 95x100ft steel/concrete brick+limestone, south monumental entry rusticated base, 3st shaft arched windows quoins cornice; historic+later photos
+Model: eave 21.0 m, total 22.6 m, floors 5, roof flat, front azimuth 180, GERS 8fd27f9e-1bb5-4ff3-a6d3-0eff29105187, footprint area 906 m2, queue height 29.2, queue floors 5, score 78.3. Bespoke features: band(b,0,4.2,'stone',0.14); columns_front(b,FRONT,4,5.2,1.8,0.36); crests(b,FRONT,EAVE,8); band(b,16.5,17.1,'trim',0.16)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/85001185.py; models/oregon/by-gers/8fd27f9e-1bb5-4ff3-a6d3-0eff29105187/model.gltf + metadata.json; render1, render2, 85001185-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: monumental entry columns enlarged + cornice band per photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

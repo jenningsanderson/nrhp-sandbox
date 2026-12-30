@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000690.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000690.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000690
-  review: pipeline/manual-review/95000690-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,30 @@ Status **finished**. GERS `f79a181d-03f6-4c9e-8828-6f2b341bf4f4`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**95000690 — Hill Hotel (Portland, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: 1904 Hill Hotel 5st+basement Georgian/American Renaissance, stucco/brick trapezoidal footprint, S Burnside entrance porch three brick piers arches, regular sash bays, parapet (cornice lost S/E 1959); photos viewed
+
+Model: Overture footprint/GERS `f79a181d-03f6-4c9e-8828-6f2b341bf4f4` roots shape/orientation/size; eave 17 m, total 18.5 m; model bbox approx 18.0 x 36.9 m plan, 17.4 m high. Packet `models/oregon/by-gers/f79a181d-03f6-4c9e-8828-6f2b341bf4f4/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/95000690.py`, render1, render2, `models/oregon/by-gers/f79a181d-03f6-4c9e-8828-6f2b341bf4f4/model.gltf`, `models/oregon/by-gers/f79a181d-03f6-4c9e-8828-6f2b341bf4f4/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: S entrance porch brick piers + arch added (was thin porch slab), 10ft porch depth. Regenerated bespoke script (no procedural generator), render3 saved: render3.

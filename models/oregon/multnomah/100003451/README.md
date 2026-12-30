@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003451.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003451.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003451
-  review: pipeline/manual-review/100003451-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `3398de09-2f29-45e5-a851-60b2d68993de`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100003451 Blakely House — REVIEW**
+
+Status: **publishable**
+
+Evidence: TEXT-ONLY: Queen Anne/Stick butterfly L, 3 gables, fish-scale gables, SW porch/balcony, bays.
+
+Iteration (render1 -> render2, vs photos/text): Render1 SW gable spiked, porch slabs floated; lowered gable, added posts/rail. Render2 massing vs text.
+
+Gaps: Photos not digitized; SW angle approximated.
+
+Script: `pipeline/manual/100003451.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

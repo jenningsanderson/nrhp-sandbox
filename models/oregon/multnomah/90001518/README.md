@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001518.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001518.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001518
-  review: pipeline/manual-review/90001518-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -233,3 +232,30 @@ Status **finished**. GERS `523ff2c4-751d-48bc-ad92-4376fd3ab95f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001518 — Wheeler, James E., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Colonial Revival weatherboard rectangular + south rear wing, side gable dormers (3 east round-arch), east formal facade central Doric portico pediment fanlight, Palladian stair window, pedimented gable ends, dentil entablature, north side porch full length, 2 chimneys; photos east front, north porch/gable, west/south
+Model: eave 6.8 m, total 9.6 m, floors 2, roof gable-side, front azimuth 90, GERS 523ff2c4-751d-48bc-ad92-4376fd3ab95f, footprint area 228 m2, queue height 5.879735946655273, queue floors 1, score 77.8. Bespoke features: columns_front(b,FRONT,2,3.6,depth=1.9,width_frac=0.26,r=0.32); pediment_front(b,FRONT,3.6,4.7,width_frac=0.3,depth=1.9); dormers_front(b,FRONT,3,EAVE,TOTAL); band(b,6.45,6.8,'trim',0.16)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: side-gable roof notched over irregular footprint, portico hidden; roof rebuilt on principal axis, portico enlarged, chimneys raised. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/90001518.py; models/oregon/by-gers/523ff2c4-751d-48bc-ad92-4376fd3ab95f/model.gltf + metadata.json; render1, render2, 90001518-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/90001518-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/90001518-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: Section 7/photo: side-facing gable roof with gable dormers; render2 substituted a hip mass. Rebuilt as the documented side gable, dormers/portico retained.
+
+Regenerated from bespoke `pipeline/manual/90001518.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

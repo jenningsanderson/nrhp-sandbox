@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001479.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001479.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001479
-  review: pipeline/manual-review/03001479-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `c54567f9-2bad-4bee-80f7-6e11f4990468`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**03001479 — Mountain House, Ashland**
+
+Verdict: publishable
+Source: Nomination text (Section 7) read + nomination photos viewed, cache-first sequential NPS fetch
+Evidence: 1852 1.5st saltbox/gabled weatherboard +1887 2st front volume 38x24ft, full-width 8ft porch wraps E, brown asphalt shingle, square 6-light upper windows; photo front porch
+Model: eave 6.4m total 8.8m, rooted in Overture footprint/GERS c54567f9-2bad-4bee-80f7-6e11f4990468 (257m2), bespoke script pipeline/manual/03001479.py.
+Iterations: render1 viewed vs photo/text (contact sheets); render2 fixes largest discrepancies — window scale reduced to sash proportions, dormers seated on roof slope (were floating), chimney moved to ridge, flat-roof cap slab tested then removed where rotated footprint caused overhang (fan+parapet geometry retained), turret enlarged, portico columns pulled to porch slab, Golf Club eave raised / Patton roof to hip where applicable. Separate reviewer to follow (not sculptor).
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/03001479.py; models/oregon/by-gers/c54567f9-2bad-4bee-80f7-6e11f4990468/model.gltf + metadata.json; renders render1, render2
+
+
+### Independent review (separate agent, did not sculpt) — 2026-12-27
+- Sources re-read/viewed: nomination Text PDF Section 7 + Photos PDF in cache + render2. Scanned PDFs have no text layer; Section 7 pages and photo pages were rendered and read as images.
+- Largest discrepancy vs render2 fixed in bespoke script `pipeline/manual/03001479.py`: full-width front porch w/ posts (photo) on 1887 volume.
+- Regenerated glTF; render3: render3 (viewed on render2/render3 contact sheet; some azimuths show rear elevation, front features are on the script FRONT edge).
+- Verdict: **publishable**.
+- Remaining gaps: unseen elevations inferred plain; no photo textures; heights/footprint rooted in Overture queue geometry as before.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002966.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002966.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002966
-  review: pipeline/manual-review/86002966-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `8e270057-60c4-4e59-bd92-e910a413bc1a`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002966 Belle Court Apartments — REVIEW**
+
+Status: **publishable**
+
+Evidence: 1912 Jacobethan 4st U-plan court, red brick cast stone, oriels, castellated parapet.
+
+Iteration (render1 -> render2, vs photos/text): Render1 fan roof filled court + wrong edge indices banded windows; segmented roof, remapped edges. Render2 U court + oriels match south photo.
+
+Gaps: Oriel facets simplified.
+
+Script: `pipeline/manual/86002966.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

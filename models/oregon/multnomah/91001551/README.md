@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001551.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001551.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001551
-  review: pipeline/manual-review/91001551-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,39 @@ Status **finished**. GERS `d2004ee6-3c29-4d4a-b546-72a5a1567b62`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91001551 — Haseltine, William A., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Georgian Colonial 2st composition-shingle, hip roof central pediment fanlight, symmetrical shutters, brick terrace; photo symmetrical front
+
+Model: bespoke `pipeline/manual/91001551.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 212 m2, GERS `d2004ee6-3c29-4d4a-b546-72a5a1567b62`).
+Eave 6.8 m, total 9.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (chimney_at(b,b.cx-5,b.cy,10.4); chimney_at(b,b.cx+5,b.cy,10.4); porch_cols(b,FRONT,width_frac=0.3,h=3.0,depth=1.6,ncols=2)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/91001551.py`; packet `models/oregon/by-gers/d2004ee6-3c29-4d4a-b546-72a5a1567b62/model.gltf` +
+`metadata.json` (126027 bytes, sha256 969a9dd93518…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: duplicate entry arch glass slab narrowed behind portico, azimuth to front 3/4. Regenerated bespoke script; render3: render3. Verdict: Publishable.

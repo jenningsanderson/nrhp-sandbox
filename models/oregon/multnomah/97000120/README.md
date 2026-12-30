@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000120.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000120.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000120
-  review: pipeline/manual-review/97000120-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `fbd4f516-6a5d-46bb-b730-c106f9594c04`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Burrell Heights Apartments (97000120) — Portland**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2st Mission L-plan legs along 29th/Clay courtyard, stucco parapet arched windows tile accents, basement S leg, photos S/W street elevations
+- Model: 2 modelled floors, eave 7.4 m, total 8.2 m, flat roof, principal-facade azimuth 180°
+- Root: Overture footprint/GERS `fbd4f516-6a5d-46bb-b730-c106f9594c04`, footprint area 559 m², queue height 7.9 m / floors 2, match score 78.9 (medium), NRHP point distance 3.1 m
+- Bespoke features: arch; crests(b,FRONT,EAVE,6); awning_front(b,FRONT,3.4,0.5,1.1)
+- Render1 → render2: Render1 flat roof read as red tile slab; recoloured neutral behind stucco parapet.
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/97000120.py`, render1, render2, `models/oregon/by-gers/fbd4f516-6a5d-46bb-b730-c106f9594c04/model.gltf`, `models/oregon/by-gers/fbd4f516-6a5d-46bb-b730-c106f9594c04/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: Mission parapet/crests and long awning removed, Chicago-window rhythm widened per Sec7/photos. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002297.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002297.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002297
-  review: pipeline/manual-review/78002297-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,48 @@ Status **finished**. GERS `f9eb3850-d2c7-4805-8047-360ab5252560`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**78002297 — Adolph, Samuel, House (Salem)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2st Italian Bracketed T-plan gable south front 3-bay projecting block, clapboard segmental-arch sash hooded lintels, round-arch attic window front gable, bracketed cornice; photo south face
+
+Model: bespoke `pipeline/manual/78002297.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 162 m2, GERS `f9eb3850-d2c7-4805-8047-360ab5252560`).
+Eave 6.8 m, total 9.8 m.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+render1: south 3-bay front sparse; bay spacing tightened to segmental-arch rhythm. Renders:
+render1, render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/78002297.py`; packet `models/oregon/by-gers/f9eb3850-d2c7-4805-8047-360ab5252560/model.gltf` +
+`metadata.json` (198040 bytes, sha256 d6f0fe883e6a…).
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text and viewed nomination photos/substitute
+and render2 before fixing. Largest discrepancy / fix: south projecting gable block, round-arch attic window and wrap veranda missing; front gablet with arch, columned veranda and bracketed cornice band added.
+
+Regenerated from bespoke `pipeline/manual/78002297.py`; render3:
+render3 (z-buffer preview). No
+procedural/generator output. Unseen elevations remain undocumented
+inference as noted above.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001576.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001576.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001576
-  review: pipeline/manual-review/73001576-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `3111ae1d-ebe5-4253-83de-a12408000831`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: PUBLISHABLE. Gaps: rear unseen; eave estimated. | Verdict: PUBLISHABLE. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**73001576 Baldwin Hotel, Klamath Falls — REVIEW**
+
+Sources: nomination Text (5pp) read, Photos (2pp) viewed; cache conflation/oregon/cache/73001576-*.pdf. Footprint 20.4x33.6m (text ca.72x100ft), GERS 3111ae1d-ebe5-4253-83de-a12408000831.
+Model: 4-story brick, stone ground story w/ storefronts+lattice transom, SE facade 3-2-3 arched windows/floor, central projection+fire-escape slabs, belt courses, tin cornice, flat roof, corbeled flues.
+Render1: azimuth showed rear; rear windows were single tall slits; flues too many. Fixed: az320 (SE facade+side), rear 3 floors, 3 flues/side.
+Render2 vs photo: facade/storefronts/fire escape/side rhythm match; brick tone inferred (B&W photo). Overture heightM 3.12 rejected.
+Verdict: PUBLISHABLE. Gaps: rear unseen; eave estimated.
+
+### Independent review (iteration 3, 2026-12-27; reviewer did not sculpt)
+Re-read cache Text, viewed Photos, render2, script and metadata.
+Largest discrepancy: SE facade had 8 evenly spaced upper windows (3-2-3 in render2 review) contradicting text four bays either side of wide coupled central bay and photo 4-2-4 grouping; only 3 storefronts.
+Fix: Rebuilt facade openings as grouped 4-2-4 (10/floor, segmental arch heads), 4 storefronts, narrowed fire-escape slabs so central coupled pair reads.
+Render3 viewed: fix reads correctly at render scale; remaining painter-sort artifacts in the 2D preview (far-wall/roof triangles) are preview artifacts, not added geometry. Gaps/held status in metadata unchanged except as noted.
+Verdict: PUBLISHABLE.

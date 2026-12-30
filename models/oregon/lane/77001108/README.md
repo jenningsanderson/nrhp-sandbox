@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001108.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001108.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001108
-  review: pipeline/manual-review/77001108-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,30 @@ Status **finished**. GERS `217f99aa-d405-4c9b-b40b-5730e7bb0d58`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**77001108 — Lee, Dr. Norman L., House (Junction City, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Nomination Section 7 text read and nomination photos viewed (embedded in Text PDF where separate Photos PDF not digitized; see metadata materials).
+
+Evidence: 1878 2st clapboard house, E gable front with entrance porch and upper balcony, 1st rear kitchen shed in long footprint, double-hung sash, ridge chimney; photos viewed
+
+Model: Overture footprint/GERS `217f99aa-d405-4c9b-b40b-5730e7bb0d58` roots shape/orientation/size; eave 6.0 m, total 9.0 m; model bbox approx 25.1 x 8.9 m plan, 9.0 m high. Packet `models/oregon/by-gers/217f99aa-d405-4c9b-b40b-5730e7bb0d58/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Unseen elevations inferred plain from footprint; principal-facade rhythm from nomination photo/text, secondary rhythm inferred; Colours from nomination materials; B&W photos do not document paint colour
+
+Files: `pipeline/manual/77001108.py`, render1, render2, `models/oregon/by-gers/217f99aa-d405-4c9b-b40b-5730e7bb0d58/model.gltf`, `models/oregon/by-gers/217f99aa-d405-4c9b-b40b-5730e7bb0d58/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: E entrance porch widened/deepened with balcony retained, frieze band added per photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

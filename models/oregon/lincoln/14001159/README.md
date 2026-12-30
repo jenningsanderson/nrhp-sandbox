@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001159.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001159.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001159
-  review: pipeline/manual-review/14001159-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `98b90bdf-6dff-424c-bd1f-290b08f0bc2c`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**14001159 — Look-Out on Cape Foulweather, The, Otter Rock**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Look-Out Cape Foulweather 1937 Minimal Traditional front-gabled bi-level 2 concrete volumes stepped rear,metal-shingle gable roofs eave-less,center entrance off-center gabled bay stone chimney front,embedded photos white walls red metal roof grey gable
+Model: eave 4.6 m, total 6.8 m, 1 modelled floor(s), gable roof; GERS 98b90bdf-6dff-424c-bd1f-290b08f0bc2c; Overture footprint area 143 m2, queue height 5.16693639755249, floors None, match score 82.2. Bespoke features in script: bay_front(b,FRONT,1,EAVE,0.68,3.2); chimneys(b,1,TOTAL+0.4,mat='stone')
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/14001159.py; models/oregon/by-gers/98b90bdf-6dff-424c-bd1f-290b08f0bc2c/model.gltf; models/oregon/by-gers/98b90bdf-6dff-424c-bd1f-290b08f0bc2c/metadata.json; render1; render2; 14001159-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: windows reduced, gabled bay narrowed, stone chimney taller per embedded photos. Regenerated bespoke script (no procedural generator), render3 saved: render3.

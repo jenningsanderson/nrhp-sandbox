@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008640.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008640.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008640
-  review: pipeline/manual-review/100008640-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,30 @@ Status **finished**. GERS `51cb8686-11bc-43ec-a974-83f552ce24f2`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here). | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100008640 — Riverside Community Hall (Albany, OR)**
+
+Verdict: Publishable manual model (sculptor review; independent review is a separate later pass, not claimed here).
+
+Source: Substitute sources (nomination PDFs not digitized): OPRD Heritage update photo/description and Albany Visitors venue description, both viewed; labelled substitute in metadata.
+
+Evidence: SUBSTITUTE (nomination PDFs not digitized): 1921 Craftsman community hall, white wood, front gable, open eaves/kneebraces, two-story ballroom over basement, cross-plan footprint; OPRD photo + venue description viewed
+
+Model: Overture footprint/GERS `51cb8686-11bc-43ec-a974-83f552ce24f2` roots shape/orientation/size; eave 5.5 m, total 9.0 m; model bbox approx 20.4 x 24.9 m plan, 9.0 m high. Packet `models/oregon/by-gers/51cb8686-11bc-43ec-a974-83f552ce24f2/` (metadata.json + model.gltf only).
+
+Iterations: render1 inspected against nomination photo/text; largest discrepancies fixed (facade azimuth/front edge, roof form/height, towers/porches/domes/bays/cornices and opening rhythm as applicable, plus any script errors); render2 is the final check.
+
+Footprint check: polygon matches nominated building/complex massing sufficiently; additions/ensemble parts inside polygon noted in evidence/gaps where applicable.
+
+Gaps: Nomination PDFs not digitized (PNG placeholders); substitute sources labelled, unseen elevations inferred from footprint/photo; Colours from substitute colour photo
+
+Files: `pipeline/manual/100008640.py`, render1, render2, `models/oregon/by-gers/51cb8686-11bc-43ec-a974-83f552ce24f2/model.gltf`, `models/oregon/by-gers/51cb8686-11bc-43ec-a974-83f552ce24f2/metadata.json`.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: substitute sources re-read and substitute exterior photo viewed (OPRD Heritage update + Albany Visitors venue; nomination PDFs not digitized, labelled substitute).
+Largest discrepancy fix: substitute photo viewed: small gabled entry hood/sign pediment added, wide porch corrected to narrow entry porch, spurious crests/chimney removed, raised basement band + open-eave kneebrace band (Craftsman, OPRD/venue substitute). Regenerated bespoke script (no procedural generator), render3 saved: render3.

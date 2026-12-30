@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000586.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000586.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000586
-  review: pipeline/manual-review/97000586-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,27 @@ Status **finished**. GERS `f7fde955-1856-4b87-95ad-5821b9e0478c`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000586 Annand--Loomis House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos read/viewed. White clapboard 2.5-story Georgian, hip roof, colossal pedimented N portico, rounded balcony, verandah, 7 dormers, 3 brick chimneys.
+
+Iteration (render1 -> render2, vs photo/text): Render1 ridge high, dormers small vs north-facade photo -> lowered ridge, enlarged dormers. Render2 portico/balcony/dormers match photo read.
+
+Gaps/held: Overture 6.1 undercounts; heights estimated; verandah extends past footprint. Not held — footprint matches queue evidence.
+
+Script: `pipeline/manual/97000586.py` · Renders: render1, render2
+
+### Independent review (render3)
+
+Reviewer did not sculpt this model. Verdict: **publishable** (held preserved: false).
+
+Re-read cache Text (partial/interior-heavy) and viewed Photos pp.1,3: north facade colossal portico with FLAT entablature roof, rounded balcony, gabled dormers with arched windows, hip roof. Render2 largest defect: invented pedimented portico contradicting photos. Fixed: pediment removed, flat portico slab + cornice. Render3 viewed: portico matches photo read; dormers still blank-faced and chimneys oversized (remaining gaps). Footprint point-in + exact address; verandah/portico extend past footprint; not held.
+
+Renders: render1, render2, render3

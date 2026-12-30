@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001517.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001517.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001517
-  review: pipeline/manual-review/90001517-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,33 @@ Status **finished**. GERS `987081b0-00b4-4ab7-a08b-f454a09e84dd`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001517 — Posey, John V. G., House, Portland**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text `conflation/oregon/cache/90001517-Text.pdf` + Photos `conflation/oregon/cache/90001517-Photos.pdf`. Section 7 read; exterior photos viewed.
+
+Evidence: Sec7+photos: Colonial estate 1925 2st brick lower white cedar-shake upper black shutters, belt/jetty pendants, multi-pane sash half-round gable windows, three wide chimneys, recessed west entry three-sided oriel; photos long white facade brick chimney
+
+Model: bespoke script `pipeline/manual/90001517.py`, rooted in Overture footprint 435 m2, GERS `987081b0-00b4-4ab7-a08b-f454a09e84dd`, front outward azimuth 275 deg, eave 6.6 m, total 9.8 m, 2 opening row(s). No generic/procedural generator, no photo textures.
+Footprint consistent with nomination dimensions/plan.
+
+Iterations: render1 render1 compared with nomination photos/text; largest discrepancy fixed in script (see '# render2 fix' line) and re-rendered as render2 render2.
+
+Gaps: unseen/secondary elevations inferred plain from footprint; fine ornament represented by bands/blocks; colours from nomination materials/photos (B&W where applicable labelled inference in metadata gaps).
+
+Files: packet `models/oregon/by-gers/987081b0-00b4-4ab7-a08b-f454a09e84dd/` (metadata.json + model.gltf only, 212752 bytes, sha256 db579fa5dc4d854e…).
+
+Sculptor pass only (render1/render2); separate reviewer follows. No render3/independent review by sculptor. No manifest/progress updated.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: Section 7 re-read (cache `conflation/oregon/cache/90001517-Text.pdf`), nomination Text + Photos PDFs, exterior photos viewed, render2 compared with photo/text, render3 viewed after fix.
+Largest discrepancy fix: lower story grey stone vs brick lower/white shake upper in photo/Sec7; recoloured lower band brick, black shutters kept, half-round gable windows added. Regenerated bespoke script (no procedural generator, no photo textures), render3 saved: render3.
+Remaining gaps: unseen/secondary elevations inferred plain from footprint; fine ornament as bands/blocks; fan-roof geometry simplifies cross-gables/hip masses where noted in metadata gaps.
+Packet: `models/oregon/by-gers/987081b0-00b4-4ab7-a08b-f454a09e84dd/` metadata.json + model.gltf only (215057 bytes, sha256 4bec9fc3fd28…). No manifest/sculpt-progress updated, no publishing.

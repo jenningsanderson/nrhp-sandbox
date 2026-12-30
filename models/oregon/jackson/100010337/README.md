@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010337.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010337.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010337
-  review: pipeline/manual-review/100010337-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `263bf987-f1b3-4319-8c00-e987f2ef167a`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100010337 — Malmgren Garage, Talent**
+
+Verdict: publishable
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://heritagedata.prd.state.or.us/historic/index.cfm?do=main.loadFile&load=NR_Noms/SG100010337.pdf
+Evidence: SUBSTITUTE Oregon SHPO nomination concrete stucco garage metal roof stepped parapet large opening
+Model: eave 4.8m total 6.4m roof flat, rooted in Overture footprint/GERS 263bf987-f1b3-4319-8c00-e987f2ef167a, features stepped,garage.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100010337.py; models/oregon/by-gers/263bf987-f1b3-4319-8c00-e987f2ef167a/model.gltf + metadata.json; renders render1, render2, render3

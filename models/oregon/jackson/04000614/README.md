@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000614.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000614.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000614
-  review: pipeline/manual-review/04000614-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `b5e6b4f7-5fea-4962-8403-c787c0232706`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**04000614 — Medford Plaza Apartments, Medford**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos International 7st concrete cross horizontal bands lobby brick canopy steel sash Overture height contradicted
+Model: eave 19.6m total 20.6m roof flat, rooted in Overture footprint/GERS b5e6b4f7-5fea-4962-8403-c787c0232706, features bands,canopy,brickentry.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/04000614.py; models/oregon/by-gers/b5e6b4f7-5fea-4962-8403-c787c0232706/model.gltf + metadata.json; renders render1, render2, render3

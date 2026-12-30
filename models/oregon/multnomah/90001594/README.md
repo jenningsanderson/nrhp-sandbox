@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001594.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001594.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001594
-  review: pipeline/manual-review/90001594-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `4c0575e4-f4c0-4039-972d-9e8270976007`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**90001594 Buck Apartment Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos 5st plaster/brown/cream brick, arches, octagonal bays, balconies, cornice.
+
+Iteration (render1 -> render2, vs photos/text): Render1 roof parapet open; added slab roof. Render2 west facade vs photo.
+
+Gaps: Bays faceted.
+
+Script: `pipeline/manual/90001594.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

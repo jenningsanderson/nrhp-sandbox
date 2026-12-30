@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001129.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001129.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001129
-  review: pipeline/manual-review/07001129-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -230,3 +229,31 @@ Status **finished**. GERS `3fbebc87-2c0b-4424-85ec-2918c7dc6567`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**07001129 Failing Office Building - manual model review**
+
+Status: publishable
+GERS: 3fbebc87-2c0b-4424-85ec-2918c7dc6567
+Script: pipeline/manual/07001129.py
+Packet: models/oregon/by-gers/3fbebc87-2c0b-4424-85ec-2918c7dc6567/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text-embedded-or-separate-photos
+
+### Evidence read/viewed
+Text + historic photos in nomination: 12-story (6+6), yellow brick shaft floors 3-10, white terra-cotta capital top 2 + elaborate cornice, 5 bays primary facades, retail base, fire escapes.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Text U-plan deep east light well not in solid square footprint; modelled solid outline, mismatch labelled. Photos separate from Text PDF; historic images viewed.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: {"type": "solid-footprint-vs-U-plan", "note": "east light well internal, footprint is outer square"}
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

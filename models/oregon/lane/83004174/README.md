@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004174.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004174.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004174
-  review: pipeline/manual-review/83004174-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `30269477-96b5-47af-b67f-535b07362ffd`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83004174 — Lane County Clerk's Building, Eugene**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Lane County Clerk 1853 Classic Revival 1st 16x20ft prostyle pedimented cornice return,white clapboard,front porch 4 square cols,W face,2 windows side,photo SW front+south side
+Model: eave 3.4 m, total 4.9 m, 1 modelled floor(s), gable roof; GERS 30269477-96b5-47af-b67f-535b07362ffd; Overture footprint area 42 m2, queue height 3.0142858028411865, floors None, match score 82.5. Bespoke features in script: porch_front(b,FRONT,0.98,1.7,3.25,4); pediment_front(b,FRONT,3.4,4.85,0.98,1.7)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/83004174.py; models/oregon/by-gers/30269477-96b5-47af-b67f-535b07362ffd/model.gltf; models/oregon/by-gers/30269477-96b5-47af-b67f-535b07362ffd/metadata.json; render1; render2; 83004174-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: porch pediment/columns kept, window size reduced toward 16x20ft photo scale. Regenerated bespoke script (no procedural generator), render3 saved: render3.

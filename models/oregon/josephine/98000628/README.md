@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000628.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000628.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000628
-  review: pipeline/manual-review/98000628-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `6ad16cdb-f762-471f-8ad3-db85d0842297`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98000628 — Clark-McConnell House, Grants Pass**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st wood raked-shingle core+wing steep double-pitch roof 36x36ft, notched arched portico stucco half-timber, south picture windows, stepped brick chimney; historic photo
+Model: eave 4.6 m, total 8.6 m, floors 1, roof gable, front azimuth 180, GERS 6ad16cdb-f762-471f-8ad3-db85d0842297, footprint area 146 m2, queue height 6.806836128234863, queue floors None, score 78.1. Bespoke features: porch_front(b,FRONT,0.4,1.8,2.9,3); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; w=1.3 -> w=1.1. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/98000628.py; models/oregon/by-gers/6ad16cdb-f762-471f-8ad3-db85d0842297/model.gltf + metadata.json; render1, render2, 98000628-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: steep double-pitch gable pediment + stone base per historic photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

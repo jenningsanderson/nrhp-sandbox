@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000128.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000128.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000128
-  review: pipeline/manual-review/97000128-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `cf7ba33c-19fd-4df8-9d6c-1acae56eaf44`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000128 — Olympic Apartment Building, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Olympic Apartments Spanish Colonial Revival 3st U-shaped RC,primary 19th Ave symmetrical legs 42ft courtyard entry,heavy Spanish applique mission parapet crests tile insets,photo E+S facades fire escapes
+Model: eave 10.8 m, total 11.7 m, 3 modelled floor(s), flat roof; GERS cf7ba33c-19fd-4df8-9d6c-1acae56eaf44; Overture footprint area 662 m2, queue height 11.7, floors 3, match score 86.0. Bespoke features in script: crests(b,FRONT,11.2,4); band(b,10.1,10.85,'trim',0.15)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/97000128.py; models/oregon/by-gers/cf7ba33c-19fd-4df8-9d6c-1acae56eaf44/model.gltf; models/oregon/by-gers/cf7ba33c-19fd-4df8-9d6c-1acae56eaf44/metadata.json; render1; render2; 97000128-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: mission parapet crests raised/enlarged per E facade. Regenerated bespoke script (no procedural generator), render3 saved: render3.

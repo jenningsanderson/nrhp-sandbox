@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003033.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003033.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003033
-  review: pipeline/manual-review/100003033-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `6962615c-a23a-4e9a-bd52-d3f7519155a0`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100003033 — Santiam Pass Ski Lodge, Sisters**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Santiam Pass Ski Lodge 1939-40 CCC Rustic 2.5st,stone ground floor+chimneys Hogg Rock,timber upper shingle/board-batten,shake roof,embedded photos steep gable stone chimney gable end,board siding
+Model: eave 6.2 m, total 8.8 m, 2 modelled floor(s), gable roof; GERS 6962615c-a23a-4e9a-bd52-d3f7519155a0; Overture footprint area 358 m2, queue height 5.036844253540039, floors None, match score 95.0. Bespoke features in script: chimneys(b,2,TOTAL,mat='stone'); band(b,0,2.8,'stone',0.14); porch_front(b,FRONT,0.5,1.8,3.0,3)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/100003033.py; models/oregon/by-gers/6962615c-a23a-4e9a-bd52-d3f7519155a0/model.gltf; models/oregon/by-gers/6962615c-a23a-4e9a-bd52-d3f7519155a0/metadata.json; render1; render2; 100003033-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: stone ground floor raised, steeper shake roof, larger stone chimneys. Regenerated bespoke script (no procedural generator), render3 saved: render3.

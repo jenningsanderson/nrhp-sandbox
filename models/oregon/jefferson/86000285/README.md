@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000285.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000285.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000285
-  review: pipeline/manual-review/86000285-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `a918b34b-761e-4a80-9cdd-1496a5815291`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000285 — Oregon Trunk Passenger and Freight Station, Metolius**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 1st wood frame 30x115ft shiplap+vertical base,shingle hipped roof broad eaves,2 brick chimneys,sliding freight doors S,4/4 windows,shallow telegraph bay W,photo long elevations
+Model: eave 4.2 m, total 7.6 m; GERS a918b34b-761e-4a80-9cdd-1496a5815291; Overture footprint area 474 m2, queue height None, floors None, match score 55.0. Bespoke features in script: porch_front(b,FRONT,0.85,1.6,3.0,6);chimneys(b,2,TOTAL);bay_front(b,FRONT,1,EAVE,0.82,2.4)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/86000285.py; models/oregon/by-gers/a918b34b-761e-4a80-9cdd-1496a5815291/model.gltf; models/oregon/by-gers/a918b34b-761e-4a80-9cdd-1496a5815291/metadata.json; render1; render2; 86000285-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: hip roof steepened (EAVE 4.2->4.6, TOTAL 7.6->9.2) and non-historic porch canopy removed; string-course band added. Script pipeline/manual/86000285.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

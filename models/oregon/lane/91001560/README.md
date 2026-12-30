@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001560.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001560.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001560
-  review: pipeline/manual-review/91001560-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `53d3e209-efa8-464e-83f8-d1abe70dbfe8`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91001560 — Lane County Farmers' Union Cooperative Wholesalers' Association Building, Eugene**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos shiplap agricultural parapet elevator shafts sheds east store front long rectangle
+Model: eave 5.2m total 6.8m roof flat, rooted in Overture footprint/GERS 53d3e209-efa8-464e-83f8-d1abe70dbfe8, features shafts,storefront,parapet.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/91001560.py; models/oregon/by-gers/53d3e209-efa8-464e-83f8-d1abe70dbfe8/model.gltf + metadata.json; renders render1, render2, render3

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000445.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000445.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000445
-  review: pipeline/manual-review/00000445-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,42 @@ Status **finished**. GERS `f264e4bc-4085-45bb-b450-d076db49e3dd`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**00000445 — Cliff Lodge (Hood River)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1928 Cliff Lodge Vernacular/Oregon Rustic Arts-Crafts, steep gable asymmetrical, large rock end chimney, multi-pane windows French doors, shingle siding, basalt foundation, bracketed shed porch stone front porch; photo distant gabled lodge in trees
+
+Model: bespoke `pipeline/manual/00000445.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 209 m2, GERS `f264e4bc-4085-45bb-b450-d076db49e3dd`).
+Eave 5.2 m, total 8.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+large rock end chimney mass; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/00000445.py`; packet `models/oregon/by-gers/f264e4bc-4085-45bb-b450-d076db49e3dd/model.gltf` +
+`metadata.json` (109376 bytes, sha256 21947794f0d3…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/00000445-Text.pdf), nomination photos viewed (conflation/oregon/cache/00000445-Photos.pdf), render2 compared, render3 saved.
+Largest discrepancy fix: shingle wall darkened, basalt foundation band raised, rock end chimney enlarged, porch narrowed. Regenerated bespoke script (no procedural generator), render3 saved: render3.

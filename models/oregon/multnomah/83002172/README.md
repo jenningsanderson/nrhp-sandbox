@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002172.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002172.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002172
-  review: pipeline/manual-review/83002172-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -64,3 +63,33 @@ Status **finished**. GERS `488a6843-6957-4814-815d-7a034edf161c`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83002172 Hollywood Theatre (Portland) — manual review**
+
+Sources: nomination Text + Photos cached sequentially in `conflation/oregon/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/83002172.py`, footprint-rooted via `_oregon_builder.py` + `_oregon_helpers.py`. No generic generator, no photo textures.
+Packet: `models/oregon/by-gers/488a6843-6957-4814-815d-7a034edf161c/` (metadata.json + model.gltf, 928 tris, 139862 bytes).
+Status: **publishable**
+
+View compared: N diagonal pavilion vs 1926 north photo.
+
+### Iteration 1 -> 2
+Render1 rear azimuth + fan roof; iter2 north azimuth + inset auditorium roof, pavilion/marquee/commercial bays front. Ornament reduced.
+Renders: render1, render2 (painter-sort artifacts on some roof/wall triangles are render-only; glTF double-sided).
+
+### Evidence / gaps
+- Text: rhomboid stucco theatre, diagonal terra-cotta pavilion 3 levels, semicircular window, arched recesses, balcony/finials, 5-bay commercial section, clay tile roofs, blank auditorium mass
+- Photo viewed: 1926 N elevation ornate pavilion+marquee, shops, blank E auditorium wall
+- Gap: Churrigueresque ornament reduced to arches/cornices/finials; vertical sign not modeled
+- Footprint: None
+
+### Independent review — iteration 3
+Reviewer did not sculpt this model. Read cached nomination text in `conflation/oregon/cache/`, viewed photo pages (pdftoppm) and render2, fixed largest discrepancies in `pipeline/manual/83002172.py`, reran with argument `3`.
+Status: **publishable**
+Packet after iter3: `models/oregon/by-gers/488a6843-6957-4814-815d-7a034edf161c/` (973 tris, 146356 bytes, metadata iterations=3).
+Fixes: Footprint flat roof replacing red slab triangle over auditorium; clay-tile edge slimmed; entrance pavilion widened with stepped central pediment, deeper marquee + sign band (1926 north elevation photo).
+Remaining: Churrigueresque ornament reduced to arches/cornices/finials/pediment; vertical sign not modeled; flat-roof/back-wall painter artifact in render3 is render-only.
+Renders: render1, render2, render3 (painter-sort artifacts on some roof/wall triangles are render-only; glTF double-sided).

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000127.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000127.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000127
-  review: pipeline/manual-review/97000127-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -73,3 +72,30 @@ Footprint omits west wing/belfry; wing modelled beyond footprint from nomination
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable with footprint mismatch flagged (not held). Script `pipeline/manual/97000127.py`, renders render1/render2/render3. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000127 Our Lady of Perpetual Help Church, Cottage Grove — manual review**
+
+Verdict: publishable with footprint mismatch flagged (not held). Script `pipeline/manual/97000127.py`, renders render1/render2/render3.
+### Evidence read/viewed
+- Nomination text Sec.7 + SHPO comments: 1897 one-story balloon-frame octagon + rectangular west wing, tent octagon cedar roof, blind octagonal lantern (cross removed), clipped-gable wing with square louvered belfry (spire missing), east hip-roof porch with N/S stairs and closed railing, white drop siding, gray skirting/water table, tall semicircular stained-glass windows with hood moulds/keystones on six octagon sides + wing N/S, four double-hung west-wing windows, north wing door with bracketed hood, NW brick chimney, ceiling 14 ft 11 in.
+- Photos viewed (12-photo packet): SE, east main facade with porch/stairs, north facade, NW belfry corner, window detail, interiors.
+- Queue: footprint is octagon (12.7 m across, 5.3 m faces) + east porch protrusion only; GERS 1f02fe26-eca2-4a5f-be51-0cc624ef0990, heightM 4.26 (ML, below eave — rejected), area 150 m2.
+### Model
+Octagon walls eave 5.2 m rooted in footprint faces, gray skirting, frieze, tent roof frustum to blind lantern (blind arches) with faceted cap to 12.85 m, stained glass on six sides, east porch (railing, columns, hip roof, N/S stairs), west wing + jerkinhead roof + louvered belfry with hip cap to 10.55 m, NW chimney.
+### Iterations
+1. Render1: porch door read as oversized brown slab, lantern arches too dark, no porch stairs.
+2. Render2: door narrowed/lightened, arches lightened, N/S porch stairs added. Vs SE/east photos: octagon, tent roof, lantern, porch and eccentric belfry read correctly.
+### Gaps / mismatch
+- FOOTPRINT INCOMPLETE: west wing/belfry absent from Overture footprint; wing modelled west of footprint from text/photos, dimensions estimated from photos + 55 ft overall plan. Model therefore extends beyond footprint — flagged in metadata footprintMismatch.
+- Text overall plan 30x55 ft conflicts with footprint octagon 12.7 m across; footprint face width matches photo face/height ratio, so footprint scale retained and discrepancy flagged.
+- Lantern cross and belfry spire removed pre-nomination, omitted. Small gold choir-loft casements omitted.
+
+### Independent review (iteration 3)
+Reviewer did not sculpt this model. Re-read cache nomination Text (Sec.7), viewed cache Photos packet (contact sheet), render2, script and metadata; fixed largest discrepancy, reran script for render3, viewed render3.
+- Verdict: publishable with footprint mismatch flagged (not held) — preserved.
+- Fix: West-wing roof ridge ran N-S (hip_prism on N-S-long plan); text/photo intersecting/clipped gable ridge runs E-W — replaced with E-W gable_prism (clipped west end simplified, labelled in script); porch hip roof shrunk (render2 oversized flat slab); belfry louver panels and lantern blind-arch panels slimmed/lightened; belfry cap lowered; porch stairs stone/narrower.
+- Residual gaps: Footprint still omits west wing/belfry (model extends beyond footprint, flagged); 30x55ft text plan vs 12.7m octagon footprint scale conflict remains flagged; gold casements omitted.

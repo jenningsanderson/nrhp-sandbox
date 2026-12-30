@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003748.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003748.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003748
-  review: pipeline/manual-review/82003748-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `3019f276-21d9-4598-bbb2-0926a83f4959`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003748 — Empire Block, Pendleton**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st Italianate brick 70x100ft,4 shop bays S Emigrant+stair bay,2nd pilaster strips paired sash segmental arches blind arcade parapet,photo S/W aerial
+Model: eave 8.2 m, total 9.0 m; GERS 3019f276-21d9-4598-bbb2-0926a83f4959; Overture footprint area 643 m2, queue height None, floors None, match score 79.8. Bespoke features in script: awning_front(b,FRONT,3.6,0.92,1.4);crests(b,FRONT,EAVE,7);band(b,4.1,4.35,'trim',0.1)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/82003748.py; models/oregon/by-gers/3019f276-21d9-4598-bbb2-0926a83f4959/model.gltf; models/oregon/by-gers/3019f276-21d9-4598-bbb2-0926a83f4959/metadata.json; render1; render2; 82003748-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: shop-bay spacing widened to 20ft bays, parapet cornice band added, storefront awning deepened. Script pipeline/manual/82003748.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010391.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010391.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010391
-  review: pipeline/manual-review/100010391-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `d47334a5-f15c-454a-96c0-4339153efb48`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100010391 — Cumberland Presbyterian Church, Albany**
+
+Verdict: publishable
+Source: SUBSTITUTE source labelled (NPS Photos/Text not digitized or embedded in Text); nomination text/description read where available
+Evidence: SUBSTITUTE source (NPS Text+Photos not digitized): 1892 Queen Anne cross-gabled wood church,weatherboard/shingles,white,open square NW bell tower 37ft octagonal shingles Gothic belfry,ganged coloured-glass+wheel window N,1917 E addition in footprint
+Model: eave 5.2 m, total 11.3 m; GERS d47334a5-f15c-454a-96c0-4339153efb48; Overture footprint area 288 m2, queue height None, floors None, match score 55.0. Bespoke script pipeline/manual/100010391.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/100010391.py; models/oregon/by-gers/d47334a5-f15c-454a-96c0-4339153efb48/model.gltf; models/oregon/by-gers/d47334a5-f15c-454a-96c0-4339153efb48/metadata.json; render1; render2; 100010391-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: substitute description re-read (NPS Text/Photos not digitized, no substitute photo in cache); render2 compared with substitute description.
+Largest discrepancy fix: substitute description only (NPS not digitized): square NW bell tower base, wheel window and cross-gable pediment added; tower to 37ft (TOTAL 11.3 kept). Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000798.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000798.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000798
-  review: pipeline/manual-review/91000798-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,39 @@ Status **finished**. GERS `7e668831-b2d8-447d-8d76-f363c1e1da57`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000798 — Smith, Blaine, House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Jacobethan/Arts-Crafts 1909, 2st+basement+attic 40x63ft rectangular wings, red brick Flemish 1st/stucco half-timber 2nd, steep gable intersecting front/rear gables shed dormers, south front 4 bays off-center gable oriel 5 casements over gabled porch, porte cochere west, sun porch east, brick chimney front. Photos south/west + east gable
+
+Model: bespoke `pipeline/manual/91000798.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 320 m2, GERS `7e668831-b2d8-447d-8d76-f363c1e1da57`).
+Eave 6.3 m, total 10.9 m, roof `gable_prism`.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fixed for render2: gable ridge rotated to long footprint axis.
+Renders: render1,
+render2.
+
+Gaps: Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain; Render iteration in REVIEW.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/91000798.py`; packet `models/oregon/by-gers/7e668831-b2d8-447d-8d76-f363c1e1da57/model.gltf` +
+`metadata.json` (106853 bytes, sha256 b56288d84eaaf3b2…).
+
+### Independent review (tranche17, separate reviewer — did not sculpt)
+
+Section 7 cache re-read, nomination photos (embedded figures for 15000615/10000801) and render2 viewed. Largest discrepancy fixed in `pipeline/manual/91000798.py`: bounding-box gable slab hid the intersecting front gable, oriel and gabled porch; rebuilt footprint-following gable, added front gablet/oriel/porch columns. Regenerated; render3 viewed (render3). Verdict: Publishable.

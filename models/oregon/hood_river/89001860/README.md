@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001860.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001860.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001860
-  review: pipeline/manual-review/89001860-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `f3ec13f4-5af8-4536-b140-19ebccafe9a9`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Hartley, Orrin B., House (89001860) — Hood River**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2.5st Colonial Revival 47.5x31.5ft hip front hip dormer, central 1st porch Tuscan posts balustrade, symmetrical front bays, modillion cornice, leaded glass, photo N front hillside
+- Model: 2 modelled floors, eave 6.8 m, total 10.9 m, hip roof, principal-facade azimuth 0°
+- Root: Overture footprint/GERS `f3ec13f4-5af8-4536-b140-19ebccafe9a9`, footprint area 198 m², queue height 5.088776111602783 m / floors None, match score 79.3 (medium), NRHP point distance 2.0 m
+- Bespoke features: porch_front(b,FRONT,0.42,2.0,3.2,4); bay_front(b,FRONT,2,EAVE,0.18,2.4); bay_front(b,FRONT,2,EAVE,0.82,2.4); dormers_front(b,FRONT,1,EAVE,TOTAL); chimneys(b,1,TOTAL)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/89001860.py`, render1, render2, `models/oregon/by-gers/f3ec13f4-5af8-4536-b140-19ebccafe9a9/model.gltf`, `models/oregon/by-gers/f3ec13f4-5af8-4536-b140-19ebccafe9a9/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: central Tuscan porch enlarged with balustrade, symmetrical front bays enlarged per Sec7/N photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

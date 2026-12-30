@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000360.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000360.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000360
-  review: pipeline/manual-review/07000360-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -268,3 +267,22 @@ substitute-photo
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**07000360 — Potter, Wallace and Glenn, House, Eugene**
+
+Verdict: Publishable
+Source: Nomination text + SUBSTITUTE Wikimedia Commons photo; nomination Photos PDF not digitized
+Evidence: 2st Tudor Revival L-plan brick ground/stucco half-timber upper, steep intersecting gables, projecting bays, leaded windows; SUBSTITUTE Commons photo (nomination Photos not digitized) viewed
+Model: eave 6.0 m, total 9.8 m, floors 2, roof gable, front azimuth 0, GERS f08132ea-41a5-42d2-99a1-20d9064a252a, footprint area 225 m2, queue height 5.492988586425781, queue floors None, score 78.6. Bespoke features: bay_front(b,FRONT,2,EAVE,0.7,2.8); chimneys(b,2,TOTAL); dormers_front(b,FRONT,1,EAVE,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; band(b,3.1,EAVE,'trim',0.05)  # stucco/half-timber upper storey over brick ground (substitute photo). Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/07000360.py; models/oregon/by-gers/f08132ea-41a5-42d2-99a1-20d9064a252a/model.gltf + metadata.json; render1, render2, 07000360-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: substitute source viewed (labelled); render2 compared.
+Largest discrepancy fix: steep Tudor front gable pediment added + projecting bay enlarged per substitute Commons photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

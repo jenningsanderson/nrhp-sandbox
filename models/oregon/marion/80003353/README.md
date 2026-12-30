@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003353.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003353.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003353
-  review: pipeline/manual-review/80003353-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,39 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003353 — Geer, R. C., Farmhouse (Salem)**
+
+Verdict: HELD — Footprint 68m2 7x10m fragment vs 63ft-long farmhouse; fragment only, needs rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Federal farmhouse 2st front wing 36ft +1.5st back wing total 63ft, shiplap, gable roofs, 8ft embracing porch; photo long porch front
+
+Model: bespoke `pipeline/manual/80003353.py` rooted on the Overture footprint from
+`conflation/oregon/final29-queue.json` (area 68 m2, GERS `4979e1d9-786c-4f3d-af2d-568e8add3d26`).
+Eave 5.8 m, total 8.4 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+added/emphasised documented feature(s) (chimney_at(b,b.cx-2,b.cy,9.0); chimney_at(b,b.cx+2,b.cy,9.0)). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor. HELD footprint caveat above; model exists but must be excluded from manifest pending rematch.
+
+Files: script `pipeline/manual/80003353.py`; packet `models/oregon/by-gers/4979e1d9-786c-4f3d-af2d-568e8add3d26/model.gltf` +
+`metadata.json` (77610 bytes, sha256 d8d4422e69ca…).
+
+### Independent review (tranche29, separate reviewer agent, did not sculpt)
+
+Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: held confirmed; embracing porch narrowed, azimuth to front. Regenerated bespoke script; render3: render3. Verdict: HELD confirmed.

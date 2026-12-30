@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000921.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000921.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000921
-  review: pipeline/manual-review/07000921-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -233,3 +232,30 @@ Status **finished**. GERS `38d7318b-63df-437c-a1ff-481f005931f4`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**07000921 — Olson, Charles and Fae, House, Gresham**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: Flat-Roofed Contemporary Modern 1st over daylight basement, 3 levels conforming to slope, strong horizontal roofline 20ft, centre butterfly roof + lower outer roofs, 16ft window, corner windows, elevated porches iron railings, brick/wood, greenhouse addition; photos front, elevated porch side, rear wing
+Model: eave 5.6 m, total 6.6 m, floors 2, roof flat, front azimuth 315, GERS 38d7318b-63df-437c-a1ff-481f005931f4, footprint area 315 m2, queue height 6.2, queue floors None, score 77.9. Bespoke features: balconies_front(b,FRONT,2,EAVE,count=2); porch_front(b,FRONT,0.7,2.4,3.4,4); band(b,5.25,5.65,'trim',0.22); bay_front(b,FRONT,1,EAVE,side=0.5,size=5.0)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: window grid too coarse, terrace porch small; refined spacing, widened porch. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/07000921.py; models/oregon/by-gers/38d7318b-63df-437c-a1ff-481f005931f4/model.gltf + metadata.json; render1, render2, 07000921-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/07000921-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/07000921-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: flat slab and regular window grid missed the strong horizontal roofline, 16ft window bank and glass walls; widened openings into glass bands, enlarged the centre window bay and narrowed the entry terrace.
+
+Regenerated from bespoke `pipeline/manual/07000921.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

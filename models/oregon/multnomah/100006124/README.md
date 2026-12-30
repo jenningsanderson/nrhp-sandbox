@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006124.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006124.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006124
-  review: pipeline/manual-review/100006124-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `8d9a16bd-077b-4d83-bb1b-a6fb00a33d1b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100006124 — Pallay Apartments, Portland**
+
+Verdict: publishable
+Source: SUBSTITUTE Oregon SHPO nomination copy (NPS Text/Photos PDFs not digitized, stub returned); labelled substitute in metadata/result
+Evidence: SUBSTITUTE SHPO nomination copy (NPS PDFs not digitized):Pallay Apartments 1910 Classical Revival 3st 100x100ft beige brick,stucco ground story scored stone,central entry,punched windows masonry arches,bellybands brick dentils,cornice decorative parapet,U light court
+Model: eave 11.6 m, total 12.4 m, 3 modelled floor(s), flat roof; GERS 8d9a16bd-077b-4d83-bb1b-a6fb00a33d1b; Overture footprint area 733 m2, queue height 12.4, floors None, match score 83.0. Bespoke features in script: band(b,0,3.6,'trim',0.12); band(b,10.8,11.65,'trim',0.17); crests(b,FRONT,12.0,3)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/100006124.py; models/oregon/by-gers/8d9a16bd-077b-4d83-bb1b-a6fb00a33d1b/model.gltf; models/oregon/by-gers/8d9a16bd-077b-4d83-bb1b-a6fb00a33d1b/metadata.json; render1; render2; 100006124-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: substitute SHPO nomination evidence (labelled substitute; NPS Text/Photos stub); render2 compared side-by-side with photo.
+Largest discrepancy fix: substitute: stucco ground story band softened to stone, cornice/crests strengthened, central entry porch. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -12,15 +12,14 @@ gers_id: 2bc6815a-5502-48e1-b079-80b0003e47c3
 status: finished
 publishable: true
 held_reason: null
-lon: -123.9783037
-lat: 45.4864809
+lon: -123.9783023
+lat: 45.48647786666667
 eave_height_m: 3.2
 total_height_m: 12.4
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73002341.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73002341.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73002341
-  review: pipeline/manual-review/73002341-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `2bc6815a-5502-48e1-b079-80b0003e47c3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**73002341 — Cape Meares Lighthouse, Tillamook**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: short conical/octagonal lighthouse tower with attached workroom,cast-iron gallery+balustrade,72-pane lantern,conical metal roof,photo tower+workroom; keeper dwellings separate not in footprint
+Model: eave 3.2 m, total 12.4 m; GERS 2bc6815a-5502-48e1-b079-80b0003e47c3; Overture footprint area 28 m2, queue height None, floors 2, match score 72.0. Bespoke script pipeline/manual/73002341.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/73002341.py; models/oregon/by-gers/2bc6815a-5502-48e1-b079-80b0003e47c3/model.gltf; models/oregon/by-gers/2bc6815a-5502-48e1-b079-80b0003e47c3/metadata.json; render1; render2; 73002341-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: gallery/balustrade ring raised to lantern base and attached workroom gable added per S photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

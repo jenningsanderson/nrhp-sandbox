@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001584.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001584.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001584
-  review: pipeline/manual-review/76001584-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -155,3 +154,31 @@ Status **finished**. GERS `10573b93-5485-4593-89ff-0dfad9d2a7d1`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**76001584 Equitable Building - manual model review**
+
+Status: publishable
+GERS: 10573b93-5485-4593-89ff-0dfad9d2a7d1
+Script: pipeline/manual/76001584.py
+Packet: models/oregon/by-gers/10573b93-5485-4593-89ff-0dfad9d2a7d1/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-text+photos
+
+### Evidence read/viewed
+Text+photos: 1948 12-story glass/aluminum slab, green-tinted glass, anodized spandrels, expressed frame, ground set back on piloti, marquee, flat roof.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Queue 14 floors/59m vs text 12 stories; modelled 12 stories + penthouse, discrepancy noted.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

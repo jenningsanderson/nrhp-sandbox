@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002925.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002925.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002925
-  review: pipeline/manual-review/86002925-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,42 @@ Status **finished**. GERS `3961d386-1b16-44cd-9e0b-8b5bf81e8051`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86002925 — Glenview Orchard Ensemble (Phoenix)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Glenview Orchard principal English Arts-Crafts residence (ensemble with foreman house/barn/reservoir sheds), landscaped terraces, steep gables multi-pane windows stone/granite features; aerial photo white gabled residence in orchard grounds
+
+Model: bespoke `pipeline/manual/86002925.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 227 m2, GERS `3961d386-1b16-44cd-9e0b-8b5bf81e8051`).
+Eave 5.6 m, total 9.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+masonry chimney; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/86002925.py`; packet `models/oregon/by-gers/3961d386-1b16-44cd-9e0b-8b5bf81e8051/model.gltf` +
+`metadata.json` (127310 bytes, sha256 0af82a63df9b…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/86002925-Text.pdf), nomination photos viewed (conflation/oregon/cache/86002925-Photos.pdf), render2 compared, render3 saved.
+Largest discrepancy fix: wall whitened to aerial/photo, porch narrowed, gable enlarged, dormer added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

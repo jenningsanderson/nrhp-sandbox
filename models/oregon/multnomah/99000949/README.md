@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000949.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000949.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000949
-  review: pipeline/manual-review/99000949-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `ac9c9f36-c45d-42bd-87f6-e94668ea4e55`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**99000949 — Johnson, Charles E., Building, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos 1912 2st shiplap flat projecting cornice recessed porch box columns storefront west tripartite upper
+Model: eave 6.8m total 7.7m roof flat, rooted in Overture footprint/GERS ac9c9f36-c45d-42bd-87f6-e94668ea4e55, features porch,storefront,cornice.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/99000949.py; models/oregon/by-gers/ac9c9f36-c45d-42bd-87f6-e94668ea4e55/model.gltf + metadata.json; renders render1, render2, render3

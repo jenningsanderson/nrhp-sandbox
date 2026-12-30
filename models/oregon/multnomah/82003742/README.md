@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003742.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003742.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003742
-  review: pipeline/manual-review/82003742-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,39 @@ Status **finished**. GERS `5b26d15d-5c9f-4cea-9599-3ec389e83b8f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003742 — Burke-Clark House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Colonial Revival Dutch gambrel 1908 Doyle, 2st+basement+attic ridge N-S east principal, brick 1st/shingles upper, east 3 unequal bays recessed entry, Chicago windows north, polygonal bay south, flared gambrel pierced 2nd wall 3 dormers pediment/lunette, veranda east/south brick balusters, garage/squash west 1917, sawtooth gambrel south. Photos east dormers/bays, north/south gambrel
+
+Model: bespoke `pipeline/manual/82003742.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 346 m2, GERS `5b26d15d-5c9f-4cea-9599-3ec389e83b8f`).
+Eave 4.6 m, total 10.4 m, roof `gable_prism`.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fixed for render2: gambrel scaled 0.80 to footprint.
+Renders: render1,
+render2.
+
+Gaps: Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain; Render iteration in REVIEW.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/82003742.py`; packet `models/oregon/by-gers/5b26d15d-5c9f-4cea-9599-3ec389e83b8f/model.gltf` +
+`metadata.json` (145491 bytes, sha256 e8e4bcc829469f6b…).
+
+### Independent review (tranche17, separate reviewer — did not sculpt)
+
+Section 7 cache re-read, nomination photos (embedded figures for 15000615/10000801) and render2 viewed. Largest discrepancy fixed in `pipeline/manual/82003742.py`: east veranda and polygonal south bay were missing from the gambrel mass; added columned veranda and bay, dormers retained. Regenerated; render3 viewed (render3). Verdict: Publishable.

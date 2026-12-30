@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000849.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000849.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000849
-  review: pipeline/manual-review/97000849-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,42 @@ Status **finished**. GERS `cf0ab485-85a1-41ff-b5b6-4a6ffe57c538`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**97000849 — Dickson, Henry B., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/97000849-Text.pdf`, `97000849-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+
+Evidence: Nomination: eclectic Arts&Crafts/Colonial Revival 2.5st faces north, steep gable roof classical cornice close verges, roughcast stucco ground/painted wood shingles upper flared over belt cornice, gabled wall dormer asymmetric street facade, veranda shed roof clustered piers/columns flat deck balustrade, pedimented Tuscan portico Adamesque fanlight, large brick end chimney; photos north facade veranda above street garage
+
+Model: bespoke `pipeline/manual/97000849.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 99 m2, GERS `cf0ab485-85a1-41ff-b5b6-4a6ffe57c538`).
+Eave 6.8 m, total 11.0 m, roof `gable_par`, floors/opening rows 2,
+front azimuth ~0deg. Features written in script: porch, dormer1, chimney1, band, pediment.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+was the bounding-box roof prism overhanging the irregular footprint (and, where
+applicable, front-edge/render-azimuth choice). Render2 after fix:
+footprint-following roof, front/render azimuth corrected (Boon/Parkview front
+edge override where length-weighted choice picked the wrong facade).
+Renders: render1,
+render2.
+
+Gaps: Stucco/shingle storey split schematic band. Fine ornament (brackets, cresting, patterned
+shingles/brick, signage) is represented by bands/blocks, not literal detail.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/97000849.py`; packet `models/oregon/by-gers/cf0ab485-85a1-41ff-b5b6-4a6ffe57c538/model.gltf` +
+`metadata.json` (96241 bytes, sha256 e607b5616733…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/97000849-Text.pdf`), nomination photos viewed (`97000849-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: pediment was at eave height; Sec7/photo portico is a low pedimented hood and veranda has flat deck with balustrade - eave pediment removed, veranda deck/balustrade and gabled wall dormer added. Regenerated bespoke script (no procedural generator), render3 saved: render3.

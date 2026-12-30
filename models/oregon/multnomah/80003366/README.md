@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003366.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003366.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003366
-  review: pipeline/manual-review/80003366-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -138,3 +137,31 @@ Status **finished**. GERS `23f83b65-71a6-4d9f-9c02-13f65bcbe5e7`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003366 Harlow Block - manual model review**
+
+Status: publishable
+GERS: 23f83b65-71a6-4d9f-9c02-13f65bcbe5e7
+Script: pipeline/manual/80003366.py
+Packet: models/oregon/by-gers/23f83b65-71a6-4d9f-9c02-13f65bcbe5e7/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-scanned-text-page-images+photos
+
+### Evidence read/viewed
+Scanned text read + photos: 3-story Italianate brick (queue 1 floor/5m wrong), north 5 shops cast-iron, arcuated upper windows hoodmolds/belts, crowning cornice, triangular crest over hotel entry, west fire escape.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Queue height/floors contradict nomination/photos; modelled 3 stories ~13m.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

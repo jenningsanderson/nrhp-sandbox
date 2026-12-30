@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000080.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000080.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000080
-  review: pipeline/manual-review/89000080-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,32 @@ Status **finished**. GERS `163bcab8-5b7a-41a0-9280-554e404e79a6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000080 — Munsell, William O., House (Portland)**
+
+Verdict: publishable (pending separate reviewer)
+
+Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/89000080-Text.pdf` / `89000080-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+
+Evidence: Colonial/Craftsman 1.5st square weatherboard, hip roof 4 pedimented gable dormers cardinal, south full porch shed Doric columns, tripartite picture windows, polygonal bay west; photos S/W+S.
+
+Model: bespoke `pipeline/manual/89000080.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `163bcab8-5b7a-41a0-9280-554e404e79a6` (queue area 149 m2, height 10.4, floors 2, score 75.1). Eave 4.2 m, total 8.8 m, 1 modelled storey(s), roof form `hip`, front compass -90deg. Per-edge opening panels and features (porch, dorm4, bay, chim2) are literal in the script with evidence comments.
+
+Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
+
+Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
+
+Files: script `pipeline/manual/89000080.py`; packet `models/oregon/by-gers/163bcab8-5b7a-41a0-9280-554e404e79a6/` (metadata.json + model.gltf only, 66101 bytes, sha256 24a35fb209393dcd...); renders render1, render2.
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: full south porch token-sized; full columned porch + west polygonal bay added.
+
+Regenerated from bespoke `pipeline/manual/89000080.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000067.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000067.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000067
-  review: pipeline/manual-review/91000067-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `f3f81889-9386-4bb0-86e3-dc15249a3fcd`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000067 Bretnor Apartments — REVIEW**
+
+Status: **publishable**
+
+Evidence: Neo-Georgian clinker brick 4st, polygonal bays, quoins/belts, east entry.
+
+Iteration (render1 -> render2, vs photos/text): Render1 viewed south; AZ north. Render2 bays/cornice vs north photo.
+
+Gaps: Bay facets simplified.
+
+Script: `pipeline/manual/91000067.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

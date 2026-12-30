@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000663.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000663.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000663
-  review: pipeline/manual-review/92000663-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,27 @@ Status **finished**. GERS `7ec41e0d-5c73-4600-a7be-c3bb411cfdab`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92000663 Ashland Masonic Lodge Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+photos read/viewed. Stucco Georgian E facade 7 bays, pilasters/entablature, outer fanlights, storefront/flagstone/awning, 3-story front, 2-story rear hip-flat, W addition.
+
+Iteration (render1 -> render2, vs photo/text): Render1 rear hip merged with front roof, pale sloped read -> lowered hip, darker inset flat roof. Render2 7-bay stucco facade vs east photo.
+
+Gaps/held: Front 3rd-story extent approximated in rectangular footprint; party walls sparse windows. Not held — footprint matches queue evidence.
+
+Script: `pipeline/manual/92000663.py` · Renders: render1, render2
+
+### Independent review (render3)
+
+Reviewer did not sculpt this model. Verdict: **publishable** (held preserved: false).
+
+Re-read cache Text and viewed Photos pp.1,3: 45x98ft, E facade 7 bays, pilasters/entablature, outer fanlights, storefront/flagstone/awning, 3-story front flat slightly-sloping roof behind plain parapet, 2-story rear hip+flat, W addition, brick rear/fire escape. Render2 largest defect: flat front roof read as huge pitched roof, corner pilaster floating. Fixed: parapet rim around inset flat roof, pilasters inset from corners, total height 11.72. Render3 viewed: parapet frames flat roof, pilasters attached. Footprint 14.2x30.8m matches 45x98ft text, exact address+name (point 16.1m off); not held.
+
+Renders: render1, render2, render3

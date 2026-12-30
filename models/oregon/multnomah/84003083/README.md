@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003083.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003083.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003083
-  review: pipeline/manual-review/84003083-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,43 @@ Status **finished**. GERS `212b2f47-d4d7-4334-b7d9-7a766cf2eb11`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84003083 — Jewish Shelter Home (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/; embedded Text-PDF photos where Photos PDF not digitized).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Jewish Shelter Home rectangular 25x38ft full basement+2 floors+attic, bevel siding, full hip roof internal gutter, large east dormer Palladian window + small north dormer, L veranda east/south Tuscan columns, bay windows diamond panes, 2 brick chimneys, south sunroom addition, connected isolation hospital west hip; photos east/south
+
+Model: bespoke `pipeline/manual/84003083.py` rooted on the Overture footprint from
+`conflation/oregon/final28-queue.json` (area 155 m2, GERS `212b2f47-d4d7-4334-b7d9-7a766cf2eb11`).
+Eave 6.8 m, total 9.8 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+veranda/dormer underscaled; enlarged both. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/84003083.py`; packet `models/oregon/by-gers/212b2f47-d4d7-4334-b7d9-7a766cf2eb11/model.gltf` +
+`metadata.json` (113375 bytes, sha256 0b23c45f8409…).
+
+### Independent review (separate reviewer, render3)
+
+- Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/84003083-Text.pdf), nomination photos viewed (84003083-Photos.pdf), render2 compared, render3 saved.
+- Largest discrepancy fixed: merged rectangle split into east house (full hip, large east dormer) and lower west isolation-hospital mass per Sec7/photos; L-veranda east+south, bay reduced.
+- Status after review: publishable.
+- Remaining gaps: unseen/secondary elevations inferred plain where nomination text/photos do not document them; colours inferred where photos are B&W; footprint-rooted massing retained except where demoted/held above.

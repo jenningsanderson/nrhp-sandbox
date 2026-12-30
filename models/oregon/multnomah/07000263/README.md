@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000263.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000263.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000263
-  review: pipeline/manual-review/07000263-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,25 @@ footprint includes wings/additions/garage as noted in evidence; uniform eave is 
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Wilson--Chambers Mortuary (07000263) — Portland**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2st Italian Romanesque brick/terra-cotta low gable ceramic tile semicircular arches blind arcades, N Killingsworth center side-gable projecting arched vestibule, W front gable loggia hip wings, garages S/E in footprint, photo N
+- Model: 2 modelled floors, eave 6.8 m, total 10.3 m, gable roof, principal-facade azimuth 0°
+- Root: Overture footprint/GERS `7b306733-7f6e-4b58-8b99-280f59f00914`, footprint area 575 m², queue height 4.807279586791992 m / floors None, match score 79.2 (medium), NRHP point distance 2.3 m
+- Bespoke features: arch; porch_front(b,FRONT,0.3,1.8,3.6,2); crests(b,FRONT,EAVE,5)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/07000263.py`, render1, render2, `models/oregon/by-gers/7b306733-7f6e-4b58-8b99-280f59f00914/model.gltf`, `models/oregon/by-gers/7b306733-7f6e-4b58-8b99-280f59f00914/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: low tile roof lowered (TOTAL 10.3->8.7), projecting arched vestibule added, crests removed per Sec7/N photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

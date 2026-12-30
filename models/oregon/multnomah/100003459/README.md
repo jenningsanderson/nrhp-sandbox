@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003459.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003459.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003459
-  review: pipeline/manual-review/100003459-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `317390ba-668c-44c2-adc0-37984b824d4b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100003459 — McDonald, Daniel C. and Katie A., House, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st free-classic Queen Anne lap siding ground/shingles upper (teal in embedded photo),gable-front+cross gables,bay windows filigree,oriel,Palladian E,Tuscan porch columns,embedded nomination photos
+Model: eave 6.8 m, total 10.6 m; GERS 317390ba-668c-44c2-adc0-37984b824d4b; Overture footprint area 122 m2, queue height 10.5, floors 3, match score 79.9. Bespoke features in script: porch_front(b,FRONT,0.62,1.7,3.2,4);bay_front(b,FRONT,2,EAVE,0.76,2.4);chimneys(b,1,TOTAL)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/100003459.py; models/oregon/by-gers/317390ba-668c-44c2-adc0-37984b824d4b/model.gltf; models/oregon/by-gers/317390ba-668c-44c2-adc0-37984b824d4b/metadata.json; render1; render2; 100003459-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: gable-front pediment and full porch added (render plain box); wall colour corrected teal->blue per embedded photo. Script pipeline/manual/100003459.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

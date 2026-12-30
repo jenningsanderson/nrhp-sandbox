@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001038.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001038.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001038
-  review: pipeline/manual-review/88001038-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,28 @@ Footprint 15.5x31.4m matches 50x100ft lot; north edge split in two, east blank p
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001038 Arminius Hotel (Portland) — manual review**
+
+GERS: 5ffee844-fddd-4e13-b4af-ea5d5b8654af
+
+### Evidence (nomination text read + photos viewed)
+- Text: 3-story 50x100ft flat-roof, buff pressed brick, rock-faced ashlar ground story/belt, deep entablature+central pediment, north 5-bay tripartite/Palladian 3rd story, west 3 bays, south 6 plain openings/floor, east blank, west fire escape
+- Photos viewed: corner masonry block, stone ground floor, arched top windows, heavy cornice, storefronts
+
+### Gaps / simplifications
+- Render1 fix: AZ to north/west fronts, flat-roof fan replaced with slab (fan read as pitched roof); Greek-key frieze/medallion/lozenge spandrels and lettering not modeled; tripartite grouping approximated by panel rhythm
+- Height from 3-story proportions/photos; Overture heightM 14.7 higher than modeled 13.55 incl pediment
+
+### Footprint
+Footprint 15.5x31.4m matches 50x100ft lot; north edge split in two, east blank party wall respected
+
+### Iteration
+Render1 viewed against photos, largest discrepancies fixed, render2 viewed. Renders: render1, render2. Eave 12.7 m, total 13.95 m, 1428 triangles, 211860 bytes. Held: False.
+
+### Independent review (render3, reviewer did not sculpt) — FIXED publishable
+Cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed. North tripartite/Palladian density was 6 windows/floor vs text 5 bays (4x3 + paired center); now 7+7 narrow panels/floor, west 6 (1+2+3 bays), central pediment enlarged+antefix, roof slab recentered/shrunk. Footprint 492m2/15.5x31.4m matches 50x100ft, east blank respected — challenged, stands. Iterations: 3. Output: 211860 bytes, 1428 tris, eave 12.7m total 13.95m. Held: False.

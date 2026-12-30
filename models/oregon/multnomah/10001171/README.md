@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001171.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001171.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001171
-  review: pipeline/manual-review/10001171-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -268,3 +267,22 @@ embedded-photos
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**10001171 — Jacobberger, Joseph, Country House, Portland**
+
+Verdict: Publishable
+Source: Nomination text with EMBEDDED photos (Text PDF pp.36-44) viewed; separate Photos PDF not digitized
+Evidence: 3st English Arts&Crafts L-plan wood shingle, south main facade 3 intersecting gables, stone foundation/pillars, cantilevered gable casements; EMBEDDED nomination photos in Text PDF viewed (Photos PDF not digitized)
+Model: eave 8.0 m, total 11.0 m, floors 3, roof gable, front azimuth 180, GERS 1f0ff02f-68a0-4917-a03e-ec5ca70c16d9, footprint area 167 m2, queue height 8.8, queue floors 3, score 78.5. Bespoke features: band(b,0,1.6,'stone',0.14); bay_front(b,FRONT,2,EAVE,0.5,3.4); dormers_front(b,FRONT,3,EAVE,TOTAL); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/10001171.py; models/oregon/by-gers/1f0ff02f-68a0-4917-a03e-ec5ca70c16d9/model.gltf + metadata.json; render1, render2, 10001171-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: south intersecting-gable pediment added per embedded nomination photos/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

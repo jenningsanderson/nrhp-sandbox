@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001506.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001506.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001506
-  review: pipeline/manual-review/93001506-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `86041be0-5056-48d0-9f5a-0e5c6c9bd0e5`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93001506 — Madden--McCaskey House, Central Point**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos palatial bungalow clapboard central gable dormers porte cochere flat porch deck towering chimney
+Model: eave 6.4m total 9.8m roof gable, rooted in Overture footprint/GERS 86041be0-5056-48d0-9f5a-0e5c6c9bd0e5, features dorm3,porte,chimtall,flatporch.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/93001506.py; models/oregon/by-gers/86041be0-5056-48d0-9f5a-0e5c6c9bd0e5/model.gltf + metadata.json; renders render1, render2, render3

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001181.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001181.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001181
-  review: pipeline/manual-review/03001181-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,26 @@ Status **finished**. GERS `f31bdac0-dff6-4904-8f54-5a41d98dfa0a`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**03001181 Ball, Abraham and Phoebe, House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos cache read/viewed. Craftsman 1.5-story, clapboard/shingle, side gable+dormers, wrap porch E+N grouped piers, entry gable, chimneys.
+
+Iteration (render1 -> render2, vs photo): Render1 roof shallow/long, dormers/chimney oversized -> steepened ridge, shrank dormers/chimneys/piers, east-front view. Render2 vs front photo: porch/dormer Craftsman read.
+
+Gaps/held: Main block inset from porch strips within footprint; garage separate contributing, outside footprint, not modelled. Text front-direction contradiction noted, followed porch-east.
+
+Script: `pipeline/manual/03001181.py` · Renders: render1, render2
+
+### Independent review — iteration 3
+Reviewer did not sculpt. Read cache Text, viewed Photos and render2, fixed largest discrepancies in `pipeline/manual/03001181.py`, reran argument `3`, viewed render3.
+Status: **publishable** (held preserved: False)
+Fixes: Dormers enlarged to photo scale (large east gable dormer); entry gable widened/raised; porch piers thickened with bases and closed-rail caps added; broad white verge boards on N/S gable ends.
+Remaining: Porch roof slabs flat vs shallow pitch in photos; dormer positions approximated (irregular per text); garage separate contributing outside footprint not modelled.
+Renders: render1, render2, render3

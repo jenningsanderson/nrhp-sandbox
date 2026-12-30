@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002174.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002174.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002174
-  review: pipeline/manual-review/83002174-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,22 @@ Status **finished**. GERS `5d26378d-5039-411b-899a-735a32ebb5c4`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**83002174 Mizpah Presbyterian Church of East Portland — REVIEW**
+
+Status: **publishable**
+Evidence: Cache Text+Photos read/viewed. 1891 Carpenter Gothic, tan siding, reddish gables/trim+shingles, concrete basement, W gable+stained window, battlemented 44ft NW tower w/ porch/stairs, transepts, 1924 E addition near-flat roof.
+Iteration: Render1 roofs sprawling, battlements oversized; nave/transept/addition shrunk, 4 corner battlements. Render2 vs W/N photos: tower+porch, gabled nave, flat addition.
+Gaps: Tower height from text 44ft vs Overture 11.4; trefoil/kingpost detail simplified.
+Script: `pipeline/manual/83002174.py` · Renders: render1/render2
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **publishable**
+Evidence: cache Text read, Photos viewed, render2/script/REVIEW/metadata inspected; render3 viewed after fix.
+Largest discrepancy: Tower top only 4 corner posts; text/photos: continuous battlemented parapet with trefoil ornament on 44ft NW tower, porch/stairs below, W gable stained window, 1924 E flat-roof addition.
+Fix (iteration 3): Added continuous parapet walls + merlons on all 4 tower faces to 13.85m. Render3 viewed: battlements read clearly. Tower height from text 44ft stands vs Overture 11.4.
+Renders: render1/render2/render3 · Metadata iterations=3, independentReview recorded.

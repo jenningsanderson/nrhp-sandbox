@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002306.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002306.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002306
-  review: pipeline/manual-review/78002306-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,26 @@ Status **finished**. GERS `ed50c5a2-11b2-4b6b-8f72-1b3bab8802d5`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**78002306 Bank of California Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos cache read/viewed. Palazzo rusticated terra-cotta, west 5 tall arches+small rect above, frieze/bracketed cornice, tile hip, bronze portico centre arch, north small windows.
+
+Iteration (render1 -> render2, vs photo): Render1 blind panels bled through, brackets dotty, roof too red -> blank party wall, larger brackets, muted/lowered hip. Render2 vs W+N photo: 5-arch west facade + cornice + hip read.
+
+Gaps/held: South arch count from photo; Overture 20.8m rejected vs text 28/35ft dimensions.
+
+Script: `pipeline/manual/78002306.py` · Renders: render1, render2
+
+### Independent review — iteration 3
+Reviewer did not sculpt. Read cache Text, viewed Photos and render2, fixed largest discrepancies in `pipeline/manual/78002306.py`, reran argument `3`, viewed render3.
+Status: **publishable** (held preserved: False)
+Fixes: North wall corrected to arched openings + small rect above (text: plaster rusticated simulating W/S; photo N+W) instead of small-rect tiers; true arched heads (trim+glass fans), transoms and centre mullions on W/S/N arches; projecting cornice cap under hip eave.
+Remaining: South arch count 3 from photo; east party wall blank; Overture 20.8m rejected vs text 28/35ft.
+Renders: render1, render2, render3

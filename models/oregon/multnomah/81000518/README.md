@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000518.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000518.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000518
-  review: pipeline/manual-review/81000518-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `9fa3bbe0-305d-4fbc-9a8b-6b40b0928d20`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000518 — Maegly, A. H., House, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Prairie stucco low hip tile porte cochere corner piers ribbon windows frieze oriels
+Model: eave 6.2m total 8.2m roof hip, rooted in Overture footprint/GERS 9fa3bbe0-305d-4fbc-9a8b-6b40b0928d20, features porte,oriels,frieze,piers.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/81000518.py; models/oregon/by-gers/9fa3bbe0-305d-4fbc-9a8b-6b40b0928d20/model.gltf + metadata.json; renders render1, render2, render3

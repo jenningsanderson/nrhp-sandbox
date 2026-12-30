@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000828.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000828.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000828
-  review: pipeline/manual-review/01000828-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `18ced1e2-cec8-42f7-b59a-65fc9e5774ba`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**01000828 — Nicolai--Cake--Olson House, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Nicolai-Cake-Olson 1905-06 Arts&Crafts 2.5st stucco over shingles 40x30ft,side gable low-pitched wide bracketed eaves,S asymmetrical 1st entrance porch W half Doric half-cols stucco piers shed roof,ribbon casements,2nd bays,W 1st bay shed roof,basement garage,photo S+W elevations
+Model: eave 6.6 m, total 9.4 m, 2 modelled floor(s), gable roof; GERS 18ced1e2-cec8-42f7-b59a-65fc9e5774ba; Overture footprint area 154 m2, queue height 10.1, floors 2, match score 81.8. Bespoke features in script: porch_front(b,FRONT,0.5,2.0,3.1,3); bay_front(b,FRONT,2,EAVE,0.78,2.8); chimneys(b,1,TOTAL)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/01000828.py; models/oregon/by-gers/18ced1e2-cec8-42f7-b59a-65fc9e5774ba/model.gltf; models/oregon/by-gers/18ced1e2-cec8-42f7-b59a-65fc9e5774ba/metadata.json; render1; render2; 01000828-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: low-pitched side gable (TOTAL 9.4->8.7), entrance porch widened per S photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

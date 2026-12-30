@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000016.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000016.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000016
-  review: pipeline/manual-review/93000016-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -233,3 +232,30 @@ Status **finished**. GERS `710d2ff8-0aaf-4523-83ea-1fe9e57d8ea6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93000016 — Mills, Warren, House, Klamath Falls**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st Eastlake cottage wood frame daylight basement, gable/hip roofs, SE asymmetrical facade centred entry recessed between slanted bay and screened porch, turned porch columns, imbricated/fishscale gable shingles sunburst frieze basketweave, hooded bracketed square east bay; photos front SE, bay detail, east side
+Model: eave 4.8 m, total 8.4 m, floors 2, roof gable-front, front azimuth 135, GERS 710d2ff8-0aaf-4523-83ea-1fe9e57d8ea6, footprint area 146 m2, queue height 5.338195323944092, queue floors None, score 77.4. Bespoke features: bay_front(b,FRONT,2,EAVE,side=-0.35,size=3.6); porch_front(b,FRONT,0.55,2.5,3.3,4); pediment_front(b,FRONT,EAVE,TOTAL-0.1,width_frac=0.55,depth=0.9); band(b,4.35,4.8,'accent',0.1)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: slanted bay detached from facade, porch shallow, chimney buried; repositioned bay onto facade, deepened porch, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/93000016.py; models/oregon/by-gers/710d2ff8-0aaf-4523-83ea-1fe9e57d8ea6/model.gltf + metadata.json; render1, render2, 93000016-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/93000016-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/93000016-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: openings modelled two full floors on a 1.5-storey cottage over a daylight basement, doubling the facade rows; set one opening floor, slanted bay/screened porch retained.
+
+Regenerated from bespoke `pipeline/manual/93000016.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

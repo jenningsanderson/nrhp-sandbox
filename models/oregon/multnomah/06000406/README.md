@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000406.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000406.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000406
-  review: pipeline/manual-review/06000406-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,31 @@ Status **finished**. GERS `261a7531-dfab-4214-88bd-ff19f7d685be`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **PUBLISHABLE** (held=false) | Verdict: **PUBLISHABLE** (held=false) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**06000406 Mallory Hotel, Portland — manual model review**
+
+Verdict: **PUBLISHABLE** (held=false)
+
+### Evidence
+Nomination Text (31pp, S7 read) + Photos (54pp, first 18 viewed + corner full page). 1912 8-story Neo-Classical Revival, H atop full-parcel base (footprint is H), tan brick, paired 1/1 windows, beltcourse, 8th stucco band, bracketed cornice, ground tripartite, east marquee entrance + fire-escape balconies, south secondary entrance/blade sign. Queue 929m2, 30.1m/8fl.
+
+### Iterations (render1 -> render2, both viewed)
+R1 fan roof triangles across lightwell, grey base, sparse windows. Fixed ear-clipped H roof cap, tan rusticated base, denser paired windows, SE azimuth. R2 viewed: 8-story tan H block, cornice/bands, marquee; painter render shows far windows through roof (render artifact, geometry capped).
+
+Renders: render1, render2. Script: `pipeline/manual/06000406.py` (bespoke, Overture footprint-rooted via B class, no generic generator, no photo textures).
+
+### Gaps
+A:B:B rhythm/balconies simplified; MALLORY sign lettering omitted (bulkhead only).
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **PUBLISHABLE** (held=false)
+
+Evidence: Cache Text S7 read (8-story, H atop full-parcel base, east 3-bay A:B:B, marquee, beltcourse/cornice) + Photos viewed (east, corner, south H legs).
+
+Largest fix (render2 -> render3, render3 viewed): Roof cap rebuilt as subdivided ear-clip of exact H footprint (render2 open tray/far windows through roof); rooftop bulkhead segmented. Render3 solid cap, H notch retained at edges.
+
+Remaining gaps: Windows read wider/squarer than paired 1/1 in photos; A:B:B/balconies simplified; MALLORY sign lettering omitted; small far-window slivers remain in painter render only.

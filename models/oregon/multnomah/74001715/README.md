@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001715.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001715.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001715
-  review: pipeline/manual-review/74001715-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,32 @@ Status **finished**. GERS `de187af9-f220-4027-8aef-2d40211ebac3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**74001715 Watzek, Aubrey R., House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos read/viewed. Yeon 1937 single-story wood wings, gables, blank street wall, courtyard+reflecting pool, window walls/posts, brick chimney. Wings composed around footprint courtyard hole.
+
+Iteration (render1 -> render2, vs photo): Render1 read as one bar, court invisible; changed azimuth into court, lightened roof, saturated glazing/pool.
+
+Gaps/held: Footprint includes garden walls; wing partitions inferred from hole+photos.
+
+Script: `pipeline/manual/74001715.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Reflecting pool/courtyard invisible, roof slabs overhung court, glazing oversaturated.
+
+Fix: Raised/enlarged pool rim+water on court paving, reduced roof overhang/ridge, desaturated glazing, AZ140->225 into courtyard. Reran `python3 pipeline/manual/74001715.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **publishable**.

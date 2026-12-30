@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005723.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005723.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005723
-  review: pipeline/manual-review/100005723-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -184,3 +183,31 @@ Status **finished**. GERS `38dba975-a9c1-4cb0-bc24-052212ff6d57`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100005723 Darcelle XV - manual model review**
+
+Status: publishable
+GERS: 38dba975-a9c1-4cb0-bc24-052212ff6d57
+Script: pipeline/manual/100005723.py
+Packet: models/oregon/by-gers/38dba975-a9c1-4cb0-bc24-052212ff6d57/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: substitute-nomination
+
+### Evidence read/viewed
+Substitute nomination (NPS not digitized) read + photos viewed: 3-story off-white brick 1910 Foster Hotel, flat parapet roof, west storefronts, Darcelle two bays with x-transom, blade sign, entry canopy; footprint is whole building.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Nomination focuses on ground-floor venue; upper-floor bay rhythm from elevation drawing/photos; lightwells not modelled.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

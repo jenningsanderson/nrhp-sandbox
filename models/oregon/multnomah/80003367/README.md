@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003367.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003367.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003367
-  review: pipeline/manual-review/80003367-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -233,3 +232,30 @@ Status **finished**. GERS `e253f731-47ce-45da-b188-0cd2f07a8c68`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003367 — Hexter, Levi, House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Queen Anne wood frame 36x54ft daylight basement, steep hip composition roof front hip dormer, gable-capped projections, fishscale/weatherboard textures, front porch gable sunburst, 2-storey porch brackets, 3 corbeled chimneys; photos north front, east, south, porch detail
+Model: eave 7.4 m, total 10.8 m, floors 2, roof hip, front azimuth 0, GERS e253f731-47ce-45da-b188-0cd2f07a8c68, footprint area 214 m2, queue height 7.9, queue floors 2, score 77.7. Bespoke features: porch_front(b,FRONT,0.72,2.6,3.6,4); pediment_front(b,FRONT,3.6,5.0,width_frac=0.45,depth=2.4); balconies_front(b,FRONT,2,EAVE,count=1); dormers_front(b,FRONT,1,EAVE,TOTAL); bay_front(b,FRONT,2,EAVE,side=0.22,size=3.2)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: front porch/gable too small; widened/deepened porch + porch gable, raised chimneys. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/80003367.py; models/oregon/by-gers/e253f731-47ce-45da-b188-0cd2f07a8c68/model.gltf + metadata.json; render1, render2, 80003367-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/80003367-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/80003367-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: steep-pitched hip and gable-capped front porch read low/flat; raised the ridge, deepened the porch gable and enlarged the front window bay.
+
+Regenerated from bespoke `pipeline/manual/80003367.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

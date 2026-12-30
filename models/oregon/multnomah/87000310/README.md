@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000310.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000310.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000310
-  review: pipeline/manual-review/87000310-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `fecfeef3-1e1b-41db-9e7b-b6aeb734b557`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000310 — Pipes, Martin Luther, House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st English Cottage rough stucco steep bellcast gables weatherboard gable ends, east central gable recessed entry cross beams, T-plan living wing west bay; photo entrance/front
+Model: eave 5.0 m, total 8.8 m, floors 1, roof gableF, front azimuth 90, GERS fecfeef3-1e1b-41db-9e7b-b6aeb734b557, footprint area 187 m2, queue height 5.6, queue floors 2, score 78.0. Bespoke features: porch_front(b,FRONT,0.45,1.9,3.0,3); dormers_front(b,FRONT,2,EAVE,TOTAL); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; dormers_front(b,FRONT,2 -> dormers_front(b,FRONT,1. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/87000310.py; models/oregon/by-gers/fecfeef3-1e1b-41db-9e7b-b6aeb734b557/model.gltf + metadata.json; render1, render2, 87000310-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: east central-gable pediment + entry porch deepened per photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

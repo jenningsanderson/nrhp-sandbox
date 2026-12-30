@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000061.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000061.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000061
-  review: pipeline/manual-review/89000061-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `07f82018-80ea-4008-afd5-d76e0780fdd7`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000061 — Marshall--Wells Company Warehouse No. 2, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Chicago warehouse 7st concrete full block 16 bays pilasters arch panels cornices NE tower water tower
+Model: eave 22.6m total 24.0m roof flat, rooted in Overture footprint/GERS 07f82018-80ea-4008-afd5-d76e0780fdd7, features towerNE,watertower,cornice,archpanels.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/89000061.py; models/oregon/by-gers/07f82018-80ea-4008-afd5-d76e0780fdd7/model.gltf + metadata.json; renders render1, render2, render3

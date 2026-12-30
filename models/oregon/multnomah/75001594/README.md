@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001594.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001594.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001594
-  review: pipeline/manual-review/75001594-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,30 @@ Footprint bbox 38.1x37.4m rotated -21deg, area 846m2 vs text 94x98ft=855m2: good
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**75001594 First Congregational Church, Portland — manual review (Oregon tranche 1, sculpt 4/5)**
+
+Sources: nomination Text + Photos PDFs fetched cache-first sequentially to
+`conflation/oregon/cache/75001594-Text.pdf` / `75001594-Photos.pdf`, text read
+(pdftotext), photo pages rendered and viewed. Bespoke script
+`pipeline/manual/75001594.py` via `_oregon_builder.py` + `_or4_helpers.py`,
+rooted in Overture footprint/GERS `77a416cc-1720-4d15-851d-d57cd5bf8329`. No generic generator, no photo textures.
+
+View compared: front elevation, tall tower right/domned turret left. Matched: basalt, Greek-cross roofs, tall domed tower, huge arched stained window, triple doors.
+
+### Iteration 1 -> 2
+cross-roof lowered, domes lightened to stone accent. Renders: render1, render2 (render2 viewed
+against nomination photos; painter-sort diagonal shading on flat slabs is
+render-only, glTF is double-sided).
+
+### Remaining gaps / flags
+smaller towers removed 1940 per text but domed turret in photos - modelled as photographed, flagged. Evidence, footprint mismatch and provenance in packet
+`models/oregon/by-gers/77a416cc-1720-4d15-851d-d57cd5bf8329/metadata.json` (iterations=2).
+
+### Independent review (render3) — publishable
+Reviewer did not sculpt. Cache nomination Text read (pdftotext) + Photos pages rendered/viewed + render2 viewed. Largest: render2 azimuth hid front elevation; basalt near-black; huge arched window undersized, base arcade missing; domes 3-tier cauliflower. Fixed: AZ 125->180 (front window+doors between towers), stone/roof lightened, window 4.2->5.6m wide + 5 base arches, 6-tier domes. Render3 viewed vs front photo. Remaining: smaller-tower text/photo conflict flagged (modelled as photographed); ornament/tracery simplified; dome tiers still ringed.
+Metadata iterations=3, renders render1-3.

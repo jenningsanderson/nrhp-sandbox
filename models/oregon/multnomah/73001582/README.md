@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001582.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001582.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001582
-  review: pipeline/manual-review/73001582-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,32 @@ Status **finished**. GERS `582abab3-97fb-49f1-a775-2aa8e738cfc3`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**73001582 Pioneer Courthouse — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos cache read/viewed (facade/interior). Stone block+1903 wings, rusticated basement, arched/tall/square window tiers, pedimented centres, hip roof, octagonal cupola.
+
+Iteration (render1 -> render2, vs photo): Render1 pediments/cupola too small; raised pediment, enlarged/lightened cupola, lowered ridge. Render2 reads as pedimented stone courthouse vs facade photo.
+
+Gaps/held: Pilasters simplified; cupola from text (absent in some eras).
+
+Script: `pipeline/manual/73001582.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Pediments small floating triangles, cupola squat, only 2 chimneys vs text 4 per east/west side.
+
+Fix: Widened/raised pediments with sloped roof returns, taller glazed cupola drum+dome, 8 roof-rooted chimneys. Reran `python3 pipeline/manual/73001582.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **publishable**.

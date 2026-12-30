@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004161.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004161.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004161
-  review: pipeline/manual-review/100004161-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,27 @@ Status **finished**. GERS `7e0d0298-ae11-4dc1-9bec-4be1455ff8af`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100004161 Amundsen House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text read; Photos .bad/not digitized — SUBSTITUTE Oregon Heritage/Wikipedia labelled. 1961 Wrightian/Usonian flat intersecting roofs, cedar board-batten, floor-ceiling/clerestory glass, sandstone chimney, S carport stone wall.
+
+Iteration (render1 -> render2, vs photo/text): Render1 clerestory glass box read as blue roof slab -> cedar volume + glass side panels + wider cap. Render2 horizontal flat-roof Usonian massing.
+
+Gaps/held: Carport enclosed in footprint shown as dark recess; heights est. above Overture 3.4. Not held — footprint matches queue evidence.
+
+Script: `pipeline/manual/100004161.py` · Renders: render1, render2
+
+### Independent review (render3)
+
+Reviewer did not sculpt this model. Verdict: **publishable** (held preserved: false).
+
+Re-read cache Text pp.4-7 (scanned PDF, rendered pages; Photos .bad, substitute labelled). Text: clerestory windows on all facades between intersecting flat rooflines, sandstone chimney N of recessed E entry, S carport stone wall, 83x50ft. Render2 largest defect: solid cedar clerestory box. Fixed: glass clerestory band all round with trim piers, walls-only so cap paints correctly. Render3 viewed: glass band reads under clerestory cap. Footprint width ~50ft matches text; N-S extent longer than 83ft text figure (carport/shed inclusion unclear) but point-in + exact address; not held, gap noted.
+
+Renders: render1, render2, render3

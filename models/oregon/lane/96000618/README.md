@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000618.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000618.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000618
-  review: pipeline/manual-review/96000618-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `e8567578-a6bd-45b4-adf2-5546fab3c008`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96000618 — Woodmen of the World Hall, Eugene**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: Woodmen Hall 1932 Art Deco/Spanish stucco concrete,1st auditorium tall volume,S primary facade 8th Ave,central arched entry stepped/gabled parapet,small windows,photo S/E elevations white stucco
+Model: eave 6.8 m, total 7.8 m, 1 modelled floor(s), flat roof; GERS e8567578-a6bd-45b4-adf2-5546fab3c008; Overture footprint area 518 m2, queue height 8.441961288452148, floors None, match score 82.9. Bespoke features in script: pediment_front(b,FRONT,6.8,7.9,0.34,0.5); band(b,6.2,6.85,'trim',0.15)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/96000618.py; models/oregon/by-gers/e8567578-a6bd-45b4-adf2-5546fab3c008/model.gltf; models/oregon/by-gers/e8567578-a6bd-45b4-adf2-5546fab3c008/metadata.json; render1; render2; 96000618-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: stepped/gabled parapet pediment enlarged, arched entry emphasized. Regenerated bespoke script (no procedural generator), render3 saved: render3.

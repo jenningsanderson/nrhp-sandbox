@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001147.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001147.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001147
-  review: pipeline/manual-review/05001147-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `7c8610eb-8681-4846-8037-b2331fe1c38b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**05001147 — McAvinney Fourplex, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photo Neoclassical fourplex weatherboard 4 Ionic columns full porches both stories
+Model: eave 7.2m total 9.6m roof hip, rooted in Overture footprint/GERS 7c8610eb-8681-4846-8037-b2331fe1c38b, features columns4,porch2.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/05001147.py; models/oregon/by-gers/7c8610eb-8681-4846-8037-b2331fe1c38b/model.gltf + metadata.json; renders render1, render2, render3

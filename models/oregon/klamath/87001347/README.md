@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001347.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001347.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001347
-  review: pipeline/manual-review/87001347-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,32 @@ Status **finished**. GERS `49ec490e-630a-4ff4-81f8-d879b52b1dc2`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87001347 Crater Lake Superintendent's Residence — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos read/viewed. Battered stone 1st story, steep shingle gables, board-batten gable ends, dormers, shed dormer, rubble chimney, terrace. Cross footprint composed centre+N/S wings.
+
+Iteration (render1 -> render2, vs photo): Render1 chimney towered, dormers buried; slimmed/lowered chimney, enlarged dormers.
+
+Gaps/held: Boulder coursing not modelled.
+
+Script: `pipeline/manual/87001347.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Near-black roof slab and pale smooth stone vs photo weathered light shingles over boulder walls; ridges/chimney too tall.
+
+Fix: Lightened shingle roof, darkened stone/wood, lowered ridges (7.4/7.0/6.0->6.9/6.5/5.4) and chimney to 7.45m. Reran `python3 pipeline/manual/87001347.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **publishable**.

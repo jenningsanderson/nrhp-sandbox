@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001595.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001595.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001595
-  review: pipeline/manual-review/75001595-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `7aa36adb-07b3-466d-a48e-c8b07ec51583`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable, not held. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**75001595 Union Station, Portland — manual review**
+
+Sources: Text description + Photos pp1/3/5 viewed (red brick hip roofs/dormers, clock tower pyramidal cap, chimney, apse).
+
+Iteration: Render1 tower/chimney detached from footprint band: tower moved to (-4,-4) on main axis, chimney to apse wing. Render2 viewed: tower rooted, long hip-roof complex + apse read.
+
+Gaps/held: Footprint = whole complex incl sheds; uniform walls/single hip simplify 1-3st blocks; tower bay approximate. Publishable, not held.
+
+Script: pipeline/manual/75001595.py; renders render1 / render2. Independent review done (iteration 3, below).
+
+Independent review (iteration 3, reviewer did not sculpt): Sources: Cache Text S7 + Photos pp1/3/5/7 viewed; render2 viewed; reviewer did not sculpt.
+Fixes: Clock tower slimmed: shaft to 34m, small sign stage w/ clock faces 4 sides, shallow pyramidal cap + finial to 45.7m (render2 oversize dark box + 10m pyramid); roof/wall colour separation; dormers enlarged.
+Render3 viewed: render3. Remaining gaps: Footprint is whole complex incl sheds; uniform walls/single hip simplify 1-3st blocks; tower bay approximate.
+Verdict: publishable, not held.

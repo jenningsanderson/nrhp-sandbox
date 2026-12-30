@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000543.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000543.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000543
-  review: pipeline/manual-review/85000543-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,31 @@ Status **finished**. GERS `d08421d8-2bc1-415f-a8cf-31bca9b7a4f7`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable** (held preserved: false). independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85000543 US Post Office--St. John's Station, Portland — REVIEW**
+
+Status: **publishable**
+
+Evidence: Substitute (no cache nomination; NOT nomination-photo-reviewed): Oregon Heritage record + architecture summary read, exterior photo viewed. Buff brick single story on granite raised basement, 5-bay Palladian-arch front, teal frieze, terra cotta cornice, flat parapet roof.
+
+Iteration (render1 -> render2, vs substitute photo): Render1 viewed rear; changed to NE front/SE side, inset roof, lowered arches below frieze. Render2 matches photo front.
+
+Gaps/held: Overture floors=2 contradicted (1 story+basement, modelled so); rear windows inferred. No cached nomination Text/Photos in conflation/oregon/cache for this ref and NPS not fetched per instruction; substitute sources labelled in metadata materials. 
+
+Script: `pipeline/manual/85000543.py` · Renders: render1, render2
+
+### Independent review (iteration 3)
+
+Verdict: **publishable** (held preserved: false).
+
+Evidence: Nomination Text read (buff brick/granite base, 2 Palladian each side of arched entry, SE 3, rear 4 + dock 1, terra-cotta cornice/fluted frieze, skylights, SW chimney) + Photos viewed (front, street view). Sculptor had missed cache.
+
+Fixes vs render2: SE facade 2->3 Palladian, side/rear 3->4, dock rear single Palladian; widened Palladian fanlight windows; teal frieze->fluted terra-cotta frieze; added roof skylights + SW brick chimney (total height 8.6 at chimney).
+
+Render3 viewed and checked; remaining gaps: Rosette medallions/keystone/eagle transom simplified; rear dock/ramp not modelled; Overture floors=2 contradicted (1 story+basement).
+
+Renders: render1, render2, render3

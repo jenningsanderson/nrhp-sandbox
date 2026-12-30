@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000365.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000365.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000365
-  review: pipeline/manual-review/87000365-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `af0375c3-611a-44a6-afa1-e1a74f6dc698`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**87000365 — Lundburg, George H., House, Grants Pass**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos Craftsman 2.5st siding hip bracket eaves central dormer porch triple columns deck polygonal bay chimneys
+Model: eave 6.6m total 9.4m roof hip, rooted in Overture footprint/GERS af0375c3-611a-44a6-afa1-e1a74f6dc698, features porch3col,dorm1,bay,chim2.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/87000365.py; models/oregon/by-gers/af0375c3-611a-44a6-afa1-e1a74f6dc698/model.gltf + metadata.json; renders render1, render2, render3

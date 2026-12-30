@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001565.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001565.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001565
-  review: pipeline/manual-review/91001565-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,48 @@ Status **finished**. GERS `c67b0fd6-f440-4f4d-aa49-83a9d1711352`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91001565 — Dorris Apartments (Eugene)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2st apartments west-facing rectangular, complex gable composition shingles, peach stucco/beveled siding, dormers half-timber brackets overhanging gables, 4 projecting front bays intersecting gables; photo NE corner
+
+Model: bespoke `pipeline/manual/91001565.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 333 m2, GERS `c67b0fd6-f440-4f4d-aa49-83a9d1711352`).
+Eave 6.4 m, total 10.2 m.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+render1: complex gable shallow, dormers small; ridge raised. Renders:
+render1, render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/91001565.py`; packet `models/oregon/by-gers/c67b0fd6-f440-4f4d-aa49-83a9d1711352/model.gltf` +
+`metadata.json` (171566 bytes, sha256 64363a472253…).
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 nomination text and viewed nomination photos/substitute
+and render2 before fixing. Largest discrepancy / fix: four projecting front bays with intersecting gables were buried dormers on a long slab; front bay/gablet rhythm and enlarged dormers added.
+
+Regenerated from bespoke `pipeline/manual/91001565.py`; render3:
+render3 (z-buffer preview). No
+procedural/generator output. Unseen elevations remain undocumented
+inference as noted above.

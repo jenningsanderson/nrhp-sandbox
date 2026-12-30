@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000143.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000143.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000143
-  review: pipeline/manual-review/91000143-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,26 @@ Status **finished**. GERS `2012eda3-ac9d-4299-8905-5b8c0015bb48`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000143 Ball-Ehrman House — REVIEW**
+
+Status: **publishable**
+
+Evidence: Text+Photos cache read/viewed. English Cottage stucco, rolled-eave clipped-gable thatch roof, end gables, north porch, south bay, dormers, 3 chimneys w/ pots.
+
+Iteration (render1 -> render2, vs photo): Render1 east sweep huge/dormers misplaced/roof mis-centred on footprint -> shrank sweep, east dormers to east end, re-centred roof on U/V footprint extent. Render2 vs north/west photos: steep rolled roof + porch + chimney read.
+
+Gaps/held: Rolled eave 2-segment profile; ivy omitted; garage separate contributing outside footprint.
+
+Script: `pipeline/manual/91000143.py` · Renders: render1, render2
+
+### Independent review — iteration 3
+Reviewer did not sculpt. Read cache Text, viewed Photos and render2, fixed largest discrepancies in `pipeline/manual/91000143.py`, reran argument `3`, viewed render3.
+Status: **publishable** (held preserved: False)
+Fixes: Rolled-eave roof pulled to wall line and shortened (eave v8.7, u+/-10.9) with clipped-gable caps realigned - disjoint roof planes/gable hole in render2 closed; chimneys slimmed; north porch widened with thicker posts; semicircular south bay windows added.
+Remaining: Rolled eave 2-segment profile; ivy omitted; east patio sweep simplified; garage separate contributing outside footprint.
+Renders: render1, render2, render3

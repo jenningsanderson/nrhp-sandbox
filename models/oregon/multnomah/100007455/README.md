@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007455.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007455.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007455
-  review: pipeline/manual-review/100007455-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -128,3 +127,31 @@ Status **finished**. GERS `a5631b3b-056f-4895-a5e5-70e11aa9446f`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100007455 Dean’s Beauty Salon and Barber Shop - manual model review**
+
+Status: publishable
+GERS: a5631b3b-056f-4895-a5e5-70e11aa9446f
+Script: pipeline/manual/100007455.py
+Packet: models/oregon/by-gers/a5631b3b-056f-4895-a5e5-70e11aa9446f/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: substitute-nomination
+
+### Evidence read/viewed
+Substitute nomination (Portland efiles; NPS not digitized) read + photos viewed: 1-story 1956 rectangular, Roman brick south facade, flat roof low parapet, two doors, plate-glass ribbon, east inset sloped windows with planter, blade sign, tilt-up concrete sides.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+East sloped glazing modelled vertical; transom AC units omitted.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000171.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000171.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000171
-  review: pipeline/manual-review/96000171-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `e43d2608-9e1a-409d-9970-6d8519a38d5b`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96000171 — Dorris, Benjamin Franklin, House, Eugene**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2st Italianate L-plan weatherboard 1st/decorative shingles 2nd,hipped roof 7.5/12 flat metal centre,wrap front porch,tall sash,photo S/N-W
+Model: eave 6.8 m, total 9.8 m; GERS e43d2608-9e1a-409d-9970-6d8519a38d5b; Overture footprint area 257 m2, queue height 5.597441673278809, floors None, match score 79.7. Bespoke features in script: porch_front(b,FRONT,0.82,1.9,3.2,6);chimneys(b,1,TOTAL);bay_front(b,FRONT,2,EAVE,0.76,2.6)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/96000171.py; models/oregon/by-gers/e43d2608-9e1a-409d-9970-6d8519a38d5b/model.gltf; models/oregon/by-gers/e43d2608-9e1a-409d-9970-6d8519a38d5b/metadata.json; render1; render2; 96000171-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: wrap porch widened/deepened, hip roof pitch raised TOTAL 9.8->10.8 (7.5/12 pitch per Section 7). Script pipeline/manual/96000171.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000201.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000201.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000201
-  review: pipeline/manual-review/98000201-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `f7f13864-93ed-4be2-976b-bde1ca62f6d0`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**98000201 — Jeanne Manor Apartment Building, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+photos 7st Moderne tan brick U Park facade 8 bays 7 pilasters stepped corners corner windows deco entry pediment
+Model: eave 23.6m total 25.2m roof flat, rooted in Overture footprint/GERS f7f13864-93ed-4be2-976b-bde1ca62f6d0, features pilasters,pediment,archdoor.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/98000201.py; models/oregon/by-gers/f7f13864-93ed-4be2-976b-bde1ca62f6d0/model.gltf + metadata.json; renders render1, render2, render3

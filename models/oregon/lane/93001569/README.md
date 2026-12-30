@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001569.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001569.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001569
-  review: pipeline/manual-review/93001569-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -233,3 +232,30 @@ Status **finished**. GERS `3c0a345a-a163-40a8-99ca-87ae2448c141`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Publishable after independent review. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93001569 — Stewart, LaSells D., House, Cottage Grove**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st clapboard bungalow, north 3-bay facade, jerkinhead side-gable composition roof, central jerkinhead front dormer, rear shed dormer, boxed eaves, brick chimney by dormer valley; photos front/front-oblique/side
+Model: eave 3.6 m, total 6.8 m, floors 1, roof gable-side, front azimuth 0, GERS 3c0a345a-a163-40a8-99ca-87ae2448c141, footprint area 160 m2, queue height 5.411159038543701, queue floors None, score 78.0. Bespoke features: dormers_front(b,FRONT,1,EAVE,TOTAL); porch_front(b,FRONT,0.34,1.7,2.9,2); band(b,3.35,3.6,'trim',0.14)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo: central dormer/porch too small, chimney buried; widened porch, raised chimney. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/93001569.py; models/oregon/by-gers/3c0a345a-a163-40a8-99ca-87ae2448c141/model.gltf + metadata.json; render1, render2, 93001569-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Publishable after independent review.
+
+Re-read Section 7 from `conflation/oregon/cache/93001569-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/93001569-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: central jerkinhead dormer and gabled entry porch read as a tiny dormer/flat slab in render2; rebuilt it as a broad central dormer at the photo proportions.
+
+Regenerated from bespoke `pipeline/manual/93001569.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

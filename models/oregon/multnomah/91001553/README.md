@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001553.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001553.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001553
-  review: pipeline/manual-review/91001553-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `f90ab17b-c0b0-42a3-8e50-b0d033a69587`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91001553 Brown Apartments — REVIEW**
+
+Status: **publishable**
+
+Evidence: American Renaissance U court east, oriel stacks, belt courses, portal.
+
+Iteration (render1 -> render2, vs photos/text): Render1 court hidden; AZ east. Render2 wings/oriels vs photo.
+
+Gaps: Wing widths approximated in rotated U.
+
+Script: `pipeline/manual/91001553.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

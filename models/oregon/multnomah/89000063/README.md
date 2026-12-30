@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000063.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000063.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000063
-  review: pipeline/manual-review/89000063-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,42 @@ Status **finished**. GERS `d14dcd45-7f13-4842-b044-9827c628e40c`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000063 — Gilliland, Lewis T., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 1910 Gilliland Craftsman 1.5st U-plan shingle-clad, rock-faced sandstone pergola entrance court S flanked projecting gable ends, E large porch, rear kitchen addition N, multi-pane windows stone fireplace chimney; photo twin gables pergola court
+
+Model: bespoke `pipeline/manual/89000063.py` rooted on the Overture footprint from
+`conflation/oregon/final27-queue.json` (area 280 m2, GERS `d14dcd45-7f13-4842-b044-9827c628e40c`).
+Eave 5.0 m, total 8.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+stone fireplace chimney; also N/S render azimuth corrected where porch/front was hidden in render1.
+Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/89000063.py`; packet `models/oregon/by-gers/d14dcd45-7f13-4842-b044-9827c628e40c/model.gltf` +
+`metadata.json` (145159 bytes, sha256 d800c185455e…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 re-read (cache conflation/oregon/cache/89000063-Text.pdf), nomination photos viewed (conflation/oregon/cache/89000063-Photos.pdf), render2 compared, render3 saved.
+Largest discrepancy fix: wall lightened to white shingle photo, south pergola court added, stone chimney enlarged. Regenerated bespoke script (no procedural generator), render3 saved: render3.

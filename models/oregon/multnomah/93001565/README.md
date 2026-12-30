@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001565.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001565.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001565
-  review: pipeline/manual-review/93001565-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -152,3 +151,31 @@ Status **finished**. GERS `14985cab-af80-4566-b790-43cb78d72c63`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93001565 Haycox, Ernest, Estate - manual model review**
+
+Status: publishable
+GERS: 14985cab-af80-4566-b790-43cb78d72c63
+Script: pipeline/manual/93001565.py
+Packet: models/oregon/by-gers/14985cab-af80-4566-b790-43cb78d72c63/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-scanned-text-page-images+photos
+
+### Evidence read/viewed
+Scanned text read + photos: centre 32x60ft 2-story white brick Georgian, 1.5-story wings + east service/garage, north projecting bay Palladian, paired 6/6 black shutters, south 2-story portico curved bay, parapet chimneys.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Long footprint includes wings; centre block rooted at centroid, wing heights simplified.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

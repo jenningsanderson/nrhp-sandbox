@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000023.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000023.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000023
-  review: pipeline/manual-review/93000023-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -132,3 +131,31 @@ Status **finished**. GERS `c488fd24-8201-48bf-b252-57963ccf68e3`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93000023 Hancock Street Fourplex - manual model review**
+
+Status: publishable
+GERS: c488fd24-8201-48bf-b252-57963ccf68e3
+Script: pipeline/manual/93000023.py
+Packet: models/oregon/by-gers/c488fd24-8201-48bf-b252-57963ccf68e3/metadata.json + model.gltf
+Renders: render1, render2, render3
+Source: nomination-scanned-text-page-images+photos
+
+### Evidence read/viewed
+Scanned text read + photos: 2-story English Cottage, stucco ground / combed cedar shingle upper, multi-gable rolled eaves, eyebrow dormers, centre porch swept hood, brick end chimneys, cross gable rear.
+
+### Iterations
+1. Sculpted from nomination text + photos (substitute/text-only labelled above where applicable), rooted in Overture footprint; render1 compared with nomination photos.
+2. Fixed largest render-vs-photo discrepancies: feature placement/orientation (porches, towers, dormers, signs, columns), roof height/form, floating or detached elements removed or reseated.
+3. Independent-review pass (same agent at depth 2/2 - child reviewers not possible, labelled honestly): re-read evidence, viewed render2 against photos/notes, fixed remaining floating/misplaced features; render3.
+
+### Gaps / held
+Rolled thatch eaves approximated; shutters crescent cutouts omitted.
+No held flag; footprint accepted with any mismatch noted in metadata.
+Footprint mismatch: null
+
+Unseen elevations are undocumented and were not invented beyond regular rhythm where labelled; no photo textures; Overture footprint/GERS only roots/orients the model, NRHP text/photos are canonical for form.

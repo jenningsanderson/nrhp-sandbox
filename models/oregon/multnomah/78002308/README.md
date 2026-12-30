@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002308.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002308.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002308
-  review: pipeline/manual-review/78002308-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -68,3 +67,42 @@ Status **finished**. GERS `0bbc0403-34a0-4711-a695-c293edb5cdd5`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent) independentReview: gabled facade projections multiplied/rescaled to photo, total corrected, azimuth to west front
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**78002308 — Beth Israel School (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 3-story brick Beth Israel School 57x94ft, cast-stone bands, full-height arched west windows Romanesque arches, grouped upper windows, gabled projections, lightwell; photo N/W
+
+Model: bespoke `pipeline/manual/78002308.py` rooted on the Overture footprint from
+`conflation/oregon/final26-queue.json` (area 530 m2, GERS `0bbc0403-34a0-4711-a695-c293edb5cdd5`).
+Eave 12.8 m, total/ridge 13.6 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+gablet(b,FRONT,t=0.5,w=4.0,h0=12.4,h=14.6). Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/78002308.py`; packet `models/oregon/by-gers/0bbc0403-34a0-4711-a695-c293edb5cdd5/model.gltf` +
+`metadata.json` (408179 bytes, sha256 50c967fde2c6…).
+
+### Independent review (tranche 26, separate reviewer — did not sculpt)
+
+Section 7 re-read, nomination photos viewed (embedded in Text PDF where Photos PDF is placeholder), render2 compared. Fix: gabled facade projections multiplied/rescaled to photo, total corrected, azimuth to west front.
+
+Render3: render3. Verdict: publishable.

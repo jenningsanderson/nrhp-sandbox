@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003741.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003741.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003741
-  review: pipeline/manual-review/82003741-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,39 @@ Status **finished**. GERS `e282d1c6-bb03-4762-96f9-1873d49e1015`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003741 — Ayer-Shea House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: Colonial Revival 1892 Whidden&Lewis, 2.5st square 42x41ft basement brick, south front Johnson terrace, weatherboards wide cornerboards, hipped composition roof dormer each facet pedimented street 6/6, elaborate cornice modillions, shutters, south pair semicircular bays, cylindrical Tuscan portico balustrade urns, tall brick chimneys flared. Photos south bays/portico/dormer
+
+Model: bespoke `pipeline/manual/82003741.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 198 m2, GERS `e282d1c6-bb03-4762-96f9-1873d49e1015`).
+Eave 7.0 m, total 10.2 m, roof `hip_prism`.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fixed for render2: hip scaled 0.92 and south dormer reseated.
+Renders: render1,
+render2.
+
+Gaps: Unseen elevations undocumented; bay rhythm from photo/text, secondary elevations inferred plain; Render iteration in REVIEW.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/82003741.py`; packet `models/oregon/by-gers/e282d1c6-bb03-4762-96f9-1873d49e1015/model.gltf` +
+`metadata.json` (98783 bytes, sha256 e960bc7ab05e8773…).
+
+### Independent review (tranche17, separate reviewer — did not sculpt)
+
+Section 7 cache re-read, nomination photos (embedded figures for 15000615/10000801) and render2 viewed. Largest discrepancy fixed in `pipeline/manual/82003741.py`: cylindrical Tuscan portico was a slab between the semicircular bays; added columned portico and pedimented dormer gablet. Regenerated; render3 viewed (render3). Verdict: Publishable.

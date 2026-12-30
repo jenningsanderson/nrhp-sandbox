@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003365.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003365.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003365
-  review: pipeline/manual-review/80003365-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `295f98db-0158-4fd0-a974-73f370c183ce`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003365 — Gilbert Building, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), description read and photos viewed
+Evidence: 4st Romanesque Revival light yellow brick 1893,arched recessed openings S+E uninterrupted to 4th,beveled brick archivolts,hipped attic ends metal/copper roof,storefront awnings,photo E+S elevations fire escape
+Model: eave 13.2 m, total 15.4 m, 4 modelled floor(s), hip roof; GERS 295f98db-0158-4fd0-a974-73f370c183ce; Overture footprint area 455 m2, queue height 10.7, floors 4, match score 95.0. Bespoke features in script: band(b,12.7,13.3,'trim',0.14); awning_front(b,FRONT,3.4,0.9,1.6)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were camera azimuth hiding the principal facade, flat-roof fan covering courtyards, invisible portico columns (prism chord below builder segment threshold), and dome/barrel proportions. Render2 fixes: render azimuth derived from principal-facade compass azimuth, ear-clipped flat roofs (courts left open), box columns, widened/lowered dome, raised arena barrel, Coliseum fascia/glass heights, dormer glass orientation, tower side corrections where noted in script.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/80003365.py; models/oregon/by-gers/295f98db-0158-4fd0-a974-73f370c183ce/model.gltf; models/oregon/by-gers/295f98db-0158-4fd0-a974-73f370c183ce/metadata.json; render1; render2; 80003365-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: deeper storefront awning and stronger cornice band. Regenerated bespoke script (no procedural generator), render3 saved: render3.

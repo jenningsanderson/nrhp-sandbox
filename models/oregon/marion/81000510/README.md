@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000510.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000510.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000510
-  review: pipeline/manual-review/81000510-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `a72404b3-5093-4a97-bec0-58fe8e551444`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**81000510 Old Garfield School (Salem) — REVIEW**
+
+Status: **publishable**
+
+Evidence: Nomination Text read (Sec.7), Photos PDF rendered and viewed. 1909, 3.5-story buff brick, high cement ground story, H-plan, hip roofs with bracketed overhanging eaves, broad hip dormers, facade 4+3+4 bays, belt cornice, dentil entablature, brick quoins, central 2-story pedimented portico with 5 mullioned windows and recessed entrance, rear porch + stair tower.
+
+Iteration: Render1 showed rear/tower, dormers floating, quoins as studs; changed azimuth to portico (west) facade, seated dormers, flush quoins, reduced rear tower. Render2 viewed: portico, grouped windows, dormers match photo.
+
+Gaps/held: Footprint is a plain rectangle — H-plan notches/twin longitudinal hip volumes not captured; single hip + dormers approximate. Blind easterly side bays not distinguished. Overture heightM 12.13 treated as mid-roof; eave 10.7, ridge 14.1 estimated.
+
+Script: `pipeline/manual/81000510.py` · Renders: render1, render2
+
+Independent review (iteration 3): Reviewer did not sculpt; cache Text re-read, Photos viewed, render2/script/metadata checked. Fix: Broad hip dormers enlarged (4.2m) and moved to eave with window bands, facade grouping breaks added for 4+3+4 bays; render3 viewed — dormers/grouping closer to photo. H-plan notch gap remains labelled; footprint is single-building rectangle, not merged, so not demoted.
+
+Verdict: **publishable**.
+
+Renders: render3 (added)

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003381.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003381.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003381
-  review: pipeline/manual-review/80003381-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,23 @@ Status **finished**. GERS `68740935-092f-4cad-bbde-fd6bc23ddf58`. The county `in
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003381 Bowman Hotel, Pendleton — PUBLISHABLE**
+
+### Evidence
+Substitute Pendleton tour/Wikipedia (cache absent, NPS not fetched/opened, NOT photo-reviewed): 1906 3-story 50x200ft red brick, long south facade, central pilastered bay + triangular crest, tripartite centre windows, arched portal, belt courses, classical cornice, mission-tile parapet. Footprint 61.6x14.4m matches.
+
+### Iterations (render1 viewed, fixed, render2 viewed)
+Render1 AZ showed north -> flipped to south facade. Render2 portal trim covered door -> recessed; centre bay/crest/portal and 17-bay rhythm read.
+
+### Gaps
+Bay count estimated not photo-counted; porte-cochere omitted as documented gone; heights estimated.
+
+Script: pipeline/manual/80003381.py; renders render1 / render2. No manifest/progress edits.
+
+### Independent review (render3)
+PUBLISHABLE. Nomination Text+Photos read/viewed. Fixes: south bays 17->~33 photo-counted narrow bays (3rd arcuated/2nd trabeated), strip pilasters between bays (two-story arcade), centre tripartite windows emphasised, east/west ends 3->6 bays, crest 13.9->13.15m low triangular, roof ear-clipped to polygon so north lightwell notch is open (fan roof covered it). Render3 viewed: dense arcade rhythm, centre bay/portal read.

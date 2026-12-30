@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006187.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006187.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006187
-  review: pipeline/manual-review/100006187-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,31 @@ Status **finished**. GERS `8e32cf38-bbe4-4891-bee9-f7236f236301`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **PUBLISHABLE (substitute text)** (held=false) | Verdict: **PUBLISHABLE_SUBSTITUTE_TEXT** (held=false) independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100006187 Mallory Avenue Christian Church, Portland — manual model review**
+
+Verdict: **PUBLISHABLE (substitute text)** (held=false)
+
+### Evidence
+Cache .bad NOT digitized; substitute Oregon SHPO-hosted nomination PDF S7 READ via web fetch, photos NOT viewed. 1949 modern church/1925 basement, 7ft concrete foundation, multi-tone brown brick, N-S gable + east cross gable 12-7, 3-story NE tower hipped roof copper spire/ball, north sanctuary 3x5 colored-glass grid, east hyphens parlor/chapel, south/west aluminum siding over stucco. Queue 857m2, 14.2m.
+
+### Iterations (render1 -> render2, both viewed)
+R1 SE view hid north gable/entry, main roof swamped cross-gable. Fixed azimuth to NE, narrowed main gable. R2 viewed: tower/spire, colored grid, east grouping, brick massing per text.
+
+Renders: render1, render2. Script: `pipeline/manual/100006187.py` (bespoke, Overture footprint-rooted via B class, no generic generator, no photo textures).
+
+### Gaps
+Photos not viewed - proportions from text/footprint/Overture height; roof intersections simplified; solar panels/blade sign omitted; spire height estimated.
+
+### Independent review (2026-12-27, reviewer did not sculpt)
+Verdict: **PUBLISHABLE_SUBSTITUTE_TEXT** (held=false)
+
+Evidence: Cache .bad; substitute SHPO nomination PDF S7 re-read (100x100ft lot matches ~30.7x31.2m footprint, 7ft foundation, N-S+east cross gable, tower/spire, 3x5 grid). Photos NOT viewed.
+
+Largest fix (render2 -> render3, render3 viewed): Tower spire: 4-sided pyramid (r1.9) replaced with slender round copper spire (r0.85,n=12)+ball over hip roof; sanctuary 3x5 grid recoloured per text (cobalt stripes flanking yellow centre in EACH window, was blue/yellow/blue columns).
+
+Remaining gaps: Photos not viewed; roof intersections/hyphen flat roofs simplified; solar panels/blade sign omitted; spire height estimated.

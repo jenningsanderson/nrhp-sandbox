@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000169.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000169.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000169
-  review: pipeline/manual-review/96000169-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -69,3 +68,23 @@ merged church+education-hall footprint; distinct roofs approximated within it
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**96000169 Zion Lutheran Church, Portland — PUBLISHABLE (merged-volume note)**
+
+### Evidence
+Substitute Docomomo Oregon/Clio (cache absent, NPS not fetched, NOT photo-reviewed): Belluschi 1950 Willamina rose brick, 38ft high >150ft long, glass-block nave, chancel glass, hipped shingle narthex on thin columns, copper doors, 58ft spire, linked 2-story hall. Footprint 1095m2 = church+hall merged.
+
+### Iterations (render1 viewed, fixed, render2 viewed)
+Render1 glass blocks tiny/in a line -> enlarged and re-scattered. Render2 spire, brick nave, glass blocks, copper door/canopy, hall windows read.
+
+### Gaps
+Merged church+hall footprint, distinct roofs simplified to one hip/gable volume; spire/door positions inferred; Overture heightM 4.04 contradicted by text 11.6/17.7m.
+
+Script: pipeline/manual/96000169.py; renders render1 / render2. No manifest/progress edits.
+
+### Independent review (render3)
+PUBLISHABLE (merged-volume note preserved). Nomination Text+Photos read/viewed. Largest fix: orientation reversed - chancel glass 28x22ft moved north edge->south end east wall, copper doors+colonnade south->north narthex, spire to roof break; single merged hip roof split into nave gable + wide-hipped narthex + parish-hall roof; fat brown cone->slender copper spire on square cupola with cross; glass blocks 10in-scale east nave wall only between chancel and narthex; windowless nave W/S panels removed; hall ribbon windows. Render3 viewed (hall roof shrunk inside footprint, re-rendered).

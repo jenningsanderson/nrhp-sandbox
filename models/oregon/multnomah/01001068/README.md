@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001068.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001068.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001068
-  review: pipeline/manual-review/01001068-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `46074345-551d-4911-b1f9-d6b23abe6b2d`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**01001068 — Costello, James C. and Mary A., House, Portland**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2.5st Arts&Crafts rough stone+stucco cross gables multiple dormers, gable ends E/W, south gables over bay/tripartite; photo front
+Model: eave 7.4 m, total 11.0 m, floors 3, roof gable, front azimuth 180, GERS 46074345-551d-4911-b1f9-d6b23abe6b2d, footprint area 248 m2, queue height 11.5, queue floors 3, score 78.5. Bespoke features: porch_front(b,FRONT,0.45,1.9,3.2,3); bay_front(b,FRONT,2,EAVE,0.3,2.8); dormers_front(b,FRONT,3,EAVE,TOTAL); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; FLOORS=3 -> FLOORS=2. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/01001068.py; models/oregon/by-gers/46074345-551d-4911-b1f9-d6b23abe6b2d/model.gltf + metadata.json; render1, render2, 01001068-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: rough-stone base band + cross-gable pediment per Sec7/photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

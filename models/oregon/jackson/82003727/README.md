@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003727.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003727.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003727
-  review: pipeline/manual-review/82003727-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,43 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: Held for rematch | Verdict: held independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**82003727 — Wilkinson-Swem Building (Medford)**
+
+Verdict: Held for rematch
+Held reason: Footprint 423m2 bbox28x30m vs nomination 20x140ft (260m2); merges neighbouring Main St buildings, needs rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2st commercial Eastlake brick Wilkinson-Swem, 20x140ft, narrow Main St facade, bay window above storefront; historic facade detail photo
+
+Model: bespoke `pipeline/manual/82003727.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 423 m2, GERS `39085149-e838-4fff-9ef9-c8add91a3b1e`).
+Eave 8.0 m, total 9.0 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+upper bay/storefront added; merged held flag retained. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/82003727.py`; packet `models/oregon/by-gers/39085149-e838-4fff-9ef9-c8add91a3b1e/model.gltf` +
+`metadata.json` (140152 bytes, sha256 5880457ddc0a…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/82003727-Text.pdf`), nomination photos viewed (`82003727-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: held confirmed; floating awning removed, oriel bay raised to upper facade above storefront. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Held confirmed: Footprint 423m2 bbox28x30m vs nomination 20x140ft (260m2); merges neighbouring Main St buildings, needs rematch

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000041.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000041.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000041
-  review: pipeline/manual-review/91000041-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `7f4d2f47-8168-452f-8b69-217d53559846`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000041 Biltmore Apartments — REVIEW**
+
+Status: **publishable**
+
+Evidence: 1924 Mediterranean 5st U court, stucco belt courses, red tile cornice roof, vestibule entry.
+
+Iteration (render1 -> render2, vs photos/text): Render1 fan roof filled court + edge bands; segmented roof/remapped. Render2 north court matches photo.
+
+Gaps: Medallions simplified.
+
+Script: `pipeline/manual/91000041.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000051.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000051.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000051
-  review: pipeline/manual-review/89000051-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `6dc49b39-187e-4055-8088-a7fbf21337c9`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**89000051 — Watson, John N. and Cornelia, House, Lakeview**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1st 32x48ft Watson cottage truncated hip false monitor, east gable pavilion beveled bay offset, wrap porch gablet scroll brackets, corbelled chimneys; photo east
+Model: eave 4.0 m, total 7.0 m, floors 1, roof hip, front azimuth 90, GERS 6dc49b39-187e-4055-8088-a7fbf21337c9, footprint area 172 m2, queue height 5.63252592086792, queue floors None, score 78.1. Bespoke features: bay_front(b,FRONT,1,EAVE,0.65,2.9); porch_front(b,FRONT,0.55,2.0,3.0,4); pediment_front(b,FRONT,EAVE,TOTAL-0.4,0.45,0.7); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer; TOTAL=6.2 -> TOTAL=7.0. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/89000051.py; models/oregon/by-gers/6dc49b39-187e-4055-8088-a7fbf21337c9/model.gltf + metadata.json; render1, render2, 89000051-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: wrap porch deepened + gablet pediment enlarged per east photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

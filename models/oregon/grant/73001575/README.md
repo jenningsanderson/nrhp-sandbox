@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001575.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001575.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001575
-  review: pipeline/manual-review/73001575-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,32 @@ Status **finished**. GERS `bf60c903-db79-4a04-a8a0-8b5a0a79e810`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**73001575 Kam Wah Chung Company Building — REVIEW**
+
+Status: **publishable**
+
+Evidence: NHL text read (47x26.7ft, tuffa stone, pine upper smaller/offset, lean-tos, north wing), photos viewed (SE stair/balcony).
+
+Iteration (render1 -> render2, vs photo): Render1 upper wood overpowered stone base; shrunk upper, lowered roof. Stair/balcony visible render2.
+
+Gaps/held: Upper offset/balcony simplified.
+
+Script: `pipeline/manual/73001575.py` · Renders: render1, render2
+
+### Independent review (render3, 2026-12-27)
+
+Reviewer did not sculpt the original. Cache nomination text read and
+photos viewed (substitute sources labelled where NPS not digitized);
+render2 compared against photos.
+
+Largest defect: Signature east stair/balcony tiny/hidden in rear view; wood upper overpowered stone base.
+
+Fix: Enlarged balcony platform/tall board rails/wider stair, shrunk upper story/roof, view changed AZ130->85 east front. Reran `python3 pipeline/manual/73001575.py 3` -> render3,
+viewed render3. Metadata iterations=3 with `independentReview` record.
+
+Verdict: **publishable**.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000148.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000148.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000148
-  review: pipeline/manual-review/91000148-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -71,3 +70,69 @@ merged-oversize-delineated-lobe
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: Held for rematch after independent review. independentReviewNote: same-agent critical judge render1-3 (depth 2/2, cannot spawn separate reviewer); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**91000148 — Grant, Henry M., House (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 2.5st Queen Anne wood shingle, irregular roofline, corbelled chimney, wrap porch/veranda north front, bracketed eaves, varied siding, stained glass; photos historic distant views + text
+
+Model: bespoke `pipeline/manual/91000148.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 259 m2, GERS `cb1eef5a-dfbe-4f86-b45c-9e6c8a980525`).
+Eave 7.0 m, total 10.4 m.
+Per-edge opening panels and feature geometry are written literally in the script
+from the nomination description/photo evidence above; no generic generator,
+no photo textures. Unseen elevations use the documented bay rhythm and are
+undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+render1: dormers tiny/buried in irregular roof; enlarged/seated. Renders:
+render1, render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/91000148.py`; packet `models/oregon/by-gers/cb1eef5a-dfbe-4f86-b45c-9e6c8a980525/model.gltf` +
+`metadata.json` (102262 bytes, sha256 2598c397d300…).
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Held for rematch after independent review.
+
+Re-read Section 7 nomination text and viewed nomination photos/substitute
+and render2 before fixing. Largest discrepancy / fix: DEMOTED: footprint 259m2/12x21m contradicts 32x46ft (137m2) main mass and Overture height 3.1m/1 floor; wrap porch, pedimented gables and enlarged dormers added but held for rematch.
+
+Regenerated from bespoke `pipeline/manual/91000148.py`; render3:
+render3 (z-buffer preview). No
+procedural/generator output. Unseen elevations remain undocumented
+inference as noted above.
+
+### Multnomah held rematch 2026-12-28 — same-agent critical judge (NOT independent)
+
+Latest Overture 2026-12-16.0 via STAC, per-target NRHP point +1km envelope
+(buildings/addresses/places, conflation/oregon-multnomah/phase1.json), claimed
+finished GERS excluded, no Overpass. Nomination Text read + Photos viewed
+(cache conflation/oregon-multnomah/cache/91000148-*.pdf).
+
+Evidence: 2.5st Queen Anne wood shingle/weatherboard, main mass 32ft E-W x46ft N-S, irregular roof, corbelled chimney, wrap porch/veranda north front semicircular NE swell, bracketed eaves; historic distant photos + text
+Decision: Match: Old cb1eef5a contains 3114 NW Thurman, 13.3x21.6m/259m2 vs 9.8x14m main; north pts articulate porch swell, delineated main lobe + north porch, south extra mass excluded; claimed 2d887407 3115 Thurman excluded, neighbours rejected
+Candidate map: candidate map
+
+Iterations: render1 viewed vs nomination photo/text (dormers buried / rear
+azimuth / roof-prism swaps on several); render2 JUDGE same-agent largest
+discrepancy fixed per script JUDGE comments; render3 re-render judged.
+Renders: render1, render2, render3.
+
+Scores /5: {'massingRoof': 3.5, 'openingsBays': 3.0, 'features': 3.0, 'materials': 3.5, 'footprintFit': 3.0} mean 3.2. Footprint-fit >=2.5 required to publish.
+Result: FINISHED GERS cb1eef5a-dfbe-4f86-b45c-9e6c8a980525 models/oregon/multnomah/models-by-gers/cb1eef5a-dfbe-4f86-b45c-9e6c8a980525.gltf bytes=79554 sha256=42eff4d678a243d36bcaa4a9af11eadeb4c20eac3a2da5057e5369012e6f2a97
+Gaps: South extra mass excluded from main lobe; Wrap porch swell approximated
+Assumptive delineated-lobe/reassignment publish; shared/merged polygon labelled in index.

@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000843.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000843.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000843
-  review: pipeline/manual-review/07000843-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `b525900b-f47e-437a-b7ae-df632563bdd6`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Tarpley, Louis and Bessie, House (07000843) — Portland**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 2.5st Tudor Revival faces E symmetrical, shingle 1st cantilevered stucco half-timber upper, central 1.5st porch paneled posts, leaded double-hung, 2 brick chimneys, photos E front
+- Model: 2 modelled floors, eave 6.8 m, total 12.3 m, gable roof, principal-facade azimuth 90°
+- Root: Overture footprint/GERS `b525900b-f47e-437a-b7ae-df632563bdd6`, footprint area 177 m², queue height 6.5 m / floors 2, match score 79.3 (medium), NRHP point distance 1.9 m
+- Bespoke features: porch_front(b,FRONT,0.48,2.0,4.6,4); band(b,3.3,3.55,'trim',0.14); dormers_front(b,FRONT,2,EAVE,TOTAL); chimneys(b,2,TOTAL)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/07000843.py`, render1, render2, `models/oregon/by-gers/b525900b-f47e-437a-b7ae-df632563bdd6/model.gltf`, `models/oregon/by-gers/b525900b-f47e-437a-b7ae-df632563bdd6/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: twin front half-timbered gables + central 1.5st porch added per Sec7/E photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

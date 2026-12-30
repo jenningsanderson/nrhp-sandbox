@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003015.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003015.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003015
-  review: pipeline/manual-review/84003015-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,22 @@ Status **finished**. GERS `d29a75a5-7969-42fc-b354-c3e75a3bf686`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable, not held. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84003015 Trinity Episcopal Church, Ashland — manual review**
+
+Sources: Text S7 + Photos pp1/3/5 viewed (white channel siding, steep dark gable, open belfry/bell/spire, west diamond/triple window, south porch/projection).
+
+Iteration: Render1 north view hid porch/projection, spire small: AZ changed to SW, spire enlarged/raised, belfry base widened. Render2 viewed: nave/projection/porch/spire read; white gable/painter-sort triangles over east roof are render artifacts noted for indep review.
+
+Gaps/held: Footprint merges nave+south projection; heights estimated (no heightM). Publishable, not held.
+
+Script: pipeline/manual/84003015.py; renders render1 / render2. Independent review done (iteration 3, below).
+
+Independent review (iteration 3, reviewer did not sculpt): Sources: Cache Text S7 pp2-3 + Photos pp1/3/5/7 viewed; render2 viewed; reviewer did not sculpt.
+Fixes: Roofed whole footprint on nave axis centred on centroid (render2 nave prism offset E, open white E/N roof, belfry off ridge); belfry on ridge near W end w/ thicker posts/bell/top plate; narthex pulled onto footprint; view changed to W+S elevations.
+Render3 viewed: render3. Remaining gaps: Footprint merges nave+south projection/parish elements; west triple/diamond window not readable in render3 azimuth; heights estimated (no heightM).
+Verdict: publishable, not held.

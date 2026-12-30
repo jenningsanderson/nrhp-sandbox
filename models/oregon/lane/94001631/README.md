@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001631.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001631.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001631
-  review: pipeline/manual-review/94001631-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `79a06443-db89-43cb-84f4-72734e5e5904`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**94001631 — Sutherland, John, House, Eugene**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 2st balloon-frame weatherboard Rural Gothic, east front two doors, full-width east porch 5 beams, 8/12 split-shake gable, single-hung sash; photo east+side
+Model: eave 6.2 m, total 8.6 m, floors 2, roof gable, front azimuth 90, GERS 79a06443-db89-43cb-84f4-72734e5e5904, footprint area 90 m2, queue height 4.756575584411621, queue floors None, score 78.9. Bespoke features: porch_front(b,FRONT,0.95,1.9,3.1,5); chimneys(b,1,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/94001631.py; models/oregon/by-gers/79a06443-db89-43cb-84f4-72734e5e5904/model.gltf + metadata.json; render1, render2, 94001631-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: full-width east porch deepened/widened per photo (5-beam porch). Regenerated bespoke script (no procedural generator), render3 saved: render3.

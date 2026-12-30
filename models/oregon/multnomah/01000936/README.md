@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000936.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000936.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000936
-  review: pipeline/manual-review/01000936-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,23 @@ Status **finished**. GERS `e3192cad-5c62-4e25-a444-647d284268ac`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable. | Verdict: **publishable**. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**01000936 Meier and Frank Delivery Depot, Portland — manual review**
+
+Verdict: publishable.
+Sources: nomination Text read, Photos viewed.
+Evidence: 1927 Half Modern, 4-story unpainted reinforced concrete, flat roof, whole block; rusticated incised base, dentil beltcourse, plain pilasters/capitals, plain frieze, steel multi-pane windows, 16 bays + end bays each elevation; S entrance center/surround/bronze letters, canopy west half, 4 roll-down garage doors (2 SE corner), W door north bay, penthouse + tank room.
+Footprint 62.5×62.2 m ≈ 200 ft square ✓. Eave/frieze 17.2, penthouse 20.75 (Overture 20.5, floors 5 = 4 + penthouse).
+Iterations: render1 massing/bays/base matched photo; canopy/entrance faint, penthouse oversize → canopy lightened/thickened, penthouse reduced. Render2 reads as photo.
+Gaps: penthouse/tank positions inferred (not documented); lettering as band; muntin grid simplified.
+
+### Independent review — iteration 3
+Reviewer did not sculpt this model. Sources: cache Text read (Section 7), cache Photos viewed (pages 1-13 odd), render2 viewed; fixed largest discrepancies in `pipeline/manual/01000936.py`, reran with argument `3`, viewed render3.
+Verdict: **publishable**.
+Fixes: Pale built-up flat roof (was dark slab), concrete spandrel bands between upper floors, solid canopy slab on west half of Everett facade (photos 1/3/5).
+Remaining: Penthouse/tank-room positions inferred; bronze lettering as band; muntin grid simplified.
+Renders: render1, render2, render3.

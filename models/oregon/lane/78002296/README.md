@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002296.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002296.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002296
-  review: pipeline/manual-review/78002296-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,23 @@ Status **finished**. GERS `05422a50-12ee-4dfe-9000-066698eff10c`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**78002296 — Heceta Head Lighthouse and Keepers Quarters, Florence**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: conical stuccoed brick tower 42ft to lantern floor,24.5ft base diameter,sandstone trim,16-sided glazed lantern 3 tiers,iron railing,photo distant tower; keepers quarters separate not in footprint
+Model: eave 12.8 m, total 17.0 m; GERS 05422a50-12ee-4dfe-9000-066698eff10c; Overture footprint area 41 m2, queue height 17.0, floors None, match score 58.4. Bespoke script pipeline/manual/78002296.py (footprint-rooted, no generic generator, no photo textures).
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
+Held: no
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/78002296.py; models/oregon/by-gers/05422a50-12ee-4dfe-9000-066698eff10c/model.gltf; models/oregon/by-gers/05422a50-12ee-4dfe-9000-066698eff10c/metadata.json; render1; render2; 78002296-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: conical tower taper (stacked rings 24.5ft base to lantern), gallery ring and watchroom windows added per photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.

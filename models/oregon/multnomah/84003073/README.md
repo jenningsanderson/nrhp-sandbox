@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003073.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003073.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003073
-  review: pipeline/manual-review/84003073-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -69,3 +68,28 @@ Footprint 15.2x30.4m matches 50x100ft; west front e0, blank north/south sides re
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**84003073 Calumet Hotel (Portland) — manual review**
+
+GERS: 8570205d-b8d2-4a8c-be04-f3443107a1ad
+
+### Evidence (nomination text read + photos viewed)
+- Text: 6.5-story brick 50x100ft, west 3+2 bays paired sash/brick arches, rounded-arch end casements balconettes, attic panels/cartouches/brackets, mansard with 2 eyebrow+3 pedimented dormers, blank sides, rear similar
+- Photos viewed: tall narrow mansarded front, dormers, fire escape, vertical sign, blank side wall
+
+### Gaps / simplifications
+- Render1 checked: mansard/dormers/blank side read correctly, no geometry change; balconettes/keystones/cartouches simplified; sign lettering not modeled; dormer eyebrow vs pediment distinction simplified
+- Height from 6.5-story proportions; Overture heightM 25.9 higher than modeled 23.3
+
+### Footprint
+Footprint 15.2x30.4m matches 50x100ft; west front e0, blank north/south sides respected
+
+### Iteration
+Render1 viewed against photos, largest discrepancies fixed, render2 viewed. Renders: render1, render2. Eave 19.8 m, total 22.9 m, 2318 triangles, 339249 bytes. Held: False.
+
+### Independent review (render3, reviewer did not sculpt) — FIXED publishable
+Cache nomination text re-read, photo pages + render2 viewed, largest discrepancies fixed, script rerun arg 3, render3 viewed. Render AZ35 showed rear+blank side, hiding west front ground/sign/fire escape; AZ->215 west front. Ground storefront/doors added, upper 5 equal ->8 (3 paired center bays+2 end), mansard frustum shallowed (22.9m), dormers enlarged. Footprint 464m2/15.2x30.4m matches 50x100ft, blank sides respected — stands. Iterations: 3. Output: 339249 bytes, 2318 tris, eave 19.8m total 22.9m. Held: False.

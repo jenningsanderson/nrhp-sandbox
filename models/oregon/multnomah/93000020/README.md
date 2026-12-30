@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000020.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000020.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000020
-  review: pipeline/manual-review/93000020-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -67,3 +66,22 @@ Status **finished**. GERS `d580960f-f90a-41de-856b-02abed81d3b1`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable | Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text. independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**93000020 — Smith, Walter V., House, Portland**
+
+Verdict: publishable
+Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
+Evidence: 2-3st Bungalow/Craftsman shingle double front gables heavy bargeboards steep roof wide eaves brackets,half-timber gable ends,bracketed bays casements leaded transoms,elaborate chimneys,photo E/W
+Model: eave 7.2 m, total 11.2 m; GERS d580960f-f90a-41de-856b-02abed81d3b1; Overture footprint area 359 m2, queue height 8.9, floors 3, match score 79.6. Bespoke features in script: dormers_front(b,FRONT,2,EAVE,TOTAL);bay_front(b,FRONT,2,EAVE,0.72,2.6);chimneys(b,2,TOTAL+0.4);porch_front(b,FRONT,0.36,1.7,3.3,3)
+Iterations: render1 reviewed against nomination photo/text — largest discrepancies were principal-facade visibility at fixed render azimuth, roof pitch/form vs photo, and porch/portico/tower scale. Render2 fixes applied per building in script (see tranche13 fix notes in script comments where changed): steepened/raised landmark roofs and towers, widened porches/porticos, corrected dormer/bay placement, flat-roof ear-clip keeps courtyards open.
+Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
+Files: pipeline/manual/93000020.py; models/oregon/by-gers/d580960f-f90a-41de-856b-02abed81d3b1/model.gltf; models/oregon/by-gers/d580960f-f90a-41de-856b-02abed81d3b1/metadata.json; render1; render2; 93000020-REVIEW.md
+
+### Independent review (tranche13, separate agent — did not sculpt)
+Verdict: publishable confirmed. Section 7 re-read from cache; nomination photo(s) viewed; render2 compared against photo/text.
+Largest discrepancy fix: double front gable pediment added, elaborate chimneys raised (render plain shingle block, double gables lost). Script pipeline/manual/93000020.py edited, model regenerated, render3 produced.
+Iterations: 3. Files: render3; metadata iterations=3, independentReview recorded.

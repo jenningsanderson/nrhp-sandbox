@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003374.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003374.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003374
-  review: pipeline/manual-review/80003374-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,39 @@ Status **finished**. GERS `04d3e1fa-f601-4234-8faf-03ea37960281`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003374 — Seven Hundred Five Davis Street Apartments (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, conflation/oregon/cache/80003374-Text.pdf, 80003374-Photos.pdf). Section 7 read and photos viewed before sculpting.
+
+Evidence: Sec7: 7st apartments U-plan, red brick upper, off-white terra cotta base/cornice/frieze, balconies inner bays, flat parapet; photo brick tower terra cotta base balconies
+
+Model: bespoke `pipeline/manual/80003374.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 519 m2, GERS `04d3e1fa-f601-4234-8faf-03ea37960281`).
+Eave 21.0 m, total 22.2 m, roof `flat`, floors/opening rows 7,
+front azimuth ~180deg. Features written in script: balconies, cornice, bands.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
+render2.
+
+Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
+represented by bands/blocks, not literal detail. Palette from nomination
+material/photo tone where photos are B/W.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/80003374.py`; packet `models/oregon/by-gers/04d3e1fa-f601-4234-8faf-03ea37960281/model.gltf` +
+`metadata.json` (1100777 bytes, sha256 9e00eb64f2e5…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/80003374-Text.pdf`), nomination photos viewed (`80003374-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: off-white terra cotta base/cornice/frieze and inner-bay balconies were missing; terra cotta base and crown bands with balcony rails added per Sec7/photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

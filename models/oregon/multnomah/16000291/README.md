@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000291.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000291.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000291
-  review: pipeline/manual-review/16000291-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `4d8e6c37-c35f-4ef8-a2fb-f4985c698ec4`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**16000291 — James, W. Leland, House, Portland**
+
+Verdict: publishable
+Source: Nomination text read + photos viewed (cache-first; embedded photos where Photos PDF blank)
+Evidence: Nomination+embedded photos English Arts Crafts Tudor stucco steep gable hip cedar paired gables dormer 2 massive chimneys casements
+Model: eave 5.6m total 8.8m roof hip, rooted in Overture footprint/GERS 4d8e6c37-c35f-4ef8-a2fb-f4985c698ec4, features chim2,gablets2.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/16000291.py; models/oregon/by-gers/4d8e6c37-c35f-4ef8-a2fb-f4985c698ec4/model.gltf + metadata.json; renders render1, render2, render3

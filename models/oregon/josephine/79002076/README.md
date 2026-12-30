@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002076.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002076.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002076
-  review: pipeline/manual-review/79002076-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -65,3 +64,25 @@ Status **finished**. GERS `3e14a810-7d8e-4844-aff8-c537251b9307`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Croxton, Thomas, House (79002076) — Grants Pass**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 42x52ft clapboard, old 1.5st S lateral gable shed porch full front +1889 L 2st gable wrap E/N, E hip porch deck chamfered posts, vergeboard returns, cedar shake, photos S/E
+- Model: 2 modelled floors, eave 6.4 m, total 10.8 m, gable roof, principal-facade azimuth 180°
+- Root: Overture footprint/GERS `3e14a810-7d8e-4844-aff8-c537251b9307`, footprint area 223 m², queue height 4.763603687286377 m / floors None, match score 79.1 (medium), NRHP point distance 2.5 m
+- Bespoke features: porch_front(b,FRONT,0.85,2.0,3.0,5); balconies_front(b,FRONT,2,EAVE,2); chimneys(b,1,TOTAL)
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/79002076.py`, render1, render2, `models/oregon/by-gers/3e14a810-7d8e-4844-aff8-c537251b9307/model.gltf`, `models/oregon/by-gers/3e14a810-7d8e-4844-aff8-c537251b9307/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: full-front shed porch + E hip porch deck/balustrade enlarged per Sec7/S-E photos. Regenerated bespoke script (no procedural generator), render3 saved: render3.

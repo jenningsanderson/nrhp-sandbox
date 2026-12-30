@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003357.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003357.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003357
-  review: pipeline/manual-review/80003357-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,42 @@ Status **finished**. GERS `2fc637cc-ba53-4dc9-bf04-ebec0263d672`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**80003357 — Auditorium and Music Hall (Portland)**
+
+Verdict: Publishable (pending separate reviewer)
+
+
+Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
+Nomination Section 7 text read and photos viewed before sculpting.
+
+Evidence: 4st Auditorium/Music Hall 50x93ft, 68ft high, exuberant brick/stone facade, arched upper windows, cornice, storefronts; photo front elevation
+
+Model: bespoke `pipeline/manual/80003357.py` rooted on the Overture footprint from
+`conflation/oregon/tranche25-queue.json` (area 423 m2, GERS `2fc637cc-ba53-4dc9-bf04-ebec0263d672`).
+Eave 19.0 m, total 20.7 m. Per-edge opening panels and feature geometry are
+written literally in the script from the nomination description/photo evidence
+above; no generic generator, no photo textures. Unseen elevations use the
+documented bay rhythm and are undocumented inference.
+
+
+Iterations: render1 viewed against nomination photos/text; render2 after fix:
+arched top floor absent; arch panels and bands added. Renders: render1,
+render2.
+
+Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
+is represented by bands/blocks, not literal detail. Colours inferred where
+nomination photos are B&W. Separate reviewer follows; render3/independent
+review not done by sculptor.
+
+Files: script `pipeline/manual/80003357.py`; packet `models/oregon/by-gers/2fc637cc-ba53-4dc9-bf04-ebec0263d672/model.gltf` +
+`metadata.json` (294552 bytes, sha256 d3b32b3306cf…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/80003357-Text.pdf`), nomination photos viewed (`80003357-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: floating awning + ground arch removed, arched top-floor facade panels + crest/cornice added, azimuth to front. Regenerated bespoke script (no procedural generator), render3 saved: render3.

@@ -12,15 +12,14 @@ gers_id: 3227ba9f-3b87-40a1-a92e-6604ac83ecc6
 status: finished
 publishable: true
 held_reason: null
-lon: -123.09737490238209
-lat: 44.04090587426033
+lon: -123.09739960666666
+lat: 44.04093027333333
 eave_height_m: 3.9
 total_height_m: 7.0
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000662.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000662.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000662
-  review: pipeline/manual-review/06000662-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -69,3 +68,30 @@ footprint-oversize-merged-garage
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: Held after independent review. Demoted by reviewer.
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**06000662 — Marx--Schaefers House, Eugene**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st Craftsman square plan weatherboard, side-facing gable composition roof wide bargeboards eave brackets, large east gable dormer 6 casements, east entry porch south half grouped square posts gable roof solid railing, north porch similar, 6/1 sash, brick chimneys east/north; colour photos east/north/west, dormer/porch detail
+Model: eave 3.9 m, total 7.0 m, floors 1, roof gable-side, front azimuth 90, GERS 3227ba9f-3b87-40a1-a92e-6604ac83ecc6, footprint area 230 m2, queue height 5.392296314239502, queue floors None, score 77.6. Bespoke features: dormers_front(b,FRONT,1,EAVE,TOTAL); porch_front(b,FRONT,0.55,2.5,3.2,4); pediment_front(b,FRONT,3.2,4.4,width_frac=0.42,depth=2.3)
+Iterations: render1 viewed against nomination photo/text. Fix: render1 vs colour photo: east porch/dormer too small at left face; widened porch, raised chimneys. Render2 regenerated after fix and viewed.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
+Files: pipeline/manual/06000662.py; models/oregon/by-gers/3227ba9f-3b87-40a1-a92e-6604ac83ecc6/model.gltf + metadata.json; render1, render2, 06000662-REVIEW.md
+
+
+### Independent review (separate agent, did not sculpt) — render3
+
+Verdict: Held after independent review. Demoted by reviewer.
+
+Re-read Section 7 from `conflation/oregon/cache/06000662-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/06000662-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: DEMOTED to held: Section 7 is a basically square-plan 1.5-storey house with a detached non-contributing garage, but the footprint is 230m2 in a 22.0x13.4m elongated polygon merging an eastern mass (garage/adjacent) with the house; render2 is a long low bar unlike the square Craftsman photo. Needs rematch/split.
+
+Regenerated from bespoke `pipeline/manual/06000662.py`; render3:
+render3, viewed against the nomination
+photo/text. Overture footprint/GERS roots the model; nomination canonical
+for form. No procedural/generator output. Unseen elevations remain
+undocumented inference as noted above.

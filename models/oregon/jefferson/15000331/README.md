@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000331.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000331.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000331
-  review: pipeline/manual-review/15000331-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,33 @@ Status **finished**. GERS `b15a412c-40e2-4be5-803a-8dd8aef805bb`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**15000331 — Madras Army Air Field North Hanger, Madras**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text `conflation/oregon/cache/15000331-Text.pdf` with embedded photos (separate Photos PDF absent/stub); exterior photo pages viewed. Section 7 read; exterior photos viewed.
+
+Evidence: Sec7+embedded photos: 1943 B-17 hangar wood frame asbestos siding, bowstring arched standing-seam roof, west two sets five telescoping glazed doors corner pier pockets, N/S vertical window bands, rear projection; photos pale arched hangar glazed west doors
+
+Model: bespoke script `pipeline/manual/15000331.py`, rooted in Overture footprint 1246 m2, GERS `b15a412c-40e2-4be5-803a-8dd8aef805bb`, front outward azimuth 270 deg, eave 6.4 m, total 10.8 m, 1 opening row(s). No generic/procedural generator, no photo textures.
+Footprint consistent with nomination dimensions/plan.
+
+Iterations: render1 render1 compared with nomination photos/text; largest discrepancy fixed in script (see '# render2 fix' line) and re-rendered as render2 render2.
+
+Gaps: unseen/secondary elevations inferred plain from footprint; fine ornament represented by bands/blocks; colours from nomination materials/photos (B&W where applicable labelled inference in metadata gaps).
+
+Files: packet `models/oregon/by-gers/b15a412c-40e2-4be5-803a-8dd8aef805bb/` (metadata.json + model.gltf only, 75737 bytes, sha256 273fcd3cb8a9d99b…).
+
+Sculptor pass only (render1/render2); separate reviewer follows. No render3/independent review by sculptor. No manifest/progress updated.
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: Section 7 re-read (cache `conflation/oregon/cache/15000331-Text.pdf`), nomination Text PDF with embedded photos, exterior photo pages viewed, render2 compared with photo/text, render3 viewed after fix.
+Largest discrepancy fix: chimney on bowstring hangar not evidenced; removed, added corner door-pocket piers + telescoping-door mullions on west glazed front (photo). Regenerated bespoke script (no procedural generator, no photo textures), render3 saved: render3.
+Remaining gaps: unseen/secondary elevations inferred plain from footprint; fine ornament as bands/blocks; fan-roof geometry simplifies cross-gables/hip masses where noted in metadata gaps.
+Packet: `models/oregon/by-gers/b15a412c-40e2-4be5-803a-8dd8aef805bb/` metadata.json + model.gltf only (87039 bytes, sha256 a35a6cd5b411…). No manifest/sculpt-progress updated, no publishing.

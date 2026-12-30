@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002135.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002135.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002135
-  review: pipeline/manual-review/79002135-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,25 @@ footprint includes wings/additions/garage as noted in evidence; uniform eave is 
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**Kerr, Albertina, Nursery (79002135) — Portland**
+
+- Verdict: **publishable**
+- Source: Nomination Text + Photos PDFs cached sequentially from NPS and read/viewed
+- Evidence: 3st Georgian brick U wings E facade145'8 depth42/60ft gable roof flat dormers 3rd, central pedimented 2st portico colossal Corinthian modillions, 6/6+4/4 sash, chimneys front slope, faces W, photos W/rear
+- Model: 2 modelled floors, eave 9.0 m, total 13.9 m, gable roof, principal-facade azimuth 270°
+- Root: Overture footprint/GERS `73b5a1a6-7ab3-4a12-aff7-51dbecbdaa64`, footprint area 585 m², queue height 8.6 m / floors None, match score 79.0 (medium), NRHP point distance 2.8 m
+- Bespoke features: columns_front(b,FRONT,4,7.6,1.9,0.3); pediment_front(b,FRONT,7.6,9.6,0.34,1.9); dormers_front(b,FRONT,5,EAVE,TOTAL); chimneys(b,2,TOTAL); arch
+- Render1 → render2: Render1 checked against nomination photo: principal facade, roof form and features visible; front-edge azimuth weighting and pitched-roof rise steepened where fan roof read too shallow (flat roofs: parapet/storefront rhythm checked, no geometry change needed beyond front-edge scoring).
+- Review type: separate-pass same-agent review of render1/render2 against nomination photo/text (no independent reviewer available in this subagent; not claimed as independent)
+- Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; B&W photos do not document paint colour; uniform eave over wings/additions/garages where evidence notes them is a massing approximation.
+- Files: `pipeline/manual/79002135.py`, render1, render2, `models/oregon/by-gers/73b5a1a6-7ab3-4a12-aff7-51dbecbdaa64/model.gltf`, `models/oregon/by-gers/73b5a1a6-7ab3-4a12-aff7-51dbecbdaa64/metadata.json`
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side.
+Largest discrepancy fix: 3st Georgian massing lowered (EAVE 9.0->7.7,TOTAL 13.9->11.3), colossal portico pediment raised per Sec7/W photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

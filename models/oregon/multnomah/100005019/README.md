@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005019.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005019.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005019
-  review: pipeline/manual-review/100005019-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `2a3e7ade-3275-4dd8-a720-d853160d1e10`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100005019 — Keating, John A. and Hattie Mae, House, Portland**
+
+Verdict: publishable
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://heritagedata.prd.state.or.us/historic/index.cfm?do=v.dsp_printRecord&resultDisplay=53173
+Evidence: SUBSTITUTE Oregon SHPO Shingle Arts Crafts wood shingles hip jerkinhead mock thatch polygonal bay eyelid dormers string course chimneys
+Model: eave 7.0m total 9.4m roof hip, rooted in Overture footprint/GERS 2a3e7ade-3275-4dd8-a720-d853160d1e10, features bay2,eyelid2,chim2,string.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100005019.py; models/oregon/by-gers/2a3e7ade-3275-4dd8-a720-d853160d1e10/model.gltf + metadata.json; renders render1, render2, render3

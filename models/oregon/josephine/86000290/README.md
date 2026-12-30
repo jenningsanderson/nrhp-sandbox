@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000290.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000290.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000290
-  review: pipeline/manual-review/86000290-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -60,3 +59,39 @@ Status **finished**. GERS `fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable (pending separate reviewer) | Verdict: publishable
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**86000290 — Clark-Norton House (Grants Pass)**
+
+Verdict: Publishable (pending separate reviewer)
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, conflation/oregon/cache/86000290-Text.pdf, 86000290-Photos.pdf). Section 7 read and photos viewed before sculpting.
+
+Evidence: Sec7: 1st Italianate brick 47x36ft flat roof parapet, north facade central door flanked large windows segmental arches, brick corbel ornament; photo brick flat-roof block arched openings
+
+Model: bespoke `pipeline/manual/86000290.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 161 m2, GERS `fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f`).
+Eave 4.6 m, total 5.1 m, roof `flat`, floors/opening rows 1,
+front azimuth ~24deg. Features written in script: cornice, bands.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
+render2.
+
+Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
+represented by bands/blocks, not literal detail. Palette from nomination
+material/photo tone where photos are B/W.
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/86000290.py`; packet `models/oregon/by-gers/fde4f2cf-38b2-4fcb-9a27-f15e620c4a6f/model.gltf` +
+`metadata.json` (73833 bytes, sha256 8c80f5b73120…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/86000290-Text.pdf`), nomination photos viewed (`86000290-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: brick corbel ornament and segmental-arch north front were plain; corbelled brick cornice bands, parapet cap and arched central entry added per Sec7/photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

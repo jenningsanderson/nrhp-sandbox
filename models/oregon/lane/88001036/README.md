@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001036.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001036.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001036
-  review: pipeline/manual-review/88001036-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -264,3 +263,22 @@ Status **finished**. GERS `9de2e7df-6970-4521-acc1-0c7bb3c96ede`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: Publishable | Verdict: publishable independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**88001036 — Hall, Howard A., House, Eugene**
+
+Verdict: Publishable
+Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
+Evidence: 1.5st English Cottage stucco/clinker brick, south front, steep jerkin-head cross gables, half-timber, casement banks, hip dormer, entrance porch; photo south
+Model: eave 4.8 m, total 8.4 m, floors 2, roof gable, front azimuth 180, GERS 9de2e7df-6970-4521-acc1-0c7bb3c96ede, footprint area 118 m2, queue height 7.372561454772949, queue floors None, score 78.5. Bespoke features: porch_front(b,FRONT,0.45,1.7,2.9,3); dormers_front(b,FRONT,1,EAVE,TOTAL); chimneys(b,2,TOTAL)
+Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
+Files: pipeline/manual/88001036.py; models/oregon/by-gers/9de2e7df-6970-4521-acc1-0c7bb3c96ede/model.gltf + metadata.json; render1, render2, 88001036-REVIEW.md
+
+### Independent review (separate agent, did not sculpt)
+Verdict: publishable
+Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
+Largest discrepancy fix: jerkin-head cross-gable pediment + half-timber trim band per south photo. Regenerated bespoke script (no procedural generator), render3 saved: render3.

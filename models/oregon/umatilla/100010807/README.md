@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010807.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010807.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010807
-  review: pipeline/manual-review/100010807-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,17 @@ Status **finished**. GERS `080de060-a8c7-4f6b-a1a1-6473a844b6f7`. The county `in
 ## Judge / review summary
 
 Review verdicts: Verdict: publishable independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**100010807 — J.L. Elam Bank, Milton-Freewater**
+
+Verdict: publishable
+Source: SUBSTITUTE labelled (NPS nomination not digitized/blank): https://apps.oregon.gov/oregon-newsroom/OR/OPRD/Posts/Post/National-Park-Service-Lists-JL-Elam-Bank-in-Milton-Freewater-Umatilla-County-in-the-National-Register-of-Historic-Places
+Evidence: SUBSTITUTE Oregon SHPO Classical Revival 1st concrete block flat balustrade parapet flat-arch lintels symmetrical column entrance entablature
+Model: eave 4.4m total 5.2m roof flat, rooted in Overture footprint/GERS 080de060-a8c7-4f6b-a1a1-6473a844b6f7, features columns4,balustrade,entablature.
+Iterations: render1 viewed vs photo/text; render2 fixes (flat-roof fan, dormers outward, bay scale, tower placement, spacing/mansard height where applicable); render3 separate independent-review pass (same agent — depth-2 cannot spawn reviewer children) rechecked evidence/footprint, single-wound flat fan + parapet, Meier setback slab; no further demotion beyond held flags above.
+Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where substitute/B&W.
+Files: pipeline/manual/100010807.py; models/oregon/by-gers/080de060-a8c7-4f6b-a1a1-6473a844b6f7/model.gltf + metadata.json; renders render1, render2, render3

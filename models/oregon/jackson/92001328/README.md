@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001328.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001328.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001328
-  review: pipeline/manual-review/92001328-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -70,3 +69,39 @@ rematch-lobe/merged assumptive, see matchEvidence
 ## Judge / review summary
 
 Review verdicts: Verdict: HELD — Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch | Verdict: held independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**92001328 — Peerless Rooms Building (Ashland)**
+
+Verdict: HELD — Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch
+
+Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, conflation/oregon/cache/92001328-Text.pdf, 92001328-Photos.pdf). Section 7 read and photos viewed before sculpting.
+
+Evidence: Sec7: 2st vernacular brick commercial 25x65ft, flat roof cornice band, dual storefront transoms, paired arch-top 2nd windows main facade; photo brick block arch windows
+
+Model: bespoke `pipeline/manual/92001328.py` rooted on the Overture footprint from
+`conflation/oregon/queue.json` (area 207 m2, GERS `0d765a37-76d8-4204-8106-0d8515d1e3b9`).
+Eave 7.2 m, total 7.9 m, roof `flat`, floors/opening rows 2,
+front azimuth ~104deg. Features written in script: cornice.
+No generic generator, no photo textures. Unseen elevations use the documented
+bay rhythm and are undocumented inference.
+
+Iterations: render1 viewed against nomination photos/text; largest discrepancy
+fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
+render2.
+
+Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
+represented by bands/blocks, not literal detail. Palette from nomination
+material/photo tone where photos are B/W. HELD: Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch
+Separate reviewer follows; render3/independent review not done by sculptor.
+
+Files: script `pipeline/manual/92001328.py`; packet `models/oregon/by-gers/0d765a37-76d8-4204-8106-0d8515d1e3b9/model.gltf` +
+`metadata.json` (211080 bytes, sha256 23eea39d0994…).
+
+### Independent review (separate agent, did not sculpt)
+Verdict: held
+Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/92001328-Text.pdf`), nomination photos viewed (`92001328-Photos.pdf`), render2 compared with photo/text.
+Largest discrepancy fix: held confirmed (207m2/25.7m length vs 25x65ft=151m2); dual storefront transoms, paired arch-top second windows and cornice band per Sec7/photo emphasized; held flag retained. Regenerated bespoke script (no procedural generator), render3 saved: render3.

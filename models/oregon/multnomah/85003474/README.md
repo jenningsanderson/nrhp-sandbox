@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003474.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003474.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003474
-  review: pipeline/manual-review/85003474-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -68,3 +67,33 @@ Footprint 904m2 quarter-block w/ stepped E lightwell edge; matches text
 ## Judge / review summary
 
 independentReview: recorded (separate agent)
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**85003474 Franklin Hotel (Portland) — manual review**
+
+Sources: nomination Text + Photos cached sequentially in `conflation/oregon/cache/`, text read (pdftotext), photo pages rendered (pdftoppm) and viewed. Bespoke script `pipeline/manual/85003474.py`, footprint-rooted via `_oregon_builder.py` + `_oregon_helpers.py`. No generic generator, no photo textures.
+Packet: `models/oregon/by-gers/cedbe401-768a-47f6-a2be-de69fcd210e2/` (metadata.json + model.gltf, 2236 tris, 326581 bytes).
+Status: **publishable**
+
+View compared: S/W elevations vs south/west photos.
+
+### Iteration 1 -> 2
+Render1 centroid-fan roof covered facade + wrong azimuth (N rear); iter2 slab roof inset, SW azimuth, storefronts/entrance visible. Remaining: 5th rear story not stepped, brackets/awnings simplified.
+Renders: render1, render2 (painter-sort artifacts on some roof/wall triangles are render-only; glTF double-sided).
+
+### Evidence / gaps
+- Text: 4-story dark-red rusticated brick, 8-bay S/W elevations, elliptical-arch elaborate windows, cream spandrels, sheet-metal cornice, ground retail, W-corner lobby entrance, E lightwell
+- Photos viewed: dark brick flat-roof block, cream surrounds, storefront base
+- Gap: 5th rear story not stepped (footprint single polygon); bracket pairs/awnings simplified
+- Footprint: Footprint 904m2 quarter-block w/ stepped E lightwell edge; matches text
+
+### Independent review — iteration 3
+Reviewer did not sculpt this model. Read cached nomination text in `conflation/oregon/cache/`, viewed photo pages (pdftoppm) and render2, fixed largest discrepancies in `pipeline/manual/85003474.py`, reran with argument `3`.
+Status: **publishable**
+Packet after iter3: `models/oregon/by-gers/cedbe401-768a-47f6-a2be-de69fcd210e2/` (3528 tris, 512629 bytes, metadata iterations=3).
+Fixes: Footprint-true flat roof replacing inset slab that left a parapet trench/exposed back walls; cream spandrel panels between upper S/W windows and arched transom panels above storefronts (photos: West + South elevations).
+Remaining: 5th rear story not stepped; bracket pairs/awnings simplified; flat-roof fan/back-wall painter artifact in render3 is render-only, glTF double-sided.
+Renders: render1, render2, render3 (painter-sort artifacts on some roof/wall triangles are render-only; glTF double-sided).

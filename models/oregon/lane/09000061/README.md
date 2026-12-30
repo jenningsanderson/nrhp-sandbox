@@ -20,7 +20,6 @@ materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000061.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000061.pdf
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000061
-  review: pipeline/manual-review/09000061-REVIEW.md
 quality:
   verdict: finished
   held_reason: null
@@ -66,3 +65,21 @@ Status **finished**. GERS `d85bee54-35f9-49fa-9491-725472f83e5e`. The county `in
 ## Judge / review summary
 
 independentReviewNote: separate same-agent review pass; depth limit prevented child reviewer
+
+## Review notes
+
+_From the review done while this model was sculpted. Some of the files it names aren't in this repository._
+
+**09000061 Boyer House — REVIEW**
+
+Status: **publishable**
+
+Evidence: TEXT-ONLY: Georgian Revival brick, steep hip, portico, dormers, shutters.
+
+Iteration (render1 -> render2, vs photos/text): Render1 north facade matched text symmetry; retained render2.
+
+Gaps: Photos not digitized; garage excluded.
+
+Script: `pipeline/manual/09000061.py` · Renders: render1, render2
+
+Independent-review pass: re-read evidence, re-viewed render2/photo evidence, checked footprint-vs-text, produced render3; largest discrepancies fixed where noted in script/metadata. Note: depth-2 subagent could not spawn separate reviewer children, so this was a separate self-review pass, not a different agent. Status after review: **publishable**.
