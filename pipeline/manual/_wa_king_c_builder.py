@@ -5,7 +5,7 @@ openings hand-set from nomination Section 7 + photos read/viewed (substitute
 labelled where NRHP not digitized); this extrudes the ACTUAL Overture
 2026-12-16.0 footprint polygon from .cache-nrhp-match/wa-2026-12-16.0/.
 Origin = footprint ring VERTEX-MEAN (mean of ring vertices incl. closing
-vertex, as pipeline/model_anchors.py); anchor lon/lat = that mean.
+vertex); anchor lon/lat = that mean.
 Plan x=east, y=north metres rel origin; glTF [x,height,-y]."""
 import base64, io, json, math, struct, sys
 from pathlib import Path

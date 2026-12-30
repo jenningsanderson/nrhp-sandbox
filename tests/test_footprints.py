@@ -15,9 +15,9 @@ class Footprints(unittest.TestCase):
             for ref in "12":
                 d = self.root / "models" / state / "c" / ref; d.mkdir(parents=True); (d / "sculpt.py").touch()
             (self.root / "models" / state / "c/index.yaml").write_text(yaml.safe_dump({"models": {
-                f"g{r}": {"nrhpRefs": [r], "web": [{"lon": -112.0, "lat": 46.0}]} for r in "123"} | {None: {"nrhpRefs": ["1"]}}}))
-        (self.root / "models/model-anchors.json").write_text(
-            json.dumps({"anchors": {"g1": {"footprintWkbHex": "aa"}}}))
+                f"g{r}": {"nrhpRefs": [r], "web": [{"lon": -112.0, "lat": 46.0}]} |
+                         ({"anchor": {"footprintWkbHex": "aa"}} if (state, r) == ("montana", "1") else {})
+                for r in "123"} | {None: {"nrhpRefs": ["1"]}}}))
 
         def fetch(gers, points, release):
             self.fetched.append((sorted(gers), release))
@@ -29,7 +29,7 @@ class Footprints(unittest.TestCase):
     def cache(self, state):
         return json.loads((self.root / footprints.CACHES[state][0]).read_text())
 
-    def test_fills_from_archive_then_overture(self):
+    def test_fills_from_index_then_overture(self):
         footprints.ensure("montana")
         self.assertEqual({b["id"]: b["geometry_wkb_hex"] for b in self.cache("montana")["buildings"]},
                          {"g1": "aa", "g2": "bb"})   # g3 has no sculpt script

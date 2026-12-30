@@ -60,9 +60,9 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("state_dir"); ap.add_argument("--out"); ap.add_argument("--limit", type=int)
     a = ap.parse_args(); state = Path(a.state_dir); state = (state if state.is_dir() else Path("models") / a.state_dir).resolve(); out = Path(a.out or f"{state.name}.parquet")
     footprints.ensure(state.name)
+    repo_path = lambda p: p.relative_to(state.parents[1]).as_posix()  # the file is public: no local paths
     public = state.parents[1] / "public" / "models" / state.name
-    # Older scripts write to these without creating them.
-    for d in (public, state.parents[1] / "public/data/nrhp-enrich/manual-review"): d.mkdir(parents=True, exist_ok=True)
+    public.mkdir(parents=True, exist_ok=True)  # older scripts write here without creating it
     rows, skipped = [], []
     total = sum(1 for _ in state.glob("*/*/sculpt.py"))
     progress = Progress(min(total, a.limit or total))
@@ -132,7 +132,7 @@ def main():
                 height_m=h, model_blob=blob, model_format="glb", model_bytes=len(blob),
                 model_sha256=hashlib.sha256(blob).hexdigest(),
                 materials_json=json.dumps(web["materials"]) if web.get("materials") else None,
-                provenance_json=json.dumps({"index": str(idx_file), "sculpt": str(bdir/"sculpt.py"),
+                provenance_json=json.dumps({"index": repo_path(idx_file), "sculpt": repo_path(bdir / "sculpt.py"),
                     "materials": [f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
                                   f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf"]}),
                 _ring=ring, _hilbert=hilbert(int((lon+180)/360*65535), int((lat+90)/180*65535))))
