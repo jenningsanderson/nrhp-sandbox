@@ -1,0 +1,1522 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Nome
+countySlug: nome
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS 2026-12-30 (alaska-matches.json tranche C); bounds from NRHP points +1km
+boundsEnvelopePlus1km:
+- -166.506736
+- 63.468483
+- -160.766005
+- 65.406883
+counts:
+  entries: 15
+  finished: 1
+  held: 3
+  queued: 0
+  unmatched: 11
+  publishableRefs: 1
+models:
+  3c5f42bf-c420-498c-b45d-fcd972248331:
+    gersId: 3c5f42bf-c420-498c-b45d-fcd972248331
+    nrhpRefs:
+    - 00000149
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: 00000149/candidate.gltf
+    modelPath: models/alaska/nome/00000149/candidate.gltf
+    bytes: 132855
+    sha256: 0c5f184094d29a8814c7396fd8e6804e434d726b5f8b15f441f65a3d365a2555
+    web:
+    - ref: 00000149
+      name: St. Joseph's Catholic Church, Old
+      city: Nome
+      county: Nome
+      address: Bering and Seppala Sts.
+      lon: -165.4075965
+      lat: 64.49987825
+      gers: 3c5f42bf-c420-498c-b45d-fcd972248331
+      eave: 7.6
+      total: 26.8
+    anchor:
+      lon: -165.4075965
+      lat: 64.49987825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a395d63a0cad64c0cbd53494ff1f5040d669ee320dad64c0135dbcc4fd1f504010c8cad409ad64c0de077b6efc1f5040def3b2dc08ad64c09680f33dfe1f5040a395d63a0cad64c0cbd53494ff1f5040
+      bbox:
+      - -165.40786743164062
+      - 64.4997787475586
+      - -165.40731811523438
+      - 64.4999771118164
+    footprintProblem: none
+    overture:
+    - gersId: 3c5f42bf-c420-498c-b45d-fcd972248331
+      version: 1
+    metadata:
+      nrhp:
+        ref: 00000149
+        name: St. Joseph's Catholic Church, Old
+        resourceType: building
+        address: Bering and Seppala Sts.
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 2000-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -165.40762790599996
+        - 64.50000446200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000149.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000149.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000149
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident name match
+        chosen:
+          gers: 3c5f42bf-c420-498c-b45d-fcd972248331
+          version: 1
+          score: 53.0
+          distM: 5.4
+          areaM2: 294.9
+          height: null
+          name: St. Joseph's Church
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 5.4m
+          - name-sim 0.73 'St. Joseph's Church'
+          centroid: &id003
+          - -165.4075965
+          - 64.4998783
+        topCandidates:
+        - gers: 3c5f42bf-c420-498c-b45d-fcd972248331
+          version: 1
+          score: 53.0
+          distM: 5.4
+          areaM2: 294.9
+          height: null
+          name: St. Joseph's Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0c3cc23b-1ac9-4fb8-b877-81a7dc1b167c
+          version: 1
+          score: 22.3
+          distM: 281.1
+          areaM2: 597.1
+          height: null
+          name: St. Joseph Catholic Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.89 'St. Joseph Catholic Church'
+          centroid:
+          - -165.4017847
+          - 64.4990038
+        - gers: 73d1c9fa-247f-4e21-b9ea-63b9fc5e80d1
+          version: 1
+          score: 0.0
+          distM: 299.7
+          areaM2: 310.0
+          height: null
+          name: Board Of Trade Saloon
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -165.4067263
+          - 64.4971957
+        - gers: 1f1baaf1-3319-4de0-aa9e-906bda981cb0
+          version: 1
+          score: 0.0
+          distM: 296.2
+          areaM2: 243.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -165.4068975
+          - 64.4972217
+        - gers: 3f7c285a-996c-49bb-b7e4-d5c125a34cbb
+          version: 1
+          score: 0.0
+          distM: 292.9
+          areaM2: 213.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -165.4070354
+          - 64.4972562
+        decision: 'Candidate 3c5f42bf named ''St. Joseph''s Church'', 5.4 m from NRHP point, score 53.0,
+          accepted. 21.7 x 13.5 m rectangle vs documented 40 x 61 ft (12.2 x 18.6 m) plus tower inset
+          at corner: close fit. The newer St. Joseph Catholic Church 281 m away explicitly rejected.'
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.5
+        - 3.5
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: 'Minor: arched window mullions.'
+        judgeRounds: 1
+  unmatched-01000109:
+    gersId: null
+    nrhpRefs:
+    - 01000109
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000109
+      name: Council City and Solomon River Railroad
+      city: Solomon
+      county: Nome
+      address: Mile 31, Nome-Council Hwy
+      lon: -164.43661500799996
+      lat: 64.54617383500005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: one-of-several
+    overture: []
+    metadata:
+      nrhp:
+        ref: 01000109
+        name: Council City and Solomon River Railroad
+        resourceType: district
+        address: Mile 31, Nome-Council Hwy
+        city: Solomon
+        county: Nome
+        state: ALASKA
+        certDate: 2001-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -164.43661500799996
+        - 64.54617383500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000109.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000109.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000109
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-01000232:
+    gersId: null
+    nrhpRefs:
+    - '01000232'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01000232'
+      name: Swanberg Dredge
+      city: Nome
+      county: Nome
+      address: Mi. 1 Nome-Council Hwy.
+      lon: -165.36293934799997
+      lat: 64.49150482800007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '01000232'
+        name: Swanberg Dredge
+        resourceType: structure
+        address: Mi. 1 Nome-Council Hwy.
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 2001-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -165.36293934799997
+        - 64.49150482800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000232.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000232.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000232
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  ad4234df-8e2c-4ae0-9818-3ba9c8f1395e:
+    gersId: ad4234df-8e2c-4ae0-9818-3ba9c8f1395e
+    nrhpRefs:
+    - '01001117'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    heldRefs:
+    - '01001117'
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: 01001117/candidate.gltf
+    modelPath: models/alaska/nome/01001117/candidate.gltf
+    bytes: 96619
+    sha256: 40e9399f1cadcceaf42f6f114293e8977bf1d0bd0ea57f2dd839214971dc73ec
+    web:
+    - ref: '01001117'
+      name: Teller Mission Orphanage
+      city: Brevig Mission
+      county: Nome
+      address: Jct. of Shelman Creek Rd. and Mission St.
+      lon: -166.48586998000002
+      lat: 65.33231363
+      gers: ad4234df-8e2c-4ae0-9818-3ba9c8f1395e
+      eave: 3.4
+      total: 7.4
+    anchor:
+      lon: -166.48586998000002
+      lat: 65.33231363
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000092b7b7b68bcf64c0551a8c6c425550405d0652188acf64c0183b866c455550408f64a07c8bcf64c0539852f245555040fde0d7a38bcf64c089dcc2a94555504032f499fd8bcf64c0cacb50cb45555040cd14843c8ccf64c0fac5b6564555504026d016c68ccf64c0062cb98a455550402f3c8ace8dcf64c07e20d4a043555040d580f7448dcf64c072bad16c43555040f928c8748dcf64c09cc651144355504092b7b7b68bcf64c0551a8c6c42555040
+      bbox:
+      - -166.486083984375
+      - 65.3321762084961
+      - -166.48558044433594
+      - 65.3323974609375
+    footprintProblem: too-big
+    overture:
+    - gersId: ad4234df-8e2c-4ae0-9818-3ba9c8f1395e
+      version: 1
+    metadata:
+      nrhp:
+        ref: '01001117'
+        name: Teller Mission Orphanage
+        resourceType: building
+        address: Jct. of Shelman Creek Rd. and Mission St.
+        city: Brevig Mission
+        county: Nome
+        state: ALASKA
+        certDate: 2001-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -166.48578312999996
+        - 65.33248382400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001117.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001117.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001117
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest footprint, merged/oversize polygon
+        chosen:
+          gers: ad4234df-8e2c-4ae0-9818-3ba9c8f1395e
+          version: 1
+          score: 30.0
+          distM: 10.0
+          areaM2: 286.4
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 10.0m
+          centroid: &id006
+          - -166.485838
+          - 65.3322915
+        topCandidates:
+        - gers: ad4234df-8e2c-4ae0-9818-3ba9c8f1395e
+          version: 1
+          score: 30.0
+          distM: 10.0
+          areaM2: 286.4
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f9f1f3e2-b28e-4a3b-a663-3633ef1c1fda
+          version: 1
+          score: 16.8
+          distM: 23.2
+          areaM2: 258.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.2m
+          centroid:
+          - -166.4852877
+          - 65.332258
+        - gers: f6ff9a65-a4bf-479a-9aa6-f48ce3ee4247
+          version: 1
+          score: 0.0
+          distM: 299.3
+          areaM2: 39.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.4804381
+          - 65.3309442
+        - gers: f5a18e63-69a1-4137-b013-84af19eaa40a
+          version: 1
+          score: 0.0
+          distM: 294.9
+          areaM2: 39.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.4805025
+          - 65.330975
+        - gers: 5e65a784-ad1e-4a54-80a4-7800c91f4ba8
+          version: 1
+          score: 0.0
+          distM: 290.5
+          areaM2: 39.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.4805655
+          - 65.3310064
+        decision: Nearest candidate ad4234df, 10.0 m from NRHP point, 286.4 m2, score 30.0, accepted assumptively
+          (<=25 m, flagged). Polygon (22.8 x 15.0 m) is roughly twice the documented 54 x 28 ft (16.5
+          x 8.5 m) orphanage and likely merges a neighbouring building (second similar polygon 23 m away),
+          so footprintProblem=too-big; the documented building is modelled inside the polygon's main rectangle.
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Verify which part of the merged polygon is the orphanage from imagery; tidy
+          dormer/entry junctions.
+        judgeRounds: 2
+  unmatched-02000536:
+    gersId: null
+    nrhpRefs:
+    - '02000536'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: documented 68x40 ft two-and-a-half-story school (253m2 + 1954
+      addition); largest nearby candidate 152.2m2 at 30.1m, rest fragments/outbuildings (too small)'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02000536'
+      name: Bureau of Indian Affairs Unalakleet School
+      city: Unalakleet
+      county: Nome
+      address: Unalakleet spit at mouth of Unalakleet River
+      lon: -160.78695810699998
+      lat: 63.87081315800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: too-small
+    overture: []
+    metadata:
+      nrhp:
+        ref: '02000536'
+        name: Bureau of Indian Affairs Unalakleet School
+        resourceType: building
+        address: Unalakleet spit at mouth of Unalakleet River
+        city: Unalakleet
+        county: Nome
+        state: ALASKA
+        certDate: 2002-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -160.78695810699998
+        - 63.87081315800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000536.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000536.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000536
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates:
+        - gers: a775924e-0a06-440d-9afd-24db02bb834f
+          version: 1
+          score: 27.4
+          distM: 12.6
+          areaM2: 33.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -160.7868231
+          - 63.8709534
+        - gers: f7324fb3-af18-4bba-a5be-97f2722c6391
+          version: 1
+          score: 18.2
+          distM: 21.8
+          areaM2: 85.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.8m
+          centroid:
+          - -160.78646
+          - 63.8708975
+        - gers: 57a8e8f1-f7a4-427e-8cc3-7160f0feea5d
+          version: 1
+          score: 9.9
+          distM: 30.1
+          areaM2: 152.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -160.7874409
+          - 63.8710532
+        - gers: d4a83875-2363-412b-a37d-32f1998414e4
+          version: 1
+          score: 6.6
+          distM: 33.4
+          areaM2: 86.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -160.7861454
+          - 63.8708135
+        - gers: 95cdc4e2-f53d-4825-9104-a6cd8c8f055c
+          version: 1
+          score: 4.4
+          distM: 35.6
+          areaM2: 20.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -160.7868264
+          - 63.871159
+      review: null
+  unmatched-74000441:
+    gersId: null
+    nrhpRefs:
+    - '74000441'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 154.1m away, unnamed; Norge storage building
+      not identifiable in Overture'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000441'
+      name: Norge Storage Site
+      city: Teller
+      county: Nome
+      address: Grantley Harbor
+      lon: -166.36091047899998
+      lat: 65.26152245200007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '74000441'
+        name: Norge Storage Site
+        resourceType: building
+        address: Grantley Harbor
+        city: Teller
+        county: Nome
+        state: ALASKA
+        certDate: 1974-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -166.36091047899998
+        - 65.26152245200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000441.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000441.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000441
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates:
+        - gers: 47dab202-b867-4525-a64a-dfa5d36265b9
+          version: 1
+          score: 0.0
+          distM: 183.6
+          areaM2: 85.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.3594373
+          - 65.259942
+        - gers: 8d815676-28a4-4439-ac3f-c713262d8634
+          version: 1
+          score: 0.0
+          distM: 170.1
+          areaM2: 95.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.360376
+          - 65.2599545
+        - gers: 49ef8fc7-b2ba-4d54-ab67-af145e28de54
+          version: 1
+          score: 0.0
+          distM: 154.1
+          areaM2: 267.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.3596257
+          - 65.2601439
+        - gers: be90d412-bc20-45b0-88e1-204facf382a5
+          version: 1
+          score: 0.0
+          distM: 176.4
+          areaM2: 143.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.3588133
+          - 65.2601518
+        - gers: 9067ba81-d825-402e-827b-2d201f91d48f
+          version: 1
+          score: 0.0
+          distM: 136.4
+          areaM2: 166.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -166.3629002
+          - 65.2605339
+      review: null
+  unmatched-76000361:
+    gersId: null
+    nrhpRefs:
+    - '76000361'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point (Cape Nome Roadhouse not in Overture;
+      possibly demolished)
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000361'
+      name: Cape Nome Roadhouse
+      city: Nome
+      county: Nome
+      address: E of Nome at Mile 14, Nome-Council Hwy.
+      lon: -164.97728641199998
+      lat: 64.44282094800008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '76000361'
+        name: Cape Nome Roadhouse
+        resourceType: building
+        address: E of Nome at Mile 14, Nome-Council Hwy.
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 1976-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -164.97728641199998
+        - 64.44282094800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000361.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000361.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000361
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-76000362:
+    gersId: null
+    nrhpRefs:
+    - '76000362'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000362'
+      name: Lindblom, Erik, Placer Claim
+      city: Nome
+      county: Nome
+      address: N of Nome
+      lon: -165.4329347620773
+      lat: 64.58531297443479
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '76000362'
+        name: Lindblom, Erik, Placer Claim
+        resourceType: site
+        address: N of Nome
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -165.4329347620773
+        - 64.58531297443479
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000362.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000362.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000362
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-76000363:
+    gersId: null
+    nrhpRefs:
+    - '76000363'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000363'
+      name: Snow Creek Placer Claim No. 1
+      city: Nome
+      county: Nome
+      address: N of Nome at Snow Gulch
+      lon: -165.40583840958186
+      lat: 64.59656547090455
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '76000363'
+        name: Snow Creek Placer Claim No. 1
+        resourceType: site
+        address: N of Nome at Snow Gulch
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 1976-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -165.40583840958186
+        - 64.59656547090455
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000363.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000363.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000363
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  aa42bab2-530c-453b-9209-ea59530e2b37:
+    gersId: aa42bab2-530c-453b-9209-ea59530e2b37
+    nrhpRefs:
+    - '77000219'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: wrong-shape'
+    heldRefs:
+    - '77000219'
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: 77000219/candidate.gltf
+    modelPath: models/alaska/nome/77000219/candidate.gltf
+    bytes: 94952
+    sha256: 2f1b5ea4e8da9d138b97e86d4b89df46a3574ee55be8e77b232822213d3798df
+    web:
+    - ref: '77000219'
+      name: Berger, Jacob, House
+      city: Nome
+      county: Nome
+      address: 1st Ave.
+      lon: -165.41166162142855
+      lat: 64.49983681428571
+      gers: aa42bab2-530c-453b-9209-ea59530e2b37
+      eave: 6.2
+      total: 10.4
+    anchor:
+      lon: -165.41166162142855
+      lat: 64.49983681428571
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000006925636b2cad64c09624cff5fd1f50401904560e2dad64c0e97e4e41fe1f5040c2983e852dad64c0bafd4d83fd1f504013ff66182dad64c00db78d50fd1f5040f233e48e2dad64c0a895f892fc1f50408783296f2cad64c03898970dfc1f504060b653292cad64c08b20297dfc1f504096b5a8aa2bad64c0d8bd7042fc1f504043160e292bad64c03df60e12fd1f50407ea1ecd22bad64c019ef7d60fd1f50401938a0a52bad64c0e3aa0da9fd1f5040169dd1fb2bad64c00137e6d0fd1f50404f1d50db2bad64c00d9de804fe1f50403149c0432cad64c0fba42435fe1f50406925636b2cad64c09624cff5fd1f5040
+      bbox:
+      - -165.41183471679688
+      - 64.499755859375
+      - -165.41151428222656
+      - 64.4999008178711
+    footprintProblem: wrong-shape
+    overture:
+    - gersId: aa42bab2-530c-453b-9209-ea59530e2b37
+      version: 1
+    metadata:
+      nrhp:
+        ref: '77000219'
+        name: Berger, Jacob, House
+        resourceType: building
+        address: 1st Ave.
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 1977-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -165.41190798499997
+        - 64.49976621900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000219.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000219.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000219
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident nearest footprint
+        chosen:
+          gers: aa42bab2-530c-453b-9209-ea59530e2b37
+          version: 1
+          score: 34.6
+          distM: 5.4
+          areaM2: 126.6
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 5.4m
+          centroid: &id009
+          - -165.4116765
+          - 64.4998254
+        topCandidates:
+        - gers: aa42bab2-530c-453b-9209-ea59530e2b37
+          version: 1
+          score: 34.6
+          distM: 5.4
+          areaM2: 126.6
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 9e2c2c03-c915-4054-96d4-83f7e47c3931
+          version: 1
+          score: 15.8
+          distM: 24.2
+          areaM2: 125.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.2m
+          centroid:
+          - -165.4112969
+          - 64.4997379
+        - gers: 5b10faeb-5ce7-4b58-96fa-e15023fac165
+          version: 1
+          score: 12.1
+          distM: 27.9
+          areaM2: 136.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -165.4114176
+          - 64.4999991
+        - gers: 68c7389e-38c9-4bae-b67c-6e5434f82d97
+          version: 1
+          score: 11.9
+          distM: 28.1
+          areaM2: 302.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -165.4119616
+          - 64.4994057
+        - gers: 9035d911-b26a-4e57-b8d6-52088250f214
+          version: 1
+          score: 7.0
+          distM: 33.0
+          areaM2: 208.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -165.41158
+          - 64.4994045
+        decision: Nearest candidate aa42bab2, 5.4 m from NRHP point, 126.6 m2, score 34.6, accepted. Irregular
+          14-vertex polygon (15.2 x 14.3 m) approximates the house plus bay/vestibule projections, so
+          footprintProblem=wrong-shape; massing follows the documented form inside it.
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Shingle-texture/colour the upper walls and clean pane triangulation; refine
+          footprint to house+bay outline.
+        judgeRounds: 2
+  unmatched-77000221:
+    gersId: null
+    nrhpRefs:
+    - '77000221'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'complex: Fort St. Michael contributing buildings (3) not individually identifiable; nearest
+      candidate 49.4m unnamed, no name/size convergence'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000221'
+      name: Fort St. Michael
+      city: St. Michael
+      county: Nome
+      address: At St. Michael Bay
+      lon: -162.03939983999996
+      lat: 63.47748336300003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: one-of-several
+    overture: []
+    metadata:
+      nrhp:
+        ref: '77000221'
+        name: Fort St. Michael
+        resourceType: building
+        address: At St. Michael Bay
+        city: St. Michael
+        county: Nome
+        state: ALASKA
+        certDate: 1977-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -162.03939983999996
+        - 63.47748336300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000221.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000221.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000221
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched complex
+        chosen: null
+        topCandidates:
+        - gers: 15ef6093-12f7-482d-ac64-a413a7b96824
+          version: 1
+          score: 0.0
+          distM: 165.2
+          areaM2: 135.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -162.0428113
+          - 63.4774001
+        - gers: 18529a03-6e23-4a00-82f7-4ec7a848e0a6
+          version: 1
+          score: 0.0
+          distM: 85.8
+          areaM2: 265.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -162.0413812
+          - 63.477461
+        - gers: aef8c7ae-2365-4bb6-9cd2-1e2c1bd87733
+          version: 1
+          score: 0.0
+          distM: 49.4
+          areaM2: 95.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -162.0405177
+          - 63.4774889
+        - gers: 9f282227-2ef6-4d43-adba-8f5f18ef8de3
+          version: 1
+          score: 0.0
+          distM: 143.1
+          areaM2: 96.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -162.0366683
+          - 63.4780113
+        - gers: f231164b-96da-4209-8fe1-70695dad6629
+          version: 1
+          score: 0.0
+          distM: 165.0
+          areaM2: 76.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -162.036383
+          - 63.4781945
+      review: null
+  unmatched-77000223:
+    gersId: null
+    nrhpRefs:
+    - '77000223'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point (Pilgrim Hot Springs complex not in Overture)
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000223'
+      name: Pilgrim Hot Springs
+      city: Teller
+      county: Nome
+      address: E of Teller on Kugarock Rd.
+      lon: -164.9239441340118
+      lat: 65.08882885601531
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '77000223'
+        name: Pilgrim Hot Springs
+        resourceType: building
+        address: E of Teller on Kugarock Rd.
+        city: Teller
+        county: Nome
+        state: ALASKA
+        certDate: 1977-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -164.9239441340118
+        - 65.08882885601531
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000223.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000223.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000223
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched complex
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-78000535:
+    gersId: null
+    nrhpRefs:
+    - '78000535'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78000535'
+      name: Cape Nome Mining District Discovery Sites
+      city: Nome
+      county: Nome
+      address: Address unknown
+      lon: -165.40890364404572
+      lat: 64.55312655448095
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: one-of-several
+    overture: []
+    metadata:
+      nrhp:
+        ref: '78000535'
+        name: Cape Nome Mining District Discovery Sites
+        resourceType: district
+        address: Address unknown
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 1978-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -165.40890364404572
+        - 64.55312655448095
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000535.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000535.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000535
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-80000759:
+    gersId: null
+    nrhpRefs:
+    - '80000759'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point (Discovery Saloon not in Overture; possibly
+      demolished)
+    heldRefs: []
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000759'
+      name: Discovery Saloon
+      city: Nome
+      county: Nome
+      address: 1st and D Sts.
+      lon: -165.40775090999998
+      lat: 65.39788314900005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '80000759'
+        name: Discovery Saloon
+        resourceType: building
+        address: 1st and D Sts.
+        city: Nome
+        county: Nome
+        state: ALASKA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -165.40775090999998
+        - 65.39788314900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000759.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000759.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000759
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates: []
+      review: null
+  c7a83032-e849-4ed7-98ef-80ca5899a27a:
+    gersId: c7a83032-e849-4ed7-98ef-80ca5899a27a
+    nrhpRefs:
+    - '80000760'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    heldRefs:
+    - '80000760'
+    county: Nome
+    countySlug: nome
+    alsoInCounties: []
+    modelFile: 80000760/candidate.gltf
+    modelPath: models/alaska/nome/80000760/candidate.gltf
+    bytes: 74578
+    sha256: aff0456cbaae573cc52c1a4e31e8421643d0ffa10bafbeacb9078bb50c4557f7
+    web:
+    - ref: '80000760'
+      name: Solomon Roadhouse
+      city: Solomon
+      county: Nome
+      address: Nome-Council Hwy.
+      lon: -164.442636325
+      lat: 64.55982235
+      gers: c7a83032-e849-4ed7-98ef-80ca5899a27a
+      eave: 5.6
+      total: 8.2
+    anchor:
+      lon: -164.442636325
+      lat: 64.55982235
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001b47acc5278e64c0e063b0e2d4235040d968ef42298e64c004650921d623504054da87612c8e64c011058e5fd32350407c687ae42a8e64c0ee033521d22350401b47acc5278e64c0e063b0e2d4235040
+      bbox:
+      - -164.44293212890625
+      - 64.55970001220703
+      - -164.44235229492188
+      - 64.55995178222656
+    footprintProblem: too-big
+    overture:
+    - gersId: c7a83032-e849-4ed7-98ef-80ca5899a27a
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80000760'
+        name: Solomon Roadhouse
+        resourceType: building
+        address: Nome-Council Hwy.
+        city: Solomon
+        county: Nome
+        state: ALASKA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -164.44206731199998
+        - 64.55864580500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000760.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000760.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000760
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: name-convergence reassignment, oversize polygon
+        chosen:
+          gers: c7a83032-e849-4ed7-98ef-80ca5899a27a
+          version: 1
+          score: 25.0
+          distM: 121.8
+          areaM2: 317.7
+          height: null
+          name: Solomon Roadhouse
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - name-sim 1.00 'Solomon Roadhouse'
+          centroid: &id012
+          - -164.4426363
+          - 64.5598224
+        topCandidates:
+        - gers: c7a83032-e849-4ed7-98ef-80ca5899a27a
+          version: 1
+          score: 25.0
+          distM: 121.8
+          areaM2: 317.7
+          height: null
+          name: Solomon Roadhouse
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 66a0a4e8-0dd0-46ba-9078-61c77a319870
+          version: 1
+          score: 5.8
+          distM: 34.2
+          areaM2: 130.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -164.4429254
+          - 64.558732
+        - gers: 81afc87d-856d-4a77-a745-70a2200b8a1e
+          version: 1
+          score: 0.0
+          distM: 169.8
+          areaM2: 56.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -164.4457161
+          - 64.558659
+        - gers: 193a511a-f9a8-4773-9e25-604250f4ba99
+          version: 1
+          score: 0.0
+          distM: 155.8
+          areaM2: 79.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -164.444662
+          - 64.5595658
+        - gers: c84442a4-5292-4120-acc4-5bf45db24246
+          version: 1
+          score: 0.0
+          distM: 172.8
+          areaM2: 44.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -164.4414418
+          - 64.5602138
+        decision: 'Explicit reassignment: nearest unnamed candidate (34.2 m, 130.9 m2) rejected; candidate
+          c7a83032 named ''Solomon Roadhouse'' at 121.8 m accepted on exact name convergence. Its 26.1
+          x 12.1 m / 317.7 m2 polygon is far larger than the documented 20 x 35 ft roadhouse, so footprintProblem=too-big
+          (polygon likely includes later additions/site); the documented building is modelled centred
+          in it, flagged for judge verification.'
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Verify siting within the oversize polygon from imagery; render the porch elevation
+          for the record.
+        judgeRounds: 2

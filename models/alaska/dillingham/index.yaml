@@ -1,0 +1,673 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Dillingham
+countySlug: dillingham
+overtureRelease: 2026-12-16.0
+censusSource: NPS GIS 2026-12-30
+boundsEnvelopePlus1km:
+- -158.4774420450649
+- 56.744041134354774
+- -155.76089165293507
+- 59.33651927900006
+counts:
+  entries: 5
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  a0f7dca2-6f83-4620-85a6-8eb0c131e13e:
+    gersId: a0f7dca2-6f83-4620-85a6-8eb0c131e13e
+    nrhpRefs:
+    - '10000071'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '10000071'
+    county: Dillingham
+    countySlug: dillingham
+    alsoInCounties: []
+    modelFile: 10000071/candidate.gltf
+    modelPath: models/alaska/dillingham/10000071/candidate.gltf
+    bytes: 48886
+    sha256: f4f9d94060f891dc717a5c7a470223b88ec6f79bde65c98563857f93a016e1be
+    web:
+    - ref: '10000071'
+      name: Brooks Camp Boat House
+      city: King Salmon
+      county: Dillingham
+      address: Shore of Naknek Lake, just N. of the Brooks River Mouth in Katmai National Park and Preserve
+      lon: -155.7785749
+      lat: 58.556662975
+      gers: a0f7dca2-6f83-4620-85a6-8eb0c131e13e
+      eave: 2.6
+      total: 3.9
+    anchor:
+      lon: -155.7785749
+      lat: 58.556662975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000c40a374e97863c079dc01e841474d40cf21bab1ea7863c09d56c0f341474d4017ff2db7ea7863c03308628f3f474d40531d177ae97863c07acecc823f474d400c40a374e97863c079dc01e841474d40
+      bbox:
+      - -155.77865600585938
+      - 58.55662536621094
+      - -155.77847290039062
+      - 58.55670166015625
+    overture:
+    - gersId: a0f7dca2-6f83-4620-85a6-8eb0c131e13e
+      version: 1
+    metadata:
+      nrhp:
+        ref: '10000071'
+        name: Brooks Camp Boat House
+        resourceType: building
+        address: Shore of Naknek Lake, just N. of the Brooks River Mouth in Katmai National Park and Preserve
+        city: King Salmon
+        county: Dillingham
+        state: ALASKA
+        certDate: 2010-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -155.77839008099997
+        - 58.556654956000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000071.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000071.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000071
+        note: Photos PDF not digitized (placeholder); photos in Text PDF
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest 6.4m, OSM name Ranger Station = current use
+        chosen: &id001
+          gers: a0f7dca2-6f83-4620-85a6-8eb0c131e13e
+          score: 33.6
+          distM: 6.4
+          areaM2: 71.6
+          height: null
+          name: Ranger Station
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.4m
+          centroid:
+          - -155.7785749
+          - 58.556663
+        topCandidates:
+        - *id001
+        - gers: 20349d1f-b164-41f8-87b6-d75124992186
+          score: 15.6
+          distM: 52.6
+          areaM2: 74.7
+          height: null
+          name: Brooks Camp Visitor Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.62 'Brooks Camp Visitor Center'
+          centroid:
+          - -155.7782142
+          - 58.5561506
+        - gers: 52103bb7-c1c5-411c-821f-62510abd19b7
+          score: 13.2
+          distM: 119.3
+          areaM2: 301.0
+          height: null
+          name: Brooks Lodge
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Brooks Lodge'
+          centroid:
+          - -155.7782182
+          - 58.5554677
+        - gers: d0c1ef34-c68d-480f-956a-b00947ad7eba
+          score: 7.2
+          distM: 32.8
+          areaM2: 139.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.7789967
+          - 58.5568142
+        - gers: 02440c0c-e401-4d06-9c40-87bd2e0f32c5
+          score: 0.3
+          distM: 39.7
+          areaM2: 70.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.778693
+          - 58.5570209
+        note: Documented cabin 21.5x16.5ft (33m2) vs footprint 71.6m2; cabin modelled centred, footprint
+          too-big.
+      review:
+        sculptorAgent: 45fb3430-e3c4-4825-ac34-1f7614c354f3
+        judgeAgent: 021f2dc4-cd8c-4849-bda2-8242794bd063
+        fixAgent: 9bef1f41-8191-4ad0-bc1e-5b2f6e1136a5
+        rejudgeAgent: 9133ed03-198e-4b91-81ac-8cbac86b4768
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'the east elevation''s large double plywood boat-storage doors — the building''s
+          defining opening — are absent; that gable end is blank in my render and in the specification.**
+          - Features 3.0: west plank porch, railing, steps, sign board and stove pipe present (all photo-supported).
+          No boat doors (above); rock piers reduced to a foundation band. - Materials/color 3.5: dark-brown
+          walls and brown shake roof are the right palette, but the wall texture is generic clapboard,
+          not saddle-notched horizontal log courses with quartered split-log infill, so the log identity
+          is carried by colour alone.'
+        judgeRounds: 2
+  20349d1f-b164-41f8-87b6-d75124992186:
+    gersId: 20349d1f-b164-41f8-87b6-d75124992186
+    nrhpRefs:
+    - '10000072'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Dillingham
+    countySlug: dillingham
+    alsoInCounties: []
+    modelFile: 10000072/candidate.gltf
+    modelPath: models/alaska/dillingham/10000072/candidate.gltf
+    bytes: 69667
+    sha256: b670b193f37896bfc70c140a4d483c92c90ff46c96d9787f275a7341096f4b5b
+    web:
+    - ref: '10000072'
+      name: Brooks River Historic Ranger Station
+      city: King Salmon
+      county: Dillingham
+      address: Shore of Naknek Lake, just N. of the Brooks River Mouth in Katmai National Park and Preserve
+      lon: -155.77822228333335
+      lat: 58.55614166666666
+      gers: 20349d1f-b164-41f8-87b6-d75124992186
+      eave: 2.7
+      total: 4.3
+    anchor:
+      lon: -155.77822228333335
+      lat: 58.55614166666666
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000087b88322e77863c0b9c7d2872e474d4037e2c96ee67863c0599187742e474d40dbb97a5fe67863c02e200fd830474d400c74ed0be87863c02849320631474d40575f5d15e87863c02f826b932f474d4090cb6e1ce77863c0948f93782f474d4087b88322e77863c0b9c7d2872e474d40
+      bbox:
+      - -155.77833557128906
+      - 58.55609893798828
+      - -155.77810668945312
+      - 58.556190490722656
+    overture:
+    - gersId: 20349d1f-b164-41f8-87b6-d75124992186
+      version: 1
+    metadata:
+      nrhp:
+        ref: '10000072'
+        name: Brooks River Historic Ranger Station
+        resourceType: building
+        address: Shore of Naknek Lake, just N. of the Brooks River Mouth in Katmai National Park and Preserve
+        city: King Salmon
+        county: Dillingham
+        state: ALASKA
+        certDate: 2010-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -155.77809067799998
+        - 58.55613125600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000072.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000072.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000072
+        note: Photos PDF not digitized (placeholder); photos in Text PDF
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident score 51.6, 2.1m, OSM name Brooks Camp Visitor Center = current use
+        chosen: &id002
+          gers: 20349d1f-b164-41f8-87b6-d75124992186
+          score: 51.6
+          distM: 2.1
+          areaM2: 74.7
+          height: null
+          name: Brooks Camp Visitor Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.1m
+          - name-sim 0.55 'Brooks Camp Visitor Center'
+          centroid:
+          - -155.7782142
+          - 58.5561506
+        topCandidates:
+        - *id002
+        - gers: 9ec91ff9-5978-436b-85cb-d1323a329506
+          score: 29.1
+          distM: 10.9
+          areaM2: 43.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.9m
+          centroid:
+          - -155.7781626
+          - 58.5562631
+        - gers: 57e9f64e-8d00-49d9-8dc7-d3ee4f702d4b
+          score: 15.8
+          distM: 24.2
+          areaM2: 46.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.2m
+          centroid:
+          - -155.7785374
+          - 58.556207
+        - gers: a0f7dca2-6f83-4620-85a6-8eb0c131e13e
+          score: 14.0
+          distM: 60.0
+          areaM2: 71.6
+          height: null
+          name: Ranger Station
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.56 'Ranger Station'
+          centroid:
+          - -155.7785749
+          - 58.556663
+        - gers: f66fbd7f-ce46-482e-91ce-8697859e2a22
+          score: 10.1
+          distM: 29.9
+          areaM2: 30.2
+          height: null
+          name: '23'
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.7783915
+          - 58.5558759
+        note: L footprint matches historic cabin + 1998 addition L plan.
+      review:
+        sculptorAgent: 45fb3430-e3c4-4825-ac34-1f7614c354f3
+        judgeAgent: 021f2dc4-cd8c-4849-bda2-8242794bd063
+        fixAgent: 9bef1f41-8191-4ad0-bc1e-5b2f6e1136a5
+        rejudgeAgent: 9133ed03-198e-4b91-81ac-8cbac86b4768
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: null
+        judgeRounds: 2
+  497fe0a6-b20a-498b-b5f4-f618219a6edd:
+    gersId: 497fe0a6-b20a-498b-b5f4-f618219a6edd
+    nrhpRefs:
+    - '80004579'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: unsure-match'
+    footprintProblem: unsure-match
+    heldRefs:
+    - '80004579'
+    county: Dillingham
+    countySlug: dillingham
+    alsoInCounties: []
+    modelFile: 80004579/candidate.gltf
+    modelPath: models/alaska/dillingham/80004579/candidate.gltf
+    bytes: 76573
+    sha256: 53feca3747e1bb143b0167e10cf6dcf0701aac9f9f0c7dc0c6886518538e95db
+    web:
+    - ref: '80004579'
+      name: St. Nicholas Chapel
+      city: Igiugig
+      county: Dillingham
+      address: In Igiugig
+      lon: -155.889758125
+      lat: 59.32764205
+      gers: 497fe0a6-b20a-498b-b5f4-f618219a6edd
+      eave: 2.6
+      total: 3.9
+    anchor:
+      lon: -155.889758125
+      lat: 59.32764205
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008f238c55797c63c09666a9abf1a94d407138f3ab797c63c03e833c71efa94d40cec29e76787c63c0c724c8adeea94d4007fe0120787c63c0200835e8f0a94d408f238c55797c63c09666a9abf1a94d40
+      bbox:
+      - -155.88987731933594
+      - 59.32759475708008
+      - -155.88966369628906
+      - 59.327693939208984
+    overture:
+    - gersId: 497fe0a6-b20a-498b-b5f4-f618219a6edd
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80004579'
+        name: St. Nicholas Chapel
+        resourceType: building
+        address: In Igiugig
+        city: Igiugig
+        county: Dillingham
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -155.88952357899998
+        - 59.32751927900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004579.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004579.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004579
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest 13.4m, identity unsure
+        chosen: &id003
+          gers: 497fe0a6-b20a-498b-b5f4-f618219a6edd
+          score: 26.6
+          distM: 13.4
+          areaM2: 69.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.4m
+          centroid:
+          - -155.8897581
+          - 59.3276421
+        topCandidates:
+        - *id003
+        - gers: d7fe3d4d-6d1d-4d1c-904c-b6a3fe5a37f0
+          score: 8.9
+          distM: 31.1
+          areaM2: 87.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.8899679
+          - 59.3273068
+        - gers: 187e95de-4a72-4b7a-a869-6995a71af01e
+          score: 0.0
+          distM: 202.9
+          areaM2: 109.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.8929977
+          - 59.3269616
+        - gers: 9d892c32-4058-471a-8a1e-e5ba10a5ead5
+          score: 0.0
+          distM: 126.1
+          areaM2: 120.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.8916853
+          - 59.3270389
+        - gers: 8ea37f65-68a6-4a2b-bd94-ffec7c0262d9
+          score: 0.0
+          distM: 182.8
+          areaM2: 86.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -155.8927003
+          - 59.3270581
+        note: Documented chapel 18x12ft (20m2) vs footprint 69.7m2; unsure-match/too-big, documented chapel
+          centred in footprint.
+      review:
+        sculptorAgent: 45fb3430-e3c4-4825-ac34-1f7614c354f3
+        judgeAgent: 021f2dc4-cd8c-4849-bda2-8242794bd063
+        fixAgent: 9bef1f41-8191-4ad0-bc1e-5b2f6e1136a5
+        rejudgeAgent: 9133ed03-198e-4b91-81ac-8cbac86b4768
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 1.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'window orientation/proportion; largest discrepancy overall is the footprint/identity
+          mismatch above.** - Features 2.5: two ridge crosses and a four-post bell tower are present,
+          but crosses are oversized/thick slabs dominating the silhouette, a third cross on the tower
+          cap is invented (Section 7: two crosses on ridge pedestals; tower is a five-bell tower), and
+          the tower reads as a pyramidal-roofed gazebo with no bells, taller than the chapel eave. - Materials/color
+          3.5: white walls / light metal roof / dark crosses match the photo; generic clapboard texture
+          is acceptable at this scale.'
+        judgeRounds: 2
+  unmatched-86002230:
+    gersId: null
+    nrhpRefs:
+    - '86002230'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    footprintProblem: missing
+    heldRefs: []
+    county: Dillingham
+    countySlug: dillingham
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86002230'
+      name: Pilgrim 100B Aircraft
+      city: Dillingham
+      county: Dillingham
+      address: Dillingham Municipal Airport
+      lon: -158.46024301999998
+      lat: 59.04218425200003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '86002230'
+        name: Pilgrim 100B Aircraft
+        resourceType: structure
+        address: Dillingham Municipal Airport
+        city: Dillingham
+        county: Dillingham
+        state: ALASKA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -158.46024301999998
+        - 59.04218425200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002230.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002230.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002230
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier structure
+        chosen: null
+        topCandidates:
+        - gers: ba58d821-0061-4232-b6ea-ff1a5f730737
+          score: 27.9
+          distM: 12.1
+          areaM2: 123.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.1m
+          centroid:
+          - -158.4600431
+          - 59.0420559
+        - gers: 40776e79-86f3-4da2-be70-dd250918d668
+          score: 11.9
+          distM: 28.1
+          areaM2: 16.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4602076
+          - 59.0419082
+        - gers: 39194506-b06d-4d66-a497-9fa40856147e
+          score: 8.8
+          distM: 31.2
+          areaM2: 6.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4601173
+          - 59.0418958
+        - gers: c675e1de-9870-4e91-9da8-915c4cb22db2
+          score: 0.6
+          distM: 39.4
+          areaM2: 155.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4608263
+          - 59.0418652
+        - gers: dd744d12-2a01-4953-bc11-4def7aaa3aff
+          score: 0.0
+          distM: 289.0
+          areaM2: 148.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4596585
+          - 59.0395291
+        note: 'structure: tier S, never forced into a building footprint'
+      review: null
+  unmatched-97000016:
+    gersId: null
+    nrhpRefs:
+    - '97000016'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Dillingham
+    countySlug: dillingham
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000016'
+      name: Aniakchak Bay Historic Landscape District
+      city: Chignik
+      county: Dillingham
+      address: Surrounding the Aniakchak River from Aniakchak Crater to Aniakchak Bay, Aniakchak National
+        Preserve
+      lon: -157.5179234354245
+      lat: 56.753041134354774
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '97000016'
+        name: Aniakchak Bay Historic Landscape District
+        resourceType: district
+        address: Surrounding the Aniakchak River from Aniakchak Crater to Aniakchak Bay, Aniakchak National
+          Preserve
+        city: Chignik
+        county: Dillingham
+        state: ALASKA
+        certDate: 1997-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -157.5179234354245
+        - 56.753041134354774
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000016.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000016.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000016
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+        note: 'district: census entry only, no single defensible building footprint forced; contributing
+          buildings not individually matched this run'
+      review: null

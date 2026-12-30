@@ -1,0 +1,908 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Bristol Bay
+countySlug: bristol-bay
+overtureRelease: 2026-12-16.0
+censusSource: NPS GIS 2026-12-30 (alaska-matches.json, deduped by ref)
+boundsEnvelopePlus1km:
+- -158.56825
+- 56.904766
+- -154.087362
+- 59.982329
+counts:
+  entries: 8
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 5
+  publishableRefs: 1
+models:
+  unmatched-100006826:
+    gersId: null
+    nrhpRefs:
+    - '100006826'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture: []
+    footprintProblem: missing
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100006826'
+      name: APA's Diamond NN Cannery
+      city: South Naknek
+      county: Bristol Bay
+      address: 101 Cannery Rd.
+      lon: -156.9978768997628
+      lat: 58.71609155762614
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100006826'
+        name: APA's Diamond NN Cannery
+        resourceType: district
+        address: 101 Cannery Rd.
+        city: South Naknek
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 2021-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 50
+        point:
+        - -156.9978768997628
+        - 58.71609155762614
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006826.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006826.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006826
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 7bc58ad5-7846-46fa-86d6-4c78f50b68fb
+          score: 54.6
+          distM: 15.4
+          areaM2: 448.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -156.9982835
+          - 58.7162487
+        - gers: 18a6566e-e14f-4e4a-974b-7e6c806f5e00
+          score: 35.0
+          distM: 35.0
+          areaM2: 2314.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -156.9986969
+          - 58.7161654
+        - gers: e0ed3e20-433b-4919-8749-6e9f103a3839
+          score: 30.7
+          distM: 39.3
+          areaM2: 79.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -156.9971288
+          - 58.7162217
+        - gers: ab427332-013c-4891-92b1-e0a40d81e177
+          score: 30.0
+          distM: 151.1
+          areaM2: 592.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -156.9996132
+          - 58.7148067
+        - gers: 3cdb22d3-af3c-4148-ba64-79767d8c1400
+          score: 30.0
+          distM: 129.6
+          areaM2: 361.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -156.9992909
+          - 58.715034
+      review: null
+  a6e1296f-b57a-4c7e-beca-268c4145eeb8:
+    gersId: a6e1296f-b57a-4c7e-beca-268c4145eeb8
+    nrhpRefs:
+    - '80000749'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture:
+    - gersId: a6e1296f-b57a-4c7e-beca-268c4145eeb8
+      version: 2
+    footprintProblem: none
+    modelFile: 80000749/candidate.gltf
+    modelPath: models/alaska/bristol-bay/80000749/candidate.gltf
+    bytes: 66207
+    sha256: 1a8b3d7e72cd9f77cf63e553572a851b90285b7492a09df0819ece6207ef3c3c
+    web:
+    - ref: '80000749'
+      name: St. Nicholas Chapel
+      city: Ekuk
+      county: Bristol Bay
+      address: In Ekuk
+      lon: -158.551027325
+      lat: 58.79778805
+      gers: a6e1296f-b57a-4c7e-beca-268c4145eeb8
+      eave: 3.1
+      total: 7.0
+    anchor:
+      lon: -158.551027325
+      lat: 58.79778805
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f25eb532a1d163c0d38ed1f01c664d4019b95d1ea1d163c038c4d3861e664d400fce4cd5a2d163c0ea549ee51e664d40cd23dae9a2d163c0861f9c4f1d664d40f25eb532a1d163c0d38ed1f01c664d40
+      bbox:
+      - -158.55116271972656
+      - 58.797752380371094
+      - -158.5509033203125
+      - 58.79782485961914
+    metadata:
+      nrhp:
+        ref: '80000749'
+        name: St. Nicholas Chapel
+        resourceType: building
+        address: In Ekuk
+        city: Ekuk
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -158.55090119599998
+        - 58.79779516200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000749.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000749.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000749
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident
+        chosen:
+          gers: a6e1296f-b57a-4c7e-beca-268c4145eeb8
+          score: 63.9
+          distM: 1.1
+          areaM2: 65.9
+          height: null
+          name: St. Nicholas Chapel
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 1.1m
+          - name-sim 1.00 'St. Nicholas Chapel'
+          centroid: &id003
+          - -158.5510273
+          - 58.797788
+        topCandidates:
+        - gers: a6e1296f-b57a-4c7e-beca-268c4145eeb8
+          score: 63.9
+          distM: 1.1
+          areaM2: 65.9
+          height: null
+          name: St. Nicholas Chapel
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c2222bb1-faaa-4fe6-b445-ae7db8361f5d
+          score: 0.0
+          distM: 47.4
+          areaM2: 66.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.5518165
+          - 58.7977248
+        - gers: 289093e1-6728-459a-8e04-1b400b5adc40
+          score: 0.0
+          distM: 101.2
+          areaM2: 56.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.5526916
+          - 58.7980345
+        - gers: 45f5e043-d471-4b76-b79e-c6e836c8b63a
+          score: 0.0
+          distM: 82.9
+          areaM2: 40.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.5523205
+          - 58.7980449
+        - gers: 4040c5c7-1341-4eac-8ac9-9cf47da63161
+          score: 0.0
+          distM: 82.1
+          areaM2: 30.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.5522388
+          - 58.7981335
+      review:
+        sculptorAgent: e83475c1-e1cb-4f30-9afa-8b0a029b5d33
+        judgeAgent: 658966cf-3f6d-4f9a-84c5-029fad2bea6b
+        fixAgent: null
+        rejudgeAgent: 42a3c9ce-71ab-4445-961a-a0634d1c1443
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 3.9
+        verdict: PASS
+        largestDiscrepancy: 'Openings/materials: south wall should have regular double-hung windows (photo:
+          two large 12-light sashes on chamber + vestibule) and white painted walls; model windows are
+          sparse, one triangular-clipped/irregular, walls tan.'
+        judgeRounds: 2
+  356541c7-7aa4-4de8-a74d-5a60a019337a:
+    gersId: 356541c7-7aa4-4de8-a74d-5a60a019337a
+    nrhpRefs:
+    - '80000751'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    heldRefs:
+    - '80000751'
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture:
+    - gersId: 356541c7-7aa4-4de8-a74d-5a60a019337a
+      version: 1
+    footprintProblem: too-big
+    modelFile: 80000751/candidate.gltf
+    modelPath: models/alaska/bristol-bay/80000751/candidate.gltf
+    bytes: 67738
+    sha256: 5333058ef6cc5a87f8fa90e26def5720b7df44e8ccb0f6eb4026a7fa231a7d63
+    web:
+    - ref: '80000751'
+      name: St. Nicholas Chapel
+      city: Nondalton
+      county: Bristol Bay
+      address: In Nondalton
+      lon: -154.848511675
+      lat: 59.9731892
+      gers: 356541c7-7aa4-4de8-a74d-5a60a019337a
+      eave: 3.4
+      total: 6.3
+    anchor:
+      lon: -154.848511675
+      lat: 59.9731892
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c3633f8b255b63c0cdf3966192fc4d40e98601a6275b63c0c644944094fc4d40d65d8f78285b63c039ded38b90fc4d4096ea025e265b63c0408dd6ac8efc4d40c3633f8b255b63c0cdf3966192fc4d40
+      bbox:
+      - -154.84869384765625
+      - 59.97310256958008
+      - -154.84832763671875
+      - 59.97328186035156
+    metadata:
+      nrhp:
+        ref: '80000751'
+        name: St. Nicholas Chapel
+        resourceType: building
+        address: In Nondalton
+        city: Nondalton
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -154.84850068799997
+        - 59.97332926400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000751.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000751.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000751
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name-exact)
+        chosen:
+          gers: 356541c7-7aa4-4de8-a74d-5a60a019337a
+          score: 57.4
+          distM: 7.6
+          areaM2: 216.3
+          height: null
+          name: St. Nicholas Chapel
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 7.6m
+          - name-sim 1.00 'St. Nicholas Chapel'
+          centroid: &id006
+          - -154.8485117
+          - 59.9731892
+        topCandidates:
+        - gers: 356541c7-7aa4-4de8-a74d-5a60a019337a
+          score: 57.4
+          distM: 7.6
+          areaM2: 216.3
+          height: null
+          name: St. Nicholas Chapel
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+      review:
+        sculptorAgent: e83475c1-e1cb-4f30-9afa-8b0a029b5d33
+        judgeAgent: 658966cf-3f6d-4f9a-84c5-029fad2bea6b
+        fixAgent: null
+        rejudgeAgent: 42a3c9ce-71ab-4445-961a-a0634d1c1443
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'Footprint scale: model is a large hall; documented church is 37x25 ft. Octagonal
+          altar form is right but at wrong scale, so roof/window proportions are bloated.'
+        judgeRounds: 2
+  unmatched-80000752:
+    gersId: null
+    nrhpRefs:
+    - '80000752'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: cluster of small unnamed sheds 25-30 m from NRHP point, none name/dimension-convergent;
+      chapel footprint not identifiable
+    heldRefs: []
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture: []
+    footprintProblem: unsure-match
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000752'
+      name: Transfiguration of Our Lord Chapel
+      city: Nushagak
+      county: Bristol Bay
+      address: In Nushagak
+      lon: -158.49138820899998
+      lat: 58.94758977200007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000752'
+        name: Transfiguration of Our Lord Chapel
+        resourceType: building
+        address: In Nushagak
+        city: Nushagak
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -158.49138820899998
+        - 58.94758977200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000752.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000752.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000752
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 96456455-e9b5-4368-9b85-c99750e83d6a
+          score: 14.6
+          distM: 25.4
+          areaM2: 19.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4918568
+          - 58.9476687
+        - gers: c09fa5d0-755f-4e71-acc0-6ba42f3a4f97
+          score: 14.2
+          distM: 25.8
+          areaM2: 20.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4918833
+          - 58.9475398
+        - gers: c4db7591-6d25-4923-80c6-e9e5b212667f
+          score: 13.1
+          distM: 26.9
+          areaM2: 79.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4916067
+          - 58.947862
+        - gers: 3ca6fc08-17af-4390-8f65-b57f7f9d14ea
+          score: 11.8
+          distM: 28.2
+          areaM2: 42.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4918109
+          - 58.9477594
+        - gers: 5a073cb6-9da2-4493-891a-2107c8bbc808
+          score: 10.5
+          distM: 29.5
+          areaM2: 28.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -158.4919659
+          - 58.9475824
+      review: null
+  unmatched-80000753:
+    gersId: null
+    nrhpRefs:
+    - '80000753'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest candidate 50.5 m, unnamed, no name/address/dimension convergence; not defensible
+    heldRefs: []
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture: []
+    footprintProblem: missing
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000753'
+      name: St. Nicholas Chapel
+      city: Pedro Bay
+      county: Bristol Bay
+      address: In Pedro Bay
+      lon: -154.10471074399996
+      lat: 59.78461638300007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000753'
+        name: St. Nicholas Chapel
+        resourceType: building
+        address: In Pedro Bay
+        city: Pedro Bay
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -154.10471074399996
+        - 59.78461638300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000753.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000753.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000753
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 59ffdfbf-f35e-454a-bff1-ad6d9b4e0643
+          score: 0.0
+          distM: 230.9
+          areaM2: 130.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1084568
+          - 59.7835782
+        - gers: 03581d84-a8be-4613-9d45-4793dd373779
+          score: 0.0
+          distM: 50.5
+          areaM2: 87.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1041517
+          - 59.7850422
+        - gers: 5b3092f1-2f37-46a5-afad-fad0ef42e297
+          score: 0.0
+          distM: 262.9
+          areaM2: 176.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1089625
+          - 59.7857169
+        - gers: 77957ebc-b533-4ff9-b9f8-07f285ba0a1d
+          score: 0.0
+          distM: 240.6
+          areaM2: 126.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1062306
+          - 59.7867129
+      review: null
+  unmatched-80000754:
+    gersId: null
+    nrhpRefs:
+    - '80000754'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint near NRHP point in Overture 2026-12-16.0
+    heldRefs: []
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture: []
+    footprintProblem: missing
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000754'
+      name: St. Nicholas Church
+      city: Pilot Point
+      county: Bristol Bay
+      address: In Pilot Point
+      lon: -157.60345420399997
+      lat: 56.91376623200006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000754'
+        name: St. Nicholas Church
+        resourceType: building
+        address: In Pilot Point
+        city: Pilot Point
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -157.60345420399997
+        - 56.91376623200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000754.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000754.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000754
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  79e9a97d-b401-4a10-94f3-b1589e91eab7:
+    gersId: 79e9a97d-b401-4a10-94f3-b1589e91eab7
+    nrhpRefs:
+    - '80000755'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    heldRefs:
+    - '80000755'
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture:
+    - gersId: 79e9a97d-b401-4a10-94f3-b1589e91eab7
+      version: 1
+    footprintProblem: too-big
+    modelFile: 80000755/candidate.gltf
+    modelPath: models/alaska/bristol-bay/80000755/candidate.gltf
+    bytes: 72028
+    sha256: 6b3eed347a07a07c48f2e80a2d9f26f733e62843aa3dbce0f6254e8b8187902e
+    web:
+    - ref: '80000755'
+      name: Elevation of Holy Cross Church
+      city: South Naknek
+      county: Bristol Bay
+      address: In South Naknek
+      lon: -157.0047774
+      lat: 58.714996533333334
+      gers: 79e9a97d-b401-4a10-94f3-b1589e91eab7
+      eave: 3.6
+      total: 6.6
+    anchor:
+      lon: -157.0047774
+      lat: 58.714996533333334
+      method: footprint-ring-vertex-mean
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000217aaddf27a063c03993db9b845b4d40137c783b27a063c0ab54f597825b4d4073fd16f825a063c03937b753845b4d40c81ddbd726a063c002188513875b4d4060d1089127a063c0d9565815865b4d4019af795527a063c09eb47059855b4d40217aaddf27a063c03993db9b845b4d40
+      bbox:
+      - -157.00486755371094
+      - 58.71491622924805
+      - -157.00462341308594
+      - 58.71506118774414
+    metadata:
+      nrhp:
+        ref: '80000755'
+        name: Elevation of Holy Cross Church
+        resourceType: building
+        address: In South Naknek
+        city: South Naknek
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -157.00467261099996
+        - 58.71482591200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000755.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000755.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000755
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive (nearest <=25 m, flagged)
+        chosen:
+          gers: 79e9a97d-b401-4a10-94f3-b1589e91eab7
+          score: 27.3
+          distM: 12.7
+          areaM2: 106.2
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 12.7m
+          centroid: &id009
+          - -157.0047547
+          - 58.7149893
+        topCandidates:
+        - gers: 79e9a97d-b401-4a10-94f3-b1589e91eab7
+          score: 27.3
+          distM: 12.7
+          areaM2: 106.2
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: b8558711-163e-498f-bf7c-258806a3462a
+          score: 4.4
+          distM: 35.6
+          areaM2: 125.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -157.0045606
+          - 58.7152098
+        - gers: 9d02d749-e841-40d9-ae9c-bd6ae76cd1ae
+          score: 0.8
+          distM: 39.2
+          areaM2: 162.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -157.0039668
+          - 58.7145939
+        - gers: b8e2af52-b4da-423e-a382-58b044766d18
+          score: 0.0
+          distM: 296.9
+          areaM2: 76.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -157.0023097
+          - 58.7123979
+        - gers: b44be422-5a80-4eb9-a291-b25b21e7772b
+          score: 0.0
+          distM: 291.6
+          areaM2: 69.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -157.0081794
+          - 58.7128696
+      review:
+        sculptorAgent: e83475c1-e1cb-4f30-9afa-8b0a029b5d33
+        judgeAgent: 658966cf-3f6d-4f9a-84c5-029fad2bea6b
+        fixAgent: null
+        rejudgeAgent: 42a3c9ce-71ab-4445-961a-a0634d1c1443
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'Roof pitch/height: photo/text modest low church, stepped-down vestibule,
+          moderate gables; model main roof is steep/tall pyramid-like gable dominating white walls that
+          render tan.'
+        judgeRounds: 2
+  unmatched-85000187:
+    gersId: null
+    nrhpRefs:
+    - '85000187'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint near NRHP point in Overture 2026-12-16.0 (remote Katmai cabin)
+    heldRefs: []
+    county: Bristol Bay
+    countySlug: bristol-bay
+    alsoInCounties: []
+    overture: []
+    footprintProblem: missing
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000187'
+      name: Fure's Cabin
+      city: King Salmon
+      county: Bristol Bay
+      address: Katmai National Park and Preserve
+      lon: -155.42910612099996
+      lat: 58.66979395300007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000187'
+        name: Fure's Cabin
+        resourceType: building
+        address: Katmai National Park and Preserve
+        city: King Salmon
+        county: Bristol Bay
+        state: ALASKA
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -155.42910612099996
+        - 58.66979395300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000187.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000187.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000187
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

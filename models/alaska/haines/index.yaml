@@ -1,0 +1,686 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Haines
+countySlug: haines
+overtureRelease: 2026-12-16.0
+censusSource: NPS GIS 2026-12-30
+boundsEnvelopePlus1km:
+- -136.37995773896432
+- 58.96174813000006
+- -135.20280656103563
+- 59.459433962000034
+counts:
+  entries: 6
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 5
+  publishableRefs: 0
+models:
+  unmatched-01000967:
+    gersId: null
+    nrhpRefs:
+    - 01000967
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 253.8m away, 411m2 (cabin is T-plan log, ~40m2);
+      not in Overture near NRHP point'
+    footprintProblem: missing
+    heldRefs: []
+    county: Haines
+    countySlug: haines
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000967
+      name: Anway, Charlie, Cabin
+      city: Haines
+      county: Haines
+      address: Mile 1.5 Haines Hwy.
+      lon: -135.47888017999998
+      lat: 59.24117609500007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: 01000967
+        name: Anway, Charlie, Cabin
+        resourceType: building
+        address: Mile 1.5 Haines Hwy.
+        city: Haines
+        county: Haines
+        state: ALASKA
+        certDate: 2001-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -135.47888017999998
+        - 59.24117609500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000967.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000967.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000967
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier building
+        chosen: null
+        topCandidates:
+        - gers: 9f8b69b2-f564-4d78-b78e-eb088f2b5e24
+          score: 0.0
+          distM: 253.8
+          areaM2: 411.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -135.4813129
+          - 59.2391214
+        note: 'no defensible footprint: nearest candidate 253.8m away, 411m2 (cabin is T-plan log, ~40m2);
+          not in Overture near NRHP point'
+      review: null
+  unmatched-72000190:
+    gersId: null
+    nrhpRefs:
+    - '72000190'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Haines
+    countySlug: haines
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '72000190'
+      name: Fort William H. Seward
+      city: Haines
+      county: Haines
+      address: S of Haines at Port Chilkoot
+      lon: -135.44330209999998
+      lat: 59.22708780700003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '72000190'
+        name: Fort William H. Seward
+        resourceType: district
+        address: S of Haines at Port Chilkoot
+        city: Haines
+        county: Haines
+        state: ALASKA
+        certDate: 1972-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 17
+        point:
+        - -135.44330209999998
+        - 59.22708780700003
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000190.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000190.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000190
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 6f65f8f7-4ac6-47a5-bcfb-084fdee0e395
+          score: 120.0
+          distM: 0.0
+          areaM2: 194.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -135.4432807
+          - 59.2270805
+        - gers: c38a3f08-4878-499d-bbf7-e9b270438cdd
+          score: 51.0
+          distM: 19.0
+          areaM2: 175.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -135.4436392
+          - 59.2272347
+        - gers: 4ebe290b-d5fa-4193-9578-0690bde964d0
+          score: 38.2
+          distM: 31.8
+          areaM2: 87.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -135.442866
+          - 59.2268513
+        - gers: e0aca4cf-8569-46e6-ba24-13f1dbdc5b32
+          score: 30.0
+          distM: 159.2
+          areaM2: 231.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -135.4433944
+          - 59.2255584
+        - gers: 12b55b4c-e91e-4c35-8cf0-ca0e3401d0c3
+          score: 30.0
+          distM: 142.1
+          areaM2: 272.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -135.4437657
+          - 59.2257235
+        note: 'district: census entry only, no single defensible building footprint forced; contributing
+          buildings not individually matched this run'
+      review: null
+  unmatched-73000376:
+    gersId: null
+    nrhpRefs:
+    - '73000376'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: surviving Men''s Quarters documented 35x28ft two-story log;
+      nearest candidates are modern Customs/border-station buildings (479/236/59m2, 26-36m), none matching;
+      historic building may be demolished - not forced'
+    footprintProblem: missing
+    heldRefs: []
+    county: Haines
+    countySlug: haines
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73000376'
+      name: Pleasant Camp
+      city: Haines
+      county: Haines
+      address: NW Building, Haines at Mile 40, Haines Hwy.
+      lon: -136.36235120599997
+      lat: 59.450433962000034
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '73000376'
+        name: Pleasant Camp
+        resourceType: building
+        address: NW Building, Haines at Mile 40, Haines Hwy.
+        city: Haines
+        county: Haines
+        state: ALASKA
+        certDate: 1973-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -136.36235120599997
+        - 59.450433962000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000376.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000376.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000376
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier building
+        chosen: null
+        topCandidates:
+        - gers: f91c1481-f024-45c6-b634-2f07d2e3444f
+          score: 14.0
+          distM: 26.0
+          areaM2: 479.2
+          height: null
+          name: United States Customs and Border Protection
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -136.3617397
+          - 59.4502281
+        - gers: ac68b39a-b4fa-4d34-b7f0-c044b31cb043
+          score: 8.9
+          distM: 31.1
+          areaM2: 235.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -136.3621797
+          - 59.4500698
+        - gers: ea7a356b-ae53-4cda-95bd-b0d5b4418f61
+          score: 4.0
+          distM: 36.0
+          areaM2: 59.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -136.3616429
+          - 59.450341
+        - gers: 8579b1db-95aa-4149-93da-421dfcc84ce9
+          score: 0.0
+          distM: 96.4
+          areaM2: 247.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -136.3613093
+          - 59.4496
+        - gers: cc6a9a03-a9c0-4303-96ff-e2f4c4b47699
+          score: 0.0
+          distM: 58.6
+          areaM2: 284.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -136.3618868
+          - 59.4498491
+        note: 'no defensible footprint: surviving Men''s Quarters documented 35x28ft two-story log; nearest
+          candidates are modern Customs/border-station buildings (479/236/59m2, 26-36m), none matching;
+          historic building may be demolished - not forced'
+      review: null
+  unmatched-75000332:
+    gersId: null
+    nrhpRefs:
+    - '75000332'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    footprintProblem: missing
+    heldRefs: []
+    county: Haines
+    countySlug: haines
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000332'
+      name: Eldred Rock Lighthouse
+      city: Haines
+      county: Haines
+      address: S of Haines off Sullivan Island
+      lon: -135.22041309399998
+      lat: 58.97074813000006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '75000332'
+        name: Eldred Rock Lighthouse
+        resourceType: structure
+        address: S of Haines off Sullivan Island
+        city: Haines
+        county: Haines
+        state: ALASKA
+        certDate: 1975-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -135.22041309399998
+        - 58.97074813000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000332
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier structure
+        chosen: null
+        topCandidates:
+        - gers: 4879ac77-7e23-4f88-b655-78f0b9927099
+          score: 45.1
+          distM: 16.7
+          areaM2: 217.2
+          height: 27.7
+          name: Eldred Rock Light
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.7m
+          - name-sim 0.87 'Eldred Rock Light'
+          centroid:
+          - -135.2207287
+          - 58.9709005
+        - gers: 46832e4c-4c4f-4bb0-8d1d-f7df31f60616
+          score: 0.0
+          distM: 55.8
+          areaM2: 29.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -135.2211458
+          - 58.971128
+        - gers: e9e912b0-0a7a-4170-9231-24471495952d
+          score: 0.0
+          distM: 51.4
+          areaM2: 11.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -135.2208925
+          - 58.971158
+        - gers: aa1aaba9-1683-483d-9bfd-39136e79b64f
+          score: 0.0
+          distM: 65.9
+          areaM2: 71.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -135.2209732
+          - 58.9713315
+        - gers: 9da64bde-c8c8-48b8-9370-aac86f17ecda
+          score: 0.0
+          distM: 110.6
+          areaM2: 72.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -135.2214984
+          - 58.9716353
+        note: 'structure: tier S, never forced into a building footprint'
+      review: null
+  unmatched-76000358:
+    gersId: null
+    nrhpRefs:
+    - '76000358'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Haines
+    countySlug: haines
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000358'
+      name: Porcupine District
+      city: Haines
+      county: Haines
+      address: W of Haines at Mile 35, Haines Hwy.
+      lon: -136.23795236504367
+      lat: 59.42065300785739
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '76000358'
+        name: Porcupine District
+        resourceType: district
+        address: W of Haines at Mile 35, Haines Hwy.
+        city: Haines
+        county: Haines
+        state: ALASKA
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 25
+        point:
+        - -136.23795236504367
+        - 59.42065300785739
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000358.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000358.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000358
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+        note: 'district: census entry only, no single defensible building footprint forced; contributing
+          buildings not individually matched this run'
+      review: null
+  82231e15-e133-4c4c-a79e-420a870f11a2:
+    gersId: 82231e15-e133-4c4c-a79e-420a870f11a2
+    nrhpRefs:
+    - '80000756'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-small'
+    footprintProblem: too-small
+    heldRefs:
+    - '80000756'
+    county: Haines
+    countySlug: haines
+    alsoInCounties: []
+    modelFile: 80000756/candidate.gltf
+    modelPath: models/alaska/haines/80000756/candidate.gltf
+    bytes: 89810
+    sha256: 30f31e38f6cfd51c88703e8768aab7ac441f0fa486967f094996129ae8a7650a
+    web:
+    - ref: '80000756'
+      name: Government Indian School
+      city: Haines
+      county: Haines
+      address: 1st St.
+      lon: -135.442415925
+      lat: 59.237578725
+      gers: 82231e15-e133-4c4c-a79e-420a870f11a2
+      eave: 4.6
+      total: 8.3
+    anchor:
+      lon: -135.442415925
+      lat: 59.237578725
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000838d469928ee60c046c549ab6b9e4d402f75464a29ee60c01f865627679e4d402191b6f127ee60c0a2f4e049669e4d4090f9804027ee60c05ef3aace6a9e4d40838d469928ee60c046c549ab6b9e4d40
+      bbox:
+      - -135.4425506591797
+      - 59.23749542236328
+      - -135.44229125976562
+      - 59.237667083740234
+    overture:
+    - gersId: 82231e15-e133-4c4c-a79e-420a870f11a2
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80000756'
+        name: Government Indian School
+        resourceType: building
+        address: 1st St.
+        city: Haines
+        county: Haines
+        state: ALASKA
+        certDate: 1980-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -135.44253150699996
+        - 59.23757788800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000756.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000756.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000756
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-a
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident score 38.6, 1.4m
+        chosen: &id001
+          gers: 82231e15-e133-4c4c-a79e-420a870f11a2
+          score: 38.6
+          distM: 1.4
+          areaM2: 158.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 1.4m
+          centroid:
+          - -135.4424159
+          - 59.2375787
+        topCandidates:
+        - *id001
+        - gers: 27b01719-9d42-41e4-8f12-10b51440bfa2
+          score: 28.4
+          distM: 11.6
+          areaM2: 94.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -135.4423231
+          - 59.237698
+        - gers: abd04392-f0d8-4645-b84f-5547031a19ea
+          score: 25.4
+          distM: 14.6
+          areaM2: 252.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.6m
+          centroid:
+          - -135.4428539
+          - 59.2376674
+        - gers: 01275eb5-2098-4663-84a0-c0657651fb49
+          score: 16.3
+          distM: 23.7
+          areaM2: 125.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.7m
+          centroid:
+          - -135.4429751
+          - 59.2374118
+        - gers: 649dda54-7279-4c04-830f-d05fbf8630c7
+          score: 3.3
+          distM: 36.7
+          areaM2: 153.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -135.4420776
+          - 59.2372392
+        note: Footprint 16.0x9.7m vs documented 71x30ft (21.6x9.1m); too-small/shortened.
+      review:
+        sculptorAgent: 45fb3430-e3c4-4825-ac34-1f7614c354f3
+        judgeAgent: 021f2dc4-cd8c-4849-bda2-8242794bd063
+        fixAgent: 9bef1f41-8191-4ad0-bc1e-5b2f6e1136a5
+        rejudgeAgent: 9133ed03-198e-4b91-81ac-8cbac86b4768
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'length/ proportion compression from the too-small footprint.** - Openings/bays
+          3.0: four bays × two floors on both long walls plus gable windows is regular, but "exceptional
+          window space" in photos is paired/ grouped sash with more glass than the single units modelled;
+          principal entrance door present. - Features 3.0: four dormers (two per slope), two chimneys,
+          NE enclosed porch/bay and woodshed/entrance wing present. Bell tower and front portico correctly
+          omitted as removed c.1947 — good call, consistent with 1978 photos. North-end smallest extension
+          not clearly modelled; foundation is a band '
+        judgeRounds: 2
