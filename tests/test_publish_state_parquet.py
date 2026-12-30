@@ -78,13 +78,23 @@ class PublishStateParquet(unittest.TestCase):
         # The map reads exactly this many bytes from the end to get the footer.
         self.assertEqual(listed["footerBytes"], pq.read_metadata(self.path).serialized_size + 8)
 
+    def test_states_come_from_the_files_in_the_bucket(self):
+        s3 = mock.Mock(); s3.get_paginator.return_value.paginate.return_value = [
+            {"Contents": [{"Key": k} for k in ("index.html", "assets/a.js", "wyoming/v1.parquet", "wyoming/latest.parquet")]},
+            {"Contents": [{"Key": k} for k in ("montana/latest.parquet", "nevada/v1.parquet", "old/x/latest.parquet")]}, {}]
+        with contextlib.redirect_stdout(io.StringIO()):
+            pub.publish_states(s3)
+        put = s3.put_object.call_args.kwargs
+        self.assertEqual((put["Key"], json.loads(put["Body"])), ("states.json", {"states": ["montana", "wyoming"]}))
+
     def test_clears_only_the_states_latest_files(self):
         cloudfront = mock.Mock(); cloudfront.create_invalidation.return_value = {"Invalidation": {"Id": "I1"}}
         with contextlib.redirect_stdout(io.StringIO()):
             pub.clear_cache(cloudfront, "montana", {"version": "v1", "publishedAt": "now"})
         batch = cloudfront.create_invalidation.call_args.kwargs["InvalidationBatch"]
-        self.assertEqual(batch["Paths"], {"Quantity": 3, "Items": [
-            "/montana/latest.parquet", "/montana/latest.json", "/montana/latest-buildings.json"]})
+        self.assertEqual(batch["Paths"], {"Quantity": 4, "Items": [
+            "/montana/latest.parquet", "/montana/latest.json", "/montana/latest-buildings.json",
+            "/states.json"]})
         self.assertEqual(cloudfront.get_waiter.return_value.wait.call_args.kwargs["Id"], "I1")
 
     def test_help_prints(self):

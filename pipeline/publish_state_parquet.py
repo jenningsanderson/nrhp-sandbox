@@ -13,7 +13,9 @@ Uploads:
   <state>/latest.parquet                 copy, cached for 5 minutes
   <state>/latest.json                    {version,url,latestUrl,sha256,bytes,rows,publishedAt}
   <state>/latest-buildings.json          every building without its model, and which file to read models from
-The map opens from latest-buildings.json, then reads models out of the versioned
+  states.json                            {states}: every state with a latest.parquet
+The map shows the states in states.json, so a newly published state appears by
+itself. It opens from each one's latest-buildings.json, then reads models out of the versioned
 file it names. After an upload, the latest files are cleared from CloudFront, so
 new visitors get the new ones at once. A browser that already loaded the old
 ones can keep them for up to 5 minutes.
@@ -104,9 +106,19 @@ def upload(s3, path, state, meta):
                   ContentType="application/json", CacheControl="public, max-age=300")
 
 
+def publish_states(s3):
+    """List the states that have a file. Built from the bucket itself, so it can't drift from it."""
+    pages = s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET)
+    keys = [o["Key"] for page in pages for o in page.get("Contents", [])]
+    states = sorted(k.split("/")[0] for k in keys if k.count("/") == 1 and k.endswith("/latest.parquet"))
+    s3.put_object(Bucket=BUCKET, Key="states.json", Body=json.dumps({"states": states}).encode(),
+                  ContentType="application/json", CacheControl="public, max-age=300")
+    print("On the map:", ", ".join(states))
+
+
 def clear_cache(cloudfront, state, meta):
     """Clear the latest files from CloudFront and wait until that has reached every location."""
-    paths = [f"/{state}/{name}" for name in ("latest.parquet", "latest.json", "latest-buildings.json")]
+    paths = [f"/{state}/{name}" for name in ("latest.parquet", "latest.json", "latest-buildings.json")] + ["/states.json"]
     made = cloudfront.create_invalidation(DistributionId=DISTRIBUTION, InvalidationBatch={
         "Paths": {"Quantity": len(paths), "Items": paths},
         "CallerReference": f"{state}-{meta['version']}-{meta['publishedAt']}"})
@@ -151,6 +163,7 @@ def main():
     aws = boto3.Session(region_name=REGION)
     try:
         upload(aws.client("s3"), path, a.state, meta)
+        publish_states(aws.client("s3"))
     except (BotoCoreError, ClientError) as e:
         sys.exit(f"Upload failed: {e}\nIf you're running locally, sign in with `aws sso login`.")
     verify(meta)

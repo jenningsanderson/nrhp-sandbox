@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { modelsFromRows } from '../src/geoparquet/catalog.ts';
-import { GeoParquetClient, GeoParquetSet, rowsInView, selectRowGroups } from '../src/geoparquet/client.ts';
+import { GeoParquetClient, GeoParquetSet, publishedFiles, rowsInView, selectRowGroups } from '../src/geoparquet/client.ts';
 
 const row = { gers_id: 'g1', state: 'montana', publishable: true, lon: -112, lat: 46,
   name: 'Building', nrhp_refs: ['1', '2'], model_format: 'gltf', model_bytes: 100, model_blob: new Uint8Array([1]),
@@ -57,12 +57,20 @@ try {
 assert.deepEqual(rowsInView([{ lon: 1, lat: 1 }, { lon: 5, lat: 5 }, { lon: 2, lat: 2 }],
   { xmin: 0, ymin: 0, xmax: 2, ymax: 2 }), [0, 2]);
 
+// The map shows whichever states have been published.
+const published = async response => { globalThis.fetch = response;
+  try { return (await publishedFiles()).map(url => url.split('/').at(-2)); } finally { globalThis.fetch = originalFetch; } };
+assert.deepEqual(await published(async () => Response.json({ states: ['montana', 'nevada'] })), ['montana', 'nevada']);
+const fallback = ['montana', 'oregon', 'washington', 'wyoming'];
+assert.deepEqual(await published(async () => new Response('', { status: 403 })), fallback);
+assert.deepEqual(await published(async () => { throw new Error('offline'); }), fallback);
+
 const file = (rows, total, fail) => ({ url: `https://example.invalid/${total}.parquet`, footerReads: 1,
   queryCatalog: async () => { if (fail) throw new Error('403'); return rows; },
   queryViewport: async () => ({ rows, stats: { rowGroupsTotal: total, rowGroupsSelected: [0],
     rowGroupsFetched: [0], cacheHits: 1, rows: rows.length } }) });
-const set = files => Object.assign(new GeoParquetSet([]), { clients: files });
-const states = set([file(['mt'], 3), file(['or'], 2)]);
+const set = async files => { const s = new GeoParquetSet([]); await s.ready; s.clients = files; return s; };
+const states = await set([file(['mt'], 3), file(['or'], 2)]);
 assert.deepEqual(await states.queryCatalog(), ['mt', 'or']);
 const view = await states.queryViewport({});
 assert.deepEqual(view.rows, ['mt', 'or']);
@@ -70,15 +78,15 @@ assert.deepEqual(view.stats, { footerReads: 2, rowGroupsTotal: 5, rowGroupsSelec
   rowGroupsFetched: [0, 3], cacheHits: 2, rows: 2 });
 const logError = console.error; console.error = () => {};
 try {
-  const partial = set([file(['mt'], 3), file([], 2, true)]);
+  const partial = await set([file(['mt'], 3), file([], 2, true)]);
   assert.deepEqual(await partial.queryCatalog(), ['mt'], 'one missing state must not hide the others');
   assert.deepEqual(partial.failed, ['https://example.invalid/2.parquet']);
   // Each file is handed over as it arrives, without waiting for a slower one.
   let finish; const slow = { ...file(['or'], 2), queryCatalog: () => new Promise(resolve => { finish = resolve; }) };
-  const seen = []; const all = set([slow, file(['mt'], 3)]).queryCatalog(rows => seen.push(...rows));
+  const seen = []; const all = (await set([slow, file(['mt'], 3)])).queryCatalog(rows => seen.push(...rows));
   await new Promise(resolve => setTimeout(resolve));
   assert.deepEqual(seen, ['mt']);
   finish(['or']); assert.deepEqual(await all, ['or', 'mt']); assert.deepEqual(seen, ['mt', 'or']);
-  await assert.rejects(set([file([], 2, true)]).queryCatalog(), /403/);
+  await assert.rejects((await set([file([], 2, true)])).queryCatalog(), /403/);
 } finally { console.error = logError; }
 console.log('Catalog and row-group selection checks passed');
