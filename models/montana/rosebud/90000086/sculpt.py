@@ -30,8 +30,7 @@ panels(b,3,3,1.25,2.75,w=0.8)              # S long side (photo)
 panels(b,2,1,1.25,2.75,w=0.8)              # W rear window
 b.box('brick',-5.6,0.1,0,6.1,0.55,0.55)    # rear W chimney, corbel cap
 b.box('brick',-5.6,0.1,5.85,6.15,0.72,0.72)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

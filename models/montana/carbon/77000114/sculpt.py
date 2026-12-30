@@ -24,7 +24,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="77000114"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.42,0.32,0.22), roof=(0.30,0.27,0.24), trim=(0.90,0.88,0.82), accent=(0.35,0.22,0.15))
 EAVE,RIDGE=3.27,4.85  # independent review: photo hip pitch is low
@@ -60,7 +60,6 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
   "evidenceQuotes":["one-story, hipped roof structure. Completed in an L-plan of lap-joint, round log construction, it has a front gable end","modern shed roofed porch, sheltering separate entrances to the kitchen and living room","massive exterior brick chimney"]},
  "heights":{"eaveM":EAVE,"totalM":6.05,"heightSource":"Overture heightM as eave; ridge/chimney photo proportion"},**stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","95")))
 print(REF,stats)
 
 # Package fix (2026-12-29): legacy county_package finder checks

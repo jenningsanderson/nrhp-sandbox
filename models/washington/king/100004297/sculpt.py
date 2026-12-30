@@ -53,5 +53,4 @@ b.tri("trim",[-14.6,10.4,-1.4],[-14.6,10.4,-7.8],[-14.6,12.2,-4.6])
 # JUDGE render2 fixes (iter3):
 # roof junction caps: central ridge raised to wing ridges
 roof_prism(b,-2.0,5.2,19.0,24.0,12.2,13.45,yaw=math.pi/2,hip=True)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

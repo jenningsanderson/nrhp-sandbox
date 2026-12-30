@@ -30,4 +30,4 @@ for s in (1,-1):
  t.box(1.5,s*5.75,0.8,5.4,4.4,1.25,"wall");t.panel(1.5,s*6.4,0,s,1.45,3.65,w=2.2)
  for x in (-6,6.5):t.panel(x,s*5.25,0,s,1.45,3.65,w=1.2)
 t.box(0,1.5,8.8,11.6,0.8,0.8,"brick")
-finish(b,6.2,11.6,["Text Sec.7 + photos: Queen Anne cross/hip roofs, bays, west porch, weatherboard/shingle"],["Eastlake ornament simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 6.2m ridge 11m; Overture 8.8m")
+finish(b,6.2,11.6,["Text Sec.7 + photos: Queen Anne cross/hip roofs, bays, west porch, weatherboard/shingle"],["Eastlake ornament simplified","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 6.2m ridge 11m; Overture 8.8m")

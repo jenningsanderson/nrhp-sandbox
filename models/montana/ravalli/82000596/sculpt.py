@@ -70,7 +70,7 @@ finish(b, eave=6.75, total=10.30,
   gaps=["Ornate pillar/balustrade detail simplified; diamond attic windows as fanlight panels",
         "Barn/garage contributing outbuildings outside footprint omitted"],
   mismatch="Footprint 197m2 incl wraparound veranda; main inset, veranda to envelope",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/82000596-render3.png', 'footprintCheck': '197m2 incl wraparound veranda fits main+veranda; publishable', 'changes': ['Curved SW veranda corner + round pillars added (photo wraparound)', 'Diamond attic windows + arched bay sash; double-stack chimney as two flues', 'Veranda balusters via porch helper; 2nd-porch roof thinned'], 'gaps': ['Ornate pillar/balustrade detail simplified']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '197m2 incl wraparound veranda fits main+veranda; publishable', 'changes': ['Curved SW veranda corner + round pillars added (photo wraparound)', 'Diamond attic windows + arched bay sash; double-stack chimney as two flues', 'Veranda balusters via porch helper; 2nd-porch roof thinned'], 'gaps': ['Ornate pillar/balustrade detail simplified']},
   held=False,
   photo_pages="Photos PDF pp.1,3,5 exterior SW/W/S; interiors pp.7-11 not used for massing")
 

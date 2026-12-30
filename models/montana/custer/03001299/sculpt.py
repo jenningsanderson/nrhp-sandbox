@@ -60,10 +60,6 @@ REVIEW = {
  "iterations": 3,
  "photoPagesViewed": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19],
  "photoPagesZoomed": [1, 5, 11],
- "renders": ["public/data/nrhp-enrich/manual-review/03001299-render1.png",
-             "public/data/nrhp-enrich/manual-review/03001299-render2.png",
-             "public/data/nrhp-enrich/manual-review/03001299-render2-south.png",
-             "public/data/nrhp-enrich/manual-review/03001299-render3.png"],
  "evidenceQuotes": [
   "residence is a 1 1/2-story building constructed in the Bungalow style. It is oriented east and west and faces west onto Strevell Avenue",
   "hipped roof covers a rectangular plan",
@@ -246,12 +242,8 @@ def main():
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
                "footprintMismatch": True,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/custer/03001299/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; footprint mismatch flagged, model in documented orientation with transposed footprint dimensions, NOT rooted in matched polygon as oriented. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

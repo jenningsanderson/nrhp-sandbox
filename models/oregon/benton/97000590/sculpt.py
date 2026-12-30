@@ -65,5 +65,5 @@ finish(b,EAVE,RIDGE+1.15,
  ["Text Sec.7: 2-story box-construction Gothic vernacular cross-gable steep roof, drop siding, corrugated roof, front gable diamond window, boxed eaves, porch south+east (1900), centre picture window, 1-over-1 sash, corbelled ridge chimney, NE entry",
   "Photos viewed: steep cross-gabled weatherboard house south front, diamond gable window, dilapidated/no porch in 1996"],
  ["Porch modelled in described 1900 historic form though absent in 1996 restoration photos - labelled inference; north wing roof form from footprint+photos",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 5.9m/ridge 9.6m steep pitch from photos (Overture heightM 4.0 is below eave, unused)")

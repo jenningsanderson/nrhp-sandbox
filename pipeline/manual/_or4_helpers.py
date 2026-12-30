@@ -1,7 +1,7 @@
 import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).parent))
-from _oregon_builder import B,record,render,ROOT
+from _oregon_builder import B, record, ROOT
 
 def finish(REF,AZ,b,eave,total,evidence,gaps,mismatch=None,held=None):
  iter_n=int(sys.argv[1]) if len(sys.argv)>1 and sys.argv[1].isdigit() else 2  # indep review rerun3 -> iterations=3
@@ -10,13 +10,12 @@ def finish(REF,AZ,b,eave,total,evidence,gaps,mismatch=None,held=None):
  res=b.write(out/"model.gltf")
  meta={"gersId":gers,"state":"oregon",
   "nrhp":{"ref":REF,"name":rec["name"],"city":rec["city"],"county":rec["county"],"address":rec.get("address"),"contributingBuildings":rec.get("contributingBuildings"),"certDate":rec.get("certDate")},
-  "model":{"slug":REF,"name":rec["name"],"nrhpRef":REF,"buildingId":gers,"eaveHeightM":eave,"totalHeightM":total,"bytes":res["bytes"],"triangles":res["triangles"],"path":f"models/oregon/by-gers/{gers}/model.gltf","applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"pipeline/manual/{REF}.py","review":f"pipeline/manual-review/{REF}-REVIEW.md"}},
+  "model":{"slug":REF,"name":rec["name"],"nrhpRef":REF,"buildingId":gers,"eaveHeightM":eave,"totalHeightM":total,"bytes":res["bytes"],"triangles":res["triangles"],"path":f"models/oregon/by-gers/{gers}/model.gltf","applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"pipeline/manual/{REF}.py"}},
   "bestModel":{"kind":"manual","note":"Manual bespoke model; see provenance." if not held else "HELD for rematch; manual model in packet, do not publish as sited."},
-  "provenance":{"method":f"MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration x{iter_n}"+(" (independent review iteration 3; reviewer did not sculpt)" if iter_n>=3 else "")+"; Overture footprint/GERS roots/orients it; no generic generator, no photo textures","nominationTextUrl":rec["nominationTextUrl"],"nominationPhotosUrl":rec["nominationPhotosUrl"],"nrhpUrl":rec["nrhpUrl"],"match":{"score":rec.get("score"),"runnerUpScore":rec.get("runnerUpScore"),"confidence":rec.get("confidence"),"distanceM":rec.get("distanceM"),"areaM2":rec.get("areaM2"),"heightM":rec.get("heightM"),"evidence":rec.get("evidence"),"sources":rec.get("sources"),"osmRecordIds":rec.get("osmRecordIds")},"evidence":evidence,"gaps":gaps,"footprintMismatch":mismatch,"iterations":iter_n,"renders":[f"pipeline/manual-review/{REF}-render{i}.png" for i in range(1,iter_n+1)]}}
+  "provenance":{"method":f"MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration x{iter_n}"+(" (independent review iteration 3; reviewer did not sculpt)" if iter_n>=3 else "")+"; Overture footprint/GERS roots/orients it; no generic generator, no photo textures","nominationTextUrl":rec["nominationTextUrl"],"nominationPhotosUrl":rec["nominationPhotosUrl"],"nrhpUrl":rec["nrhpUrl"],"match":{"score":rec.get("score"),"runnerUpScore":rec.get("runnerUpScore"),"confidence":rec.get("confidence"),"distanceM":rec.get("distanceM"),"areaM2":rec.get("areaM2"),"heightM":rec.get("heightM"),"evidence":rec.get("evidence"),"sources":rec.get("sources"),"osmRecordIds":rec.get("osmRecordIds")},"evidence":evidence,"gaps":gaps,"footprintMismatch":mismatch,"iterations":iter_n}}
  if held:
   meta["held"]=True; meta["heldReason"]=held; meta["provenance"]["held"]=True; meta["provenance"]["heldReason"]=held
  (out/"metadata.json").write_text(json.dumps(meta,indent=1))
- render(out/"model.gltf",ROOT/f"pipeline/manual-review/{REF}-render{sys.argv[1] if len(sys.argv)>1 else '2'}.png",az=AZ)
  print(REF,gers,res,"HELD" if held else "publishable")
 
 def rect(cx,cy,sx,sy,yaw=0):

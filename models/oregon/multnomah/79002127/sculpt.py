@@ -75,5 +75,5 @@ finish(b,EAVE,12.3,
   "Photos viewed: symmetrical white clapboard facade, 2-level verandah/portico, hip roof with dormers, end chimneys"],
  ["Verandah balustrade missing in 1979 photos (text) - omitted as photographed; column capitals simplified",
   "Footprint main depth includes verandah; walls inset to text 35ft depth",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 8.3m from 13ft+10.5ft ceilings in text + foundation; ridge 11.3m photo proportions (Overture heightM 6.1 too low)")

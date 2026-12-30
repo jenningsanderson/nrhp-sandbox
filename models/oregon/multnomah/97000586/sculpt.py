@@ -8,7 +8,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 
@@ -54,5 +54,5 @@ for (x,y) in [(-8.5,9.5),(5.5,-5.5),(-11.5,-1.0)]:
 finish(b,7.3,11.0,
  ["Text+photos: white clapboard 2.5-story Georgian, hip roof, colossal pedimented N portico 2 pairs square columns, rounded balcony, verandah, 7 dormers 3N/2W/1E/1S, 3 brick chimneys, bays, dark shutters"],
  ["Overture heightM 6.1 below 2.5-story photo massing: eave 7.3/ridge 10.1 estimated from text+photo; verandah/portico extend beyond footprint edge; dormer arch simplified",
-  "Render1->2 + independent-review render3 recorded in REVIEW.md"],
+  "Render1->2 + independent-review render3 recorded in README.md"],
  az=AZ,height_note="Overture 6.1/floors2 undercounts 2.5 stories; heights estimated from nomination+photo")

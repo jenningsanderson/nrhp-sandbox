@@ -8,7 +8,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 
@@ -52,7 +52,7 @@ finish(b,2.75,4.15,
  ["Text: 1-story Wrightian, intersecting flat roofs/wide eaves, horizontal cedar board-batten, floor-ceiling+clerestory glass, raised clerestory, sandstone chimney N of E entry, S carport w/ stone wall, W patio glass wall",
   "SUBSTITUTE (Photos .bad/not digitized): Oregon Heritage/Wikipedia summaries confirm 1961 Usonian, flat roof, cedar+stone; no photo palette verified"],
  ["Carport enclosed within Overture footprint: shown as dark recess+stone wall, not truly open; clerestory slight pitch as slab; total height est. above Overture 3.4 (chimney)",
-  "Render1->2 + independent-review render3 recorded in REVIEW.md"],
+  "Render1->2 + independent-review render3 recorded in README.md"],
  materials=[{"kind":"nominationText","url":record(REF)["nominationTextUrl"],"cache":f"conflation/oregon/cache/{REF}-Text.pdf"},
   {"kind":"nominationPhotos","url":record(REF)["nominationPhotosUrl"],"cache":f"conflation/oregon/cache/{REF}-Photos.pdf.bad","note":"not digitized (.bad)"},
   {"kind":"substituteWeb","url":"https://en.wikipedia.org/wiki/Roy_E._and_Hildur_L._Amundsen_House","note":"SUBSTITUTE for non-digitized photos"}],

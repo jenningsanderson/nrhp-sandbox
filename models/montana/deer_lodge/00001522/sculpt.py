@@ -43,8 +43,7 @@ panels(b,1,3,0.75,3.0,w=1.8,door_at=1)  # south addition sliding door centre app
 panels(b,1,3,4.35,6.2,w=0.95)
 # chimneys (six in text; 3 shown on roof)
 for x,y in [(-4,7),(0,-2),(5,-11)]: b.box('brick',x,y,EAVE,EAVE+1.15,0.65,0.65)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/deer_lodge/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=180)
+finish(b,ROOT/f'models/montana/deer_lodge/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 00001522 Branscombe Automobile Machine Shop): this bespoke
 # script's legacy finish writes models/montana/deer_lodge/models-by-gers/faeb387e-f940-4e50-98f4-bad408a09482.gltf; copy that exact model to

@@ -6,7 +6,6 @@ Overture footprint polygon (phase1 latest-Overture geometry), never a generic re
 Plan: x=east, y=north metres, centroid origin; glTF [x,height,-y]."""
 import base64, io, json, math, struct, sys
 from pathlib import Path
-from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE1 = json.loads((ROOT/"conflation/tierc-t5/phase1.json").read_text())
@@ -227,62 +226,10 @@ class B:
         path.write_text(json.dumps(gltf,separators=(",",":")))
         return {"bytes":path.stat().st_size,"triangles":total}
 
-def render(path,out,az=35):
-    import os
-    if os.environ.get("NRHP_NO_RENDER"): return  # previews are slow and the parquet build discards them
-    data=json.loads(Path(path).read_text()); buf=base64.b64decode(data["buffers"][0]["uri"].split(",",1)[1])
-    tris=[]
-    for prim in data["meshes"][0]["primitives"]:
-        pa=data["accessors"][prim["attributes"]["POSITION"]]; pv=data["bufferViews"][pa["bufferView"]]
-        pos=struct.unpack_from(f"<{pa['count']*3}f",buf,pv.get("byteOffset",0))
-        ia=data["accessors"][prim["indices"]]; iv=data["bufferViews"][ia["bufferView"]]
-        idx=struct.unpack_from(f"<{ia['count']}I",buf,iv.get("byteOffset",0))
-        col=data["materials"][prim["material"]]["pbrMetallicRoughness"].get("baseColorFactor",[0.7,0.7,0.7,1])
-        for i in range(0,len(idx),3):
-            tris.append(([pos[idx[i+j]*3:idx[i+j]*3+3] for j in range(3)],col))
-    th=math.radians(az)
-    def proj(p):
-        x,y,z=p; xr=x*math.cos(th)-z*math.sin(th); zr=x*math.sin(th)+z*math.cos(th)
-        return (xr-zr*0.45, y-zr*0.32, zr)
-    pr=[([proj(p) for p in t],c) for t,c in tris]
-    xs=[p[0] for t,c in pr for p in t]; ys=[p[1] for t,c in pr for p in t]
-    s=min(820/(max(xs)-min(xs) or 1),620/(max(ys)-min(ys) or 1))
-    # Independent review (tranche9): true z-buffer rasterizer. Painter sorts
-    # (avg- or min-depth) let far parapet/wall triangles paint over flat
-    # roofs and openings, making sound models look hollow in render2.
-    import numpy as np
-    W,H=900,700
-    img=np.tile(np.array([238,234,222],dtype=np.uint8),(H,W,1))
-    zbuf=np.full((H,W),-1e18)
-    for t,c in pr:
-        xy=[(40+(p[0]-min(xs))*s,660-(p[1]-min(ys))*s,p[2]) for p in t]
-        (x0,y0,z0),(x1,y1,z1),(x2,y2,z2)=xy
-        minx,maxx=max(0,int(min(x0,x1,x2))),min(W-1,int(max(x0,x1,x2))+1)
-        miny,maxy=max(0,int(min(y0,y1,y2))),min(H-1,int(max(y0,y1,y2))+1)
-        if maxx<minx or maxy<miny: continue
-        gx,gy=np.meshgrid(np.arange(minx,maxx+1),np.arange(miny,maxy+1))
-        den=(y1-y2)*(x0-x2)+(x2-x1)*(y0-y2)
-        if abs(den)<1e-9: continue
-        a=((y1-y2)*(gx-x2)+(x2-x1)*(gy-y2))/den
-        b=((y2-y0)*(gx-x2)+(x0-x2)*(gy-y2))/den
-        cc=1-a-b
-        inside=(a>=-0.001)&(b>=-0.001)&(cc>=-0.001)
-        if not inside.any(): continue
-        z=a*z0+b*z1+cc*z2
-        sub=zbuf[miny:maxy+1,minx:maxx+1]
-        upd=inside&(z>sub)
-        if not upd.any(): continue
-        sub[upd]=z[upd]
-        col=np.array([int(v*255) for v in c[:3]],dtype=np.uint8)
-        region=img[miny:maxy+1,minx:maxx+1]; region[upd]=col
-    img=Image.fromarray(img)
-    Path(out).parent.mkdir(parents=True,exist_ok=True); img.save(out)
-    return out
 
 
-def finish(b, out_path, render_name, az=35):
-    """Write glTF to out_path and render to pipeline/manual-review/<render_name>."""
+def finish(b, out_path):
+    """Write glTF to out_path."""
     stats = b.write(out_path)
-    render(out_path, ROOT/"pipeline/manual-review"/render_name, az=az)
-    print(b.ref, stats, "->", out_path, render_name)
+    print(b.ref, stats, "->", out_path)
     return stats

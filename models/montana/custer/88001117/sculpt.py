@@ -53,10 +53,6 @@ NOTE = ("Manual model from nomination Section 7 + photos pp.1,3,5,7,9; "
 REVIEW = {
  "iterations": 2, "photoPagesViewed": [1,2,3,4,5,6,7,8,9,10],
  "photoPagesZoomed": [1,5,7],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-west.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-court.png"],
  "evidenceQuotes": [
   "hotel was built between 1898-1899, and enlarged in 1908 with a new front section, including a recessed entry",
   "soft red brick was used in the construction of the 1890's, three-story portion",
@@ -210,11 +206,8 @@ def main():
                "photoPagesZoomed": REVIEW["photoPagesZoomed"],
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "gersId": GERS,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/custer/88001117/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push."}
-    (ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

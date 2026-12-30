@@ -67,8 +67,7 @@ b.box('brick',-1.9,5.62,0,5.25,0.42,0.42)  # INDEP JUDGE render4: chimneys were 
 b.box('stone',-1.9,5.62,5.25,5.4,0.54,0.54)
 b.box('brick',-7.45,0.95,0,4.95,0.46,0.46)  # W chimney abutting west wall, lower portion behind rear addition (text)
 b.box('stone',-7.45,0.95,4.95,5.1,0.58,0.58)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=125)
+finish(b,ROOT/f'models/montana/carbon/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

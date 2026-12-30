@@ -32,8 +32,7 @@ panels(b,3,2,1.15,2.25,w=0.9)              # east wall 2 square windows (text)
 panels(b,1,2,1.15,2.25,w=0.9)              # west wall
 panels(b,2,1,1.15,2.25,w=0.9)              # south end
 b.box('brick',b.cx,b.cy+2.2,5.2,6.45,0.45,0.45)  # ridge chimney (photo)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=180)  # JUDGE r1: N front viewpoint (photo from north)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')  # JUDGE r1: N front viewpoint (photo from north)
 
 # --- county-package candidate (2026-12-29 redo, 82003168 Little Bear School): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/aa38e71b-6e3d-48a6-99b8-30d86a03e3bd.gltf; copy that exact model to

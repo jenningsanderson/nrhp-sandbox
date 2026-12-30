@@ -50,8 +50,7 @@ for x,y in [(5.2,6.2),(-4.6,-2.2)]:  # render2 NE chimney off dormer
     b.box('brick',x,y,4.6,7.15,0.62,0.62); b.box('brick',x,y,7.0,7.3,0.8,0.8)  # INDEPENDENT: chimneys slimmer/lower per photo, were chunky caps
 for x in (-5.0,-2.0,1.0,4.0): b.box('accent',x,9.05,3.0,3.45,0.18,0.55)  # knee brackets N
 b.extras={'nrhpRef':REF,'overtureBuildingId':GERS,'reviewer':'independent','iterations':4,'scores':{'massingRoof':3.5,'openingsBays':3.0,'features':4.0,'materials':3.5,'footprintFit':3.0}}
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

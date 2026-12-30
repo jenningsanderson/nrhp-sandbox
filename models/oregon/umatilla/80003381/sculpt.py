@@ -76,6 +76,6 @@ finish(b,11.4,13.15,
  ["Nomination Text+Photos read/viewed in independent review: 1906 3-story 50x200ft red pressed brick, south facade two-story arcade of strip pilasters (~33 narrow bays photo-counted, 3rd arcuated/2nd trabeated), central pilastered section tripartite windows + low triangular crest, Richardsonian portal, belt courses, classical sheet-metal cornice, attic parapet mission-tile cap, east end 6 bays",
   "Footprint 61.6x~14.4m matches 200x50ft; south edge5 is principal facade"],
  ["Bay count photo-counted approx 33 south/6 east (perspective); porte-cochere omitted as documented gone; heights estimated; independent review doubled bay density, added pilasters/tripartite centre, lowered crest, ear-clipped roof so north notch is open",
-  "Render1/2 iteration in REVIEW.md"],
+  "Render1/2 iteration in README.md"],
  materials=[{"kind":"nominationText","cache":"conflation/oregon/cache/80003381-Text.pdf"},{"kind":"nominationPhotos","cache":"conflation/oregon/cache/80003381-Photos.pdf"}],
  az=AZ,height_note="Estimated 3-story eave/cornice 11.4m, crest 13.15m; no Overture height, floors=3")

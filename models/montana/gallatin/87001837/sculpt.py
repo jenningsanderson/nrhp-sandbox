@@ -50,9 +50,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": [1, 2],
  "photoPagesZoomed": [1],
- "renders": ["public/data/nrhp-enrich/manual-review/87001837-render1.png",
-             "public/data/nrhp-enrich/manual-review/87001837-render2.png",
-             "public/data/nrhp-enrich/manual-review/87001837-render2-east.png"],
  "evidenceQuotes": [
   "This large, one-story building is an excellent example of early 20th century automobile showroom architecture",
   "remodeled with the present shaped parapet, segmented arched showroom windows and stucco walls by 1927",
@@ -177,12 +174,8 @@ def main():
                "photoPagesZoomed": REVIEW["photoPagesZoomed"],
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/gallatin/87001837/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

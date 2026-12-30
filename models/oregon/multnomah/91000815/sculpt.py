@@ -35,4 +35,4 @@ for fl,h0 in [(0,1.7),(1,4.65)]:
  for x in (-7.5,-4,4,7.5):t.panel(x,-5.5,0,-1,h0,h0+2.15,w=1.25)
  for x in (-7,-3.5,0,3.5,7):t.panel(x,5.5,0,1,h0,h0+2.15,w=1.2)
 for x in (-5,5):t.box(x,0,10.8,13.3,0.85,0.85,"brick")
-finish(b,6.8,13.3,["Text Sec.7 + photos: Colonial Revival gambrel, south shed dormers, east hip wing, west sleeping porch, cedar/shingle"],["Gambrel as two-pitch gables; porch history simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="40ft total approx 12.2m; Overture 11.9m")
+finish(b,6.8,13.3,["Text Sec.7 + photos: Colonial Revival gambrel, south shed dormers, east hip wing, west sleeping porch, cedar/shingle"],["Gambrel as two-pitch gables; porch history simplified","Render1->2 iteration in README.md"],az=AZ,height_note="40ft total approx 12.2m; Overture 11.9m")

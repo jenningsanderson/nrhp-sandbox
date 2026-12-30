@@ -36,4 +36,4 @@ for fl in range(4):
  for y in (-10,-3.2,3.2,10):t.panel(16.45,y,1,0,h0,h0+2.25,w=1.25,arch=(fl==0))
  for x in (-13,-6.5,0,6.5,13):t.panel(x,12.75,0,1,h0,h0+2.25,w=1.25)
  for x in (-12,-6,0,6,12):t.panel(x,-12.75,0,-1,h0,h0+2.1,w=1.1)
-finish(b,15.2,16.25,["Text Sec.7 + photos: Jacobethan brick oriels Tudor entry belt cornice stepped parapet"],["Letter C omitted; fire escape simplified out","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="4st parapet 16.25m; Overture 20.1m likely includes neighbours/terrain")
+finish(b,15.2,16.25,["Text Sec.7 + photos: Jacobethan brick oriels Tudor entry belt cornice stepped parapet"],["Letter C omitted; fire escape simplified out","Render1->2 iteration in README.md"],az=AZ,height_note="4st parapet 16.25m; Overture 20.1m likely includes neighbours/terrain")

@@ -26,7 +26,6 @@ gable_prism(b,-0.7,-0.6,9.2,6.6,EAVE,4.55,axis='x',over=0.4,yaw=yaw)  # render2:
 panels(b,3,3,0.95,1.95,w=0.85,door_at=1)  # east door flanked windows
 panels(b,1,2,0.95,1.95,w=0.85)            # west openings
 for x,y in b.pts: b.box('trim',x,y,0,2.6,0.34,0.34)  # vertical corner posts
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/lake/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=115)
+finish(b,ROOT/f'models/montana/lake/models-by-gers/{GERS}.gltf')
 # county_package candidate: this building's own model (package builder's legacy glob would otherwise pick another building's gltf)
 _Path(__file__).with_name('candidate.gltf').write_bytes((ROOT/f'models/montana/lake/models-by-gers/{GERS}.gltf').read_bytes())

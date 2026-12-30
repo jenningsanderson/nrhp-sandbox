@@ -44,8 +44,7 @@ a,c=b.edges()[0]; bx,by=(a[0]+c[0])/2,(a[1]+c[1])/2; nn2,L=b.outward(a,c)
 b.box('wall',bx+nn2[0]*0.75,by+nn2[1]*0.75,0.45,2.95,1.7,3.4,yaw=yaw)
 hip_prism(b,bx+nn2[0]*0.75,by+nn2[1]*0.75,2.0,3.7,2.95,3.55,over=0.2,yaw=yaw)
 b.box('brick',-3.6,2.2,5.2,7.15,0.6,0.6)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=205)
+finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf')
 
 # 2026-12-29 county-package redo (91000422 — Stoltz House): finish() above writes this
 # building to a by-gers/models-by-gers path the legacy package lookup does

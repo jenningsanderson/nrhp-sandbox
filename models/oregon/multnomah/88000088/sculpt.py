@@ -15,7 +15,7 @@ from _oregon_review_helpers import arch_front,gablet
 REF='88000088'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st+basement English Arts&Crafts roughcast stucco1st cantilevered shingle2nd, jerkin-head+cross gable comp roof, bargeboards small-pane window banks, chimneys front/rear, photos S/W dark upper
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.84, 0.8, 0.72),roof=(0.36, 0.33, 0.3),trim=(0.42, 0.36, 0.3),accent=(0.4, 0.34, 0.28))
 EAVE=6.6; TOTAL=11.2; FRONT=front_edge(b,AZ)
 _cands=[]

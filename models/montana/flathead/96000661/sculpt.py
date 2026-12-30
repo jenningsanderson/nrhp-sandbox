@@ -26,8 +26,7 @@ b.porch(0,width_frac=0.55,h=2.8,depth=2.0)  # front gable porch zone
 for e,c in [(0,3),(1,3),(2,2)]: panels(b,e,c,1.0,2.5,w=0.9,door_at=1 if e==0 else None)
 panels(b,0,2,3.6,4.9,w=0.8)  # gable-end upper windows/shutters zone
 b.box('stone',b.cx+1.5,b.cy-1.0,5.8,7.6,0.65,0.65)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=225)
+finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 96000661 Wurtz Homestead): this bespoke
 # script's legacy finish writes models/montana/flathead/models-by-gers/b20d158f-c8fc-41eb-b346-81ab8009bea2.gltf; copy that exact model to

@@ -30,8 +30,7 @@ panels(b,3,3,1.0,2.7,w=0.9); panels(b,3,3,3.8,5.3,w=0.9)  # south
 panels(b,1,2,1.0,2.7,w=0.9); panels(b,1,2,3.8,5.3,w=0.9)  # north
 panels(b,0,2,1.0,2.7,w=0.9)  # east rear
 b.box('brick',b.cx,b.cy,7.4,9.1,0.7,0.7)  # central chimney
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=235)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 87002321 Johnson House): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/eb99ee1f-86e8-4e03-a1f1-6ac6f66e0eca.gltf; copy that exact model to

@@ -26,7 +26,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, os, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, record, render, ROOT
+from _batch2_builder import B, record, ROOT
 REF="03000321"; rec=record(REF); gers=rec["match"]["gers"]
 b=B(REF, wall=(0.90,0.87,0.79), roof=(0.34,0.30,0.26), trim=(0.95,0.93,0.88), accent=(0.42,0.30,0.20))
 b.colors["brick"]=(0.50,0.30,0.22)
@@ -80,7 +80,6 @@ meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"address":rec["address"
   "evidenceQuotes":["facade (south elevation) contains six, large nine-over-nine double-hung windows in a ribbon pattern","belfry, now empty, straddles the ridgeline at the east end of the building","narrow horizontal clapboard siding"]},
  "heights":{"eaveM":EAVE,"totalM":RIDGE+2.2,"heightSource":"photo proportion; Overture heightM rejected, see gaps"},**stats}
 Path(str(out).replace("model.gltf","metadata.json")).write_text(json.dumps(meta,indent=1))
-render(out, os.environ.get("RENDER_OUT", str(ROOT/f"pipeline/manual-review/{REF}-render3.png")), az=int(os.environ.get("RENDER_AZ","300")))
 print(REF,stats)
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---

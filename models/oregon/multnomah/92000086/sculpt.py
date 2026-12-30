@@ -15,7 +15,7 @@ from _oregon_review_helpers import arch_front,gablet
 REF='92000086'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 1.5st stucco bungalow hip, barrel-vault porch 4 Ionic columns, eyebrow eaves, large barrel dormer strip windows, side barrel dormers, shallow bays, curved chimney, photos front/side
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.88, 0.85, 0.78),roof=(0.36, 0.33, 0.3),trim=(0.94, 0.92, 0.86),accent=(0.42, 0.38, 0.32))
 EAVE=3.8; TOTAL=7.6; FRONT=front_edge(b,AZ)
 _cands=[]

@@ -21,7 +21,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "74001099"; rec = record(REF)
 b = B(REF, wall=(0.50,0.40,0.30), roof=(0.55,0.52,0.47), trim=(0.60,0.52,0.42), accent=(0.25,0.2,0.15))
@@ -42,8 +42,6 @@ b.face_openings(2, 1, 1.0, 1.9, w=0.75)             # south window
 b.face_openings(1, 1, 1.0, 1.9, w=0.75)             # west window
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=120)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": (rec["match"].get("addr") or [None,None,None])[2], "sources": rec["match"]["sources"]},
@@ -58,7 +56,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 2.45, "totalM": 3.85, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination/photo cabin form (Overture 5.68m too tall)"},
  **stats}
 meta["independentReview"] = {'verdict': 'fixed', 'held': False, 'footprintMismatch': True, 'footprintAssessment': 'Honest oversize, not clearly wrong building: NRHP point inside polygon (0m), rotated 8.7x7.8m/67m2 vs nomination 14x16ft/21m2 (~3x area, ~1.8x linear) - ML footprint inflated around isolated cabin. Model will read oversized on map; flag must stay.', 'fixes': ['north facade corrected to plank door + one four-pane window (was door flanked by pair; text/photo: one window per south/north/west)', 'eave/ridge 2.7/3.6->2.45/3.85m for cabin pitch/proportions', 'lighter weathered log/board roof colors'], 'remaining': ['footprint ~3x nomination area', 'saddle-notch/chinking color only', 'frame toilet unmodeled']}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/74001099-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

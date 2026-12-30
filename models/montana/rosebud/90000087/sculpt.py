@@ -28,8 +28,7 @@ b.box('door',3.4,-3.7,0.05,3.4,2.6,0.25,yaw=0.55)
 panels(b,1,3,1.4,3.3,w=0.95)               # E long side
 panels(b,3,3,1.4,3.3,w=0.95)               # W long side
 panels(b,2,2,1.4,3.3,w=0.95)               # N gable end
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

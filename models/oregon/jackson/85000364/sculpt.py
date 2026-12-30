@@ -32,4 +32,4 @@ for y in (-7,-2.35,2.35,7):
  t.panel(-13.75,y,-1,0,5.25,7.75,w=1.6);t.panel(-13.75,y,-1,0,0.55,3.95,w=2.8)
 t.panel(0,9.45,0,1,0.05,3.9,w=1.7,mat="door")
 for x in range(-12,13,2):t.box(x,9.85,8.25,8.6,0.45,0.5,"trim")
-finish(b,8.8,9.25,["Text Sec.7 + photos: buff brick bank blocks, granite base, pilasters/capitals, band/entablature/parapet, storefronts"],["Bank vs Payne interior division not modelled","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="2 stories parapet 9.25m; queue height null")
+finish(b,8.8,9.25,["Text Sec.7 + photos: buff brick bank blocks, granite base, pilasters/capitals, band/entablature/parapet, storefronts"],["Bank vs Payne interior division not modelled","Render1->2 iteration in README.md"],az=AZ,height_note="2 stories parapet 9.25m; queue height null")

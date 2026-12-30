@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='08000119'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st+attic Craftsman lap siding hip wide eaves modillions hip dormers each plane, S full-width porch Tuscan posts deck above dormer porch, E bay+red brick chimney; TEXT-ONLY Photos PDF placeholder, SHPO record substitute labelled
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.8, 0.74, 0.64),roof=(0.34, 0.32, 0.3),trim=(0.93, 0.9, 0.84),accent=(0.55, 0.3, 0.24))
 EAVE=6.6; TOTAL=11.2; FRONT=front_edge(b,AZ)
 _cands=[]

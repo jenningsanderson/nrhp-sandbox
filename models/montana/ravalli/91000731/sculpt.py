@@ -27,13 +27,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from manual_common import Builder, footprint, P, render
+from manual_common import Builder, footprint, P
 from manual_lib import write_model, ROOT
 REF,GERS="91000731","81b9c512-9e65-4a60-9104-1026795f628f"
 EAVE,TOTAL=3.6,7.3
 NOTE="Manual from Sec.7+photos pp.1,3. Main+west extensions from footprint; porch shifted north per photos vs centered footprint protrusion (flagged). Eave 3.6/ridge 6.4/chimney 7.3 by photo; Overture 4.35 approx."
 REVIEW={"iterations":2,"photoPagesViewed":[1,2,3,4],
- "renders":[f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2-se.png"],
  "evidenceQuotes":["Craftsman style bungalow that is oriented parallel to the street with a front-facing porch that projects approximately 3 feet and is covered by a gently pitched gable roof","The roof features exposed rafter tails and decorative support brackets","porch roof is supported by square posts set on cobble stone piers","front entry protected by the porch is located right of center","bands of clapboard and shingle siding","square butt shingles in the gable ends","15-over-1, wider windows of the facade and the smaller 10-over-1 window on the north elevation","Two hip-roofed rear extensions of the house protrude from the west elevation","brick interior chimney is located slightly north of center"],
  "gaps":["Contributing garage (SW) and shed (NW) not modeled: separate outbuildings outside house footprint.","Porch position: photos show north-half porch, footprint protrusion is centered (see footprintMismatch); siding bands approximated, colors from B/W photos (light walls/dark gables/basement).","Rear extension split into two hip volumes per text; footprint merges them."],
  "footprintMismatch":"Minor: footprint main block and west rear extension fit, but its east porch protrusion is centered (y -3.2..3.0) whereas both photos and 'entry right of center' place the porch in the north half of the east facade; porch sculpted at y 0.8..6.2, slightly north of the polygon protrusion. Contributing garage/shed are outside this footprint and not modeled."}
@@ -110,10 +109,7 @@ def build():
 def main():
     result=write_model(REF,"Clark, Jennie, House",GERS,build(),[0.82,0.78,0.68,1],[0.36,0.32,0.28,1],[0.16,0.18,0.20,1],EAVE,TOTAL,NOTE,texture="clapboard")
     cols={"wall":(0.82,0.78,0.68),"roof":(0.36,0.32,0.28),"trim":(0.92,0.90,0.84),"accent":(0.16,0.18,0.20)}
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][1],-45,13,40,target=(0,2.6,0),colors=cols)
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][2],45,13,40,target=(0,2.6,0),colors=cols)
-    out={"ref":REF,"name":"Clark, Jennie, House","manual":True,"method":"manual-bespoke","script":f"models/montana/ravalli/91000731/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"review":f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md","renders":REVIEW["renders"],"footprintMismatch":REVIEW["footprintMismatch"],
+    out={"ref":REF,"name":"Clark, Jennie, House","manual":True,"method":"manual-bespoke","script":f"models/montana/ravalli/91000731/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"footprintMismatch":REVIEW["footprintMismatch"],
      "materials":{"npsTextPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf","npsPhotosPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf","nrhpAssetUrl":f"https://npgallery.nps.gov/AssetDetail/NRIS/{REF}","textCache":f".cache-nrhp-text/{REF}.txt","photosCache":f".cache-nrhp-photos/{REF}.pdf","photoPagesViewed":REVIEW["photoPagesViewed"],"evidenceQuotes":REVIEW["evidenceQuotes"],"gersId":GERS,"overtureRelease":"2026-11-18.0"}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out,indent=1))
     print(REF,result)
 if __name__=="__main__": main()

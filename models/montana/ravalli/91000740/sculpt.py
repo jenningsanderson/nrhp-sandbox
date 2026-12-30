@@ -35,10 +35,6 @@ NOTE = ("Manual model from nomination Section 7 + Photo p.1 (east); "
         "north wing, rear additions, central brick chimney; eave "
         "3.2m/ridge 5.4m/chimney 6.2m (ML 2.94/6.05 broadly kept).")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1], "captionPagesViewed": [2],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-south.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-photo-vs-render.png"],
  "evidenceQuotes": [
   "single-story, low hip-roofed cottage with a rather irregular foot print",
   "full width front porch with chamfered support posts and a spindle frieze spans the primary elevation, which faces east toward Mission Street",
@@ -132,8 +128,7 @@ def finish(name, B, wall, roof, accent, texture):
      "script": f"models/montana/ravalli/91000740/sculpt.py", "model": f"public/models/montana/{REF}.gltf",
      "bytes": model_path.stat().st_size, "triangles": result["triangles"],
      "eaveHeightM": EAVE, "totalHeightM": TOTAL, "iterations": REVIEW["iterations"],
-     "gaps": REVIEW["gaps"], "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "footprintMismatch": REVIEW["footprintMismatch"],
+     "gaps": REVIEW["gaps"], "footprintMismatch": REVIEW["footprintMismatch"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -142,11 +137,8 @@ def finish(name, B, wall, roof, accent, texture):
        "photoPagesViewed": REVIEW["photoPagesViewed"], "captionPagesViewed": REVIEW["captionPagesViewed"],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0", "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
-       "scriptPath": f"models/montana/ravalli/91000740/sculpt.py", "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "noPhotoTextures": True, "noGenericGenerator": True,
+       "scriptPath": f"models/montana/ravalli/91000740/sculpt.py", "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, out["bytes"], out["triangles"])
 if __name__ == "__main__":
     finish("Foust, Perry, House", build(), [0.92,0.90,0.85,1], [0.32,0.30,0.29,1], [0.20,0.24,0.30,1], "clapboard")

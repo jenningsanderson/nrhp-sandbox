@@ -32,4 +32,4 @@ for s in (1,-1):
  for x in (-3.5,1.5,4.5):t.panel(x,s*7.15,0,s,1.55,3.55,w=1.15);t.panel(x,s*7.15,0,s,4.45,6.45,w=1.1)
 for y in (-4,0,4):t.panel(5.95,y,1,0,1.55,3.55,w=1.15);t.panel(5.95,y,1,0,4.45,6.45,w=1.1)
 t.box(2.5,2,9.2,12.0,0.8,0.8,"brick")
-finish(b,7.0,12.0,["Text Sec.7 + photos: Queen Anne hip/cross gables, slant bays, shingle upper, bracket cornice"],["Carved/vergeboard detail simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 7m gable 11.2m; Overture 5.55m")
+finish(b,7.0,12.0,["Text Sec.7 + photos: Queen Anne hip/cross gables, slant bays, shingle upper, bracket cornice"],["Carved/vergeboard detail simplified","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 7m gable 11.2m; Overture 5.55m")

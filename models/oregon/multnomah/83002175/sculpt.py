@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='83002175'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Stick shiplap hip bracketed eaves, N veranda wrap NE turned posts, gable 2st bay shingle pediment bullseye, 3 brick chimneys, dormers, photo N front
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.72, 0.66, 0.58),roof=(0.35, 0.32, 0.3),trim=(0.92, 0.89, 0.82),accent=(0.3, 0.35, 0.32))
 EAVE=6.8; TOTAL=11.9; FRONT=front_edge(b,AZ)
 _cands=[]

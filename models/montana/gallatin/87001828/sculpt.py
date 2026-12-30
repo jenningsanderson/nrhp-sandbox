@@ -59,7 +59,7 @@ dormer(b,-2.5,3.9,6.35,w=1.15,d=1.25,h=1.15,yaw=0)
 dormer(b,-2.5,-3.9,6.35,w=1.15,d=1.25,h=1.15,yaw=3.14159)
 b.chimney(-0.6,0,h=RIDGE+0.85)
 out=ROOT/'models/montana/gallatin/models-by-gers'/f'{GERS}.gltf'
-finish(b,out,sys.argv[1] if len(sys.argv)>1 else f'{REF}-render2.png',az=float(sys.argv[2]) if len(sys.argv)>2 else 35)
+finish(b,out)
 
 # --- county-package candidate (2026-12-29 redo, 87001828 Panton House): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/366a865f-f021-4336-8e02-650994fa75f9.gltf; copy that exact model to

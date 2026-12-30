@@ -40,4 +40,4 @@ for i,y in enumerate((-5.5,4.5)):
  t.panel(15.0,y+1.9,1,0,5.1,7.5,w=1.15,arch=True)
 for x in (-12,-6,0,6,12):
  for h0 in (2.0,5.2):t.panel(x,12.8,0,1,h0,h0+2.1,w=1.1,arch=True)
-finish(b,9.0,9.35,["Text Sec.7 + photos: six brick townhouses, each porch + square bay, gable/hip bay caps, relieving arches"],["Unit-by-unit sunburst/tin detail simplified; L complex footprint retained","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Top 9m; Overture 9.8m/3 floors")
+finish(b,9.0,9.35,["Text Sec.7 + photos: six brick townhouses, each porch + square bay, gable/hip bay caps, relieving arches"],["Unit-by-unit sunburst/tin detail simplified; L complex footprint retained","Render1->2 iteration in README.md"],az=AZ,height_note="Top 9m; Overture 9.8m/3 floors")

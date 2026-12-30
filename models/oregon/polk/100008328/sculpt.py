@@ -32,4 +32,4 @@ t.panel(0,-11.65,0,-1,0.25,4.25,w=5.2,mat="door")
 t.box(0,-12.15,5.0,8.9,1.15,0.55,"accent");t.box(0,-12.5,6.0,8.5,0.28,0.28,"neon")
 for s in (1,-1):
  for y in (-6,0,6,12):t.panel(s*20.5,y,s,0,2.2,5.6,w=1.6)
-finish(b,8.6,9.3,["SUBSTITUTE Oregon Heritage: two-part commercial block, 1948 Art Moderne conversion, neon marquee/box office"],["Nomination not digitized; marquee lettering omitted, auditorium volume from footprint","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="2-part block parapet 9.3m; queue height null")
+finish(b,8.6,9.3,["SUBSTITUTE Oregon Heritage: two-part commercial block, 1948 Art Moderne conversion, neon marquee/box office"],["Nomination not digitized; marquee lettering omitted, auditorium volume from footprint","Render1->2 iteration in README.md"],az=AZ,height_note="2-part block parapet 9.3m; queue height null")

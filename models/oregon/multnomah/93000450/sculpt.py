@@ -32,4 +32,4 @@ b.chimney(-4,0.3,TOTAL+0.7); b.chimney(5,0.3,TOTAL+0.7)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     dormer_rect(b,cx,cy,yaw,'S',-3.5,EAVE,w=1.8); porch_rect(b,cx,cy,sx,sy,yaw,'S',0.34,3.1,2.2,4)  # JUDGE r1: south dormer rhythm + Doric porch too small vs photo
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

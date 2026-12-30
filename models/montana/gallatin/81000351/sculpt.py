@@ -20,7 +20,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "81000351"; rec = record(REF)
 b = B(REF, wall=(0.90,0.88,0.82), roof=(0.32,0.30,0.28), trim=(0.94,0.92,0.88), accent=(0.3,0.3,0.3))
@@ -42,8 +42,6 @@ b.quad("door",b.P([_fc[0]-_d[0]*0.45,_fc[1]-_d[1]*0.45],0.05),b.P([_fc[0]+_d[0]*
 b.chimney(0, 1.8, h=5.55)
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=90)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": None, "sources": rec["match"]["sources"]},
@@ -58,7 +56,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 3.4, "totalM": 5.55, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination form/photo (Overture 0.62m bogus)"},
  **stats}
 meta["independentReview"] = {"verdict": "fixed", "held": False, "footprintMismatch": False, "footprintAssessment": "No mismatch flag warranted on available evidence: 5.4x7.5m 1-story gable school, east band + north vestibule match photo; shed/privies are separate contributing resources.", "fixes": ["vestibule shrunk 2.2x1.8->1.7x1.35m (was blank block dominating north end)", "door moved onto vestibule face (was hidden on north wall behind vestibule)", "brick chimney colored (was white/invisible)", "ridge lowered 5.3->4.95m, east band windows taller/narrower"], "remaining": ["vestibule cap pyramid approx", "shed+privies unmodeled", "west window count inferred (1 remains after infill)"]}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/81000351-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

@@ -38,4 +38,4 @@ for fl in range(5):
  h0=0.8+fl*3.0
  for x in (-7,-2,3,8):
   t.panel(x,7.6,0,1,h0,h0+1.9,w=1.0);t.panel(x,-7.7,0,-1,h0,h0+1.9,w=1.0)
-finish(b,15.6,16.05,["Text Sec.7 + photos viewed: 1910 five-story Buck, plaster base/orange-brown second/cream upper brick, segmental arches, octagonal bays, corner balconies, console cornice"],["Octagonal bays faceted as boxes; rear sleeping porches not detailed","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="5 stories to 15.6m, cornice 16.05m; Overture 15.9m")
+finish(b,15.6,16.05,["Text Sec.7 + photos viewed: 1910 five-story Buck, plaster base/orange-brown second/cream upper brick, segmental arches, octagonal bays, corner balconies, console cornice"],["Octagonal bays faceted as boxes; rear sleeping porches not detailed","Render1->2 iteration in README.md"],az=AZ,height_note="5 stories to 15.6m, cornice 16.05m; Overture 15.9m")

@@ -33,4 +33,4 @@ for dx in (-10,-5,0,5,10): dormer_rect(b,cx,cy,yaw,'E',dx,EAVE,w=1.7,dist=13.5)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     for dx in (-10,-5,0,5,10): dormer_rect(b,cx,cy,yaw,'S',dx,EAVE,w=1.7,dist=13.5)  # JUDGE r1: mansard dormers one face only vs rendering
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

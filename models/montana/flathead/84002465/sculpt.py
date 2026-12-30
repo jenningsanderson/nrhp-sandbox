@@ -63,9 +63,7 @@ b.box('glass', 2.2, -3.6, 5.35, 5.52, 1.7, 1.5, yaw=0)  # INDEP JUDGE skylight o
 # stucco brick chimney, south side of ridge west-centre
 b.box('accent', -3.2, -1.6, 3.4, 7.7, 0.8, 0.8)  # INDEP JUDGE chimney clears raised ridge (photo: small stack)
 b.box('stone', -3.2, -1.6, 7.7, 7.88, 0.95, 0.95)
-n = sys.argv[1] if len(sys.argv) > 1 else '1'
-finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf',
-       f'{REF}-render{n}.png', az=35)
+finish(b, ROOT / f'models/montana/flathead/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 84002465 Bull Head Lodge and Studio): this bespoke
 # script's legacy finish writes models/montana/flathead/models-by-gers/7b9a53f6-0049-4412-bb6b-9751b74d19f8.gltf; copy that exact model to

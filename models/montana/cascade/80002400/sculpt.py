@@ -31,8 +31,7 @@ b.flat_roof(EAVE)                     # slightly pitched shed roof approx flat+p
 panels(b,0,3,0.75,2.95,w=0.95,door_at=1)
 # rear (edge2): 3 high horizontal cell windows; sides blank per text
 panels(b,2,3,2.55,3.25,w=1.15)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/cascade/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=140)
+finish(b,ROOT/f'models/montana/cascade/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

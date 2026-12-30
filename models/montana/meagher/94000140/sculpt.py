@@ -46,8 +46,7 @@ a,c=b.edges()[2]; sx,sy=(a[0]+c[0])/2,(a[1]+c[1])/2; nn2,L=b.outward(a,c)
 for i in range(6):
  b.box('trim',sx+nn2[0]*(0.7+i*0.42),sy+nn2[1]*(0.7+i*0.42),0.35+i*0.62,0.55+i*0.62,1.5,0.5)
 b.box('brick',sx+2.6,sy+nn2[1]*0.35,3.5,8.9,0.75,0.75)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/meagher/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=172)
+finish(b,ROOT/f'models/montana/meagher/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

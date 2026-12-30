@@ -30,8 +30,7 @@ panels(b,2,3,1.05,2.6,w=0.9,door_at=1)  # east vestibule front
 panels(b,1,5,1.2,2.9,w=0.95)  # south window band (one side only)
 panels(b,3,1,1.2,2.9,w=0.9)   # north largely blank
 panels(b,0,1,1.2,2.9,w=0.9)   # west gable end
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=40)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 83001068 Upper Madison School): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/39ab8cd8-1c1b-4b68-a8ff-c4e8220577a9.gltf; copy that exact model to

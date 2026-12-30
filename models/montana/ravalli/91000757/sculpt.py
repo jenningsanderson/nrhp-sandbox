@@ -65,7 +65,7 @@ finish(b, eave=3.45, total=6.60,
   gaps=["Detached 1973 garage/shed outside footprint omitted",
         "Porch post molding/door carving simplified"],
   mismatch="Footprint 116m2 rect long axis = front-to-rear in rotated grid; main+wing+porch composed inside, porch at front end",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/91000757-render3.png', 'footprintCheck': '116m2 rect fits main+rear wing+porch in rotated grid; publishable', 'changes': ['Solid porch balustrade raised + side balustrades + 4 square posts (was open porch)', 'Porch hip lowered, bay sash narrowed, chimneys slimmed'], 'gaps': ['T-plan rear wing/addition extents inferred inside rect footprint']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '116m2 rect fits main+rear wing+porch in rotated grid; publishable', 'changes': ['Solid porch balustrade raised + side balustrades + 4 square posts (was open porch)', 'Porch hip lowered, bay sash narrowed, chimneys slimmed'], 'gaps': ['T-plan rear wing/addition extents inferred inside rect footprint']},
   held=False,
   photo_pages="Photos PDF pp.1,3 (S/E, E)")
 

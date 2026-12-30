@@ -55,8 +55,7 @@ b.box('roof',8.2,7.0,2.95,3.25,13.0,12.8)
 b.box('roof',8.2,7.0,3.25,4.35,7.0,6.5)  # JUDGE r1: garage roof quad sprawled, replaced hip mass
 b.box('door',14.42,7.0,0.05,2.45,0.18,4.6)   # garage door east
 b.box('clap',6.0,2.2,0,2.6,4.4,3.2)          # breezeway link
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=300)
+finish(b,ROOT/f'models/montana/rosebud/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

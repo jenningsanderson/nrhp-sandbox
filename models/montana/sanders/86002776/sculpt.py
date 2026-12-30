@@ -63,7 +63,7 @@ finish(b, eave=3.45, total=6.30,
   gaps=["Inventory OCR garbled in places; description read with uncertainty labeled",
         "Lead panes/lattice/exposed rafters simplified; NE garage/shed outside footprint omitted"],
   mismatch="Footprint 153m2 incl porches/addition; composed inside envelope",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/86002776-render3.png', 'footprintCheck': '153m2 incl porches/addition fits composed house; publishable', 'changes': ['Render3 azimuth flipped to front+west photo view (render2 hid front porch)', 'Lattice uprights, porch deck/steps, flared eave roof-toned, chimneys slimmed'], 'gaps': ['Inventory OCR garbled; fenestration read with uncertainty']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '153m2 incl porches/addition fits composed house; publishable', 'changes': ['Render3 azimuth flipped to front+west photo view (render2 hid front porch)', 'Lattice uprights, porch deck/steps, flared eave roof-toned, chimneys slimmed'], 'gaps': ['Inventory OCR garbled; fenestration read with uncertainty']},
   held=False,
   photo_pages="Photos PDF p.1 looking northeast (p.2 caption)")
 

@@ -70,5 +70,5 @@ finish(b,TOP,11.15,
  ["Text Sec.7: 1913 2-story brick Boise Building 84x82ft, south+west fronts 8 bays, cast-stone trim/keystones, belt cornice, Doric entablature triglyphs, arched pediment cresting, 4-bay storefront cast-iron columns, west receiving dock",
   "Photos viewed: dark brick 2-story block, glazed storefront south/west, regular upper sash, strong cornice"],
  ["Overhead garage door alterations (text) modelled back to storefront/dock form; signage omitted",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Parapet 9.8m 2 tall commercial floors; pediment 11.15m; no Overture height")

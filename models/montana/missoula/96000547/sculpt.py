@@ -30,7 +30,7 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual'))); sys.path.insert(0,str((_REPO / 'pipeline')))
 from manual_lib import footprint, write_model, P
-from manual_common import Builder, render
+from manual_common import Builder
 ROOT=_REPO
 REF,GERS="96000547","12997ca3-ef53-4205-bf25-2a5b5f2b6c16"
 PARAPET=9.0
@@ -115,11 +115,6 @@ if __name__=="__main__":
       "Manual bespoke from S7 + Photos pp.1,3,5,7,9,11. East Headquarters: pilasters, pediment-hooded upper windows, semicircular attic lights + central semicircular cornice pediment, cast-iron storefront columns, glass-block transoms, bracketed secondary cornice. West Daily Annex: bipartite pilaster facade, banded window groups, plain parapet string courses. Rear segmental windows/loading doors/rubble base; east wall blank. Overture square-mass footprint used, front split at midpoint. Parapet 9.0m, pediment 10.15m. No generator, no photo textures.",
       texture="brick")
     import os
-    if os.environ.get("RENDER"):
-        n=os.environ["RENDER"]; d=ROOT/"public/data/nrhp-enrich/manual-review"
-        cols={"wall":(0.52,0.34,0.27),"roof":(0.32,0.30,0.28),"trim":(0.85,0.80,0.70),"accent":(0.14,0.17,0.19)}
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}.png",-58,12,72,(0,4,0),cols)
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}-rear.png",125,13,72,(0,4,0),cols)
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

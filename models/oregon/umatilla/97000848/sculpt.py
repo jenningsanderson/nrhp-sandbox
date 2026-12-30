@@ -8,7 +8,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, render, ROOT
+from _oregon_builder import B, record, ROOT
 from _oregon_tranche1_helpers import *
 from _oregon_finish import finish
 REF="97000848"; AZ=-115  # render1 viewed NE rear; west portico/south wing photo viewpoint

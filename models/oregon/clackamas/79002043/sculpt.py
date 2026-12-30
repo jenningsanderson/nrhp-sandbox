@@ -37,4 +37,4 @@ t.panel(7,4.8,1,0,5.0,7.25,w=1.2,arch=True)
 for s in (1,-1):
  for x in (-4.5,0,4.5):t.panel(x,2.5+s*5,0,s,1.7,4.0,w=1.15,arch=True);t.panel(x,2.5+s*5,0,s,5.0,7.25,w=1.1,arch=True)
 t.box(2,-2.85,0,10.4,1.25,0.8,"brick")
-finish(b,7.6,10.8,["Text Sec.7 + photos: Italianate L gable brackets quoins segmental windows bay double veranda"],["Veranda balusters as rails","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 7.6m ridge 10.8m; Overture 6.0m")
+finish(b,7.6,10.8,["Text Sec.7 + photos: Italianate L gable brackets quoins segmental windows bay double veranda"],["Veranda balusters as rails","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 7.6m ridge 10.8m; Overture 6.0m")

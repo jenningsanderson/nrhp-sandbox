@@ -61,8 +61,7 @@ for y in range(-15,11,5):
     win(b,-3.88,y,1.6,2.5,w=0.8,yaw=math.pi/2)
 b.box('door',5.2,-3.0,4.6,6.6,0.5,2.6)   # east loft dormer door (in gambrel slope)
 b.box('door',-3.4,-3.0,4.6,6.6,0.5,2.6)  # west loft dormer door
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/daniels/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=195)
+finish(b,ROOT/f'models/montana/daniels/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 05000279 LaPierre Barn): this bespoke
 # script's legacy finish writes models/montana/daniels/models-by-gers/d9896f9f-1d0f-466f-9b9b-d04f15424dba.gltf; copy that exact model to

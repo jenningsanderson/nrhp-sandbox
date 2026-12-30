@@ -29,4 +29,4 @@ dormer_rect(b,1,0,-0.5,'E',0,EAVE)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     porch_rect(b,1,0,16,13,-0.5,'E',0.55,3.1,2.3,5)  # JUDGE r1: east porch understated; still held, lobe invented
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

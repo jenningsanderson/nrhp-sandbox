@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='79002135'; AZ=270
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 3st Georgian brick U wings E facade145'8 depth42/60ft gable roof flat dormers 3rd, central pedimented 2st portico colossal Corinthian modillions, 6/6+4/4 sash, chimneys front slope, faces W, photos W/rear
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.6, 0.4, 0.34),roof=(0.36, 0.33, 0.3),trim=(0.93, 0.9, 0.84),accent=(0.45, 0.36, 0.3))
 EAVE=7.7; TOTAL=11.3; FRONT=front_edge(b,AZ)
 _cands=[]

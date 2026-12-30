@@ -56,10 +56,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": list(range(1, 31)),
  "photoPagesZoomed": [1, 7],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-photo-vs-render.png"],
  "evidenceQuotes": [
   "dominant feature ... is the group of metal-sheathed grain elevators topped by triangular cupolas",
   "property consists of two warehouses, two grain elevators, modern grain tanks, a creamery, and a shop",
@@ -188,8 +184,7 @@ def main():
            "bytes": result["bytes"], "triangles": result["triangles"],
            "eaveHeightM": EAVE, "ridgeHeightM": RIDGE, "totalHeightM": TOTAL,
            "heightNote": NOTE, "iterations": REVIEW["iterations"],
-           "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-           "renders": REVIEW["renders"], "gaps": REVIEW["gaps"],
+           "gaps": REVIEW["gaps"],
            "materials": {
                "nrhpRef": REF,
                "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
@@ -203,12 +198,9 @@ def main():
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
                "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
                "scriptPath": f"models/montana/flathead/94000881/sculpt.py",
-               "reviewRenderPaths": REVIEW["renders"],
-               "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
                "noPhotoTextures": True, "noGenericGenerator": True,
                "fetchNote": "Cache-first; no NPS fetch in this batch (text + photos already cached).",
                "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."}}
-    (ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

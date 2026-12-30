@@ -62,7 +62,7 @@ finish(b, eave=6.35, total=8.20,
   gaps=["Contributing NW garage outside footprint, omitted",
         "Segmental arches/brackets simplified to trim panels"],
   mismatch="Footprint 80m2 rect; composed front block+rear wing+bay inside envelope",
-  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'render': 'pipeline/manual-review/86002933-render3.png', 'footprintCheck': '80m2 rect; front square-ish + rear wing compressed inside envelope, address/road fit, not clearly wrong', 'changes': ['Fascia box top removed (read as cream pediment under hip)', 'Front block deepened toward square per text; entry porch realigned to eastern bay (was offset)', 'Sash narrowed/tall, segmental arches slimmed, brick muted'], 'gaps': ['Footprint 80m2 compresses front+rear wing; rear wing depth understated inside envelope']},
+  iterations=3, independent_review={'date': '2026-12-27', 'reviewer': 'independent (did not sculpt)', 'verdict': 'fixed', 'footprintCheck': '80m2 rect; front square-ish + rear wing compressed inside envelope, address/road fit, not clearly wrong', 'changes': ['Fascia box top removed (read as cream pediment under hip)', 'Front block deepened toward square per text; entry porch realigned to eastern bay (was offset)', 'Sash narrowed/tall, segmental arches slimmed, brick muted'], 'gaps': ['Footprint 80m2 compresses front+rear wing; rear wing depth understated inside envelope']},
   held=False,
   photo_pages="Photos PDF pp.1,3,5,7,9 (SW,S,W,NE,SE)")
 

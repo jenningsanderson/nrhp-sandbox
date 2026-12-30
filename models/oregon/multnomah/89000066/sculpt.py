@@ -73,5 +73,5 @@ finish(b,TOP,TOP+0.35,
  ["Text Sec.7: 1925 12-story terra-cotta Bedell Building 100x100ft, base/attic/shaft/capital, west 7 bays + south 8 bays above 5-bay base, 2-story fluted pilasters + entablature, belt course 3rd/4th, outer bays as corner towers, N/E party walls",
   "Photos viewed: cream terra-cotta grid facade west, paired windows, strong cornice, storefront base with awnings (awnings not modelled)"],
  ["Awnings/signage in 1988 street photos omitted as later retail dressing; terra-cotta ornament simplified to bands/pilasters",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Top 54m for 12 stories (Overture heightM 58 includes rooftop structures); base 2 stories to 9.6m entablature")

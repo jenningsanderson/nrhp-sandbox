@@ -25,8 +25,7 @@ b.flat_roof(3.3); band(b,2.95,3.15,'trim',0.12)  # JUDGE r1 viga/parapet band
 panels(b,1,9,1.1,2.5,w=0.85,doors={1,4,7})  # east range doors/windows
 panels(b,3,7,1.3,2.5,w=0.75)
 panels(b,0,1,1.2,2.4,w=0.8); panels(b,2,1,1.2,2.4,w=0.8)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/ravalli/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+finish(b,ROOT/f'models/montana/ravalli/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

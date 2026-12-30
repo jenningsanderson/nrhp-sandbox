@@ -65,5 +65,5 @@ t.box(-0.6,-1.5,11.2,11.5,1.2,1.2,"trim")
 finish(b,EAVE,11.5,
  ["Text Sec.7 (TEXT-ONLY, photos not digitized): c.1893 Queen Anne/Stick 2st butterfly L SW angled facade, cubic hip mass 3 gables W/SW/S, fish-scale gables, pent roof, SW porch + balcony under extended gable, west/south bays, colored-border sash, central stucco chimney"],
  ["TEXT-ONLY: Photos PDF not digitized at NPS; no photo review claimed. SW angled facade approximated at chamfered footprint corner",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 6.4m/ridge 10.2m 2-story Queen Anne; Overture heightM 11.3 to chimney")

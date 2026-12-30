@@ -68,5 +68,5 @@ finish(b,EAVE,EAVE+0.55,
  ["Text Sec.7: 1912 Jacobethan 4 stories+basement, U-plan wings south around 35ft entry forecourt, 92x79ft, ~50ft castellated parapet, flat roof, tapestry red brick S/W cast-stone trim, plain common brick N/E, oriels, stone mullions, drip molds, framed central entrance",
   "Photos viewed: dark red brick U block, white stone-trimmed oriel bays, arched entry in court, castellated parapet"],
  ["Oriel polygonal plan simplified to rectangular projecting bays with stone caps; brick bond patterns not modelled",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Parapet 14.4m vs text ~50ft (15.2m incl basement exposure); Overture heightM 13.9")

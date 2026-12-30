@@ -31,13 +31,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from manual_common import Builder, footprint, P, render
+from manual_common import Builder, footprint, P
 from manual_lib import write_model, ROOT
 REF,GERS="76001128","4eb84101-69b1-4c5e-97a8-6c5f7860cb28"
 EAVE,TOTAL=9.6,17.4
 NOTE="Manual from Sec.7+photo p.1 SW view. Footprint 26.6x20.6m merged/oversized vs 2600sqft floors: evidence form 12.5x20m anchored SW corner, flagged. Eave 9.6/tower 17.4 inferred (Overture 8.13 approx eave)."
 REVIEW={"iterations":2,"photoPagesViewed":[1,2],
- "renders":[f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2-west.png"],
  "evidenceQuotes":["large two and one half story mansion on an elevated basement","large circular tower at the southwest corner and a three-sided full-height bay at the north end of the west facade","Both of these elements are three and one half stories on an elevated basement, the tower topped by a steep conical roof and the bay topped by a steep octagonal roof","brick bearing walls in checkerboard and other patterns of light and dark red brick","cut gray limestone window enframements, surrounds, and string courses, including a course in a battlement motif","A hip roof covers the main mass of the mansion, pierced by dormers","All roof plains are very steep and are of slate","Two very tall chimneys","one-story, square, projecting porch at basement level on the south facade, just east of the circular tower","semicircular, arched opening"],
  "gaps":["Footprint merged/oversized eastward (see footprintMismatch); east elevation inferred, garage NW not modeled (not in footprint).","Checkerboard brick/diamond band approximated with material bands, no photo textures; stained glass as dark accent glass.","Heights inferred from stories/photo; Overture 8.13m not total height."],
  "footprintMismatch":"Overture/OSM footprint is a 26.6x20.6m rectangle (~545 m2), more than double the nomination's ~2600 sq ft (241 m2) floors and far wider than photo proportions; it appears merged with/expanded over the adjacent building east. Sculpted evidence form (main 12.5x20m + SW tower + west bay) anchored on the SW street corner (west/south footprint edges); east portion of polygon left empty."}
@@ -150,10 +149,7 @@ def build():
     return B
 def main():
     result=write_model(REF,"Clark, Charles W., Mansion",GERS,build(),[0.55,0.30,0.24,1],[0.32,0.34,0.38,1],[0.14,0.18,0.20,1],EAVE,TOTAL,NOTE,texture="brick")
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][1],135,12,52,target=(-6,6,0),colors={"wall":(0.55,0.30,0.24),"roof":(0.32,0.34,0.38),"trim":(0.78,0.76,0.70),"accent":(0.14,0.18,0.20)})
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][2],180,12,52,target=(-6,6,0),colors={"wall":(0.55,0.30,0.24),"roof":(0.32,0.34,0.38),"trim":(0.78,0.76,0.70),"accent":(0.14,0.18,0.20)})
-    out={"ref":REF,"name":"Clark, Charles W., Mansion","manual":True,"method":"manual-bespoke","script":f"models/montana/silver_bow/76001128/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"review":f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md","renders":REVIEW["renders"],"footprintMismatch":REVIEW["footprintMismatch"],
+    out={"ref":REF,"name":"Clark, Charles W., Mansion","manual":True,"method":"manual-bespoke","script":f"models/montana/silver_bow/76001128/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"footprintMismatch":REVIEW["footprintMismatch"],
      "materials":{"npsTextPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf","npsPhotosPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf","nrhpAssetUrl":f"https://npgallery.nps.gov/AssetDetail/NRIS/{REF}","textCache":f".cache-nrhp-text/{REF}.txt","photosCache":f".cache-nrhp-photos/{REF}.pdf","photoPagesViewed":REVIEW["photoPagesViewed"],"evidenceQuotes":REVIEW["evidenceQuotes"],"gersId":GERS,"overtureRelease":"2026-11-18.0"}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out,indent=1))
     print(REF,result)
 if __name__=="__main__": main()

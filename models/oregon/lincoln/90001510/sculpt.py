@@ -89,6 +89,6 @@ finish(b,EAVE,RIDGE+4.35,
   "Photos viewed: steep shingled roof, white east portico gable, arched side windows, west gable cross, tapered shingled spire"],
  ["North footprint lobe modelled as the described 1948 one-story addition; if it also merges the rectory/link, that portion is simplified to the addition form - main church strip + east portico bump in footprint are unambiguous",
   "Steeple height from photo proportions; Overture heightM 4.81 is below eave and not used",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  mismatch={"note":"main church = south strip 18.3x7.9m + east portico bump; north lobe 12.7x6.2m modelled as 1948 addition, possible rectory merge simplified"},
  az=AZ,height_note="Eave 5.3m/ridge 9.4m from 2-story text + photo pitch; spire+cross top 13.75m from photos")

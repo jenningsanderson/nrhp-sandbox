@@ -41,4 +41,4 @@ for s,face in [(1,'n'),(-1,'s')]:
 for y in (-5,0,5):
  t.panel(5.25,y,1,0,4.8,6.95,w=1.2);t.panel(-5.25,y,-1,0,1.55,3.75,w=1.2);t.panel(-5.25,y,-1,0,4.8,6.95,w=1.2)
 for x,y in [(-2.5,1.5),(2.8,-2.5)]:t.box(x,y,9.8,12.7,0.85,0.85,"brick");t.box(x,y,12.35,12.75,1.1,1.1,"brick")
-finish(b,7.4,13.0,["Text Sec.7 + photos: Queen Anne corner tower, hip/cross gables, N/E Tuscan veranda, bays, variegated siding, corbel chimneys"],["Kitchen wing merged in footprint mass; tower facets simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Eave 7.4m tower 13m; Overture 7.2m")
+finish(b,7.4,13.0,["Text Sec.7 + photos: Queen Anne corner tower, hip/cross gables, N/E Tuscan veranda, bays, variegated siding, corbel chimneys"],["Kitchen wing merged in footprint mass; tower facets simplified","Render1->2 iteration in README.md"],az=AZ,height_note="Eave 7.4m tower 13m; Overture 7.2m")

@@ -36,4 +36,4 @@ for s in (1,-1):
 # rear enclosed porch west
 t.walls(-10.6,0,2.6,9.5,3.5,mat="wood");t.slab(-10.6,0,3.0,9.9,3.8,mat="roof",thick=0.18)
 for y in (-3.2,0,3.2):t.panel(-11.92,y,-1,0,1.25,3.15,w=2.3)
-finish(b,4.55,5.6,["Text Sec.7 + photos: 1st Craftsman brick east front, stepped parapet, shed stoops/brackets, rear porch"],["Sign text omitted as recess panel","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="1 story parapet ~5m; Overture 4.6m")
+finish(b,4.55,5.6,["Text Sec.7 + photos: 1st Craftsman brick east front, stepped parapet, shed stoops/brackets, rear porch"],["Sign text omitted as recess panel","Render1->2 iteration in README.md"],az=AZ,height_note="1 story parapet ~5m; Overture 4.6m")

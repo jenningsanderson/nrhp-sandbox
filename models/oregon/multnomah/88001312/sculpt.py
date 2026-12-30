@@ -34,4 +34,4 @@ b.box('stone',6.2,0,0,0.35,4.6,9.5)  # east rear deck, low
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     dormer_rect(b,cx,cy,yaw,'W',0,EAVE-0.3,w=2.4)  # JUDGE r1: west gambrel dormer buried/small vs photo
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

@@ -37,4 +37,4 @@ for x in (-12,-8,-3,2,7):
  if x<-5:t.panel(x,7.0,0,1,6.55,8.9,w=1.35,arch=True)
 for y in (-4,0,4):t.panel(15,y,1,0,2.0,5.0,w=1.4,arch=True)
 t.panel(-15,0,-1,0,0.05,3.8,w=3.8,mat="door")
-finish(b,9.4,9.7,["Text Sec.7 + photos: brick American Renaissance, NE recessed entry curved rails, bracket cornice, quoins"],["City Hall lettering omitted","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="West 2st 9.4m east 1st 6.2m; queue height null")
+finish(b,9.4,9.7,["Text Sec.7 + photos: brick American Renaissance, NE recessed entry curved rails, bracket cornice, quoins"],["City Hall lettering omitted","Render1->2 iteration in README.md"],az=AZ,height_note="West 2st 9.4m east 1st 6.2m; queue height null")

@@ -32,8 +32,7 @@ for sgn in (-1,1):
 _cs=[[b.cx-2.6,b.cy-2.4],[b.cx+2.6,b.cy-2.4],[b.cx+2.6,b.cy+2.4],[b.cx-2.6,b.cy+2.4]]
 _ap=[b.cx,7.45,-b.cy]
 for _i in range(4): b.tri('roof',b.P(_cs[_i],5.55),b.P(_cs[(_i+1)%4],5.55),_ap)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=200)
+finish(b,ROOT/f'models/montana/flathead/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 86000353 Loneman Fire Lookout): this bespoke
 # script's legacy finish writes models/montana/flathead/models-by-gers/be274243-0e50-4c72-9d50-46ed3cc1d548.gltf; copy that exact model to

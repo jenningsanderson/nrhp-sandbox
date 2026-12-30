@@ -37,4 +37,4 @@ for fl,h0 in [(0,1.7),(1,5.15),(2,8.15)]:
  for y in (-4,0,4):
   t.panel(8.25,y,1,0,h0,h0+2.1,w=1.15);t.panel(-8.25,y,-1,0,h0,h0+2.1,w=1.15)
 t.box(5,2,11.4,14.6,0.9,0.9,"brick")
-finish(b,9.6,14.6,["SUBSTITUTE ARCIFORM: Neoclassical remodel, Tuscan portico, full porch, 2nd/3rd balconies"],["Nomination not digitized; roof/side detail inferred from massing","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="3 floors eave 9.6m; Overture 11.7m")
+finish(b,9.6,14.6,["SUBSTITUTE ARCIFORM: Neoclassical remodel, Tuscan portico, full porch, 2nd/3rd balconies"],["Nomination not digitized; roof/side detail inferred from massing","Render1->2 iteration in README.md"],az=AZ,height_note="3 floors eave 9.6m; Overture 11.7m")

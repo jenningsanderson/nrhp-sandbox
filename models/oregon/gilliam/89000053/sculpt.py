@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='89000053'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st Italianate painted brick E Main front 50x90ft +1st warehouse additions W (overall 50x133), 4 storefront bays central recessed entry, segmental-arch upper windows corbeled band/cornice parapet, awning, photo S elevation additions
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.66, 0.5, 0.42),roof=(0.34, 0.3, 0.28),trim=(0.88, 0.84, 0.76),accent=(0.38, 0.3, 0.24))
 EAVE=8.2; TOTAL=8.9; FRONT=front_edge(b,AZ)
 _cands=[]

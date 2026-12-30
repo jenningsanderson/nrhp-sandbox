@@ -55,8 +55,7 @@ porch(b,8.3,14.5)
 b.box('door',-3.95,-7.05,0.4,2.6,1.05,0.18,yaw=0.785)
 b.box('roof',-4.15,-7.3,2.6,2.9,1.55,0.45,yaw=0.785)
 b.chimney(0,1.2,h=RIDGE+0.8)
-finish(b,ROOT/'models/montana/gallatin/models-by-gers'/f"{FOOTPRINTS['87001838-204'][1]}.gltf",
-       sys.argv[1] if len(sys.argv)>1 else '87001838-204-render2.png',az=float(sys.argv[3]) if len(sys.argv)>3 else -35)
+finish(b,ROOT/'models/montana/gallatin/models-by-gers'/f"{FOOTPRINTS['87001838-204'][1]}.gltf")
 # ---- 209 E. Lamme ----
 b=house('87001838-209',(0.88,0.84,0.74),(0.30,0.36,0.30))  # green shingles (text)
 EAVE,RIDGE=4.3,7.5
@@ -76,8 +75,7 @@ b.box('glass',2.6,-9.82,1.15,2.85,1.15,0.14); b.box('trim',2.6,-9.84,2.85,3.25,1
 prism(b,-5.9,-2.0,1.5,0.5,3.9,mat='wall',n=6,phase=0.52)  # flat west face
 b.box('glass',-7.32,-2.0,1.15,2.85,0.14,1.15)
 b.chimney(0,1.6,h=RIDGE+0.8)
-finish(b,ROOT/'models/montana/gallatin/models-by-gers'/f"{FOOTPRINTS['87001838-209'][1]}.gltf",
-       sys.argv[2] if len(sys.argv)>2 else '87001838-209-render2.png',az=float(sys.argv[3]) if len(sys.argv)>3 else -35)
+finish(b,ROOT/'models/montana/gallatin/models-by-gers'/f"{FOOTPRINTS['87001838-209'][1]}.gltf")
 
 # --- county-package candidate (2026-12-29 redo, 87001838 Spieth Houses - 204 N. Bozeman): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf; copy that exact model to

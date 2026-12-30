@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='96001047'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st Colonial Revival wood comp roof brick, porte-cochere paired square columns corbelled brick pedestals baluster roof, French doors, 2 tan-brick chimneys, photo S front through trees; footprint 422m2 incl wings/porte-cochere
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.88, 0.85, 0.78),roof=(0.38, 0.35, 0.32),trim=(0.94, 0.92, 0.86),accent=(0.55, 0.44, 0.34))
 EAVE=6.6; TOTAL=11.2; FRONT=front_edge(b,AZ)
 _cands=[]

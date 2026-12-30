@@ -33,4 +33,4 @@ b.box('stone',0,-3,0,0.3,5.0,10.0)  # courtyard deck
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     porch_rect(b,0,6.4,12.6,5.4,0,'N',0.98,3.1,2.2,7)  # JUDGE r1: full-length porch understated vs text/photo
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

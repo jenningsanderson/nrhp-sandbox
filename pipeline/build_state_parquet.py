@@ -67,8 +67,7 @@ def main():
         except Exception: anchors = {}
     repo_path = lambda p: p.relative_to(state.parents[1]).as_posix()  # the file is public: no local paths
     public = state.parents[1] / "public" / "models" / state.name
-    # Older scripts write to these without creating them.
-    for d in (public, state.parents[1] / "public/data/nrhp-enrich/manual-review"): d.mkdir(parents=True, exist_ok=True)
+    public.mkdir(parents=True, exist_ok=True)  # older scripts write here without creating it
     rows, skipped = [], []
     total = sum(1 for _ in state.glob("*/*/sculpt.py"))
     progress = Progress(min(total, a.limit or total))

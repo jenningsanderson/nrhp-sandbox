@@ -46,5 +46,4 @@ b.box("stone",px,py-1.9,0,0.35,8.2,1.2)
 # JUDGE render2 fixes (iter3):
 b.box("accent",px,py,4.35,4.58,7.7,2.7)  # portico shadow band
 b.box("trim",px,py-1.25,0,4.55,0.5,0.5)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

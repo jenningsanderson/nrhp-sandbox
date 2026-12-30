@@ -22,7 +22,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "79001405"; rec = record(REF)
 b = B(REF, wall=(0.90,0.88,0.83), roof=(0.55,0.54,0.50), trim=(0.35,0.32,0.28), accent=(0.3,0.28,0.25))
@@ -60,8 +60,6 @@ def opening_at(edge,t,w,h0,h1,mat="glass"):
 opening_at(EAST,0.16,0.75,1.1,2.5,"trim")  # small boarded 1st-floor side window in photo (text says none; photo wins, labeled)
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=15)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": (rec["match"].get("addr") or [None,None,None])[2], "sources": rec["match"]["sources"]},
@@ -78,7 +76,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 6.7, "totalM": 9.6, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination stories/photo (Overture 3.67m contradicts 2 stories)"},
  **stats}
 meta["independentReview"] = {'verdict': 'fixed', 'held': False, 'footprintMismatch': False, 'footprintAssessment': 'No mismatch flag: 10.3x17.1m rectangle, front/side proportions and 2-story hip form consistent with photo; nomination gives no dimensions to contradict it. Distance 11.9m noted.', 'fixes': ['dormer rebuilt tall with gabled cap + front gable triangle + large louver vent (was low flat box sunk in hip)', 'boarded 1st-floor side window modeled per photo, text conflict labeled (was omitted)', 'removed invented back door', 'chimney colored (was white)'], 'remaining': ['placards unmodeled', 'back openings undocumented']}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/79001405-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

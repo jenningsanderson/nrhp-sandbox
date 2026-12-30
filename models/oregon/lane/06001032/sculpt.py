@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='06001032'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 1st Mission concrete stucco/brick-veneer front 65x65ft flat parapet, N 3 bays arched parapets cartouche, center red-tile shed, arched transoms storefronts, photos N/E
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.86, 0.8, 0.7),roof=(0.42, 0.38, 0.34),trim=(0.92, 0.88, 0.8),accent=(0.35, 0.28, 0.22))
 EAVE=4.9; TOTAL=5.6; FRONT=front_edge(b,AZ)
 _cands=[]

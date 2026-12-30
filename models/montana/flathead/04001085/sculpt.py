@@ -181,7 +181,7 @@ class Builder:
 def build():
     pts = footprint()
     B = Builder(pts); g = B.g
-    # edge heights by index (see footprint printout in REVIEW.md)
+    # edge heights by index (see footprint printout in README.md)
     heights = [TOWER_H, NAVE_H, NAVE_H, SANC_H, ADD_H, ADD_H,
                ADD_H, ADD_H, SANC_H, NAVE_H, NAVE_H]
     # main walls: concrete basement below watertable, brick above
@@ -289,8 +289,7 @@ def main():
                       "eaveHeightM": NAVE_H, "totalHeightM": TOWER_H,
                       "heightNote": model["heightNote"],
                       "applied": {"manual": True, "method": "manual-bespoke",
-                                  "script": "models/montana/flathead/04001085/sculpt.py",
-                                  "review": "public/data/nrhp-enrich/manual-review/04001085-REVIEW.md"}})
+                                  "script": "models/montana/flathead/04001085/sculpt.py"}})
             m["provenance"]["method"] = "MANUAL bespoke modeling from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; Overture footprint/GERS roots it. No generic generator, no photo textures."
             m["conflicts"] = [c for c in m.get("conflicts", []) if c["type"] != "stories-vs-height"]
             entry = m
@@ -302,8 +301,7 @@ def main():
     meta["model"] = entry
     meta["manualModeling"] = {"manual": True, "script": "models/montana/flathead/04001085/sculpt.py",
         "sourcesViewed": [".cache-nrhp-text/04001085.txt Section 7",
-                          ".cache-nrhp-photos/04001085.pdf pp.1,3,5"],
-        "review": "public/data/nrhp-enrich/manual-review/04001085-REVIEW.md"}
+                          ".cache-nrhp-photos/04001085.pdf pp.1,3,5"]}
     (packet/"metadata.json").write_text(json.dumps(meta, indent=1))
     print("manifest+packet updated")
 

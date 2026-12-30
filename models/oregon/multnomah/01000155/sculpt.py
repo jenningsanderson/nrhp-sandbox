@@ -70,5 +70,5 @@ finish(b,EAVE,11.9,
  ["Text Sec.7: c.1900 Queen Anne 2.5 stories, ashlar-faced concrete basement, lapped weatherboard, hip+jerkin-head gable roof bracketed hoods, 5-7ft wraparound front porch paired fluted posts + Moorish-arch grillwork repeated at sleeping balcony/rear porch, plate glass leaded toplights, 1-over-1 sash",
   "Photos viewed: dark weatherboard, white porch/balcony grillwork, steep jerkin-head roof, east bay, corner porch"],
  ["Footprint 20.4x8.5m strip includes porch; walls inset, porch modelled in strip. Grillwork rendered as rail bands, not individual arches",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 7.6m/ridge 11.0m from 2.5-story text + photos; no Overture height")

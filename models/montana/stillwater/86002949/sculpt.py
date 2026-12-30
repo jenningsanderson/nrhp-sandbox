@@ -21,8 +21,7 @@ b.box('trim',9.5,6.2,5.2,5.9,5.5,0.3,yaw=-0.6) # HIGH SCHOOL slab no lettering
 for e in (0,3):
  panels(b,e,5,2.6,5.0,w=1.1);panels(b,e,5,0.35,1.25,w=0.9)
 panels(b,1,4,2.6,5.0,w=1.1);panels(b,2,5,2.6,5.0,w=1.1,door_at=2);panels(b,2,5,0.35,1.25,w=0.9)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=35)
+finish(b,ROOT/f'models/montana/stillwater/models-by-gers/{GERS}.gltf')
 
 # 2026-12-29 county-package redo (86002949 — Sandstone and Cobblestone Schools): finish() above writes this
 # building to a by-gers/models-by-gers path the legacy package lookup does

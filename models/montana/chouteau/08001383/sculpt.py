@@ -41,8 +41,7 @@ b.box('door',3.18,-9.5,0.05,2.35,0.18,0.95)       # east teacherage door
 for x in (-4.55,3.25):                       # eave brackets
     for y in range(-9,7,3): b.box('accent',x,y,2.85,3.35,0.16,0.16)
 b.box('trim',-0.6,6.4,5.4,8.6,0.16,0.16)  # JUDGE r1: flagpole invisible    # flagpole at north ridge
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=215)
+finish(b,ROOT/f'models/montana/chouteau/models-by-gers/{GERS}.gltf')
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

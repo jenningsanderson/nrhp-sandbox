@@ -37,9 +37,6 @@ NOTE = ("Manual model from nomination Section 7 + photo p.1; 2-story "
         "bays; parapet 8.7m/pinnacles 9.6m/chimney 12m inferred; "
         "provisional footprint flagged.")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1, 2],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png"],
  "evidenceQuotes": [
   "two story structure on a regular rectangular plan",
   "bartizan of granite and brick at the second level and a slender cast iron column and corner cut out and building entry at the first level",
@@ -174,10 +171,8 @@ def main():
        "photoPagesViewed": REVIEW["photoPagesViewed"],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0",
        "gersId": GERS, "footprintMismatch": REVIEW["gaps"][0],
-       "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "reviewRenders": REVIEW["renders"], "script": f"models/montana/deer_lodge/83001059/sculpt.py",
+       "script": f"models/montana/deer_lodge/83001059/sculpt.py",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

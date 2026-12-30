@@ -46,9 +46,6 @@ NOTE = ("Manual model from nomination Section 7 + photos pp.1,3,5; "
 REVIEW = {
  "iterations": 2, "photoPagesViewed": [1, 2, 3, 4, 5, 6],
  "photoPagesZoomed": [1, 3, 5],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-east.png"],
  "evidenceQuotes": [
   "The two-story structure on elevated basement",
   "The building, 151 ft. by 43 ft., faces east",
@@ -250,11 +247,8 @@ def main():
                "photoPagesZoomed": REVIEW["photoPagesZoomed"],
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "gersId": GERS,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/ravalli/78001690/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP Section 7 + Photos PDF viewed, render-vs-photo loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; no push."}
-    (ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='04000830'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Craftsman hip raised basement faces E 41x38.5ft weatherboard, partial entrance porch+side porch, hip dormer, interior+exterior brick chimneys, photos E/SE; footprint 280m2 incl terrace/wings
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.78, 0.7, 0.6),roof=(0.34, 0.32, 0.3),trim=(0.92, 0.89, 0.82),accent=(0.42, 0.34, 0.28))
 EAVE=7.0; TOTAL=11.6; FRONT=front_edge(b,AZ)
 _cands=[]

@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='90000282'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Colonial Cape Cod gable 36x25ft main faces N, wide weatherboard boxed cornice returns, broken-pediment door engaged columns, 6/6 sash shutters, sunporch, photo N front
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.9, 0.88, 0.82),roof=(0.38, 0.36, 0.34),trim=(0.95, 0.94, 0.9),accent=(0.18, 0.22, 0.2))
 EAVE=6.2; TOTAL=8.7; FRONT=front_edge(b,AZ)
 _cands=[]

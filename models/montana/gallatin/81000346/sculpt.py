@@ -51,7 +51,7 @@ dormer(b,0,-3.9,4.15,w=2.1,d=1.6,h=1.3,yaw=0)  # render1 fix: dormer gable blank
 dormer(b,0,5.9,4.15,w=2.1,d=1.6,h=1.3,yaw=3.14159)
 b.chimney(-1.6,2.6,h=RIDGE+1.15)  # tall brick chimney, photo left of dormer
 out=ROOT/'models/montana/gallatin/models-by-gers'/f'{GERS}.gltf'
-finish(b,out,sys.argv[1] if len(sys.argv)>1 else f'{REF}-render2.png',az=float(sys.argv[2]) if len(sys.argv)>2 else -35)
+finish(b,out)
 
 # --- county-package candidate (2026-12-29 redo, 81000346 Rea School): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/d9619cbd-7a66-454b-9ff0-b47ddf9f0391.gltf; copy that exact model to

@@ -37,8 +37,7 @@ panels(b,2,2,0.85,2.55,w=1.05)              # east window seat
 shed_dormer(b,b.cx+0.6,b.cy-3.1,'S',3.6,3.25,4.9,depth=1.9,mat='wall',nwin=3)  # JUDGE r1: dormer buried in roof
 shed_dormer(b,b.cx-3.8,b.cy+0.4,'W',2.2,3.15,4.35,depth=1.5,mat='wall',nwin=2)  # JUDGE r2: W dormer roof spike
 b.box('brick',b.cx-1.2,b.cy+2.8,4.2,5.9,0.5,0.5)  # N brick stack
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/sanders/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=0)  # JUDGE r1: S front + dormer viewpoint (photo looking north)
+finish(b,ROOT/f'models/montana/sanders/models-by-gers/{GERS}.gltf')  # JUDGE r1: S front + dormer viewpoint (photo looking north)
 
 
 # --- county_package candidate ---

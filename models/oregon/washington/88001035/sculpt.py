@@ -61,5 +61,5 @@ finish(b,6.1,9.3,
  ["Text Sec.7: 1858-59 Greek Revival gable-front-and-wing 2st T/L plan, white weatherboard, low-pitch boxed cornice wide frieze, west-angle porch square Doric columns, west+south bays, 6-over-6 sash, stone piers, brick chimneys",
   "Photos viewed: white gabled west front with bay+porch, plain north/east rear additions"],
  ["East additions modelled as one 1.5-story volume (text: two additions); porch southern third lost per text, modelled present length",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 6.1m/ridge 8.2m low pitch; Overture heightM 7.4")

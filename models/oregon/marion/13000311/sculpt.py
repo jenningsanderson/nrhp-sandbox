@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='13000311'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st store 27x69ft front-gable E corrugated metal pent roof storefront brick chimney E peak, 1st rear W hip volume +S 1st garage shed false-front in footprint; photos embedded in Text PDF
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.8, 0.74, 0.64),roof=(0.5, 0.42, 0.36),trim=(0.9, 0.87, 0.8),accent=(0.45, 0.38, 0.3))
 EAVE=6.8; TOTAL=10.9; FRONT=front_edge(b,AZ)
 _cands=[]

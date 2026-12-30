@@ -20,8 +20,7 @@ panels(b,2,3,1.0,2.6,w=1.0,door_at=1);panels(b,2,3,3.9,5.6,w=0.9)
 panels(b,1,4,1.2,2.7,w=0.9);panels(b,1,4,3.9,5.6,w=0.9)
 panels(b,0,2,3.9,5.6,w=0.9)
 b.chimney(-1,7,h=8.8);b.chimney(2,-10.5,h=8.6)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/silver_bow/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=300)
+finish(b,ROOT/f'models/montana/silver_bow/models-by-gers/{GERS}.gltf')
 
 
 # --- county_package candidate ---

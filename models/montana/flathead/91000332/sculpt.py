@@ -28,7 +28,7 @@ import sys, math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual'))); sys.path.insert(0,str((_REPO / 'pipeline')))
 from manual_lib import footprint, write_model, P
-from manual_common import Builder, render
+from manual_common import Builder
 ROOT=_REPO
 REF,GERS="91000332","888c999b-83ff-49fe-adc8-9ba8689ddce7"
 EU=(-0.237,0.972); EV=(-0.972,-0.237); ORIGIN=(16.75,4.01)  # front centre
@@ -121,8 +121,3 @@ if __name__=="__main__":
       "Manual bespoke from S7 + Photos pp.1,3,5. White wire-cut brick w/ red rusticated contrast (roof material = red brick), pilasters, 4 upper windows w/ awnings + parapet panels, corbelled dentils/red cornice, I-beam w/ rosettes, glass-block clerestory, recessed entry + upstairs door, kickpanels; rear concrete-block lower portion + external stair. Footprint 7.5x34.4m rotated rectangle (25ft front matches text), south notch simplified flagged. Parapet 8.4m photo proportion vs Overture 7.0m flagged. No generator, no photo textures.",
       texture="brick")
     import os
-    if os.environ.get("RENDER"):
-        n=os.environ["RENDER"]; d=ROOT/"public/data/nrhp-enrich/manual-review"
-        cols={"wall":(0.82,0.78,0.70),"roof":(0.48,0.24,0.17),"trim":(0.88,0.85,0.78),"accent":(0.16,0.20,0.19)}
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}.png",-14,9,34,(10,3.6,-2),cols)
-        render(ROOT/f"public/models/montana/{REF}.gltf",d/f"{REF}-render{n}-rear.png",150,14,52,(0,3.4,0),cols)

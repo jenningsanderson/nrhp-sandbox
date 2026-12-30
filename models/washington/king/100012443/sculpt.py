@@ -57,5 +57,4 @@ b.box("brick",-6.3,7.6,0,3.15,0.8,2.0); b.box("brick",1.1,7.6,0,3.15,0.8,2.0)
 # shed dormer
 b.box("stucco",-2.6,4.9,8.6,10.15,6.4,2.4); b.box("roof",-2.6,4.9,10.15,10.45,6.9,2.9)
 for dx in (-2.4,-1.2,0,1.2,2.4): b.box("accent",-2.6+dx,6.15,8.85,9.9,0.75,0.2)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

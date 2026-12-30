@@ -34,8 +34,7 @@ panels(b,3,3,1.0,2.5,w=0.9,door_at=1)  # east front behind veranda
 win(b,b.cx+1.5,b.cy+4.55,6.6,7.3,w=0.65)  # circular attic window N (square approx)
 win(b,b.cx+1.5,b.cy-4.55,6.6,7.3,w=0.65)  # circular attic window S
 b.box('brick',b.cx-3.2,b.cy,7.2,9.3,0.65,0.65)  # chimney between rear dormers
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=65)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 83001063 Bozeman National Fish Hatchery): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/456c7b5a-4c07-460f-8112-227f54caeade.gltf; copy that exact model to

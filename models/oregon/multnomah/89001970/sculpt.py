@@ -31,4 +31,4 @@ b.chimney(cx,cy,TOTAL+0.7)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     b.box('glass',cx+sx/2+0.1,cy+2,4.2,5.2,0.25,0.9)  # JUDGE r1: octagonal east window absent; still held identity
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

@@ -34,4 +34,4 @@ for x in (-11,-5.5,0,5.5):
 for y in (-3.5,1.5):
  t.panel(15.25,y,1,0,0.65,4.35,w=2.4,arch=True);t.panel(15.25,y,1,0,5.55,8.15,w=2.3)
 for x in (-14.8,10.8):t.box(x,7.75,0.7,9.0,0.9,0.45,"trim")
-finish(b,9.6,10.05,["Text Sec.7 + photos: Greek Classical rotunda Ionic columns entablature/attic, arched entry, north/east bays"],["Lost low dome not restored; acroteria simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="2 stories attic 10.05m; queue height null")
+finish(b,9.6,10.05,["Text Sec.7 + photos: Greek Classical rotunda Ionic columns entablature/attic, arched entry, north/east bays"],["Lost low dome not restored; acroteria simplified","Render1->2 iteration in README.md"],az=AZ,height_note="2 stories attic 10.05m; queue height null")

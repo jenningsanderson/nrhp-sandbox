@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='93000454'; AZ=270
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2.5st Queen Anne 55x77ft hip 4 bellcast gable dormers, encircling porch twin Ionic columns Roman brick, polygonal corner cupola tent roof, S 2st polygonal bay balcony dormer, drop siding shingle dormers, photos W/S
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.78, 0.7, 0.6),roof=(0.36, 0.33, 0.3),trim=(0.92, 0.89, 0.82),accent=(0.48, 0.4, 0.32))
 EAVE=7.2; TOTAL=12.7; FRONT=front_edge(b,AZ)
 _cands=[]

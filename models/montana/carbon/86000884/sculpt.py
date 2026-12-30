@@ -30,9 +30,6 @@ NOTE = ("Manual model from nomination physical description + photo p.1; white "
         "shiplap fire hall, clipped west gable, square bell tower pyramidal "
         "roof, green shingles; eave 4.6m/ridge 7.1m/tower 11.4m inferred.")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1], "captionPagesViewed": [2],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png"],
  "evidenceQuotes": [
   "rectangular wood frame structure has a daylight basement",
   "detached one story building, it is cladded with white shiplap siding on three sides",
@@ -144,8 +141,7 @@ def main():
      "model": f"public/models/montana/{REF}.gltf", "bytes": result["bytes"],
      "triangles": result["triangles"], "eaveHeightM": EAVE, "totalHeightM": TOTAL,
      "iterations": REVIEW["iterations"],
-     "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "gaps": REVIEW["gaps"],
+     "gaps": REVIEW["gaps"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -158,11 +154,8 @@ def main():
        "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
        "scriptPath": f"models/montana/carbon/86000884/sculpt.py",
-       "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."},
      "footprintMismatch": "Minor: OSM rectangle followed; east shed addition extends ~0.8m past footprint; heights inferred from photo vs ML 6.39m."}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

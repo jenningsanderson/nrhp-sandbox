@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='00000449'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 5st+daylight basement Italian Renaissance L-plan 96x70.8ft, rusticated base brick shaft buff-to-burnt-orange, deep pressed-metal cornice modillions dentils, corner 12th/Taylor, photos E/S
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.72, 0.52, 0.38),roof=(0.34, 0.3, 0.28),trim=(0.88, 0.84, 0.76),accent=(0.45, 0.32, 0.24))
 EAVE=19.5; TOTAL=20.6; FRONT=front_edge(b,AZ)
 _cands=[]

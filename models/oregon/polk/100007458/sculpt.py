@@ -33,4 +33,4 @@ for s in (1,-1):
  for x in (-6,-3.4,-0.8):t.panel(x,s*3.15,0,s,1.1,2.85,w=1.0)
 t.panel(-7.1,-1.4,-1,0,1.15,2.9,w=0.95);t.panel(-7.1,1.4,-1,0,1.15,2.9,w=0.95)
 t.box(2.8,0,7.2,9.0,0.7,0.7,"brick")
-finish(b,6.2,9.0,["SUBSTITUTE Oregon SHPO nomination text read: 1857 2st side-gable east front, hip porch, rear kitchen wing, shiplap, symmetrical sash"],["Nomination photos not digitized at NPS; SHPO text used, porch posts simplified","Render1->2 iteration in REVIEW.md"],az=AZ,height_note="Main eave 6.2m ridge 8m; Overture 5.85m")
+finish(b,6.2,9.0,["SUBSTITUTE Oregon SHPO nomination text read: 1857 2st side-gable east front, hip porch, rear kitchen wing, shiplap, symmetrical sash"],["Nomination photos not digitized at NPS; SHPO text used, porch posts simplified","Render1->2 iteration in README.md"],az=AZ,height_note="Main eave 6.2m ridge 8m; Overture 5.85m")

@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='79002076'; AZ=180
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 42x52ft clapboard, old 1.5st S lateral gable shed porch full front +1889 L 2st gable wrap E/N, E hip porch deck chamfered posts, vergeboard returns, cedar shake, photos S/E
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.88, 0.85, 0.78),roof=(0.4, 0.36, 0.3),trim=(0.94, 0.92, 0.86),accent=(0.45, 0.42, 0.36))
 EAVE=6.4; TOTAL=10.8; FRONT=front_edge(b,AZ)
 _cands=[]

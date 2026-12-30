@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='86002961'; AZ=90
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 2st vernacular Federal rect gable narrow weatherboard 1st rear ell, interior brick chimneys gable ends, front porch balcony shutters, photos front/side
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.9, 0.88, 0.82),roof=(0.38, 0.35, 0.32),trim=(0.95, 0.94, 0.9),accent=(0.22, 0.26, 0.24))
 EAVE=6.2; TOTAL=10.0; FRONT=front_edge(b,AZ)
 _cands=[]

@@ -80,5 +80,5 @@ finish(b,EAVE,14.25,
  ["Text Sec.7: 1908-09 Queen Anne cast concrete block 2.5st gray, bellcast crossed gable, 3-level turret conical black pinnacle, east portico 6 Ionic pillars curved wrap verandah, 2-story bays N/S/E, dentils/modillions, arched basement windows",
   "Photos viewed: gray block house, prominent turret, columned portico, polygonal bay"],
  ["Portico curve simplified to straight east run + wrap decks; wreath course as trim band",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Eave 7.6m/ridge 12.2m steep bellcast; turret pinnacle 14.25m, Overture heightM 13.4")

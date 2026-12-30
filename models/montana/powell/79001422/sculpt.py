@@ -32,13 +32,12 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from manual_common import Builder, footprint, P, render
+from manual_common import Builder, footprint, P
 from manual_lib import write_model, ROOT
 REF,GERS="79001422","a6dc6bee-5620-4136-8f74-dbd2f8e6d530"
 EAVE,TOTAL=7.6,13.8
 NOTE="Manual from Sec.7+photos pp.1,3,5. ML footprint merges main+porch+bay; main 8.5x16.2m vs text foundation 28x55ft inside polygon, porch N+W, bay west. Eave 7.6/ridge 12.3/chimneys 13.8 inferred; Overture 6.78 low."
 REVIEW={"iterations":2,"photoPagesViewed":[1,2,3,4,5,6,7,8,9,10,11,12],
- "renders":[f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",f"public/data/nrhp-enrich/manual-review/{REF}-render2-north.png"],
  "evidenceQuotes":["detached 2-1/2 story Queen Anne structure with a steeply pitched gable roof [OCR]","single story projecting verandah that wraps around the north and side of the house [OCR]","two story bay capped by a predominant pedimented gable [OCR]","two large brick pilastered chimneys placed diagonally across from each other on either side of the roof ridge [OCR]","colors predominantly the tan of the Roman brick and reddish-brown of the shingles and wood trim [OCR]","superstructure rests on a 55 x 28 foot foundation [OCR]","turned columns and fan-brackets; wooden spindle screen remain on the upper section of the porch [OCR]","main entrance to the north of the house, off-center at the top of the front porch steps [OCR]"],
  "gaps":["Section 7 OCR is degraded; quotes marked [OCR], readings cross-checked against photos.","East/south elevations inferred; enclosed south stair addition simplified; spindle/fan ornament approximated.","Heights inferred from stories/photo proportions."],
  "footprintMismatch":"ML footprint (18.6x14.2m) merges main block, wraparound verandah and west bay into one polygon with no porch/bay separation. Sculpted main block 8.5x16.2m (text foundation 28x55ft = 8.5x16.8m) inside the polygon, verandah along north+west edges, two-story bay into the west protrusion; polygon outline is not a wall line."}
@@ -141,10 +140,7 @@ def build():
 def main():
     result=write_model(REF,"Coleman, William E., House",GERS,build(),[0.72,0.55,0.38,1],[0.45,0.28,0.20,1],[0.38,0.22,0.16,1],EAVE,TOTAL,NOTE,texture="brick")
     cols={"wall":(0.72,0.55,0.38),"roof":(0.45,0.28,0.20),"trim":(0.88,0.83,0.72),"accent":(0.38,0.22,0.16)}
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][1],-135,12,48,target=(0,4.5,0),colors=cols)
-    render(ROOT/f"public/models/montana/{REF}.gltf",ROOT/REVIEW["renders"][2],-90,12,48,target=(0,4.5,0),colors=cols)
-    out={"ref":REF,"name":"Coleman, William E., House","manual":True,"method":"manual-bespoke","script":f"models/montana/powell/79001422/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"review":f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md","renders":REVIEW["renders"],"footprintMismatch":REVIEW["footprintMismatch"],
+    out={"ref":REF,"name":"Coleman, William E., House","manual":True,"method":"manual-bespoke","script":f"models/montana/powell/79001422/sculpt.py","model":f"public/models/montana/{REF}.gltf","bytes":result["bytes"],"triangles":result["triangles"],"eaveHeightM":EAVE,"totalHeightM":TOTAL,"iterations":REVIEW["iterations"],"gaps":REVIEW["gaps"],"footprintMismatch":REVIEW["footprintMismatch"],
      "materials":{"npsTextPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf","npsPhotosPdfUrl":f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf","nrhpAssetUrl":f"https://npgallery.nps.gov/AssetDetail/NRIS/{REF}","textCache":f".cache-nrhp-text/{REF}.txt","photosCache":f".cache-nrhp-photos/{REF}.pdf","photoPagesViewed":REVIEW["photoPagesViewed"],"evidenceQuotes":REVIEW["evidenceQuotes"],"gersId":GERS,"overtureRelease":"2026-11-18.0"}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out,indent=1))
     print(REF,result)
 if __name__=="__main__": main()

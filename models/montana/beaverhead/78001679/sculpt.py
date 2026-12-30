@@ -39,10 +39,6 @@ NOTE = ("Manual model from nomination Section 7 + photo p.1; buff "
         "granite Romanesque library, steep SE gable, octagonal tower, "
         "arched vestibule; eave 4.9m/ridge 9.3m/tower 11.8m inferred.")
 REVIEW = {"iterations": 3, "photoPagesViewed": [1, 2],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-sw.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render3.png"],
  "evidenceQuotes": [
   "one-story stone structure with its steep gable and hip roof, octagonal tower and gable-roofed projecting vestibule",
   "buff colored rough faced granite laid in broken ashlar walls; foundation walls are coursed ashlar to the water table above grade",
@@ -159,10 +155,8 @@ def main():
        "photoPagesViewed": REVIEW["photoPagesViewed"],
        "evidenceQuotes": REVIEW["evidenceQuotes"], "overtureRelease": "2026-11-18.0",
        "gersId": GERS, "footprintMismatch": REVIEW["gaps"][0],
-       "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-       "reviewRenders": REVIEW["renders"], "script": f"models/montana/beaverhead/78001679/sculpt.py",
+       "script": f"models/montana/beaverhead/78001679/sculpt.py",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images."}}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

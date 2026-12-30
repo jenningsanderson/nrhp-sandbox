@@ -1,19 +1,15 @@
-"""Shared finish step for batch-2 bespoke scripts (metadata + render only;
+"""Shared finish step for batch-2 bespoke scripts (metadata only;
 all geometry decisions live in each <ref>.py)."""
 import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from _batch2_builder import record, render, ROOT
+from _batch2_builder import record, ROOT
 
 def finish(b, *, eave, total, height_source, gaps, mismatch, quotes, photo_pages,
            iterations=2, review_notes=""):
     rec = record(b.ref); gers = rec["match"]["gers"]
     outdir = ROOT / "models/montana/by-gers" / gers
     stats = b.write(outdir / "model.gltf")
-    render_name = sys.argv[1] if len(sys.argv) > 1 else f"{b.ref}-render2.png"
-    render_path = ROOT / "pipeline/manual-review" / render_name
-    az = float(sys.argv[2]) if len(sys.argv) > 2 else 35
-    render(outdir / "model.gltf", render_path, az=az)
     materials = {
         "text": rec["nominationTextUrl"], "photos": rec["nominationPhotosUrl"],
         "asset": rec["nrhpUrl"], "evidence": quotes, "photoPages": photo_pages,
@@ -41,11 +37,6 @@ def finish(b, *, eave, total, height_source, gaps, mismatch, quotes, photo_pages
             "bytes": stats["bytes"], "triangles": stats["triangles"],
             "eaveHeightM": eave, "totalHeightM": total,
             "heightSource": height_source,
-            "review": f"pipeline/manual-review/{b.ref}-REVIEW.md",
-            "renders": [f"pipeline/manual-review/{b.ref}-render1.png",
-                        f"pipeline/manual-review/{b.ref}-render2.png"] +
-                       ([f"pipeline/manual-review/{render_name}"]
-                        if "render3" in render_name else []),
             "method": "Manually sculpted bespoke script from nomination text read + "
                       "photos viewed; Overture footprint-rooted via _batch2_builder; "
                       "render-vs-photo iterated. " + review_notes,
@@ -60,7 +51,7 @@ def finish(b, *, eave, total, height_source, gaps, mismatch, quotes, photo_pages
                        "heightSource": height_source},
     }
     (outdir / "metadata.json").write_text(json.dumps(meta, indent=1))
-    print(b.ref, rec["name"], stats, "->", outdir, render_path.name)
+    print(b.ref, rec["name"], stats, "->", outdir)
     return stats
 
 import math

@@ -23,7 +23,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, json, math
 from pathlib import Path
 sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B, render, record
+from _batch2_builder import B, record
 ROOT = _REPO
 REF = "83001078"; rec = record(REF)
 b = B(REF, wall=(0.45,0.36,0.27), roof=(0.28,0.26,0.24), trim=(0.55,0.46,0.36), accent=(0.2,0.18,0.16))
@@ -46,8 +46,6 @@ for dx in (-6, 6):                             # two stovepipes near ridge
     b.box("accent", b.cx+dx, b.cy, 4.6, 5.7, 0.22, 0.22)
 out = ROOT/"models/montana/by-gers"/rec["match"]["gers"]/"model.gltf"
 stats = b.write(out)
-it = sys.argv[1] if len(sys.argv) > 1 else "2"
-render(out, ROOT/f"pipeline/manual-review/{REF}-render{it}.png", az=35)
 meta = {"gersId": rec["match"]["gers"],
  "nrhp": {"ref": REF, "name": rec["name"], "address": rec["address"], "city": rec["city"], "county": rec["county"], "url": rec["nrhpUrl"]},
  "match": {"distanceM": rec["match"]["distanceM"], "evidence": rec["match"]["evidence"], "road": None, "sources": rec["match"]["sources"]},
@@ -63,7 +61,6 @@ meta = {"gersId": rec["match"]["gers"],
  "heights": {"eaveM": 2.65, "totalM": 5.1, "overtureHeightM": rec["match"]["heightM"], "heightSource": "nomination ridge height 16'9\"=5.10m"},
  **stats}
 meta["independentReview"] = {'verdict': 'held', 'held': True, 'footprintMismatch': True, 'footprintAssessment': 'HELD - footprint clearly not the building: axis-aligned 24.8x12.9m rectangle, 321m2, vs nomination T-plan 36x18ft + 22x18ft stem (~94m2, extent ~11x12m); 8.7m from NRHP point, Microsoft ML only, no address/OSM. Likely merged corral/other structure or ML error. Do not publish as footprint-rooted model until rematched; form fixes do not cure footprint.', 'fixes': ['added actual cross-gable stem mass over west third with vertical-board south gable (render2 was single shallow warehouse roof; stale gap claimed perpendicular mass)'], 'remaining': ['T-plan, steep pitch at true scale, and placement/orientation unrecoverable from this polygon']}
-meta["bestModel"]["independentRender"] = "pipeline/manual-review/83001078-render3.png"
 (out.parent/"metadata.json").write_text(json.dumps(meta, indent=1))
 print(REF, stats)
 

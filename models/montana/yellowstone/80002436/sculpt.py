@@ -37,9 +37,6 @@ NOTE = ("Manual model from nomination Section 7 + photos pp.1-10; red brick "
         "parapet 8.4m/chimney 10.2m inferred.")
 REVIEW = {"iterations": 2, "photoPagesViewed": [1,3,5,7,9],
  "captionPagesViewed": [2,4,6,8,10],
- "renders": [f"public/data/nrhp-enrich/manual-review/{REF}-render1.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2.png",
-             f"public/data/nrhp-enrich/manual-review/{REF}-render2-sw.png"],
  "evidenceQuotes": [
   "two story, full basement, red brick building",
   "pressed tin cornice and cast stone ornament decorate the exterior",
@@ -154,8 +151,7 @@ def main():
      "model": f"public/models/montana/{REF}.gltf", "bytes": result["bytes"],
      "triangles": result["triangles"], "eaveHeightM": EAVE, "totalHeightM": TOTAL,
      "iterations": REVIEW["iterations"],
-     "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-     "renders": REVIEW["renders"], "gaps": REVIEW["gaps"],
+     "gaps": REVIEW["gaps"],
      "materials": {"nrhpRef": REF,
        "npsTextPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{REF}.pdf",
        "npsPhotosPdfUrl": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{REF}.pdf",
@@ -168,11 +164,8 @@ def main():
        "gersId": GERS,
        "footprintSource": "public/models/montana/manifest.json + .cache-nrhp-match/overture-montana.json",
        "scriptPath": f"models/montana/yellowstone/80002436/sculpt.py",
-       "reviewRenderPaths": REVIEW["renders"],
-       "reviewPath": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
        "noPhotoTextures": True, "noGenericGenerator": True,
        "publishingNote": "GitHub later: model+metadata/text only, NO images (renders/photo side-by-sides stay local)."},
      "footprintMismatch": "MAJOR: Overture/OSM footprint 6.5x6.9m is far too small for photographed building; sculpted evidence form 12.0x21.0m at footprint centroid with footprint axes, parapet 8.4m vs area-default 5.0m. Provisional match needs re-join review."}
-    (ROOT/f"public/data/nrhp-enrich/manual-review/{REF}-result.json").write_text(json.dumps(out, indent=1))
     print(REF, result)
 if __name__ == "__main__": main()

@@ -65,5 +65,5 @@ finish(b,TOP,TOP+0.45,
  ["Text Sec.7: 1929-30 Moderne 3-story Berg Building 50x100ft, east Broadway facade 3 bays streamline pilasters, black+cream terra cotta gold accent, cream Art Deco spandrels, zigzag parapet, display windows segmental-arched bronze toplights, steel industrial upper windows, fire escape north bay",
   "Photos viewed: dark-framed 3-bay facade, tall display glass, gridded upper windows, fire escape"],
  ["Peacock/sunburst spandrel motifs simplified to cream bands + gold zigzag parapet; party-wall sides given sparse windows (undocumented elevations labelled)",
-  "Render1->2 iteration recorded in REVIEW.md"],
+  "Render1->2 iteration recorded in README.md"],
  az=AZ,height_note="Top 15.6m, Overture heightM 16.4 (parapet/fire escape)")

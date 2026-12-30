@@ -29,8 +29,7 @@ for dx,dy in [(-0.55,-0.55),(0.55,-0.55),(-0.55,0.55),(0.55,0.55)]:
     b.box('trim',b.cx-4.6+dx,b.cy+dy,6.1,7.15,0.16,0.16)
 b.tower(-4.6,0,1.6,7.15,roof_h=0.85,mat='trim')
 b.box('brick',b.cx+4.8,b.cy,5.6,6.9,0.45,0.45)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+finish(b,ROOT/f'models/montana/gallatin/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate (2026-12-29 redo, 81000360 Dry Creek School): this bespoke
 # script's legacy finish writes models/montana/gallatin/models-by-gers/c8abf2d5-f5b5-4761-8182-891cabc2731c.gltf; copy that exact model to

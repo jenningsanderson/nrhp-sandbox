@@ -22,8 +22,7 @@ for x in (-10,-6,-2,2):
  gable_dormer(b,x,1.8,'N',1.1,5.6,6.8,depth=1.2,nwin=1)
  gable_dormer(b,x,-4.2,'S',1.1,5.6,6.8,depth=1.2,nwin=1)
 b.chimney(-12,0,h=8.8)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/madison/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=240)
+finish(b,ROOT/f'models/montana/madison/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

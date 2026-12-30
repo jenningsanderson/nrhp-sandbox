@@ -37,8 +37,7 @@ panels(b,2,4,3.85,5.45,w=0.9)
 screen_porch(b,b.cx+2.1,b.cy-7.8,2.6,4.2,h=2.5,face='S',door_frac=0.5)  # JUDGE r1: sunroom grey block dominated
 b.box('accent',b.cx-0.4,b.cy+8.8,0,2.6,3.8,3.6,yaw=0.22)  # JUDGE r2: N addition block shrunk
 b.box('roof',b.cx-0.4,b.cy+8.8,2.6,3.3,4.2,4.0,yaw=0.22)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=180)  # JUDGE r1: S elevation viewpoint
+finish(b,ROOT/f'models/montana/big_horn/models-by-gers/{GERS}.gltf')  # JUDGE r1: S elevation viewpoint
 
 # Package fix (2026-12-29): legacy county_package finder checks
 # candidate.gltf in this dir first; without it, it fell through to the

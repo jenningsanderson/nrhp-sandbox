@@ -54,9 +54,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31],
  "photoPagesZoomed": [1, 5, 11],
- "renders": ["public/data/nrhp-enrich/manual-review/00001567-render1.png",
-             "public/data/nrhp-enrich/manual-review/00001567-render2.png",
-             "public/data/nrhp-enrich/manual-review/00001567-render2-south.png"],
  "evidenceQuotes": [
   "large brick, two-story building is a good example of turn of the 20th century Western commercial architecture",
   "building consists of two rectangular masses connected by one door. The larger (front) portion measures 59 ft x 46 ft, while the rear portion measures 58 ft x 30 ft, and is lower in height",
@@ -230,12 +227,8 @@ def main():
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
                "footprintMismatch": True,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/golden_valley/00001567/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; documented two masses rooted at footprint east/south edges, undocumented north annex tab omitted and flagged. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

@@ -53,9 +53,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": [1, 3, 5, 7, 9, 11],
  "photoPagesZoomed": [1, 3, 5, 7],
- "renders": ["public/data/nrhp-enrich/manual-review/94000916-render1.png",
-             "public/data/nrhp-enrich/manual-review/94000916-render2.png",
-             "public/data/nrhp-enrich/manual-review/94000916-render2-rear.png"],
  "evidenceQuotes": [
   "transitional Colonial Revival-style Snyder House has a rectangular plan with almost-full front and rear porches",
   "cross-gabled metal-covered roof has returned eaves",
@@ -199,12 +196,8 @@ def main():
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
                "footprintMismatch": False,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/flathead/94000916/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; rooted in Overture footprint dimensions/orientation, front direction flagged for verification. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

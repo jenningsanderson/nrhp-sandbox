@@ -47,10 +47,6 @@ REVIEW = {
  "iterations": 2,
  "photoPagesViewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
  "photoPagesZoomed": [1, 3, 5, 19],
- "renders": ["public/data/nrhp-enrich/manual-review/83001060-render1.png",
-             "public/data/nrhp-enrich/manual-review/83001060-render2.png",
-             "public/data/nrhp-enrich/manual-review/83001060-render2-rear.png",
-             "public/data/nrhp-enrich/manual-review/83001060-render2-side.png"],
  "evidenceQuotes": [
   "main building is constructed of native stone and logs. It is a two-story structure, 48' X 36', with a gabled roof, and 12' X 12', one-story, shed roofed storeroom ell",
   "second floor is constructed of single span Douglas fir log joists, approximately 2 feet on center, which extend through the masonry walls to form front and rear balconies providing access to the eight second floor guests' rooms",
@@ -203,12 +199,8 @@ def main():
                "photoPagesZoomed": REVIEW["photoPagesZoomed"],
                "evidenceQuotes": REVIEW["evidenceQuotes"],
                "overtureRelease": "2026-11-18.0", "gersId": GERS,
-               "review": f"public/data/nrhp-enrich/manual-review/{REF}-REVIEW.md",
-               "reviewRenders": REVIEW["renders"],
                "script": f"models/montana/flathead/83001060/sculpt.py"},
            "provenanceNote": "Manual bespoke model from NRHP nomination Section 7 + Photos PDF viewed, render-vs-photo review loop; Overture footprint/GERS roots it. No generic generator, no photo textures. Coordinator merges manifest/by-GERS; GitHub later model+metadata/text only, no images."}
-    p = ROOT / f"public/data/nrhp-enrich/manual-review/{REF}-result.json"
-    p.write_text(json.dumps(out, indent=1))
     print(REF, result["bytes"], result["triangles"])
 
 if __name__ == "__main__":

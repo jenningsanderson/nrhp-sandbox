@@ -59,6 +59,6 @@ finish(b,6.1,8.7,
  ["Nomination Text+Photos read/viewed in independent review: east 35ft two-story front-gabled depot ridge perp. street, west 60ft8 one-story freight wing ridge parallel, 40ft3 wide, wide overhangs, drop siding, stick band/picket trim N+S, 5x23ft N porch, 8ft S loading platform + extended south canopy, freight doors 3N/2S/1W and NO freight windows, two brick chimneys (exterior S + interior)",
   "Footprint ~31x13.5m vs documented ~29.2x12.3m + platform/overhangs - shape/dims agree"],
  ["Siding colour inferred from B&W photos; scrolled rafter tails/brackets simplified; heights estimated; independent review removed invented S freight windows, added S freight doors/canopy/brick chimneys, 3N+1S depot doors",
-  "Render1/2 iteration in REVIEW.md"],
+  "Render1/2 iteration in README.md"],
  materials=[{"kind":"nominationText","cache":"conflation/oregon/cache/97000137-Text.pdf"},{"kind":"nominationPhotos","cache":"conflation/oregon/cache/97000137-Photos.pdf"}],
  az=AZ,height_note="Estimated 2-story eave 6.1/ridge 8.7; Overture heightM 4.49 is wing-scale, contradicted by 2-story depot")

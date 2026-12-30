@@ -14,7 +14,7 @@ from _oregon_finish import finish
 REF='09000531'; AZ=0
 # Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
 # 1st vernacular front-gable N drop-lap box construction, moderately pitched comp roof, central brick chimney, shed lean-to S rear, shed porch 9x6, 4/4 sash; photos embedded in Text PDF, Photos PDF not digitized
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per REVIEW.md
+# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
 b=B(REF,wall=(0.85, 0.82, 0.74),roof=(0.36, 0.34, 0.32),trim=(0.93, 0.9, 0.84),accent=(0.4, 0.36, 0.3))
 EAVE=3.0; TOTAL=5.0; FRONT=front_edge(b,AZ)
 _cands=[]

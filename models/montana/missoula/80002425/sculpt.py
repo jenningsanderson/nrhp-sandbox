@@ -31,8 +31,7 @@ for t in (-9,9):
     b.box('trim',x,y,9.2,10.9,1.5,1.5); b.tower(x-b.cx,y-b.cy,1.7,10.9,1.3,mat='trim')  # JUDGE r1 cupolas enlarged
 panels(b,0,7,1.5,2.6,w=0.8); panels(b,2,7,1.5,2.6,w=0.8)      # long-side stall windows
 panels(b,1,1,0.1,3.4,w=3.2,door_at=0); panels(b,3,1,0.1,3.4,w=3.2,door_at=0)  # sliding end doors
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf',f'{REF}-render{n}.png',az=55)
+finish(b,ROOT/f'models/montana/missoula/models-by-gers/{GERS}.gltf')
 
 # --- county-package candidate tail (Montana redo group D, 2026-12-29) ---
 # Legacy bespoke script above writes its final model to a legacy path

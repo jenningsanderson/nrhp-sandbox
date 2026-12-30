@@ -33,4 +33,4 @@ b.chimney(0,0,TOTAL+0.6)
 n=sys.argv[1] if len(sys.argv)>1 else '1'
 if n in ('2','3'):
     b.box('wall',0,-6.2,0,2.8,2.2,1.6,yaw=yaw)  # JUDGE r1: central entry vestibule projecting into porch absent
-finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/oregon/multnomah/models-by-gers/{record(REF)['gers']}.gltf")

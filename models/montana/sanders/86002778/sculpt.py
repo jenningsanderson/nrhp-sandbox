@@ -8,17 +8,16 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys,json,math
 from pathlib import Path
 sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _batch2_builder import B,record,render,ROOT
+from _batch2_builder import B, record, ROOT
 def finish(b,eave,total,evidence,gaps,mismatch=None,held=None):
  rec=record(REF); gers=rec["match"]["gers"]
  out=ROOT/"models/montana/by-gers"/gers; out.mkdir(parents=True,exist_ok=True)
  res=b.write(out/"model.gltf")
  meta={"gersId":gers,"nrhp":{"ref":REF,"name":rec["name"],"city":rec["city"],"county":rec["county"],"address":rec.get("address"),"contributingBuildings":rec.get("contributingBuildings")},
- "model":{"slug":REF,"name":rec["name"],"nrhpRef":REF,"buildingId":gers,"eaveHeightM":eave,"totalHeightM":total,"bytes":res["bytes"],"triangles":res["triangles"],"path":f"models/montana/by-gers/{gers}/model.gltf","applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"models/montana/sanders/86002778/sculpt.py","review":f"pipeline/manual-review/{REF}-REVIEW.md"}},
- "provenance":{"method":"MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS roots/orients it; no generic generator, no photo textures","nominationTextUrl":rec["nominationTextUrl"],"nominationPhotosUrl":rec["nominationPhotosUrl"],"nrhpUrl":rec["nrhpUrl"],"match":{"tier":rec["tier"],"distanceM":rec["match"]["distanceM"],"areaM2":rec["match"]["areaM2"],"heightM":rec["match"]["heightM"],"evidence":rec["match"].get("evidence")},"evidence":evidence,"gaps":gaps,"footprintMismatch":mismatch,"iterations":3,"independentReview":IR,"renders":[f"pipeline/manual-review/{REF}-render1.png",f"pipeline/manual-review/{REF}-render2.png",f"pipeline/manual-review/{REF}-render3.png"],"materialsNote":"Palette inferred from B&W nomination photos + text materials; no color photo consulted"}}
+ "model":{"slug":REF,"name":rec["name"],"nrhpRef":REF,"buildingId":gers,"eaveHeightM":eave,"totalHeightM":total,"bytes":res["bytes"],"triangles":res["triangles"],"path":f"models/montana/by-gers/{gers}/model.gltf","applied":{"manual":True,"method":"manual-bespoke-sculpted","script":f"models/montana/sanders/86002778/sculpt.py"}},
+ "provenance":{"method":"MANUAL bespoke from NRHP nomination text+photos viewed, render-vs-photo iteration; Overture footprint/GERS roots/orients it; no generic generator, no photo textures","nominationTextUrl":rec["nominationTextUrl"],"nominationPhotosUrl":rec["nominationPhotosUrl"],"nrhpUrl":rec["nrhpUrl"],"match":{"tier":rec["tier"],"distanceM":rec["match"]["distanceM"],"areaM2":rec["match"]["areaM2"],"heightM":rec["match"]["heightM"],"evidence":rec["match"].get("evidence")},"evidence":evidence,"gaps":gaps,"footprintMismatch":mismatch,"iterations":3,"independentReview":IR,"materialsNote":"Palette inferred from B&W nomination photos + text materials; no color photo consulted"}}
  if held: meta["held"]=True; meta["heldReason"]=held
  (out/"metadata.json").write_text(json.dumps(meta,indent=1))
- render(out/"model.gltf",ROOT/f"pipeline/manual-review/{REF}-render{sys.argv[1] if len(sys.argv)>1 else '2'}.png",az=AZ)
  print(REF,gers,res,"held" if held else "")
 def rect(cx,cy,sx,sy,yaw=0):
  cs,sn=math.cos(yaw),math.sin(yaw); pts=[]
@@ -84,7 +83,7 @@ def logstripes(b,eave,mat="accent",step=0.42):
   b.walls(h+0.07,h,mat,b._offset(0.035)); h+=step
 
 REF="86002778"; AZ=289  # indep: WSW camera, photo looking east at west porch
-IR={"date":"2026-12-27","verdict":"publishable","render":"pipeline/manual-review/86002778-render3.png","changes":"Camera to WSW photo viewpoint (west porch was hidden), west/north dormers were on wrong slopes - relocated and re-faced, battered porch piers/lattice/steps, north cinder stack added"}  # independent review tranche 5, reviewer did not sculpt
+IR={"date":"2026-12-27","verdict":"publishable","changes":"Camera to WSW photo viewpoint (west porch was hidden), west/north dormers were on wrong slopes - relocated and re-faced, battered porch piers/lattice/steps, north cinder stack added"}  # independent review tranche 5, reviewer did not sculpt
 # 112 Park: 1-story bungalow, single siding, hipped asbestos roof, dormers N+W,
 # west front open porch under roof w/ battered columns+lattice, bay of 3 windows,
 # north window box of 4 to roofline, cinder+brick stacks. Footprint 15.4x10.6
