@@ -18,7 +18,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
-REF='74001957'; EAVE=18.0; AZ=305
+REF='74001957'; EAVE=18.0
 b=B(REF,wall=(0.62,0.34,0.22),roof=(0.30,0.27,0.25),trim=(0.70,0.42,0.28),accent=(0.15,0.19,0.23))
 b.colors['stone']=(0.48,0.42,0.38)
 b.walls(EAVE); b.flat_roof(EAVE)
@@ -60,5 +60,4 @@ b.box("accent",sx+nn[0]*.3,sy+nn[1]*.3,18.6,21.2,1.1,0.5)
 a,bb=b.edges()[5]; nn,L=b.outward(a,bb)
 for h0 in (9.65,13.85):
     b.quad("trim",b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0+0.45),b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0+0.45))
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

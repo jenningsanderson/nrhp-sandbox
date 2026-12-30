@@ -12,8 +12,8 @@ gers_id: f7702b83-6619-4cbe-a67f-952fb06aed82
 status: finished
 publishable: true
 held_reason: null
-lon: -111.03385866
-lat: 45.681661580000004
+lon: -111.03409442
+lat: 45.68163892
 eave_height_m: 4.3
 total_height_m: 7.9
 materials:
@@ -38,18 +38,18 @@ source_script: pipeline/manual/87001838.py
 model_file: models/montana/gallatin/models-by-gers/f7702b83-6619-4cbe-a67f-952fb06aed82.gltf
 index: models/montana/gallatin/index.yaml
 anchor:
-  lon: -111.03385866
-  lat: 45.681661580000004
+  lon: -111.03409442
+  lat: 45.68163892
   method: footprint-ring-vertex-mean (sculpt origin)
   verified: true
   footprint_source: conflation/gallatin-churn/phase1.json
-  footprint_wkb_hex: 01030000000100000005000000de921cb02bc25bc06fb081be3ed7464086819d5129c25bc06fb081be3ed7464086819d5129c25bc00dc4b29943d74640de921cb02bc25bc00dc4b29943d74640de921cb02bc25bc06fb081be3ed74640
+  footprint_wkb_hex: 0103000000010000000500000065c6db4a2fc25bc0feb220393ed74640b985538b2dc25bc07b30293e3ed7464095229e912dc25bc05b4d8d8642d74640416326512fc25bc0decf848142d7464065c6db4a2fc25bc0feb220393ed74640
   bbox:
-  - -111.0339165
-  - 45.6816023
-  - -111.0337719
-  - 45.6817505
-  index_anchor_offset_m: 1.99
+  - -111.034138
+  - 45.6815864
+  - -111.0340298
+  - 45.6817177
+  index_anchor_offset_m: 1.67
 ---
 
 # 87001838 — Spieth Houses - 204 N. Bozeman

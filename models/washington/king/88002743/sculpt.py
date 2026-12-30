@@ -17,7 +17,7 @@ for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
 import sys, math
 sys.path.insert(0, str(_REPO / 'pipeline/manual'))
 from _wa_king_c_builder import *
-REF='88002743'; EAVE=8.7; AZ=285
+REF='88002743'; EAVE=8.7
 b=B(REF,wall=(0.93,0.90,0.83),roof=(0.58,0.30,0.22),trim=(0.95,0.93,0.88),accent=(0.20,0.28,0.32))
 b.walls(EAVE)
 roof_prism(b,-5.5,-4.9,35.0,15.2,EAVE,11.9,yaw=0,hip=True,over=0.55)
@@ -46,5 +46,4 @@ b.box("stone",px,py-1.9,0,0.35,8.2,1.2)
 # JUDGE render2 fixes (iter3):
 b.box("accent",px,py,4.35,4.58,7.7,2.7)  # portico shadow band
 b.box("trim",px,py-1.25,0,4.55,0.5,0.5)
-n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")

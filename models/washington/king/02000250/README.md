@@ -12,8 +12,8 @@ gers_id: fc545f72-59a5-42db-b821-fd45bc2916ca
 status: finished
 publishable: true
 held_reason: null
-lon: -121.94899092
-lat: 47.751309019999994
+lon: -121.9490001
+lat: 47.7512995
 eave_height_m: 2.75
 total_height_m: 5.0
 materials:
@@ -38,9 +38,9 @@ source_script: pipeline/manual/02000250.py
 model_file: models/washington/king/models-by-gers/fc545f72-59a5-42db-b821-fd45bc2916ca.gltf
 index: models/washington/king/index.yaml
 anchor:
-  lon: -121.94899092
-  lat: 47.751309019999994
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -121.9490001
+  lat: 47.7512995
+  method: footprint-ring-vertex-mean, closing vertex excluded (sculpt origin)
   verified: true
   footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
   footprint_wkb_hex: 01030000000100000005000000ed39faa9bb7c5ec0e3384b242ce04740eceb0ac7bd7c5ec0081566eb2ae0474028d9452cbd7c5ec068c7b20529e047405fc7c90ebb7c5ec044eb973e2ae04740ed39faa9bb7c5ec0e3384b242ce04740
@@ -49,7 +49,7 @@ anchor:
   - 47.7512519
   - -121.9489171
   - 47.7513471
-  index_anchor_offset_m: 1.26
+  index_anchor_offset_m: 0.0
 ---
 
 # 02000250 — Allen, Horatio and Laura, Farm

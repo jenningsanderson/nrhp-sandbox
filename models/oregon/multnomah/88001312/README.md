@@ -12,8 +12,8 @@ gers_id: 4d44339d-72c1-456f-9e03-01c4980e1864
 status: finished
 publishable: true
 held_reason: null
-lon: -122.69514158
-lat: 45.52172486
+lon: -122.69516388540056
+lat: 45.521734327672114
 eave_height_m: 7.0
 total_height_m: 11.0
 materials:
@@ -36,9 +36,9 @@ source_script: pipeline/manual/88001312.py
 model_file: models/oregon/multnomah/models-by-gers/4d44339d-72c1-456f-9e03-01c4980e1864.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.69514158
-  lat: 45.52172486
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.69516388540056
+  lat: 45.521734327672114
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 01030000000100000005000000bbbe6ac07bac5ec0a06010a2c6c24640af9d83c27bac5ec0455156c2c9c24640a1116c5c7fac5ec00490dac4c9c24640f40fc75f7fac5ec0fa635a9bc6c24640bbbe6ac07bac5ec0a06010a2c6c24640
@@ -47,7 +47,7 @@ anchor:
   - 45.521686
   - -122.6950532
   - 45.5217825
-  index_anchor_offset_m: 2.03
+  index_anchor_offset_m: 0.0
 ---
 
 # 88001312 — Young, John Eben, House

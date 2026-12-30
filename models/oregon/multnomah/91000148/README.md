@@ -12,8 +12,8 @@ gers_id: cb1eef5a-dfbe-4f86-b45c-9e6c8a980525
 status: finished
 publishable: true
 held_reason: null
-lon: -122.71406544375
-lat: 45.535543375
+lon: -122.71406500221491
+lat: 45.535518265671534
 eave_height_m: 7.0
 total_height_m: 10.4
 materials:
@@ -36,9 +36,9 @@ source_script: pipeline/manual/91000148.py
 model_file: models/oregon/multnomah/models-by-gers/cb1eef5a-dfbe-4f86-b45c-9e6c8a980525.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.71406544375
-  lat: 45.535543375
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.71406500221491
+  lat: 45.535518265671534
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 010300000001000000100000005efd33deb1ad5ec037f7fcd588c446407b890c06b2ad5ec0237a63528dc446408177f2e9b1ad5ec00561b8848dc44640abdf96d9b1ad5ec0f37ffdc68dc446407b5bfae1b1ad5ec03afeb04a8ec44640fe220d13b2ad5ec0e7898cb38ec44640c2f0b677b2ad5ec0c99ef3098fc446402799e667b4ad5ec099ec44ee8ec44640685a6265b4ad5ec0526e916a8ec446402de3f093b4ad5ec028efe3688ec4464009693288b4ad5ec0764aac318dc44640629a8ea5b4ad5ec04dcbfe2f8dc44640f7425c94b4ad5ec0d16dd3e98ac44640b04edf7cb4ad5ec0662daaea8ac4464033bacd65b4ad5ec0ba4be2ac88c446405efd33deb1ad5ec037f7fcd588c44640
@@ -47,7 +47,7 @@ anchor:
   - 45.535421
   - -122.7139801
   - 45.5356152
-  index_anchor_offset_m: 2.78
+  index_anchor_offset_m: 0.0
 ---
 
 # 91000148 — Grant, Henry M., House

@@ -12,8 +12,8 @@ gers_id: e870f667-9fbe-4f41-822a-970ec7e1b3b9
 status: finished
 publishable: true
 held_reason: null
-lon: -122.66296313076924
-lat: 45.54212277692307
+lon: -122.6629390699109
+lat: 45.542113733406254
 eave_height_m: 4.6
 total_height_m: 7.4
 materials:
@@ -37,9 +37,9 @@ source_script: pipeline/manual/07001261.py
 model_file: models/oregon/multnomah/models-by-gers/e870f667-9fbe-4f41-822a-970ec7e1b3b9.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.66296313076924
-  lat: 45.54212277692307
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.6629390699109
+  lat: 45.542113733406254
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 0103000000010000000d000000b164332c6baa5ec05841672d60c5464034e72a276baa5ec07e607df266c54640cf914bd26baa5ec0132054f366c54640a5129ed06baa5ec0e24dc81869c54640c8e248b16daa5ec0a18c4c1b69c54640f261f6b26daa5ec066f09cd266c54640cdc75ae86faa5ec0baeef7d566c5464056664aeb6faa5ec0217e593563c546409cca582371aa5ec04afd063763c54640fce99a2471aa5ec0ec9ee17261c54640bb2e579a6faa5ec02d605d7061c5464050ee2d9b6faa5ec0fe3d1d3460c54640b164332c6baa5ec05841672d60c54640
@@ -48,7 +48,7 @@ anchor:
   - 45.5419976
   - -122.6627901
   - 45.5422701
-  index_anchor_offset_m: 2.13
+  index_anchor_offset_m: 0.0
 ---
 
 # 07001261 — Pearson Mortuary

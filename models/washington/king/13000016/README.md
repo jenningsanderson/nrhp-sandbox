@@ -12,8 +12,8 @@ gers_id: 1d5580d7-6286-435c-b161-0cc337eed1f7
 status: finished
 publishable: true
 held_reason: null
-lon: -122.38860701578949
-lat: 47.631971078947366
+lon: -122.3886026
+lat: 47.6319762
 eave_height_m: 6.9
 total_height_m: 10.3
 materials:
@@ -38,9 +38,9 @@ source_script: pipeline/manual/13000016.py
 model_file: models/washington/king/models-by-gers/1d5580d7-6286-435c-b161-0cc337eed1f7.gltf
 index: models/washington/king/index.yaml
 anchor:
-  lon: -122.38860701578949
-  lat: 47.631971078947366
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.3886026
+  lat: 47.6319762
+  method: footprint-ring-vertex-mean, closing vertex excluded (sculpt origin)
   verified: true
   footprint_source: cache:wa-2026-12-16.0/overture-washington-buildings.json
   footprint_wkb_hex: 010300000001000000130000003afaa93be0985ec093848e67e1d04740e1c84d1ee0985ec069d7ce41e1d0474023be13b3de985ec0c791184ee3d047407c7c4276de985ec04ab8eb00e3d047402922c32ade985ec020c3746be3d047401da5b7e4dd985ec0a3cfa2d2e3d04740a688c21dde985ec0a32bc71ae4d04740ee9980badc985ec049ac7b1ae6d04740cb64dde4dc985ec07e912b50e6d04740b96fb54edc985ec013656f29e7d0474095230967dc985ec096157948e7d04740538a671ade985ec0d083166de9d04740ac8a15dade985ec0f48d4358e8d0474047f3b688de985ec00641ecf1e7d047407b9ee4b3e1985ec0fd48b65fe3d047408dadb195e1985ec03edc1f39e3d04740802d0a16e2985ec0c278bc7fe2d047409fbf1ab1e0985ec022591bbee0d047403afaa93be0985ec093848e67e1d04740
@@ -49,7 +49,7 @@ anchor:
   - 47.6318586
   - -122.3884465
   - 47.6321236
-  index_anchor_offset_m: 0.66
+  index_anchor_offset_m: 0.0
 ---
 
 # 13000016 — Admiral's House, 13th Naval District

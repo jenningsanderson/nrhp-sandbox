@@ -12,8 +12,8 @@ gers_id: 7f050316-3c3a-450f-801c-f079ca0af7ed
 status: finished
 publishable: true
 held_reason: null
-lon: -122.64422887999999
-lat: 45.51338636
+lon: -122.64424494999999
+lat: 45.5134028
 eave_height_m: 6.6
 total_height_m: 9.2
 materials:
@@ -36,9 +36,9 @@ source_script: pipeline/manual/89000084.py
 model_file: models/oregon/multnomah/models-by-gers/7f050316-3c3a-450f-801c-f079ca0af7ed.gltf
 index: models/oregon/multnomah/index.yaml
 anchor:
-  lon: -122.64422887999999
-  lat: 45.51338636
-  method: footprint-ring-vertex-mean (sculpt origin)
+  lon: -122.64424494999999
+  lat: 45.5134028
+  method: footprint centroid (sculpt origin)
   verified: true
   footprint_source: conflation/oregon-multnomah/phase1.json
   footprint_wkb_hex: 010300000001000000050000006b8f28fe39a95ec07aae4a7db4c14640b9718bf939a95ec05f402fdcb9c1464011df2ea03ca95ec048fe60e0b9c14640c3fccba43ca95ec0626c7c81b4c146406b8f28fe39a95ec07aae4a7db4c14640
@@ -47,7 +47,7 @@ anchor:
   - 45.5133206
   - -122.6441635
   - 45.513485
-  index_anchor_offset_m: 2.21
+  index_anchor_offset_m: 0.0
 ---
 
 # 89000084 — Krouse, Nettie, Fourplex
