@@ -52,8 +52,7 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
     if (!this.renderer || !this.scene) return;
     const main = new THREE.Matrix4().fromArray(args.defaultProjectionData.mainMatrix);
     for (const { scene: obj, model } of this.loaded.values()) {
-      if (obj.userData.altitude == null) this.place(obj);
-      const merc = maplibregl.MercatorCoordinate.fromLngLat([model.lon, model.lat], obj.userData.altitude ?? 0);
+      const merc = maplibregl.MercatorCoordinate.fromLngLat([model.lon, model.lat], 0);
       const s = merc.meterInMercatorCoordinateUnits();
       const m = new THREE.Matrix4().makeTranslation(merc.x, merc.y, merc.z)
         .multiply(new THREE.Matrix4().makeScale(s, -s, s))
@@ -64,10 +63,6 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
       this.renderer.resetState(); this.renderer.render(this.scene, this.camera);
       let i = 0; for (const e of this.loaded.values()) e.scene.visible = prev[i++];
     }
-  }
-  private place(obj: THREE.Group) {
-    const m = obj.userData.model as NrhpModel;
-    obj.userData.altitude = this.map.queryTerrainElevation([m.lon, m.lat]);
   }
   private unload(ref: string) {
     const e = this.loaded.get(ref); if (!e) return;
@@ -86,9 +81,8 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
           gltf.scene.traverse(o => { const mesh = o as THREE.Mesh; mesh.geometry?.dispose?.(); });
           this.pump(); return;
         }
-        gltf.scene.userData.model = model; gltf.scene.userData.altitude = null;
         this.loaded.set(model.ref, { scene: gltf.scene, model, lastUsed: Date.now() });
-        this.scene?.add(gltf.scene); this.place(gltf.scene);
+        this.scene?.add(gltf.scene);
         while (this.loaded.size > MAX_LOADED) {
           const oldest = [...this.loaded.entries()].sort((a, b) => a[1].lastUsed - b[1].lastUsed)[0];
           this.unload(oldest[0]);
@@ -148,7 +142,7 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
     this.updateModels();
     for (const m of wanted) {
       const e = this.loaded.get(m.ref);
-      if (e) { e.lastUsed = Date.now(); if (e.scene.userData.altitude == null) this.place(e.scene); }
+      if (e) e.lastUsed = Date.now();
       else if (!this.loading.has(m.ref) && !this.queue.includes(m)) this.queue.push(m);
     }
     this.pump();

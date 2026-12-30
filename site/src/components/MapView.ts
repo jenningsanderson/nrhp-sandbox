@@ -1,5 +1,5 @@
 // Map component: Americana style, Overture building extrusions (NRHP
-// footprints excluded), terrain, dots, ModelLayer, click/search wiring.
+// footprints excluded), dots, ModelLayer, click/search wiring.
 import maplibregl from 'maplibre-gl';
 import { Protocol } from 'pmtiles';
 import type { NrhpModel } from '../types';
@@ -17,11 +17,10 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
   style.sources.buildings = { type: 'vector',
     url: 'pmtiles://https://tiles.overturemaps.org/2026-11-18.0/buildings.pmtiles',
     attribution: '© Overture Maps Foundation' };
-  style.sources.dem = { type: 'raster-dem',
-    tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],
-    encoding: 'terrarium', tileSize: 256, maxzoom: 15,
-    attribution: 'Terrain Tiles (Mapzen/AWS Open Data)' };
-  style.layers = style.layers.filter((l: { id: string }) => l.id !== 'building');
+  // Flat map: drop the style's hill shading and its elevation tiles as well.
+  delete style.sources.dem;
+  style.layers = style.layers.filter((l: { id: string; source?: string }) =>
+    l.id !== 'building' && l.source !== 'dem');
   style.layers.push({ id: 'buildings-3d', type: 'fill-extrusion', source: 'buildings',
     'source-layer': 'building', minzoom: 13,
     filter: ['!', ['in', ['get', 'id'], ['literal', models.map(m => m.gers)]]],
@@ -30,7 +29,6 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
       'fill-extrusion-height': ['coalesce', ['get', 'height'],
         ['*', ['coalesce', ['get', 'num_floors'], 1], 3.2], 5],
       'fill-extrusion-base': 0, 'fill-extrusion-opacity': 0.92 } });
-  style.terrain = { source: 'dem', exaggeration: 1 };
 
   const startRef = new URLSearchParams(location.search).get('ref');
   const start = startRef ? byRef.get(startRef) : undefined;
