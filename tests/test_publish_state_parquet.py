@@ -1,5 +1,6 @@
-import datetime, json, tempfile, unittest
+import contextlib, datetime, io, json, tempfile, unittest
 from pathlib import Path
+from unittest import mock
 
 import pyarrow as pa, pyarrow.parquet as pq
 
@@ -62,6 +63,15 @@ class PublishStateParquet(unittest.TestCase):
         self.assertEqual(calls[1][2]["CopySource"]["Key"], versioned)
         self.assertIn("immutable", calls[0][2]["CacheControl"])
         self.assertEqual(json.loads(calls[2][2]["Body"])["url"], f"https://nrhp.yetigeolabs.com/{versioned}")
+
+    def test_help_prints(self):
+        # An unescaped % in a help string breaks --help, and on Python 3.14 every run.
+        out = io.StringIO()
+        with mock.patch("sys.argv", ["publish-state-parquet", "--help"]), contextlib.redirect_stdout(out):
+            with self.assertRaises(SystemExit) as e:
+                pub.main()
+        self.assertEqual(e.exception.code, 0)
+        self.assertIn("under 90% of", " ".join(out.getvalue().split()))
 
 
 if __name__ == "__main__":
